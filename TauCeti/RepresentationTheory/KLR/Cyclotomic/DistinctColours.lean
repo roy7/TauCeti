@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Ideal
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Ideal
+public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Modules
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The cyclotomic ideal between distinct last colours

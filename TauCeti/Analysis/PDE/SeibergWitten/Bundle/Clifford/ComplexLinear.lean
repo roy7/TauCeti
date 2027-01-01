@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SmoothQuadraticTwoForm
 import TauCeti.Algebra.Lie.ExteriorPower
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Half-spinors on which Clifford multiplication is complex linear

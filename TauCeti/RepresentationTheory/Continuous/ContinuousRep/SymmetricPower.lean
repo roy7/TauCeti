@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Semisimple
-public import TauCeti.Topology.Algebra.Module.Multilinear.ModuleTopology
+import TauCeti.Topology.Algebra.Module.Multilinear.ModuleTopology
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Operations
 public import TauCeti.RepresentationTheory.SymmetricPower
+import TauCeti.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Symmetric powers of continuous representations

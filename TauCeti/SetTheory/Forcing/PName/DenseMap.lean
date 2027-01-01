@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.SetTheory.Forcing.PName.Completion
+import TauCeti.SetTheory.Forcing.PName.Completion
 public import TauCeti.SetTheory.Forcing.PName.Map
-public import TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence
+import TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence
+public import TauCeti.SetTheory.Forcing.PName.Forces
 
 /-!
 # Forcing along dense maps of conditions

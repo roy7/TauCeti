@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Algebra.Hom.Adjoin
+import TauCeti.Algebra.Homology.DG.Algebra.Hom.Adjoin
 public import TauCeti.Algebra.Homology.DG.Algebra.Hom.Cohomology
 public import TauCeti.RingTheory.GradedAlgebra.FreeGradedCommutative
 import TauCeti.Order.WellFounded.Basic

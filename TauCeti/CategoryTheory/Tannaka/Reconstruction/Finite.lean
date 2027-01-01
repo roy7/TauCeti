@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Tannaka.Reconstruction.Equivalence
+import TauCeti.CategoryTheory.Tannaka.Reconstruction.Equivalence
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.SubquotientHull
+public import TauCeti.CategoryTheory.Tannaka.Reconstruction.Coalgebra
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finiteness of the coalgebra of a fibre functor

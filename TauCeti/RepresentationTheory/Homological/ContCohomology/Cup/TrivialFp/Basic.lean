@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Graded.Comm
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Graded.Comm
 import Mathlib.Algebra.Field.ZMod
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Cohomology
+import Mathlib.Data.EReal.Inv
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The cup product with trivial `ZMod p` coefficients

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.MultipleEnds.BoundarySheet
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.MultipleEnds.BoundarySheet
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.MultipleEnds.FiniteBoundary
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A separated boundary side determines one Schwarz--Christoffel sheet

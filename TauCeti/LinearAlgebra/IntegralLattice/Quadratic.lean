@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Even
-public import TauCeti.LinearAlgebra.QuadraticForm.Even
+import TauCeti.LinearAlgebra.QuadraticForm.Even
 
 /-!
 # The quadratic form of an even integral lattice

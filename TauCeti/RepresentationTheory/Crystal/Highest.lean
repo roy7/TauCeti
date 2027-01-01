@@ -9,6 +9,8 @@ public import TauCeti.RepresentationTheory.Crystal.Component
 import TauCeti.LinearAlgebra.RootSystem.Positive
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
 import Mathlib.Order.WellFoundedSet
+import Mathlib.Algebra.Order.Star.Int
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Generation of finite crystals by highest elements

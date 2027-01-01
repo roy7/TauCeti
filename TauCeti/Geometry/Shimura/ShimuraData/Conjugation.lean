@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Shimura.ShimuraData.Level
 import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.Conjugation
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Conjugation of a pure Shimura datum by a rational point

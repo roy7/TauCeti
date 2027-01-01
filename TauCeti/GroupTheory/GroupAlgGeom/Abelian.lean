@@ -8,6 +8,9 @@ module
 public import TauCeti.GroupTheory.GroupAlgGeom.CoordGroup
 public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Iterated
 import TauCeti.GroupTheory.FiniteAbelian.TorsionFree
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Coordinate groups over abelian groups

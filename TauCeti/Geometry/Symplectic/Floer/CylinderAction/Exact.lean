@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.CylinderAction
+import TauCeti.Geometry.Symplectic.Floer.CylinderAction
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path.Convergence
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.JointConvergence
 import TauCeti.MeasureTheory.Integral.Lebesgue.Strip
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
 
 /-!
 # The energy of a Floer cylinder in an exact symplectic manifold

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.OreExtension.Nilpotent
+import TauCeti.Algebra.OreExtension.Nilpotent
 public import TauCeti.QuantumGroups.HalfAlgebra.Serre.Kernel
 
 import TauCeti.Algebra.Algebra.Subalgebra.MulAdjoin

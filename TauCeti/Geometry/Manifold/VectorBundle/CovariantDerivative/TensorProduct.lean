@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
-public import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct.LocalFrame
+import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct.LocalFrame
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.LinearAlgebra.TensorProduct.Basic
+public import TauCeti.Topology.VectorBundle.TensorProduct.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
 
 /-!
 # The induced connection on a tensor product bundle

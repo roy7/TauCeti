@@ -8,9 +8,14 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.Integral
 public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 public import Mathlib.RingTheory.IntegralClosure.GoingDown
-public import TauCeti.AlgebraicGeometry.Morphisms.CodimensionOne.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.CodimensionOne.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
 import TauCeti.AlgebraicGeometry.AffineScheme.Height
+import TauCeti.AlgebraicGeometry.Morphisms.Dominant
+import TauCeti.RingTheory.KrullDimension.Integral
+import TauCeti.RingTheory.IntegralClosure.GoingDown
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Codimension of points under integral morphisms to a normal scheme

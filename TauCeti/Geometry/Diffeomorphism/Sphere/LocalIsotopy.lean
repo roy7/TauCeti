@@ -8,7 +8,7 @@ module
 public import Mathlib.Geometry.Manifold.Instances.Sphere
 public import TauCeti.Analysis.Normed.Module.Ball.Radial.Cone
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Basic
-public import TauCeti.Geometry.Diffeomorphism.Group
+import TauCeti.Geometry.Diffeomorphism.Group
 public import TauCeti.Geometry.Diffeomorphism.Topology
 public import TauCeti.Analysis.SpecialFunctions.Trigonometric.SinSqWeight
 public import TauCeti.Geometry.Manifold.Diffeomorph.Perturbation
@@ -19,6 +19,8 @@ import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Group
 import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Path
 import TauCeti.Geometry.Manifold.ContMDiffMap.WeakWhitney.Open
 import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+public import TauCeti.Analysis.Normed.Module.Ball.Opens
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
 
 /-!
 # Diffeomorphisms of a sphere near the identity are diffeotopic to it

@@ -11,6 +11,7 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cohomologi
 import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Cyclic.Kernel
 import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Transfer.StrictDimension
 import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteCyclic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Vanishing of `H¹` of the pro-p class module for a cyclic quotient

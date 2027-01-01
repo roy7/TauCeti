@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Charpoly.ToMatrix
-public import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.Stability
-public import TauCeti.NumberTheory.ModularForms.Newforms.NumberField
+import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.Stability
+import TauCeti.NumberTheory.ModularForms.Newforms.NumberField
 public import TauCeti.NumberTheory.ModularForms.SturmBound
 import TauCeti.LinearAlgebra.Matrix.Diagonal
+import TauCeti.NumberTheory.ModularForms.Newforms.FullEigenform
+public import TauCeti.NumberTheory.ModularForms.Newforms.OrthogonalBasis
+public import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # Hecke characteristic polynomials on the new part of `S_k(N, χ)`

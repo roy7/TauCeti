@@ -8,9 +8,11 @@ module
 public import Mathlib.Analysis.Calculus.Deriv.Mul
 public import Mathlib.Analysis.Matrix.Normed
 public import Mathlib.LinearAlgebra.SymplecticGroup
-public import TauCeti.Analysis.Calculus.Deriv.SymplecticGroup
-public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Naturality
-public import TauCeti.Analysis.Matrix.SymplecticGroup.Maslov
+import TauCeti.Analysis.Calculus.Deriv.SymplecticGroup
+import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Naturality
+import TauCeti.Analysis.Matrix.SymplecticGroup.Maslov
+public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Change of frame for the Conley–Zehnder index

@@ -10,6 +10,7 @@ public import TauCeti.CategoryTheory.Monoidal.Cartesian.FreeAction
 import TauCeti.CategoryTheory.Comma.Presheaf.OverYoneda
 public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Over
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
 
 /-!
 # Group algebraic spaces and their actions

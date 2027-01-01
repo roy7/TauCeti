@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
-public import TauCeti.Analysis.Sobolev.W1p.Truncation
+import TauCeti.Analysis.Sobolev.W1p.Truncation
 import TauCeti.Analysis.Sobolev.W1p.ContDiff
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+import TauCeti.Analysis.Sobolev.W1p.CompactSupport
+public import TauCeti.Analysis.Sobolev.W1p.ChainRule
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sobolev functions vanishing continuously on the boundary

@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Adjunction
 
 import TauCeti.RingTheory.Derivation.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Orthogonality of parabolic induction products of cuspidal functions

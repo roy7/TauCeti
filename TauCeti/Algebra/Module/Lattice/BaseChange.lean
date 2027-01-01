@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TensorProduct.IsBaseChangeFree
-public import TauCeti.Algebra.Module.Lattice
-import TauCeti.Algebra.Module.LinearMap.Semilinear.Tower
+import TauCeti.Algebra.Module.Lattice
+public import TauCeti.Algebra.Module.LinearMap.Semilinear.Tower
 import TauCeti.Algebra.Module.Submodule.Map
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+public import Mathlib.Algebra.Module.Lattice.Full
 
 /-!
 # Extending full lattices along a change of coefficients

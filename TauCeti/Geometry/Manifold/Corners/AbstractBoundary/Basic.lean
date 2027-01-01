@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Order.Filter.Germ.Basic
 public import Mathlib.Topology.Maps.Proper.Basic
-public import TauCeti.Geometry.Manifold.Boundary.Charts
-public import TauCeti.Geometry.Manifold.Corners.Face
+import TauCeti.Geometry.Manifold.Boundary.Charts
+import TauCeti.Geometry.Manifold.Corners.Face
 
 import Mathlib.Topology.LocalAtTarget
+public import TauCeti.Geometry.Manifold.Corners.Depth
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The abstract boundary of a manifold with corners

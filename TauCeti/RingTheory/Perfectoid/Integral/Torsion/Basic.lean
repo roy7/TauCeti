@@ -5,9 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.Basic
-public import TauCeti.RingTheory.Perfectoid.Integral.Tilt
+import TauCeti.Algebra.Module.Torsion.Basic
+import TauCeti.RingTheory.Perfectoid.Integral.Tilt
 import TauCeti.RingTheory.AdicCompletion.Basic
+public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+import TauCeti.RingTheory.Perfectoid.FontaineTheta
+import TauCeti.RingTheory.Perfectoid.Untilt
+import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
+import TauCeti.RingTheory.WittVector.Units
+import TauCeti.RingTheory.Perfect.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.GroupWithZero.Action.Regular
 
 /-!
 # Torsion of an integral perfectoid ring and of its tilt

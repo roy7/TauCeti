@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Basic
-public import TauCeti.Geometry.Symplectic.Lagrangian.Rescale
+import TauCeti.Geometry.Symplectic.Lagrangian.Rescale
 public import TauCeti.Geometry.Symplectic.Manifold.TwistedProd
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Transposes and products of Lagrangian correspondences

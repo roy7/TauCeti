@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.PartitionEntropy.Conditional
-public import TauCeti.MeasureTheory.MeasurableSpace.Sum
+import TauCeti.InformationTheory.PartitionEntropy.Conditional
+import TauCeti.MeasureTheory.MeasurableSpace.Sum
 import TauCeti.InformationTheory.PartitionEntropy.Finite
+public import TauCeti.InformationTheory.PartitionEntropy
 
 /-!
 # Restricting a finite label to a set

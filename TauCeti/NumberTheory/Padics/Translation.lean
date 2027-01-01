@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.FiniteDimension.Reduction
+import TauCeti.Analysis.Normed.Module.FiniteDimension.Reduction
 public import Mathlib.GroupTheory.Index
 public import TauCeti.Analysis.Normed.Group.ResidualStabilizer
 public import Mathlib.NumberTheory.Padics.RingHoms
 import TauCeti.Analysis.Normed.Group.Ultra
 import TauCeti.NumberTheory.Padics.RingHoms
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Translating a bounded function modulo the open unit ball

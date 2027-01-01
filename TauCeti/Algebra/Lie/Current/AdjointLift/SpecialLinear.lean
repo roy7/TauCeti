@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.IsPerfect
-public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.SpecialLinear.Congruence
+import TauCeti.Algebra.AlgebraicGroup.LoopGroup.SpecialLinear.Congruence
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.SpecialLinear.CoordinateAction
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Exponential
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Exponential
 public import TauCeti.Algebra.Lie.Current.AdjointLift.Coordinate
 public import TauCeti.Algebra.Lie.Current.AdjointLift.Positive
 public import TauCeti.Algebra.Lie.Current.CompletedModules.CentralCharacter.Twist
@@ -19,6 +19,12 @@ import TauCeti.Algebra.Lie.Killing.Perfect
 import TauCeti.Algebra.Subalgebra.Center.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Perfect
 import TauCeti.RingTheory.HahnSeries.TensorProduct
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Congruence.LaurentSeries
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Unipotent
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import Mathlib.Topology.Sheaves.Presheaf
 
 /-!
 # Loops of `SLₙ` fix the centre of the completed enveloping algebra

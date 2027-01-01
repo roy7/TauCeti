@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Limit
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Limit
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.IntrinsicFormality
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Obstruction
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Obstruction
+import TauCeti.LinearAlgebra.TensorCoalgebra.Filtration.CoalgHom
+public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hochschild.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Kadeishvili's intrinsic formality criterion

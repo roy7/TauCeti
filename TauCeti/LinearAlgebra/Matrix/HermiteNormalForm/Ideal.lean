@@ -7,10 +7,11 @@ module
 
 public import Mathlib.RingTheory.Ideal.Maps
 public import TauCeti.LinearAlgebra.Basis.LatticeOfMatrix
-public import TauCeti.LinearAlgebra.Matrix.HermiteNormalForm.Existence
+import TauCeti.LinearAlgebra.Matrix.HermiteNormalForm.Existence
 import Mathlib.LinearAlgebra.FreeModule.PID
 import TauCeti.LinearAlgebra.Matrix.HermiteNormalForm.Unique
 import Mathlib.NumberTheory.Zsqrtd.GaussianInt
+public import TauCeti.LinearAlgebra.Matrix.HermiteNormalForm.Basic
 
 /-!
 # The Hermite matrix of an ideal in a fixed integral basis

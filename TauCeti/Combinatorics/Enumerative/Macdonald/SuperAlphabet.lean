@@ -10,6 +10,7 @@ import TauCeti.Algebra.BigOperators.Finset.Filter
 import TauCeti.Algebra.BigOperators.Finset.Involution
 import TauCeti.Algebra.BigOperators.Group.Finset.Piecewise
 import TauCeti.Logic.Equiv.BitFlip
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Super alphabets for attack characteristic functions

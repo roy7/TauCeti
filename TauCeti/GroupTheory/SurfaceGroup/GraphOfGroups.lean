@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GraphOfGroups.OneEdge
+import TauCeti.GroupTheory.GraphOfGroups.OneEdge
 public import TauCeti.GroupTheory.SurfaceGroup.Gluing
 public import TauCeti.GroupTheory.SurfaceGroup.HNN
+public import TauCeti.GroupTheory.SurfaceGroup.Boundary
+public import TauCeti.GroupTheory.GraphOfGroups.Presentation
 
 /-!
 # Surface groups as fundamental groups of one-edge graphs of groups

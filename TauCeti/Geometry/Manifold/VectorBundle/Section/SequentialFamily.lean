@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.CompletelyMetrizable
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
+import TauCeti.Geometry.Manifold.VectorBundle.Section.CompletelyMetrizable
+import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
 public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import TauCeti.Analysis.Calculus.SmoothSeries
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Differential
 import TauCeti.Geometry.Manifold.ExtChartAt
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Convergent sequences of sections lie on `C¹` one-parameter families

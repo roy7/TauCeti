@@ -7,9 +7,10 @@ module
 
 public import Mathlib.NumberTheory.RatFunc.Ostrowski
 public import TauCeti.FieldTheory.FunctionField.Place.Adic
-public import TauCeti.FieldTheory.FunctionField.Place.Equiv
-public import TauCeti.RingTheory.Polynomial.HeightOneSpectrum
+import TauCeti.FieldTheory.FunctionField.Place.Equiv
+import TauCeti.RingTheory.Polynomial.HeightOneSpectrum
 public import TauCeti.RingTheory.Valuation.Discrete.UnitPart
+public import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
 
 /-!
 # The places of the rational function field

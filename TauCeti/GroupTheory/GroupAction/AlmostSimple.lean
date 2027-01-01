@@ -10,6 +10,11 @@ public import TauCeti.GroupTheory.AlmostSimple
 import TauCeti.Algebra.Group.Action.Faithful
 import TauCeti.GroupTheory.GroupAction.Primitive.Basic
 import TauCeti.GroupTheory.GroupAction.Primitive.Socle
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.GroupTheory.SpecificGroups.Cyclic.Basic
 
 /-!
 # Almost simple groups acting on sets

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Height.LatticeOverPairs.AuxiliaryVectors
-public import TauCeti.NumberTheory.Height.LatticeOverPairs.ProjectedSpan
+import TauCeti.NumberTheory.Height.LatticeOverPairs.ProjectedSpan
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.AdmissibleData
+import Mathlib.Algebra.Order.Star.Real
+public import Mathlib.RepresentationTheory.Basic
 
 /-!
 # Short auxiliary generators at the long cutoff

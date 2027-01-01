@@ -5,13 +5,24 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.Finite
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.Normal
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.Finite
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.Normal
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.IdentityComponent
 import TauCeti.RingTheory.FiniteType.FiniteRange
 import TauCeti.Algebra.TensorProduct.MapLinear
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
 import TauCeti.Algebra.AlgebraicGroup.Smooth.PerfectField
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Centralizer.Basic
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.Scheme
+public import TauCeti.Algebra.AlgebraicGroup.Centralizer.Basic
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.LinearAlgebra.FreeModule.PID
+import TauCeti.LinearAlgebra.TensorProduct.Basis
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Connected subgroups of a diagonalizable subgroup's normalizer

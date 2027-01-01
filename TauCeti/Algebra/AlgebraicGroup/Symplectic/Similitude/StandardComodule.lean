@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.DiagonalTorus
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.StandardComodule
 public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude.MultiplierKernel
 import TauCeti.Algebra.Coalgebra.Subcomodule.Corestrict
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The standard representation of `GSp₂ₘ`

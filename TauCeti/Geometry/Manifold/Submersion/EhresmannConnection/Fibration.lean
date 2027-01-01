@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.MapFiber
-public import TauCeti.Geometry.Manifold.Submersion.EhresmannConnection.Flow
+import TauCeti.Geometry.Manifold.Submersion.EhresmannConnection.Flow
 public import TauCeti.Geometry.Manifold.Submersion.RegularFiber
 import TauCeti.Geometry.Manifold.Diffeomorph.Subtype
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Geometry.Manifold.VectorField.Chart.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Ehresmann's fibration theorem

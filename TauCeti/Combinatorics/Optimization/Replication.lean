@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Finset.ProdLex
-public import TauCeti.Data.Fintype.BigOperators
+import TauCeti.Algebra.BigOperators.Finset.ProdLex
+import TauCeti.Data.Fintype.BigOperators
 public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 public import Mathlib.Basic.Real.Pointwise
 public import Mathlib.Order.ConditionallyCompleteLattice.Indexed
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Tactic.Ring
 import TauCeti.Algebra.BigOperators.Finset.Filter
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Order.Prod.Lex.Basic
 
 /-!
 # Replication of pairwise optimization problems

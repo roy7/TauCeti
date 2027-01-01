@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Holder.CovariantDerivative
-public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Little.Characterization
+import TauCeti.Geometry.Manifold.VectorBundle.Holder.Little.Characterization
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Holder.Little.OpenSet
+public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Little.Basic
 
 /-!
 # Little Hölder sections are detected by a covariant derivative

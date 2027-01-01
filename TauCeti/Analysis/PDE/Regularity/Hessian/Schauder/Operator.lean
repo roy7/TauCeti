@@ -6,14 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Holder.Algebra
-public import TauCeti.Analysis.Holder.Bilinear
-public import TauCeti.Analysis.Holder.LipschitzDomain
+import TauCeti.Analysis.Holder.Bilinear
+import TauCeti.Analysis.Holder.LipschitzDomain
 public import TauCeti.Analysis.Holder.OpenSet.Frontier
 public import TauCeti.Analysis.Holder.OpenSet.Laplacian
-public import TauCeti.Analysis.Holder.OpenSet.Zero
+import TauCeti.Analysis.Holder.OpenSet.Zero
 import TauCeti.Analysis.Holder.Coefficient
 import TauCeti.Analysis.Normed.Module.Multilinear.Basic
 import TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.Basic
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Second-order operators in non-divergence form on `C^{2,α}(Ω)`

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Attach.QuasiIso
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Attach.QuasiIso
 import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 import TauCeti.LinearAlgebra.Finsupp.Supported
+public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Basic
+public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Submodule
 
 /-!
 # Semi-free models along a filtration, relative to a base model

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Monoid.Defs
-public import TauCeti.Topology.Convenient.CompactlyGenerated
+import TauCeti.Topology.Convenient.CompactlyGenerated
+public import Mathlib.Topology.Compactness.CompactlyGeneratedSpace
+public import Mathlib.Topology.Convenient.GeneratedBy
 
 /-!
 # Multiplications that are continuous on compactly generated spaces

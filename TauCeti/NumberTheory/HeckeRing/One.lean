@@ -6,7 +6,7 @@ Authors: Chris Birkbeck
 module
 
 public import TauCeti.NumberTheory.HeckeRing.Multiplication
-public import TauCeti.NumberTheory.HeckeRing.Multiplicity.Unit
+import TauCeti.NumberTheory.HeckeRing.Multiplicity.Unit
 
 /-!
 # Hecke rings: the identity and the unital non-associative semiring

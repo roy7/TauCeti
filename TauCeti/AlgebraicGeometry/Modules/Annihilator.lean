@@ -7,9 +7,11 @@ module
 
 public import TauCeti.AlgebraicGeometry.Modules.FittingIdeal.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Sheaf
-public import TauCeti.RingTheory.Localization.Annihilator
+import TauCeti.RingTheory.Localization.Annihilator
 import Mathlib.RingTheory.LocalRing.Module
 import Mathlib.RingTheory.Support
+import TauCeti.RingTheory.FittingIdeal.BaseChange
+import TauCeti.AlgebraicGeometry.Modules.Localization
 
 /-!
 # Annihilator ideal sheaves of quasi-coherent modules

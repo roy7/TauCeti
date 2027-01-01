@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SpecificGroups.Affine.AxB
-public import TauCeti.MeasureTheory.Group.ModularCharacter
+import TauCeti.MeasureTheory.Group.ModularCharacter
 public import TauCeti.MeasureTheory.Measure.Haar.MultHaar
 import TauCeti.Algebra.Order.Group.Pointwise.Interval
 import TauCeti.MeasureTheory.Measure.Real
+import TauCeti.MeasureTheory.Measure.WithDensity
+public import Mathlib.MeasureTheory.Group.ModularCharacter
 
 /-!
 # Haar measures of the positive affine group

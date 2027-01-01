@@ -10,6 +10,8 @@ public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Compact
 import Mathlib.Analysis.PSeries
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Schatten scale with the compact endpoint

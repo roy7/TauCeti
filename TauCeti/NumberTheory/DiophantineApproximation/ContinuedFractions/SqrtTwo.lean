@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Real.Sqrt
+import TauCeti.Analysis.Real.Sqrt
 public import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents
+import Mathlib.Algebra.ContinuedFractions.Computation.Translations
+import Mathlib.Algebra.ContinuedFractions.Translations
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The continued fraction of `√2`

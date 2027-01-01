@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Localization
+import TauCeti.AlgebraicGeometry.IdealSheaf.Localization
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Basic
-public import TauCeti.AlgebraicGeometry.Scheme.LocalSpectrum
+import TauCeti.AlgebraicGeometry.Scheme.LocalSpectrum
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Localizing a contraction at an exceptional fibre

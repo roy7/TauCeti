@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.KoszulComplex.Diagonal
+import TauCeti.RingTheory.KoszulComplex.Diagonal
 import TauCeti.Examples.RingTheory.MvPolynomial.Diagonal
 import TauCeti.Order.Hom.PowersetCard
+public import TauCeti.RingTheory.KoszulComplex.Basic
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The Koszul bimodule resolution: small cases

@@ -10,9 +10,10 @@ public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import TauCeti.LinearAlgebra.Submodule.FieldOfDefinition
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.Matrix.Nondegenerate
-import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
+public import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
 import TauCeti.LinearAlgebra.Basis.Flag
 import TauCeti.LinearAlgebra.Matrix.Determinant.Rectangular
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # A complete flag in general position to all rational subspaces

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Covering
-public import TauCeti.AlgebraicTopology.UniversalCover.Covering
+import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Covering
+import TauCeti.AlgebraicTopology.UniversalCover.Covering
 import TauCeti.Topology.IsLocalHomeomorph.Basic
+public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
+public import Mathlib.Topology.Covering.Basic
 
 /-!
 # The local hypotheses for existence of a universal cover

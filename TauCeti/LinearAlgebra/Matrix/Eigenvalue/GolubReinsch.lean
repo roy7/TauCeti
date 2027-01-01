@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Bidiagonal
-public import TauCeti.LinearAlgebra.Matrix.Eigenvalue.ImplicitQ
+import TauCeti.LinearAlgebra.Matrix.Eigenvalue.ImplicitQ
+public import Mathlib.Analysis.CStarAlgebra.Basic
 
 /-!
 # The Golub–Reinsch step

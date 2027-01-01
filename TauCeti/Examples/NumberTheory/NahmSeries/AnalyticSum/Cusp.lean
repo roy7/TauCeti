@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NahmSeries.AnalyticSum.Cusp.Modular
+import TauCeti.NumberTheory.NahmSeries.AnalyticSum.Cusp.Modular
+public import TauCeti.NumberTheory.NahmSeries.AnalyticSum.Cusp.Infinity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Examples for the cusps of Nahm sums

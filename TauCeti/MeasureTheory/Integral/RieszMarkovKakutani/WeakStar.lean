@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.ZeroAtInfty
-public import TauCeti.MeasureTheory.VectorMeasure.WithDensity
-public import TauCeti.Analysis.Normed.Module.Dual.ClusterPt
+import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.ZeroAtInfty
+import TauCeti.MeasureTheory.VectorMeasure.WithDensity
+import TauCeti.Analysis.Normed.Module.Dual.ClusterPt
+public import Mathlib.MeasureTheory.VectorMeasure.Integral
+public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Weak-* limits of uniformly bounded scalar measures

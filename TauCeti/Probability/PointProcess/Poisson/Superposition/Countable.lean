@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.PointProcess.Poisson.Laplace
-public import TauCeti.Probability.PointProcess.Poisson.LaplaceCharacterization
-public import TauCeti.Probability.RandomMeasure.Superposition
+import TauCeti.Probability.PointProcess.Poisson.Laplace
+import TauCeti.Probability.PointProcess.Poisson.LaplaceCharacterization
+import TauCeti.Probability.RandomMeasure.Superposition
+public import TauCeti.Probability.PointProcess.Poisson.Basic
 
 /-!
 # Countable independent superposition of Poisson random measures

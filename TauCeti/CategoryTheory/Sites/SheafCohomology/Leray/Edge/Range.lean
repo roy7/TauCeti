@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Leray.FiveTerm.Basic
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Leray.FiveTerm.Basic
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Restriction
 import TauCeti.Algebra.Homology.Ext.Efface
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Leray.Edge.Basic
+import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # The range of the Leray edge map

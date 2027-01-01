@@ -13,6 +13,7 @@ import TauCeti.FieldTheory.Finite.Card
 import TauCeti.NumberTheory.LocalField.Tame.Monodromy
 import TauCeti.Topology.Algebra.Module.AutomaticContinuity
 import TauCeti.Topology.Algebra.Module.ModuleTopology
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 
 /-!
 # The standard local monodromy datum of a local field

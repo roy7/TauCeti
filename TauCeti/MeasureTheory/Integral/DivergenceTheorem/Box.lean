@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.DivergenceTheorem
-public import TauCeti.Analysis.BoxIntegral.Integrability
+import TauCeti.Analysis.BoxIntegral.Integrability
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Constructions.Pi.Restriction
 import TauCeti.MeasureTheory.Integral.Bochner.Affine

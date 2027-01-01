@@ -12,14 +12,17 @@ public import Mathlib.Analysis.InnerProductSpace.StarOrder
 public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.HomogeneousAbove
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.AsymptoticSum
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Contour
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Homogeneous
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Quantization
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Contour
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Homogeneous
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Quantization
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.TruncatedParametrix
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.IntegralRepresentation
 import TauCeti.Analysis.SpecialFunctions.Integrals.RationalMellin
+public import TauCeti.Analysis.Pseudodifferential.Sobolev
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Balakrishnan integrals of parameter-dependent symbols

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.FullCover.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
 
 /-!
 # The even part of the normalized full Clifford cover

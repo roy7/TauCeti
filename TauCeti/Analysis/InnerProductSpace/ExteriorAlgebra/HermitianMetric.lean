@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.LinearAlgebra.ExteriorAlgebra.Complexification
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Complexification
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.SesquilinearForm
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Subspace
+public import TauCeti.LinearAlgebra.ExteriorAlgebra.HermitianMetric
+public import TauCeti.LinearAlgebra.BilinearForm.Complexification
+import TauCeti.LinearAlgebra.Matrix.SesquilinearForm
+public import Mathlib.LinearAlgebra.ExteriorAlgebra.BaseChange
 
 /-!
 # The Euclidean exterior Gram metric and its complexification

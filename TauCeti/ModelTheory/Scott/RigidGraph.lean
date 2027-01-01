@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.Scott.Rank
-public import TauCeti.ModelTheory.BackAndForth.Graph
+import TauCeti.ModelTheory.BackAndForth.Graph
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
+public import Mathlib.ModelTheory.Graph
+public import Mathlib.Combinatorics.SimpleGraph.Maps
 
 /-!
 # A rigid finite graph and its Scott rank

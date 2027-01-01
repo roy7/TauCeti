@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
-public import TauCeti.LinearAlgebra.Finsupp.LSum
-public import TauCeti.RingTheory.MvPolynomial.Ideal
+import TauCeti.LinearAlgebra.Finsupp.LSum
+import TauCeti.RingTheory.MvPolynomial.Ideal
+public import Mathlib.RingTheory.MvPolynomial.Ideal
 
 /-!
 # Constant coefficient reduction of maps between free polynomial modules

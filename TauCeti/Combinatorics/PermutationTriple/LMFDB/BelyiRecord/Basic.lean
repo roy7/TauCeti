@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.PermutationTriple.Passport.Class
+import TauCeti.Combinatorics.PermutationTriple.Passport.Class
 public import TauCeti.Combinatorics.PermutationTriple.Passport.OfTriple
 public import TauCeti.GroupTheory.Perm.Cycle.Notation
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Belyi-map records and the translation of stored triples

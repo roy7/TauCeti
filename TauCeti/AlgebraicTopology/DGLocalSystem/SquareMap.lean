@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.CosetBasis
+import TauCeti.Algebra.MonoidAlgebra.CosetBasis
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Aspherical
 public import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
-public import TauCeti.AlgebraicTopology.UniversalCover.Circle.HigherHomotopy
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.HigherHomotopy
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Pulling the regular local system of the circle back along `z ↦ z²`

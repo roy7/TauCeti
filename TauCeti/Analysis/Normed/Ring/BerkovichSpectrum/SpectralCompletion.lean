@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum
 public import TauCeti.Analysis.Normed.Ring.SpectralCompletion
 
 import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.GelfandTransform
+import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.SpectralFormula
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Berkovich spectrum of the uniform completion

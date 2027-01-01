@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.Padics.SpecialLinearGroup.AlgebraicFunctions
 public import TauCeti.NumberTheory.Padics.SpecialLinearGroup.SymmetricPower
-public import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Basic
 import Mathlib.Algebra.MvPolynomial.CommRing
 import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 import Mathlib.LinearAlgebra.Trace
@@ -18,6 +18,9 @@ import TauCeti.Algebra.MvPolynomial.Degrees
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Lift
 import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.MatrixCoefficient
 import TauCeti.RingTheory.SimpleRing.Submodule
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Matrix coefficients of `Symᵏ(K²)` and the graded algebraic functions on `SL₂(ℤ_p)`

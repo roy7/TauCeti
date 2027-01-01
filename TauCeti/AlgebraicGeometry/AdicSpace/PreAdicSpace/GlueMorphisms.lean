@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Gluing
-public import TauCeti.Geometry.RingedSpace.PresheafedSpace.GlueMorphisms
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Gluing
+import TauCeti.Geometry.RingedSpace.PresheafedSpace.GlueMorphisms
+public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.OpenImmersion
+public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Sheaf
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Gluing morphisms out of a sheafy pre-adic space

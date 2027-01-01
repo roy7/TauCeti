@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Manifold
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Exchange.CapClass
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Manifold
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Exchange.CapClass
 import TauCeti.Data.Set.Finite.Range
 import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.PairOfPants.Finite
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Exchange.FormIntegral
 import TauCeti.Topology.Instances.Real.Periodic
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
+import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.PairOfPants
+public import TauCeti.Geometry.Symplectic.Floer.Cap.ThricePuncturedSphere
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Recentring
+import TauCeti.Geometry.Symplectic.Floer.Cap.Smoothing
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finitely many classes of the input-exchange family below every area level

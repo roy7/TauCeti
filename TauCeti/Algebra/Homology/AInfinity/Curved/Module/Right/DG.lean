@@ -9,6 +9,11 @@ public import TauCeti.Algebra.Homology.AInfinity.Curved.DG
 public import TauCeti.Algebra.Homology.AInfinity.Curved.Module.Right.Basic
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Defs
 import TauCeti.Algebra.Homology.AInfinity.Module.Right.DGAct
+import TauCeti.LinearAlgebra.Multilinear.Flip
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Curved differential graded right modules as curved right `A∞` modules

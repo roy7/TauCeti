@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Blowup.Tower.RegularPoint
-public import TauCeti.AlgebraicGeometry.Blowup.Point.Transform
-public import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
+import TauCeti.AlgebraicGeometry.Blowup.Point.Transform
+import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
 import TauCeti.AlgebraicGeometry.Blowup.Point.ExceptionalCurve
 import TauCeti.AlgebraicGeometry.Blowup.Restriction
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.DivisorialPart
@@ -16,6 +16,13 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
 import TauCeti.AlgebraicGeometry.IdealSheaf.Noetherian
 import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
 import TauCeti.RingTheory.Length.Quotient
+import TauCeti.AlgebraicGeometry.IdealSheaf.ResidueField
+import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
+import TauCeti.Topology.NoetherianSpace.ClosedPoints
+import TauCeti.Topology.KrullDimension.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Principalization at regular surface points

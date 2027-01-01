@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.PureRelativeDimension
-public import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.Smooth
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.SourceDescent
-public import TauCeti.AlgebraicGeometry.Restrict
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.PureRelativeDimension
+import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.Smooth
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.SourceDescent
+import TauCeti.AlgebraicGeometry.Restrict
 public import Mathlib.CategoryTheory.MorphismProperty.Descent
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 import TauCeti.AlgebraicGeometry.Fibers.Composition
@@ -17,6 +17,10 @@ import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.SourceDescent
 import Mathlib.AlgebraicGeometry.Morphisms.LocalFlatDescent
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
 import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.Descent
+public import TauCeti.AlgebraicGeometry.Morphisms.PureRelativeDimension
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Smooth morphisms of pure relative dimension

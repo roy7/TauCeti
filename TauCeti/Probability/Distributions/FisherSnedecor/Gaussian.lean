@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.FisherSnedecor.ChiSquared
-public import TauCeti.Probability.Distributions.Gaussian.Isotropic
+import TauCeti.Probability.Distributions.FisherSnedecor.ChiSquared
+import TauCeti.Probability.Distributions.Gaussian.Isotropic
+public import TauCeti.Probability.Distributions.FisherSnedecor.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Fisher–Snedecor laws from Gaussian projections

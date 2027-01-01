@@ -8,6 +8,8 @@ module
 public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Decomposition
 public import TauCeti.KnotTheory.Grid.Differential.Square.Disjoint
 import Mathlib.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cancelling disjoint hexagon--rectangle terms

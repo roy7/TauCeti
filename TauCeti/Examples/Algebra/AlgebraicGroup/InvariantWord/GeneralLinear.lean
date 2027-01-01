@@ -7,6 +7,11 @@ module
 
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.InvariantWord.Pseudocharacter
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.FinTwo
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Examples: excursion characters and trace functions of the general linear group

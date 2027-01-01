@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Poisson.Basic
-public import TauCeti.Probability.StochasticOrder.Basic
-public import TauCeti.Probability.StochasticOrder.LikelihoodRatio
+import TauCeti.Probability.StochasticOrder.Basic
+import TauCeti.Probability.StochasticOrder.LikelihoodRatio
+public import TauCeti.Probability.StochasticOrder.HazardRate
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Quantile.Basic
 
 /-!
 # Stochastic comparison of Poisson laws

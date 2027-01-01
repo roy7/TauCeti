@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntersectionForm
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
 public import TauCeti.Geometry.Manifold.DeRham.Wedge
 public import TauCeti.Geometry.Manifold.SmoothSingular.Area
 import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.IntegralSpan
@@ -14,6 +14,9 @@ import TauCeti.Geometry.Manifold.Morse.CWModel
 import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.CupProduct
 import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.PrescribedPeriods
 import TauCeti.Geometry.Manifold.SmoothSingular.FundamentalClass
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Integrals of closed two-forms over Poincaré duals

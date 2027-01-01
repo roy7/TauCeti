@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Commutator.Basic
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Commutator.Basic
 import Mathlib.GroupTheory.Subgroup.Centralizer
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Orthogonal rank-one subgroups of a Chevalley datum

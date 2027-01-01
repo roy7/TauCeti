@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Divisor.TameReciprocity.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Residue
-public import TauCeti.FieldTheory.RatFunc.Units
+import TauCeti.FieldTheory.FunctionField.Divisor.TameReciprocity.Basic
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Residue
+import TauCeti.FieldTheory.RatFunc.Units
+public import TauCeti.FieldTheory.FunctionField.Place.TameValue
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+public import Mathlib.FieldTheory.RatFunc.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weil reciprocity for the tame symbol on the projective line

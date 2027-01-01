@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Relative.FirstJet
+import TauCeti.Geometry.Manifold.DifferentialForm.Relative.FirstJet
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.DifferentialForm.ExtDeriv
+public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Basic
+public import Mathlib.Geometry.Manifold.Instances.Real
 
 /-!
 # The relative Poincaré lemma for smooth families of forms

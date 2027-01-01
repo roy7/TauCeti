@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Global
-public import TauCeti.Geometry.Manifold.Boundary.OneDimensional
+import TauCeti.Geometry.Manifold.Boundary.OneDimensional
 import TauCeti.Geometry.Manifold.Boundary.Collar.Topological
 import TauCeti.Topology.Instances.Real.IcoScale
 import TauCeti.Topology.OpenPartialHomeomorph.Constructions
 import TauCeti.Topology.Closure
 import TauCeti.Topology.Homeomorph.IsEmbedding
+public import TauCeti.Topology.Order.LocalMonotone
+public import Mathlib.Geometry.Manifold.Instances.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Compact spaces locally modelled on the half-line

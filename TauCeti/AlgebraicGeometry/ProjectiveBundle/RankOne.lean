@@ -7,13 +7,16 @@ module
 
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Map
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.TwistingSheaf
-public import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.NonvanishingLocus
+import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.NonvanishingLocus
 import TauCeti.AlgebraicGeometry.LineBundle.Epimorphism
 import TauCeti.AlgebraicGeometry.LineBundle.Power.Sections
 import TauCeti.AlgebraicGeometry.Modules.Tensor.HomExt
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Basic
 import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+public import TauCeti.AlgebraicGeometry.RelativeProj.BasicOpen
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Sections
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.BaseChange
 
 /-!
 # The projective bundle of a line bundle

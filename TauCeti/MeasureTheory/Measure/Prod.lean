@@ -15,7 +15,7 @@ public import Mathlib.MeasureTheory.Measure.Typeclasses.NoAtoms
 public import Mathlib.MeasureTheory.Measure.WithDensity
 public import Mathlib.Topology.EMetricSpace.Defs
 public import TauCeti.Analysis.Normed.Operator.LinearIsometryEquiv.Prod
-public import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
 import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
 import TauCeti.MeasureTheory.Measure.Atom
 import TauCeti.MeasureTheory.Measure.Prod.Extension

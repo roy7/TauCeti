@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Sphere
 public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Basic
+import TauCeti.Geometry.Manifold.PullbackGroupoid
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth closed disc bundles

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Representative
+import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Representative
 public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 public import Mathlib.Analysis.Normed.Group.Quotient
 public import Mathlib.Topology.VectorBundle.Riemannian
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Normal.Bundle
+public import TauCeti.Geometry.Manifold.Immersion.NormalSpace.Basic
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 
 /-!
 # Orthogonal representatives of normal classes

@@ -9,6 +9,8 @@ import TauCeti.Algebra.Module.LinearMap.CompHom
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Congr
 public import TauCeti.AlgebraicGeometry.Modules.Sections
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Unit
 
 /-!
 # Pullback of local sections

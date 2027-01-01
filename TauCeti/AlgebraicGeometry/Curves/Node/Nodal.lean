@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Node.SingularLocus
-public import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.PureRelativeDimension
+import TauCeti.AlgebraicGeometry.Curves.Node.SingularLocus
+import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.PureRelativeDimension
 public import TauCeti.AlgebraicGeometry.Morphisms.Unramified.Basic
 import TauCeti.RingTheory.Node.Syntomic
+public import TauCeti.AlgebraicGeometry.Curves.SingularLocus.Basic
+public import TauCeti.RingTheory.Node.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
 
 /-!
 # Nodal relative curves over an affine base

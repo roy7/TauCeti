@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.RootsOfUnity.AlgebraicallyClosed
+import TauCeti.RingTheory.RootsOfUnity.AlgebraicallyClosed
+public import TauCeti.RingTheory.RootsOfUnity.Basic
+public import Mathlib.FieldTheory.IsSepClosed
 
 /-!
 # The power comparison for roots of unity

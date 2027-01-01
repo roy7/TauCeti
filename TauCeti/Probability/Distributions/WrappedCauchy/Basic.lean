@@ -13,6 +13,9 @@ import TauCeti.MeasureTheory.Measure.CharacteristicFunction.AddCircle
 import TauCeti.MeasureTheory.Measure.Measurability
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Map
 import TauCeti.Probability.Distributions.Cauchy.Affine
+import TauCeti.Probability.Distributions.Cauchy.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The wrapped Cauchy distribution

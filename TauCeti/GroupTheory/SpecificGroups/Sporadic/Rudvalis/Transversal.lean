@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Rudvalis.Presentation
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Rudvalis.Presentation
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Sift
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Rudvalis.Basic
+public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Presentation
 
 /-!
 # A lower bound for the order of the permutation model of the Rudvalis group

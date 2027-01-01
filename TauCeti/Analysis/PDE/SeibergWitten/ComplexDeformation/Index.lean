@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Hodge.Index
+import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Hodge.Index
 public import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.Section
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Index
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Complexification
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Index
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Index
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Complexification
+import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Index
 
 import TauCeti.Geometry.Symplectic.Complex.Module.Hom
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Section
+public import TauCeti.Geometry.Manifold.DeRham.Harmonic
+import TauCeti.Geometry.Manifold.DeRham.DegreeZero
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The index along the homotopy from the Atiyah–Hitchin–Singer operator to `δ_ω`

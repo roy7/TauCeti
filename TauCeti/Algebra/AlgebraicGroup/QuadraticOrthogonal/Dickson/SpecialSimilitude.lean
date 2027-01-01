@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Dickson.Similitude.Basic
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Dickson.SpecialOrthogonal
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.QuotientIso
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The special similitude group scheme `GSO(q)`

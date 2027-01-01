@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.L2
-public import TauCeti.Analysis.Pseudodifferential.UniformSobolev
+import TauCeti.Analysis.Pseudodifferential.UniformSobolev
+public import TauCeti.Analysis.Pseudodifferential.Sobolev
 
 /-!
 # Checks for the `L²` mapping of quantizations

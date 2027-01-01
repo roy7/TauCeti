@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Conjugate
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.FiberwiseEquiv
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FiberwiseEquiv
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.EulerClass
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Euler class of the conjugate bundle

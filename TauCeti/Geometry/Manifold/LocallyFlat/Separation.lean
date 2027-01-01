@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.LocallyFlat.TwoSided
 import TauCeti.Topology.Connected.Basic
 import TauCeti.Topology.ConnectedComponents
 import TauCeti.Topology.Frontier
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Separating locally bicollared embeddings are two-sided

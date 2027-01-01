@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Constructions.Polish.EmbeddingReal
-public import TauCeti.MeasureTheory.Measure.AtomlessStandardBorel
-public import TauCeti.MeasureTheory.Measure.Mod0MeasureIso.Completion
+import TauCeti.MeasureTheory.Measure.AtomlessStandardBorel
+import TauCeti.MeasureTheory.Measure.Mod0MeasureIso.Completion
 
 import TauCeti.MeasureTheory.Measure.Atom
 import TauCeti.MeasureTheory.Measure.Subtype
 import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
+import TauCeti.MeasureTheory.Measure.NullMeasurable
+public import TauCeti.MeasureTheory.Measure.Mod0MeasureIso
 
 /-!
 # Standard probability spaces

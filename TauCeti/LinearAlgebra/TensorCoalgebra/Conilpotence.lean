@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Conilpotent
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Filtration
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Basic
+import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Basic
 
 /-!
 # Iterated reduced deconcatenation and conilpotence

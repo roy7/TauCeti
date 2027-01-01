@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.LinearMap.Index
-public import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Hodge.Decomposition
-public import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Orientation
+import TauCeti.Algebra.Module.LinearMap.Index
+import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Hodge.Decomposition
+import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Orientation
 public import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Section
-public import TauCeti.Geometry.Manifold.DeRham.DegreeZero
-public import TauCeti.Geometry.Manifold.DeRham.Harmonic.HodgeTheorem
+import TauCeti.Geometry.Manifold.DeRham.DegreeZero
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.HodgeTheorem
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.SelfDual.Basic
+public import TauCeti.Geometry.Manifold.DeRham.Harmonic
+public import TauCeti.Analysis.Calculus.CoordinateDeriv
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The index of the abelian deformation operator

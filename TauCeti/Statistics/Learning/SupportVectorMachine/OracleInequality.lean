@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Statistics.Learning.Risk.Hinge
-public import TauCeti.Statistics.Learning.SupportVectorMachine.Continuity
+import TauCeti.Statistics.Learning.SupportVectorMachine.Continuity
 import TauCeti.Analysis.InnerProductSpace.Reproducing
 import TauCeti.Probability.Moments.Sample.Mean
 import TauCeti.Statistics.Learning.Stability.Average
 import TauCeti.Statistics.Learning.SupportVectorMachine.Stability
+public import TauCeti.Statistics.Learning.SupportVectorMachine.Basic
 
 -- Proof-only: the bound `‖f x‖ ≤ ‖f‖ |r|`, the unbiasedness of sample means, the bound of the
 -- expected risk by the expected empirical risk under uniform stability, and the uniform stability

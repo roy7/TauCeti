@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.FloatingPoint.Sterbenz
+import TauCeti.NumericalAnalysis.FloatingPoint.Sterbenz
+public import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.Basic
+import TauCeti.NumericalAnalysis.FloatingPoint.Spacing
 
 /-!
 # The error of a rounded sum

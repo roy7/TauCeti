@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.LocalField.MassFormula.Basic
 public import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
 import TauCeti.NumberTheory.LocalField.Different.Wild
 import TauCeti.NumberTheory.LocalField.MassFormula.Infinite
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
 
 /-!
 # Finiteness of the totally ramified extensions of given degree

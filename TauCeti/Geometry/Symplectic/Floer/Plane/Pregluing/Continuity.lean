@@ -7,11 +7,14 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Gluing.Constraint
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Exhaustion
 import TauCeti.Geometry.Symplectic.Floer.Pregluing.Continuity.BandChart
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton.Continuity
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+import TauCeti.Analysis.Sobolev.Conformal.Exhaustion
 
 /-!
 # Continuity of glued PSS planes in the gluing parameter

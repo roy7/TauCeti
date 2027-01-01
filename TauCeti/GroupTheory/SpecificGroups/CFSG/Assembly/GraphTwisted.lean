@@ -14,6 +14,7 @@ public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeD.Basic
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeE6.Basic
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeE7.Frobenius
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Unimodular
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The candidate groups of the ordinary and graph-twisted Lie-type families

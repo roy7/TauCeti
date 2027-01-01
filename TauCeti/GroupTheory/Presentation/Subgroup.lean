@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.PresentedGroup
-public import TauCeti.GroupTheory.Subgroup.NormalClosure
+import TauCeti.GroupTheory.Subgroup.NormalClosure
 public import Mathlib.GroupTheory.QuotientGroup.Basic
 
 /-!

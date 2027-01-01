@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Pi
-public import TauCeti.Analysis.Normed.Operator.Banach
+import TauCeti.Analysis.Fredholm.Pi
+import TauCeti.Analysis.Normed.Operator.Banach
 public import TauCeti.Geometry.Symplectic.AlmostComplex.Pi
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Flat.Basic
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Flat.Basic
 import TauCeti.Analysis.Complex.QuasiPeriodic.CauchyRiemann
 import TauCeti.Logic.Function.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Complex
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Complex
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Operator
+public import TauCeti.Geometry.Symplectic.Complex.Module.DetLine
+public import Mathlib.NumberTheory.Real.Irrational
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The leading operator of the divisor bundle of a flat torus

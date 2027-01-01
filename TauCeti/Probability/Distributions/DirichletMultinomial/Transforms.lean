@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Distributions.DirichletMultinomial.Basic
 public import Mathlib.Probability.Moments.Basic
 public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
+public import Mathlib.Probability.Moments.IntegrableExpMul
 
 /-!
 # Transforms of Dirichlet-multinomial laws

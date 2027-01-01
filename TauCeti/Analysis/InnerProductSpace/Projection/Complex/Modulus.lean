@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.Projection.Complex.Basic
 public import TauCeti.Analysis.InnerProductSpace.Modulus
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Sqrt.Basic
+import TauCeti.Analysis.InnerProductSpace.Positive.Basic
 
 /-!
 # Projection calculus for real subspaces of a complex Hilbert space

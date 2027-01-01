@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.Rat
-public import TauCeti.RingTheory.Binomial
+import TauCeti.RingTheory.Binomial
 import TauCeti.LinearAlgebra.End.Basic
+public import Mathlib.RingTheory.Binomial
 
 /-!
 # Generalized binomial coefficients of an endomorphism at an eigenvector

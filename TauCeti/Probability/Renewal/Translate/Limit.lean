@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Renewal.Translate.Bounds
+import TauCeti.Probability.Renewal.Translate.Bounds
 public import Mathlib.Topology.ContinuousMap.CompactlySupported
 import TauCeti.MeasureTheory.Group.Convolution.IntervalBound
 import TauCeti.MeasureTheory.Measure.Vague
@@ -14,6 +14,7 @@ import Mathlib.MeasureTheory.Group.IntegralConvolution
 import Mathlib.MeasureTheory.Integral.CompactlySupported
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
+public import TauCeti.Probability.Renewal.Translate.Basic
 
 /-!
 # Limits of translated renewal measures are harmonic

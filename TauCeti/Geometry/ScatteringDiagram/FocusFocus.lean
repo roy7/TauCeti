@@ -8,10 +8,12 @@ module
 public import Mathlib.LinearAlgebra.Transvection.Basic
 public import Mathlib.RingTheory.AdjoinRoot
 public import Mathlib.RingTheory.AlgebraTower
-public import TauCeti.Geometry.ScatteringDiagram.SlabAlgebra.Chamber
-public import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.Geometry.ScatteringDiagram.SlabAlgebra.Chamber
+import TauCeti.RingTheory.AdjoinRoot.Basic
 import TauCeti.Algebra.Polynomial.Laurent.Binomial
 import TauCeti.RingTheory.Node.Flat
+public import TauCeti.RingTheory.Node.NormalForm
+public import TauCeti.Algebra.Polynomial.Laurent.Basic
 
 /-!
 # The focus-focus model algebra and its theta multiplication law

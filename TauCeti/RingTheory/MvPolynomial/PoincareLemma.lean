@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Module.Rat
 public import Mathlib.RingTheory.MvPolynomial.EulerIdentity
-public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.PDeriv
 import TauCeti.Algebra.MvPolynomial.PDeriv
 

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.PlaneRotation
-public import TauCeti.Analysis.SpecialFunctions.Complex.Circle.Inner
-public import TauCeti.KnotTheory.ConnectedSum.BoostConcordance
+import TauCeti.Analysis.InnerProductSpace.PlaneRotation
+import TauCeti.Analysis.SpecialFunctions.Complex.Circle.Inner
+import TauCeti.KnotTheory.ConnectedSum.BoostConcordance
+public import TauCeti.KnotTheory.ConnectedSum.Basic
+import TauCeti.Analysis.InnerProductSpace.Sphere.Cap
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import TauCeti.Analysis.Complex.Inner
 
 /-!
 # Associativity of the connected sum of knots up to concordance

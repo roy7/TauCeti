@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.Subdisc
-public import TauCeti.Analysis.Normed.Field.Basic
+import TauCeti.Analysis.Normed.Field.Basic
 
 import TauCeti.Algebra.Polynomial.Splits
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The domains `{|p| ≤ |c|}` and `{|c| ≤ |p|}` of one polynomial in the closed unit disc

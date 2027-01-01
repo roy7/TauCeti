@@ -8,6 +8,9 @@ module
 public import TauCeti.CategoryTheory.Groupoid.Bibundle
 public import TauCeti.Geometry.Manifold.Groupoid.Action
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Principal actions of Lie groupoids and the unit bibundle

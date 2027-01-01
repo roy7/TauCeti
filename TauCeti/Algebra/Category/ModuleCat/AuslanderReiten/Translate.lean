@@ -6,17 +6,25 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.AuslanderReiten.Translate
-public import TauCeti.Algebra.Module.AuslanderReiten.Indecomposable
-public import TauCeti.Algebra.Module.AuslanderReiten.Injective
-public import TauCeti.Algebra.Module.MinimalProjectivePresentation.Finite
-public import TauCeti.Algebra.Category.ModuleCat.Indecomposable
+import TauCeti.Algebra.Module.AuslanderReiten.Indecomposable
+import TauCeti.Algebra.Module.AuslanderReiten.Injective
+import TauCeti.Algebra.Module.MinimalProjectivePresentation.Finite
+import TauCeti.Algebra.Category.ModuleCat.Indecomposable
 public import TauCeti.Algebra.Category.ModuleCat.Algebra
-public import TauCeti.Algebra.Module.AuslanderReiten.Inverse
+import TauCeti.Algebra.Module.AuslanderReiten.Inverse
 import TauCeti.Algebra.Module.AuslanderReiten.Isomorphism
 import TauCeti.Algebra.Module.AuslanderReiten.Surjectivity
 import TauCeti.Algebra.Module.AuslanderReiten.DoubleTranspose.Recovery
 import Mathlib.Algebra.Category.ModuleCat.Injective
 import TauCeti.RingTheory.Artinian.FiniteLength
+public import TauCeti.Algebra.Module.AuslanderReiten.DualPresentation
+import TauCeti.Algebra.Module.AuslanderReiten.FinitePresentation
+import TauCeti.RingTheory.MatlisDuality.Indecomposable
+import TauCeti.RingTheory.MatlisDuality.ArtinAlgebra
+import TauCeti.RingTheory.MatlisDuality.Semilocal
+import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
+import Mathlib.Algebra.Category.ModuleCat.Projective
+import TauCeti.RingTheory.Length
 
 /-!
 # The Auslander–Reiten translate of a module

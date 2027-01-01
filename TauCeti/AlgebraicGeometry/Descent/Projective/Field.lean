@@ -5,7 +5,8 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Descent.Projective.Basic
+import TauCeti.AlgebraicGeometry.Descent.Projective.Basic
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
 
 /-!
 # Projectivity descends along finite extensions of fields

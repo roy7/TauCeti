@@ -7,6 +7,8 @@ module
 
 import Mathlib.Geometry.Manifold.Instances.Icc
 import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Examples: the vanishing ideal and the cotangent space of `ℝ` at `0`

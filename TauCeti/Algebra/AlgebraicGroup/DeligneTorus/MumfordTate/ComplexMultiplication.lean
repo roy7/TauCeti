@@ -11,6 +11,10 @@ import Mathlib.Algebra.MvPolynomial.Funext
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Centralizer.FinTwo
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
 import TauCeti.LinearAlgebra.Complex.MulLeft
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Centralizer.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Mumford–Tate group of an elliptic curve with complex multiplication

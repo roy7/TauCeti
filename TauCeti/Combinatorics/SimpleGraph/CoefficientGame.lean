@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.AdditiveFunction
-public import TauCeti.Combinatorics.SimpleGraph.Finite
+import TauCeti.Combinatorics.SimpleGraph.Finite
 import TauCeti.LinearAlgebra.Matrix.ZMatrix
+import TauCeti.Combinatorics.SimpleGraph.Copy
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Coefficient reflections and stuck vectors

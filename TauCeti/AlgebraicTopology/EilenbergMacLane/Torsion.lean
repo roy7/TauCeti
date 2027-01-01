@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Torsion
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.PathFibration
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Torsion
+import TauCeti.AlgebraicTopology.EilenbergMacLane.PathFibration
 public import TauCeti.AlgebraicTopology.EilenbergMacLane.SerreClass
 public import TauCeti.AlgebraicTopology.SerreClass.SubmonoidTorsion
 import TauCeti.AlgebraicTopology.EilenbergMacLane.Homology
 import TauCeti.AlgebraicTopology.Singular.Coefficients.FlatBaseChange
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+import TauCeti.Algebra.Module.Torsion.Localization
+public import Mathlib.RingTheory.Localization.Defs
 
 /-!
 # Eilenberg--Mac Lane spaces of torsion groups

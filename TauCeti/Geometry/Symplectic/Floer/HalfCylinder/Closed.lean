@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.LowEnergyNeck.Manifold
+import TauCeti.Geometry.Symplectic.Floer.LowEnergyNeck.Manifold
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Reflection
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Translation
 import TauCeti.Geometry.Symplectic.Hamiltonian.PeriodicOrbit
 import TauCeti.MeasureTheory.Integral.Lebesgue.Strip
+import TauCeti.Geometry.Symplectic.Floer.Compactness.BoundedDensity
+import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Manifold
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # No bubbling along a finite-energy cylindrical end in a closed manifold

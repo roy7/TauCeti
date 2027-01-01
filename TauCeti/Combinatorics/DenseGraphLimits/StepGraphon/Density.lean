@@ -5,9 +5,12 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Triangle
+import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Triangle
 public import TauCeti.Combinatorics.DenseGraphLimits.Graphon.OfMatrix
 import TauCeti.MeasureTheory.MeasurableSpace.Finpartition
+import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Regularity
+public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Basic
+public import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Distance
 
 /-!
 # Approximating a graphon by a finite weighted graph

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.IntegralLattice.Binary.Isometry
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Reflection
+import TauCeti.NumberTheory.IntegralLattice.Binary.Isometry
+import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Reflection
 import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
 import TauCeti.NumberTheory.IntegralLattice.Binary.Determinant23.Basic
 import TauCeti.NumberTheory.NumberField.QuadraticAlgebra
+public import TauCeti.NumberTheory.IntegralLattice.Binary.NormForm
+public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Narrow.Class
+public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Group
 
 /-!
 # Improper automorphisms of binary lattices and ambiguous ideal classes

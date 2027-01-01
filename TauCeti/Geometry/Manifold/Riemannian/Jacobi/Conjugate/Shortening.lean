@@ -5,10 +5,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.ArcLength
+import TauCeti.Geometry.Manifold.Riemannian.ArcLength
 public import TauCeti.Geometry.Manifold.Riemannian.Energy
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.Variation
-public import TauCeti.Geometry.Manifold.Riemannian.IndexForm.Piecewise
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.Variation
+import TauCeti.Geometry.Manifold.Riemannian.IndexForm.Piecewise
 public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Conjugate.Basic
 import TauCeti.Geometry.Manifold.Riemannian.EDistComparison
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Length
@@ -18,6 +18,9 @@ import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Smoothness
 import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Uniqueness
 import TauCeti.Geometry.Manifold.Riemannian.SecondVariation.Piecewise
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.PrescribedValue
+public import TauCeti.Geometry.Manifold.Riemannian.IndexForm.Basic
+public import TauCeti.Geometry.Manifold.PiecewisePath
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Shortening at an interior conjugate point

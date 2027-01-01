@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Tame
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Tame
 public import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
 
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Transport
+public import TauCeti.RingTheory.Valuation.Ramification.TameGenerator.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.Evaluation
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Basic
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Above.Basic
+public import TauCeti.NumberTheory.NumberField.IntegralClosure
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
+public import TauCeti.RingTheory.Valuation.LocalizationAtCenter
+import TauCeti.NumberTheory.NumberField.FinitePlace.Transport
+import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+public import TauCeti.Algebra.Algebra.Equiv
 
 /-!
 # CM one-sided conjugation detection in continuous `H¹`

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Analysis.InnerProductSpace.ConjOperator
+import TauCeti.Analysis.InnerProductSpace.ConjOperator
+import TauCeti.Analysis.InnerProductSpace.Isometry
 
 /-!
 # Coordinatewise conjugation in an orthonormal basis

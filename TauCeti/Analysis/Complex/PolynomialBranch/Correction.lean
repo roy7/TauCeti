@@ -11,6 +11,7 @@ public import TauCeti.Analysis.Complex.RootsOfUnity.ParametricDescent
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Calculus.FDeriv.DivNormPow
 import TauCeti.Analysis.Calculus.FDeriv.Norm
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Corrections supported near a branch

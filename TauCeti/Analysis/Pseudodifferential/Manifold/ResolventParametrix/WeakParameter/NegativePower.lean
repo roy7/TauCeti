@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Power.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.Power.Basic
 public import TauCeti.Analysis.Pseudodifferential.Manifold.ResolventParametrix.WeakParameter.Basic
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.ChartQuantization.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.ChartQuantization.Basic
 import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Continuity
 import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.NegativePower
+import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.ChartQuantization.WeakParameter
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.OperatorParametrix
+public import TauCeti.Analysis.Pseudodifferential.Manifold.L2
+import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Basic
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
 
 /-!
 # Negative powers of a positive elliptic operator from the weakly parametric parametrix

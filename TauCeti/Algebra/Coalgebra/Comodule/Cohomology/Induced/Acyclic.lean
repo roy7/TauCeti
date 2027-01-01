@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Derived
 public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Fixed
 public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Injective
 public import TauCeti.Algebra.Coalgebra.Comodule.Induced.TensorIdentity.Derived
+public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.LongExactSequence
 
 /-!
 # Rational cohomology of induction-acyclic comodules

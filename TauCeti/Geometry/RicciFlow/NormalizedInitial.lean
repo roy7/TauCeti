@@ -6,10 +6,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmallBalls
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Rescale
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Norm.Operator
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmallBalls
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Rescale
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Norm.Operator
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.ExteriorSquare.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
 
 /-!
 # Normalized initial Riemannian metrics

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.SInteger.Spectrum
+import TauCeti.RingTheory.DedekindDomain.SInteger.Spectrum
+public import Mathlib.RingTheory.DedekindDomain.SInteger
 
 /-!
 # Primitive tuples of `S`-integers

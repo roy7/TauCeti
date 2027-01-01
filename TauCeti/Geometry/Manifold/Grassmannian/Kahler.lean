@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Grassmannian.Plucker
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Kahler
 
 import TauCeti.Geometry.Manifold.MFDeriv.RestrictScalars
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Kähler form of the complex Grassmannian

@@ -10,6 +10,9 @@ public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 public import TauCeti.QuantumGroups.QuantumInteger.Factorial
 
 import Mathlib.LinearAlgebra.LinearIndependent.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The span and the linear independence of the quantum divided powers of one element

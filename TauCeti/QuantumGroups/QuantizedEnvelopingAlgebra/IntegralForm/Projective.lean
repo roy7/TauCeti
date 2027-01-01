@@ -12,6 +12,8 @@ import TauCeti.LinearAlgebra.Matrix.Cartan.Projective
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.BraidOperator.Factorization
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Flat
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Specialization
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The integral form is flat in finite type

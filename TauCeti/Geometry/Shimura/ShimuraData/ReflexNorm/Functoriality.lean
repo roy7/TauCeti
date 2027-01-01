@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Shimura.ShimuraData.ReflexField.SpecialPair
+import TauCeti.Geometry.Shimura.ShimuraData.ReflexField.SpecialPair
 public import TauCeti.Geometry.Shimura.ShimuraData.ReflexNorm
-public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.WeilRestriction.Norm
+import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.WeilRestriction.Norm
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Functoriality of the reflex norm

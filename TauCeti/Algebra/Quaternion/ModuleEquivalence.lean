@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.Tower
+import TauCeti.Algebra.Algebra.Tower
 public import TauCeti.Algebra.Category.ModuleCat.ConjLinearSpace
-public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
+import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 public import TauCeti.Algebra.Quaternion.ConjLinear
-public import TauCeti.Algebra.Quaternion.LinearMap
+import TauCeti.Algebra.Quaternion.LinearMap
 
 /-!
 # Complex spaces with a quaternionic structure

@@ -7,7 +7,13 @@ module
 
 public import Mathlib.Algebra.Lie.BaseChange
 public import TauCeti.Geometry.Lie.Subgroup.Differential
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.LieAlgebra
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.LieAlgebra
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Normed
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Closed
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.Subalgebra
+public import TauCeti.Geometry.Lie.Adjoint.Units.Basic
+public import Mathlib.LinearAlgebra.CliffordAlgebra.SpinGroup
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The smooth complex Spin carrier and its quadratic Lie coordinates

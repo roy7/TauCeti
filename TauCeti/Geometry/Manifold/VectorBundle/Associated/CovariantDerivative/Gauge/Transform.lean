@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Action
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Exterior
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Gauge
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Gauge
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Gauge.OneForm
+import TauCeti.Geometry.Manifold.FiberBundle.Submersion
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The gauge action on connections relative to a reference connection

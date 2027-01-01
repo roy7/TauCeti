@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.NoCompactFactors
-public import TauCeti.Geometry.Lie.SpecialLinear.Basic
+import TauCeti.Geometry.Lie.SpecialLinear.Basic
 import TauCeti.Algebra.Lie.SpecialLinear.RestrictedRoot.NoCompactFactors
+public import TauCeti.Geometry.Manifold.Instances.SpecialLinearGroup
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The real special linear group has no compact factors

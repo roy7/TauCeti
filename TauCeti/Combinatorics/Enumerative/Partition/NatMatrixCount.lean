@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.MarginMatrix
-public import TauCeti.Combinatorics.Young.Partitions
+import TauCeti.Combinatorics.Young.Partitions
+public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
 
 /-!
 # Matrices of natural numbers with partition margins

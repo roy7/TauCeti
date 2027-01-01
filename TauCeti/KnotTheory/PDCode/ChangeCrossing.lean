@@ -7,6 +7,9 @@ module
 
 public import TauCeti.KnotTheory.PDCode.RotateCrossing
 public import TauCeti.Logic.Equiv.BitFlip
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Switching a crossing of a PD-code

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.FDRep.Continuous.LinearCharacter
+import TauCeti.RepresentationTheory.FDRep.Continuous.LinearCharacter
 public import TauCeti.RepresentationTheory.RepresentationRing.Continuous.Restriction
 public import TauCeti.RepresentationTheory.RepresentationRing.Finrank
 

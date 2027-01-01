@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Connector
 public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Splitting
 import TauCeti.Geometry.Manifold.VectorBundle.Prod
 import TauCeti.Geometry.Manifold.VectorBundle.ZeroSection
+import TauCeti.Geometry.Manifold.VectorBundle.TotalSpace.MFDeriv
+import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # The Cartan form in the connection splitting

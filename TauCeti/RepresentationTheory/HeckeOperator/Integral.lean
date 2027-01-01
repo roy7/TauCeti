@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.OpenSubgroup
+import TauCeti.MeasureTheory.Group.OpenSubgroup
 public import TauCeti.RepresentationTheory.HeckeOperator.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import TauCeti.GroupTheory.Coset.Basic
 
 /-!
 # Bochner integrals for Hecke operators

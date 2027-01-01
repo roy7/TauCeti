@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Compression
+import TauCeti.Analysis.Fredholm.Compression
 public import TauCeti.NoncommutativeGeometry.FredholmModule.IndexPairing
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Degenerate Fredholm modules

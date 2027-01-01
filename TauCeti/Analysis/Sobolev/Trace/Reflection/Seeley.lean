@@ -13,6 +13,8 @@ public import TauCeti.Analysis.Sobolev.Trace.Reflection.HalfSpace
 import Mathlib.Analysis.SpecificLimits.Normed
 import TauCeti.Algebra.Order.Archimedean.Basic
 import TauCeti.Analysis.Calculus.ContDiff.Cutoff
+import TauCeti.Analysis.Calculus.ContDiff.FTaylorSeries
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Seeley's extension of smooth functions across a half-space boundary

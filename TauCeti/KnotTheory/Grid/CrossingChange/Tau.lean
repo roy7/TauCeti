@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.CrossingChange.Grading
+import TauCeti.KnotTheory.Grid.CrossingChange.Grading
 public import TauCeti.KnotTheory.Grid.CrossingChange.UnknottingNumber
-public import TauCeti.KnotTheory.Grid.Homology.Commutation.Tau
+import TauCeti.KnotTheory.Grid.Homology.Commutation.Tau
 public import TauCeti.KnotTheory.Grid.Move.Tau
 import TauCeti.Combinatorics.SimpleGraph.Metric
 import TauCeti.KnotTheory.Grid.CrossingChange.Homotopy.Equation
 import TauCeti.KnotTheory.Grid.Homology.Commutation.Tau
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Crossing change maps, the invariant `τ`, and the unknotting bound

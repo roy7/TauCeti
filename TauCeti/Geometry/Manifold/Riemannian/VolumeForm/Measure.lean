@@ -14,6 +14,8 @@ public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm
 import TauCeti.Geometry.Manifold.Density.TopForm
 import TauCeti.Geometry.Manifold.Riemannian.FormMetric
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Density
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Operations
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
 
 /-!
 # Integrating against the Riemannian volume form

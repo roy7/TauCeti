@@ -12,6 +12,11 @@ public import TauCeti.GroupTheory.Finiteness.Members
 public import Mathlib.Topology.Metrizable.Basic
 import TauCeti.Algebra.Group.Subgroup.Pointwise
 import TauCeti.GroupTheory.GroupAction.Hom
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Geometrically finite convergence actions

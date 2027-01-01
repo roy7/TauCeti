@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.LogDeriv
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Conjugate
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pushforward.Inversion
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.ChargeConjugation
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Conjugate
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pushforward.Inversion
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.ChargeConjugation
 public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Determinant
 public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.SmoothConjugate
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Extension
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central.Circle
 
 /-!
 # The conjugate connection on the determinant of the charge conjugate

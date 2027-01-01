@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Topology.OpenPartialHomeomorph.Composition
+import TauCeti.Geometry.Manifold.ExtChartAt
 
 /-!
 # Jets of manifold-valued curves

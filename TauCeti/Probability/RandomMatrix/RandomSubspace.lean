@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.LeastCommonDenominator
-public import TauCeti.Probability.RandomMatrix.Compressible
+import TauCeti.Probability.RandomMatrix.Compressible
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Probability.Moments.SubGaussian.AntiConcentration
 import TauCeti.Probability.RandomMatrix.SmallBall
+import TauCeti.Probability.Moments.SubGaussian.Matrix
+import TauCeti.Probability.Moments.SubGaussian.Basic
+public import Mathlib.Probability.Moments.SubGaussian
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Random subspaces are incompressible and have no arithmetic structure

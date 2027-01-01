@@ -8,6 +8,48 @@ module
 public import TauCeti.NumberTheory.Padics.Measure.TowerCoordinates
 public import Mathlib.Topology.Algebra.LinearTopology
 import TauCeti.Topology.Algebra.Group.Profinite.Limit
+import TauCeti.NumberTheory.Padics.Measure.CompletedGroupAlgebra.Basic
+public import TauCeti.NumberTheory.Padics.Measure.JointFiniteProjection
+public import Mathlib.NumberTheory.Padics.Measure.Monoid
+public import TauCeti.Topology.Algebra.Group.Profinite.QuotientTower
+public import Mathlib.Analysis.Normed.Group.Ultra
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.Algebra.Group.Torsor
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import TauCeti.NumberTheory.Padics.Measure.CoefficientRestriction
+import TauCeti.NumberTheory.Padics.Measure.CharacterIntegral
+import TauCeti.NumberTheory.Padics.QuotientTower
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.Analysis.Normed.Ring.Units
+import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
+import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Topology.Algebra.IsOpenUnits
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Basic
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Neighborhood
+import TauCeti.Algebra.MonoidAlgebra.RightInvariant
+import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.Topology.ConnectedComponents
+import TauCeti.Topology.PathComponent
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.GroupTheory.GroupAction.ConjAct
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Algebra.Group.Subgroup.Ker
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Algebra.Group.Submonoid.Units
+import TauCeti.GroupTheory.GroupAction.FixedPoints
+import TauCeti.Topology.Discrete
+import TauCeti.Algebra.Group.Prod
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
 
 /-!
 # Congruence neighbourhoods of integral measures along a finite quotient tower

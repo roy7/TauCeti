@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Shifting
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.BalancedProduct
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Shifting
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.BalancedProduct
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.OrbitFiberProduct
 
 import TauCeti.Geometry.Manifold.Diffeomorph.Subtype
 import TauCeti.Geometry.Manifold.Submersion.Split
+public import TauCeti.Geometry.Symplectic.Coadjoint.Orbit
+public import TauCeti.Geometry.Manifold.RegularValue
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Orbit reduction on the orbit fibre product and the shifting construction

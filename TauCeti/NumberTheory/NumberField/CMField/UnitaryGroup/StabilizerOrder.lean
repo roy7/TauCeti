@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FreeLevel.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FreeLevel.Basic
 import TauCeti.GroupTheory.DoubleCoset.Reduction
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel
+public import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
 
 /-!
 # Orders of class stabilizers at integral unitary levels

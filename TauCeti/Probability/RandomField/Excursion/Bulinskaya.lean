@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 public import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Def
 public import Mathlib.Probability.Moments.Variance
-public import TauCeti.Analysis.Calculus.Deriv.GridIncrements
+import TauCeti.Analysis.Calculus.Deriv.GridIncrements
 import TauCeti.Probability.Distributions.Gaussian.Limit
 import TauCeti.Probability.Distributions.Gaussian.SmallBall
 

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Level
+import TauCeti.Geometry.Symplectic.Floer.Rescaling.Level
 import Mathlib.Topology.Algebra.Module.Cardinality
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Germ
 import TauCeti.Geometry.Symplectic.Floer.Tameness
@@ -14,6 +14,13 @@ import TauCeti.Topology.Algebra.Module.AddSMul
 import TauCeti.Topology.Algebra.Order.Field
 import TauCeti.Topology.Compactness.LocallyCompact
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Floer.Rescaling.WholePlane
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Analysis.Complex.RealChart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The bubble tree at a bubbling point

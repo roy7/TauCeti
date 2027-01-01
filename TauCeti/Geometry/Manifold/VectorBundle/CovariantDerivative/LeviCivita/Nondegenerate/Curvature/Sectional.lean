@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Curvature.LocalIsometry
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Curvature.LocalIsometry
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Conformal
 public import TauCeti.LinearAlgebra.BilinearMap.Gram.Determinant
 import TauCeti.Analysis.InnerProductSpace.Gram.Pair
@@ -15,6 +15,10 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Non
 import TauCeti.LinearAlgebra.BilinearForm.KulkarniNomizu
 import TauCeti.LinearAlgebra.BilinearMap.Gram.Nondegenerate.Basic
 import TauCeti.LinearAlgebra.BilinearMap.Gram.Nondegenerate.Plane
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Curvature.Einstein
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Bianchi
+public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.LocalIsometry
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sectional curvature of nondegenerate planes

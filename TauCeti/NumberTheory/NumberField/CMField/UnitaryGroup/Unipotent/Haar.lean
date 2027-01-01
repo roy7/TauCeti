@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.MeasurableSpace
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Splitting
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.IsotropicSplitting
-public import TauCeti.Topology.Algebra.Star.SelfAdjoint
-public import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.IsotropicSplitting
+import TauCeti.Topology.Algebra.Star.SelfAdjoint
+import TauCeti.Topology.Instances.Matrix
 import TauCeti.Algebra.Star.SelfAdjoint.SelfAdjointPartAddHom
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdeleMatrix
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.BorelSpace
+import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Algebra.Group.Basic
 
 /-!
 # Haar measure on the unipotent radical of an isotropic splitting

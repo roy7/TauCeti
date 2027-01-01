@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.BrouwerFixedPoint
-public import TauCeti.Analysis.InnerProductSpace.Sphere.Basic
-public import TauCeti.Analysis.Normed.Module.Ball.Retraction
+import TauCeti.AlgebraicTopology.Singular.BrouwerFixedPoint
+import TauCeti.Analysis.InnerProductSpace.Sphere.Basic
+import TauCeti.Analysis.Normed.Module.Ball.Retraction
+public import Mathlib.Analysis.InnerProductSpace.Defs
+public import Mathlib.Tactic.Bound
+import Mathlib.RingTheory.Finiteness.Prod
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Zeros of fields on a product of balls, and intersecting fillings of two balls

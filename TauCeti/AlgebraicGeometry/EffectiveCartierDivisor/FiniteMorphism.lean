@@ -5,14 +5,17 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.FinitePresentation
-public import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.FinitePresentation
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Stalk
 import TauCeti.AlgebraicGeometry.Scheme.Opens
 import TauCeti.RingTheory.LocalProperties.Semilocal
 import TauCeti.RingTheory.Localization.Ideal
 import TauCeti.RingTheory.QuasiFinite.Basic
 import Mathlib.RingTheory.Localization.BaseChange
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
+public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 
 /-!
 # Local equations of effective Cartier ideals over finite morphisms

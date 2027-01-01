@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Homology.EulerCharacteristic
-public import TauCeti.KnotTheory.Grid.Homology.Series.FullyBlocked
+import TauCeti.KnotTheory.Grid.Homology.Series.FullyBlocked
 import TauCeti.Algebra.Homology.ModuleCat.Basic
 import TauCeti.Algebra.Polynomial.Laurent.Basic
 import Mathlib.Algebra.MonoidAlgebra.NoZeroDivisors
+public import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.Bigraded
+public import TauCeti.KnotTheory.Grid.Homology.Series.SimplyBlocked
 
 /-!
 # The Euler characteristics of `GH~` and of `G-hat`

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.Spectrum
-public import TauCeti.LinearAlgebra.Basis.Basic
-public import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Positive
+import TauCeti.LinearAlgebra.Basis.Basic
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Positive
 import TauCeti.LinearAlgebra.Basis.NonnegRepr.Map
 
 /-!

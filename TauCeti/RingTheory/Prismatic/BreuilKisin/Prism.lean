@@ -9,10 +9,12 @@ public import Mathlib.RingTheory.WittVector.Complete
 public import Mathlib.RingTheory.WittVector.Domain
 public import TauCeti.RingTheory.Prismatic.BreuilKisin.Basic
 public import TauCeti.RingTheory.Prismatic.Orientation
-public import TauCeti.RingTheory.PowerSeries.Basic
-public import TauCeti.RingTheory.PowerSeries.DerivedComplete
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.DistinguishedQuotient
+import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.RingTheory.PowerSeries.DerivedComplete
+import TauCeti.RingTheory.PowerSeries.Weierstrass.DistinguishedQuotient
 import TauCeti.RingTheory.Polynomial.Eisenstein.LocalRing
+import TauCeti.RingTheory.WittVector.Units
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Breuil–Kisin prism

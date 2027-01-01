@@ -8,9 +8,10 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import Mathlib.RingTheory.Localization.FractionRing
 public import TauCeti.LinearAlgebra.Eigenspace.JointEigenspace
-public import TauCeti.LinearAlgebra.Quotient.Idempotent
+import TauCeti.LinearAlgebra.Quotient.Idempotent
 import Mathlib.RingTheory.Localization.Finiteness
 import TauCeti.Analysis.InnerProductSpace.Spectral.JointProjection
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The congruence module of a joint eigenspace

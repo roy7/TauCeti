@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Instances.NNReal.Lemmas
-public import TauCeti.Geometry.Convex.ConvexSpace.Topology
+import TauCeti.Geometry.Convex.ConvexSpace.Topology
 import Mathlib.Geometry.Convex.ConvexSpace.CompactSpaceStdSimplex
 import TauCeti.Geometry.Convex.ConvexSpace.NNReal
+public import Mathlib.Geometry.Convex.ConvexSpace.Topology
 
 /-!
 # Normalizing and scaling nonnegative simplex weights

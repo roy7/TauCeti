@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Conjugate
-public import TauCeti.NumberTheory.ModularForms.Degeneracy
-public import TauCeti.NumberTheory.ModularForms.Fricke.CharacterSpace
-public import TauCeti.NumberTheory.ModularForms.Parity
+import TauCeti.NumberTheory.ModularForms.Conjugate
+import TauCeti.NumberTheory.ModularForms.Degeneracy
+import TauCeti.NumberTheory.ModularForms.Fricke.CharacterSpace
+import TauCeti.NumberTheory.ModularForms.Parity
+public import TauCeti.NumberTheory.ModularForms.Fricke.Matrix
+public import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
+public import TauCeti.NumberTheory.ModularForms.DiamondOperators
+import TauCeti.NumberTheory.ModularForms.Basic
+public import Mathlib.NumberTheory.DirichletCharacter.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 
 /-!
 # Weight-zero automorphy with nebentypus

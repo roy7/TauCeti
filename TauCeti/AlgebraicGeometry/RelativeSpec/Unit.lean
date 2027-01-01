@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.RelativeSpec.AffineFunctions
-public import TauCeti.AlgebraicGeometry.RelativeSpec.Affine
-public import TauCeti.AlgebraicGeometry.Scheme.Opens
+import TauCeti.AlgebraicGeometry.RelativeSpec.Affine
+import TauCeti.AlgebraicGeometry.Scheme.Opens
 
 /-!
 # Relative Spec recovers its algebra

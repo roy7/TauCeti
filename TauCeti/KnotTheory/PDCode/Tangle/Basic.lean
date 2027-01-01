@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.PDCode.Components
-public import TauCeti.Combinatorics.Enumerative.PerfectMatching.Path
+import TauCeti.Combinatorics.Enumerative.PerfectMatching.Path
 
 /-!
 # PD-codes of tangle diagrams with boundary ports

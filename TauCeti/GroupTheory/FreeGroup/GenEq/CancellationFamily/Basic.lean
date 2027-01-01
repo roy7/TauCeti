@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.FreeGroup.GenEq.PartitionTable
 public import Mathlib.SetTheory.Cardinal.NatCard
 import TauCeti.GroupTheory.FreeGroup.Basic
+import TauCeti.GroupTheory.FreeGroup.Reduce
 
 /-!
 # Cancellation schemes of a system of equations and inequations

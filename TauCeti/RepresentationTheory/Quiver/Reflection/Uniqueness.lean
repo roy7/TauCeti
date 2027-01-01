@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Reflection.Root
+import TauCeti.RepresentationTheory.Quiver.Reflection.Root
+import TauCeti.RepresentationTheory.Quiver.Acyclic.TitsForm
+import TauCeti.RepresentationTheory.Quiver.Reflection.FullyFaithful
+import TauCeti.RepresentationTheory.Quiver.Reflection.Indecomposable
+public import TauCeti.RepresentationTheory.Quiver.EulerForm
+public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
 
 /-!
 # An indecomposable representation is determined by its dimension vector

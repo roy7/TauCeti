@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Holder.Little.Basic
-public import TauCeti.Analysis.Calculus.FDeriv.HolderQuotient
+import TauCeti.Analysis.Calculus.FDeriv.HolderQuotient
 public import Mathlib.Topology.MetricSpace.HausdorffDistance
 
 /-!

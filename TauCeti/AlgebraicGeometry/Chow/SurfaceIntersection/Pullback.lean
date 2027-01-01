@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.Cohomology
+import TauCeti.AlgebraicGeometry.Blowup.Cohomology
 public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Basic
-public import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Pullback
+import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Pullback
+public import TauCeti.AlgebraicGeometry.Blowup.IdealSheaf
+public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Basic
+public import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # The surface intersection pairing under pullback along a point blowup

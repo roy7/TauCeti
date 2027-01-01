@@ -5,13 +5,17 @@ Authors: Claude Code
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.Cheeger
+import TauCeti.Probability.MarkovChain.Cheeger
 public import TauCeti.Probability.MarkovChain.Examples.LazyCycle
 import TauCeti.Data.ZMod.Basic
 import TauCeti.Data.ZMod.Induction
 import TauCeti.MeasureTheory.Measure.Real
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.Probability.Kernel.Composition.MeasureCompProd
+public import TauCeti.Probability.MarkovChain.Bottleneck
+public import TauCeti.Probability.MarkovChain.DirichletForm
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The bottleneck ratio of the lazy walk on the cycle

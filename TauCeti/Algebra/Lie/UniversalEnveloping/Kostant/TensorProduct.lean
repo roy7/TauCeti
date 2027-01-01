@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Finiteness.Bilinear
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Comultiplication
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Comultiplication
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Orbit
-public import TauCeti.Algebra.Lie.UniversalEnveloping.TensorProduct
+import TauCeti.Algebra.Lie.UniversalEnveloping.TensorProduct
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Module
 
 /-!
 # Tensor products of Kostant-stable lattices

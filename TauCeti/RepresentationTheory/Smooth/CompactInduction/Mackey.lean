@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Coinduced.Mackey
-public import TauCeti.RepresentationTheory.Induction.Mackey.Topology
-public import TauCeti.RepresentationTheory.Intertwining.DirectSum
+import TauCeti.RepresentationTheory.Induction.Mackey.Topology
+import TauCeti.RepresentationTheory.Intertwining.DirectSum
 public import TauCeti.RepresentationTheory.Smooth.CompactInduction
 
 /-!

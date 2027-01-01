@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
 import TauCeti.Analysis.InnerProductSpace.HodgeLaplacian
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Rellich
 import TauCeti.Geometry.Manifold.Measure.PositiveDensity
 import TauCeti.Geometry.Manifold.Riemannian.Basic
-import TauCeti.MeasureTheory.Function.LpSection.Dense
+public import TauCeti.MeasureTheory.Function.LpSection.Dense
 import TauCeti.Topology.VectorBundle.FiniteDimensional
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Laplacians of elliptic complexes of pseudodifferential operators between bundles

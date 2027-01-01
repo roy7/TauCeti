@@ -14,6 +14,8 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Adjoint
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Commute
 import TauCeti.RepresentationTheory.WeightSpace
 import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
+import TauCeti.NumberTheory.HeckeRing.GLn.AdicCompletion
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 
 /-!
 # Split Hecke operators in the Hecke algebra away from the level

@@ -13,6 +13,9 @@ import TauCeti.Algebra.MvPolynomial.Laurent.Regular
 import TauCeti.Algebra.MvPolynomial.Laurent.Scale
 import TauCeti.Algebra.Regular.SMul
 import TauCeti.LinearAlgebra.Span.Basic
+import TauCeti.Algebra.MvPolynomial.Laurent.IndependentRenaming
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Faithfulness of the type-A Hecke action on Laurent polynomials

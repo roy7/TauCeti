@@ -5,7 +5,10 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Groebner.Homogeneous
+import TauCeti.RingTheory.MvPolynomial.Groebner.Homogeneous
+import TauCeti.RingTheory.MvPolynomial.MonomialOrder
+public import TauCeti.Data.Finsupp.MonomialOrder.Refinement
+public import Mathlib.RingTheory.MvPolynomial.MonomialOrder
 
 /-!
 # Regular coordinates and leading-term ideals

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.CohomologicalDimension
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Rank
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Burnside
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Rank
+import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.CohomologicalDimension
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Rank
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Burnside
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Rank
+public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Projective
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.ProP
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Serre's theorem: `cd_p ≤ 1` implies free pro-`p`

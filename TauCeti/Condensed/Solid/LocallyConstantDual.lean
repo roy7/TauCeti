@@ -9,10 +9,11 @@ public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Closed
 public import Mathlib.Algebra.Category.ModuleCat.Products
 public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 public import Mathlib.Condensed.Solid
-public import TauCeti.Condensed.Discrete.Colimit
-public import TauCeti.Condensed.Discrete.LocallyConstant
-public import TauCeti.Condensed.Discrete.Module
-public import TauCeti.Topology.LocallyConstant.FinsuppDual
+import TauCeti.Condensed.Discrete.Colimit
+import TauCeti.Condensed.Discrete.LocallyConstant
+import TauCeti.Condensed.Discrete.Module
+import TauCeti.Topology.LocallyConstant.FinsuppDual
+public import Mathlib.Condensed.Discrete.Module
 
 /-!
 # `R[S]^solid` on profinite sets as the dual of locally constant functions

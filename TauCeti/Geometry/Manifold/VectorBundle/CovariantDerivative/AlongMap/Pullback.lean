@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+public import TauCeti.Topology.VectorBundle.Pullback
 /-!
 # The pullback of a covariant derivative
 

@@ -10,6 +10,8 @@ public import TauCeti.RepresentationTheory.DiscreteSeries.JointHarmonic.Basic
 public import Mathlib.Analysis.RCLike.Basic
 import TauCeti.RepresentationTheory.DiscreteSeries.JointHarmonic.Fischer
 import TauCeti.RepresentationTheory.DiscreteSeries.JointHarmonic.Uniqueness
+import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.Fischer
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Howe's argument

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.StableMaps.Basic
-public import TauCeti.AlgebraicGeometry.Geometrically.Irreducible
-public import TauCeti.AlgebraicGeometry.Scheme.ConstantOnClosed
+import TauCeti.AlgebraicGeometry.Geometrically.Irreducible
+import TauCeti.AlgebraicGeometry.Scheme.ConstantOnClosed
 import TauCeti.AlgebraicGeometry.Scheme.Basic
 import TauCeti.Topology.Irreducible
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Components contracted by a prestable map

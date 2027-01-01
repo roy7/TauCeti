@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.Tensor
-public import TauCeti.CategoryTheory.Functor.LocallySmall
-public import TauCeti.CategoryTheory.Preadditive.ShrinkYoneda
+import TauCeti.CategoryTheory.Functor.LocallySmall
+import TauCeti.CategoryTheory.Preadditive.ShrinkYoneda
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Hom functors of bimodules over preadditive categories

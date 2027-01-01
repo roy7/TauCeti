@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Resolvent.Derivative
-public import TauCeti.Analysis.Matrix.Resolvent.NormalizedTrace
-public import TauCeti.Probability.Moments.Lindeberg
+import TauCeti.Analysis.Matrix.Resolvent.Derivative
+import TauCeti.Analysis.Matrix.Resolvent.NormalizedTrace
+import TauCeti.Probability.Moments.Lindeberg
 public import Mathlib.Probability.HasLaw
 
 import TauCeti.Analysis.Calculus.IteratedFDeriv.CompLinear
@@ -18,6 +18,10 @@ import TauCeti.MeasureTheory.Integral.TruncatedMoment
 import TauCeti.Probability.Moments.Complex
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+import TauCeti.Analysis.Matrix.Resolvent.Basic
+import TauCeti.MeasureTheory.Integral.Pi
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Lindeberg replacement for resolvent traces

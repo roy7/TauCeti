@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Measure
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Lp
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bounded multipliers tending to one on `Lᵖ` sections

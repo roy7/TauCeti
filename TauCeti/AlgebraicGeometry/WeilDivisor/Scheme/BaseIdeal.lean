@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.WeilDivisor.LinearSystem.FixedPart
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.IdealSheaf
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
+import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Dimension
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Stalk
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Subtraction
@@ -16,6 +16,7 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.Colon
 import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
 import TauCeti.Topology.KrullDimension.Basic
 import TauCeti.Topology.NoetherianSpace.ClosedPoints
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Base ideals of systems of effective Weil divisors

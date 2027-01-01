@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.PDE.YangMills.StructureGroup.Basic
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.Examples
 import TauCeti.RepresentationTheory.SU2.StandardBasis
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Concrete compact matrix structure groups

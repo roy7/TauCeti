@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Bruhat
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Bruhat
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Torus
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Borel
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Steinberg's presentation of the elementary subgroup over a field

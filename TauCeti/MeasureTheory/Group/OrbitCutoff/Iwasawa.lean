@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
-public import TauCeti.MeasureTheory.Measure.Haar.Unique
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
+import TauCeti.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Algebra.Group.Subgroup.SubgroupOf
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Real
 import TauCeti.MeasureTheory.Group.LIntegral
 import TauCeti.MeasureTheory.Integral.Bochner.SMulMeasure
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
+import TauCeti.MeasureTheory.Measure.Count.Topology
+import TauCeti.MeasureTheory.Measure.Haar.Unimodular
+import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
 
 /-!
 # Integration in Iwasawa coordinates

@@ -10,6 +10,11 @@ import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Cyclic.Restriction
 import TauCeti.RepresentationTheory.CharacterTable.Multiplicity
 import Mathlib.GroupTheory.Nilpotent
 import TauCeti.GroupTheory.Solvable.Composition.Series
+import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
+import TauCeti.RepresentationTheory.Character.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Nat.Prime.Int
 
 /-!
 # Restriction of Glauberman lifts for `p`-groups

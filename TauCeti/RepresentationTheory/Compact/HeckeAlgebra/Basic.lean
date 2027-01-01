@@ -8,8 +8,10 @@ module
 public import Mathlib.Algebra.WithConv
 public import TauCeti.RepresentationTheory.Compact.Convolution
 public import TauCeti.RepresentationTheory.Continuous.Representative
-import TauCeti.MeasureTheory.Group.Convolution.Basic
+public import TauCeti.MeasureTheory.Group.Convolution.Basic
 import TauCeti.RepresentationTheory.Compact.UnitaryModel
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The convolution algebra of representative functions on a compact group

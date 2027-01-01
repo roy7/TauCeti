@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Basic
-public import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Grading
+import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Grading
 public import TauCeti.RepresentationTheory.KLR.Grading
 public import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Rees
 public import Mathlib.RingTheory.GradedAlgebra.AlgHom
 import TauCeti.Data.Fin.VecNotation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The associated graded algebra of the degree filtration

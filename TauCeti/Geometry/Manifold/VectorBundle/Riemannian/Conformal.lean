@@ -8,10 +8,11 @@ module
 public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 public import Mathlib.Geometry.Manifold.Algebra.Structures
-public import TauCeti.Analysis.SpecialFunctions.Pow.Real
+import TauCeti.Analysis.SpecialFunctions.Pow.Real
 public import TauCeti.Geometry.Manifold.ContMDiff.RPow
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Conformal rescaling of Riemannian metrics

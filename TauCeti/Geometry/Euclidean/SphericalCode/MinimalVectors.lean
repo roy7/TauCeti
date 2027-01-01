@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.RealModel
+import TauCeti.Algebra.Module.ZLattice.RealModel
 public import TauCeti.Geometry.Euclidean.SphericalCode.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Minimum
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The minimal vectors of a lattice form a spherical code

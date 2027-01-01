@@ -12,6 +12,11 @@ public import TauCeti.Probability.MarkovChain.DirichletForm
 public import TauCeti.Probability.MarkovChain.Examples.TwoState
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs
 import TauCeti.Probability.Kernel.Matrix.Eigenvalues
+import TauCeti.MeasureTheory.Measure.Bool
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The spectral gaps and the bottleneck of the two-state chain

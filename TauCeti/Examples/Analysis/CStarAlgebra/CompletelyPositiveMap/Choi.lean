@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Real.Sqrt
-public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Choi
+import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Choi
 public import TauCeti.Analysis.CStarAlgebra.Matrix.Trace.Basic
 public import TauCeti.LinearAlgebra.Projectivization.HermitianProjector
 import TauCeti.Analysis.CStarAlgebra.CStarMatrix
 import TauCeti.LinearAlgebra.Matrix.Vec
+public import TauCeti.Analysis.CStarAlgebra.Kraus
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks: Choi matrices of the identity and of the completely depolarising map

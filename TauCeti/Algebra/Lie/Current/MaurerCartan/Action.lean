@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.Completion
-public import TauCeti.Algebra.Lie.Current.ExtensionTopology
+import TauCeti.Algebra.Lie.Current.ExtensionTopology
 public import TauCeti.Algebra.Lie.Current.MaurerCartan.Lift
+import TauCeti.Algebra.Lie.Current.ContinuousCohomology
 
 /-!
 # Group actions on the enveloping algebras of the residue central extension

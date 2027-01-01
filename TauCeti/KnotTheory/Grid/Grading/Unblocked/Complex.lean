@@ -7,6 +7,9 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import TauCeti.KnotTheory.Grid.Grading.SimplyBlocked
+import TauCeti.KnotTheory.Grid.Differential.Square.Zero
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Maslov-graded unblocked grid complex

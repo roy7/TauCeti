@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Entropy.Finite.Basic
-public import TauCeti.MeasureTheory.Integral.Entropy.Duality
+import TauCeti.MeasureTheory.Integral.Entropy.Finite.Basic
+import TauCeti.MeasureTheory.Integral.Entropy.Duality
 
 import TauCeti.Analysis.SpecialFunctions.Log.MulLog
 import TauCeti.MeasureTheory.Integral.Bochner.Fintype
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
+public import TauCeti.MeasureTheory.Integral.Entropy.Basic
 
 /-!
 # Comparing entropy under finite probability measures

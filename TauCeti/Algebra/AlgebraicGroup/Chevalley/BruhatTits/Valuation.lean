@@ -10,6 +10,8 @@ public import TauCeti.Algebra.AlgebraicGroup.Chevalley.BruhatTits.RootDatum
 public import TauCeti.GroupTheory.BruhatTits.Valuation
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.ClosedImmersion
 import TauCeti.RingTheory.Valuation.AddValuation
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The Chevalley valuation of the root datum of a Chevalley group

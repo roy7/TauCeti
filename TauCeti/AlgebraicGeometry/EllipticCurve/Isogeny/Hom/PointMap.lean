@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GenericPoint.Reduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GenericPoint.Reduction
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Add
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Basic
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Basic
@@ -19,6 +19,13 @@ import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Fiber
 -- Proof-only: an elliptic curve over a separably closed field has `ℓ ²` points of order `ℓ`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.IsSepClosed
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.GenericPoint
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Unique
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The action of a morphism on points

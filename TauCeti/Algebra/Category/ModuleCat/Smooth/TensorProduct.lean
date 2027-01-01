@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
-public import TauCeti.Algebra.Category.ModuleCat.Colimits
+import TauCeti.Algebra.Category.ModuleCat.Colimits
 public import TauCeti.Algebra.Category.ModuleCat.Pseudofunctor
-public import TauCeti.Algebra.Category.ModuleCat.Smooth.Basic
+import TauCeti.Algebra.Category.ModuleCat.Smooth.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Twist
 public import TauCeti.Topology.Algebra.Module.CoefficientwiseContinuous
 

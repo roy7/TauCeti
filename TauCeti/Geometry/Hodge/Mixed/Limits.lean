@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
-public import TauCeti.Geometry.Hodge.Mixed.Kernels
+import TauCeti.Geometry.Hodge.Mixed.Kernels
+import TauCeti.Geometry.Hodge.Mixed.Strictness
+public import TauCeti.Geometry.Hodge.Mixed.Category
 
 /-!
 # Isomorphisms of mixed Hodge structures

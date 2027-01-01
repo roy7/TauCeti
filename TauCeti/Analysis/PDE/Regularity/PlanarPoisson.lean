@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Harmonic.Weyl
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Weyl
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 import Mathlib.Analysis.Complex.Harmonic.Analytic
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Gain
 import TauCeti.Analysis.Sobolev.WeakDeriv.Laplacian
+public import Mathlib.Analysis.Distribution.TestFunction
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Interior regularity for semilinear Poisson equations in the plane

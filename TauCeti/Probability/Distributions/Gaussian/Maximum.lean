@@ -23,6 +23,12 @@ import TauCeti.Probability.Distributions.Gaussian.Symmetry
 import TauCeti.Probability.Distributions.OrderStatistic.Ranks
 import TauCeti.Probability.Distributions.Relations
 import TauCeti.Probability.RandomSums.CoefficientLaw
+import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Modulus
+import TauCeti.Probability.Distributions.Gaussian.Moments
+import TauCeti.Probability.Distributions.Gaussian.MeanVariance
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The expected maximum of independent Gaussians

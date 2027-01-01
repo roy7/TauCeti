@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Algebra.Algebra.Frobenius.Basic
 public import TauCeti.Algebra.DualNumber.Basic
-public import TauCeti.LinearAlgebra.PerfectPairing.Basis
+import TauCeti.LinearAlgebra.PerfectPairing.Basis
 public import Mathlib.Algebra.Algebra.Bilinear
 public import Mathlib.LinearAlgebra.BilinearForm.Properties
 public import Mathlib.LinearAlgebra.PerfectPairing.Basic
+import TauCeti.Algebra.TrivSqZeroExt.Finite
 
 /-!
 # The Frobenius trace pairing on the dual numbers

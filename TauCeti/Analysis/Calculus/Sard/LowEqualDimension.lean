@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Sard.EqualDimension
-public import TauCeti.Analysis.Calculus.Sard.LowDimension
+import TauCeti.Analysis.Calculus.Sard.EqualDimension
+import TauCeti.Analysis.Calculus.Sard.LowDimension
+public import Mathlib.MeasureTheory.Group.Measure
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Sard's theorem for a source of dimension at most that of the target

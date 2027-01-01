@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Transverse
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Generic
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Generic
 import Mathlib.Tactic.Abel
 import TauCeti.Analysis.Calculus.TangentCone.Basic
 import TauCeti.Geometry.Manifold.Flow.Complete
@@ -17,6 +17,15 @@ import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Generic
 import TauCeti.Geometry.Manifold.Morse.Stable.Tangent
 import TauCeti.Geometry.Manifold.TangentCone.Diffeomorph
 import TauCeti.Geometry.Manifold.TangentCone.Prod
+import TauCeti.Geometry.Manifold.Morse.Stable.Diffeomorph
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Diffeomorph
+import TauCeti.Geometry.Manifold.Flow.SpanningFamily
+public import TauCeti.Geometry.Manifold.Flow.Ordered
+public import TauCeti.Geometry.Manifold.Measure
+import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Metric flow trees with generic leaves are transverse

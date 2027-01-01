@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.LongExactSequence
-public import TauCeti.Algebra.Coalgebra.Comodule.Induced.TensorIdentity.Derived
+import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.LongExactSequence
+import TauCeti.Algebra.Coalgebra.Comodule.Induced.TensorIdentity.Derived
 import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Derived
 import TauCeti.Algebra.Coalgebra.Comodule.Induced.Fixed
 import TauCeti.Algebra.Coalgebra.Comodule.Induced.Injective
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Adjunction
+public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Functor
 
 /-!
 # First cohomology of induced comodules

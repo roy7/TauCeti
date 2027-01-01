@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.CWComplex.Classical.Pushout
-public import TauCeti.Topology.CWComplex.Classical.Sigma
-public import TauCeti.Topology.Category.TopCat.Limits.Basic
+import TauCeti.Topology.CWComplex.Classical.Sigma
+import TauCeti.Topology.Category.TopCat.Limits.Basic
 
 /-!
 # Gluing a family of relative CW complexes to a space

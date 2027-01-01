@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.Partition.Dominance
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Monomial
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Monomial
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
+import Mathlib.GroupTheory.GroupAction.Ring
 
 /-!
 # Eigenvectors of operators triangular on the monomial symmetric polynomials

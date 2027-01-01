@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.Magnetic.ReducedSpace
-public import TauCeti.Topology.FiberBundle.Separation
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.Magnetic.ReducedSpace
+import TauCeti.Topology.FiberBundle.Separation
 
 import TauCeti.Geometry.Manifold.GroupAction.Quotient.Submersion
 import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Naturality
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Cotangent bundle reduction at zero

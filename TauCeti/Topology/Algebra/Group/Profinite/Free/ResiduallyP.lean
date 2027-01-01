@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.ResiduallyP
+import TauCeti.GroupTheory.FreeGroup.ResiduallyP
 public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Closed
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.ProP
 import TauCeti.GroupTheory.FreeGroup.LowerCentralSeries
+import Mathlib.Topology.MetricSpace.Polish
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The discrete free group embeds in the free pro-`p` group

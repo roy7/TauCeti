@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CompactCore
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CompactCore
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Pullback
+import TauCeti.Geometry.Symplectic.Floer.Curvature.CompactSupport
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The input-exchange family with core perturbations

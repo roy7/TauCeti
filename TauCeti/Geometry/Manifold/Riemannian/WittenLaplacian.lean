@@ -8,12 +8,13 @@ module
 public import TauCeti.Geometry.Manifold.DeRham.Witten
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
 public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Symbol
-public import TauCeti.Geometry.Manifold.DifferentialForm.Tensoriality
+import TauCeti.Geometry.Manifold.DifferentialForm.Tensoriality
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 import TauCeti.Geometry.Manifold.DeRham.DegreeZero
 import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Green
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.ChainRule
 import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Divergence.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Witten codifferential and the Witten Laplacian

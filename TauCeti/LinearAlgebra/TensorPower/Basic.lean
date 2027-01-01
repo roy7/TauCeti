@@ -7,8 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.TensorPower.Basic
 public import Mathlib.LinearAlgebra.TensorProduct.Associator
-public import TauCeti.LinearAlgebra.PiTensorProduct.Fin
-public import TauCeti.LinearAlgebra.PiTensorProduct.Map
+import TauCeti.LinearAlgebra.PiTensorProduct.Fin
+import TauCeti.LinearAlgebra.PiTensorProduct.Map
 public import TauCeti.LinearAlgebra.PiTensorProduct.TensorProduct
 import Mathlib.Algebra.Algebra.Bilinear
 

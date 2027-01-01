@@ -14,6 +14,9 @@ import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Cocharacter
 import TauCeti.Algebra.AlgebraicGroup.Representation.TensorProduct
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Subspace
 import TauCeti.LinearAlgebra.TensorProduct.Separation
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.Basis
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Cocharacters with the same weight multiplicities

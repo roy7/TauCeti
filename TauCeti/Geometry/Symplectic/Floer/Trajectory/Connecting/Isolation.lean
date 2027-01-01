@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Decay
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Decay
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Algebra.Order.Floor.Ring
 import TauCeti.Analysis.Calculus.ContDiff.Translation
@@ -16,6 +16,7 @@ import TauCeti.Analysis.Sobolev.Strip.Translation
 import TauCeti.Geometry.Symplectic.Floer.QuadraticEstimate.Cylinder
 import TauCeti.Geometry.Symplectic.Floer.Translation.Sobolev
 import TauCeti.MeasureTheory.Integral.Exp.Decay
+public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Basic
 
 /-!
 # Isolation of rigid connecting trajectories modulo translation

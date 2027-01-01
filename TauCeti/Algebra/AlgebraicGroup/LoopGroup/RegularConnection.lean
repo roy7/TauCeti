@@ -6,17 +6,25 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.SingleObj
-public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.GaugeGroupoid
+import TauCeti.Algebra.AlgebraicGroup.LoopGroup.GaugeGroupoid
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Jet
 -- API for users of this file: the instance that the 2-fibre products below are groupoids.
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Groupoid
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Groupoid
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.MapBase
 import TauCeti.Algebra.AlgebraicGroup.LoopGroup.LieAlgebra
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.TorsorDerivation
 import TauCeti.CategoryTheory.Equivalence.Trans
 import TauCeti.RingTheory.Derivation.FormalFlow
-import TauCeti.RingTheory.PowerSeries.Derivative
+public import TauCeti.RingTheory.PowerSeries.Derivative
 import TauCeti.RingTheory.TensorProduct.Injective
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Groupoid
+public import TauCeti.RingTheory.LaurentSeries.Derivative
+import TauCeti.RingTheory.HahnSeries.PowerSeries
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Regular connections and their isomorphisms over the punctured disc

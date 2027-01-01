@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Hodge.MumfordTate.HodgeGeneric
 import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude.Alternating
 import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude.InverseTranspose
 import TauCeti.LinearAlgebra.Matrix.BilinearForm.Inverse
+import TauCeti.Geometry.Hodge.MumfordTate.ComplexPoints
 
 /-!
 # Hodge genericity of the dual Hodge structure

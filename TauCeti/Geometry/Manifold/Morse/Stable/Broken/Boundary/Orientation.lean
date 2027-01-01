@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Boundary.Coordinate
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Boundary.Coordinate
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Broken.Sign
 public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Boundary.Basic
 public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Collar
 public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Slice
 import TauCeti.Geometry.Manifold.Morse.Boundary.SignedDifferential
 import TauCeti.Geometry.Manifold.Morse.Stable.Broken.IndexTwo
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Boundary.Orientation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The boundary orientation of the index-two trajectory spaces

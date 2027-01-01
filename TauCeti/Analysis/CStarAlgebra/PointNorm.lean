@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Hom
+import TauCeti.Analysis.CStarAlgebra.Hom
 public import TauCeti.Topology.Algebra.PointwiseTopology.StarAlgHom
 public import Mathlib.Topology.Hom.ContinuousEval
 public import Mathlib.Topology.MetricSpace.Polish
 import TauCeti.Algebra.Star.Subalgebra
 import TauCeti.Topology.MetricSpace.Pseudo.Pi
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The point-norm topology on C⋆-algebra homomorphisms

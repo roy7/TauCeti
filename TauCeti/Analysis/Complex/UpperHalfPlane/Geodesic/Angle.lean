@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.Complex.Angle
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Rotation
-public import TauCeti.Analysis.Complex.UpperHalfPlane.SmulDeriv
+import TauCeti.Analysis.Complex.UpperHalfPlane.Rotation
+import TauCeti.Analysis.Complex.UpperHalfPlane.SmulDeriv
 import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.FromTo
+public import TauCeti.Analysis.SpecialFunctions.Trigonometric.MatrixFinTwo.Basic
 
 /-!
 # Velocities of geodesic lines and the angle between two geodesics

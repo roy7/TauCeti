@@ -5,14 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.Triangle.Lift
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar.Unimodular
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel.Reduction
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ResidueLevel.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Level.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar.Unimodular
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel.Reduction
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ResidueLevel.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Level.Basic
 
 /-!
 # Integral points move through the lifts of the triangles

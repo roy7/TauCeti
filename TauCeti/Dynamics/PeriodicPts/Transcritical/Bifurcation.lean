@@ -21,6 +21,8 @@ import TauCeti.Analysis.Calculus.ImplicitFunction.FixedPoint
 import TauCeti.Dynamics.PeriodicPts.MinimalPeriodCard
 import TauCeti.Topology.Homotopy.RealProd
 import TauCeti.Topology.MetricSpace.Infsep
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Basic
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 
 /-!
 # The transcritical crossing of a fixed point by an orbit, from the derivatives of a family

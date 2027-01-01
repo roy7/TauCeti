@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Spectral.Thomason
-public import TauCeti.Topology.Compactness.Compact
+import TauCeti.Topology.Spectral.Thomason
+import TauCeti.Topology.Compactness.Compact
+public import TauCeti.Topology.Spectral.InverseTopology
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Visibility and specialization chains

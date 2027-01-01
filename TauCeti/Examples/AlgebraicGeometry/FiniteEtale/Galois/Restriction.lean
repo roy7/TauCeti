@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Restriction
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Restriction
 public import Mathlib.FieldTheory.Finite.GaloisField
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Functoriality
+public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 /-!
 # The map of fundamental groups along `Spec 𝔽_(p²) → Spec 𝔽_p`

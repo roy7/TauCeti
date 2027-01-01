@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.GroupSpaceProperty
 public import TauCeti.AlgebraicGeometry.Stack.AutomorphismGroupSpace
-public import TauCeti.AlgebraicGeometry.Stack.PointSet
+import TauCeti.AlgebraicGeometry.Stack.PointSet
 
 /-!
 # Properties of the automorphism group of a point of a stack

@@ -6,8 +6,10 @@ Authors: Claude
 module
 
 public import TauCeti.LinearAlgebra.Matrix.UpperEntries
-public import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.Basic
+import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.Basic
 public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+public import TauCeti.Analysis.Matrix.SelfAdjoint
 
 /-!
 # The carrier of symmetric-matrix distributions

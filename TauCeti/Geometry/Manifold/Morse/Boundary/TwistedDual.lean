@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicTopology.LocalCoefficient.Dual
 public import TauCeti.Geometry.Manifold.Morse.Boundary.DualOrientation
 public import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient
+import TauCeti.Geometry.Manifold.Morse.Boundary.ReversedSign
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The twisted Morse boundary of the opposite function

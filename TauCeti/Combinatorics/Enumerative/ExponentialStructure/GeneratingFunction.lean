@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.ExponentialFormula
-public import TauCeti.Combinatorics.Enumerative.ExponentialStructure.Count
+import TauCeti.Combinatorics.Enumerative.ExponentialStructure.Count
 
 import TauCeti.Combinatorics.Enumerative.Bell.Finpartition
+public import TauCeti.Combinatorics.Enumerative.ExponentialStructure
+public import Mathlib.Data.Multiset.Fintype
+public import Mathlib.Combinatorics.Enumerative.Partition.Basic
 
 /-!
 # The exponential formula for exponential structures

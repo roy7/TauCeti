@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import Mathlib.Order.Interval.Finset.Fin
+public import Mathlib.Analysis.Normed.Lp.PiLp
 
 /-!
 # Weighted finite-product norms of tuples with decreasing lengths

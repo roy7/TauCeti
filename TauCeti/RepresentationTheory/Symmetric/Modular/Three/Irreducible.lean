@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.PGroupInvariants
-public import TauCeti.RepresentationTheory.LinearCharacter.Basic
+import TauCeti.RepresentationTheory.PGroupInvariants
+import TauCeti.RepresentationTheory.LinearCharacter.Basic
 public import TauCeti.RepresentationTheory.Symmetric.SignCharacter
 import TauCeti.GroupTheory.Perm.FinThree.Basic
+import TauCeti.RepresentationTheory.Irreducible
 
 /-!
 # Simple representations of S₃ in characteristic three

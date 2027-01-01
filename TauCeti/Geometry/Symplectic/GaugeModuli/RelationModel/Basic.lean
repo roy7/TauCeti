@@ -8,11 +8,15 @@ module
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 public import TauCeti.RepresentationTheory.SurfaceGroup.SpecialUnitary
-public import TauCeti.Topology.Algebra.Group.CommutatorProduct
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
-public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup.SpecialUnitary
-public import TauCeti.Topology.Algebra.ProperAction.Basic
+import TauCeti.Topology.Algebra.Group.CommutatorProduct
+import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup.SpecialUnitary
+import TauCeti.Topology.Algebra.ProperAction.Basic
 import TauCeti.Topology.Homeomorph.Quotient
+import TauCeti.Topology.Algebra.UnitaryGroup
+public import Mathlib.Topology.Algebra.Group.Matrix
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The twisted `SU(r)` representation model of surface moduli

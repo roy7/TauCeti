@@ -7,12 +7,15 @@ module
 
 public import Mathlib.Analysis.Convolution
 public import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
-public import TauCeti.Analysis.InnerProductSpace.CompleteSquare
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import TauCeti.Analysis.InnerProductSpace.CompleteSquare
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import Mathlib.Analysis.Fourier.Inversion
 import TauCeti.Analysis.Distribution.SchwartzSpace.Gaussian
 import TauCeti.Analysis.Fourier.Convolution
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The heat kernel on a Euclidean space

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Basic
 import Mathlib.Algebra.Torsor.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Sewing product cap classes

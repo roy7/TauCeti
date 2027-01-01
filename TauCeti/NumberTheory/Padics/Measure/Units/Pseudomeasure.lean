@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Measure.Units.Moments
+import TauCeti.NumberTheory.Padics.Measure.Units.Moments
 public import TauCeti.RingTheory.Iwasawa.Pseudomeasure
 public import Mathlib.Topology.Algebra.Group.CompactOpen
+import TauCeti.NumberTheory.Padics.Measure.CharacterIntegral
+public import Mathlib.NumberTheory.Padics.Measure.Monoid
+public import TauCeti.NumberTheory.Padics.PadicInt.Basic
+public import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
+import Mathlib.Analysis.Normed.Group.Ultra
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Evaluation of pseudo-measures on `ℤ_pˣ` at characters

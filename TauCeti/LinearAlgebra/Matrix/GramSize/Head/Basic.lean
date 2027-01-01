@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GramSize.Frame
+import TauCeti.LinearAlgebra.Matrix.GramSize.Frame
 public import TauCeti.LinearAlgebra.Matrix.GramSize.Lengths
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.SplitWeyl
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Unipotent
+import TauCeti.LinearAlgebra.Matrix.GramSize.Determinant
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Heads keep a point of the split unitary group bounded

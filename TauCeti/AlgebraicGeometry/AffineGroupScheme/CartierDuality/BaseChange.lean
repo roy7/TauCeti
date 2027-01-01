@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.HopfAlgebra.FiniteDual.CartierDuality.BaseChange
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Tower
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Tower
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.FiniteLocallyFree
 import all TauCeti.Algebra.HopfAlgebra.FiniteDual.CartierDuality.BaseChange
+public import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Basic
+public import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 /-!
 # Cartier duality commutes with base change

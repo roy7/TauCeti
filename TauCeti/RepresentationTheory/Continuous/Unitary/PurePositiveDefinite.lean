@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.PositiveDefinite.PositiveType
-public import TauCeti.RepresentationTheory.Continuous.Irreducible
+import TauCeti.RepresentationTheory.Continuous.Irreducible
 public import TauCeti.RepresentationTheory.Continuous.Unitary.PositiveDefinite
 import Mathlib.Analysis.InnerProductSpace.ProdL2
 import TauCeti.Analysis.InnerProductSpace.Continuous
@@ -14,6 +14,8 @@ import TauCeti.RepresentationTheory.Continuous.InvariantComplement
 import TauCeti.RepresentationTheory.Continuous.Unitary.HilbertSum
 import TauCeti.RepresentationTheory.Continuous.Unitary.Schur.Basic
 import TauCeti.RepresentationTheory.Continuous.WithLpProd
+import TauCeti.GroupTheory.PositiveDefinite.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Pure positive-definite functions and irreducible unitary representations

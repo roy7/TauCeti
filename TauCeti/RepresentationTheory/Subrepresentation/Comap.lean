@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation
+public import Mathlib.RepresentationTheory.Intertwining
 
 /-!
 # Inverse images of subrepresentations

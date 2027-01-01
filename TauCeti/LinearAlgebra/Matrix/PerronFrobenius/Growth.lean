@@ -6,11 +6,13 @@ Authors: Claude
 module
 
 public import Mathlib.Analysis.Asymptotics.ExpGrowth
-public import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Nonnegative
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Nonnegative
 import Mathlib.Analysis.Matrix.Normed
 import Mathlib.Analysis.Normed.Algebra.GelfandFormula
 import TauCeti.Analysis.Asymptotics.ExpGrowth
 import TauCeti.LinearAlgebra.Matrix.OfReal
+public import Mathlib.Analysis.Normed.Algebra.Spectrum
+import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 
 /-!
 # Exponential growth of the entry sums of powers of a matrix

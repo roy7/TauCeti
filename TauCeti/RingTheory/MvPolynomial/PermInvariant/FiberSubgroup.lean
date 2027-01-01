@@ -10,6 +10,12 @@ public import TauCeti.RingTheory.MvPolynomial.PermInvariant.Basic
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.ArtinBasis
 import TauCeti.Algebra.Algebra.Subalgebra.Basic
 import TauCeti.Algebra.MvPolynomial.Sum
+import TauCeti.LinearAlgebra.Basis.Semilinear
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Polynomials over the invariants of a fiber subgroup

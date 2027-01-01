@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.LaplaceTransform.Truncated
+import TauCeti.Analysis.LaplaceTransform.Truncated
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # Gaussian transforms over a compact interval

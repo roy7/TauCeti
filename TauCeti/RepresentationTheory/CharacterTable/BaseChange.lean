@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.CharacterTable.Table
 import TauCeti.RepresentationTheory.BaseChange.Descent
 import TauCeti.RepresentationTheory.GroupAlgebra.Split
 import TauCeti.RepresentationTheory.Irreducible.Absolute.BaseChange
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
 
 /-!
 # Irreducible characters under extension of a splitting field

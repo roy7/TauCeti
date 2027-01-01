@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Unramified.Existence
+import TauCeti.NumberTheory.LocalField.Teichmuller
 
 /-!
 # The maximal unramified subextension of a finite extension of local fields

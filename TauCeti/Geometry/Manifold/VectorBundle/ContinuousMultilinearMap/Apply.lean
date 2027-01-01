@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.ContinuousMultilinearMap
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
-public import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Geometry.Manifold.VectorBundle.ContinuousMultilinearMap
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Topology.VectorBundle.ContinuousMultilinearMap
+import TauCeti.Topology.VectorBundle.Trivialization
+public import Mathlib.Topology.VectorBundle.Hom
+public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Evaluating multilinear bundle maps at sections

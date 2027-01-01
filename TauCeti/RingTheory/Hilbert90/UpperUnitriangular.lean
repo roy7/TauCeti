@@ -18,6 +18,9 @@ import TauCeti.RingTheory.Valuation.ValuationSubring
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 -- `Matrix.GeneralLinearGroup.iterate_mul_map_eq_twistedNorm_mul_map`: iterates of `v ↦ s * σ(v)`.
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.TwistedNorm
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Hilbert's Theorem 90 for upper-unitriangular congruence subgroups

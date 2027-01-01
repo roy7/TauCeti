@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Affine.E
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.MatrixRepresentation
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.NonFormal
+import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.MatrixRepresentation
+import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.NonFormal
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.Deformation
 
 /-!
 # Higher Hochschild classes and non-formality for affine `E₆`, `E₇` and `E₈` subgraphs

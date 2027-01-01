@@ -5,11 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Singular
-public import TauCeti.AlgebraicTopology.Cellular.TopHomology
-public import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
-public import TauCeti.Topology.CWComplex.Classical.Finite
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Singular
+import TauCeti.AlgebraicTopology.Cellular.TopHomology
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.Topology.CWComplex.Classical.Finite
+import TauCeti.AlgebraicTopology.Cellular.Comparison
+public import TauCeti.AlgebraicTopology.Cellular.Chains
+public import TauCeti.AlgebraicTopology.Cohomology.Relative
+import TauCeti.Algebra.Category.ModuleCat.AB
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Cohomology vanishing and dimension bounds for CW complexes and CW models

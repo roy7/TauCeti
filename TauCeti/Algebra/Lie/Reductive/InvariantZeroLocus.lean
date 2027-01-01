@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Reductive.Basic
-public import TauCeti.Algebra.Lie.AdjointAction.Basic
-public import TauCeti.Algebra.Lie.AdjointAction.InvariantZeroLocus
+import TauCeti.Algebra.Lie.Reductive.Basic
+import TauCeti.Algebra.Lie.AdjointAction.Basic
+import TauCeti.Algebra.Lie.AdjointAction.InvariantZeroLocus
 import TauCeti.Algebra.Lie.Killing.AdNilpotent
 import TauCeti.Algebra.Lie.TracePowerPolynomial
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.Module
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Algebra.Lie.Semisimple.Defs
 
 /-!
 # The common zeros of the invariants of a reductive Lie algebra

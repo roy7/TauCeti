@@ -5,19 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Biproduct
-public import TauCeti.AlgebraicGeometry.Cohomology.FlatBaseChange
-public import TauCeti.AlgebraicGeometry.Curves.Cohomology.Basic
-public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
+import TauCeti.AlgebraicGeometry.Cohomology.Biproduct
+import TauCeti.AlgebraicGeometry.Cohomology.FlatBaseChange
+import TauCeti.AlgebraicGeometry.Curves.Cohomology.Basic
+import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
 public import TauCeti.AlgebraicGeometry.VectorBundle.LineBundleAction
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.EulerCharacteristic
-public import TauCeti.AlgebraicGeometry.Cohomology.Skyscraper
-public import TauCeti.AlgebraicGeometry.VectorBundle.EulerCharacteristic
-public import TauCeti.AlgebraicGeometry.Curves.Degree.Pullback.Basic
-public import TauCeti.AlgebraicGeometry.Curves.Finite
-public import TauCeti.AlgebraicGeometry.VectorBundle.FreeSubsheaf
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.VectorBundle
-public import TauCeti.CategoryTheory.Abelian.CommSq.Basic
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.EulerCharacteristic
+import TauCeti.AlgebraicGeometry.Cohomology.Skyscraper
+import TauCeti.AlgebraicGeometry.VectorBundle.EulerCharacteristic
+import TauCeti.AlgebraicGeometry.Curves.Degree.Pullback.Basic
+import TauCeti.AlgebraicGeometry.Curves.Finite
+import TauCeti.AlgebraicGeometry.VectorBundle.FreeSubsheaf
+import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.VectorBundle
+import TauCeti.CategoryTheory.Abelian.CommSq.Basic
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Tensor
 import TauCeti.AlgebraicGeometry.VectorBundle.DimensionOne
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.DimensionOne
@@ -45,6 +45,36 @@ import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Devissage
 import TauCeti.AlgebraicGeometry.IdealSheaf.EulerCharacteristic
 import TauCeti.AlgebraicGeometry.IdealSheaf.PushforwardSubscheme
 import TauCeti.CategoryTheory.Abelian.CommSq.ShortExact
+import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.Difference
+public import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.IdealSheaf
+import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Cohomology
+import TauCeti.AlgebraicGeometry.Normalization.Modification
+import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Sequence
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Finite
+import TauCeti.AlgebraicGeometry.Curves.Morphism
+import TauCeti.AlgebraicGeometry.VectorBundle.ProjectionFormula
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Degree.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.Flasque
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Sheaf
+public import TauCeti.AlgebraicGeometry.Curves.Basic
+import TauCeti.AlgebraicGeometry.Normalization.Finite
+public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Skyscraper
+public import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import TauCeti.AlgebraicGeometry.Modules.FiniteType
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Cokernels
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+public import TauCeti.AlgebraicGeometry.Modules.Stalk
+import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+public import Mathlib.Algebra.Homology.CommSq
+import TauCeti.RingTheory.Coherent.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The degree of a vector bundle on a curve

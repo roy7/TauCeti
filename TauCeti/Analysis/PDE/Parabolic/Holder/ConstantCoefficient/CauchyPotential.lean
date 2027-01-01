@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.ConstantCoefficient.Basic
-public import TauCeti.Analysis.PDE.Parabolic.Holder.CauchyPotential
-public import TauCeti.Analysis.Holder.CompLinear
+import TauCeti.Analysis.PDE.Parabolic.Holder.ConstantCoefficient.Basic
+import TauCeti.Analysis.PDE.Parabolic.Holder.CauchyPotential
+import TauCeti.Analysis.Holder.CompLinear
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Operator
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Trace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The homogeneous constant-coefficient parabolic Cauchy problem

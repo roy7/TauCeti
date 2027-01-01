@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.CharP.Frobenius.Fixed
 public import TauCeti.RingTheory.WittVector.KisinMap
 public import TauCeti.RingTheory.WittVector.MapEquiv
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Factoring the Kisin map through the Frobenius-fixed constant ring `Λ = W(𝔽_{p^f})`

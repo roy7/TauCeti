@@ -6,10 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Probability.MarkovChain.Dobrushin
-public import TauCeti.Probability.MarkovChain.EigenvalueComparison
+import TauCeti.Probability.MarkovChain.EigenvalueComparison
 import Mathlib.Tactic.NormNum
 import TauCeti.Data.Multiset.Sort
 import TauCeti.MeasureTheory.Measure.Real
+public import TauCeti.Probability.Kernel.Matrix.Eigenvalues
+public import TauCeti.Probability.MarkovChain.Examples.TwoState
+public import TauCeti.Probability.MarkovChain.DirichletForm
+import TauCeti.Probability.Kernel.Invariance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Examples: comparing the eigenvalues of two chains

@@ -10,13 +10,15 @@ public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import TauCeti.CategoryTheory.Abelian.LeftDerived.Balance
 public import TauCeti.CategoryTheory.Abelian.LeftDerived.Comp
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Linear
+import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Linear
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Projective
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Basic
 
 import Mathlib.Algebra.Category.ModuleCat.EpiMono
 import TauCeti.Algebra.Category.ModuleCat.Basic
 import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.CategoryTheory.Linear.FunctorCategory
+import TauCeti.CategoryTheory.Abelian.LeftDerived
 
 /-!
 # Scalar-linear Tor over a linear preadditive category

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.RandomWalk.Group.Expansion
-public import TauCeti.Analysis.Normed.Lp.DiscreteConvolution
+import TauCeti.Analysis.Normed.Lp.DiscreteConvolution
 import TauCeti.Topology.Algebra.InfiniteSum.Group
+public import Mathlib.Topology.Algebra.InfiniteSum.DiscreteConvolution
+public import TauCeti.Analysis.Normed.Lp.L2Norm
+import TauCeti.Algebra.Group.Action.Pointwise.Finset
 
 /-!
 # The Dirichlet form of a step measure on a group

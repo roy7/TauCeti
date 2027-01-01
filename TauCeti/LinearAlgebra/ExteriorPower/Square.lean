@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.ExteriorPower.Basic
-public import TauCeti.LinearAlgebra.Alternating.Basic
+import TauCeti.LinearAlgebra.Alternating.Basic
 public import TauCeti.LinearAlgebra.BilinearMap.Multilinear
 import Mathlib.Data.Fin.Tuple.Reflection
 import TauCeti.LinearAlgebra.Multilinear.Bilinear
 import TauCeti.LinearAlgebra.TensorSquare
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # Recognizing a second exterior power

@@ -7,6 +7,12 @@ module
 
 public import Mathlib.RingTheory.Etale.StandardEtale
 public import TauCeti.AlgebraicGeometry.AffineSpace.PolynomialGraph.MarkedComponent
+import TauCeti.AlgebraicGeometry.AffineSpace.PolynomialGraph.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Example: the mark chooses the branch

@@ -17,6 +17,9 @@ import TauCeti.Analysis.ODE.CenterEquation.NondegenerateEnd
 import TauCeti.Analysis.ODE.CenterEquation.TailEstimateDirection
 import TauCeti.Analysis.ODE.ExponentialDichotomy.Hyperbolic
 import TauCeti.Analysis.Sobolev.GraphStep.LocalCompactness
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import TauCeti.Analysis.InnerProductSpace.Symmetric.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linearized operator at a degenerate end is semi-Fredholm

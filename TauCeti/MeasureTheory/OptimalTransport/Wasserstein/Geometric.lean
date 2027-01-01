@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Clipping
-public import TauCeti.Probability.Distributions.Geometric.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Clipping
+import TauCeti.Probability.Distributions.Geometric.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+public import Mathlib.Probability.Distributions.Geometric
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Wasserstein approximation of a geometric law by clipping

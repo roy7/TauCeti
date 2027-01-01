@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.CanonicalHeight.Isogeny
+import TauCeti.AlgebraicGeometry.EllipticCurve.CanonicalHeight.Isogeny
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.PointModTorsion.Basic
 import TauCeti.LinearAlgebra.FreeModule.Int
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The points modulo torsion along an isogeny

@@ -5,7 +5,8 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.Scalar.QuadraticScalarCurvatureDecay
+import TauCeti.Geometry.RicciFlow.Scalar.QuadraticScalarCurvatureDecay
+public import TauCeti.Geometry.RicciFlow.Noncollapsing.Basic
 
 /-!
 # Curvature and volume at zero asymptotic scalar curvature ratio

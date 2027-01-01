@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Dimension.OrzechProperty
-public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists
-public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Induction.Irreducible
-public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.IrreducibleDimension
-public import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists
+import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Induction.Irreducible
+import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.IrreducibleDimension
+import TauCeti.RepresentationTheory.Irreducible
+public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Induction.Basic
+import TauCeti.RepresentationTheory.Subrepresentation
+public import Mathlib.RepresentationTheory.Irreducible
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The two-dimensional irreducible representations of `W_ℝ` are inductions

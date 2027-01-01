@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Harmonic.Dilation
-public import TauCeti.Analysis.Normed.Module.Ball
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Dilation
+import TauCeti.Analysis.Normed.Module.Ball
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Isometry
+public import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
 
 /-!
 # Ball normalizations for harmonic functions

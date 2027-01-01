@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.HomologySequenceLemmas
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The long exact sequence of twisted cohomology in the module of values

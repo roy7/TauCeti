@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.RatFunc.AsPolynomial
-public import TauCeti.RingTheory.Kaehler.FormallyEtale
+import TauCeti.RingTheory.Kaehler.FormallyEtale
+import TauCeti.RingTheory.Kaehler.Polynomial
+public import Mathlib.RingTheory.Kaehler.Basic
 
 /-!
 # Kähler differentials of a rational function field

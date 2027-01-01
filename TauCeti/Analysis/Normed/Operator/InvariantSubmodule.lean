@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.Submodule.Invariant
-public import TauCeti.Analysis.Normed.Operator.Exponential
+import TauCeti.Analysis.Normed.Operator.Exponential
 import TauCeti.Analysis.Calculus.FDeriv.Submodule
 import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.Normed.Algebra.Exponential
 
 /-!
 # Invariant submodules of operator exponentials

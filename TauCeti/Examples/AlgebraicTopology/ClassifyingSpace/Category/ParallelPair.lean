@@ -7,7 +7,10 @@ module
 
 public import Mathlib.CategoryTheory.Limits.Shapes.Equalizers
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Localization
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Localization
+public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Basic
+public import Mathlib.CategoryTheory.Groupoid.FreeGroupoidOfCategory
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The classifying space of two parallel arrows

@@ -10,6 +10,7 @@ public import Mathlib.CategoryTheory.MorphismProperty.Limits
 public import Mathlib.CategoryTheory.Limits.Shapes.RegularMono
 public import Mathlib.CategoryTheory.ObjectProperty.ClosedUnderIsomorphisms
 public import Mathlib.CategoryTheory.ObjectProperty.ContainsZero
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Exact structures

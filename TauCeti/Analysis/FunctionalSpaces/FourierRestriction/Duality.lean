@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Dual
 public import TauCeti.Analysis.FunctionalSpaces.FourierRestriction.Basic
-import TauCeti.MeasureTheory.Function.Lp.CastMeasure
+public import TauCeti.MeasureTheory.Function.Lp.CastMeasure
 import TauCeti.MeasureTheory.Function.WeightL2Isometry
 
 /-!

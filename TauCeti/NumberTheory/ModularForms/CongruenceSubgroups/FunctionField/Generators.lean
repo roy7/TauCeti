@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.QExpansion
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Degree
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.QExpansion
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Degree
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Fricke
+public import TauCeti.NumberTheory.ModularForms.QExpansion.LinearDisjoint
 
 /-!
 # Arithmetic generation by Fricke functions

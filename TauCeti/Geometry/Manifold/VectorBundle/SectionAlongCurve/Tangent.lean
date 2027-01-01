@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Tangent
-public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Tangent
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 public import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
-public import TauCeti.Geometry.Manifold.MFDeriv.ContinuousLinearMap
+import TauCeti.Geometry.Manifold.MFDeriv.ContinuousLinearMap
 public import TauCeti.Geometry.Manifold.MFDeriv.Curve
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Hom
+public import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Basic
 
 /-!
 # Coordinates of tangent fields along curves

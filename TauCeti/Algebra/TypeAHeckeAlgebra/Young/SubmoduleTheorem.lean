@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Form
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Polytabloid
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Sandwich
+import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Polytabloid
+import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Sandwich
 import TauCeti.Algebra.TypeAHeckeAlgebra.Young.ColumnAntisymmetrizer
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The submodule theorem for Hecke Specht modules

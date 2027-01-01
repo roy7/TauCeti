@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.CyclicAlgebra.Presentation
 public import TauCeti.AlgebraicGeometry.LocalModel.Naive.Basic
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
+import Mathlib.LinearAlgebra.ExteriorPower.Basis
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Drinfeld local model

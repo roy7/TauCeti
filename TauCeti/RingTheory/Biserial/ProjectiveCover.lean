@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.Module.ProjectiveCover.LabelledCovers
 public import TauCeti.RingTheory.Biserial.Basic
+import TauCeti.Algebra.Module.ProjectiveCover.Simple
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Testing left biseriality on projective covers

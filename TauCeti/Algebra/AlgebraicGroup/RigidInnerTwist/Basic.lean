@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.Conjugation
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Basic
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.ScalarConjugation
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Rigid inner twists of an affine group

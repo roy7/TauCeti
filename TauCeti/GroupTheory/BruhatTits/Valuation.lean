@@ -9,10 +9,10 @@ public import Mathlib.Algebra.Order.AddGroupWithTop
 public import Mathlib.Basic.Real.Basic
 public import Mathlib.Data.Set.Card
 public import Mathlib.GroupTheory.GroupAction.Defs
-public import TauCeti.Algebra.Order.AddGroupWithTop
+import TauCeti.Algebra.Order.AddGroupWithTop
 public import TauCeti.GroupTheory.BruhatTits.RootDatum
-public import TauCeti.GroupTheory.GroupAction.ConjAct
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.GroupTheory.GroupAction.ConjAct
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 import TauCeti.Order.Interval.Finite
 
 /-!

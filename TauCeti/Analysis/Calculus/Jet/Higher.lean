@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ContDiff.Prod
-public import TauCeti.Analysis.Calculus.IteratedFDeriv.Symmetric
-public import TauCeti.Analysis.Calculus.Jet.Equivalence
+import TauCeti.Analysis.Calculus.ContDiff.Prod
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Symmetric
+import TauCeti.Analysis.Calculus.Jet.Equivalence
 public import TauCeti.Analysis.Calculus.Jet.HigherOrder
 public import TauCeti.Analysis.Calculus.Jet.Realization
 public import TauCeti.Analysis.Calculus.Jet.Section

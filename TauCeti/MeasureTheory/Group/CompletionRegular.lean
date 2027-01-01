@@ -7,11 +7,14 @@ module
 
 public import Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable
 public import Mathlib.MeasureTheory.Group.Measure
-public import TauCeti.MeasureTheory.Constructions.Baire.Metrizable
-public import TauCeti.Topology.Algebra.Group.KakutaniKodaira
+import TauCeti.MeasureTheory.Constructions.Baire.Metrizable
+import TauCeti.Topology.Algebra.Group.KakutaniKodaira
 import Mathlib.Topology.UrysohnsLemma
 import TauCeti.MeasureTheory.Group.ModularCharacter
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
+public import TauCeti.MeasureTheory.Constructions.Baire.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Haar completion regularity and quotient Borel sandwiching on σ-compact groups

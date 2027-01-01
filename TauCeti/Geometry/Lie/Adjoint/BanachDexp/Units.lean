@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.BanachDexp.Derivative
+import TauCeti.Geometry.Lie.Adjoint.BanachDexp.Derivative
 public import TauCeti.Geometry.Lie.Exponential.Units.Compatibility
+public import TauCeti.Geometry.Lie.Adjoint.BanachDexp.Basic
 
 /-!
 # The differential of the exponential on a finite-dimensional algebra's units

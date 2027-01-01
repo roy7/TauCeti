@@ -13,6 +13,11 @@ import TauCeti.Algebra.Group.Coprime
 import TauCeti.NumberTheory.NumericalSemigroup.TwoGenerator
 import TauCeti.RingTheory.MvPolynomial.ToricIdeal.Basic
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.MvPolynomial.Tower
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The cusps `y ^ a = x ^ b` and their normalization squares

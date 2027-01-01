@@ -8,6 +8,7 @@ module
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Dirac
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Rooted.Space.Scaling
 import TauCeti.Topology.UnitInterval.Distance
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Examples for scaling in the rooted Gromov–Hausdorff–Prokhorov space

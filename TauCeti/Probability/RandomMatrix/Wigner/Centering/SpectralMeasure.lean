@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomMatrix.Wigner.Centering.Basic
-public import TauCeti.Analysis.Matrix.SpectralMeasure.ConstantOffDiagonal
+import TauCeti.Probability.RandomMatrix.Wigner.Centering.Basic
+import TauCeti.Analysis.Matrix.SpectralMeasure.ConstantOffDiagonal
+public import TauCeti.Probability.RandomMatrix.Wigner.Basic
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Removing a complex Wigner mean

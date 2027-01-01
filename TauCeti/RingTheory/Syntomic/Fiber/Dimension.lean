@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.Syntomic.StandardSyntomic
 import TauCeti.RingTheory.Flat.Fiber.Dimension
 import TauCeti.RingTheory.KrullDimension.Presentation
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Standard syntomic algebras from fibre dimensions

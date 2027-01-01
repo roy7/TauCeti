@@ -9,6 +9,7 @@ public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 public import Mathlib.Combinatorics.SimpleGraph.Coloring.Vertex
 
 import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
+import TauCeti.Combinatorics.SimpleGraph.Maps
 
 /-!
 # Clique blow-ups and weighted covers

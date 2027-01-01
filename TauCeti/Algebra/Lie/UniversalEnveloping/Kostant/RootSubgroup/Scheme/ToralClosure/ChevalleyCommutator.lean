@@ -15,6 +15,7 @@ import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Commutator.G
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.MultiplyLacedRelations
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.RootRelations
 import TauCeti.LinearAlgebra.RootSystem.Finite.G2.StructureConstants
+import TauCeti.Algebra.Lie.Chevalley.BaseChange
 
 /-!
 # The Chevalley commutator formula for a root pairing with a table

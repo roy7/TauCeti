@@ -8,12 +8,14 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Basic
 public import TauCeti.AlgebraicGeometry.GroupScheme.Degree
-public import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Dominant
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 import TauCeti.AlgebraicGeometry.AbelianVariety.Dimension.Zero
 import TauCeti.AlgebraicGeometry.AbelianVariety.FaithfullyFlat
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Criteria
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.Flat.Degree
+import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Dimension
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Degrees of homomorphisms of abelian varieties

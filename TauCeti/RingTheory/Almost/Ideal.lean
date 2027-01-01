@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RingTheory.Almost.Algebra
 import TauCeti.RingTheory.Ideal.Colon
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Ideals and quotients of almost algebras

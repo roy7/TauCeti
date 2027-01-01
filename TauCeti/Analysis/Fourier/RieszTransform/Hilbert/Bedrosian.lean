@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Basic
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Basic
 import TauCeti.Analysis.Fourier.L2Multiplier.Product
 import TauCeti.Analysis.Fourier.LpSpace
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Bedrosian's theorem on the Hilbert transform of a product

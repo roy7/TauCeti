@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.FiniteType.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.FiniteType.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Faithful
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Faithful
 import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Reductive.CompleteReducibility
 import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.MatrixComodule
@@ -20,6 +20,15 @@ import TauCeti.Algebra.HopfAlgebra.BaseChange
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
 import TauCeti.RingTheory.TensorProduct.DirectLimitFG
 import TauCeti.RingTheory.TensorProduct.Maps
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Construction
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.LinearAlgebra.FreeModule.PID
+import TauCeti.Algebra.Algebra.Hom
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Faithful representations with nondegenerate trace form over a ring

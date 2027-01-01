@@ -7,9 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.YFull
 public import TauCeti.AlgebraicGeometry.ModularCurve.YMu
-public import TauCeti.AlgebraicGeometry.ModularCurve.YOne.Basic
+import TauCeti.AlgebraicGeometry.ModularCurve.YOne.Basic
 public import TauCeti.AlgebraicGeometry.ModularCurve.JLine
 import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.FiniteOverJLine
+import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Representability
 
 /-!
 # Modular curves are finite over the `j`-line

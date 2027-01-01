@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Frobenius.Basic
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Frobenius.Basic
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Ramification
 import TauCeti.NumberTheory.NumberField.Frobenius.Restriction
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
 import TauCeti.RingTheory.Ideal.LiesOver
+public import Mathlib.NumberTheory.NumberField.Cyclotomic.Galois
+public import TauCeti.NumberTheory.NumberField.AutomorphismAction
+public import Mathlib.RingTheory.Frobenius
+public import Mathlib.RingTheory.RamificationInertia.Inertia
 
 /-!
 # Cyclotomic exponents on subfields

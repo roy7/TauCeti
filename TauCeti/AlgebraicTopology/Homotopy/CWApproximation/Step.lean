@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.CellAttachment
+import TauCeti.AlgebraicTopology.Homotopy.CellAttachment
+public import TauCeti.AlgebraicTopology.Sphere.CubeQuotient
+public import TauCeti.Topology.CWComplex.Abstract.CellAttachment
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # CW approximation: the inductive step

@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Jordan.UpperHalfPlane
-public import TauCeti.Analysis.Complex.UpperHalfPlane.StripDoubleCover
+import TauCeti.Analysis.Complex.Conformal.Jordan.UpperHalfPlane
+import TauCeti.Analysis.Complex.UpperHalfPlane.StripDoubleCover
 import TauCeti.Analysis.Complex.AbsMax
 import TauCeti.Analysis.Complex.Conformal.Inverse.Function
 import TauCeti.Analysis.RCLike.Basic
 import TauCeti.Topology.Connected.Basic
 import TauCeti.Topology.Separation.InvFunOn
+import TauCeti.Analysis.Complex.UpperHalfPlane.Log
+public import TauCeti.Topology.JordanCurve.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Holomorphic double covers of the strip by a Jordan rectangle

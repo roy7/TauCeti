@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.OpenSubgroup
-public import TauCeti.FieldTheory.GaloisCohomology.BrauerTorsion
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.OpenSubgroup
+import TauCeti.FieldTheory.GaloisCohomology.BrauerTorsion
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
+public import TauCeti.FieldTheory.GaloisCohomology.Coefficients
+public import Mathlib.NumberTheory.LocalField.Basic
 
 /-!
 # Corestriction on local roots-of-unity cohomology

@@ -8,9 +8,14 @@ module
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.LinearAlgebra.Matrix.SesquilinearForm
 public import TauCeti.Geometry.Manifold.Complex.Ball.Basic
-public import TauCeti.Geometry.Manifold.Complex.DdbarForm.Kahler
+import TauCeti.Geometry.Manifold.Complex.DdbarForm.Kahler
 import TauCeti.Analysis.Complex.NegLogOneSubNormSq
 import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
+public import TauCeti.Geometry.Manifold.Complex.DdbarForm.Smooth
+public import TauCeti.Geometry.Manifold.Complex.KahlerMetric.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The invariant Kähler form of the complex unit ball

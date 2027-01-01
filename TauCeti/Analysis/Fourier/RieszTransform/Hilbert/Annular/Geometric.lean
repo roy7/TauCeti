@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Annular.Limits
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.ImproperGeometric
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Annular.Limits
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.ImproperGeometric
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.MeasureTheory.Integral.OddSymmetric
 import TauCeti.MeasureTheory.Covering.DensityTheorem
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import Mathlib.MeasureTheory.Integral.Average
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Geometric cutoffs for the Hilbert principal value

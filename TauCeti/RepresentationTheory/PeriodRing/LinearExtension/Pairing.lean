@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.PeriodRing.LinearExtension.Ops
+import TauCeti.RepresentationTheory.PeriodRing.LinearExtension.Ops
 import TauCeti.LinearAlgebra.BilinearMap.Adjoint
 import TauCeti.LinearAlgebra.BilinearMap.BaseChange
 import TauCeti.RepresentationTheory.PeriodRing.Filter.Bilinear
+public import TauCeti.RepresentationTheory.PeriodRing.LinearExtension.Basic
 
 /-!
 # Adjointness and annihilating polynomials of linear extensions under pairings

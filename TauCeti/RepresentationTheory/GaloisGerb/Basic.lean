@@ -9,7 +9,7 @@ public import TauCeti.Algebra.Category.EquivariantModuleCat.Basic
 public import TauCeti.Algebra.Module.GradedModule.Internal
 public import Mathlib.GroupTheory.GroupExtension.Defs
 public import Mathlib.RepresentationTheory.Basic
-import TauCeti.Algebra.Algebra.SMulDistribClass
+public import TauCeti.Algebra.Algebra.SMulDistribClass
 import TauCeti.Algebra.Module.LinearMap.CompHom
 
 /-!

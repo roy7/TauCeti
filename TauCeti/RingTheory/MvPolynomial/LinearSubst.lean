@@ -13,8 +13,8 @@ public import Mathlib.Data.Finsupp.Weight
 public import Mathlib.RepresentationTheory.Basic
 public import Mathlib.RingTheory.GradedAlgebra.RingHom
 public import TauCeti.Algebra.MvPolynomial.AffineMap
-public import TauCeti.Algebra.MvPolynomial.PDeriv
-public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import TauCeti.Algebra.MvPolynomial.PDeriv
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 public import TauCeti.RingTheory.MvPolynomial.Rescale
 import Mathlib.Algebra.MvPolynomial.Coeff
 import TauCeti.Algebra.MvPolynomial.Degrees

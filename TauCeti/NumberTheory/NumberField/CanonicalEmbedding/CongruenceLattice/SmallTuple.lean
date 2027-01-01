@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.DedekindDomain.SInteger
-public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.CongruenceLattice.Basic
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.CongruenceLattice.Basic
 public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.StretchedBall
 import Mathlib.NumberTheory.NumberField.Discriminant.Basic
 import TauCeti.MeasureTheory.Group.GeometryOfNumbers
 import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.MeasurePi
 import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.MixedImage
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
+public import TauCeti.RingTheory.Ideal.Quotient.CongruenceLattice
+import Mathlib.Algebra.Ring.IsFormallyReal
 
 /-!
 # Small tuples of algebraic integers with prescribed residue ratios

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.Evaluation
-public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Coinvariants.Profinite
+import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.Evaluation
+import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Coinvariants.Profinite
 import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Generator
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
+public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Basic
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+public import Mathlib.GroupTheory.Torsion
 
 /-!
 # Continuous first cohomology at a chosen procyclic generator

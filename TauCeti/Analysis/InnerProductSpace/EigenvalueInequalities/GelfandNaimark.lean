@@ -9,6 +9,7 @@ public import Mathlib.Analysis.InnerProductSpace.SingularValues
 import TauCeti.Analysis.InnerProductSpace.EigenvalueInequalities.Wielandt
 import TauCeti.Analysis.InnerProductSpace.SingularValues
 import TauCeti.Analysis.InnerProductSpace.SingularValues.Compression
+public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
 
 /-!
 # The Gelfand–Naimark inequalities for singular values of products

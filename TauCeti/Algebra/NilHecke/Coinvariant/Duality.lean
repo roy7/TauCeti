@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.NilHecke.Coinvariant.Basic
 public import TauCeti.Algebra.NilHecke.Symmetries
 public import TauCeti.RingTheory.MvPolynomial.Demazure.Coinvariant
+import TauCeti.RingTheory.MvPolynomial.Demazure.Pairing
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Adjointness on nilHecke coinvariants

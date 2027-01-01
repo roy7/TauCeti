@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Boundary.MeanValue
-public import TauCeti.MeasureTheory.Integral.EnergyConcentration
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Boundary.MeanValue
+import TauCeti.MeasureTheory.Integral.EnergyConcentration
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Complex.Convex
 import TauCeti.Analysis.Calculus.TangentCone.Basic
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.RCLike.OperatorNorm
+import TauCeti.Analysis.Complex.EvenReflection
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Energy quantization and bubbling up to the boundary for `J`-holomorphic half-discs

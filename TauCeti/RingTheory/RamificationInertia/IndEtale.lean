@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.RamificationInertia.TamelyRamifiedAlong
 import Mathlib.FieldTheory.SeparableDegree
 import TauCeti.RingTheory.Ideal.GoingDown
 import TauCeti.RingTheory.LocalRing.ResidueField.Ideal
+import TauCeti.RingTheory.RamificationInertia.Unramified
 
 /-!
 # Ramification and ind-étale algebras

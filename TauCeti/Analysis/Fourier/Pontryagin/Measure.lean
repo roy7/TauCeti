@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Pontryagin.DualEval
+import TauCeti.Analysis.Fourier.Pontryagin.DualEval
 public import Mathlib.MeasureTheory.Measure.FiniteMeasure
+public import Mathlib.Topology.Algebra.PontryaginDual
 
 /-!
 # Fourier–Stieltjes transform of measures on a Pontryagin dual

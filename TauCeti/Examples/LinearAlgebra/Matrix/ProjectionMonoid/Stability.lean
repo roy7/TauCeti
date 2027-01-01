@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.ProjectionKZero.Basic
-public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Stability
+import TauCeti.Analysis.Matrix.ProjectionKZero.Basic
+import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Stability
 public import Mathlib.Analysis.Complex.Basic
+public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.KZero
 
 /-!
 # Checks: rank-one and rank-two corners of `ℂ` in `K₀`

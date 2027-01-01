@@ -9,6 +9,9 @@ public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 import TauCeti.NumberTheory.LFunctions.Continued.Convexity
 import TauCeti.NumberTheory.LFunctions.Continued.Dirichlet
 import TauCeti.NumberTheory.LFunctions.Continued.Growth
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Growth
+import TauCeti.NumberTheory.DirichletCharacter.Conductor
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The convexity bound for Dirichlet `L`-functions

@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.WittVector.IntervalRing.Radius
-public import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Eval
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Surjective
+import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Eval
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Surjective
 import Mathlib.Analysis.Normed.Group.ControlledClosure
+import TauCeti.RingTheory.Huber.WeightedEval.Continuous
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
+import TauCeti.Analysis.Normed.Ring.Completion
+public import TauCeti.Topology.MetricSpace.Ultra.Completion
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Interval rings as strict quotients of restricted series over radius rings

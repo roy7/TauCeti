@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Preorder.Chain
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
 
 import Mathlib.Data.Fintype.Fin
+public import Mathlib.AlgebraicTopology.SimplicialComplex.Basic
+public import Mathlib.Analysis.Convex.Hull
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Edgewise subdivision of ordered simplicial complexes

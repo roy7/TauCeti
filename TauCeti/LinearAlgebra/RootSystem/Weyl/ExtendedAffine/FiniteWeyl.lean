@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Conjugation
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The finite Weyl group inside the extended affine Weyl group

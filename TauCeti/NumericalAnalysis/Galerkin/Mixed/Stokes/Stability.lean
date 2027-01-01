@@ -10,6 +10,7 @@ public import TauCeti.MeasureTheory.Function.L2Space.MeanZero
 import TauCeti.Analysis.Sobolev.W1p.Divergence.Basic
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.RingTheory.Finiteness.Prod
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Uniform stability of conforming Stokes pairs

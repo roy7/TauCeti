@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.BasedLoop.Homology
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Coherence
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Coherence
+public import TauCeti.Topology.Homotopy.CompactApproximation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Coherence of the broken-geodesic approximation of the based loop space

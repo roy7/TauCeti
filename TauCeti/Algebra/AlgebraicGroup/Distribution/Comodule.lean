@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Distribution.Separation
+import TauCeti.Algebra.AlgebraicGroup.Distribution.Separation
 public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Module
 public import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Distribution.Basic
 
 /-!
 # Comodules as modules over the algebra of distributions

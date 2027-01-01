@@ -9,6 +9,9 @@ public import TauCeti.KnotTheory.Grid.Grading.Chain
 public import Mathlib.Algebra.Category.ModuleCat.Basic
 public import Mathlib.Algebra.Homology.HomologicalComplex
 import TauCeti.KnotTheory.Grid.Differential.Square.Zero
+import TauCeti.KnotTheory.Grid.Grading.MarkingCount
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The graded fully blocked grid complex

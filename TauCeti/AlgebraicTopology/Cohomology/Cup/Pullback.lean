@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Relative
-public import TauCeti.AlgebraicTopology.Cohomology.DegreeZero
+import TauCeti.AlgebraicTopology.Cohomology.DegreeZero
 public import Mathlib.Tactic.CategoryTheory.Monoidal.Basic
 import TauCeti.AlgebraicTopology.Cohomology.Point
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The cup product with a relative class after pulling back

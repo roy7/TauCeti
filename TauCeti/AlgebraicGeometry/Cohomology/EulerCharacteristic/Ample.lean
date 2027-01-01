@@ -7,11 +7,13 @@ module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.EulerCharacteristic.Twist
 public import TauCeti.AlgebraicGeometry.LineBundle.Ample
-public import TauCeti.AlgebraicGeometry.LineBundle.Power
-public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
+import TauCeti.AlgebraicGeometry.LineBundle.Power
+import TauCeti.AlgebraicGeometry.Modules.GlobalSections
 import TauCeti.AlgebraicGeometry.Cohomology.Ample
 import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
 import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Euler characteristics of twists by large powers of an ample line bundle

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Congruence.Transvection
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Congruence.Transvection
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Corner.Conjugation
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Extend
 
 /-!
 # Generation of `SLₙ(A, I)` by `SL₂(A, I)` up to elementary conjugation

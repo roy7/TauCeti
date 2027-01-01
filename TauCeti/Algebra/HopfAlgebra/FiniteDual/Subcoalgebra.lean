@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.HopfAlgebra.FiniteDual.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Dual
+import TauCeti.LinearAlgebra.TensorProduct.Dual
 public import Mathlib.RingTheory.Coalgebra.Hom
 public import Mathlib.RingTheory.Flat.Basic
 

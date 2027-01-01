@@ -7,11 +7,15 @@ module
 
 public import Mathlib.LinearAlgebra.Charpoly.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.Bounds
-public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Conjugation
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointConjugation
 import TauCeti.LinearAlgebra.Charpoly.DirectSum
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Weight spaces of a conjugate cocharacter

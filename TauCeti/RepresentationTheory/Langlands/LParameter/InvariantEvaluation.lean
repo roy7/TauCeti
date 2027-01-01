@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.LocallyConstant
-public import TauCeti.RepresentationTheory.Langlands.LParameter.Weil.Basic
+import TauCeti.Algebra.AlgebraicGroup.InvariantWord.LocallyConstant
+import TauCeti.RepresentationTheory.Langlands.LParameter.Weil.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Topology
+public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Comodule.CrossedCocycle
+public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.Comparison
+public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Action
 
 /-!
 # The image of inertia and the values of invariants

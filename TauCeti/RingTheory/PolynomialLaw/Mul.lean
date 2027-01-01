@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.PolynomialLaw.Multiplicative
-import TauCeti.RingTheory.TensorProduct.Maps
+public import TauCeti.RingTheory.TensorProduct.Maps
 
 /-!
 # Products of polynomial laws

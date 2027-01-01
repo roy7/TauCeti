@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Manifold
 public import Mathlib.Topology.UniformSpace.LocallyUniformConvergence
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Bound
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Bound
 import TauCeti.Analysis.Calculus.Equicontinuity
 import TauCeti.Analysis.Calculus.FDeriv.CircleMap
 import TauCeti.Analysis.Complex.EquivRealProd

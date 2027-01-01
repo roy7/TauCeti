@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.SpecialIsogeny.F4.Basic
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Tits.CharacterMap
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The Tits carrier of type `F₄` and the simply connected group

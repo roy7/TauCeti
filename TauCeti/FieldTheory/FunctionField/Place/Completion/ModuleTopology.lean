@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.ModuleTopology
-public import TauCeti.FieldTheory.FunctionField.Place.Completion.LocalDegree
+import TauCeti.FieldTheory.FunctionField.Place.Completion.LocalDegree
+public import TauCeti.FieldTheory.FunctionField.Place.Completion.Extension
 
 /-!
 # The topology of a completed extension is its module topology

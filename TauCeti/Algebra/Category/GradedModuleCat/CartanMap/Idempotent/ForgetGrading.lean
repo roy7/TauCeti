@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Head
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Projective.Basic
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Specialization
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Specialization
 public import TauCeti.RepresentationTheory.GrothendieckGroup.Cartan.Basic
+public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.PrimitiveHead
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ForgetGrading
 
 /-!
 # Forgetting a nonnegative grading with split or semisimple degree-zero part

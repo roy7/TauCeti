@@ -10,10 +10,16 @@ public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
 public import TauCeti.Geometry.Manifold.FiberProduct.Submersion
 public import TauCeti.Topology.CategoryTheory.Groupoid.Basic
-public import TauCeti.Topology.CategoryTheory.IsomorphismClasses
+import TauCeti.Topology.CategoryTheory.IsomorphismClasses
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 import TauCeti.Geometry.Manifold.SmoothEmbedding.LeftInverse
 import TauCeti.Geometry.Manifold.Submersion.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.Submersion.Split
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.CategoryTheory.IsomorphismClasses
+import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Lie groupoids

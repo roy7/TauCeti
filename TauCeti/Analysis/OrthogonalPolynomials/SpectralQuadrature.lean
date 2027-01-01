@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Matrix.SpectralMeasure.Vector
 public import TauCeti.Analysis.OrthogonalPolynomials.Eigenvalues
 public import TauCeti.Analysis.OrthogonalPolynomials.GaussQuadrature
 import TauCeti.Analysis.Matrix.Eigenvalues.Jacobi
+import TauCeti.Analysis.Matrix.Spectrum
 
 /-!
 # Gauss quadrature as a spectral measure

@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.RelativeError
+import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.RelativeError
+public import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.Error
+public import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.Basic
+import TauCeti.NumericalAnalysis.FloatingPoint.Spacing
 
 /-!
 # The standard model for addition

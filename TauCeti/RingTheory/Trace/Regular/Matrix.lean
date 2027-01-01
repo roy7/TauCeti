@@ -8,6 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Matrix.StdBasis
 public import TauCeti.RingTheory.Trace.Regular
 import TauCeti.LinearAlgebra.Trace.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The regular trace of a matrix algebra

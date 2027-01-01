@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.HoledDisc
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.Lemniscate
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.RationalSubset
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.Lemniscate
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.RationalSubset
 import TauCeti.RingTheory.Huber.Normed
 import TauCeti.Topology.Homeomorph.SetCongr
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The domains `{|f| ≤ |g|}` and the rational subsets of the closed unit disc

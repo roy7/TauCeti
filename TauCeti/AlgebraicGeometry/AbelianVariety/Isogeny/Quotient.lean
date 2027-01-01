@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianVariety.FaithfullyFlat
-public import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
+import TauCeti.AlgebraicGeometry.AbelianVariety.FaithfullyFlat
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
 import TauCeti.AlgebraicGeometry.GroupScheme.Cokernel
+public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Basic
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.GrpLimits
 
 /-!
 # Quotients by kernels of homomorphisms of abelian varieties

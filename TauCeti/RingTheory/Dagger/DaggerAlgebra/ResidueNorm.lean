@@ -10,6 +10,9 @@ public import TauCeti.RingTheory.Dagger.DaggerAlgebra.Completion
 public import TauCeti.RingTheory.Dagger.ClosedIdeal
 
 import TauCeti.Analysis.Normed.Algebra.Completion
+import TauCeti.Analysis.Normed.Group.Quotient
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The residue norm of a dagger algebra and its completion

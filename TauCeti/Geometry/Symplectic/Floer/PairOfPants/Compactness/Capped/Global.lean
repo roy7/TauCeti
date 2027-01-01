@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capped
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capped
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Geometry.Symplectic.Floer.Tameness
 import TauCeti.MeasureTheory.Measure.BubblingSet
 import TauCeti.Topology.Compactness.LocallyCompact
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Capped
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Infinity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Capped
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Compactness of the capped comparison family on the whole plane chart

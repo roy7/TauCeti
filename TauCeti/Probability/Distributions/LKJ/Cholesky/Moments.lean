@@ -6,7 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Analysis.Matrix.PartialCorrelation.Powers
-public import TauCeti.Probability.Distributions.Beta.Symmetric
+import TauCeti.Probability.Distributions.Beta.Symmetric
+public import Mathlib.Probability.Distributions.Beta
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Moments of partial-correlation Cholesky factors

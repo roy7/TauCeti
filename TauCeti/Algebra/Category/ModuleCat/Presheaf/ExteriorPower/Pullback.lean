@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.Presheaf.ExteriorPower.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Presheaf.ChangeOfRings
 public import Mathlib.CategoryTheory.Adjunction.Mates
+import TauCeti.Algebra.Category.ModuleCat.ExteriorPower.RestrictScalars
 
 /-!
 # The exterior-power pullback comparison for module presheaves

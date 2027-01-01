@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.DGLocalSystem.LoopAlgebra
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Reverse
 public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Reversal of loops on the chain algebra of the Moore loop space

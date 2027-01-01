@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Monomial
+import TauCeti.Analysis.Fourier.Monomial
 import Mathlib.Algebra.BigOperators.Group.Finset.Interval
 import Mathlib.Algebra.Ring.GeomSum
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
@@ -13,6 +13,7 @@ import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.Analysis.Fourier.AddCircle
 import TauCeti.Analysis.Normed.Group.AddCircle
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.SineRatio
+public import Mathlib.Analysis.Fourier.AddCircle
 
 /-!
 # The normalized Fejér kernel on the circle

@@ -20,6 +20,7 @@ import TauCeti.NumberTheory.Cyclotomic.Irreducible
 import TauCeti.NumberTheory.Padics.NormedAlgebra
 import TauCeti.RingTheory.Polynomial.Cyclotomic.PrimePow
 import TauCeti.RingTheory.RootsOfUnity.Ultrametric
+import TauCeti.FieldTheory.Galois.Restriction
 
 /-!
 # Tate's bound for the normalized trace on `ℚ_p(μ_{p^∞})` and `K(μ_{p^∞})`

@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.GradedAlgebra.HilbertSeries.RegularElement
-public import TauCeti.LinearAlgebra.Trace.Exchange
+import TauCeti.RingTheory.GradedAlgebra.HilbertSeries.RegularElement
+import TauCeti.LinearAlgebra.Trace.Exchange
 public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Submodule
 public import Mathlib.RingTheory.Regular.RegularSequence
 import TauCeti.LinearAlgebra.Trace.Exact
 import TauCeti.RingTheory.GradedAlgebra.HilbertSeries.RegularSequence
 import TauCeti.RingTheory.Ideal.Quotient.Operations
 import TauCeti.RingTheory.Regular.RegularSequence
+import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
+public import TauCeti.RingTheory.GradedAlgebra.Quotient
+public import Mathlib.RingTheory.PowerSeries.Basic
+public import Mathlib.LinearAlgebra.Trace
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Graded traces modulo a homogeneous regular element

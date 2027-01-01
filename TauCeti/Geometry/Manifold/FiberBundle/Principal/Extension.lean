@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Classification
 public import TauCeti.Topology.FiberBundle.Principal.Extension
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Equivariant
+import TauCeti.Geometry.Manifold.FiberBundle.Principal
 
 /-!
 # Smooth extension of the structure group of a principal bundle

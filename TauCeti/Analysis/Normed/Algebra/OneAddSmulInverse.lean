@@ -8,6 +8,8 @@ module
 public import Mathlib.Analysis.Normed.Ring.Basic
 import TauCeti.Algebra.Algebra.OneAddSmulInverse
 import TauCeti.Analysis.Normed.Ring.Units
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The transform `T ↦ T (1 + ω T)⁻¹` in a normed ring

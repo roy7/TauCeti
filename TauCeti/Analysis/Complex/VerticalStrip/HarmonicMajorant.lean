@@ -9,6 +9,7 @@ public import Mathlib.MeasureTheory.Integral.CircleAverage
 public import TauCeti.Analysis.Complex.VerticalStrip.Disk
 import TauCeti.Analysis.Complex.Poisson.Integral
 import TauCeti.Analysis.Complex.VerticalStrip.Basic
+import TauCeti.Analysis.Complex.Poisson.Basic
 
 /-!
 # Holomorphic multipliers on the strip with prescribed boundary modulus

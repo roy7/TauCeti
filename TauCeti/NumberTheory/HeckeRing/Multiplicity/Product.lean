@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
-public import TauCeti.NumberTheory.HeckeRing.Associativity
+import TauCeti.NumberTheory.HeckeRing.Associativity
 
 import TauCeti.GroupTheory.Coset.Pi
 import TauCeti.GroupTheory.DoubleCoset.Pi
 import TauCeti.GroupTheory.DoubleCoset.Prod
 import TauCeti.NumberTheory.HeckeRing.Multiplicity.Equiv
+public import TauCeti.NumberTheory.HeckeRing.Multiplicity.Basic
 
 /-!
 # Hecke multiplicities in products of groups

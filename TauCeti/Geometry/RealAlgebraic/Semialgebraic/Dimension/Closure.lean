@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Dimension.Projection
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Dimension.Projection
 import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Topology
+public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Dimension.Basic
+import TauCeti.Geometry.RealAlgebraic.CAD.Existence
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Dimension of the closure of a semialgebraic set

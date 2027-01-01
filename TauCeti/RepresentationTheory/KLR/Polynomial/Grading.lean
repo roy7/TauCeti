@@ -8,11 +8,13 @@ module
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Braid
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Factors
 public import TauCeti.RepresentationTheory.KLR.Parameters.Homogeneous
-public import TauCeti.RingTheory.MvPolynomial.Demazure.Grading
-public import TauCeti.Data.Finset.Inversions
+import TauCeti.RingTheory.MvPolynomial.Demazure.Grading
+import TauCeti.Data.Finset.Inversions
 public import TauCeti.Algebra.DirectSum.Internal
 public import TauCeti.Algebra.DirectSum.DecompositionPi
 import TauCeti.LinearAlgebra.Submodule.Pi.Coordinate
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Grading the coloured polynomial summands

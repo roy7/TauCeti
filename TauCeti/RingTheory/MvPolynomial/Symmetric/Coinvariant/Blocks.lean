@@ -8,6 +8,16 @@ module
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Coinvariant.Basic
 import TauCeti.RingTheory.TensorProduct.Quotient
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Sum
+import TauCeti.RingTheory.TensorProduct.MvPolynomial
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.Tactic.Continuity
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.RingTheory.TensorProduct.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Splitting the coinvariants of `n + m` variables into two blocks

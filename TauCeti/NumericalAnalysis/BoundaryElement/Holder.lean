@@ -20,6 +20,7 @@ import TauCeti.MeasureTheory.Integral.DistRpow
 import TauCeti.MeasureTheory.Integral.Kernel.Holder
 import TauCeti.MeasureTheory.Measure.Hausdorff.Energy
 import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Hölder continuity of the layer potentials

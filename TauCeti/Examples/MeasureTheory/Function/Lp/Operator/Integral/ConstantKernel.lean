@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.L2Space.MeanZero
-public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Unitary
-public import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
+import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Unitary
+import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.Lp.Const
 import TauCeti.MeasureTheory.Function.Lp.Star
+public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.L2
+public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The constant kernel is the projection onto the constants

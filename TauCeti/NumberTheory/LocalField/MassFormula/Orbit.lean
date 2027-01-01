@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.MassFormula.Eisenstein.Basic
-public import TauCeti.FieldTheory.IntermediateField.Isomorphic
+import TauCeti.NumberTheory.LocalField.MassFormula.Eisenstein.Basic
+import TauCeti.FieldTheory.IntermediateField.Isomorphic
+public import TauCeti.NumberTheory.LocalField.MassFormula.Basic
 
 /-!
 # The isomorphism classes of the counted extensions

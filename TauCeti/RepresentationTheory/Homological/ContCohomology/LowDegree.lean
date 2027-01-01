@@ -6,16 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.QuotientGroup.Basic
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 public import Mathlib.Topology.Algebra.MulAction
 public import Mathlib.Topology.ContinuousMap.Algebra
 public import TauCeti.GroupTheory.GroupAction.FixedPoints
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Topology
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Topology
 
 import Mathlib.Tactic.Abel
 import TauCeti.Topology.Algebra.GroupAction.Discrete
 import TauCeti.Topology.Discrete
 import TauCeti.Topology.LocallyConstant.Compact
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The explicit low-degree complex of continuous cochains

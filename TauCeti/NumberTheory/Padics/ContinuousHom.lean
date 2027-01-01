@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.RingHoms
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.TypeTags
+import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.TypeTags
 public import TauCeti.Topology.Algebra.ContinuousZModDual
 import TauCeti.NumberTheory.Padics.Module
+public import Mathlib.NumberTheory.Padics.RingHoms
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Continuous characters of the p-adic integers

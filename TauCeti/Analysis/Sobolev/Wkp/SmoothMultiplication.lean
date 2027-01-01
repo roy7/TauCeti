@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.Leibniz
+import TauCeti.Analysis.Sobolev.Wkp.Leibniz
 import Mathlib.Analysis.Normed.Operator.Banach
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Smooth multiplication on `W^{k,p}(Ω)`

@@ -14,6 +14,8 @@ import TauCeti.AlgebraicTopology.ThricePuncturedSphere.Basic
 import TauCeti.Topology.Circle.Normalize
 import TauCeti.Topology.VectorBundle.Complex.ThricePuncturedSphere
 import TauCeti.Topology.VectorBundle.HomotopyInvariance.Frame
+import Mathlib.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Complex vector bundles along circles and cylinders are trivial

@@ -8,6 +8,8 @@ module
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 public import TauCeti.Combinatorics.CombinatorialMap.Relabelling
 import TauCeti.Combinatorics.CombinatorialMap.Connectivity
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Trees among combinatorial maps

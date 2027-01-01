@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Torus.FourierCoeff
+import TauCeti.Analysis.Fourier.Torus.FourierCoeff
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.IntegerPoints
 import TauCeti.Analysis.Fourier.Torus.Multiplier
+public import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
 
 /-!
 # Periodic Bessel-potential spaces

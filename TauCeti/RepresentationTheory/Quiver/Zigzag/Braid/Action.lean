@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Module.HomotopyCategory
-public import TauCeti.CategoryTheory.Equivalence.Artin
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Relations
+import TauCeti.CategoryTheory.Equivalence.Artin
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Relations
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Basic
+public import TauCeti.CategoryTheory.Equivalence.Classes
+public import TauCeti.GroupTheory.Coxeter.Graph
 
 /-!
 # The braid group action of a zigzag algebra on graded modules

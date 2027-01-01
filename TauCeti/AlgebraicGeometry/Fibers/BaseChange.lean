@@ -15,6 +15,7 @@ import TauCeti.AlgebraicGeometry.Fibers.Basic
 import TauCeti.AlgebraicGeometry.Restrict
 import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 import TauCeti.AlgebraicGeometry.Scheme.Stalk.Basic
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Maps between scheme-theoretic fibres under base change

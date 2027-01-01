@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Group.FundamentalDomain
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
 public import TauCeti.MeasureTheory.Function.MemLpLoc
-public import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
+import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
 
 /-!
 # Invariant functions and fundamental domains

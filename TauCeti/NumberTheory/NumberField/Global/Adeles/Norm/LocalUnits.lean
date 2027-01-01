@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Basic
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocalUnits
 import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.IntegralClosure
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
 
 /-!
 # The norm of a finite idele concentrated at one place

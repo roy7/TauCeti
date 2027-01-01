@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Represented
 public import TauCeti.CategoryTheory.Monoidal.Grp.Difference
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Grp.RepresentableBy
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Changing the Abel–Jacobi base point

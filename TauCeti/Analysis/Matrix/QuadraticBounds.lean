@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
-public import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+import TauCeti.Topology.Algebra.Module.BilinearForm
 import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
 import TauCeti.Analysis.PDE.Ellipticity.BilinearForm
 

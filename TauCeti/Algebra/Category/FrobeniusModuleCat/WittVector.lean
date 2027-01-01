@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Operations
-public import TauCeti.RingTheory.WittVector.Truncated.FixedBasis
+import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Operations
+import TauCeti.RingTheory.WittVector.Truncated.FixedBasis
 import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
 import Mathlib.RingTheory.Jacobson.Ideal
 import TauCeti.Algebra.Module.Projective.Reduction.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Basis
 import TauCeti.RingTheory.WittVector.Truncated.Truncation
+public import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Basic
+public import TauCeti.RingTheory.WittVector.Truncated.Basic
+public import Mathlib.RingTheory.Etale.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Lifting fixed bases of projective Frobenius modules over truncated Witt vectors

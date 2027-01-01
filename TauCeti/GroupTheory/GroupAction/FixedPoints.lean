@@ -13,7 +13,7 @@ public import Mathlib.GroupTheory.GroupAction.Hom
 public import Mathlib.GroupTheory.GroupAction.OfQuotient
 public import Mathlib.SetTheory.Cardinal.Finite
 import Mathlib.GroupTheory.Index
-public import TauCeti.Algebra.Group.Prod
+import TauCeti.Algebra.Group.Prod
 
 /-!
 # The fixed points of a subgroup

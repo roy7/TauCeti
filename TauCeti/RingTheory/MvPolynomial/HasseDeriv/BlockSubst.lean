@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Block.Subst
-public import TauCeti.RingTheory.MvPolynomial.HasseDeriv.ChainRule
+import TauCeti.RingTheory.MvPolynomial.HasseDeriv.ChainRule
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
+import TauCeti.Data.Finsupp.Weight
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Hasse derivatives and block-linear changes of variables

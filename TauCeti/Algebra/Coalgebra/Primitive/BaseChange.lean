@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Bialgebra.Primitive
 public import Mathlib.RingTheory.Bialgebra.TensorProduct
-public import TauCeti.Algebra.Coalgebra.BaseChange
+import TauCeti.Algebra.Coalgebra.BaseChange
 
 /-!
 # Base change of skew-primitive elements

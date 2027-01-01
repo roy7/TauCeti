@@ -9,6 +9,7 @@ public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeF4.EndRankOne
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeF4.MiddleUnipotent
 import TauCeti.FieldTheory.Finite.PowNeOne
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Perfect
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Subgroups of the Ree F₄ fixed-point group inside its derived subgroup

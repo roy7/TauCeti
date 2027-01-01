@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.Basic
-public import TauCeti.Analysis.Complex.Conformal.Reflection.Principle
+import TauCeti.Analysis.Complex.Conformal.Reflection.Principle
 -- Non-public: the non-differentiability of the absolute value is used only in a proof.
 import Mathlib.Analysis.Calculus.Deriv.Abs
+public import TauCeti.Analysis.Complex.Conformal.Reflection.Basic
 
 /-!
 # Reflected chart changes for the Schottky double

@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
-public import TauCeti.Analysis.Complex.Fuchsian.Cusp.VertexCycle
-public import TauCeti.Analysis.Complex.Fuchsian.Polygon.Area
+import TauCeti.Analysis.Complex.Fuchsian.Cusp.VertexCycle
+import TauCeti.Analysis.Complex.Fuchsian.Polygon.Area
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.PermutationTriple
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Side.Presentation
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Side.Presentation
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.ParabolicClosure
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Identification
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Side.EdgeArc
@@ -17,6 +17,11 @@ import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
 import TauCeti.Topology.MetricSpace.Pseudo.Pi
 import TauCeti.Topology.Path.Extend.Ioo
 import TauCeti.Topology.Separation.InvFunOn
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Polygon
+import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Polygon
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Tessellation
+public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Finite
+public import Mathlib.MeasureTheory.Group.FundamentalDomain
 
 /-!
 # The CW structure and Euler characteristic of a cuspidal fundamental polygon

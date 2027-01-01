@@ -11,11 +11,11 @@ public import Mathlib.RingTheory.Ideal.Maps
 public import Mathlib.RingTheory.PowerSeries.Catalan
 public import Mathlib.RingTheory.PowerSeries.Derivative
 public import Mathlib.RingTheory.PowerSeries.Substitution
-public import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.RingTheory.PowerSeries.Basic
 import Mathlib.RingTheory.PowerSeries.Inverse
 import TauCeti.Algebra.Ring.Commute
 import TauCeti.RingTheory.PowerSeries.Subst.Inv
-import TauCeti.RingTheory.PowerSeries.Substitution
+public import TauCeti.RingTheory.PowerSeries.Substitution
 
 /-!
 # Formal coordinates and automorphisms of power series rings

@@ -10,6 +10,7 @@ public import TauCeti.Analysis.SpecialFunctions.Polylogarithm.SingleValued
 import TauCeti.Analysis.Complex.ReImTopology
 import TauCeti.Analysis.Complex.SlitPlane
 import TauCeti.GroupTheory.GroupAction.Closure
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FundamentalGroup
 
 /-!
 # Branch independence of Zagier's single-valued polylogarithms

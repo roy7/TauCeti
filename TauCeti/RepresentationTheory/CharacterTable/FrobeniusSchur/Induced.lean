@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.Basic
-public import TauCeti.RepresentationTheory.Induction.IndexTwo
+import TauCeti.RepresentationTheory.Induction.IndexTwo
 import Mathlib.RingTheory.IntegralDomain
 import TauCeti.GroupTheory.Subgroup.InvertingInvolution
+public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+import TauCeti.GroupTheory.Index.Two
+public import TauCeti.RepresentationTheory.LinearCharacter.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The Frobenius-Schur indicator of a character induced from an index-two subgroup

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
-public import TauCeti.AlgebraicTopology.Quasicategory.PointwiseEquivalence
+import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
+import TauCeti.AlgebraicTopology.Quasicategory.PointwiseEquivalence
+public import TauCeti.AlgebraicTopology.Quasicategory.Core
+public import Mathlib.AlgebraicTopology.SimplicialSet.HomotopyCat
+public import Mathlib.CategoryTheory.Monoidal.Closed.FunctorToTypes
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Conservative functors of quasicategories

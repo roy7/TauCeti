@@ -11,8 +11,9 @@ public import Mathlib.RingTheory.LocalRing.ResidueField.Instances
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 import Mathlib.FieldTheory.Minpoly.IsIntegrallyClosed
 import TauCeti.FieldTheory.IsAlgClosed.ULift
-public import TauCeti.FieldTheory.IsSepClosed
+import TauCeti.FieldTheory.IsSepClosed
 public import TauCeti.RingTheory.LocalRing.ResidueField.Ideal
+public import Mathlib.FieldTheory.IsSepClosed
 
 /-!
 # Separability, normality and separable-closedness results on residue fields

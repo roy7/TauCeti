@@ -10,6 +10,9 @@ public import Mathlib.LinearAlgebra.BilinearForm.Properties
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 import TauCeti.Analysis.InnerProductSpace.SesquilinearForm
 import TauCeti.LinearAlgebra.Complex.LeviForm
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Real bilinear forms on a complex vector space invariant under `i`

@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Hochschild.Normalized
 public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
-public import TauCeti.Algebra.Coalgebra.Convolution
+import TauCeti.Algebra.Coalgebra.Convolution
 
 /-!
 # Evaluation of regular cochains in low degrees

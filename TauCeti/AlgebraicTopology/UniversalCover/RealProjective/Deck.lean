@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.Covering
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.Covering
 public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Basic
+import TauCeti.Geometry.Sphere.Connected
+public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Regular.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.ActingGroup
+import TauCeti.Topology.Covering.Quotient
 
 /-!
 # The deck group of the antipodal cover of real projective space

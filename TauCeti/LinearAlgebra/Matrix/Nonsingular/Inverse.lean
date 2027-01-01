@@ -11,6 +11,7 @@ import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
 import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Matrix inverse identities and entrywise bounds

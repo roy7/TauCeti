@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fredholm.Transpose
-public import TauCeti.LinearAlgebra.Determinant.Comp.Dual
+import TauCeti.LinearAlgebra.Determinant.Comp.Dual
+public import TauCeti.LinearAlgebra.Determinant.Comp.Basic
+import TauCeti.RingTheory.Finiteness.Finsupp
 
 /-!
 # The composition law of determinant lines, the transpose and the Hilbert adjoint

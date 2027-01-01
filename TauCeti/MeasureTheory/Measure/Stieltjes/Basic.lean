@@ -8,8 +8,8 @@ module
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
 public import Mathlib.MeasureTheory.Measure.Stieltjes
 public import Mathlib.MeasureTheory.Measure.Real
-public import TauCeti.MeasureTheory.Measure.Interval
-public import TauCeti.MeasureTheory.Measure.Stieltjes.Gaps
+import TauCeti.MeasureTheory.Measure.Interval
+import TauCeti.MeasureTheory.Measure.Stieltjes.Gaps
 import TauCeti.MeasureTheory.Integral.Bochner.Cumulative
 
 /-!

@@ -13,6 +13,9 @@ import TauCeti.AlgebraicGeometry.RationalPoint.Basic
 import TauCeti.AlgebraicGeometry.ResidueField
 -- Proof-only: the body of the zero section `projModelZero` is not exposed.
 import all TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.ProjModel
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.VariableChange
+import TauCeti.LinearAlgebra.Unimodular
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 
 /-!
 # Points of the projective Weierstrass model

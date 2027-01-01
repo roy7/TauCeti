@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.Orbit
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Block
+import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.Orbit
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Block
 public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
 import TauCeti.Analysis.CStarAlgebra.Basic
 import TauCeti.Analysis.Matrix.UnitaryGroup.Basic
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
 import TauCeti.LinearAlgebra.Matrix.Diagonal
+import TauCeti.Geometry.Symplectic.Coadjoint.Unitary
+public import TauCeti.Geometry.Lie.Subgroup.Unitary.UnitaryGroup
+public import TauCeti.Analysis.Matrix.UnitaryGroup.Kostant
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The coadjoint stabilizers of the Lie group `U(n)` at diagonal covectors

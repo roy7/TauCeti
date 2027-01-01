@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
-public import TauCeti.Data.Fintype.Fiber.Basic
+import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
+import TauCeti.Data.Fintype.Fiber.Basic
 import Mathlib.Data.Finset.Fin
 import TauCeti.Combinatorics.Enumerative.GaleRyser
 import TauCeti.Combinatorics.Enumerative.MarginMatrix
+public import TauCeti.Combinatorics.Enumerative.Partition.Dominance
+import TauCeti.Combinatorics.Young.Partitions
+public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
+import TauCeti.Combinatorics.Young.Diagram
+public import Mathlib.SetTheory.Cardinal.Finite
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # The Gale–Ryser theorem

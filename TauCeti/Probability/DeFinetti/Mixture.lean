@@ -7,8 +7,10 @@ module
 
 -- Public: the generic mixture representation this specializes, and the directing measure whose law
 -- `deFinettiMeasure` is.
-public import TauCeti.Probability.Exchangeability.MixedIID.Mixture
+import TauCeti.Probability.Exchangeability.MixedIID.Mixture
 public import TauCeti.Probability.Process.Tail.ConditionalLaw.Basic
+public import TauCeti.Probability.Exchangeability.MixedIID.Basic
+public import Mathlib.Probability.ProductMeasure
 
 /-!
 # The de Finetti measure

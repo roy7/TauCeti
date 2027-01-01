@@ -16,6 +16,7 @@ import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.InverseDeriv
 import Mathlib.Topology.Instances.AddCircle.DenseSubgroup
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Arccos
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Billiard dynamics on a circle

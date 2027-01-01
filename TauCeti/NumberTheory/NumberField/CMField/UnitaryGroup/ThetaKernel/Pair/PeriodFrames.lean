@@ -9,16 +9,20 @@ public import TauCeti.Analysis.Matrix.UnitaryGroup.WittBump
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum.Components
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RealCoordinates
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.FockUnitary
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.MulVec.Uncurry
+import TauCeti.NumberTheory.NumberField.Global.Adeles.MulVec.Uncurry
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.BaseChange
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Weight
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Weight
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
 public import TauCeti.Topology.Algebra.Matrix.Curry
 import TauCeti.Analysis.Matrix.UnitaryGroup.WittBump.OrthogonalSum
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Diagonal
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RealCoordinates.Matrix
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.FockUnitary.OrthogonalSum
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Conductor
+public import TauCeti.NumberTheory.NumberField.CMType.IdeleWeight
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Real points and frames for comparing theta integrals on `U ⊕ X₁` and on `U`

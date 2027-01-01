@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Eigenvector
-public import TauCeti.NumberTheory.ModularForms.Newforms.MainLemma
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Eigenvector
+import TauCeti.NumberTheory.ModularForms.Newforms.MainLemma
+public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.Composite
+public import TauCeti.NumberTheory.ModularForms.Newforms.Basic
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Action
 
 /-!
 # A good Hecke eigenvector in the new part with `a₁ = 0` vanishes

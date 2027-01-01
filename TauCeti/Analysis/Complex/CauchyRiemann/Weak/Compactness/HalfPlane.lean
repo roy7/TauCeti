@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
-public import TauCeti.Analysis.Complex.ReImTopology
+import TauCeti.Analysis.Complex.ReImTopology
 public import TauCeti.Analysis.Sobolev.Local.Norm
 import TauCeti.Analysis.Calculus.Equicontinuity
 import TauCeti.Analysis.Calculus.TangentCone.Basic
@@ -20,6 +20,9 @@ import TauCeti.Analysis.Sobolev.Local.Wkp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Compactness for the nonlinear Cauchy–Riemann equation up to a totally real boundary

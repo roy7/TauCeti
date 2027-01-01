@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Generation.Basic
+import TauCeti.Topology.Algebra.Group.Generation.Basic
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Topology.Algebra.ContinuousMonoidHom
+public import Mathlib.Topology.Algebra.Group.Subgroup
 
 /-!
 # Descent of characters to cyclic quotients

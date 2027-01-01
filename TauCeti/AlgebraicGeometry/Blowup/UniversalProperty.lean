@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.AwayFromCenter
+import TauCeti.AlgebraicGeometry.Blowup.AwayFromCenter
 public import TauCeti.AlgebraicGeometry.Blowup.IdealSheaf
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
@@ -13,6 +13,8 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.NonZeroDivisors
 import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Proper
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ReesAlgebra
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # The universal property of the blowup

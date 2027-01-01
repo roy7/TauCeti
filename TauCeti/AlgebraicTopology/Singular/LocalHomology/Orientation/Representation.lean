@@ -8,9 +8,10 @@ module
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Linear.Basic
 public import TauCeti.RepresentationTheory.BaseChange
 public import TauCeti.RepresentationTheory.Continuous.Intertwining
-public import TauCeti.RepresentationTheory.Dual
+import TauCeti.RepresentationTheory.Dual
 
 import TauCeti.Topology.Algebra.Module.Determinant
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Linear
 
 /-!
 # The orientation representation on local homology

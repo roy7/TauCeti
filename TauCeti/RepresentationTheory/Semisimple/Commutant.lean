@@ -11,6 +11,8 @@ import TauCeti.LinearAlgebra.Submodule.EqOn
 import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # Commutants of multiplicity-free representations

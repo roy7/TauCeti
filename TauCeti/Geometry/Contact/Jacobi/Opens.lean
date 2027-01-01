@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.Jacobi.ContactLine
-public import TauCeti.Geometry.Manifold.Distribution.Preserving.Opens
+import TauCeti.Geometry.Manifold.Distribution.Preserving.Opens
 public import TauCeti.Geometry.Manifold.Distribution.Quotient.Opens
+public import TauCeti.Geometry.Manifold.VectorField.Opens
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Restricting the Jacobi Lie algebra of a contact structure to an open subset

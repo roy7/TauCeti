@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SierpinskiGasket.RandomWalk.LevelOneCrossing
+import TauCeti.Analysis.SierpinskiGasket.RandomWalk.LevelOneCrossing
 import TauCeti.Probability.Distributions.Geometric.Basic
 
 /-!

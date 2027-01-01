@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Homology.HomotopyCategory.MappingCone
 import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 import TauCeti.Algebra.Homology.ModuleCat.HomotopyCofiber
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Scalars killing the cohomology of a mapping cone of modules

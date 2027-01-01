@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Exactness
-public import TauCeti.AlgebraicGeometry.Modules.Sheaf
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Exactness
+import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
+import TauCeti.CategoryTheory.Sites.Limits
 
 /-!
 # The sheaf of `A`-modules associated with an `A`-module

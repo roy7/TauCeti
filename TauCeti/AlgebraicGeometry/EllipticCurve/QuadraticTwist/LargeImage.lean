@@ -15,6 +15,7 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.KernelCard
 import TauCeti.FieldTheory.Galois.SquareRoot.Basic
 import TauCeti.GroupTheory.Index.Two
 import TauCeti.LinearAlgebra.SpecialLinearGroup
+import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
 
 /-!
 # Large mod `p` image is invariant under the quadratic twists `B_t`

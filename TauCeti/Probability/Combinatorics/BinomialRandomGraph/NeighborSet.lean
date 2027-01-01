@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.IsolatedCount
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
 public import Mathlib.Analysis.Asymptotics.AsymptoticEquivalent
 public import Mathlib.Analysis.Asymptotics.Theta
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
@@ -20,6 +20,9 @@ import TauCeti.MeasureTheory.Integral.Bochner.Finset
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.ExtensionWitness
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.IsolatedCount
 import TauCeti.Probability.Moments.Covariance.Basic
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import TauCeti.Data.Sym.Sym2
 
 /-!
 # Neighbourhoods in `G(V, p)` and second moments of vertex counts

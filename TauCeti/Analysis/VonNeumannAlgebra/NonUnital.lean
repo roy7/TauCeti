@@ -7,10 +7,14 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.EssentialSubspace
 public import TauCeti.Analysis.InnerProductSpace.InvariantSubspace
-public import TauCeti.Analysis.LocallyConvex.WeakOperatorTopology
+import TauCeti.Analysis.LocallyConvex.WeakOperatorTopology
 public import TauCeti.Analysis.VonNeumannAlgebra.Adjoin
-public import TauCeti.Analysis.VonNeumannAlgebra.Density
+import TauCeti.Analysis.VonNeumannAlgebra.Density
 import Mathlib.Analysis.LocallyConvex.SeparatingDual
+import TauCeti.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
+public import Mathlib.Analysis.LocallyConvex.WeakOperatorTopology
+public import Mathlib.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 
 /-!
 # Nonunital star subalgebras of operators, essential subspaces, and operator closures

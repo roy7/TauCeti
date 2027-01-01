@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.PDeriv
 public import TauCeti.RingTheory.Derivation.Flow
+public import TauCeti.Algebra.WordFiltration.Basic
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Translation of polynomial functions on the dual

@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Generated.Endomorphism
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.MultiplicativeMatrix
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.Endomorphism
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Generated.Endomorphism
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.MultiplicativeMatrix
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.Endomorphism
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootDatum.SpecialIsogeny
-public import TauCeti.Algebra.Lie.G2.ShortRoot.IsogenyMultiplicative
+import TauCeti.Algebra.Lie.G2.ShortRoot.IsogenyMultiplicative
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Frobenius
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PreservesTensors
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PreservesTensors
+public import TauCeti.Algebra.Lie.G2.ShortRoot.SpecialIsogeny
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Equalizer
 
 /-!
 # The special isogeny of the short-root type-G2 carrier

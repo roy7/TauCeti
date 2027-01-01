@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Boundary
+import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Boundary
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Isometry
 import TauCeti.Geometry.Manifold.Riemannian.Hessian.ChainRule
+import TauCeti.Geometry.Manifold.Boundary.DefiningFunction.Sublevel
+public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Level sets concave from the superlevel sets

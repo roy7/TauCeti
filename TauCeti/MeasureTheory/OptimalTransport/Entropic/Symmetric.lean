@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.OptimalTransport.Entropic.Duality
+import TauCeti.MeasureTheory.OptimalTransport.Entropic.SchroedingerSystem
 
 /-!
 # Symmetric Schrödinger potentials

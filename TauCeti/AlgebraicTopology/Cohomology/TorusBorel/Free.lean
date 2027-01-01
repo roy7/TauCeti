@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.TorusBorel
+import TauCeti.AlgebraicTopology.Cohomology.TorusBorel
 public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Borel.Free
 import TauCeti.Topology.Homotopy.SerreFibration.TotalSpace
+import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
+import TauCeti.AlgebraicTopology.Cohomology.ConnectedMap
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The cohomology of the finite Borel constructions of a principal torus space

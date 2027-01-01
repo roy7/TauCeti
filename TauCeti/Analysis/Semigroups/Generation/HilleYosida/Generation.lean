@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Semigroups.Generation.HilleYosida.Limit
-public import TauCeti.Analysis.Semigroups.Generation.HilleYosida.Shift
-public import TauCeti.Analysis.Semigroups.Generation.Yosida.Generator
-public import TauCeti.Analysis.Semigroups.Generator.ExponentialShift
-public import TauCeti.Analysis.Semigroups.Resolvent.PowerBounds
+import TauCeti.Analysis.Semigroups.Generation.HilleYosida.Shift
+import TauCeti.Analysis.Semigroups.Generation.Yosida.Generator
+import TauCeti.Analysis.Semigroups.Generator.ExponentialShift
+import TauCeti.Analysis.Semigroups.Resolvent.PowerBounds
+import TauCeti.Analysis.Semigroups.Generation.HilleYosida.Approximation
+import TauCeti.Analysis.Semigroups.Generation.Yosida.Basic
+import TauCeti.Analysis.Semigroups.Resolvent.Identity
+public import TauCeti.LinearAlgebra.LinearPMap.Shift
 
 /-!
 # The Hille--Yosida generation theorem

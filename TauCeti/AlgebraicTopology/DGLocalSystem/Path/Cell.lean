@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.CharacteristicCube
-public import TauCeti.AlgebraicTopology.Cellular.CharacteristicMap
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Pullback
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Additivity
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.FiberHomotopy.Cube
+import TauCeti.AlgebraicTopology.Cellular.CharacteristicMap
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Pullback
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Additivity
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.FiberHomotopy.Cube
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Bimodule
-public import TauCeti.Topology.Homotopy.Cube.Radius
+import TauCeti.Topology.Homotopy.Cube.Radius
+public import TauCeti.Topology.PathSpace.Moore.Pullback
+import Mathlib.Topology.ContinuousMap.Algebra
 
 /-!
 # The relative homology of the based path fibration over a cube and over the cells of a CW complex

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ConsumerTheoryDuality.Expenditure
-public import TauCeti.ConsumerTheoryDuality.IndirectUtility
+import TauCeti.ConsumerTheoryDuality.IndirectUtility
+public import TauCeti.ConsumerTheoryDuality.Marshallian
 
 /-!
 # Duality between utility maximization and expenditure minimization

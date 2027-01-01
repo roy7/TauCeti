@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.PadicEmbedding
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FinitePart
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Values
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FinitePart
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Values
+public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Restriction
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # `p`-adic absolute values of algebraic Hecke character values

@@ -9,13 +9,14 @@ public import Mathlib.FieldTheory.Finite.GaloisField
 public import Mathlib.NumberTheory.LegendreSymbol.AddCharacter
 public import Mathlib.RepresentationTheory.Maschke
 public import Mathlib.Topology.Instances.ZMod
-public import TauCeti.FieldTheory.Finite.Four
+import TauCeti.FieldTheory.Finite.Four
 public import TauCeti.RepresentationTheory.Character.Twist
-public import TauCeti.Topology.Constructions.Pi
+import TauCeti.Topology.Constructions.Pi
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import TauCeti.Algebra.Ring.GeomSum
 import TauCeti.LinearAlgebra.Finsupp.Pi
 import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
 
 /-!
 # Checks for recognition on a dense subset

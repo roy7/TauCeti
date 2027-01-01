@@ -9,6 +9,12 @@ public import Mathlib.Topology.ContinuousMap.ZeroAtInftyUnitization
 public import TauCeti.Analysis.Matrix.BottProjection
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Unitization.Basic
 import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Order
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Projectivization
+import TauCeti.Geometry.RealAlgebraic.HermitianProjectorEmbedding
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Bott class of the plane

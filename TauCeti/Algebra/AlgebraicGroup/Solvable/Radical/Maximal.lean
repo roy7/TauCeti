@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Product.Maximal
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Product
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Product.Maximal
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Product
+public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Maximal-dimensional solvable-radical candidates

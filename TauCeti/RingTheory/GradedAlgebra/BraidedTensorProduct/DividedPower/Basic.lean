@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Augmentation
-public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Descent
+import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Descent
 
 import TauCeti.Algebra.BigOperators.NatAntidiagonal
+public import TauCeti.RingTheory.TensorProduct.BaseChange.TensorPower
+public import TauCeti.Algebra.TensorProduct.Subalgebra
+public import Mathlib.RingTheory.GradedAlgebra.TensorProduct
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Braided coproducts given by the divided-power formula

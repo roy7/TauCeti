@@ -9,8 +9,9 @@ public import Mathlib.Algebra.Order.Module.Rat
 public import Mathlib.Algebra.Star.TensorProduct
 public import Mathlib.Basic.Real.Star
 public import Mathlib.LinearAlgebra.Dual.BaseChange
-public import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 public import TauCeti.RingTheory.Semisimple.PositiveInvolution
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 
 /-!
 # Positivity of an involution after extension of scalars to `ℝ`

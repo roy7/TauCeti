@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Nonarchimedean.OpenSubgroupBasis
+import TauCeti.Topology.Algebra.Nonarchimedean.OpenSubgroupBasis
+public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
 
 /-!
 # A first-countable nonarchimedean group has a decreasing basis of open subgroups

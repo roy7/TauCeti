@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Analysis.Matrix.Normed
 public import TauCeti.Geometry.Lie.Adjoint.Units.Basic
-public import TauCeti.Geometry.Lie.Exponential.Matrix.SpecialOrthogonal
-public import TauCeti.Geometry.Lie.Subgroup.Units
-public import TauCeti.Topology.Algebra.QuadraticForm.RealSpecialOrthogonal
+import TauCeti.Geometry.Lie.Exponential.Matrix.SpecialOrthogonal
+import TauCeti.Geometry.Lie.Subgroup.Units
+import TauCeti.Topology.Algebra.QuadraticForm.RealSpecialOrthogonal
+public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.Basic
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # Lie algebra of the real special orthogonal group

@@ -12,6 +12,9 @@ public import TauCeti.Algebra.TypeAHeckeAlgebra.WenzlParam.Basic
 import TauCeti.Algebra.Ring.Units
 import TauCeti.Algebra.TypeAHeckeAlgebra.AtomicModel.Interval
 import TauCeti.Algebra.TypeAHeckeAlgebra.OcneanuTrace.Symmetrizer
+import TauCeti.Algebra.TypeAHeckeAlgebra.AtomicModel.Positive
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Positive Markov traces at real Hecke parameters

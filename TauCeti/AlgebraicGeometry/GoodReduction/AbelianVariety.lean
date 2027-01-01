@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianScheme.AbelianVariety
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Iso
+import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Iso
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.StructureSheaf
 import TauCeti.AlgebraicGeometry.Rigidity.GroupScheme
 

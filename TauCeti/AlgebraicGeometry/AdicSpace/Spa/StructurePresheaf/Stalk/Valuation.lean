@@ -7,7 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Stalk.Basic
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Point
-public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.OfDirected
+import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.OfDirected
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The valuation on a stalk of the presentation-limit presheaf

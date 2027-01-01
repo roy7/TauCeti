@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.ConjugationWeight
 public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude.MultiplierKernel
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.DiagonalTorus.Maximal
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Surjective
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.ShortExact
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The root subgroups of `GSp₂ₘ`

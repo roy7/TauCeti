@@ -7,8 +7,12 @@ module
 
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.Topology.Instances.ZMod
-public import TauCeti.Data.ZMod.FinEquiv
+import TauCeti.Data.ZMod.FinEquiv
 public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Ring
+import TauCeti.Topology.Algebra.Group.Profinite.Limit
+public import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+public import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # The profinite integers as the inverse limit of the `ZMod n`

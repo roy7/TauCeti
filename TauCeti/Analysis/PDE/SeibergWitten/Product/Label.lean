@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.AddCircle
-public import TauCeti.LinearAlgebra.QuadraticForm.LightCone
+import TauCeti.LinearAlgebra.QuadraticForm.LightCone
 import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 
 /-!
 # Line labels on `(ℝ / pℤ) × Y`: integral pullback, dimension and the self-dual part

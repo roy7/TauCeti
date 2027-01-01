@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.WeilDeligne.FrobeniusSemisimplification.Operations
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Basic.SetLike.Basic
+public import Mathlib.Algebra.Group.Hom.Defs
 
 /-!
 # Checks for the Frobenius semisimplification

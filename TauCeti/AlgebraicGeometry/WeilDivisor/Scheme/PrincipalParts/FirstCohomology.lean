@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors, Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PrincipalParts.Naturality
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PrincipalParts.Naturality
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PrincipalParts.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.Flasque
+public import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
 
 /-!
 # First cohomology as principal parts modulo rational functions

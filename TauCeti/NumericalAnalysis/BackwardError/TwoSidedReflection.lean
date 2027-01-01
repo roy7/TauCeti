@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.BackwardError.OrthogonalSimilarity
+import TauCeti.NumericalAnalysis.BackwardError.OrthogonalSimilarity
 public import TauCeti.NumericalAnalysis.BackwardError.RankOneUpdate
+import TauCeti.Analysis.Matrix.Frobenius
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Backward error of a computed two-sided reflection

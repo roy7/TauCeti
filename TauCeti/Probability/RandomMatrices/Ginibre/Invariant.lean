@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Probability.RandomMatrices.Ginibre.Basic
 import Mathlib.LinearAlgebra.Matrix.Vec
+import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Product
+import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Affine
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Symmetries of Ginibre and complex Gaussian Gram laws

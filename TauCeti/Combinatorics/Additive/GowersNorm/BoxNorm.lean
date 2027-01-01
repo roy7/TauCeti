@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Additive.GowersNorm.Integrability
+import TauCeti.Combinatorics.Additive.GowersNorm.Integrability
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Measure.Prod
+public import TauCeti.Combinatorics.Additive.GowersNorm.DiscreteCube
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Box inner products and box norms

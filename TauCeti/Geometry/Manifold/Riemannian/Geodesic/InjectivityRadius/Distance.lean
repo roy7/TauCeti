@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Betweenness
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Uniqueness
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Betweenness
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Uniqueness
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Topology.MetricSpace.EBall
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.MetricSegment
+public import TauCeti.Topology.MetricSpace.Length
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Escape
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Metric balls and unique minimizing geodesics below the injectivity radius

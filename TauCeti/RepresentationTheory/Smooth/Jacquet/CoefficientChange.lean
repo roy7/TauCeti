@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Smooth.Coinvariants.CoefficientChange
 public import TauCeti.RepresentationTheory.Smooth.Jacquet.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The Jacquet functor commutes with change of coefficients

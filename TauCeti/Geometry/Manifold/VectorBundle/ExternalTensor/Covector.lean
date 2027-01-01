@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.ModelWithCorners.ProdWithLp
 public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.ModelChange
-public import TauCeti.Geometry.Manifold.VectorBundle.Pullback.Hom
+import TauCeti.Geometry.Manifold.VectorBundle.ModelChange
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback.Hom
+import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # External tensor products of covector fields

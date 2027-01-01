@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Smooth.CompactSupport.ConvIndicator
 public import TauCeti.Topology.LocallyConstant.Distribution.Basic
+public import TauCeti.RepresentationTheory.OfMulAction.Coset.Lift
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Convolution of distributions with test functions

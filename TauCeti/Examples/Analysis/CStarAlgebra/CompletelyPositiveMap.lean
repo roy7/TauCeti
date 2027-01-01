@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap
-public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Choi
+import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Choi
 public import TauCeti.Analysis.CStarAlgebra.CStarMatrix
 import TauCeti.Analysis.CStarAlgebra.Matrix.Order
 import TauCeti.Analysis.Matrix.PosSemidef.Basic
+public import TauCeti.LinearAlgebra.Matrix.Choi
 
 /-!
 # The transpose on `M_m(ℂ)` is positive but not `2`-positive

@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.EuclideanDomain.Int
 public import Mathlib.LinearAlgebra.FreeModule.PID
-public import TauCeti.RingTheory.KrullSchmidt.Existence
+import TauCeti.RingTheory.KrullSchmidt.Existence
+public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
 
 /-!
 # Indecomposable integral lattices

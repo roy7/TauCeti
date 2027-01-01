@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Derivation.CoefficientIdeal.Basic
-public import TauCeti.RingTheory.Derivation.Order.Basic
+import TauCeti.RingTheory.Derivation.Order.Basic
 public import Mathlib.RingTheory.Ideal.Colon
 import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.RingTheory.RegularLocalRing.AssociatedGraded
+public import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Coefficient filtrations of ideals of maximal order at most `a`

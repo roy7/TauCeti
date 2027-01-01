@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Linear
 import TauCeti.Algebra.Lie.HighestWeight.ExtremalWeight
 import TauCeti.Algebra.Lie.HighestWeight.Weight.Density
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Bases
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Changing the positive system in an infinitesimal character

@@ -11,6 +11,7 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Add.Assoc
 import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Add.PairSubst
 import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.ThirdPoint
 import TauCeti.RingTheory.Derivation.Localization
+import TauCeti.RingTheory.MvPowerSeries.NonZeroDivisors
 
 /-!
 # The invariant differential and the logarithm of the formal group of a Weierstrass curve

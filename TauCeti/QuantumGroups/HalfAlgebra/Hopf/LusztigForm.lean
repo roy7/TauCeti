@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Symmetrizable
-public import TauCeti.LinearAlgebra.Matrix.Cartan.RootForm
-public import TauCeti.LinearAlgebra.Matrix.FinsuppBilinForm
-public import TauCeti.QuantumGroups.HalfAlgebra.Braiding
+import TauCeti.LinearAlgebra.Matrix.Cartan.RootForm
+import TauCeti.LinearAlgebra.Matrix.FinsuppBilinForm
+import TauCeti.QuantumGroups.HalfAlgebra.Braiding
 public import TauCeti.QuantumGroups.HalfAlgebra.Hopf.CartanPairing
-public import TauCeti.QuantumGroups.HalfAlgebra.Normalization
+import TauCeti.QuantumGroups.HalfAlgebra.Normalization
 
 /-!
 # The pairing of the halves and Lusztig's form

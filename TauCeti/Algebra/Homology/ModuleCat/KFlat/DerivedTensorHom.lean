@@ -9,9 +9,11 @@ public import Mathlib.CategoryTheory.Adjunction.Restrict
 public import TauCeti.Algebra.Homology.DerivedCategory.DerivedHom
 public import TauCeti.Algebra.Homology.LinearHomComplex.Curry
 public import TauCeti.Algebra.Homology.ModuleCat.KFlat.DerivabilityStructure
-public import TauCeti.Algebra.Homology.ModuleCat.KFlat.Resolution
+import TauCeti.Algebra.Homology.ModuleCat.KFlat.Resolution
 public import TauCeti.Algebra.Homology.ModuleCat.KInjective
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The derived tensor–Hom adjunction for modules

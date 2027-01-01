@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
-public import TauCeti.CategoryTheory.Bicategory.Functor.Prelax
+import TauCeti.CategoryTheory.Bicategory.Functor.Prelax
 public import TauCeti.CategoryTheory.Bicategory.LocallyInduced.Basic
 
 /-!

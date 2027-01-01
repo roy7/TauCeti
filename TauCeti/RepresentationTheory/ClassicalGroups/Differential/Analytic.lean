@@ -5,15 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.Rational.Analytic
-public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Differential
-public import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.RepresentationTheory.ClassicalGroups.Rational.Analytic
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Differential
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Evaluation
 import TauCeti.Geometry.Manifold.DerivationBundle
 import TauCeti.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.PolynomialFunctions.Analytic
 import TauCeti.Topology.Algebra.Module.FiniteDimension
 import Mathlib.Analysis.LocallyConvex.SeparatingDual
+public import TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic
+public import TauCeti.Algebra.Lie.GeneralLinear.Carrier
+public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Basic
+public import TauCeti.Analysis.Matrix.Normed
+public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
+public import TauCeti.RepresentationTheory.ClassicalGroups.DominantWeight
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.PointSeparation
+public import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
 
 /-!
 # Analytic and algebraic differentials of rational representations

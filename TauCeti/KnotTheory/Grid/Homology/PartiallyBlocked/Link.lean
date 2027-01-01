@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Homology.PartiallyBlocked.Basic
+import TauCeti.KnotTheory.Grid.XHomotopy.Complex
 
 /-!
 # Simply blocked grid homology of a link

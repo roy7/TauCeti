@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Finance.SimpleStrategy.Approximation
+import TauCeti.Probability.Finance.SimpleStrategy.Approximation
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.MeasureTheory.Integral.Lebesgue.Subsequence
+public import TauCeti.Probability.Finance.SimpleStrategy.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Approximation of integrable predictable holdings

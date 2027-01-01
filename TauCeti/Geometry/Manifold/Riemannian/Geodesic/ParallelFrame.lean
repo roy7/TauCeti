@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ConstantSpeed
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Parallel
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Uniform
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Smoothness
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.AlongCurve
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Metric
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ConstantSpeed
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Parallel
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Uniform
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Smoothness
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.AlongCurve
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Metric
 import TauCeti.Topology.Order.Interval.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Basic
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Parallel fields along geodesics

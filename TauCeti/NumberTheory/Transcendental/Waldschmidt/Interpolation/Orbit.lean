@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Stabilizer
-public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.VanishingIdeal
+import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.VanishingIdeal
 import TauCeti.RingTheory.MvPolynomial.ZariskiClosure
+public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Coset
+public import Mathlib.RingTheory.Nullstellensatz
+import Mathlib.Analysis.Complex.Trigonometric
 
 /-!
 # Stabilizer orbits of the differential-translation ideals

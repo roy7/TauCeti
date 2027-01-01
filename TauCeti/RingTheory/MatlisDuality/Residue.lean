@@ -12,6 +12,9 @@ import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 import TauCeti.Algebra.Module.Injective.SelfInjective
 import TauCeti.RingTheory.LocalRing.Socle
+public import Mathlib.RingTheory.LocalRing.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The dual of an augmented local algebra

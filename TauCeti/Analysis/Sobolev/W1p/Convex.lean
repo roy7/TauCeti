@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.PreciseRepresentative
+import TauCeti.Analysis.Sobolev.W1p.PreciseRepresentative
 public import TauCeti.Analysis.Holder.Normed
-import TauCeti.Analysis.Sobolev.W1p.Restriction
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
 import TauCeti.Analysis.Sobolev.Mollification.Basic
 import TauCeti.Analysis.Calculus.BumpFunction.Convolution
 import TauCeti.MeasureTheory.Function.Lp.Norm
@@ -24,6 +24,8 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.Const
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.Calculus.Rademacher
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
 
 /-!
 # Lipschitz and Hölder representatives on convex domains

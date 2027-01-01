@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.MetricSpace.Coarse.Close
 public import TauCeti.Topology.MetricSpace.Hyperbolic.Basic
+import TauCeti.Topology.MetricSpace.GromovProduct
 
 /-!
 # The Gromov boundary of a hyperbolic space

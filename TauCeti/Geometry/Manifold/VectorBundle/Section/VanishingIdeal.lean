@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
 import Mathlib.Geometry.Manifold.BumpFunction
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Mul
 import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Pow
@@ -17,6 +17,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
 import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalFrameCoeff
 import TauCeti.Geometry.Manifold.VectorBundle.Tensoriality
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 
 /-!
 # The fibre of a vector bundle as sections modulo the vanishing ideal

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.Basic
-public import TauCeti.Analysis.PDE.Vortex.Kernel.Coercivity
+import TauCeti.Analysis.PDE.Vortex.Kernel.Coercivity
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
@@ -18,6 +18,7 @@ import TauCeti.Analysis.PDE.Vortex.Gauge.IntegrationByParts
 import TauCeti.Analysis.PDE.Vortex.SpectralGap
 import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.Topology.Algebra.Support
+public import TauCeti.Analysis.PDE.Vortex.WeakKernel
 
 /-!
 # The energy identity and coercivity of the normal model with base dependence

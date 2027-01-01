@@ -5,16 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Connection
-public import TauCeti.Geometry.Manifold.DifferentialOperator.LaplaceType.Basic
-public import TauCeti.Geometry.Manifold.DifferentialOperator.LaplaceType.Section
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Existence
+import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Connection
+import TauCeti.Geometry.Manifold.DifferentialOperator.LaplaceType.Basic
+import TauCeti.Geometry.Manifold.DifferentialOperator.LaplaceType.Section
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Existence
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.DifferentialOperator
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
 import TauCeti.Geometry.Manifold.VectorBundle.FrameTrivialization
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Affine
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.DifferentialOperator
+import TauCeti.Geometry.Manifold.DifferentialOperator.Section
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Bochner connection of an operator on the sections of a vector bundle

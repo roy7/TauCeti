@@ -8,10 +8,13 @@ module
 public import Mathlib.NumberTheory.ModularForms.Derivative
 public import Mathlib.NumberTheory.ModularForms.EisensteinSeries.E2.Transform
 public import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
-public import TauCeti.Analysis.Calculus.EulerDeriv.Basic
-public import TauCeti.Analysis.ODE.Complex.RegularSingularPoint
+import TauCeti.Analysis.Calculus.EulerDeriv.Basic
+import TauCeti.Analysis.ODE.Complex.RegularSingularPoint
 public import TauCeti.NumberTheory.ModularForms.QExpansion.Derivative
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.E2.Bounds
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.E2.Bounds
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import TauCeti.Analysis.Complex.Periodic.Basic
+import TauCeti.Analysis.Analytic.OfScalars
 
 /-!
 # Second-order modular equations in a cusp coordinate

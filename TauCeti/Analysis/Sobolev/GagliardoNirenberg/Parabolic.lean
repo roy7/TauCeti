@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Sobolev.W1p.Zero
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 import TauCeti.MeasureTheory.Function.Lp.IntermediateExponent
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # From interpolation in space to parabolic interpolation

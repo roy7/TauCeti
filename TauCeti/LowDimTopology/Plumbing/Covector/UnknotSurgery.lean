@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SquareZero.Cone
+import TauCeti.Algebra.Homology.SquareZero.Cone
 public import TauCeti.LowDimTopology.Heegaard.Knot.Surgery.Unknot
 public import TauCeti.LowDimTopology.Plumbing.Covector.OneVertex
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The lattice complex of one vertex is the surgery mapping cone of the unknot

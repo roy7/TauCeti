@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.PadicModule
+import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.PadicModule
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.QInvariant
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.IsDemushkin
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.IsDemushkin
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.PadicExponent.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.DegreeOneForm
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.GradedClass
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Criterion
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+import TauCeti.NumberTheory.Padics.RingHoms
 
 /-!
 # Demushkin recognition for the dyadic word with a `2`-adic exponent

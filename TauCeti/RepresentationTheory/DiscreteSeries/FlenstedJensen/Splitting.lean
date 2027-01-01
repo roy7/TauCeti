@@ -16,6 +16,9 @@ import TauCeti.Analysis.Matrix.UnitaryGroup.PrincipalMinor.ParametricIntegral
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Inverse
 import TauCeti.RepresentationTheory.DiscreteSeries.Flag.MaximalCompact
 import TauCeti.RepresentationTheory.DiscreteSeries.LowestKType.Order
+import TauCeti.RepresentationTheory.DiscreteSeries.Flag.Density
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.PrincipalMinorProd
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Flensted-Jensen's function: independence of the splitting and analyticity

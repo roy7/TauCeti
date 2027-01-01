@@ -6,21 +6,24 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Reflection
-public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.NormShell
-public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Splitting
-public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Sum
-public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
-public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Gram
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.NormShell
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Splitting
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Sum
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Gram
 public import TauCeti.LinearAlgebra.IntegralLattice.RankOne.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.Restriction
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.Dynkin
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.Roots
-public import TauCeti.LinearAlgebra.IntegralLattice.Scaling
-public import TauCeti.LinearAlgebra.IntegralLattice.Unit
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.Roots
+import TauCeti.LinearAlgebra.IntegralLattice.Scaling
+import TauCeti.LinearAlgebra.IntegralLattice.Unit
 public import TauCeti.LinearAlgebra.Matrix.Cartan.EChainOrder
 import TauCeti.Algebra.Group.Submonoid.Telescoping
 import TauCeti.Data.Int.MulPred
 import TauCeti.LinearAlgebra.QuadraticForm.LightCone
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The plane-marking lattice `P_r`, its root system, and its Weyl group

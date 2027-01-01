@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Etale.StandardEtale
-public import TauCeti.Algebra.Category.CommAlgCat.Away.Points
+import TauCeti.Algebra.Category.CommAlgCat.Away.Points
 public import TauCeti.Algebra.Category.Ring.Projective.Line
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Descent
 public import TauCeti.CategoryTheory.Subfunctor.Pullback

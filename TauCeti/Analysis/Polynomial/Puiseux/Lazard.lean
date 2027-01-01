@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.Lazard.Complexification
-public import TauCeti.Analysis.Polynomial.Puiseux.Laurent.Factorization
+import TauCeti.Analysis.MvPolynomial.Lazard.Complexification
+import TauCeti.Analysis.Polynomial.Puiseux.Laurent.Factorization
 import Mathlib.Analysis.Analytic.Polynomial
+public import TauCeti.RingTheory.MvPolynomial.Lazard.Valuation
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import Mathlib.Analysis.Convex.Contractible
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Puiseux Laurent branches along Lazard monomial deformations

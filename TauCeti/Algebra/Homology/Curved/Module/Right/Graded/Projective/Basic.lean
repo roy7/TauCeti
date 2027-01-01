@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.ObjectProperty.OrthogonalLimits
-public import TauCeti.Algebra.Category.GradedModuleCat.Projective
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Abelian
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Cone.Exact
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Cone.Triangulated
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.Projective
+import TauCeti.Algebra.Homology.Curved.Module.Right.Abelian
+import TauCeti.Algebra.Homology.Curved.Module.Right.Cone.Exact
+import TauCeti.Algebra.Homology.Curved.Module.Right.Cone.Triangulated
+import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Basic
 public import TauCeti.Algebra.Homology.Curved.Module.Right.SecondKind
-public import TauCeti.CategoryTheory.Triangulated.Orthogonal.Basic
+import TauCeti.CategoryTheory.Triangulated.Orthogonal.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Graded-projective curved modules and contraacyclic objects

@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Cartan
 public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Connection
-public import TauCeti.Geometry.Manifold.VectorBundle.ZeroSection
+import TauCeti.Geometry.Manifold.VectorBundle.ZeroSection
 import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Sequence
 import TauCeti.Geometry.Manifold.VectorBundle.Submersion
+import TauCeti.Geometry.Manifold.VectorBundle.TotalSpace.MFDeriv
 
 /-!
 # The connector of a covariant derivative

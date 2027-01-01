@@ -11,11 +11,12 @@ public import Mathlib.Algebra.GradedMonoid
 public import Mathlib.Algebra.Polynomial.AlgebraMap
 public import Mathlib.RingTheory.Ideal.Span
 public import Mathlib.Topology.Algebra.TopologicallyNilpotent
-public import TauCeti.Topology.Algebra.Nonarchimedean.GeometricSeries
+import TauCeti.Topology.Algebra.Nonarchimedean.GeometricSeries
 public import Mathlib.Topology.Algebra.LinearTopology
 public import Mathlib.Topology.Algebra.IsOpenUnits
 public import TauCeti.RingTheory.Ideal.PrincipalUnitGroup
 import TauCeti.RingTheory.NovikovSeries.Grading
+import TauCeti.Algebra.Group.Torsion
 
 /-!
 # Novikov series form a topological ring, and geometric series

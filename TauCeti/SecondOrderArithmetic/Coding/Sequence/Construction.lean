@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.SecondOrderArithmetic.Coding.Sequence.Formula
+import TauCeti.SecondOrderArithmetic.Coding.Sequence.Formula
+public import TauCeti.SecondOrderArithmetic.Coding.Sequence.Basic
+import TauCeti.SecondOrderArithmetic.Subsystems.Arithmetic
 
 /-!
 # Existence and uniqueness of finite sequence codes in models of `RCA₀`

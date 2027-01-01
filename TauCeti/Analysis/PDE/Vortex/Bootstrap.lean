@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.EquationMap
-public import TauCeti.Analysis.PDE.Vortex.VacuumOperator.Sobolev
+import TauCeti.Analysis.PDE.Vortex.EquationMap
+import TauCeti.Analysis.PDE.Vortex.VacuumOperator.Sobolev
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Sobolev.BesselPotential.Algebra
 import TauCeti.Analysis.Sobolev.BesselPotential.Basic
 import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
 import TauCeti.Analysis.Sobolev.WeakDeriv.TemperedDistribution
+public import TauCeti.Analysis.PDE.Vortex.FieldSpace
+public import TauCeti.Analysis.PDE.Vortex.Gauge.Fixed
 
 /-!
 # Elliptic bootstrap for gauge-fixed plane vortices

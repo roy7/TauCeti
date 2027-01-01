@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Finset.Range
+import TauCeti.Algebra.BigOperators.Finset.Range
 public import TauCeti.Algebra.Module.GradedModule.Internal
-public import TauCeti.Algebra.Ring.NegOnePow
+import TauCeti.Algebra.Ring.NegOnePow
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Coderivation
-public import TauCeti.LinearAlgebra.Graded.LinearMap
-public import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.LinearAlgebra.Graded.LinearMap
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 import Mathlib.LinearAlgebra.PiTensorProduct.Generators
 import TauCeti.Algebra.Module.GradedModule.HomogeneousGenerators
 

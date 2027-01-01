@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.MeasureTheory.Function.Lp.Operator.Integral.MatrixUnit.Basic
-public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Trace
+import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Trace
+public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The trace formula for matrix units on a two-point space

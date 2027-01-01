@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.CategoryTheory.Comma.Over.Pullback
 import TauCeti.CategoryTheory.Functor.MapBijective
+public import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-!
 # Base change of maps to relatively affine schemes

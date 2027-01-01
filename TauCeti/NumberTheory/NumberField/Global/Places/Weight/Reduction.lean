@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Places.Weight.Basic
-public import TauCeti.Data.Finsupp.Weight
+import TauCeti.Data.Finsupp.Weight
 public import Mathlib.Topology.Instances.AddCircle.Defs
 public import Mathlib.Algebra.Exact.Basic
 import TauCeti.GroupTheory.OrderOfElement.Finsupp

@@ -15,6 +15,9 @@ import TauCeti.Analysis.InnerProductSpace.Coercive
 import TauCeti.LinearAlgebra.Pi
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.L2Space.Integral
+import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Broken polynomials in Lᵖ on a simplicial mesh

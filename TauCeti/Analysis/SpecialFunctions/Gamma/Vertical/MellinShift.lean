@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.VerticalStrip.Growth
-public import TauCeti.Analysis.MellinInversion
+import TauCeti.Analysis.MellinInversion
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.Analysis.SpecialFunctions.Gamma.Vertical.Basic
+public import TauCeti.Analysis.Contour.Residue.Basic
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.MellinTransform
 
 /-!
 # Shifting Gamma-weighted Mellin inverses

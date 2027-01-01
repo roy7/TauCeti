@@ -6,13 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Etale
-public import TauCeti.AlgebraicGeometry.Curves.Node.Descent
-public import TauCeti.AlgebraicGeometry.Curves.Node.LocalNormalForm
+import TauCeti.AlgebraicGeometry.Curves.Node.Descent
+import TauCeti.AlgebraicGeometry.Curves.Node.LocalNormalForm
 import TauCeti.AlgebraicGeometry.Curves.Node.Basic
 import TauCeti.AlgebraicGeometry.Curves.Node.Locality
 import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.PureRelativeDimension
 import TauCeti.RingTheory.Etale.Field
+import TauCeti.AlgebraicGeometry.Curves.Node.Smooth.Basic
+public import TauCeti.AlgebraicGeometry.Curves.Node.Relative
+import TauCeti.RingTheory.Syntomic.Smooth
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Curves with only ordinary nodes

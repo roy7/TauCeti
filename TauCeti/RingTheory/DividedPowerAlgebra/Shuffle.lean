@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.TensorPower.Shuffle
-public import TauCeti.RingTheory.DividedPowerAlgebra.Grading
+import TauCeti.RingTheory.DividedPowerAlgebra.Grading
 public import TauCeti.RingTheory.DividedPowerAlgebra.SymmetricTensor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Divided powers and the shuffle algebra of symmetric tensors

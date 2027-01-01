@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Connectivity.Flow.Basic
-public import TauCeti.Combinatorics.Graph.Connectivity.Isomorphism
+import TauCeti.Combinatorics.Graph.Connectivity.Isomorphism
+public import TauCeti.Combinatorics.Graph.Connectivity.Walk.Isomorphism
 
 /-!
 # Isomorphism invariance of weighted multigraph flows

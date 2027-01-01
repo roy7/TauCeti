@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.FiniteSum
+import TauCeti.Analysis.Green.FiniteSum
+public import TauCeti.Analysis.Green.Basic
+public import TauCeti.Analysis.Green.WindingWeight.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Green's theorem for absolutely continuous curves

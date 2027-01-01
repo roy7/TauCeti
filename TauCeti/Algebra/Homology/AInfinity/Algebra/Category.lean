@@ -8,6 +8,10 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Basic
 public import Mathlib.CategoryTheory.Functor.ReflectsIso.Basic
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Iso
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The category of `A∞` algebras

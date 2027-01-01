@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.DifferenceConnection.Basic
 public import TauCeti.AlgebraicGeometry.DifferenceConnection.Relative.Basic
 public import TauCeti.AlgebraicGeometry.VectorBundle.GenericFiber.Open
 import TauCeti.CategoryTheory.Functor.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Relative difference connections as rational connections

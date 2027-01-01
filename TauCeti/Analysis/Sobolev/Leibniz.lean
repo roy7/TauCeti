@@ -18,6 +18,7 @@ import TauCeti.Analysis.Sobolev.Mollification.Lipschitz
 import TauCeti.Analysis.Sobolev.WeakDeriv.Local
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.LpSeminorm.TriangleInequality
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
 
 /-!
 # The product rule for weak derivatives

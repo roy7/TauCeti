@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.CauchyPotential
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Restriction
+import TauCeti.Analysis.PDE.Parabolic.Holder.CauchyPotential
+import TauCeti.Analysis.PDE.Parabolic.Holder.Restriction
 import TauCeti.Analysis.PDE.HeatKernel.BoundedContinuous
 import TauCeti.Analysis.PDE.HeatKernel.TraceExamples
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Two
+public import TauCeti.Analysis.PDE.HeatKernel.CauchyPotential
+public import TauCeti.Analysis.Holder.Iterated
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The heat flow of a Hölder datum at positive times

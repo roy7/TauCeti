@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.ZMod.Defs
 public import TauCeti.Algebra.Homology.ModuleCat.Finrank
-public import TauCeti.Algebra.Homology.ModuleCat.Parity
+import TauCeti.Algebra.Homology.ModuleCat.Parity
 public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Basic
 import TauCeti.LinearAlgebra.Determinant.Basic
 

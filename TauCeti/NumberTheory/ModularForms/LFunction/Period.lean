@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LFunction.Basic
+import TauCeti.NumberTheory.ModularForms.LFunction.Basic
 public import TauCeti.NumberTheory.ModularForms.GeodesicIntegral.BetweenCusps
+public import Mathlib.NumberTheory.ModularForms.LFunction
 
 /-!
 # Periods of cusp forms are values of their `L`-functions

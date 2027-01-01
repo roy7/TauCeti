@@ -6,9 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Order.Ring.Ordering.QuadraticModule.MvPolynomial
-public import TauCeti.Algebra.Order.Ring.Ordering.QuadraticModule.Representation
+import TauCeti.Algebra.Order.Ring.Ordering.QuadraticModule.Representation
 import Mathlib.Topology.Algebra.MvPolynomial
 import TauCeti.Algebra.Ring.Semireal
+public import TauCeti.Algebra.Order.Ring.Ordering.QuadraticModule.State
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.Bound
+import Mathlib.Analysis.Normed.Field.Basic
+import Mathlib.Analysis.Normed.Order.Lattice
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Putinar's Positivstellensatz

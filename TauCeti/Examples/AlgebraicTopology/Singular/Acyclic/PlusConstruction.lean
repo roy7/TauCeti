@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicTopology.Singular.Acyclic.PlusConstruction
 public import Mathlib.Analysis.Complex.Circle
 import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
 import TauCeti.AlgebraicTopology.UniversalCover.Circle.NotSimplyConnected
+import TauCeti.AlgebraicTopology.Singular.Acyclic.FundamentalGroup
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Plus constructions: checks

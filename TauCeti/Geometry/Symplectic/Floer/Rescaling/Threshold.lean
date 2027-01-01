@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.CompactSet
-public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Manifold
+import TauCeti.Geometry.Symplectic.Floer.Compactness.CompactSet
+import TauCeti.Geometry.Symplectic.Floer.Rescaling.Manifold
 import TauCeti.Analysis.Normed.Module.Ball.Rescale.Basic
 import TauCeti.Geometry.Manifold.ContMDiff.AddSmul
 import TauCeti.MeasureTheory.Group.Integral
 import TauCeti.MeasureTheory.Integral.ShrinkingAffineImage
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # A uniform energy threshold for rescaled Floer solutions

@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Interval.Finset.Nat
-public import TauCeti.FieldTheory.FunctionField.Consequences.HighDegree
+import TauCeti.FieldTheory.FunctionField.Consequences.HighDegree
 public import TauCeti.NumberTheory.NumericalSemigroup.Basic
 -- Proof-only: a rational place forces the constant field to be exact.
 import TauCeti.FieldTheory.FunctionField.Place.ConstantField
 -- Proof-only: the places over the field of constants are the places over the base field.
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Basic
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Uniqueness
+import TauCeti.FieldTheory.FunctionField.ConstantField
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weierstrass gaps

@@ -10,6 +10,8 @@ public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Dilation
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Centre
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Fourier.Basic
 import TauCeti.MeasureTheory.Integral.OddSymmetric
+import TauCeti.Analysis.Fourier.Continuous
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Integrals of the Hermite functions

@@ -14,6 +14,8 @@ import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.PowerSeries.Frobenius
 import TauCeti.RingTheory.PowerSeries.Frobenius.Limit
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import TauCeti.Topology.Algebra.Group.Tower
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Coleman's interpolation theorem for the cyclotomic tower over `ℚ_p`

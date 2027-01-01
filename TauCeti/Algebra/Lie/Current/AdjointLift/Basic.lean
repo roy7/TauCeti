@@ -8,9 +8,15 @@ module
 public import TauCeti.Algebra.Lie.Current.MaurerCartan.Action
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.ScalarExtension
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.FormStabilizer
-public import TauCeti.Algebra.Lie.RestrictScalars
-public import TauCeti.RingTheory.LaurentSeries.Derivative
+import TauCeti.Algebra.Lie.RestrictScalars
+import TauCeti.RingTheory.LaurentSeries.Derivative
 public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Infinitesimal
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The affine action of the formal loop group

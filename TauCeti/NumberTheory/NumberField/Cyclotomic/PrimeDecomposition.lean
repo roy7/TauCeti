@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.ComplexConjugation.Basic
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Compositum
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Frobenius.Basic
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Compositum
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Frobenius.Basic
 import TauCeti.FieldTheory.Galois.Basic
 import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.NumberTheory.NumberField.ComplexConjugation.Cyclotomic
@@ -18,6 +18,11 @@ import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
 import TauCeti.NumberTheory.NumberField.Quadratic.Frobenius
 import TauCeti.NumberTheory.NumberField.Quadratic.Inert
 import TauCeti.RingTheory.Ideal.LiesOver
+import TauCeti.NumberTheory.NumberField.Frobenius
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
+public import TauCeti.NumberTheory.NumberField.AutomorphismAction
+public import Mathlib.RingTheory.Frobenius
+public import Mathlib.NumberTheory.Cyclotomic.Basic
 
 /-!
 # Decomposition groups in cyclotomic composita

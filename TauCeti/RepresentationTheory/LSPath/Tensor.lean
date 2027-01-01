@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.LSPath.Highest
-public import TauCeti.RepresentationTheory.LSPath.Height
+import TauCeti.RepresentationTheory.LSPath.Highest
+import TauCeti.RepresentationTheory.LSPath.Height
 import TauCeti.LinearAlgebra.RootSystem.Reduced
+import TauCeti.RepresentationTheory.LSPath.Integrality
+public import TauCeti.RepresentationTheory.LSPath.RootOperator
+public import TauCeti.RepresentationTheory.LSPath.Basic
 
 /-!
 # Highest concatenations and translated chambers

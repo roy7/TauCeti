@@ -11,6 +11,7 @@ public import Mathlib.Topology.UniformSpace.Defs
 public import TauCeti.AlgebraicTopology.AlexanderSpanier.Cup.Basic
 import TauCeti.AlgebraicTopology.AlexanderSpanier.Continuity
 import TauCeti.AlgebraicTopology.AlexanderSpanier.Cup.Relative
+import TauCeti.AlgebraicTopology.AlexanderSpanier.Homotopy
 
 /-!
 # Cup length in Alexander–Spanier cohomology

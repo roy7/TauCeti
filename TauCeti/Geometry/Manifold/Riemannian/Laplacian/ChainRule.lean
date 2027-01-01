@@ -5,8 +5,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Hessian.ChainRule
+import TauCeti.Geometry.Manifold.Riemannian.Hessian.ChainRule
 import Mathlib.Tactic
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
 
 /-!
 # The pointwise Laplace–Beltrami chain rule

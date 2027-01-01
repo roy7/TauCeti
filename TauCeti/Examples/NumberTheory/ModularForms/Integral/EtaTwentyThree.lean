@@ -10,6 +10,9 @@ public import TauCeti.NumberTheory.ModularForms.DedekindEta.Nebentypus
 import Mathlib.Tactic.NormNum.LegendreSymbol
 import TauCeti.Combinatorics.Enumerative.Pentagonal.PowerSeries
 import TauCeti.NumberTheory.ModularForms.DedekindEta.QExpansion
+import TauCeti.NumberTheory.ModularForms.DedekindEta.Kronecker
+public import Mathlib.RingTheory.PowerSeries.Expand
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The weight-one eta product at level 23

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Compatible
+import TauCeti.Geometry.Symplectic.Cotangent.Compatible
 public import TauCeti.Geometry.Symplectic.Cotangent.Liouville
 public import TauCeti.Geometry.Symplectic.Liouville.Radial.Basic
 import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The doubled inner product space as a cotangent space

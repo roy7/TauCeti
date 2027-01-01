@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.FreeProbability.Law.Realization
+import TauCeti.Probability.FreeProbability.Law.Realization
 import TauCeti.MeasureTheory.Measure.Dirac
+public import TauCeti.Probability.FreeProbability.Law.Basic
+public import TauCeti.Probability.FreeProbability.Variables
 
 /-!
 # Free additive convolution of compactly supported measures

@@ -11,6 +11,7 @@ import TauCeti.Analysis.Matrix.Spectrum
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Adjacency eigenvalues from separated induced subgraphs

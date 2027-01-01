@@ -11,6 +11,7 @@ public import TauCeti.Topology.Sheaves.ExtensionByZero
 import TauCeti.Topology.Compactness.Paracompact
 import TauCeti.Topology.Sets.Opens
 import TauCeti.Topology.Sheaves.Cech.Supports.Shrinking
+import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
 
 /-!
 # Čech cohomology with supports of an extension by zero

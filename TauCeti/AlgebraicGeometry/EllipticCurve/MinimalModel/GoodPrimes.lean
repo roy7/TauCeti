@@ -17,6 +17,7 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.LocalField.Padic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Primes of good reduction of a rational Weierstrass curve

@@ -12,6 +12,7 @@ import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
 import TauCeti.Analysis.SpecialFunctions.Airy.LargeArgument.Real
 import TauCeti.Analysis.SpecialFunctions.Airy.ModulusPhase.Monotone
 import TauCeti.Analysis.SpecialFunctions.Pow.FourthRoot
+import TauCeti.Analysis.SpecialFunctions.Airy.LargeArgument
 
 /-!
 # Asymptotics and monotonicity of Olver's weight and modulus functions

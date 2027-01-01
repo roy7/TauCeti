@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Algebra.Polynomial.AlgebraMap
 public import TauCeti.RingTheory.AdicCompletion.FactorialPower
-public import TauCeti.RingTheory.Idempotents.Localization
+import TauCeti.RingTheory.Idempotents.Localization
 import TauCeti.Algebra.Polynomial.AlgebraMap
 import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Endomorphism
 import TauCeti.RingTheory.Ideal.Quotient.Operations
+public import TauCeti.Algebra.Module.Submodule.Pointwise.SMulTop
+public import Mathlib.Algebra.Module.LocalizedModule.Basic
 
 /-!
 # The Taylor–Wiles projector

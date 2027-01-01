@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Separable
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Separable
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.LowerSemicontinuous
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.WeakConvergence
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Borel
 
 /-!
 # Measurable Wasserstein distances, including the infinite exponent

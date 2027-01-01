@@ -11,6 +11,7 @@ import TauCeti.Analysis.SpecialFunctions.Gamma.LogConvex
 import TauCeti.Analysis.SpecialFunctions.Gamma.ModulusProduct
 import TauCeti.Analysis.SpecialFunctions.Gamma.Vertical.Basic
 import TauCeti.Analysis.SpecialFunctions.Log.GrowthScale
+import TauCeti.Analysis.SpecialFunctions.Log.TwoAdd
 
 /-!
 # Elementary Gamma majorants on the right half-plane

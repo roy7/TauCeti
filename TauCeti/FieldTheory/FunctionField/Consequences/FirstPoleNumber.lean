@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Consequences.WeierstrassGaps
-public import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.Equiv
+import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.Equiv
 import TauCeti.FieldTheory.FunctionField.RiemannRoch.Equiv
+public import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Functions whose pole order is the first pole number

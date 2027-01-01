@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.Seed.Laurent.Classical
+import TauCeti.Algebra.Cluster.Seed.Laurent.Classical
 public import TauCeti.Algebra.Cluster.Seed.Regular
+public import TauCeti.Algebra.Cluster.Seed.ClusterAlgebra
 
 /-!
 # A classical polynomial seed over `ZMod 6`

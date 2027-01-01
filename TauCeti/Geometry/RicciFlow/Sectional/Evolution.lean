@@ -6,9 +6,16 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.Equation
-public import TauCeti.Geometry.RicciFlow.RiemannEvolution
+import TauCeti.Geometry.RicciFlow.RiemannEvolution
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
 import TauCeti.Analysis.Calculus.Deriv.Matrix
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
+public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Reaction.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
+public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Decomposition
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.FourTensor.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Smoothness
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Evolution of sectional curvature on a fixed plane

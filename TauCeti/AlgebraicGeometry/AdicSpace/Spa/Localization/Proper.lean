@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Surjective
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Support
-public import TauCeti.RingTheory.Valuation.Continuous.Completion
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Surjective
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Support
+import TauCeti.RingTheory.Valuation.Continuous.Completion
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Pi
+import TauCeti.RingTheory.Huber.Henselian.Basic
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basic
 
 /-!
 # Proper ideals on rational localisations

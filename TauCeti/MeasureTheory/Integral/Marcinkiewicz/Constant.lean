@@ -9,6 +9,7 @@ public import TauCeti.MeasureTheory.Function.Lorentz
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.Data.ENNReal.InterpolatedExponent
 import TauCeti.MeasureTheory.Integral.Marcinkiewicz.InfiniteEndpoint
+import TauCeti.MeasureTheory.Integral.Marcinkiewicz.OffDiagonal
 
 /-!
 # The off-diagonal Marcinkiewicz theorem with weak-type constants

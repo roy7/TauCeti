@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Dirichlet.Density
+import TauCeti.Probability.Distributions.Dirichlet.Density
+public import TauCeti.Probability.Distributions.Dirichlet.Basic
+import TauCeti.Probability.Distributions.Gamma.Sum
+import TauCeti.Probability.Distributions.Gamma.Basic
+import TauCeti.MeasureTheory.Constructions.Pi
+public import Mathlib.Probability.HasLaw
 
 /-!
 # Gamma–Dirichlet factorization

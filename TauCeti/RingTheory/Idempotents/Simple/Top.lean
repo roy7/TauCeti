@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.ScalarAction
-public import TauCeti.RingTheory.Ideal.LeftIdealSMul
-public import TauCeti.RingTheory.Idempotents.Module
+import TauCeti.Algebra.Module.Torsion.ScalarAction
+import TauCeti.RingTheory.Ideal.LeftIdealSMul
+import TauCeti.RingTheory.Idempotents.Module
 public import TauCeti.RingTheory.Idempotents.Primitive.Basic
-public import TauCeti.RingTheory.Idempotents.Quotient.Span
+import TauCeti.RingTheory.Idempotents.Quotient.Span
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
+import TauCeti.RingTheory.LocalRing.Basic
+public import Mathlib.RingTheory.Idempotents
+public import Mathlib.Algebra.Module.Torsion.Basic
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # Simple tops of the projectives `A eⱼ`

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Peck.Chain
-public import TauCeti.Order.Peck.Stanley
+import TauCeti.Order.Peck.Chain
+import TauCeti.Order.Peck.Stanley
 import Mathlib.Tactic.DeriveFintype
+public import TauCeti.Order.Grade.Operator
+public import TauCeti.Order.Peck.Basic
 
 /-!
 # Examples of Peck orders and of orders that are not Peck

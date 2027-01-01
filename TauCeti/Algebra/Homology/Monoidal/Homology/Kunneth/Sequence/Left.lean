@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Sequence.Basic
+import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Sequence.Basic
 import TauCeti.Algebra.Homology.ModuleCat.FlatCycles
 import TauCeti.Algebra.Homology.ShortComplex.Exact
 import TauCeti.Algebra.Homology.ShortComplex.Flat
+public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Basic
+public import TauCeti.Algebra.Homology.Split
+public import Mathlib.CategoryTheory.Monoidal.Tor
+import TauCeti.Algebra.Category.ModuleCat.AB
+public import Mathlib.Algebra.Category.ModuleCat.Projective
 
 /-!
 # The Künneth short exact sequence with a projective first factor

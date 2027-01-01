@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.LittlewoodPaley
-public import TauCeti.MeasureTheory.Function.Lp.SquareFunction
+import TauCeti.Analysis.Fourier.LittlewoodPaley
+import TauCeti.MeasureTheory.Function.Lp.SquareFunction
 import TauCeti.Analysis.Fourier.Continuous
 import TauCeti.Analysis.Fourier.LittlewoodPaley.Reconstruction
 import TauCeti.MeasureTheory.Function.Lp.Indicator
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
+public import TauCeti.Analysis.Calculus.BumpFunction.LittlewoodPaley.Inhomogeneous
+public import TauCeti.Analysis.Fourier.L2Multiplier.Basic
 
 /-!
 # The Littlewood–Paley square function theorem fails at `p = ∞`

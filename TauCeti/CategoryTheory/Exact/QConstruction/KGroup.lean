@@ -8,7 +8,8 @@ module
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.HomotopyGroup
 public import TauCeti.CategoryTheory.Exact.QConstruction.Functor
 import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
-import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+public import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Homotopy
 
 /-!
 # The K-groups of an exact category

@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.Embedded
-public import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame
+import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.ComplexStructure
 import TauCeti.Geometry.Manifold.ContMDiff.FiniteDimension
 import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame.Reduction
 import TauCeti.Geometry.Symplectic.Complex.OrthonormalBasis.Smooth
+import TauCeti.Geometry.Manifold.FiberBundle.Principal
+public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.Fiber
+public import TauCeti.Geometry.Manifold.Instances.Unitary
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Smoothness of the unitary frame bundle

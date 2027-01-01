@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.ZMod.TrivialAction
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.Corestriction
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.TrivialZMod
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.DimensionShifting
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.OpenSubgroup
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import TauCeti.Data.ZMod.TrivialAction
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.Corestriction
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.TrivialZMod
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.DimensionShifting
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.OpenSubgroup
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
 import TauCeti.NumberTheory.ClassFieldTheory.FiniteCohomology.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.RootsOfUnity
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.FieldTheory.GaloisCohomology.Coefficients
+import TauCeti.Topology.Algebra.GroupAction.Discrete
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
+public import TauCeti.Topology.Algebra.Group.Basic
 
 /-!
 # Local Tate duality for finite Galois modules

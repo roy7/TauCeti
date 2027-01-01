@@ -10,6 +10,9 @@ public import TauCeti.FieldTheory.FunctionField.RiemannRoch.SectionRing.Basic
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.GradedMap
 
 import TauCeti.Algebra.Polynomial.Eval.Degree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Section rings twisted by an automorphism and a multiplier

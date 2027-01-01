@@ -6,14 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Basis
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Basis
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Orbit.Weight
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Basis
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Orbit.Weight
 public import TauCeti.Algebra.Module.IntegralOrbit
 import Mathlib.LinearAlgebra.Eigenspace.Minpoly
 import TauCeti.Algebra.Lie.Basis.Cartan
 import TauCeti.Algebra.Lie.Sl2.Straightening
 import TauCeti.Data.List.Finite
 import TauCeti.LinearAlgebra.Eigenspace.Binomial
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Torus.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Kostant orbit of a highest-weight vector

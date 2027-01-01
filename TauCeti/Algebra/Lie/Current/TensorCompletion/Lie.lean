@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.TensorCompletion.Basic
-public import TauCeti.Algebra.Lie.HahnModule.Topology
+import TauCeti.Algebra.Lie.HahnModule.Topology
 public import Mathlib.Algebra.Lie.TransferInstance
 import TauCeti.Algebra.Lie.BaseChange.HahnModule
+public import TauCeti.Algebra.Lie.HahnModule.Basic
 
 /-!
 # The Lie bracket on completed tensor currents

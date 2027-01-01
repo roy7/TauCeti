@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Puiseux.RootDifference.Nonmonic
-public import TauCeti.Analysis.Analytic.Laurent.Conjugation
+import TauCeti.Analysis.Polynomial.Puiseux.RootDifference.Nonmonic
+import TauCeti.Analysis.Analytic.Laurent.Conjugation
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Analysis.Analytic.Constructions
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Conjugation-compatible Laurent forms of root differences

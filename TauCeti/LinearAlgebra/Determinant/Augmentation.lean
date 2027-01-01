@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Determinant.Comp.Basic
 public import TauCeti.LinearAlgebra.Prod
 import TauCeti.LinearAlgebra.Exact
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # The determinant line of a map augmented by finitely many linear conditions

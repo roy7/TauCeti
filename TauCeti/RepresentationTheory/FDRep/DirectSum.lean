@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.FDRep.Basic
-public import TauCeti.RepresentationTheory.Rep.DirectSum.Basic
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.Rep.DirectSum.Basic
+public import Mathlib.RepresentationTheory.FDRep
+import TauCeti.RepresentationTheory.Intertwining
 
 /-!
 # Morphisms into finite direct sums in `FDRep`

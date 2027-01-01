@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Retract
+import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Retract
+public import TauCeti.Topology.EuclideanNeighborhoodRetract
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
 
 /-!
 # Fixed points of path-connected group actions on spaces of nonzero Euler characteristic

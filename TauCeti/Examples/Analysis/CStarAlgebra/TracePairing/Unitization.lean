@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.TracePairing.Unitization
 public import TauCeti.Examples.Analysis.CStarAlgebra.TracePairing.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Checks for the trace pairing with the nonunital `K₀`-group

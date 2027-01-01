@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Subinterval.Basic
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Subinterval.Basic
+public import TauCeti.Analysis.ODE.DiracSystem.Scattering
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Checks for the scattering data of a Dirac subinterval

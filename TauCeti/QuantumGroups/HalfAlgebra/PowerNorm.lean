@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.HalfAlgebra.Normalization
+import TauCeti.QuantumGroups.HalfAlgebra.Normalization
 public import TauCeti.QuantumGroups.HalfAlgebra.SkewDerivative.Kernel
-public import TauCeti.QuantumGroups.QuantumInteger.Factorial
+import TauCeti.QuantumGroups.QuantumInteger.Factorial
 import TauCeti.Algebra.Field.Basic
 
 /-!

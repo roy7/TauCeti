@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Pregluing.Cokernel
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Pregluing.Cokernel
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Sobolev
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Pregluing
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Pregluing.InputEnd
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # The linearized operator along the capped input-exchange family pre-glued at an end is onto

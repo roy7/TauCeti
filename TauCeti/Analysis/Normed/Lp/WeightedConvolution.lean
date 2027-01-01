@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Matrix.Normed
 public import TauCeti.Analysis.Normed.Lp.MapCLM
-public import TauCeti.Analysis.Normed.Operator.Compact.Basic
+import TauCeti.Analysis.Normed.Operator.Compact.Basic
 import Mathlib.Analysis.Normed.Ring.InfiniteSum
 import Mathlib.LinearAlgebra.Dimension.Finite
 import Mathlib.Topology.Algebra.InfiniteSum.Order
@@ -15,6 +15,8 @@ import TauCeti.Analysis.Matrix.Normed
 import TauCeti.Analysis.Normed.Module.InfiniteSum
 import TauCeti.Analysis.Normed.Operator.Compact.Finite.Rank
 import TauCeti.Topology.Algebra.InfiniteSum.DiscreteConvolution
+import TauCeti.Analysis.Normed.Lp.Basic
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 
 /-!
 # Weighted matrix convolution and Hankel operators

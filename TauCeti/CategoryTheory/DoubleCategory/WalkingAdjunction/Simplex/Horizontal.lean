@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Horizontal
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Horizontal
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Faithful
+public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Simplex
+public import Mathlib.AlgebraicTopology.SimplexCategory.Augmented.Monoidal
 
 /-!
 # Realization of horizontal composition in the positive hom-category

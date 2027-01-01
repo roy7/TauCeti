@@ -9,9 +9,11 @@ public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 public import Mathlib.Data.Set.Card
 public import Mathlib.LinearAlgebra.Dimension.Finrank
-public import TauCeti.AlgebraicTopology.SimplicialComplex.InducedChainMap
+import TauCeti.AlgebraicTopology.SimplicialComplex.InducedChainMap
 public import TauCeti.AlgebraicTopology.SimplicialComplex.OrderComplex.Basic
 import TauCeti.Algebra.Homology.EulerCharacteristic.ChainComplex
+public import TauCeti.AlgebraicTopology.SimplicialComplex.ChainComplex
+import Mathlib.LinearAlgebra.Dimension.DivisionRing
 
 /-!
 # The Euler characteristic, the Euler–Poincaré formula, and positive and negative simplices

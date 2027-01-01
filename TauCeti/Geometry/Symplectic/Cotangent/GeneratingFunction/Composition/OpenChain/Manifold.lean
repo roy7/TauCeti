@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Composition.Manifold
+import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Composition.Manifold
 import TauCeti.Analysis.Calculus.ContDiff.Differentiable
 import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Composition.OpenChain
 import TauCeti.Geometry.Manifold.ContMDiff.Defs
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.GeneratedMap
+public import TauCeti.Geometry.Manifold.Morse.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Elimination of the internal vertices of an open chain of three generating functions on manifolds

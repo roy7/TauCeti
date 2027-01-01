@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Choi
+import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Choi
 public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.EuclideanCLM
 public import TauCeti.Analysis.CStarAlgebra.Stinespring.Uniqueness
 public import TauCeti.LinearAlgebra.Matrix.Block.Congruence
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.LinearAlgebra.Matrix.Kronecker.Basic
 import TauCeti.LinearAlgebra.Matrix.TensorProduct
+public import TauCeti.Analysis.CStarAlgebra.Kraus
 
 /-!
 # Kraus decompositions as Stinespring dilations

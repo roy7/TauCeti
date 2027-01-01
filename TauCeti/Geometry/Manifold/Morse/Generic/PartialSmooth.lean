@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Generic.Inequalities
+import TauCeti.Geometry.Manifold.Morse.Generic.Inequalities
 import TauCeti.Geometry.Manifold.ContMDiff.SublevelExtension
 import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Topology
+public import TauCeti.Geometry.Manifold.Morse.Basic
+public import TauCeti.Geometry.Manifold.RegularValue
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Morse functions with the sublevels of a function smooth below a level

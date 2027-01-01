@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Kaehler.Polynomial
-public import TauCeti.RingTheory.Polynomial.CyclicInvariants.Basic
+import TauCeti.RingTheory.Kaehler.Polynomial
+import TauCeti.RingTheory.Polynomial.CyclicInvariants.Basic
+public import Mathlib.RingTheory.Unramified.Locus
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 
 /-!
 # Differentials of the cyclic normal-coordinate quotient

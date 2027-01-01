@@ -13,6 +13,7 @@ import TauCeti.RingTheory.DedekindDomain.AdicValuation.Semilocal
 import TauCeti.RingTheory.NormTrace.Pi
 import TauCeti.Topology.Algebra.Group.Units
 import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.Topology.Algebra.ValuationSubring
 
 /-!
 # The local factors of the integral `p`-adic algebra

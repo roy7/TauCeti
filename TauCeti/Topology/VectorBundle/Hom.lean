@@ -9,7 +9,7 @@ public import Mathlib.Topology.VectorBundle.Constructions
 public import Mathlib.Topology.VectorBundle.Hom
 public import Mathlib.Topology.VectorBundle.FiniteDimensional
 public import TauCeti.Topology.VectorBundle.Coordinates
-public import TauCeti.Topology.VectorBundle.RestrictScalars
+import TauCeti.Topology.VectorBundle.RestrictScalars
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Topology.VectorBundle.Trivialization

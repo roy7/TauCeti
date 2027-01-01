@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Character.Twist
-public import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.Character.Twist
+import TauCeti.RepresentationTheory.Intertwining
 public import TauCeti.RepresentationTheory.LinearCharacter.Eigenspace
-public import TauCeti.RepresentationTheory.LinearCharacter.WeightSpace
+import TauCeti.RepresentationTheory.LinearCharacter.WeightSpace
+public import TauCeti.RepresentationTheory.WeightSpace
 
 /-!
 # Intertwining maps between tensor products of lines

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Projectivization
-public import TauCeti.Geometry.Manifold.Morse.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Projectivization
+import TauCeti.Geometry.Manifold.Morse.LocalDiffeomorph
 public import TauCeti.Geometry.Manifold.Morse.Perfect
+public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Basic
+public import TauCeti.Topology.ComplexProjectiveSpace.Projectivization
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The moment Morse function on the sphere-quotient model of `CPⁿ`

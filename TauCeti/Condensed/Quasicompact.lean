@@ -9,11 +9,13 @@ public import Mathlib.Condensed.EffectiveEpi
 public import Mathlib.Condensed.Epi
 public import Mathlib.Condensed.Functors
 public import Mathlib.Topology.Category.Stonean.Basic
-public import TauCeti.CategoryTheory.EffectiveEpi.Extensive
-public import TauCeti.CategoryTheory.Sites.EpiMono
-public import TauCeti.CategoryTheory.Sites.Subcanonical
-public import TauCeti.CategoryTheory.Topos.Quasicompact.Sheaf
-public import TauCeti.Condensed.Colimits
+import TauCeti.CategoryTheory.EffectiveEpi.Extensive
+import TauCeti.CategoryTheory.Sites.EpiMono
+import TauCeti.CategoryTheory.Sites.Subcanonical
+import TauCeti.CategoryTheory.Topos.Quasicompact.Sheaf
+import TauCeti.Condensed.Colimits
+public import TauCeti.CategoryTheory.Topos.Quasicompact
+import TauCeti.CategoryTheory.Limits.Shapes.Products
 
 /-!
 # Quasicompact and quasiseparated condensed sets

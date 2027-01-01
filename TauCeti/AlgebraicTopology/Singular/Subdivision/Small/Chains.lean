@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Endomorphism
-public import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Basic
+import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Basic
 public import TauCeti.AlgebraicTopology.Singular.Subdivision.Subcomplex
-public import TauCeti.AlgebraicTopology.Singular.Subspace
+import TauCeti.AlgebraicTopology.Singular.Subspace
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Singular chains subordinate to an open cover

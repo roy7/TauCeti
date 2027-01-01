@@ -10,6 +10,7 @@ import TauCeti.LinearAlgebra.Matrix.Diagonal
 import TauCeti.LinearAlgebra.Matrix.Divisibility
 import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.Root.Lemma
 import TauCeti.RingTheory.MvPolynomial.Rescale
+import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.Parahoric
 
 /-!
 # Halfway lattices of a Frobenius cycle

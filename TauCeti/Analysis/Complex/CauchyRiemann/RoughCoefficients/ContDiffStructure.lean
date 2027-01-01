@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.HigherOrder.Basic
-public import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Invariance
+import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.HigherOrder.Basic
+import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Invariance
 import Mathlib.Analysis.InnerProductSpace.EuclideanDist
 import TauCeti.Analysis.Complex.CauchyRiemann.NormalDerivative
-import TauCeti.Analysis.Complex.CauchyRiemann.Weak
+public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
 import TauCeti.Analysis.RCLike.OperatorNorm
 import TauCeti.Data.ENNReal.Holder
+import TauCeti.Analysis.Sobolev.Local.Basic
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # `C¹` solutions of the Cauchy–Riemann equation for a `C¹` complex structure

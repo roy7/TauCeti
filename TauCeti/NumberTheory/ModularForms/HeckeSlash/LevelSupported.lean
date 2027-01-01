@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.QExpansion
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.QExpansion
 
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.DoubleCoset
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Invariance
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Hecke operators at an index supported on the level

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 public import TauCeti.LowDimTopology.Heegaard.AddBasepoint
-public import TauCeti.LowDimTopology.Heegaard.AlphaComponent
+import TauCeti.LowDimTopology.Heegaard.AlphaComponent
 public import TauCeti.LowDimTopology.Heegaard.BetaComponent
 
 /-!

@@ -8,8 +8,11 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.InfiniteHaar
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
-public import TauCeti.MeasureTheory.Measure.Haar.ArchimedeanMultHaar
+import TauCeti.MeasureTheory.Measure.Haar.ArchimedeanMultHaar
 import TauCeti.MeasureTheory.Measure.Haar.Unique
+import TauCeti.MeasureTheory.Constructions.Polish.Units
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The infinite ideles in the coordinates of a CM type

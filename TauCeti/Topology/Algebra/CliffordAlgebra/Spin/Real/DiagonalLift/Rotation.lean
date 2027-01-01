@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.DiagonalLift.Basic
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Rotation
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.DiagonalLift.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Rotation
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.DiagonalLift.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Rotation
+import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Topology.Path
 
 /-!
 # Closed full-turn rotation loop for the compact real diagonal Spin lift

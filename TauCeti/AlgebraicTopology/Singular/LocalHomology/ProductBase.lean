@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LivesOver
-public import TauCeti.AlgebraicTopology.Singular.Excision
-public import TauCeti.AlgebraicTopology.Singular.Triple
+import TauCeti.AlgebraicTopology.Singular.Excision
+import TauCeti.AlgebraicTopology.Singular.Triple
 import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Sequence.Left
 import TauCeti.AlgebraicTopology.Cohomology.Local.Basic
 import TauCeti.Topology.Homeomorph.Prod

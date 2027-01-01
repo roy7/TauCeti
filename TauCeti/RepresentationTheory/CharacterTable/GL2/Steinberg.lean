@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Bruhat
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Bruhat
 public import TauCeti.RepresentationTheory.Augmentation.Basic
 public import TauCeti.RepresentationTheory.CharacterTable.GL2.PrincipalSeries.Basic
-public import TauCeti.RepresentationTheory.Induction.Character
-public import TauCeti.RepresentationTheory.Induction.DoubleCosetPairing
+import TauCeti.RepresentationTheory.Induction.Character
+import TauCeti.RepresentationTheory.Induction.DoubleCosetPairing
+public import TauCeti.RepresentationTheory.CharacterTable.Pairing
+import TauCeti.RepresentationTheory.Induction.Permutation
+import TauCeti.RepresentationTheory.FDRep.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Steinberg representation of `GL₂(𝔽_q)`

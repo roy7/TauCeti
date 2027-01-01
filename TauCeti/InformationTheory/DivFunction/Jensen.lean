@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.Average
-public import TauCeti.InformationTheory.DivFunction.RealFun
+import TauCeti.InformationTheory.DivFunction.RealFun
 
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
+public import TauCeti.InformationTheory.DivFunction.Basic
 
 /-!
 # Jensen's inequality for divergence functions

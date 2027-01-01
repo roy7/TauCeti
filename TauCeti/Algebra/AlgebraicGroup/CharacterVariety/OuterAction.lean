@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.CharacterVariety.Basic
 public import TauCeti.GroupTheory.Automorphism.Outer.Basic
-public import TauCeti.Topology.Algebra.ConstMulAction.HomeomorphHom
+import TauCeti.Topology.Algebra.ConstMulAction.HomeomorphHom
 
 /-!
 # The outer automorphism group acts on the character variety

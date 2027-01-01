@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Cobar.Scaling
-public import TauCeti.Algebra.Homology.Homotopy
+import TauCeti.Algebra.Homology.Homotopy
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
 import TauCeti.AlgebraicTopology.CosimplicialObject.Homotopy
 import TauCeti.AlgebraicTopology.SimplicialObject.Cylinder
+import TauCeti.AlgebraicTopology.AlternatingCofaceMapComplex
+public import Mathlib.Algebra.Homology.Homotopy
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Scaling homotopy on the Weierstrass cobar complex

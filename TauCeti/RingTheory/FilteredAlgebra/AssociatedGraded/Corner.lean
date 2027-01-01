@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Map
+import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Map
 public import TauCeti.RingTheory.Idempotents.Corner.Grading
+public import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Rees
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Associated gradeds of central corners

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.PolynomialMemLp
-public import TauCeti.Probability.Moments.Determinacy
+import TauCeti.MeasureTheory.Function.PolynomialMemLp
+import TauCeti.Probability.Moments.Determinacy
 public import Mathlib.Analysis.RCLike.Basic
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import Mathlib.MeasureTheory.VectorMeasure.WithDensity
 public import Mathlib.Probability.Moments.IntegrableExpMul
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Vanishing moments force a function to be zero

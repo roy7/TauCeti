@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Geometry.Manifold.Instances.AddCircle
 public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Basic
-public import TauCeti.Geometry.Symplectic.Standard.Compatible
+import TauCeti.Geometry.Symplectic.Standard.Compatible
 import TauCeti.Geometry.Manifold.Immersion.Differential
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The figure-eight Lagrangian immersion of the circle

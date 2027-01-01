@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Bicategory.Adjunction.Pseudofunctor
-public import TauCeti.CategoryTheory.Bicategory.Adj.Basic
+import TauCeti.CategoryTheory.Bicategory.Adj.Basic
 
 /-!
 # Pseudofunctors on specified adjunctions

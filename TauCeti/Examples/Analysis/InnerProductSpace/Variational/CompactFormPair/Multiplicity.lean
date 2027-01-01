@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.Multiplicity
+import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.Multiplicity
 public import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.SuccessiveMinima
 public import TauCeti.Examples.Analysis.InnerProductSpace.Variational.CompactFormPair.Basic
 public import TauCeti.Examples.Analysis.InnerProductSpace.Variational.WeightedPair.Sum
+public import TauCeti.Analysis.InnerProductSpace.Variational.Spectrum
 
 /-!
 # Checks for the ordered eigenbasis in finite dimension

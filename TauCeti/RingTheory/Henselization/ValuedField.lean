@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Valuation.ValuationSubring
-public import TauCeti.RingTheory.Henselization.ValuationRing
+import TauCeti.RingTheory.Henselization.ValuationRing
 public import TauCeti.RingTheory.Valuation.ValuationSubring
 import TauCeti.RingTheory.Henselian.Quotient
 import TauCeti.RingTheory.Henselization.IndEtale
 import TauCeti.RingTheory.Henselization.Local
+public import TauCeti.RingTheory.Henselization.Normal
+public import Mathlib.RingTheory.Henselian
+public import Mathlib.Algebra.GCDMonoid.IntegrallyClosed
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The henselization of a valued field

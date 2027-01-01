@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.FreeLoop
+import TauCeti.AlgebraicTopology.FundamentalGroup.FreeLoop
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Character
 public import TauCeti.Topology.PathSpace.Moore.Comparison.FundamentalGroup
+public import TauCeti.Topology.PathSpace.Moore.FreeLoop
+public import TauCeti.Topology.Circle.Loop
 
 /-!
 # The orientation sign of a free loop

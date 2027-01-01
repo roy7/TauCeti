@@ -11,6 +11,8 @@ public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.SetTheory.Cardinal.Finite
 import TauCeti.Combinatorics.Enumerative.Partition.FiniteSupport
 import TauCeti.RingTheory.Polynomial.Monic.Factorization
+import TauCeti.Combinatorics.Enumerative.Partition.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Families of partitions indexed by monic irreducible polynomials

@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.RealClosed.Sign
-public import TauCeti.Data.Finset.Max
+import TauCeti.Algebra.Polynomial.RealClosed.Sign
+import TauCeti.Data.Finset.Max
 public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.QuantifierElimination
 public import TauCeti.ModelTheory.OMinimal.FirstOrder
 import Mathlib.FieldTheory.IsRealClosed.Real
 import TauCeti.Geometry.RealAlgebraic.CAD.Existence
+import TauCeti.MeasureTheory.SetAlgebra
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # The semialgebraic o-minimal structure

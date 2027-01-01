@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Category.TopPair
-public import TauCeti.Topology.Category.TopPair.Quotient
+import TauCeti.Topology.Category.TopPair
+import TauCeti.Topology.Category.TopPair.Quotient
 public import TauCeti.Topology.VectorBundle.SphereBundle.Basic
 
 /-!

@@ -11,6 +11,9 @@ import TauCeti.Analysis.Fourier.HaagerupZsido.Fourier
 import TauCeti.Analysis.Fourier.HaagerupZsido.Mass
 import TauCeti.Analysis.InnerProductSpace.BorelCalculus.FiniteResolution
 import TauCeti.Analysis.InnerProductSpace.OrthogonalFamily
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The pairwise Sylvester bound in operator norm, in every dimension

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.OpenSubgroup
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.OpenSubgroup
 
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Finite-order Hecke characters

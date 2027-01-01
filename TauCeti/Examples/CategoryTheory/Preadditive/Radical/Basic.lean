@@ -15,6 +15,29 @@ public import TauCeti.CategoryTheory.AlmostSplit.Components
 public import TauCeti.CategoryTheory.Preadditive.VonNeumannRegular
 public import TauCeti.CategoryTheory.Semisimple.EndRing
 public import TauCeti.Examples.CategoryTheory.Preadditive.Radical.HaradaSai
+import TauCeti.CategoryTheory.Exact.YonedaExt.AlmostSplit
+import TauCeti.CategoryTheory.AlmostSplit.Minimal
+import TauCeti.CategoryTheory.Exact.Bicartesian
+import TauCeti.CategoryTheory.Abelian.CommSq.Basic
+import TauCeti.CategoryTheory.AlmostSplit.Uniqueness
+import TauCeti.Algebra.Homology.ShortComplex.LocalEnd
+import TauCeti.CategoryTheory.AlmostSplit.Irreducible.Basic
+import TauCeti.Algebra.Category.FGModuleCat.HaradaSai
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Biproduct
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Iso
+import TauCeti.CategoryTheory.Simple.Basic
+import TauCeti.CategoryTheory.Abelian.Injective.Basic
+import TauCeti.CategoryTheory.Preadditive.Endomorphism
+import TauCeti.Algebra.Category.ModuleCat.FiniteLength.Basic
+import TauCeti.Algebra.Category.ModuleCat.Quotient
+import TauCeti.CategoryTheory.Exact.Biproduct
+import TauCeti.CategoryTheory.ObjectProperty.Biproducts
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.CategoryTheory.Limits.Shapes.Kernels
+import TauCeti.Algebra.Module.SpanRank
 
 /-!
 # Tests: the radical of `mod k` and of `mod R` for a square-zero maximal ideal

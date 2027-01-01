@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Function.Holder
 public import TauCeti.MeasureTheory.Function.Lp.Linfty.Algebra
-public import TauCeti.Probability.Ergodic.FixedSpace
+import TauCeti.Probability.Ergodic.FixedSpace
 import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
 
 /-!

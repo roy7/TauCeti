@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Exponential.Block
+import TauCeti.Analysis.Matrix.Exponential.Block
 public import Mathlib.LinearAlgebra.Matrix.Block
 public import Mathlib.Analysis.Calculus.DSlope
 import TauCeti.Analysis.Normed.Algebra.MatrixExponential
@@ -21,6 +21,10 @@ import Mathlib.Order.Interval.Set.OrdConnected
 import TauCeti.Analysis.RCLike.Basic
 public import TauCeti.Order.Interval.Set.Fin
 import TauCeti.Topology.Algebra.Module.Matrix
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+public import Mathlib.Analysis.Matrix.Normed
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The last-column coefficient of a triangular exponential

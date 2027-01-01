@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.Action.Paradoxical
-public import TauCeti.GroupTheory.FreeGroup.StartsWith
+import TauCeti.GroupTheory.FreeGroup.StartsWith
+public import Mathlib.GroupTheory.FreeGroup.Orbit
 
 /-!
 # The paradoxical decomposition of a free group

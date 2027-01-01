@@ -12,6 +12,7 @@ public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Section
 import TauCeti.AlgebraicGeometry.Morphisms.Epi
 import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Spectra of split square-zero extensions

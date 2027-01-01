@@ -8,6 +8,8 @@ module
 public import TauCeti.Combinatorics.PermutationTriple.AutomorphismOrder
 public import TauCeti.Combinatorics.PermutationTriple.EulerCharacteristic
 public import TauCeti.Combinatorics.PermutationTriple.Regular
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Invariants of isomorphism classes of permutation triples

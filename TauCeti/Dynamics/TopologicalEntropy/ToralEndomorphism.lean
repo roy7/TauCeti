@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Group.AddCircle.Basic
+import TauCeti.Analysis.Normed.Group.AddCircle.Basic
 public import TauCeti.Dynamics.Ergodic.ToralEndomorphism
-public import TauCeti.Dynamics.TopologicalEntropy.AdditiveBowen
+import TauCeti.Dynamics.TopologicalEntropy.AdditiveBowen
 import TauCeti.Dynamics.TopologicalEntropy.DynamicalDistance
 import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
+public import Mathlib.Dynamics.TopologicalEntropy.CoverEntropy
 
 /-!
 # Toral Bowen covering estimates in real coordinates

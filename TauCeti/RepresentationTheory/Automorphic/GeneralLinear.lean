@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Lie.Adjoint.Units.GeneralLinear
 public import TauCeti.RepresentationTheory.Automorphic.DerivedAction
+import TauCeti.Geometry.Lie.Exponential.Units.Compatibility
+public import TauCeti.Geometry.Lie.Exponential.Units.Basic
 
 /-!
 # Right differentiation of smooth functions of finite level on `GLₙ(ℝ) × D`

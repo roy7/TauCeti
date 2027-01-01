@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Semicontinuity.Basic
-public import TauCeti.Dynamics.Ergodic.InvariantProbabilities
+import TauCeti.Dynamics.Ergodic.InvariantProbabilities
 public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
 public import TauCeti.Dynamics.Expansive.EntropyExpansive
-public import TauCeti.Dynamics.Expansive.Flow.BowenBall
+import TauCeti.Dynamics.Expansive.Flow.BowenBall
 public import TauCeti.Dynamics.Flow.InvariantProbabilities.Basic
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.EntropyExpansive
+public import TauCeti.Dynamics.Expansive.Flow.Basic
+public import TauCeti.Dynamics.Flow.DynamicalDistance
 
 /-!
 # Entropy of the time maps of an expansive flow

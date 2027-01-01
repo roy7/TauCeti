@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PositiveDefinite.AddGroup
-public import TauCeti.LinearAlgebra.Matrix.PosSemidef
+import TauCeti.LinearAlgebra.Matrix.PosSemidef
 public import Mathlib.Basic.NNReal.Star
+import TauCeti.Analysis.PositiveDefinite.Function.Kernel
 
 /-!
 # Positive-definite functions on `[0, ∞) × V`

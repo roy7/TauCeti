@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Representation.InducedSocle
+import TauCeti.Algebra.AlgebraicGroup.Representation.InducedSocle
 public import TauCeti.Algebra.AlgebraicGroup.UpperUnitriangular.Scheme
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.BigCell.Open
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.LinearlyReductive.Basic
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.GeometricPoints
+import TauCeti.Algebra.Coalgebra.Comodule.Induced.BigCell
+public import TauCeti.Algebra.Coalgebra.Comodule.Induced.GroupLike
+public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.Algebra.Coalgebra.Convolution
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The big cell of `GLₙ` and the simple socle of its induced modules

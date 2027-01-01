@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Continuation.Connecting.ModuliSpace
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Constraint
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Constraint
 import TauCeti.Analysis.Normed.Module.ContinuousInverse
 import TauCeti.Analysis.Sobolev.Cylinder.WeakDeriv
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
@@ -18,6 +18,10 @@ import TauCeti.Geometry.Symplectic.Floer.Linearization.Truncation
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Decay
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.InfinitesimalTranslation
 import TauCeti.Topology.UniformSpace.UniformConvergence.Shift
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+public import TauCeti.Geometry.Symplectic.Floer.Pregluing
+public import TauCeti.Analysis.Sobolev.Cylinder.W1p
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # Gluing a Floer trajectory to a continuation cylinder

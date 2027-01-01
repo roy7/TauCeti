@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Order.Archimedean.Class
 public import Mathlib.Algebra.Order.Hom.MonoidWithZero
 public import Mathlib.GroupTheory.QuotientGroup.Basic
 public import Mathlib.Order.Quotient
-public import TauCeti.Algebra.Order.Group.Subgroup
+import TauCeti.Algebra.Order.Group.Subgroup
 import Mathlib.Algebra.Group.Subgroup.Order
 
 /-!

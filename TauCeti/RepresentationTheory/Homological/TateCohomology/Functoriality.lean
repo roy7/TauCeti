@@ -9,6 +9,7 @@ import TauCeti.RepresentationTheory.Homological.TateCohomology.DimensionShift
 public import Mathlib.RepresentationTheory.Homological.TateCohomology.Functoriality
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
 public import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Tate cohomology along an isomorphism of finite groups

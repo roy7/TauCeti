@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Product
-public import TauCeti.Algebra.Coalgebra.Convolution
+import TauCeti.Algebra.AlgebraicGroup.Product
+import TauCeti.Algebra.Coalgebra.Convolution
 
 import Mathlib.Algebra.Group.End
+public import TauCeti.Algebra.Bialgebra.Tensor.Product
+public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
 
 /-!
 # Conjugation in Hopf-algebra coordinates

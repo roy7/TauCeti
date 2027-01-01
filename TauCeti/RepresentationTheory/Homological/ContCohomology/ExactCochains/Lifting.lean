@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExactCochains.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ExactCochains.Basic
 import TauCeti.Topology.Discrete
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Functoriality
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Lifting continuous cochains along continuous sections

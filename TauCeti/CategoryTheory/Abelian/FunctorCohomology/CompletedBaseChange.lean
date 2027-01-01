@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.DerivedComplete
-public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.BaseChange
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.DerivedComplete
+import TauCeti.RingTheory.AdicCompletion.DerivedComplete.BaseChange
 
 import Mathlib.RingTheory.Regular.IsSMulRegular
 import TauCeti.Algebra.Category.ModuleCat.QuotSMulTop
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison
+public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Module.Basic
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+public import TauCeti.Algebra.Regular.SMul
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Completed base change for functor cohomology modulo `π`

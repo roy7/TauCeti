@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.Basic
+import TauCeti.Analysis.Sobolev.Local.Basic
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Analysis.Sobolev.WeakDeriv.ChainRule
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The chain rule for continuous local Sobolev maps

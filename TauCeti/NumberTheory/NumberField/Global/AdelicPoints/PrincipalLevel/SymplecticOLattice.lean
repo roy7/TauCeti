@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.SymplecticOLattice.Similitude
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.PrincipalLevel
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CompletedIdeal.Units
@@ -15,6 +15,8 @@ import TauCeti.Algebra.AlgebraicGroup.Hopf.IntPoints
 import TauCeti.Data.Nat.Prime.Basic
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.RingTheory.Ideal.Span.Basic
+import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Point.Action
 
 /-!
 # Principal congruence levels of the similitude group of a symplectic lattice

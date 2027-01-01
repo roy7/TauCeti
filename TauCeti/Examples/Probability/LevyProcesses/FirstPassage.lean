@@ -9,6 +9,7 @@ public import TauCeti.Probability.LevyProcesses.FirstPassage
 import TauCeti.Probability.LevyProcesses.Cauchy
 import TauCeti.Probability.LevyProcesses.Poisson.Basic
 import TauCeti.Probability.Process.MonotoneAE
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Examples: first-passage times of Lévy processes

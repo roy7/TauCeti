@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.BesselPotentialSpace
+import TauCeti.Analysis.Pseudodifferential.BesselPotentialSpace
 public import TauCeti.Analysis.Pseudodifferential.HomogeneousSymbol.Topology
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Basic
 public import TauCeti.Analysis.Pseudodifferential.Manifold.SymbolQuantization
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.Analysis.Sobolev.BesselPotential.LocalizedChangeOfVariables
 import TauCeti.Geometry.Manifold.Sobolev.ChartReading
+public import TauCeti.Geometry.Manifold.Sobolev.Completion
 
 /-!
 # Continuous quantization of principal symbols on a compact manifold

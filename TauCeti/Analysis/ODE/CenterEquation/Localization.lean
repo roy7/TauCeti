@@ -9,6 +9,8 @@ public import Mathlib.MeasureTheory.Integral.Bochner.Set
 public import TauCeti.Analysis.ODE.CenterEquation.WeightedSpace
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Calculus.BumpFunction.LinePartition
+import TauCeti.Analysis.Distribution.TestFunction.SmulLeft
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 
 /-!
 # Splicing estimates for operators between the weighted spaces of a degenerate end

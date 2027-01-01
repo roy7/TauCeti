@@ -7,11 +7,14 @@ module
 
 public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 public import Mathlib.CategoryTheory.Generator.Basic
-public import TauCeti.Algebra.Homology.DerivedCategory.TStructure
-public import TauCeti.CategoryTheory.Triangulated.HomotopyLimit
+import TauCeti.Algebra.Homology.DerivedCategory.TStructure
+import TauCeti.CategoryTheory.Triangulated.HomotopyLimit
 import TauCeti.Algebra.Homology.DerivedCategory.Separating
 import TauCeti.Algebra.Homology.Ext.Basic
 import TauCeti.CategoryTheory.Functor.InverseSystem
+public import TauCeti.CategoryTheory.Preadditive.Tower.Difference
+public import Mathlib.Algebra.Homology.DerivedCategory.TStructure
+public import Mathlib.CategoryTheory.Triangulated.TStructure.TruncLTGE
 
 /-!
 # Compatible towers in the derived category under a bound on the projective dimension

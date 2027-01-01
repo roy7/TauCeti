@@ -8,7 +8,7 @@ module
 public import TauCeti.RingTheory.Derivation.ExtDeriv
 import TauCeti.LinearAlgebra.ExteriorAlgebra.BaseChange
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
-import TauCeti.LinearAlgebra.ExteriorAlgebra.Derivation.Basic
+public import TauCeti.LinearAlgebra.ExteriorAlgebra.Derivation.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
 

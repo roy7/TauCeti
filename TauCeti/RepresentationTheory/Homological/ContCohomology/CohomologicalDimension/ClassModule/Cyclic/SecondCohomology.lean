@@ -7,12 +7,14 @@ module
 
 public import Mathlib.GroupTheory.PGroup
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Basic
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
 import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Transfer.StrictDimension
 import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteCyclic
 import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.MaximalProP
 import TauCeti.Algebra.GroupAction.TypeTags
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Transfer.Basic
+import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # The class of the pro-p class module generates `H²` for a cyclic quotient

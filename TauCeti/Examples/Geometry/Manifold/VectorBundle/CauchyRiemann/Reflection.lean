@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Reflection
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Trivial.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Trivial.Basic
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+public import Mathlib.Geometry.Manifold.Algebra.Structures
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Complex conjugation of the scalar Cauchy–Riemann operator

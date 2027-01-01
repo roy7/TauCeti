@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
-public import TauCeti.AlgebraicGeometry.Grassmannian.Proper
+import TauCeti.AlgebraicGeometry.Grassmannian.Proper
 public import TauCeti.RingTheory.Grassmannian.Prod
+public import TauCeti.AlgebraicGeometry.Grassmannian.Points
+import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
 
 /-!
 # The direct-sum morphism of Grassmannian schemes

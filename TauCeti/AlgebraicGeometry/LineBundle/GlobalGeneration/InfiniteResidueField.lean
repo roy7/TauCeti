@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Basic
 import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus.FiniteSet
 import TauCeti.Topology.KrullDimension.Irreducible
+import TauCeti.Topology.NoetherianSpace.ClosedPoints
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Globally generated line bundles over a local ring with infinite residue field

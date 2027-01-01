@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Calculus.DifferentialForm.SliceMoment
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Rescaling
 public import TauCeti.RingTheory.Polynomial.PrescribedPowerSums
 import TauCeti.Analysis.Complex.Wirtinger.NewtonIdentities
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The normal Cauchy–Riemann operator of a complex normal line and its moment defects

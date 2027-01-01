@@ -11,6 +11,7 @@ import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.GaussBonnet
 import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Height
 import TauCeti.Analysis.Complex.UpperHalfPlane.SemicircleHeight
 import TauCeti.Data.Fin.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 
 /-!
 # Truncating a convex polygon at its ideal vertices

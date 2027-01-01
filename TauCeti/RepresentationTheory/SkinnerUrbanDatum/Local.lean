@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Charpoly
+import TauCeti.RepresentationTheory.Charpoly
 public import TauCeti.RepresentationTheory.SkinnerUrbanDatum.Basic
 import TauCeti.Algebra.Polynomial.Degree.Map
 import TauCeti.LinearAlgebra.Charpoly.Trace
 import TauCeti.RepresentationTheory.Intertwining
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Local data of the Skinner–Urban lattice datum

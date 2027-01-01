@@ -12,6 +12,7 @@ public import Mathlib.RingTheory.Valuation.ValuationRing
 import TauCeti.RingTheory.Perfectoid.Untilt
 import TauCeti.RingTheory.AdicCompletion.Perfection
 import TauCeti.RingTheory.Valuation.AdicSeparated
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The maximal ideal of a local tilt

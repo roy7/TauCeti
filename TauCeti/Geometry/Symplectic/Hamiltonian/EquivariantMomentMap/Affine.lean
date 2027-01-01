@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
 public import TauCeti.RepresentationTheory.Affine
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The affine coadjoint action of a moment map

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AffineSpace.Basic
+import TauCeti.AlgebraicGeometry.AffineSpace.Basic
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic
 import TauCeti.AlgebraicGeometry.AffineSpace.Line
+public import Mathlib.AlgebraicGeometry.AffineSpace
 
 /-!
 # The relative affine line inside the relative projective line

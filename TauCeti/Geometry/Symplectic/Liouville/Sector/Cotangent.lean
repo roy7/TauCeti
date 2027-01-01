@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Map
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
 public import TauCeti.Geometry.Symplectic.Liouville.Sector.Inclusion
 import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Lift
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Inclusions of cotangent bundles

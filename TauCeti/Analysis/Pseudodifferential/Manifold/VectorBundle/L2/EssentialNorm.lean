@@ -13,6 +13,9 @@ import TauCeti.Analysis.Normed.Operator.Compact.Compression
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FiniteRank
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2.Fredholm
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Positivity
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The principal symbol as the distance to the compact operators

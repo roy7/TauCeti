@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.TemperedDistribution.Convolution
-public import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
-public import TauCeti.Analysis.Fourier.Torus.SchwartzMultiplier
+import TauCeti.Analysis.Distribution.TemperedDistribution.Convolution
+import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
+import TauCeti.Analysis.Fourier.Torus.SchwartzMultiplier
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.Analysis.Fourier.Monomial
 import TauCeti.Analysis.Fourier.Torus.Decay
 import TauCeti.Analysis.Fourier.Torus.FourierCoeff
 import TauCeti.Topology.Instances.AddCircle.UnitAddTorus
 import TauCeti.MeasureTheory.Integral.BoundedContinuousFunction
+public import TauCeti.Analysis.InnerProductSpace.Euclidean.IntegerPoints
+public import Mathlib.Analysis.Distribution.FourierMultiplier
+public import TauCeti.MeasureTheory.Function.Lp.BoundedContinuous
+public import Mathlib.Analysis.Fourier.AddCircleMulti
 
 /-!
 # Transference of Schwartz Fourier multipliers from `ℝᵈ` to the torus

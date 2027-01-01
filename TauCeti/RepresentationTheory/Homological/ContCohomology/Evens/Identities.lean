@@ -9,9 +9,10 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestrict
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Character
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.IndexTwoNorm
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Norm.OfRestriction
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Polarization
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Restriction
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Norm.OfRestriction
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Polarization
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Restriction
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The index-two Evens identities on canonical cohomology

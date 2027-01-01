@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Basic
+import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Basic
 public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.HomGroupoid
 public import TauCeti.CategoryTheory.Sites.Descent.Gerbe.LocalCovers
-public import TauCeti.CategoryTheory.Sites.Descent.Modification
+import TauCeti.CategoryTheory.Sites.Descent.Modification
 public import Mathlib.CategoryTheory.Limits.Shapes.IsTerminal
+public import TauCeti.CategoryTheory.Sites.Descent.StrongTrans
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Evaluation of band-preserving transformations at a neutralization

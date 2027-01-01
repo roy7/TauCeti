@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
-public import TauCeti.RingTheory.RootsOfUnity.Finite
+import TauCeti.RingTheory.RootsOfUnity.Finite
 
 /-!
 # Roots of unity of order dividing `q - 1` in a finite field

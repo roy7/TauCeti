@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Incompressible.LinearStokes.Convolution
+import TauCeti.Analysis.PDE.Incompressible.LinearStokes.Convolution
 public import TauCeti.Analysis.Sobolev.BesselPotential.Energy.Basic
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.Lp.Basic
+public import TauCeti.Analysis.PDE.Incompressible.LinearStokes
+import TauCeti.Analysis.PDE.Incompressible.Convolution
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The `Hˢ` energy estimate for the linear Stokes system

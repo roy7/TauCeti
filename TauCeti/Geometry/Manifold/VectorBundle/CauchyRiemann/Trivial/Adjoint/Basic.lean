@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Adjoint.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Trivial.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Adjoint.Difference
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The formal adjoint of the Cauchy–Riemann operator on functions

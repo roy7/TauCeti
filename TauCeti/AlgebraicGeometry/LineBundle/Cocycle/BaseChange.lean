@@ -6,7 +6,8 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Cocycle
-public import TauCeti.AlgebraicGeometry.BaseChangeSection
+import TauCeti.AlgebraicGeometry.BaseChangeSection
+public import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Descent of unit cocycles along base change

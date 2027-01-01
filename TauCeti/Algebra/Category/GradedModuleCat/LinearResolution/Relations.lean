@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.Head
-public import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Basic
 public import TauCeti.Algebra.Homology.Ext.ProjectivePresentation.Basic
 import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
+public import TauCeti.Algebra.Module.GradedModule.Resolution
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Generating degrees of higher syzygies

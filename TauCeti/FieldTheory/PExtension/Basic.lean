@@ -7,8 +7,8 @@ module
 
 public import Mathlib.FieldTheory.Relrank
 public import Mathlib.Order.Minimal
-public import TauCeti.FieldTheory.IntermediateField.Adjoin.Finrank
-public import TauCeti.FieldTheory.IntermediateField.ScalarTower
+import TauCeti.FieldTheory.IntermediateField.Adjoin.Finrank
+import TauCeti.FieldTheory.IntermediateField.ScalarTower
 public import TauCeti.NumberTheory.PNumber
 import Mathlib.Order.Zorn
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Basic

@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.ProjectiveLine.PointedPrestable
+import TauCeti.AlgebraicGeometry.Curves.ProjectiveLine.PointedPrestable
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Scaling
+public import TauCeti.AlgebraicGeometry.Curves.ProjectiveLine.Prestable
+public import TauCeti.AlgebraicGeometry.Curves.PointedPrestable.Category
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Smooth
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The automorphism group of `(ℙ¹; 0, ∞)` is infinite

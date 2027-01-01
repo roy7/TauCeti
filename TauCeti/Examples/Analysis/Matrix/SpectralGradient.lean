@@ -10,6 +10,9 @@ public import TauCeti.Analysis.Matrix.Eigenvalues.SpectralGradient
 public import TauCeti.Examples.Analysis.Matrix.SpectralFunction
 import Mathlib.Analysis.Calculus.Deriv.Abs
 import TauCeti.Analysis.Calculus.FDeriv.Pi.Basic
+import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The gradient of spectral functions on `2 × 2` matrices

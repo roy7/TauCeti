@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.DG.Opposite.Continuation.RankOneTwist
-public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Square
+import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Square
 public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Twisted
 import TauCeti.Algebra.Homology.HomologicalComplex.HomologyMapComp
+public import TauCeti.Geometry.Manifold.Morse.DG.Cell.Evaluation
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Continuation naturality of twisted Umkehr maps

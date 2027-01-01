@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Algebra.Star.Basic
 public import TauCeti.RingTheory.CentralIdempotent
-public import TauCeti.RingTheory.Semisimple.Star.Isotypic
+import TauCeti.RingTheory.Semisimple.Star.Isotypic
 public import TauCeti.RingTheory.Semisimple.Trace.Reduced
 
 import Mathlib.Algebra.Star.Center
 import TauCeti.RingTheory.Semisimple.Star.Basic
+import TauCeti.RingTheory.Semisimple.CenterDimension
+import TauCeti.Algebra.Star.Basic
+import Mathlib.RingTheory.FiniteLength
 
 /-!
 # Positive involutions

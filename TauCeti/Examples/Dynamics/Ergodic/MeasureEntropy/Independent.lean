@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.Basic
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Independent
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Independent
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Worked example: the swap on two points

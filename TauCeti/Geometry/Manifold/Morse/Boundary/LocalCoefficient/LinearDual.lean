@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient.PoincareDuality
 import TauCeti.Algebra.Ring.NegOnePow
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Morse cochains with values in `L^∨` and the dual of the Morse complex

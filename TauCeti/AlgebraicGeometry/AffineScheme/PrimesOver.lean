@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 public import Mathlib.RingTheory.Ideal.Over
+public import Mathlib.AlgebraicGeometry.AffineScheme
 
 /-!
 # Fibres over a point of an affine open

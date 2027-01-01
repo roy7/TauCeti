@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Ungraded
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Grading.BalancedProduct
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The tensor differential of modules graded by `G`-sets

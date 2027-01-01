@@ -11,6 +11,7 @@ public import Mathlib.SetTheory.Cardinal.HasCardinalLT
 
 import Mathlib.CategoryTheory.Abelian.CommSq
 import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.ColimCoyoneda
+import Mathlib.CategoryTheory.Abelian.Monomorphisms
 
 /-!
 # The small object argument for monomorphisms in Grothendieck abelian categories

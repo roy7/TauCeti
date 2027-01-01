@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.LocalRing.Module
-public import TauCeti.RingTheory.Kaehler.Conormal
+import TauCeti.RingTheory.Kaehler.Conormal
 
 import TauCeti.LinearAlgebra.Dual.Lemmas
+public import Mathlib.RingTheory.Unramified.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Coordinates from a free quotient of the Kähler differentials

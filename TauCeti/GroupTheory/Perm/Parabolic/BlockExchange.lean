@@ -10,6 +10,7 @@ import TauCeti.Data.Fin.Rev
 import TauCeti.GroupTheory.Perm.Inversion
 import TauCeti.GroupTheory.Perm.LongestElement
 import TauCeti.Logic.Equiv.Fin.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The block exchange is the longest shuffle

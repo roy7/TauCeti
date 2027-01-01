@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.RangeClosure
-public import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
+import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
+public import Mathlib.RepresentationTheory.Continuous.Basic
 
 /-!
 # Extending a representation to a completion

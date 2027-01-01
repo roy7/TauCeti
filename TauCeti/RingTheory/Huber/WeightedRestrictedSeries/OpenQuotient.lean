@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Completion
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.FirstCountable
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Surjective
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.FirstCountable
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Surjective
 
 import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Surjective
 

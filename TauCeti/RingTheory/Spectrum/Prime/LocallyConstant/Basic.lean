@@ -10,12 +10,13 @@ public import Mathlib.RingTheory.Localization.Away.Lemmas
 public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
 public import Mathlib.RingTheory.Spectrum.Prime.Topology
 public import Mathlib.Topology.LocallyConstant.Basic
-public import TauCeti.RingTheory.Idempotents.Module
+import TauCeti.RingTheory.Idempotents.Module
 public import TauCeti.Topology.LocallyConstant.Fiber
 import TauCeti.RingTheory.Idempotents.Combination
 import TauCeti.RingTheory.Idempotents.Prime
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Separable
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+public import Mathlib.RingTheory.Idempotents
 
 /-!
 # Fibre idempotents of locally constant functions on a prime spectrum

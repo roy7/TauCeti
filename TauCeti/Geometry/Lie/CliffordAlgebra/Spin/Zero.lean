@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Differential
+import TauCeti.Geometry.Lie.Subgroup.Differential
 public import TauCeti.Topology.Algebra.CliffordAlgebra.Normed
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Zero
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Zero
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.EvenUnitary
+public import TauCeti.Geometry.Lie.Subgroup.Embedded
+public import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The geometric rank-zero Spin group as an embedded Lie group

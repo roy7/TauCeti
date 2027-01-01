@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Cartan.DiscreteValuationRing
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Cartan.DiscreteValuationRing
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Projective
 public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level
@@ -20,6 +20,10 @@ import TauCeti.GroupTheory.QuotientGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Bruhat
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level.Index.Local
 import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+public import Mathlib.GroupTheory.DoubleCoset
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Cartan decomposition of `PGL₂` over a discretely valued field

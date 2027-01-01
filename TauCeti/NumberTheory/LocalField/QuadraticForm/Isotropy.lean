@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.LowRank
+import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.LowRank
 public import TauCeti.LinearAlgebra.QuadraticForm.UInvariant
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Binary
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Realization
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Binary
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Realization
 import TauCeti.Algebra.Ring.Int.Units
+public import TauCeti.NumberTheory.LocalField.QuadraticForm.Hasse
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Bimultiplicativity
+import Mathlib.RingTheory.Henselian
+import TauCeti.Algebra.BigOperators.Finset.Pairs
 
 /-!
 # Isotropy of quadratic forms over a local field, rank by rank

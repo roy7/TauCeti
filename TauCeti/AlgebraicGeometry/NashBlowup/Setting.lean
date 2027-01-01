@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.NashBlowup.Basic
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Nash blowup satisfies the standing hypotheses

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.PurelyFinite
+import TauCeti.NumberTheory.NumberField.Global.RayClass.PurelyFinite
 import TauCeti.NumberTheory.NumberField.Quadratic.CongruenceUnits
 import TauCeti.NumberTheory.NumberField.Quadratic.Units
 import TauCeti.Algebra.CharZero.OrderOfNegOne
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Modulus
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
 
 /-!
 # Congruence unit subgroups for imaginary quadratic fields

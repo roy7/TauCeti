@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.GradedAction
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.GradedAction
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Grading
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.ChevalleyTwist
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Demazure
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Weight
+public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.DegreeWeight
+public import TauCeti.QuantumGroups.HalfAlgebra.Grading
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The integral form on a highest-weight vector

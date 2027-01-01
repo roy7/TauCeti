@@ -8,9 +8,9 @@ module
 public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 public import Mathlib.Geometry.Manifold.VectorBundle.Hom
 public import Mathlib.Geometry.Manifold.VectorBundle.Tangent
-public import TauCeti.Topology.FiberBundle.Countable
-public import TauCeti.Topology.FiberBundle.LocallyCompact
-public import TauCeti.Topology.VectorBundle.Dual
+import TauCeti.Topology.FiberBundle.Countable
+import TauCeti.Topology.FiberBundle.LocallyCompact
+import TauCeti.Topology.VectorBundle.Dual
 import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 

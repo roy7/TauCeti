@@ -9,6 +9,8 @@ public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Semidirect
 public import TauCeti.NumberTheory.GaloisRepresentation.Unramified.WeilCharacter
 public import TauCeti.RepresentationTheory.WeilDeligne.Crossed
 public import TauCeti.RingTheory.Valuation.ValuativeRel.ResidueCard
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
 
 /-!
 # Weil–Deligne parameters of a local field with values in a dual group

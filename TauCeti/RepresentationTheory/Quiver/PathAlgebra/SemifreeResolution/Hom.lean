@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Bimodule.EnvelopeAction
-public import TauCeti.Algebra.Homology.DG.Bimodule.Hom.Cone
+import TauCeti.Algebra.Homology.DG.Bimodule.Hom.Cone
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.SemifreeResolution.DGBimodule
 
 /-!

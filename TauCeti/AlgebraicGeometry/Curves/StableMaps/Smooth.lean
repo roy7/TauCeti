@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.StableMaps.Stable.Basic
-public import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Smooth
+import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Smooth
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Stable maps from smooth irreducible curves

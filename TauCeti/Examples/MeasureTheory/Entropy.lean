@@ -7,6 +7,10 @@ module
 
 import TauCeti.MeasureTheory.Integral.Entropy.Product
 import TauCeti.InformationTheory.KullbackLeibler.Convex
+import TauCeti.MeasureTheory.Integral.Prod.MulLog
+import TauCeti.MeasureTheory.Integral.Prod.Basic
+import TauCeti.MeasureTheory.Integral.PiSystem
+import TauCeti.Analysis.SpecialFunctions.Log.MulLog
 
 /-!
 # Regression examples for functional entropy

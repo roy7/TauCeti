@@ -13,6 +13,7 @@ import Mathlib.Algebra.GroupWithZero.Units.Lemmas
 import Mathlib.Data.Fintype.Perm
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.Data.Nat.Factorial.Basic
 
 /-!
 # The six Legendre parameters of an ordered split cubic

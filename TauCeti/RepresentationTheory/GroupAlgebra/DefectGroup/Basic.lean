@@ -9,9 +9,11 @@ public import Mathlib.Algebra.Group.Subgroup.Pointwise
 public import Mathlib.GroupTheory.Sylow
 public import Mathlib.Order.Minimal
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Basic
-public import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.Kernel
-public import TauCeti.RingTheory.Idempotents.Corner.Local
+import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.Kernel
+import TauCeti.RingTheory.Idempotents.Corner.Local
 import TauCeti.GroupTheory.PGroup.Basic
+public import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.Projection
+import TauCeti.Algebra.Group.Subgroup.Pointwise
 
 /-!
 # Defect groups

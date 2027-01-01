@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.NumberTheory.NumberField.CMType.GaussianRationals.Basic
-public import TauCeti.NumberTheory.NumberField.CMType.Prod
+import TauCeti.NumberTheory.NumberField.CMType.Prod
 public import TauCeti.RingTheory.Etale.Field
 public import TauCeti.RingTheory.Etale.Idempotent
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+public import TauCeti.Algebra.Algebra.Prod
 
 /-!
 # The reflex norm of a CM type on `ℚ(i) × ℚ(i)`

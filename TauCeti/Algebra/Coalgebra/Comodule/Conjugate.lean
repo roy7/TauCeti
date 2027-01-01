@@ -8,9 +8,10 @@ module
 public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.FromMatrix
 public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Isotypic
 public import TauCeti.Algebra.Coalgebra.Star
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
+import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
 public import TauCeti.LinearAlgebra.Basis.Semilinear
 import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
+import TauCeti.Algebra.Coalgebra.Comodule.Preadditive
 
 /-!
 # Conjugate comodules over star bialgebras

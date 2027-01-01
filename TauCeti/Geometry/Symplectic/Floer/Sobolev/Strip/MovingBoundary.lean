@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Sobolev.Strip.MovingBoundary
 public import TauCeti.Geometry.Symplectic.JHolomorphic.StripSobolev
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Cauchy–Riemann operator on the strip with moving boundary conditions

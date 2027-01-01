@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Perm.List
-public import TauCeti.GroupTheory.Perm.MultipleTransitivity
-public import TauCeti.GroupTheory.Perm.Recognition
+import TauCeti.GroupTheory.Perm.MultipleTransitivity
+import TauCeti.GroupTheory.Perm.Recognition
 public import TauCeti.GroupTheory.TriangleGroup.Basic
 import TauCeti.Algebra.Group.Subgroup.Finite
 import TauCeti.GroupTheory.Coset.Table
 import Mathlib.Tactic.Group
+public import Mathlib.GroupTheory.SpecificGroups.Alternating
 
 /-!
 # The polyhedral triangle groups

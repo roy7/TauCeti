@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.ClosedDisc.C
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.Atlas.Equiv
 import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.Atlas.Transfer
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # Half-disc atlases of the closed disc give equivalent Sobolev norms

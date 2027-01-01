@@ -15,6 +15,11 @@ import TauCeti.LinearAlgebra.TensorProduct.Basic
 import TauCeti.RingTheory.Extension.Cotangent.Vanishing
 import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
 import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Smooth connected closed subgroups with equal tangent spaces

@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Tempered
+import TauCeti.Analysis.Distribution.WaveFrontSet.Tempered
 public import TauCeti.Analysis.Distribution.WaveFrontSet.VectorValued
-public import TauCeti.Analysis.Pseudodifferential.Composition.Sobolev
+import TauCeti.Analysis.Pseudodifferential.Composition.Sobolev
 import TauCeti.Analysis.Distribution.TemperedDistribution.SmulLeft
 import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
 import TauCeti.Analysis.Normed.Module.Cone
@@ -17,6 +17,11 @@ import TauCeti.Analysis.Pseudodifferential.OutputSupport.Sobolev
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
 import TauCeti.Analysis.Sobolev.BesselPotential.Distribution
 import TauCeti.MeasureTheory.Integral.ConicDecay
+public import TauCeti.Analysis.Pseudodifferential.Sobolev
+public import TauCeti.Analysis.Distribution.TestFunction.FourierAtom
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Microlocality of pseudodifferential operators

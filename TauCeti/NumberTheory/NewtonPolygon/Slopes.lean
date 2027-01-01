@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Analysis.Convex.Sequence.FiniteSlopeMultiset
 public import TauCeti.NumberTheory.NewtonPolygon.Basic
-public import TauCeti.RingTheory.Valuation.AddValuation
+import TauCeti.RingTheory.Valuation.AddValuation
 import TauCeti.Analysis.Convex.Sequence.Rationality
 import TauCeti.RingTheory.PowerSeries.Trunc
+import TauCeti.Analysis.Convex.Sequence.Vertex
 
 /-!
 # Finite slopes of the Newton polygon of a polynomial

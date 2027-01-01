@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Covering
+import TauCeti.AlgebraicGeometry.Sites.Etale.Covering
 public import Mathlib.AlgebraicGeometry.Sites.Proetale
 
 /-!

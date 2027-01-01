@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMType.PadicPrescribedCounts
+import TauCeti.NumberTheory.NumberField.CMType.PadicPrescribedCounts
 public import TauCeti.NumberTheory.WeilNumber.TateInvariant
 import Mathlib.RingTheory.DedekindDomain.Factorization
 import TauCeti.NumberTheory.NumberField.CMField.Basic
@@ -14,6 +14,11 @@ import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.LocalDegree
 import TauCeti.NumberTheory.NumberField.PrimeIdeal
 import TauCeti.NumberTheory.WeilNumber.ComplexConj
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Embedding
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
+public import TauCeti.NumberTheory.NumberField.CMType.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # CM types with the slopes of a Weil number

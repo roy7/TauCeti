@@ -10,11 +10,11 @@ public import Mathlib.Data.PNat.Prime
 public import Mathlib.RingTheory.LaurentSeries
 public import Mathlib.RingTheory.PowerSeries.Expand
 public import TauCeti.Data.Int.MulOrderEmbedding
-public import TauCeti.Data.Rat.NumDenDvd
-public import TauCeti.RingTheory.HahnSeries.EmbDomain
-public import TauCeti.RingTheory.HahnSeries.Map
+import TauCeti.Data.Rat.NumDenDvd
+import TauCeti.RingTheory.HahnSeries.EmbDomain
+import TauCeti.RingTheory.HahnSeries.Map
 public import TauCeti.RingTheory.LaurentSeries.Basic
-public import TauCeti.RingTheory.LaurentSeries.Convergence
+import TauCeti.RingTheory.LaurentSeries.Convergence
 
 /-!
 # Ramified levels of Laurent series

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Divisor.Eval
-public import TauCeti.FieldTheory.FunctionField.Divisor.TameReciprocity.Disjoint
+import TauCeti.FieldTheory.FunctionField.Divisor.TameReciprocity.Disjoint
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weil reciprocity for functions with disjoint divisors

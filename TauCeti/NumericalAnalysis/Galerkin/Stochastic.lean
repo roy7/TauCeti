@@ -13,6 +13,7 @@ public import TauCeti.MeasureTheory.Function.Lp.BilinearMap
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.NumericalAnalysis.Galerkin.QuasiOptimality
 import TauCeti.NumericalAnalysis.Galerkin.WellPosedness
+import TauCeti.MeasureTheory.Function.Holder
 
 /-!
 # The stochastic Galerkin method

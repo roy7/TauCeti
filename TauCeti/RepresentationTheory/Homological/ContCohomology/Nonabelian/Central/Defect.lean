@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.GroupAction.TypeTags
-public import TauCeti.GroupTheory.Subgroup.Center
+import TauCeti.Algebra.GroupAction.TypeTags
+import TauCeti.GroupTheory.Subgroup.Center
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Basic
-public import TauCeti.Topology.Algebra.Group.Exact
+import TauCeti.Topology.Algebra.Group.Exact
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The defect of a lift and the central obstruction in continuous `H²`

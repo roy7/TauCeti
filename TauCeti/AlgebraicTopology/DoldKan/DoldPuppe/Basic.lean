@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DoldKan.SimplicialHomotopy
+import TauCeti.AlgebraicTopology.SimplicialObject.ChainHomotopy
 
 /-!
 # The Dold–Puppe functor

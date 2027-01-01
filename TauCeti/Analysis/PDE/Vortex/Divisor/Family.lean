@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.OrthogonalSplitting
+import TauCeti.Analysis.Fredholm.OrthogonalSplitting
 public import TauCeti.Analysis.PDE.Vortex.Existence
 public import TauCeti.Analysis.PDE.Vortex.Sobolev.Realization
-public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
+import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
 import TauCeti.Analysis.PDE.Vortex.DerivativeDecay
 import TauCeti.Analysis.PDE.Vortex.Fredholm
 import TauCeti.Analysis.PDE.Vortex.Reduced.Continuity
 import TauCeti.Topology.Algebra.Polynomial.Basic
 import Mathlib.Analysis.Complex.CauchyIntegral
+import TauCeti.Analysis.PDE.Vortex.Divisor.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Kernel projections and right inverses along the family of plane vortices

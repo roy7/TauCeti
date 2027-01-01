@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Adjoint.Basic
-public import TauCeti.Geometry.Lie.InvariantVectorField.Commutation
-public import TauCeti.Geometry.Manifold.VectorField.Frame.Operations
+import TauCeti.Geometry.Lie.InvariantVectorField.Commutation
+import TauCeti.Geometry.Manifold.VectorField.Frame.Operations
 import TauCeti.Geometry.Manifold.VectorField.LieBracket
+public import TauCeti.Geometry.Manifold.VectorField.Frame.Deriv
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+import TauCeti.Geometry.Lie.Basic
 
 /-!
 # Invariant derivatives of functions on a Lie group

@@ -7,8 +7,11 @@ module
 
 public import Mathlib.RepresentationTheory.Intertwining
 public import TauCeti.Geometry.Manifold.VectorBundle.IsometricAction
-public import TauCeti.Geometry.Manifold.VectorBundle.Scalar
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.IsometricAction
+import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import TauCeti.Geometry.Manifold.VectorBundle.Section.IsometricAction
+public import TauCeti.Geometry.Manifold.Algebra.ComplexSmoothFunctions
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
+public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 
 /-!
 # The representation of a Lie group on the smooth sections of an equivariant bundle

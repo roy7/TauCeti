@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.AdicCompletion
+import TauCeti.RingTheory.Polynomial.AdicCompletion
 
 import Mathlib.Algebra.CharP.Two
 import Mathlib.Algebra.Polynomial.Coeff

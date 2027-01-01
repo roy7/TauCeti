@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Basic
+import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Basic
 public import Mathlib.Topology.ContinuousMap.Algebra
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.RingTheory.Finiteness.Prod
+public import TauCeti.NumericalAnalysis.FiniteElement.PolynomialNorm
+import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+public import TauCeti.RingTheory.MvPolynomial.RestrictTotalDegree
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Existence of the Raviart–Thomas interpolant

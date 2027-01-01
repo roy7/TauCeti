@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.Symplectization.Basic
-public import TauCeti.Geometry.Symplectic.Liouville.Scaling
+import TauCeti.Geometry.Symplectic.Liouville.Scaling
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 import TauCeti.Geometry.Symplectic.Liouville.Collar.Basic
+public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The cylindrical end of a completion is a symplectization

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 public import Mathlib.Probability.HasLaw
-public import TauCeti.Probability.Distributions.Gaussian.Symmetry
+import TauCeti.Probability.Distributions.Gaussian.Symmetry
 
 /-!
 # Odd Gaussian mixed moments

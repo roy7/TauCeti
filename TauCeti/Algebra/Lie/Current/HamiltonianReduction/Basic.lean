@@ -7,13 +7,18 @@ module
 
 public import TauCeti.Algebra.Lie.BaseChange.Subalgebra
 public import TauCeti.Algebra.Lie.Current.AffinePoisson
-public import TauCeti.Algebra.Lie.Sl2.DrinfeldSokolov
+import TauCeti.Algebra.Lie.Sl2.DrinfeldSokolov
 public import TauCeti.Algebra.Lie.Weights.Borel
 import TauCeti.Algebra.Lie.Current.ContinuousCohomology
 import TauCeti.Algebra.Lie.Dual
 import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 import TauCeti.Topology.Algebra.Algebra.Subalgebra
 import TauCeti.Topology.Algebra.Ring.Ideal
+public import TauCeti.Algebra.Lie.Filtration.Eigenvalue
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Hamiltonian reduction of the space of connections

@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Compact
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.CliffordGroup
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Compact
+import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.CliffordGroup
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Basic
 public import Mathlib.Topology.Algebra.Star.Unitary
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+public import Mathlib.LinearAlgebra.CliffordAlgebra.SpinGroup
+public import Mathlib.LinearAlgebra.QuadraticForm.Radical
+import TauCeti.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Closed Spin carriers

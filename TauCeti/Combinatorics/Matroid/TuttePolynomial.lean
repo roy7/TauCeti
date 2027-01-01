@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.Rename
 public import Mathlib.Data.Fin.VecNotation
-public import TauCeti.Combinatorics.Matroid.Minor.Rank
+import TauCeti.Combinatorics.Matroid.Minor.Rank
 import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
 import Mathlib.Tactic.Ring
 import TauCeti.Combinatorics.Matroid.Minor.Finite
 import TauCeti.Combinatorics.Matroid.Rank.ENat
+public import Mathlib.Combinatorics.Matroid.Minor.Contract
+public import Mathlib.Combinatorics.Matroid.Rank.ENat
 
 /-!
 # The Tutte polynomial of a finite matroid

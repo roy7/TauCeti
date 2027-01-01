@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.SU11.ImaginaryAngle
-public import TauCeti.RepresentationTheory.SU11.MatrixElement.Basic
+import TauCeti.RepresentationTheory.SU11.MatrixElement.Basic
 public import TauCeti.RepresentationTheory.SU11.Parabolic
+public import TauCeti.RepresentationTheory.SU11.PrincipalSeries
+public import TauCeti.RepresentationTheory.Continuous.MatrixCoefficient.HilbertBasis
+public import TauCeti.Analysis.SpecialFunctions.SU11.BoostMatrixElement.Basic
 
 /-!
 # Matrix elements of the principal series at `boostY` and at parabolic elements

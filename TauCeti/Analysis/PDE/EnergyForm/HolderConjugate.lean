@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
 import TauCeti.Analysis.PDE.EnergyForm.Integrated.Symmetry
 import TauCeti.MeasureTheory.Function.Lp.Duality
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The energy form across Hölder conjugate exponents

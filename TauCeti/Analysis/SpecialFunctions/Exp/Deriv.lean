@@ -15,6 +15,7 @@ import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Calculus.Gradient.Exp
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
+import Mathlib.MeasureTheory.Measure.Real
 
 /-!
 # Derivatives of exponential functions

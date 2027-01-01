@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.BadPrimeCoset
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.BadPrimeCoset
 
 import TauCeti.Data.ZMod.Units
 import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.CoprimeRepresentative
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.DoubleCoset
+public import TauCeti.NumberTheory.HeckeRing.GL2.Delta0
+public import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Basic
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # `Γ₀(N)` double cosets are determined by their elementary divisors

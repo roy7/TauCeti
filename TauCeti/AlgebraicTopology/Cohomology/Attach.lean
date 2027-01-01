@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Excision
-public import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
-public import TauCeti.Topology.Homotopy.Attach
-public import TauCeti.Topology.Maps.IsClosedEmbedding
+import TauCeti.AlgebraicTopology.Cohomology.Excision
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import TauCeti.Topology.Homotopy.Attach
+import TauCeti.Topology.Maps.IsClosedEmbedding
+import TauCeti.Topology.Homotopy.OfApplyZero
+public import TauCeti.AlgebraicTopology.Cohomology.Relative
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Relative cohomology of an attachment

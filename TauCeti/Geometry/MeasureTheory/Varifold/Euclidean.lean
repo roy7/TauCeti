@@ -7,12 +7,15 @@ module
 
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousLinearMap
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
-public import TauCeti.MeasureTheory.Measure.Restrict
-public import TauCeti.MeasureTheory.Measure.Subtype
-public import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.MeasureTheory.Measure.Restrict
+import TauCeti.MeasureTheory.Measure.Subtype
+import TauCeti.MeasureTheory.Measure.Support
 public import TauCeti.Topology.Grassmannian.StarProjection.Basic
-public import TauCeti.Topology.Sets.Opens
+import TauCeti.Topology.Sets.Opens
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
+public import Mathlib.MeasureTheory.Measure.Support
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Varifolds on an open subset of a Euclidean space

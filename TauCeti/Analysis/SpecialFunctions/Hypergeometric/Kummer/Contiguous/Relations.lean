@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Contiguous.Basic
+import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Contiguous.Basic
 public import Mathlib.Analysis.SpecialFunctions.Pow.Complex
 public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
@@ -14,6 +14,7 @@ import TauCeti.Analysis.Calculus.IteratedDeriv.Weighted
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Derivative
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Derivative
+public import Mathlib.Analysis.SpecialFunctions.RegularizedHypergeometric
 
 /-!
 # Contiguous relations and derivative formulas of Kummer's function

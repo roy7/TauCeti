@@ -7,6 +7,7 @@ module
 
 import Mathlib.Data.ZMod.Defs
 import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Rescale
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Examples: rescaling a Haar measure with values in a ring

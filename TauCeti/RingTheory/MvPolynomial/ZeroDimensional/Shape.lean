@@ -17,6 +17,10 @@ import TauCeti.RingTheory.MvPolynomial.Ideal
 import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Monogenic
 import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.PointCount
 import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.PrimitiveElement
+import TauCeti.RingTheory.MvPolynomial.MonomialOrder
+import Mathlib.Algebra.Module.FinitePresentation
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity
 
 /-!
 # Ideals in shape position for the lexicographic order

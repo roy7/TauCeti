@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Basic
 public import TauCeti.NumberTheory.ModularForms.SlashActionRat
+import TauCeti.NumberTheory.ModularForms.Basic
 
 /-!
 # The rational slash action of a diagonal Hecke representative

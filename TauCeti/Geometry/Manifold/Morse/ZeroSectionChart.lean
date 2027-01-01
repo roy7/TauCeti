@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.ZeroSectionChart
+import TauCeti.Analysis.Calculus.Morse.ZeroSectionChart
 public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Ball
+public import TauCeti.Analysis.Calculus.Morse.Parametric
 
 /-!
 # The parametric Morse lemma along the zero section over a manifold

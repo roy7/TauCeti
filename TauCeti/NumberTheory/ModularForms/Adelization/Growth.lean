@@ -17,6 +17,8 @@ import TauCeti.NumberTheory.ModularForms.AdelicComponentGroup.Level.Congruence
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 import TauCeti.NumberTheory.ModularForms.Cusps.Rat.Slash
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel.Determinant
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.Topology.Algebra.Group.Basic
 
 /-!
 # Moderate growth of the adelization and holomorphy at the cusps

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.DegreeWeight
-public import TauCeti.QuantumGroups.HalfAlgebra.InverseBraiding
+import TauCeti.QuantumGroups.HalfAlgebra.InverseBraiding
 public import TauCeti.QuantumGroups.HalfAlgebra.Serre.Antipode
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.InverseHalves
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Kashiwara.Basic

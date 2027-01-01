@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.IsoperimetricProfile
+import TauCeti.Probability.Distributions.Gaussian.IsoperimetricProfile
 import TauCeti.Analysis.Convex.Function.Basic
 import TauCeti.Analysis.Convex.Strong
+import TauCeti.Probability.Distributions.Gaussian.Quantile
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+public import Mathlib.Probability.Distributions.Gaussian.Real
+public import Mathlib.Probability.CDF
 
 /-!
 # Gaussian interval masses and density differences

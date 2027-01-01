@@ -17,6 +17,8 @@ import TauCeti.NumberTheory.ModularForms.Newforms.Galois.Conjugate
 import TauCeti.NumberTheory.ModularForms.Newforms.StrongMultiplicityOne.Nebentypus
 import TauCeti.RingTheory.Etale.Reduced
 import TauCeti.RingTheory.FiniteType.PointSeparation
+import TauCeti.NumberTheory.ModularForms.Newforms.NumberField
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 
 /-!
 # The Hecke algebra of a Galois-stable set of characters over a subfield of `ℂ`

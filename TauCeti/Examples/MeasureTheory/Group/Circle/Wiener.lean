@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.Circle.Wiener
+import TauCeti.MeasureTheory.Group.Circle.Wiener
 import TauCeti.MeasureTheory.Group.Circle
+public import Mathlib.MeasureTheory.Group.Circle
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Checks for Wiener's lemma on the circle

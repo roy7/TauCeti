@@ -5,8 +5,8 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Christoffel.Transition
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Coordinate.Bounds
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Christoffel.Transition
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Coordinate.Bounds
 import TauCeti.Analysis.Calculus.Bilinear
 import TauCeti.Analysis.Calculus.ContDiff.Compactness
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Bilinear.Convergence
@@ -14,6 +14,9 @@ import TauCeti.Topology.Algebra.Module.BilinearForm
 import TauCeti.Analysis.Calculus.Equicontinuity
 import TauCeti.Analysis.Normed.Operator.Bilinear
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Analysis.Calculus.UniformJets
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Christoffel.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Smooth extraction of metric-preserving coordinate transitions

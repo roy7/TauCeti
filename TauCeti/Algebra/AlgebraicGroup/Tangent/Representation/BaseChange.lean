@@ -5,16 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.PointConjugation
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.CounitPoints
+import TauCeti.Algebra.AlgebraicGroup.Tangent.CounitPoints
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.Morphism
-public import TauCeti.Algebra.Coalgebra.Convolution.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.Morphism
+import TauCeti.Algebra.Coalgebra.Convolution.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Conjugation
+public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Base change of the adjoint representation and of differentiated representations

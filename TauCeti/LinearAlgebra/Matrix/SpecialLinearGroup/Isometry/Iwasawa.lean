@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.GroupAction.Iwasawa
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Siegel
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Siegel
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
@@ -16,6 +16,8 @@ import TauCeti.LinearAlgebra.Matrix.SesquilinearForm
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Primitive
 import TauCeti.LinearAlgebra.Span.Basic
 import TauCeti.Logic.Function.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.IsotropicPoints
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Elementary
 
 /-!
 # Transvection generation and the Iwasawa structure of a special unitary group

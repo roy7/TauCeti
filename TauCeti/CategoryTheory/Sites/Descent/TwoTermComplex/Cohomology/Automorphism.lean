@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Descent.Banding.AutomorphismGroup
+import TauCeti.CategoryTheory.Sites.Descent.Banding.AutomorphismGroup
 public import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Cohomology.Basic
-public import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Picard
+import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Picard
+public import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Monoidal.Functor
+public import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Stack
+public import TauCeti.CategoryTheory.Sites.Descent.Banding
+public import TauCeti.CategoryTheory.Sites.Descent.AutomorphismGroup.Functoriality
+public import TauCeti.CategoryTheory.Sites.AbelianSheafToGrpSheaf
+import TauCeti.CategoryTheory.Aut.Basic
 
 /-!
 # Automorphisms in the stack `h¹/h⁰` of a two-term complex

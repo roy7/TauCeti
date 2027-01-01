@@ -10,7 +10,7 @@ public import TauCeti.Dynamics.Expansive
 public import TauCeti.Dynamics.SymbolicDynamics.Shift
 public import TauCeti.Dynamics.SymbolicDynamics.Subshift
 public import TauCeti.Dynamics.SymbolicDynamics.TwoSidedShift
-public import TauCeti.Topology.UniformSpace.DiscreteUniformity
+import TauCeti.Topology.UniformSpace.DiscreteUniformity
 import TauCeti.Dynamics.LocalProduct.FullShift
 
 /-!

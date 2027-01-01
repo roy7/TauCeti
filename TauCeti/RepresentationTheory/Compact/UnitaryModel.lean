@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Positive.Definite
-public import TauCeti.RepresentationTheory.Compact.Unitarizable
+import TauCeti.Analysis.InnerProductSpace.Positive.Definite
+import TauCeti.RepresentationTheory.Compact.Unitarizable
 public import TauCeti.RepresentationTheory.Continuous.Representative
+public import TauCeti.RepresentationTheory.Continuous.Transport
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The unitary model of a finite-dimensional representation of a compact group

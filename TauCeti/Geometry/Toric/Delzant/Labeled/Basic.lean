@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Algebraic.Lattice.Basic
-public import TauCeti.Geometry.Toric.Delzant.Interval
+import TauCeti.Geometry.Toric.Delzant.Interval
 
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import TauCeti.LinearAlgebra.FreeModule.Int
 import TauCeti.LinearAlgebra.LinearIndependent.Basic
+public import TauCeti.Geometry.Toric.Delzant.Basic
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
 
 /-!
 # Labeled polytopes

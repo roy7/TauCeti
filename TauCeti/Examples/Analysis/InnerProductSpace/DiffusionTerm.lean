@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.DiffusionTerm
+import TauCeti.Analysis.InnerProductSpace.DiffusionTerm
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 import Mathlib.Tactic.Module
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Checks of the row divergence and of the contraction with a second derivative

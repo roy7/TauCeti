@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Randomized.DifferenceTests
-public import TauCeti.Probability.Martingale.Transform.OperatorField.OrderedLimits
+import TauCeti.Analysis.Normed.Module.UMD.Randomized.DifferenceTests
+import TauCeti.Probability.Martingale.Transform.OperatorField.OrderedLimits
 import Mathlib.Order.Filter.AtTopBot.Interval
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.OperatorField
@@ -16,6 +16,9 @@ import TauCeti.Order.Filter.AtTopBot.Prod
 import TauCeti.Probability.Martingale.Convergence.Generated
 import TauCeti.Probability.Process.Filtration.BackwardLimit
 import TauCeti.Probability.Process.Filtration.Comp
+public import TauCeti.Probability.Martingale.Transform.OperatorField.Path
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Randomizing integer-time martingale differences

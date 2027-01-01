@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Complexification.Conj
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.SpectralIntegral
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Complexification.Conj
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.SpectralIntegral
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Antiunitary
 import TauCeti.LinearAlgebra.LinearPMap.Basic
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Complexification
+public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral
+public import TauCeti.Analysis.InnerProductSpace.Complexification.Conj
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
 
 /-!
 # The Borel calculus of a self-adjoint operator on a real Hilbert space

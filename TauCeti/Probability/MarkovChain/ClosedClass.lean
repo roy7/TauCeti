@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.FiniteEntrance
-public import TauCeti.Probability.MarkovChain.Reachability
-public import TauCeti.Probability.Kernel.ClosedClass.Basic
-public import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.MarkovChain.FiniteEntrance
+import TauCeti.Probability.MarkovChain.Reachability
+import TauCeti.Probability.Kernel.ClosedClass.Basic
+import TauCeti.Probability.MarkovChain.MarkovProperty
 public import TauCeti.Probability.MarkovChain.Recurrence
 import TauCeti.MeasureTheory.MeasurableSpace.Embedding
 import TauCeti.Probability.Process.HittingTime.Basic
+import TauCeti.Probability.Process.PathLaw.Filtration
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Entrance into closed communicating classes and restriction of path laws

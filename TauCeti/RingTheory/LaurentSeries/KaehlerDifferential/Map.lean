@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.LaurentSeries.KaehlerDifferential.Basic
-public import TauCeti.RingTheory.LaurentSeries.Convergence
+import TauCeti.RingTheory.LaurentSeries.Convergence
 
 /-!
 # Coefficient-field maps on continuous Laurent differentials

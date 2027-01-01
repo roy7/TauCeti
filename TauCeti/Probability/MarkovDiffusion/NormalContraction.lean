@@ -10,6 +10,7 @@ import TauCeti.Analysis.Calculus.BumpFunction.SmoothApprox.Basic
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SemiboundedForm.LowerSemicontinuous
 import TauCeti.MeasureTheory.Function.Lp.LipschitzComp
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Contractions operate on the domain of the Dirichlet form

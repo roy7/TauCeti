@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.LimitCriterion
+import TauCeti.Geometry.Lie.Subgroup.LimitCriterion
 
 import Mathlib.Analysis.Normed.Module.Normalize
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
 
 /-!
 # Local separation from a closed subgroup

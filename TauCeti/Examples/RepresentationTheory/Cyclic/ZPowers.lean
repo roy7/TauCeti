@@ -6,6 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.RepresentationTheory.Cyclic.ZPowers
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
+import TauCeti.RepresentationTheory.Coinvariants
+import TauCeti.Algebra.MonoidAlgebra.RightInvariant
+import TauCeti.RepresentationTheory.OfMulAction
+import TauCeti.Data.Setoid.Basic
+import TauCeti.GroupTheory.GroupAction.Orbit.Basic
+import TauCeti.Algebra.Group.Action.Basic
 
 /-!
 # Examples of coinvariant classes of twisted conjugacy

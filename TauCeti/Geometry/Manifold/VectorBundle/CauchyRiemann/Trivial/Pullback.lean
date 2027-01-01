@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Trivial.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Pullback of the Cauchy–Riemann derivative of a function

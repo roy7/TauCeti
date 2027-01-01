@@ -10,7 +10,7 @@ public import Mathlib.Analysis.Complex.UnitDisc.Basic
 public import Mathlib.Topology.Homotopy.Lifting
 import Mathlib.Analysis.Calculus.FDeriv.OfCompLeft
 import Mathlib.Analysis.Complex.Liouville
-import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
+public import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
 import Mathlib.Analysis.Normed.Module.Seminorm.Norm
 import TauCeti.Analysis.Complex.Conformal.LocalDegree
 import TauCeti.Analysis.Complex.Conformal.UnitDisc.Automorphism.Rotation

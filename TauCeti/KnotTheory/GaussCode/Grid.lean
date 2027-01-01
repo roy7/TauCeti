@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.GaussCode.Basic
-public import TauCeti.KnotTheory.Grid.TorusLink.Crossings
-public import TauCeti.KnotTheory.Grid.Unknot.Crossings
+import TauCeti.KnotTheory.Grid.TorusLink.Crossings
+import TauCeti.KnotTheory.Grid.Unknot.Crossings
+public import TauCeti.KnotTheory.Grid.TorusLink.Basic
+public import TauCeti.KnotTheory.Grid.Diagram.Crossings
 
 /-!
 # The Gauss code of a grid knot

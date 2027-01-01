@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.DiagramPermutations.Basic
-public import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Orthogonal
+import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Orthogonal
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.NumberOfRoots
+public import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Realization
 
 /-!
 # Folding `D₄` by triality

@@ -8,7 +8,8 @@ module
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Chart
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Combine
 public import TauCeti.Topology.VectorBundle.FiniteRank.Tensor
-public import TauCeti.Analysis.Normed.Operator.Kronecker
+import TauCeti.Analysis.Normed.Operator.Kronecker
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Tensor products of variable-rank bundle atlases

@@ -11,6 +11,7 @@ public import TauCeti.NumberTheory.SelbergSieve.UpperBound
 
 import TauCeti.NumberTheory.ArithmeticFunction.SquarefreeTotientSum.Basic
 import TauCeti.NumberTheory.SelbergSieve.Bounds
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # The Selberg diagonal sum with the primes of a modulus omitted

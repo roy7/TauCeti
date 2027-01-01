@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Count
-public import TauCeti.Geometry.Manifold.Morse.Bott.Family
-public import TauCeti.Geometry.Manifold.Morse.Submersion
+import TauCeti.Geometry.Manifold.Morse.Bott.Family
+import TauCeti.Geometry.Manifold.Morse.Submersion
 public import TauCeti.Geometry.Manifold.RegularValue.ManifoldLevel
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Level
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Pulling a Morse function back along a submersion

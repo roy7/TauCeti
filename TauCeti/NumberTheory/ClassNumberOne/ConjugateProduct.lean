@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ComplexMultiplication.RingClassField.CMPoint
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Value.QuadraticConjugate
+import TauCeti.NumberTheory.ComplexMultiplication.RingClassField.CMPoint
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Value.QuadraticConjugate
 public import TauCeti.NumberTheory.ModularForms.SiegelFunction.Basic
 import TauCeti.NumberTheory.ModularForms.SiegelFunction.GeneralLinear
 import TauCeti.NumberTheory.ModularForms.SiegelFunction.Integral
+public import TauCeti.NumberTheory.BinaryQuadraticForm.ComplexMultiplication
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.GeneralLinear
+import Mathlib.RingTheory.Radical.NatInt
+public import TauCeti.Algebra.QuadraticAlgebra.UnitMatrix
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Products of conjugate values at `τ_D` when the class number is one

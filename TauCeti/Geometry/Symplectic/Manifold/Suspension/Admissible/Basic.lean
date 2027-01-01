@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure.Cayley
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.Topology
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.Topology
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ContMDiff.Topology
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
@@ -15,6 +15,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
 import TauCeti.Geometry.Manifold.VectorField.AddCircle
 import TauCeti.Geometry.Manifold.VectorField.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Admissible almost complex structures on a symplectic suspension

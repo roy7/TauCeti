@@ -5,17 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.WittenLaplacian.Quasimode
-public import TauCeti.Geometry.Manifold.DeRham.CompactSupport.LocalDiffeomorph
+import TauCeti.Analysis.Calculus.WittenLaplacian.Quasimode
+import TauCeti.Geometry.Manifold.DeRham.CompactSupport.LocalDiffeomorph
 public import TauCeti.Geometry.Manifold.Orientation.OpenSubset
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Restriction
-public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.HarmonicOscillator
-public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.Isometry
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Restriction
+import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.HarmonicOscillator
+import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.Isometry
 import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Basic
 import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Pairing
 import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Integral
 import TauCeti.LinearAlgebra.LinearIndependent.Lemmas
 import TauCeti.Topology.Algebra.Support
+public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian
+public import TauCeti.Analysis.Calculus.FDeriv.DiagonalQuadratic
+public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Quasimodes of the Witten Laplacian in isometric Morse charts

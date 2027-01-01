@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Distribution.Basic
-public import TauCeti.LinearAlgebra.Dual.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.BaseChange
+import TauCeti.LinearAlgebra.Dual.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Tangent.BaseChange
 public import TauCeti.Algebra.HopfAlgebra.FiniteDual.BaseChange.Algebra
 import Mathlib.RingTheory.TensorProduct.Quotient
 import TauCeti.LinearAlgebra.TensorProduct.Directed

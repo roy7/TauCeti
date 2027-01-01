@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Basic
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Basic
 public import Mathlib.Topology.Covering.Basic
 public import Mathlib.Topology.Homotopy.Lifting
 import Mathlib.Topology.Covering.Quotient
 import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.TangentLattice
 import TauCeti.Topology.Homotopy.Covering
+public import TauCeti.Geometry.Lie.Exponential.Basic
 
 /-!
 # Simply connected commutative Lie groups are vector groups

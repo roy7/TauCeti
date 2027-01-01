@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Semigroups.Group.PhaseShift.Basic
 public import TauCeti.Analysis.Semigroups.Group.Unitary
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Phase shifts of unitary strongly continuous groups

@@ -8,13 +8,17 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Defs
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import TauCeti.Geometry.Manifold.Orientation.Euclidean.Basic
-public import TauCeti.Geometry.Manifold.Orientation.Pullback
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.Orientation.Pullback
+import TauCeti.Geometry.Manifold.SmoothEmbedding.LocalDiffeomorph
 
 import Mathlib.Geometry.Manifold.Diffeomorph
 import TauCeti.Analysis.InnerProductSpace.Reflection
 import TauCeti.Geometry.Manifold.ContMDiff.Parametrization
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
+import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import TauCeti.Geometry.Manifold.Immersion.Basic
 
 /-!
 # Oriented coordinate balls

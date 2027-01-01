@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.LocallyConstantRank
-public import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant.Picard
+import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant.Picard
 public import TauCeti.RingTheory.PicardGroup.LocallyConstant
 import TauCeti.RingTheory.Ideal.Quotient.Operations
+import TauCeti.Topology.LocallyConstant.ClopenRingHom
+public import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant
 
 /-!
 # The determinant on projective `K₀`

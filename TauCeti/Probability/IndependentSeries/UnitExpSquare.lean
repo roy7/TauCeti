@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.IndependentSeries.PartialSum
-public import TauCeti.Probability.Moments.ExpSquare
-public import TauCeti.Probability.RandomSums.Realization
+import TauCeti.Probability.Moments.ExpSquare
+import TauCeti.Probability.RandomSums.Realization
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
+public import TauCeti.Probability.RandomSums.MomentBound.Basic
+public import Mathlib.Probability.HasLaw
 
 /-!
 # Exponential square integrability of unit series

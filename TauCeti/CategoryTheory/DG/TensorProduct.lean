@@ -10,6 +10,9 @@ public import TauCeti.CategoryTheory.DG.Basic
 public import TauCeti.CategoryTheory.Enriched.TensorProduct.Basic
 
 import Mathlib.LinearAlgebra.Quotient.Defs
+import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.Algebra.Homology.Monoidal.Basic
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
 
 /-!
 # Tensor products of differential graded categories

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TemperleyLieb.Trace.Expectation
+import TauCeti.Algebra.TemperleyLieb.Trace.Expectation
 public import TauCeti.RingTheory.TraceFunctional.CommutingSquare
+public import TauCeti.Algebra.TemperleyLieb.Trace.Radical
+import TauCeti.Algebra.TemperleyLieb.Dimension
 
 /-!
 # Commuting squares in the algebraic trace quotient tower

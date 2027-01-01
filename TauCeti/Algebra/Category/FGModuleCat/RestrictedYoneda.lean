@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Basic
 public import TauCeti.CategoryTheory.FinitelyPresentedFunctor.Basic
+public import Mathlib.Algebra.Category.FGModuleCat.Basic
 
 /-!
 # Hom functors restricted to finitely generated modules

@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.Shtuka.Global.PartialFrobenius.Basic
 public import TauCeti.AlgebraicGeometry.Shtuka.Global.Sign
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Graph
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Partial Frobenius and the signs of the legs

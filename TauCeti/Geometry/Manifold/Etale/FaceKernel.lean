@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Etale.Basic
+import TauCeti.Geometry.Manifold.Etale.Basic
 public import TauCeti.Topology.CategoryTheory.Groupoid.Constructions
 public import TauCeti.Topology.CategoryTheory.Groupoid.CornerDomain
 public import TauCeti.Topology.CategoryTheory.Groupoid.Effective.Basic
@@ -13,6 +13,8 @@ public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 
 import TauCeti.Geometry.Manifold.GroupAction.FaceKernel
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+import TauCeti.Topology.CategoryTheory.Etale
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # Faces of corner groupoids have the ambient ineffective kernel

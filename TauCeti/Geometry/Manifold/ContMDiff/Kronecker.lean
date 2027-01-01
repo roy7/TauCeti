@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Kronecker
+import TauCeti.Analysis.Normed.Operator.Kronecker
 public import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Kronecker
 
 /-!
 # Smooth families of Kronecker products and operator conjugations

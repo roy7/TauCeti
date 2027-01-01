@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.GroupExtension.Basic
-public import TauCeti.LinearAlgebra.End.DiagonalAction
+import TauCeti.LinearAlgebra.End.DiagonalAction
 public import TauCeti.RepresentationTheory.GaloisGerb.Category
-public import TauCeti.RepresentationTheory.GaloisGerb.Grading
+import TauCeti.RepresentationTheory.GaloisGerb.Grading
 
 /-!
 # Gerb representations with trivial Galois group

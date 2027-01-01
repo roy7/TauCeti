@@ -11,7 +11,7 @@ import Mathlib.Topology.Covering.Quotient
 public import TauCeti.GroupTheory.GroupExtension.Of.Surjective
 public import TauCeti.LinearAlgebra.Matrix.Pauli
 public import TauCeti.RepresentationTheory.SU2.Basic
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
 import TauCeti.GroupTheory.Commutator.Basic
 import TauCeti.LinearAlgebra.Matrix.CrossProduct
 import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Basic
@@ -20,6 +20,7 @@ import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Three
 import TauCeti.LinearAlgebra.QuadraticForm.SpecialOrthogonal.WeightedSumSquares
 import Mathlib.Algebra.Star.UnitaryStarAlgAut
 import Mathlib.Algebra.Order.Star.Real
+import TauCeti.Topology.Algebra.UnitaryGroup
 
 /-!
 # The double cover `SU(2) → SO(3)`

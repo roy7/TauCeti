@@ -7,9 +7,10 @@ module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Basic
 public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Companion.Adjunction.Basic
-public import TauCeti.CategoryTheory.Bicategory.Adjunction.Postcomp.FullyFaithful
+import TauCeti.CategoryTheory.Bicategory.Adjunction.Postcomp.FullyFaithful
 import TauCeti.CategoryTheory.DoubleCategory.Equipment.Restriction.Opposite
 import TauCeti.CategoryTheory.DoubleCategory.Equipment.Companion.Opposite
+import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Opposite.Adjunction
 
 /-!
 # Kernels, cokernels, inclusions, and covers in an equipment

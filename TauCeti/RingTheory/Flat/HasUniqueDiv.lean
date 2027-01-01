@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
-public import TauCeti.RingTheory.Flat.TorsionFree
+import TauCeti.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Unique division in symmetric algebras and tensor products

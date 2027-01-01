@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Folding.Basic
-public import TauCeti.LinearAlgebra.FixedSubmodule.Permutation
+import TauCeti.LinearAlgebra.FixedSubmodule.Permutation
 public import Mathlib.LinearAlgebra.Reflection
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Integral reflections on the diagram-fixed Cartan lattice

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Cover
+import TauCeti.Geometry.Manifold.DeRham.Cover
 public import TauCeti.Geometry.Manifold.DeRham.LogDeriv
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.DifferentialForm.Squared
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 
 /-!
 # Closed one-forms with prescribed periods

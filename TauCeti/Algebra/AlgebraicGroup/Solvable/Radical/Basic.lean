@@ -7,7 +7,15 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Central.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Solvable
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Solvable
+public import TauCeti.Algebra.AlgebraicGroup.Solvable.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Cotangent
+import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Candidates for the solvable radical

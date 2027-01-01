@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Geometrically.Integral
-public import TauCeti.AlgebraicGeometry.Rigidity.Basic
+import TauCeti.AlgebraicGeometry.Rigidity.Basic
 import TauCeti.AlgebraicGeometry.Descent.GeometricFibers
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.StructureSheaf
 import TauCeti.AlgebraicGeometry.RationalPoint.Over
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+import TauCeti.AlgebraicGeometry.Descent.Contraction.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-!
 # The relative rigidity lemma over an arbitrary base scheme

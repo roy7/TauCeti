@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Graph.Bruhat
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Graph.Bruhat
 public import TauCeti.LinearAlgebra.RootSystem.OrbitSum.FixedWeylGroup
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Commutator.DiagramOrbit
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Orthogonal
@@ -13,6 +13,14 @@ import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.GraphField
 import TauCeti.Data.Finset.NoncommProd
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.DiagramAutomorphism.Based
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.DiagramAutomorphism.Orbit
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.GraphAutomorphism
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Quotient
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Generation
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.GraphAutomorphism
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Opposite
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Basic
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # Generation of the fixed points of a graph–Frobenius map by twisted root groups

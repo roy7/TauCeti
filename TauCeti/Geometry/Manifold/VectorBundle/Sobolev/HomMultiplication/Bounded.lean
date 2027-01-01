@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.ContinuousMultilinearMap
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.HomMultiplication.Basic
-public import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.HomMultiplication.Basic
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Algebra.BigOperators.Option
 import TauCeti.Analysis.Sobolev.Wkp.Algebra.Bounded
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Interior
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Moser product estimate for bounded Sobolev sections

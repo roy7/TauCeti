@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.SelfIntersection
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Intersection
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Normal.Tube
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Intersection
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Normal.Tube
 public import TauCeti.Geometry.Symplectic.Manifold.Orientation
 import TauCeti.Geometry.Manifold.Immersion.NormalSpace.MVFDeriv
-import TauCeti.Geometry.Manifold.TubularNeighborhood.ThomClass
+public import TauCeti.Geometry.Manifold.TubularNeighborhood.ThomClass
 import TauCeti.Geometry.Manifold.VectorBundle.ZeroSection.MVFDeriv
 import TauCeti.Geometry.Symplectic.JHolomorphic.IntersectionPositivity.RiemannSurface
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle
@@ -21,6 +21,12 @@ import TauCeti.LinearAlgebra.Orientation.Basic
 import TauCeti.Topology.VectorBundle.Complex.EulerClass
 import TauCeti.Topology.VectorBundle.Complex.Orientation
 import TauCeti.Topology.VectorBundle.Orientation.ComplexFiber
+import TauCeti.Topology.VectorBundle.Thom.IntersectionPairing
+public import TauCeti.AlgebraicTopology.Cohomology.LocalEvaluation
+import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Positivity of intersections of embedded pseudoholomorphic curves

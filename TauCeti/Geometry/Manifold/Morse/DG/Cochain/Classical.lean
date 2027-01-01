@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient.Cochain
 public import TauCeti.Geometry.Manifold.Morse.DG.Classical
 public import TauCeti.Geometry.Manifold.Morse.DG.Cochain
+import TauCeti.Geometry.Manifold.Morse.DG.DegreeZero
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # DG Morse cochains with coefficients in a classical local system

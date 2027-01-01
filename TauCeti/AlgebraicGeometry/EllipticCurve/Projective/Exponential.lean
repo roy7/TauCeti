@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.InvariantDifferential
-public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Holomorphic.Basic
-public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.TangentLattice
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Holomorphic.Basic
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.TangentLattice
 public import TauCeti.Topology.Separation.TypeTags
 import TauCeti.Geometry.Lie.Exponential.Classification
 import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
@@ -18,6 +18,12 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.IsInvertible
 import TauCeti.Topology.Connected.TypeTags
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.LieGroup
+import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.TopologicalAddGroup
+public import TauCeti.Geometry.Lie.Exponential.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The exponential map of a complex elliptic curve

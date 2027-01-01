@@ -7,9 +7,11 @@ module
 
 public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Reconstruction.Basic
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Basis
-public import TauCeti.RepresentationTheory.Finsupp
-public import TauCeti.RepresentationTheory.Simple.Basic
-public import TauCeti.RingTheory.SimpleModule.Isotypic
+import TauCeti.RepresentationTheory.Finsupp
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.RingTheory.SimpleModule.Isotypic
+import TauCeti.RepresentationTheory.AsModule
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The normal restriction of reconstructed Clifford representations

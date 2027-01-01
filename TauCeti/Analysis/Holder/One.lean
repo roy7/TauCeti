@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.UniformLimitsDeriv
+import TauCeti.Analysis.Calculus.UniformLimitsDeriv
 public import TauCeti.Analysis.Holder.Normed
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 import TauCeti.Analysis.Holder.MeanValue

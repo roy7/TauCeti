@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ContMDiff
 public import Mathlib.Geometry.Manifold.VectorBundle.Pullback
 public import TauCeti.Topology.VectorBundle.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Domain-dependent almost complex structures of finite regularity

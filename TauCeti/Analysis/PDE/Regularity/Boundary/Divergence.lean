@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Boundary.Oscillation
+import TauCeti.Analysis.PDE.Regularity.Boundary.Oscillation
 import TauCeti.Algebra.Order.Ring.MaxOneMul
 import TauCeti.Analysis.PDE.Ellipticity.Extension
 import TauCeti.Analysis.PDE.Regularity.Inhomogeneous
@@ -13,6 +13,11 @@ import TauCeti.Analysis.SpecificLimits.DecayIteration
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.MeasureTheory.Measure.OpenPos
 import Mathlib.Analysis.SpecialFunctions.Log.Base
+import TauCeti.Analysis.PDE.Regularity.Oscillation
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import TauCeti.Analysis.Sobolev.W1p.Truncation
+public import TauCeti.Analysis.Sobolev.W1p.ChainRule
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # De Giorgi's oscillation decay at the boundary with a divergence datum

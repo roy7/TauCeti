@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.SafePlace
+import TauCeti.NumberTheory.NumberField.CMField.SafePlace
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Similitude.CentralScalar
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Similitude.Hecke.SplitPlace
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Similitude.Hecke.SplitPlace
 public import TauCeti.RepresentationTheory.Level.Algebra
 import TauCeti.GroupTheory.DoubleCoset.Basic
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitPlace.Integrality
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitPlace.Similitude
 import TauCeti.RepresentationTheory.HeckeOperator.Retraction
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitPlace.Basic
+public import TauCeti.LinearAlgebra.Matrix.Residue.Kernel
+public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Minuscule
+public import TauCeti.RepresentationTheory.HeckeOperator.Basic
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+public import TauCeti.LinearAlgebra.Submodule.Basic
 
 /-!
 # The Hecke elements `τ_{w,j}` at split places

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Prod
-public import TauCeti.Algebra.Module.GradedModule.Shift
+import TauCeti.Algebra.Module.GradedModule.Prod
+import TauCeti.Algebra.Module.GradedModule.Shift
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
 public import TauCeti.LowDimTopology.Heegaard.AddBasepoint
 public import TauCeti.LowDimTopology.Heegaard.Grading
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Maslov gradings after adding a basepoint

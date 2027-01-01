@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.PeriodRing.Twist
+import TauCeti.RepresentationTheory.PeriodRing.Twist
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import TauCeti.LinearAlgebra.Span.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+public import TauCeti.RepresentationTheory.PeriodRing.Admissible
+public import TauCeti.RepresentationTheory.WeightSpace
+public import TauCeti.RepresentationTheory.Character.Twist
 
 /-!
 # Labelled period spaces

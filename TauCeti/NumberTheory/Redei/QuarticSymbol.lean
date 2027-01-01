@@ -24,6 +24,9 @@ import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.CyclotomicLevel
 import TauCeti.NumberTheory.HilbertSymbol.RationalConic
 import TauCeti.NumberTheory.NumberField.Frobenius
 import TauCeti.NumberTheory.Redei.ConicField.GaloisGroup
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.KroneckerWeber
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The Rédei symbol `[a, a, c]` is a rational quartic symbol

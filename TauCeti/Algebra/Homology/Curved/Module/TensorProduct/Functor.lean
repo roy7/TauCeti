@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Curved.Module.TensorProduct.Basic
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Homotopy
+import TauCeti.Algebra.Homology.Curved.Module.Right.Homotopy
 public import Mathlib.Algebra.Homology.HomotopyCategory
+public import TauCeti.Algebra.Homology.Curved.Module.Right.ClosedCategory
 
 /-!
 # Tensoring curved right modules with a curved left module

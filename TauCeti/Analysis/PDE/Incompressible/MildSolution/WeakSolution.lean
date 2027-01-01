@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Analysis.PDE.Incompressible.MildSolution.Basic
 public import TauCeti.Analysis.PDE.Incompressible.WeakSolution
-public import TauCeti.Data.ENNReal.Holder
+import TauCeti.Data.ENNReal.Holder
 import TauCeti.Analysis.PDE.Incompressible.MildSolution.LinearStokes
 import TauCeti.Analysis.PDE.Incompressible.MildSolution.ProdiSerrin
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Weak solutions of the Navier–Stokes equations in the plane are mild solutions

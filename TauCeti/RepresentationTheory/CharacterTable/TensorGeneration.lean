@@ -8,13 +8,18 @@ module
 public import Mathlib.LinearAlgebra.Lagrange
 public import Mathlib.RingTheory.PowerSeries.Inverse
 public import TauCeti.RepresentationTheory.CharacterTable.ClassFunction.Basic
-public import TauCeti.RepresentationTheory.CharacterTable.Kernel
-public import TauCeti.RepresentationTheory.Irreducible
-public import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.RepresentationTheory.CharacterTable.Kernel
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Simple.Basic
 public import TauCeti.RepresentationTheory.Tensor.Power
 import TauCeti.Algebra.Polynomial.Degree.Operations
 import TauCeti.CategoryTheory.Action.Restriction
 import TauCeti.RingTheory.PowerSeries.Geometric.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import TauCeti.RepresentationTheory.FDRep.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Basic.Complex.Basic
 
 /-!
 # Faithful tensor generation

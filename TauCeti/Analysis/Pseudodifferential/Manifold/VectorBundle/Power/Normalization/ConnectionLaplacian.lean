@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.ConnectionLaplacian
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.Normalization.EquivariantIndex
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.ConnectionLaplacian
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.Normalization.EquivariantIndex
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PolarDecomposition
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
+public import Mathlib.Analysis.LocallyConvex.AbsConvexOpen
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Isometry
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
 
 /-!
 # Reducing equivariant elliptic operators to order one by a connection Laplacian

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
-public import TauCeti.RepresentationTheory.WeilDeligne.Local.CocycleExponential
+import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import TauCeti.RepresentationTheory.WeilDeligne.Local.CocycleExponential
 public import TauCeti.Topology.Algebra.Module.FGContinuous.Basic
 import TauCeti.Algebra.AlgebraicGroup.CondensedFamily
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.NilpotentCone.FGContinuous
@@ -16,6 +16,11 @@ import TauCeti.RepresentationTheory.Langlands.LParameter.Basic
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
 import TauCeti.Topology.Algebra.Module.FGContinuous.Compacts
+public import TauCeti.RepresentationTheory.WeilDeligne.CocycleExponential
+public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.TameCoordinate
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Grothendieck's monodromy theorem for crossed cocycles of the Weil group

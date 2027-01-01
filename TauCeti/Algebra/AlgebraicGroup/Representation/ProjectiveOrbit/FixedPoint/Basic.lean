@@ -5,9 +5,15 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.AffineChart
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.AffineChart
 public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Scheme
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Points
+public import Mathlib.GroupTheory.Solvable
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Closed projective orbits of connected solvable groups

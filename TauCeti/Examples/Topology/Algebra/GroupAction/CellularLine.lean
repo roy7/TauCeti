@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.CWComplex.Classical.CellAction.Cocompact
+import TauCeti.Topology.CWComplex.Classical.CellAction.Cocompact
 public import TauCeti.Topology.CWComplex.Classical.Real
 import TauCeti.Topology.CWComplex.Classical.CellAction.Dimension
+public import TauCeti.Topology.CWComplex.Classical.CellAction.Cellular
+public import TauCeti.Topology.Algebra.GroupAction.Cocompact.Basic
 
 /-!
 # Integer translations of the real line as a cellular action

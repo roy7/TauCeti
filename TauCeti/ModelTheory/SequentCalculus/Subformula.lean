@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.SequentCalculus.Derivation
+import TauCeti.ModelTheory.SequentCalculus.Derivation
+public import TauCeti.ModelTheory.SequentCalculus.Instance
 
 /-!
 # Subformula instances of sets of formulas in the sequent calculus `LK`

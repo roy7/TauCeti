@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Affine
-public import TauCeti.AlgebraicGeometry.Cohomology.FiniteCover
+import TauCeti.AlgebraicGeometry.Cohomology.Affine
+import TauCeti.AlgebraicGeometry.Cohomology.FiniteCover
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Basic
 public import Mathlib.AlgebraicGeometry.Morphisms.QuasiSeparated
 import Mathlib.AlgebraicGeometry.Modules.Tilde
@@ -17,6 +17,10 @@ import TauCeti.AlgebraicGeometry.Cohomology.OpenImmersion
 import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Affine
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
 import TauCeti.AlgebraicGeometry.Scheme.Opens
+import TauCeti.AlgebraicGeometry.Cohomology.MayerVietoris
+public import TauCeti.AlgebraicGeometry.Cohomology.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
+public import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-!
 # Uniform vanishing of quasi-coherent cohomology on quasi-compact quasi-separated schemes

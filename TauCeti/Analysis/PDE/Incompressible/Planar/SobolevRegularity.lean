@@ -13,6 +13,7 @@ import TauCeti.Analysis.PDE.Incompressible.Tensor
 import TauCeti.Analysis.Sobolev.BesselPotential.Energy.Bounds
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import Mathlib.MeasureTheory.Function.Holder
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Persistence of `Hˢ` regularity for the Navier–Stokes equations in the plane

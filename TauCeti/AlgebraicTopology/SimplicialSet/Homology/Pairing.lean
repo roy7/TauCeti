@@ -8,8 +8,8 @@ module
 public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.MapHomologicalComplex
 public import Mathlib.CategoryTheory.Monoidal.Preadditive
 public import TauCeti.Algebra.Homology.Monoidal.Tensor.Coefficients
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.MapCoefficients
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.MapCoefficients
 public import TauCeti.CategoryTheory.Monoidal.Limits
 
 /-!

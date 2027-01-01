@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.TwoElementary
-public import TauCeti.LinearAlgebra.IntegralLattice.Dual.Rescaled
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.TwoElementary
+import TauCeti.LinearAlgebra.IntegralLattice.Dual.Rescaled
+import TauCeti.LinearAlgebra.IntegralLattice.Milgram
+public import TauCeti.LinearAlgebra.IntegralLattice.Level
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Even two-elementary lattices

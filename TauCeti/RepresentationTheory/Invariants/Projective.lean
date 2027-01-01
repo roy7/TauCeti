@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.AsModule.Projective
-public import TauCeti.RepresentationTheory.BaseChange
+import TauCeti.RepresentationTheory.AsModule.Projective
+import TauCeti.RepresentationTheory.BaseChange
 public import TauCeti.RepresentationTheory.NormInvariants
 public import TauCeti.RepresentationTheory.RelativeNorm
 import TauCeti.Algebra.Module.Projective.Complement
@@ -14,6 +14,7 @@ import TauCeti.Algebra.Module.Submodule.Finite
 import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.RepresentationTheory.Invariants
 import TauCeti.RepresentationTheory.NormSplit.Projective
+import TauCeti.RepresentationTheory.NormSplit.Basic
 
 /-!
 # Invariants and coinvariants of projective group-algebra modules

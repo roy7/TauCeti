@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Combinatorics.Graph.Bipartition
 public import TauCeti.Combinatorics.Graph.Matching.Basic
-public import TauCeti.Combinatorics.Graph.VertexCover.SimpleGraph
+import TauCeti.Combinatorics.Graph.VertexCover.SimpleGraph
 
 import TauCeti.Combinatorics.Graph.Matching.Capacitated
 import TauCeti.Combinatorics.Graph.Simple
+public import Mathlib.Combinatorics.SimpleGraph.VertexCover
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Matchings and the vertex cover number

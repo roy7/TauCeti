@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.Subalgebra.Matrix
-public import TauCeti.RingTheory.IntegralOrder.Matrix
+import TauCeti.Algebra.Algebra.Subalgebra.Matrix
+import TauCeti.RingTheory.IntegralOrder.Matrix
 -- The standard order `TauCeti.M2O0 I` of `M₂(A)`.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level.Lattice
 -- `Matrix.GeneralLinearGroup.diagonal` is the diagonal conjugation carrying an order onto a
 -- standard order.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 -- Clearing the denominators of a matrix over the fraction field.
 import TauCeti.RingTheory.Localization.IntegerMultiple
 -- Divisibility characterizes when a fraction lies in the coefficient ring.
@@ -22,6 +22,10 @@ import TauCeti.LinearAlgebra.FreeModule.Smith.Subquotient
 import TauCeti.Algebra.Algebra.Subalgebra.Span
 -- A finitely generated submodule of the fraction field of a principal ideal domain is principal.
 import Mathlib.RingTheory.FractionalIdeal.Operations
+public import TauCeti.RingTheory.IntegralOrder.Maximal
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut
+import Mathlib.RingTheory.Flat.TorsionFree
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Eichler orders and their local form

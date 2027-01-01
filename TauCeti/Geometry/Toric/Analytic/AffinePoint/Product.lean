@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Analytic.AffinePoint.Basic
-public import TauCeti.Algebra.Group.Prod
+import TauCeti.Algebra.Group.Prod
 public import Mathlib.Algebra.Group.Equiv.TypeTags
 
 /-!

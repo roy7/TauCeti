@@ -12,6 +12,7 @@ import Mathlib.Dynamics.PeriodicPts.Lemmas
 import TauCeti.Dynamics.PeriodicPts.Basic
 import TauCeti.GroupTheory.Perm.Cycle.Insert.Last
 import TauCeti.GroupTheory.Perm.Cycle.PeriodicOrbit
+import TauCeti.GroupTheory.Perm.Basic
 
 /-!
 # Products along the cycles of a permutation

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Morrey
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuous representatives under smooth bundle maps

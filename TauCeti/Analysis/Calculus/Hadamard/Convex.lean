@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Hadamard.Basic
-public import TauCeti.Analysis.Calculus.ParametricIntegral.Segment
+import TauCeti.Analysis.Calculus.ParametricIntegral.Segment
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Topology.Algebra.Affine
 

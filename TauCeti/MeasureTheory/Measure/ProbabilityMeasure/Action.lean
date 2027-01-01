@@ -7,8 +7,9 @@ module
 
 public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Convex
 public import Mathlib.MeasureTheory.Group.Arithmetic
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Dirac
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Dirac
 public import Mathlib.Topology.Algebra.ConstMulAction
+public import Mathlib.MeasureTheory.Measure.DiracProba
 
 /-!
 # The push-forward action on probability measures

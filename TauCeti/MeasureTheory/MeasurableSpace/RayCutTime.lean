@@ -7,6 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
 public import TauCeti.Topology.MetricSpace.RayCutTime
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Measurability of cut times of rays

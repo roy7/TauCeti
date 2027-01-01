@@ -22,6 +22,8 @@ import TauCeti.Combinatorics.SimpleGraph.Perfect.Complement
 import TauCeti.Combinatorics.SimpleGraph.Perfect.Decomposition.Basic
 import TauCeti.Combinatorics.SimpleGraph.Perfect.MinimalImperfect
 import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Uniqueness
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Examples of perfect and imperfect graphs

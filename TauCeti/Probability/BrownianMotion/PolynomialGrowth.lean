@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.RunningMaximum
+import TauCeti.Probability.BrownianMotion.RunningMaximum
 public import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.MeasureTheory.Integral.Lebesgue.Supremum
+public import TauCeti.Probability.BrownianMotion.Geometric.Basic
 
 /-!
 # Polynomial-growth prices along geometric Brownian motion

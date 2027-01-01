@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Diffeomorph
-public import TauCeti.Analysis.Analytic.Submanifold.Transport
-public import TauCeti.Analysis.Analytic.Submanifold.ZeroDimensional
-public import TauCeti.Geometry.Manifold.ContMDiff.Analytic
+import TauCeti.Analysis.Analytic.Submanifold.Transport
+import TauCeti.Analysis.Analytic.Submanifold.ZeroDimensional
+import TauCeti.Geometry.Manifold.ContMDiff.Analytic
 import TauCeti.Topology.OpenPartialHomeomorph.Composition
+public import TauCeti.Analysis.Analytic.Submanifold.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Analytic submanifolds of analytic manifolds

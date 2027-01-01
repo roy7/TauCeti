@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.GreenFunction.Representation.Jensen
+import TauCeti.Analysis.PDE.GreenFunction.Representation.Jensen
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Analysis.InnerProductSpace.Harmonic.Subharmonic
 import TauCeti.Analysis.PDE.Harnack.Planar
@@ -13,6 +13,12 @@ import TauCeti.Analysis.PDE.PoissonIntegral.Ball
 import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 import TauCeti.MeasureTheory.Integral.Exp.Jensen
 import TauCeti.MeasureTheory.Integral.NormRpow
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Exponential integrability of subharmonic functions of one complex variable

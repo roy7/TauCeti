@@ -7,13 +7,21 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.SubcomplexColimits
 public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.MayerVietoris
-public import TauCeti.AlgebraicTopology.Singular.Reduced
-public import TauCeti.AlgebraicTopology.Singular.Subspace
+import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.AlgebraicTopology.Singular.Subspace
 
-public import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Equiv
-public import TauCeti.Data.Set.Lattice
+import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Equiv
+import TauCeti.Data.Set.Lattice
 public import TauCeti.Topology.Category.TopCat.Subspace
-public import TauCeti.Topology.Sets.FinTwo
+import TauCeti.Topology.Sets.FinTwo
+public import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Chains
+import TauCeti.AlgebraicTopology.Singular.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+public import Mathlib.Topology.Sets.Opens
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The Mayer–Vietoris sequence in singular homology

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CategoryO.HighestWeight
+import TauCeti.Algebra.Lie.CategoryO.HighestWeight
 public import TauCeti.Algebra.Lie.HighestWeight.Verma.Reductive
+public import TauCeti.Algebra.Lie.CategoryO.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The category `O` of a reductive Lie algebra

@@ -17,6 +17,7 @@ import TauCeti.RingTheory.KrullDimension.Quotient
 import TauCeti.RingTheory.Localization.Ideal
 import TauCeti.RingTheory.RegularLocalRing.Basic
 import TauCeti.RingTheory.RegularLocalRing.OfQuotient
+public import Mathlib.RingTheory.Ideal.Height
 
 /-!
 # Finitely many non-regular points on a one-dimensional special fibre

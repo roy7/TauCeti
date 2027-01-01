@@ -9,7 +9,7 @@ public import Mathlib.LinearAlgebra.TensorProduct.Projective
 public import Mathlib.RingTheory.TensorProduct.Finite
 public import Mathlib.RingTheory.TensorProduct.Maps
 public import TauCeti.LinearAlgebra.Dual.BaseChange
-public import TauCeti.RingTheory.Connection.BaseChange.Basic
+import TauCeti.RingTheory.Connection.BaseChange.Basic
 public import TauCeti.RingTheory.Connection.Hom
 import TauCeti.LinearAlgebra.TensorProduct.Map
 import TauCeti.LinearAlgebra.TensorProduct.Tower

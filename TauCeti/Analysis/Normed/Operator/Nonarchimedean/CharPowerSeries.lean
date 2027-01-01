@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.FiniteCompression
-public import TauCeti.Analysis.Normed.Operator.RowCompact.Sequence
+import TauCeti.Analysis.Matrix.FiniteCompression
+import TauCeti.Analysis.Normed.Operator.RowCompact.Sequence
+public import TauCeti.Analysis.Normed.Operator.RowCompact
+import TauCeti.Analysis.Matrix.CharPowerSeries.GaussContinuity
+public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
+public import Mathlib.RingTheory.PowerSeries.GaussNorm
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of Fredholm series in operator norm

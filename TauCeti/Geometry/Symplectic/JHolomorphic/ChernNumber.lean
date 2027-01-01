@@ -6,14 +6,27 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
-public import TauCeti.Analysis.Complex.RiemannSurface.FundamentalClass
-public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
-public import TauCeti.Geometry.Symplectic.JHolomorphic.MultipleCover
+import TauCeti.Analysis.Complex.RiemannSurface.FundamentalClass
+import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+import TauCeti.Geometry.Symplectic.JHolomorphic.MultipleCover
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ComplexTangentBundle
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
-import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern.FirstChernClass
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+public import TauCeti.Analysis.Complex.RiemannSurface.Ramification
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+public import TauCeti.Geometry.Manifold.Complex.Analytic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.ContMDiff.Defs
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Chern number and the index of a closed curve

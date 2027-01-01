@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Local
-public import TauCeti.Analysis.Pseudodifferential.ProperSupport.EllipticRegularity
-public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Microlocality
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Local
+import TauCeti.Analysis.Pseudodifferential.ProperSupport.EllipticRegularity
+import TauCeti.Analysis.Pseudodifferential.ProperSupport.Microlocality
+import TauCeti.Analysis.Pseudodifferential.InteriorRegularity
+import TauCeti.Analysis.Pseudodifferential.Composition.Parametrix
+public import TauCeti.Analysis.Pseudodifferential.Composition.SharpTerm
+public import TauCeti.Analysis.Pseudodifferential.AsymptoticSum
+public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Distribution
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Elliptic
+public import TauCeti.Analysis.Sobolev.BesselPotential.Local
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Properly supported pseudodifferential operators on `H^{s,p}`

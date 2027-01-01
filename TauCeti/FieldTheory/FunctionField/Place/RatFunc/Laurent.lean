@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LaurentSeries.RatFunc
+import TauCeti.RingTheory.LaurentSeries.RatFunc
 public import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.Basic
 public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
 
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.FieldTheory.RatFunc.Mobius
+public import TauCeti.RingTheory.LaurentSeries.Rescale
+import TauCeti.FieldTheory.RatFunc.Automorphism
 
 /-!
 # Laurent expansion of rational functions at infinity

@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.PicZero
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
+import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.PicZero
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
 import TauCeti.AlgebraicGeometry.LineBundle.Fiber.Nonspecial
 import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.LocalLift
+public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Basic
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.BaseIdeal.Basic
+public import TauCeti.AlgebraicGeometry.Cohomology.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+public import Mathlib.AlgebraicGeometry.Geometrically.Connected
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Lifting divisors in a fixed nonspecial line bundle

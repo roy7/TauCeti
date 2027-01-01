@@ -9,6 +9,8 @@ public import TauCeti.Topology.Sheaves.SupportedCohomology.Module
 public import TauCeti.Topology.Sheaves.LocalCohomology.Basic
 import TauCeti.CategoryTheory.Sites.Limits
 import TauCeti.Topology.Sheaves.Flasque.Locality
+import TauCeti.Topology.Sheaves.Flasque.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The sheaf of supported sections of a sheaf of modules

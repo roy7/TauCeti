@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
 public import TauCeti.AlgebraicGeometry.GroupScheme.CentralIsogeny.Basic
-public import TauCeti.AlgebraicGeometry.GroupScheme.Isogeny.BaseChange
+import TauCeti.AlgebraicGeometry.GroupScheme.Isogeny.BaseChange
 
 /-!
 # Base change of central isogenies of group schemes

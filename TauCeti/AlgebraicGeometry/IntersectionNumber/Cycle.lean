@@ -8,11 +8,17 @@ module
 public import TauCeti.AlgebraicGeometry.Chow.TopDimension
 public import TauCeti.AlgebraicGeometry.Chow.Pushforward
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.Basic
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.CurveImage
+import TauCeti.AlgebraicGeometry.IntersectionNumber.CurveImage
 import TauCeti.AlgebraicGeometry.Chow.PointCycle
 import TauCeti.AlgebraicGeometry.IdealSheaf.GenericPoint
 import TauCeti.AlgebraicGeometry.LineBundle.BaseChange
-import TauCeti.AlgebraicGeometry.Morphisms.Proper
+public import TauCeti.AlgebraicGeometry.Morphisms.Proper
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Over
+import TauCeti.AlgebraicGeometry.Scheme.LocalDimension
+import Mathlib.AlgebraicGeometry.QuasiAffine
+import TauCeti.Topology.KrullDimension.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Intersection numbers with one-cycles

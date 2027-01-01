@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Group.Quotient
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Groebner
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Sum
+import TauCeti.Analysis.Normed.Group.Quotient
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Groebner
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Sum
 import TauCeti.Analysis.Normed.Module.StrictGenerators
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
 
 /-!
 # Closed submodules and strict generators over Tate algebras

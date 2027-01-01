@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.TensorProduct.Plus
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.TensorProduct.Plus
 public import TauCeti.RingTheory.Huber.TensorProduct.Pushout
 import TauCeti.AlgebraicGeometry.AdicSpace.Cont.OfIdeal
 import TauCeti.AlgebraicGeometry.AdicSpace.RestrictToIdeal
 import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.Amalgamation
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Completion.Basic
 import TauCeti.RingTheory.Valuation.Continuous.Horizontal
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.HuberPair
+import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Points of completed tensor products of Huber pairs

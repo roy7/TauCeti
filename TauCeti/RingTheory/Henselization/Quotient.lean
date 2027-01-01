@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Henselization.Lift
-public import TauCeti.RingTheory.AdicCompletion.AlgHom
+import TauCeti.RingTheory.Henselization.Lift
+import TauCeti.RingTheory.AdicCompletion.AlgHom
 import Mathlib.RingTheory.LocalRing.Quotient
 import TauCeti.RingTheory.AdicCompletion.Nilpotent
+public import TauCeti.RingTheory.Henselization.Algebra
+public import Mathlib.RingTheory.AdicCompletion.Algebra
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Infinitesimal neighbourhoods of a henselization

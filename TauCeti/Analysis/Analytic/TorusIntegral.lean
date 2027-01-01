@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Integral.Torus.ContinuousMap
-public import TauCeti.Analysis.Analytic.ConvergenceRadius
+import TauCeti.Analysis.Analytic.ConvergenceRadius
 public import Mathlib.Analysis.Analytic.Basic
 
 /-! # Integrating parameter power series over polytori

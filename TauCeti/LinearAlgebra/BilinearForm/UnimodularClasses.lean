@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Henselian
+import TauCeti.LinearAlgebra.BilinearForm.Henselian
 import TauCeti.RingTheory.Henselian.SquareClasses
+public import Mathlib.RingTheory.Henselian
+public import Mathlib.LinearAlgebra.BilinearForm.IsometryEquiv
+public import Mathlib.LinearAlgebra.Matrix.BilinearForm
+import Mathlib.FieldTheory.Finite.Basic
 
 /-!
 # The two unimodular forms of each positive rank

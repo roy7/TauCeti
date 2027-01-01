@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Bernoulli
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Bernoulli
 public import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
 import TauCeti.NumberTheory.DirichletCharacter.Basic
 import TauCeti.NumberTheory.DirichletCharacter.Conductor
 import TauCeti.NumberTheory.DirichletCharacter.Even
 import TauCeti.NumberTheory.DirichletCharacter.GeneralizedBernoulli.Congruence
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Normalized
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # An Eisenstein series of Teichmüller character congruent to `1`

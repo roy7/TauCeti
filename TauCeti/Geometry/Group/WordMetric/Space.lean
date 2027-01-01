@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.Normed.Group.Uniform
 public import Mathlib.Topology.MetricSpace.ProperSpace
-public import TauCeti.Geometry.Group.WordMetric.Basic
+import TauCeti.Geometry.Group.WordMetric.Basic
 import Mathlib.Data.Fintype.Order
+public import Mathlib.Geometry.Group.WordMetric
 
 /-!
 # Groups with their word metrics

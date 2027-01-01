@@ -8,6 +8,11 @@ module
 public import TauCeti.RingTheory.GradedAlgebra.Koszul.Yoneda.Tower
 public import TauCeti.RingTheory.GradedAlgebra.RightInduced.Kernel
 public import TauCeti.RingTheory.GradedAlgebra.RightInduced.LastFace
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The last quadratic relation on right Koszul syzygies

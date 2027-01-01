@@ -14,6 +14,7 @@ import Mathlib.RingTheory.Flat.Basic
 import TauCeti.RingTheory.FiniteType.PointSeparation
 import TauCeti.RingTheory.Idempotents.Connected.ScalarExtension
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 
 /-!
 # Testing geometric connectedness over algebraically closed fields

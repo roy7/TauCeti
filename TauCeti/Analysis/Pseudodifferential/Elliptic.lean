@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Banach
+import TauCeti.Analysis.Normed.Operator.Banach
 public import TauCeti.Analysis.Pseudodifferential.HomogeneousSymbol.Deriv
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 public import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
 import TauCeti.Analysis.Normed.Module.Cone
+import TauCeti.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Elliptic homogeneous symbols and their inverses

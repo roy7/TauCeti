@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Cone.Bott.Periodicity
 public import TauCeti.Analysis.CStarAlgebra.Cone.KOneSuspension
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Two-periodicity of operator K-theory

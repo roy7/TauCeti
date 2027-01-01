@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteVacuum
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Data.Torsion
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The finite Heisenberg datum takes roots of unity as values

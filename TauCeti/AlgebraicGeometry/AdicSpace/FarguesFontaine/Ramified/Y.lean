@@ -12,6 +12,9 @@ import TauCeti.Algebra.Group.Action.Pow
 import TauCeti.AlgebraicGeometry.AdicSpace.Cont.DominatingUnit
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Comap
 import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.Fractional.Bound
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The period domain `𝒴` for ramified Witt vectors, and its Frobenius

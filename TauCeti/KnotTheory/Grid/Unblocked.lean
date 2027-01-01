@@ -10,12 +10,16 @@ public import Mathlib.Algebra.MvPolynomial.Degrees
 public import Mathlib.RingTheory.MvPolynomial.Basic
 public import TauCeti.Algebra.MvPolynomial.Rename
 public import TauCeti.KnotTheory.Grid.Chain.Relabeling
-public import TauCeti.KnotTheory.Grid.Grading.MarkingCount
+import TauCeti.KnotTheory.Grid.Grading.MarkingCount
 public import TauCeti.RingTheory.MvPolynomial.ConstantCoeffReduction
 import TauCeti.KnotTheory.Grid.CyclicInterval.Rotate
 import TauCeti.KnotTheory.Grid.Rectangle.Count
 import TauCeti.KnotTheory.Grid.Rectangle.Swap
 import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import TauCeti.KnotTheory.Grid.Rectangle.Squares
+public import TauCeti.KnotTheory.Grid.Gradings
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The unblocked grid complex `GC⁻`

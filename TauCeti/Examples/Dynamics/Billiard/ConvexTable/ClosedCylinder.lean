@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Billiard.ConvexTable.ClosedCylinder
+import TauCeti.Dynamics.Billiard.ConvexTable.ClosedCylinder
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The billiard ball map on the closed cylinder: checks

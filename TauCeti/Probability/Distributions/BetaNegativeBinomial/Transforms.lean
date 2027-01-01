@@ -5,9 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.BetaNegativeBinomial.Moments
+import TauCeti.Probability.Distributions.BetaNegativeBinomial.Moments
 public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
+public import TauCeti.Probability.Distributions.BetaNegativeBinomial.Basic
 
 /-!
 # Transform series of beta-negative-binomial laws

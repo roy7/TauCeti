@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Symplectic.Liouville.IdealBoundary.Contact.Basic
 public import TauCeti.Geometry.Symplectic.Liouville.LagrangianIsotopy.Basic
 import TauCeti.Geometry.Symplectic.Liouville.IdealBoundary.Lagrangian
 import TauCeti.Topology.Maps.Proper.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The boundary at infinity of an isotopy of cylindrical Lagrangians

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsSepClosed
-public import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.Integral
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.Integral
 -- Proof-only: the `y`-coordinate of a solution with rational `x` is rational.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.IsSepClosed
 -- Proof-only: torsion abscissae of invertible index have separable minimal polynomial.
@@ -15,6 +15,8 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.DivisionPolynomi
 import TauCeti.Algebra.Ring.Parity
 -- Proof-only: an integral element whose minimal polynomial splits lies in the base field.
 import Mathlib.RingTheory.Adjoin.Field
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Jacobian.Point
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Torsion points over a separably closed field are already rational

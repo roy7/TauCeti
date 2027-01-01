@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Cellular.Chains
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Triple
-public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # The cellular chain complex with local coefficients

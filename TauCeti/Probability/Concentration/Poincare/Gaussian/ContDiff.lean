@@ -16,6 +16,7 @@ import TauCeti.Probability.Distributions.Gaussian.Integrable
 import TauCeti.Probability.Distributions.Gaussian.Isotropic
 import TauCeti.Probability.Distributions.Gaussian.Stein.Factor
 import TauCeti.Probability.Distributions.Gaussian.Symmetry
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Gaussian Poincaré inequality for `C¹` functions of polynomial growth

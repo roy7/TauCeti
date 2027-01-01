@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Idempotents.FunctorExtension
-public import TauCeti.CategoryTheory.Quotient.Basic
+import TauCeti.CategoryTheory.Idempotents.FunctorExtension
+import TauCeti.CategoryTheory.Quotient.Basic
+public import Mathlib.CategoryTheory.Idempotents.FunctorExtension
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+public import Mathlib.CategoryTheory.Quotient
 
 /-!
 # Targets of full functors as idempotent completions of quotients

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.LevyConcentration
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Convex
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.LevyConcentration
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Convex
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 /-!
 # Checks: the concentration function of a real law

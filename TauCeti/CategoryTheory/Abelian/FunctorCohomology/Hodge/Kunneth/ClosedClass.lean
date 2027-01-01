@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.Kunneth.LerayHirsch
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.CrossProduct
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Total.ExternalProduct
+import TauCeti.Algebra.Category.Grp.FunctorTensor.FreeProd
+import TauCeti.Algebra.Category.CommAlgCat.HodgePair.Coprod
 
 /-!
 # The Künneth formula for functors built from corepresentable ones

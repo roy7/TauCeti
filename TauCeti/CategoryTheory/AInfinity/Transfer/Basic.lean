@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Transfer.Basic
 public import TauCeti.CategoryTheory.AInfinity.Basic
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Transfer.Perturbation
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homological transfer for A-infinity categories

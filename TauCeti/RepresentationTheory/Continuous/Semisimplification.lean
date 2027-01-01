@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Hom
 public import TauCeti.RepresentationTheory.Semisimplification
-public import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.LinearAlgebra.Quotient.Subquotient
 
 /-!
 # The semisimplification of a continuous representation

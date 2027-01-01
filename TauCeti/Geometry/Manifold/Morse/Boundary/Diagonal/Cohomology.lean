@@ -7,10 +7,13 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Augmentation
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Cochain
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.ChainMap
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.ChainMap
 public import TauCeti.Algebra.Homology.ModuleCat.Bilinear
 import TauCeti.Algebra.Module.ZMod.Sign
 import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Unit
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Transverse
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The mod-two Morse cup product on cohomology

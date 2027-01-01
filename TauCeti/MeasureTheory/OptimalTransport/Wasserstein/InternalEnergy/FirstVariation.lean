@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Laplacian
 public import Mathlib.LinearAlgebra.Trace
-public import TauCeti.InformationTheory.DifferentialEntropy.Basic
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.EulerLagrange
+import TauCeti.InformationTheory.DifferentialEntropy.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.EulerLagrange
 import TauCeti.Analysis.Calculus.FDeriv.Det.Log
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Trace
@@ -16,6 +16,9 @@ import TauCeti.Geometry.Manifold.Diffeomorph.Perturbation
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.CurvatureDimension.Basic
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.BoltzmannEntropy
 import TauCeti.Topology.Algebra.Module.Determinant
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.InternalEnergy.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The first variation of the Boltzmann entropy

@@ -15,6 +15,7 @@ import TauCeti.NumberTheory.Chebotarev.PrimeCounting.Partition
 import TauCeti.NumberTheory.Chebotarev.PrimeCounting.Tower
 import TauCeti.NumberTheory.Chebotarev.TaggedFixedField
 import TauCeti.Topology.Algebra.Order.LiminfLimsup
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Chebotarev density theorem, for Chebyshev's `ψ`

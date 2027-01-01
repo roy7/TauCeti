@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.Huber.TateGauge.Spectral.Topology
 public import TauCeti.RingTheory.Valuation.Continuous.Basic
 import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
 import TauCeti.RingTheory.Valuation.LtAddSubgroup
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Continuous valuations for the spectral topology

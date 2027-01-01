@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Symmetric
 public import Mathlib.LinearAlgebra.TensorPower.Basic
 public import TauCeti.CategoryTheory.Monoidal.Braided.TensorPow
-public import TauCeti.LinearAlgebra.PiTensorProduct.Fin
+import TauCeti.LinearAlgebra.PiTensorProduct.Fin
 import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
 import TauCeti.Algebra.Category.SemimoduleCat.Iso
 import TauCeti.Algebra.Category.SemimoduleCat.Monoidal.Basic

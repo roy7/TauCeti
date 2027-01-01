@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.LFunctions.Hecke.RieszRemainder
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import TauCeti.Analysis.Normed.Group.Finsupp
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # First Riesz remainders of finitely supported character families

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
 import TauCeti.RingTheory.Valuation.ValuationSubring.Factorization
+import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
+public import Mathlib.Algebra.Order.Archimedean.Defs
 
 /-!
 # Inertia invariance of maps from valuation subrings

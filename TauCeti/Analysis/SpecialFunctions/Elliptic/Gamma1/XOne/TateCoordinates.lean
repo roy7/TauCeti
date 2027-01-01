@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateNormalForm
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateNormalForm
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Holomorphic
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.TateNormalForm
-public import TauCeti.NumberTheory.ModularForms.WeakForm.FunctionField
+import TauCeti.NumberTheory.ModularForms.WeakForm.FunctionField
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.TateNormalForm.WeakForm
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold
+public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
 
 /-!
 # The Tate coordinates on the compactified modular curve `X₁(N)`

@@ -5,16 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Quadratic
+import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Quadratic
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Algebra.Module.ZMod
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.LinearAlgebra.QuadraticForm.Basis
 import TauCeti.Data.ZMod.Two
-import TauCeti.GroupTheory.GroupExtension.Commutator
+public import TauCeti.GroupTheory.GroupExtension.Commutator
 import TauCeti.GroupTheory.GroupExtension.FactorSetOfSection
 import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Extraspecial
+public import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Bilinear
+public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
 
 /-!
 # Central extensions of elementary abelian `2`-groups are Heisenberg groups

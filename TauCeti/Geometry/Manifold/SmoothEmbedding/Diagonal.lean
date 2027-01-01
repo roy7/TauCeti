@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.Graph
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Graph
 public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The smooth diagonal embedding

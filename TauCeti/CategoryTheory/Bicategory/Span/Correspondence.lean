@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Bicategory.Span.Adjunction
+import TauCeti.CategoryTheory.Bicategory.Span.Adjunction
 public import TauCeti.CategoryTheory.Bicategory.Truncation
 public import TauCeti.CategoryTheory.MorphismProperty.Limits
+public import Mathlib.CategoryTheory.Bicategory.Span.Basic
 
 /-!
 # The category of correspondences

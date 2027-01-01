@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.FullCover.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.LowRank
+import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
 
 /-!
 # The normalized full Clifford cover in rank one

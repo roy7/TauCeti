@@ -10,7 +10,7 @@ public import Mathlib.Algebra.GradedMonoid
 public import Mathlib.Algebra.Ring.NegOnePow
 public import Mathlib.Data.ZMod.IntUnitsPower
 public import Mathlib.RingTheory.Ideal.Span
-public import TauCeti.Algebra.CharP.Invertible
+import TauCeti.Algebra.CharP.Invertible
 import TauCeti.Algebra.DirectSum.Internal
 
 /-!

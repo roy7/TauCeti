@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.CrossedCocycle.Inflation
 public import TauCeti.RepresentationTheory.Langlands.LParameter.Basic
 import TauCeti.GroupTheory.CrossedCocycle.Continuous
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # L-parameters that are trivial on an open normal subgroup

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Basis
-public import TauCeti.RingTheory.DividedPowers.Basis
+import TauCeti.RingTheory.DividedPowers.Basis
+public import TauCeti.RingTheory.DividedPowers.Associative
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 
 /-!
 # Ordered divided-power PBW bases

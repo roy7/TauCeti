@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Composition.Basic
 import TauCeti.Analysis.Calculus.ContDiff.Differentiable
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The mixed Hessian and the generated map of a composite generating function

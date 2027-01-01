@@ -5,9 +5,11 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Limit.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.Limit.Basic
 import Mathlib.CategoryTheory.Limits.Opposites
 import TauCeti.Algebra.Category.Grp.FilteredColimits
+public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Picard groups over cofiltered limits of schemes

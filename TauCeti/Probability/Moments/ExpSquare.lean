@@ -15,6 +15,7 @@ import TauCeti.Analysis.SpecialFunctions.Exp.ENNReal.Series
 import TauCeti.MeasureTheory.Function.LpSeminorm.Moment.Growth
 import TauCeti.MeasureTheory.Function.LpSeminorm.Moment.Transfer
 import TauCeti.Probability.Moments.IntegrableExpMul
+import TauCeti.MeasureTheory.Function.LpSeminorm.TriangleInequality
 
 /-!
 # Exponential square moments from the growth of even moments

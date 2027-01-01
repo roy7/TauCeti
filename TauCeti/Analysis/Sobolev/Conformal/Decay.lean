@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Sobolev.Conformal.W1p
 import TauCeti.Analysis.Sobolev.Conformal.WeakDeriv
 import TauCeti.Analysis.Sobolev.WeakDeriv.Classical
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Continuous representatives of `W^{1,p}` sections off compact sets, and their jets

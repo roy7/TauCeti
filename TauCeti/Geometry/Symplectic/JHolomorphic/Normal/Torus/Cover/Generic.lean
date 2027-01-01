@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.TwistSign
 import Mathlib.Topology.Algebra.Module.Cardinality
 import TauCeti.Algebra.Module.ZLattice.Scaling
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.ConstantShift
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Normal operators of a torus that are nondegenerate on all finite covers

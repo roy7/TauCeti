@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PolynomialLaw.Determinant.Reconstruction
+import TauCeti.RingTheory.PolynomialLaw.Determinant.Reconstruction
 import TauCeti.RingTheory.PolynomialLaw.Determinant.Amitsur
 import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 import TauCeti.LinearAlgebra.BilinearMap.Diagonal
 import TauCeti.LinearAlgebra.PerfectPairing.BaseChange
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+public import TauCeti.RingTheory.PolynomialLaw.Determinant
 
 /-!
 # Two-dimensional determinants on groups

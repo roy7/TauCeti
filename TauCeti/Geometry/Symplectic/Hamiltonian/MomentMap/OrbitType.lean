@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Slice
 
 import TauCeti.Geometry.Manifold.GroupAction.EquivariantSlice
 import TauCeti.Geometry.Symplectic.LinearReduction.OrbitType
 import TauCeti.Geometry.Symplectic.Manifold.Invariants
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The symplectic form on orbit-type pieces of a moment level

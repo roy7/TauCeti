@@ -7,12 +7,15 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
-public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Dimension
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Dimension
 import TauCeti.Algebra.Star.PartialIsometry
 import TauCeti.Algebra.Star.Projection.Add
 import TauCeti.Analysis.InnerProductSpace.TensorProduct.Completion.HilbertSum
 import TauCeti.Analysis.InnerProductSpace.TensorProduct.HilbertBasis
 import TauCeti.Analysis.Normed.Operator.Compact.StrongConvergence
+import TauCeti.Analysis.InnerProductSpace.HilbertSum
+import TauCeti.Analysis.Normed.Lp.Basic
+public import Mathlib.Analysis.Normed.Lp.lpSpace
 
 /-!
 # Countable Hilbert sums of copies of a Hilbert space

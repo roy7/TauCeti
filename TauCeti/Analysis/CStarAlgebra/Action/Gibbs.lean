@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import Mathlib.Analysis.Matrix.Order
-public import TauCeti.Analysis.CStarAlgebra.Action.Inner
-public import TauCeti.Analysis.CStarAlgebra.Action.KMS.Dense
+import TauCeti.Analysis.CStarAlgebra.Action.Inner
+import TauCeti.Analysis.CStarAlgebra.Action.KMS.Dense
 public import TauCeti.Analysis.CStarAlgebra.Action.Perturbation
-public import TauCeti.LinearAlgebra.Matrix.Trace.Duality
+import TauCeti.LinearAlgebra.Matrix.Trace.Duality
 import Mathlib.Analysis.CStarAlgebra.PositiveLinearFunctional
 import TauCeti.Analysis.Normed.Algebra.MatrixExponential
+public import TauCeti.Analysis.CStarAlgebra.Action.KMS.Basic
 
 /-!
 # Gibbs states of matrix Hamiltonians

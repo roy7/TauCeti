@@ -5,17 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.GaussianSum.Basic
-public import TauCeti.Probability.Distributions.Rademacher.Realization
+import TauCeti.Analysis.Normed.Module.GaussianSum.Basic
+import TauCeti.Probability.Distributions.Rademacher.Realization
 public import TauCeti.Probability.Distributions.Steinhaus.PhaseLaw
-public import TauCeti.Analysis.Normed.Module.GaussianSum.ExpSquare
-public import TauCeti.Probability.Moments.ExpSquare
+import TauCeti.Analysis.Normed.Module.GaussianSum.ExpSquare
+import TauCeti.Probability.Moments.ExpSquare
 import TauCeti.Analysis.Normed.Module.GaussianSum.CentralLimit
 import TauCeti.Analysis.Normed.Module.RademacherSum.Hypercontractive
 import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Moments
 import TauCeti.Probability.HasLaw
 import TauCeti.Probability.RandomSums.MomentBound.Complex
 import TauCeti.Probability.RandomSums.Norm.Map
+public import TauCeti.Analysis.Normed.Lp.Weak.Basic
+import TauCeti.Probability.RandomSums.Realization
+public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
+public import TauCeti.Probability.RandomSums.Norm
+public import TauCeti.Probability.Distributions.Rademacher.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Exponential square integrability of Rademacher, phase and Gaussian sums

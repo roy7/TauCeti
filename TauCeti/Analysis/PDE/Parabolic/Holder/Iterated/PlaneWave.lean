@@ -8,6 +8,10 @@ module
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.HeatEquation
 import TauCeti.Analysis.Holder.Trigonometric
 import TauCeti.Analysis.InnerProductSpace.Laplacian.PlaneWave
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The heat flow of a plane wave in the parabolic Hölder spaces of every order

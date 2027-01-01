@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DiophantineApproximation.ApproximationLattice.Reduction
+import TauCeti.NumberTheory.DiophantineApproximation.ApproximationLattice.Reduction
 public import TauCeti.NumberTheory.Enclosure.Archimedean
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.LinearAlgebra.Matrix.Integer
 import TauCeti.Analysis.Matrix.GramFactorization
 import TauCeti.NumberTheory.BinaryQuadraticForm.Reduced
+public import TauCeti.NumberTheory.DiophantineApproximation.ApproximationLattice.Basic
 
 /-!
 # Checks for approximation lattices of linear forms

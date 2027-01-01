@@ -8,13 +8,14 @@ module
 public import TauCeti.Topology.Grassmannian.Infinite.Basic
 public import TauCeti.Topology.Grassmannian.Tautological
 public import TauCeti.Topology.Algebra.Module.ModuleTopology
-public import TauCeti.Topology.VectorBundle.Hom
-public import TauCeti.Topology.VectorBundle.Pullback
+import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.Pullback
 import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.Topology.FiberBundle.Pullback
 import TauCeti.Topology.Instances.Matrix
 import Mathlib.Analysis.Normed.Operator.Bilinear
 import Mathlib.LinearAlgebra.Basis.VectorSpace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The universal tautological bundle over the infinite Grassmannian

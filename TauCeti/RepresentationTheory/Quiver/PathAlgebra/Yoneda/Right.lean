@@ -8,6 +8,11 @@ module
 public import TauCeti.Algebra.Homology.Ext.Equivalence
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Opposite.Graded
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Yoneda.Basic
+public import TauCeti.Algebra.Homology.Ext.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Graded right Yoneda classes of arrows in a path algebra

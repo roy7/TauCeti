@@ -8,6 +8,8 @@ module
 public import TauCeti.MeasureTheory.Measure.Lebesgue.Steiner.Basic
 import Mathlib.MeasureTheory.Measure.ContinuousPreimage
 import TauCeti.Analysis.InnerProductSpace.Reflection
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 
 /-!
 # Continuity of Steiner symmetrization

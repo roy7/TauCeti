@@ -6,10 +6,12 @@ Authors: Codex
 module
 
 public import Mathlib.CategoryTheory.Sites.SubcanonicalOver
-public import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
+import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
 public import TauCeti.CategoryTheory.Sites.Descent.Action.Quotient.Basic
 public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient.AddAction
-public import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
+public import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic
 
 /-!
 # The fppf quotient stack of an action

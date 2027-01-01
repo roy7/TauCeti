@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.Logic.Equiv.Option
 public import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
-public import TauCeti.Data.ZMod.FinEquiv
-public import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
+import TauCeti.Data.ZMod.FinEquiv
+import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
 
 /-!
 # The Möbius permutation of `Fin p` attached to an integer matrix

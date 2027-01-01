@@ -9,6 +9,10 @@ public import Mathlib.NumberTheory.NumberField.Basic
 public import Mathlib.Data.ZMod.Basic
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.PrimeDensity
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Reduction to prime fields

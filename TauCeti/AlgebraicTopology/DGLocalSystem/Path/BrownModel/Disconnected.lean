@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.AB
-public import TauCeti.Algebra.Homology.Embedding.MapExtend
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Homology.Embedding.MapExtend
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Components
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.BaseChange
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Additivity
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.BaseChange
+import TauCeti.AlgebraicTopology.Singular.Cubical.Additivity
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Homology
+import TauCeti.AlgebraicTopology.DGLocalSystem.FiberHomotopyEquiv
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
 
 /-!
 # Brown's theorem over a base that is not path connected

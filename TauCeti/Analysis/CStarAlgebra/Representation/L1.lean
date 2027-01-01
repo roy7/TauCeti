@@ -10,7 +10,7 @@ public import TauCeti.MeasureTheory.Function.Lp.CompactlySupported
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.Lp
 import TauCeti.Analysis.CStarAlgebra.Representation.Norm
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.InnerRegular
-import TauCeti.MeasureTheory.Integral.Bochner.Orbit
+public import TauCeti.MeasureTheory.Integral.Bochner.Orbit
 
 /-!
 # Integrated representations on Bochner L¹

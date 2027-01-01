@@ -13,6 +13,7 @@ public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
 import Mathlib.Algebra.Order.Antidiag.Tendsto
 import TauCeti.Data.Finsupp.Sum
 import TauCeti.Data.Finsupp.Weight
+import TauCeti.RingTheory.MvPowerSeries.NormCoeff
 
 /-!
 # Restricted series with coefficients in a normed module

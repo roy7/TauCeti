@@ -12,6 +12,7 @@ public import Mathlib.Algebra.TrivSqZeroExt.Basic
 public import Mathlib.Algebra.Algebra.Rat
 public import Mathlib.RingTheory.Nilpotent.Exp
 import TauCeti.RingTheory.Nilpotent.Exp.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Truncated matrix exponential series over coefficient algebras

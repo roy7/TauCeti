@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Ray
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.BoundedArcInjective
-public import TauCeti.Order.Interval.Set.Injective
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Ray
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.BoundedArcInjective
+import TauCeti.Order.Interval.Set.Injective
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Basic
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.UnboundedEdge
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.ClosedEdge
+import TauCeti.Data.Fin.Basic
 
 /-!
 # Simplicity of unbounded Schwarz--Christoffel boundaries

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Groupoid.Examples
-public import TauCeti.Geometry.Manifold.Groupoid.Fibers
+import TauCeti.Geometry.Manifold.Groupoid.Fibers
 public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.TwistedProd
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Multiplicative two-forms and symplectic groupoids

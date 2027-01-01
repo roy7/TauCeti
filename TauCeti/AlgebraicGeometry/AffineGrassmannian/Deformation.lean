@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Algebra.Category.CommAlgCat.TrivSqZeroExt
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.FunctorOfLattices
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DualNumber
-public import TauCeti.RingTheory.HahnSeries.DualNumber
-public import TauCeti.RingTheory.LaurentSeries.Lattice
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DualNumber
+import TauCeti.RingTheory.HahnSeries.DualNumber
+import TauCeti.RingTheory.LaurentSeries.Lattice
 import TauCeti.LinearAlgebra.Determinant.Basic
 import TauCeti.RingTheory.PowerSeries.Dvd
+import TauCeti.Algebra.Module.LocalizedModule.Submodule
 
 /-!
 # First-order deformations of Laurent-series lattices

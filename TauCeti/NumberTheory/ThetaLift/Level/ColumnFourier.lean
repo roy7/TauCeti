@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Analysis.Normed.Group.Ultra
 public import Mathlib.NumberTheory.LegendreSymbol.AddCharacter
-public import TauCeti.NumberTheory.Padics.Basic
+import TauCeti.NumberTheory.Padics.Basic
 public import TauCeti.NumberTheory.ThetaLift.UpOperator
 import Mathlib.Analysis.Normed.Ring.Finite
 import TauCeti.Algebra.BigOperators.Pi
 import TauCeti.InformationTheory.Coding.CharacterSum
+public import Mathlib.NumberTheory.Padics.PadicNumbers
 
 /-!
 # Fourier expansion of the marked-column datum

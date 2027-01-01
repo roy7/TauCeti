@@ -5,15 +5,31 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.ClosedImmersion.Unipotent
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.LeviDecomposition.Coordinate
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Smooth
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Smooth
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Unipotent
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Connected
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Reductive.Basic
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.ClosedImmersion.Unipotent
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.LeviDecomposition.Coordinate
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Unipotent
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Basic
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Connected
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Reductive.Basic
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Weights
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.ClosedImmersion.Ideals
+public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Representability
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Representability
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Cocharacter
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Dynamic subgroups of reductive groups

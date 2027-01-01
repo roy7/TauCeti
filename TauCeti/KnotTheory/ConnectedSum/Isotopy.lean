@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.ConnectedSum.Position
-public import TauCeti.Geometry.Manifold.SmoothIsotopy.Extension
+import TauCeti.Geometry.Manifold.SmoothIsotopy.Extension
+import TauCeti.Geometry.Manifold.SmoothIsotopy.Straightening
+import TauCeti.Geometry.Manifold.SmoothEmbedding.SmoothAmbientIsotopy.Sphere
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Ambient-isotopic representatives in connected-sum position

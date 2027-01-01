@@ -10,6 +10,8 @@ public import Mathlib.Analysis.Normed.Group.Ultra
 
 import Mathlib.Topology.Algebra.InfiniteSum.Nonarchimedean
 import Mathlib.Topology.ContinuousMap.Compact
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Limits of controlled cocycle primitives

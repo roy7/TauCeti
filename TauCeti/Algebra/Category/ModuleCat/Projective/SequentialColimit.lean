@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Colimits
-public import TauCeti.Algebra.Category.ModuleCat.DirectedUnion
-public import TauCeti.RingTheory.Flat.ProjectiveDimension
+import TauCeti.Algebra.Category.ModuleCat.Colimits
+import TauCeti.Algebra.Category.ModuleCat.DirectedUnion
+import TauCeti.RingTheory.Flat.ProjectiveDimension
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+import TauCeti.Algebra.Category.ModuleCat.AB
+import Mathlib.Algebra.Category.ModuleCat.Projective
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+public import Mathlib.RingTheory.Flat.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The projective dimension of a sequential colimit of modules

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Rank
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Rank
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Frattini.Basic
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The Frattini subgroup of `ℤ_p`

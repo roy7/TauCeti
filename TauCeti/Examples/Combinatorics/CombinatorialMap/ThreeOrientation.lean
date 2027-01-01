@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.CombinatorialMap.ThreeOrientation
+import TauCeti.Combinatorics.CombinatorialMap.ThreeOrientation
 public import TauCeti.Examples.Combinatorics.CombinatorialMap.SimpleBoundary
 import TauCeti.Combinatorics.PermutationTriple.Decidable
+import Mathlib.Combinatorics.Enumerative.DyckWord
 
 /-!
 # Examples of 3-orientations

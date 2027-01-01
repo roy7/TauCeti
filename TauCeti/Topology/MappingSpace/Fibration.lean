@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.Extension.Prod
-public import TauCeti.Topology.Homotopy.Extension.Sphere
+import TauCeti.Topology.Homotopy.Extension.Prod
+import TauCeti.Topology.Homotopy.Extension.Sphere
 public import TauCeti.Topology.Homotopy.HurewiczFibration.Basic
 public import TauCeti.Topology.MappingSpace.Evaluation
 public import TauCeti.Topology.MappingSpace.FreeLoop.Basic
 import TauCeti.Topology.Homotopy.Extension.Cube
+public import TauCeti.Topology.Homotopy.Extension.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Restriction fibrations of mapping spaces

@@ -11,6 +11,8 @@ import Mathlib.Topology.Separation.Connected
 import TauCeti.LinearAlgebra.Quotient.Basic
 import TauCeti.RingTheory.Finiteness.Cardinality
 import TauCeti.Topology.Algebra.Module.Compact
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Extending FG-continuous functions from a dense domain

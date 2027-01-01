@@ -6,15 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Constructions
-public import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import Mathlib.Analysis.Normed.Module.ContinuousInverse
 import Mathlib.Geometry.Manifold.Notation
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Complex.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.LeftInverse
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Smoothness of the zeroth-order terms of real Cauchy–Riemann operators

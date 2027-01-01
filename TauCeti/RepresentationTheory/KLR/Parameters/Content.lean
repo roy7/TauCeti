@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.FreeCommMonoidCharacter
-public import TauCeti.RepresentationTheory.KLR.Parameters.Specialization
-public import TauCeti.RepresentationTheory.KLR.Sequence
+import TauCeti.Algebra.Group.FreeCommMonoidCharacter
+import TauCeti.RepresentationTheory.KLR.Parameters.Specialization
+import TauCeti.RepresentationTheory.KLR.Sequence
+public import TauCeti.RepresentationTheory.KLR.Parameters.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Fixed-content monicity of cyclotomic resolution scalars

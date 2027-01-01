@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Analysis.PDE.CompressibleEuler.Acoustical.Form
 import TauCeti.Analysis.InnerProductSpace.Dual.InnerSL
+import TauCeti.Analysis.PDE.CompressibleEuler.SymbolCone
+import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.SoundCone
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples for the symmetric hyperbolic compressible Euler system

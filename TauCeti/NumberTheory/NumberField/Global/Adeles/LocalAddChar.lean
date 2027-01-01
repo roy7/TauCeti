@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.AddChar.PontryaginDual
+import TauCeti.NumberTheory.LocalField.AddChar.PontryaginDual
 public import TauCeti.NumberTheory.LocalField.AddChar.SelfDualMeasure
 public import TauCeti.NumberTheory.LocalField.Haar.Basic
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
 
 import TauCeti.NumberTheory.LocalField.Topology
 import TauCeti.RingTheory.DedekindDomain.Different.Basic
+public import Mathlib.Topology.Algebra.PontryaginDual
+import TauCeti.Topology.Algebra.AddChar
+import TauCeti.Algebra.Group.AddChar.Basic
 
 /-!
 # The standard additive characters of the completions of a number field at finite places

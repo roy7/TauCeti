@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.NumberTheory.ModularForms.Basic
 import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+public import Mathlib.NumberTheory.ModularForms.QExpansion
 
 /-!
 # Uniqueness from positive Fourier coefficients

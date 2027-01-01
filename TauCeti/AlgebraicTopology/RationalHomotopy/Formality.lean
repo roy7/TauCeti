@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Homology.DG.Algebra.Formal
 public import TauCeti.RingTheory.GradedAlgebra.FreeGradedCommutative
 import TauCeti.Algebra.Homology.DG.Algebra.Hom.Adjoin
 import TauCeti.RingTheory.GradedAlgebra.Supercommutativity.Generators
+import TauCeti.RingTheory.GradedAlgebra.Supercommutativity.Basic
 
 /-!
 # A formality criterion for free graded-commutative DG algebras

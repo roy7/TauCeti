@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Basic
 import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Counit
 import TauCeti.Algebra.Category.ModuleCat.Monoidal.ExtendScalars
+public import TauCeti.Algebra.Category.FrobeniusModuleCat.Dual
+public import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
 
 /-!
 # Coherence of scalar extension for linearized Frobenius modules

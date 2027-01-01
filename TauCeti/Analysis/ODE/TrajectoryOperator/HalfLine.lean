@@ -6,12 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.DysonSeries
-public import TauCeti.Analysis.ODE.EnergyEstimate.Index
+import TauCeti.Analysis.ODE.EnergyEstimate.Index
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.ODE.Caratheodory
 import TauCeti.Analysis.ODE.ScalarLinear
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
+import TauCeti.Analysis.ODE.EnergyEstimate.Lyapunov
+import TauCeti.Analysis.ODE.EnergyEstimate.Cokernel
+public import TauCeti.Analysis.InnerProductSpace.LyapunovForm.Basic
+public import TauCeti.Analysis.ODE.TrajectoryOperator.Kernel
+public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
+import Mathlib.Analysis.SpecialFunctions.SmoothTransition
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Half-line solutions and the surjectivity of the trajectory operator

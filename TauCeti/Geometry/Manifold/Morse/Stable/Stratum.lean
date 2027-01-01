@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Stable.Compactification
 import TauCeti.Data.Fin.Basic
+import TauCeti.Geometry.Manifold.Morse.Stable.LevelSlice
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The strata of the compactified spaces of trajectories

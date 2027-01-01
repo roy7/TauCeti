@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Cube
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Cube
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical.Cube
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Pair
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The local homology of the unit interval at its midpoint

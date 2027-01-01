@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.NormedSpace
-public import TauCeti.Geometry.Manifold.Riemannian.WarpedProd.Gradient
+import TauCeti.Geometry.Manifold.Riemannian.WarpedProd.Gradient
 import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
 public import TauCeti.Geometry.Manifold.VectorField.Prod
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Gradients on product manifolds

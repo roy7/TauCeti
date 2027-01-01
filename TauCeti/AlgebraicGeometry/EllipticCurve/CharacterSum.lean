@@ -17,6 +17,10 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Discriminant
 import TauCeti.AlgebraicGeometry.EllipticCurve.SingularPointCount
 -- Proof-only: `∑ x, g(x) = -g.coeff (q - 1)` for `deg g < 2 (q - 1)`.
 import TauCeti.FieldTheory.Finite.PowerSums
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+public import Mathlib.Algebra.GroupWithZero.Units.Equiv
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Point counts of Weierstrass models over odd finite fields as character sums

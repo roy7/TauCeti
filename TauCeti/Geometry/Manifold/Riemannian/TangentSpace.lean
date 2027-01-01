@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Topology.VectorBundle.Riemannian
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import TauCeti.Geometry.Manifold.IsManifold.Basic
+public import Mathlib.Geometry.Manifold.IsManifold.Basic
 
 /-!
 # Euclidean coordinates on Riemannian tangent spaces

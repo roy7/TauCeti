@@ -8,6 +8,23 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Determinant.Basic
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Basic
 public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Unique
+import TauCeti.Topology.Algebra.PointTopology.Prod
+import TauCeti.Topology.Algebra.RestrictedProduct.TopologicalSpace
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.Topology.Algebra.ValuationSubring
+import TauCeti.RingTheory.AdjoinRoot.Factors
+import TauCeti.RingTheory.AdjoinRoot.ChineseRemainder
+import TauCeti.Topology.Algebra.Algebra.Subalgebra
+import TauCeti.RingTheory.DedekindDomain.ValuationOfNeZero
+import TauCeti.GroupTheory.QuotientGroup.PowMonoidHom
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.LinearAlgebra.Submodule.Basic
+import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Algebra.MvPolynomial.Lift
+import TauCeti.Topology.Algebra.MvPolynomial.Aeval
+import TauCeti.Algebra.Coalgebra.Convolution
+import TauCeti.Algebra.Algebra.Hom
 
 /-!
 # The determinant on adelic points of `GL₁`

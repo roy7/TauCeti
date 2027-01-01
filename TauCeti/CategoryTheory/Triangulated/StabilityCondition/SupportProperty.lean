@@ -10,6 +10,7 @@ public import TauCeti.CategoryTheory.Triangulated.StabilityCondition.PreStabilit
 import Mathlib.RingTheory.TensorProduct.Finite
 import TauCeti.Algebra.Module.ZLattice.LiftBaseChange
 import TauCeti.Data.Fintype.Lattice
+import TauCeti.Topology.Algebra.QuadraticForm.NegDefKernel
 
 /-!
 # The support property and stability conditions

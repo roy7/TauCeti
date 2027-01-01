@@ -10,6 +10,8 @@ import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Data.Matrix.Mul
 import TauCeti.LinearAlgebra.Matrix.PosSemidef
 import TauCeti.Probability.Distributions.Gaussian.Density
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Conditioning a Gaussian vector with rank-one covariance

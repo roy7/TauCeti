@@ -12,7 +12,7 @@ public import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 public import Mathlib.AlgebraicGeometry.PullbackCarrier
 public import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 public import TauCeti.Topology.Stratification.Finite
-import TauCeti.Order.Disjoint
+public import TauCeti.Order.Disjoint
 
 /-!
 # Constructible stratifications of schemes

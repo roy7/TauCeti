@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.Jet
-public import TauCeti.Geometry.Manifold.VectorBundle.ContinuousMultilinearMap
+import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.Jet
+import TauCeti.Geometry.Manifold.VectorBundle.ContinuousMultilinearMap
 import TauCeti.Geometry.Manifold.VectorField.CoordinateFrame
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Geometry.Manifold.VectorBundle.Jet.Symbol
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Jet
+public import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.Section
 
 /-!
 # The leading coefficient of a differential operator of order `m`

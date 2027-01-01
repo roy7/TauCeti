@@ -12,6 +12,8 @@ import Mathlib.CategoryTheory.Limits.FunctorCategory.Basic
 import Mathlib.Tactic.Abel
 import TauCeti.CategoryTheory.Exact.KernelCokernelPair
 import TauCeti.CategoryTheory.Limits.FunctorCategory.BinaryBiproducts
+import Mathlib.Algebra.Group.End
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # 1-cocycles of functors and their twisted extensions

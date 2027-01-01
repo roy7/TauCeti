@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.ConditionalLabelEntropy.Comparison
+import TauCeti.InformationTheory.ConditionalLabelEntropy.Comparison
+public import TauCeti.InformationTheory.ConditionalLabelEntropy.Mass
 
 /-!
 # Comparing measurable labels up to null sets

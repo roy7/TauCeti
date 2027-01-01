@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.BilinearForm.End
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
-public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Musical
+import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Musical
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Sum
+public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Basic
+import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 
 /-!
 # Ricci curvature with one raised index

@@ -7,13 +7,15 @@ module
 
 public import TauCeti.Analysis.PDE.YangMills.InvariantForm
 public import TauCeti.Analysis.PDE.YangMills.Rough.CharacteristicNumber.Basic
-public import TauCeti.Analysis.Sobolev.VectorD1p.Membership
+import TauCeti.Analysis.Sobolev.VectorD1p.Membership
 import TauCeti.Analysis.Calculus.DifferentialForm.Integral
 import TauCeti.Analysis.PDE.YangMills.Rough.CharacteristicNumber.Perturbation
 import TauCeti.Analysis.PDE.YangMills.Transgression
 import TauCeti.Analysis.Sobolev.VectorD1p.Embedding
 import TauCeti.Geometry.Manifold.DifferentialForm.Opens.ModelSpace
 import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Vanishing of characteristic numbers for global potentials in `\dot W^{1,d/2}`

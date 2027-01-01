@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Complement
-public import TauCeti.RingTheory.RootsOfUnity.Finite
-public import TauCeti.RingTheory.RootsOfUnity.Henselian
-public import TauCeti.RingTheory.RootsOfUnity.IntegrallyClosed
+import TauCeti.RingTheory.RootsOfUnity.Finite
+import TauCeti.RingTheory.RootsOfUnity.Henselian
+import TauCeti.RingTheory.RootsOfUnity.IntegrallyClosed
 
 import TauCeti.Algebra.GroupWithZero.Units.Basic
 import TauCeti.FieldTheory.Finite.Card
 import TauCeti.GroupTheory.OrderOfElement.Basic
 import TauCeti.RingTheory.LocalRing.Basic
+public import Mathlib.RingTheory.Henselian
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+public import Mathlib.RingTheory.RootsOfUnity.Basic
 
 /-!
 # The Teichmüller lift of a Henselian local ring with finite residue field

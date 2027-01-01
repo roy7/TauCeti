@@ -11,6 +11,9 @@ import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pushforward.Na
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm.EquivariantMap
 import TauCeti.Geometry.Manifold.Topology
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex.Framed.Period
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.LeftInverse
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree
 
 /-!
 # De Rham and group cohomology for central curvature

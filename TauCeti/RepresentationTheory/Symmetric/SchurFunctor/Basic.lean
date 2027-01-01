@@ -8,8 +8,9 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
 public import TauCeti.RepresentationTheory.Symmetric.SchurFunctor.Corner
-public import TauCeti.RingTheory.Morita.Corner.Exact
+import TauCeti.RingTheory.Morita.Corner.Exact
 import TauCeti.RingTheory.Morita.Corner.RestrictScalars
+public import TauCeti.RingTheory.Morita.Corner.Basic
 
 /-!
 # The Schur functor

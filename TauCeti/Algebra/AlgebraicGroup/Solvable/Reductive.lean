@@ -5,9 +5,18 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.Derived.Unipotent
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Derived.Unipotent
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
 import TauCeti.Algebra.Coalgebra.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.Solvable.Basic
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Solvable reductive groups are commutative

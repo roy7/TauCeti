@@ -15,6 +15,7 @@ import TauCeti.Analysis.Fourier.Continuous
 import TauCeti.Analysis.Fourier.ExpNegAbs
 import TauCeti.Analysis.PDE.HeatKernel.Basic
 import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.Analysis.Bochner.CharFun.Basic
 
 /-!
 # Spectral densities of integrable covariances

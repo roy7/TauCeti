@@ -23,6 +23,8 @@ import TauCeti.RingTheory.Ideal.GoingDown
 import TauCeti.RingTheory.Ideal.MinimalPrime.Finite
 import TauCeti.RingTheory.KrullDimension.Quotient
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Huber.RingOfDefinition
 
 /-!
 # Nowhere dense zero loci in rigid affinoids

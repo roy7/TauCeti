@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant
-public import TauCeti.RingTheory.Grassmannian.Basic
+import TauCeti.RingTheory.Grassmannian.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant.Picard
 import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant.ShortExact
 import TauCeti.RingTheory.PicardGroup.RankOne
+public import Mathlib.RingTheory.Grassmannian
 
 /-!
 # Lines and line quotients in a Grassmannian

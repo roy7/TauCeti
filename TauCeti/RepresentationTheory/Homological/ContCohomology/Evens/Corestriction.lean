@@ -7,10 +7,11 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Class
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Cochain
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialF2
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Cochain
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialF2
 
 import Mathlib.GroupTheory.IndexNormal
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The degree-one corestriction formula for the index-two Evens construction

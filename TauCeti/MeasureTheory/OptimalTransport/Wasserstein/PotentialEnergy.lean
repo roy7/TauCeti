@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Gradient.Basic
-public import TauCeti.Analysis.GradientFlow.GeodesicConvex
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Geodesic.Basic
+import TauCeti.Analysis.GradientFlow.GeodesicConvex
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Geodesic.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.GeneralizedGeodesic.Stability
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 import Mathlib.Analysis.Calculus.ParametricIntegral
@@ -17,6 +17,8 @@ import TauCeti.Analysis.Convex.Continuous
 import TauCeti.Analysis.Convex.Function.LowerBound
 import TauCeti.Data.EReal.Operations
 import TauCeti.MeasureTheory.Measure.LowerSemicontinuousLintegral
+import TauCeti.MeasureTheory.Function.LpSeminorm.EDist
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Potential energy and its displacement convexity

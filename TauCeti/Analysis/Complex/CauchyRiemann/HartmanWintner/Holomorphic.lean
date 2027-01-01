@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.HartmanWintner.Elliptic
+import TauCeti.Analysis.Complex.CauchyRiemann.HartmanWintner.Elliptic
 public import TauCeti.Analysis.Complex.Wirtinger.Basic
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Normed.Module.RCLike.Basic
 import TauCeti.LinearAlgebra.Complex.Module
+import TauCeti.Analysis.Complex.CauchyRiemann.HartmanWintner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+public import TauCeti.LinearAlgebra.Complex.Complexification
+public import Mathlib.Topology.MetricSpace.Holder
 
 /-!
 # Holomorphic leading terms of nearly holomorphic maps

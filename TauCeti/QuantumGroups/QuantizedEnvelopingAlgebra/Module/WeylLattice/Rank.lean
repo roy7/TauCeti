@@ -18,6 +18,9 @@ import TauCeti.Algebra.Polynomial.Laurent.Noetherian
 import TauCeti.LinearAlgebra.Dimension.BaseChange
 import TauCeti.LinearAlgebra.Dimension.HeightOne
 import TauCeti.RingTheory.Jacobson.Int
+import TauCeti.Algebra.Group.UniqueProds.TorsionFree
+import Mathlib.RingTheory.DedekindDomain.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The rank of the weight pieces of the Weyl lattice

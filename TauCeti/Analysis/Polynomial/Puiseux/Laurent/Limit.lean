@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.SimpleRoots.Covering
+import TauCeti.Analysis.Polynomial.SimpleRoots.Covering
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.Analysis.Analytic.Polynomial
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.Algebra.Polynomial.Roots
 
 /-!
 # Central fibers of Laurent root factorizations

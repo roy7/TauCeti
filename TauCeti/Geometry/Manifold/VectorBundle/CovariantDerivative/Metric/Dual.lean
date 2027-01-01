@@ -8,7 +8,7 @@ module
 public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Trivial
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Dual
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Dual
 
 /-!
 # Metric duality and the induced covector connection

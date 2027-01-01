@@ -10,6 +10,7 @@ import Mathlib.Analysis.Matrix.Order
 import Mathlib.Analysis.MeanInequalities
 import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital
 import TauCeti.Analysis.InnerProductSpace.KyFan
+import TauCeti.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # Hölder duality for the Schatten gauges of matrices

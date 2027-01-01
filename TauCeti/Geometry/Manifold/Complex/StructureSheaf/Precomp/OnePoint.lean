@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Precomp
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Precomp
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Basic
 
 /-!
 # Global holomorphic pullback into the Riemann sphere

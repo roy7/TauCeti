@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Coadjoint.Height.Perfect
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.Perfect
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
 import TauCeti.Geometry.Manifold.Morse.CWModel
 import TauCeti.Geometry.Manifold.Morse.IntegralHomology
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.RepresentationTheory.Stabilizer
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Integral homology and cohomology of coadjoint orbits of compact Lie groups

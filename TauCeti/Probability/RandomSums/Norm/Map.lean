@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Probability.RandomSums.Norm
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Monotonicity
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Analysis.LocallyConvex.WithSeminorms
 
 /-!
 # Linear maps and moments of random sums

@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Basic
 import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
+import TauCeti.RingTheory.HahnSeries.PowerSeries
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
 
 /-!
 # Loop groups and extension of the base ring

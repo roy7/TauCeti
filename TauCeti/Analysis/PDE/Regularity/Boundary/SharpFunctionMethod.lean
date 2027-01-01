@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.HyperplaneReflection
-public import TauCeti.Analysis.PDE.Regularity.SharpFunctionMethod
+import TauCeti.Analysis.PDE.Regularity.SharpFunctionMethod
 import TauCeti.Analysis.InnerProductSpace.HalfSpace
 import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.MeasureTheory.Integral.Average.Oscillation
 import TauCeti.MeasureTheory.Measure.Haar.HalfSpace
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Krylov's sharp function method at a flat boundary

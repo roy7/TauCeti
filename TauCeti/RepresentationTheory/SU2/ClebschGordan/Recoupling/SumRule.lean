@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SU2.ClebschGordan.Recoupling.SixJ
+import TauCeti.RepresentationTheory.SU2.ClebschGordan.Recoupling.SixJ
 import TauCeti.Algebra.Ring.Parity
+import TauCeti.RepresentationTheory.SU2.ClebschGordan.Recoupling.Basic
+public import TauCeti.RepresentationTheory.SU2.ClebschGordan.SixJ.Basic
 
 /-!
 # The Racah sum rule

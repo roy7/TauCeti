@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.IntegralModel.Basic
 public import TauCeti.Topology.Algebra.Group.CompactOpenSubgroup
-public import TauCeti.Topology.Algebra.PointTopology.Functoriality
-public import TauCeti.Topology.Algebra.PointTopology.Group
-public import TauCeti.Topology.Algebra.PointTopology.IntegralPoints
+import TauCeti.Topology.Algebra.PointTopology.Functoriality
+import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Topology.Algebra.PointTopology.IntegralPoints
+public import Mathlib.NumberTheory.LocalField.Basic
+public import TauCeti.Topology.Algebra.PointTopology.Basic
 
 /-!
 # Integral points of smooth models are compact open

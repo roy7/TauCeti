@@ -15,6 +15,8 @@ import TauCeti.NumberTheory.NumberField.Discriminant.Basic
 import TauCeti.RingTheory.DedekindDomain.Different.Basic
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
 import TauCeti.Topology.Algebra.Support
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CosetExpansion
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.CosetDecomposition
 
 /-!
 # Poisson summation on the adeles of a number field

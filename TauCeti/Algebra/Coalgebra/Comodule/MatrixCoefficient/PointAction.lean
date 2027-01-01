@@ -12,8 +12,8 @@ public import Mathlib.LinearAlgebra.TensorProduct.Pi
 public import Mathlib.LinearAlgebra.Trace
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
-public import TauCeti.LinearAlgebra.GeneralLinearGroup.Unipotent
+import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
+import TauCeti.LinearAlgebra.GeneralLinearGroup.Unipotent
 public import TauCeti.LinearAlgebra.Matrix.Triangular
 import Mathlib.RingTheory.Nilpotent.Lemmas
 import TauCeti.RingTheory.FiniteType.PointSeparation

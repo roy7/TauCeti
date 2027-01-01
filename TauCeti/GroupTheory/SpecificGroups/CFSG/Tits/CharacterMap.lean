@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.CharacterMap
+import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.CharacterMap
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Tits.Basic
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.HalfFrobenius
+public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.CharacterMap
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Character pullback at the Tits index

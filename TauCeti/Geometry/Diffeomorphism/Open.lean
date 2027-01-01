@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ApproximatesLinearOn.Basic
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
-public import TauCeti.Geometry.Manifold.Diffeomorph.Family
-public import TauCeti.Geometry.Manifold.MFDeriv.IsInvertible
+import TauCeti.Analysis.Calculus.ApproximatesLinearOn.Basic
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
+import TauCeti.Geometry.Manifold.Diffeomorph.Family
+import TauCeti.Geometry.Manifold.MFDeriv.IsInvertible
 public import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ApproximatesLinearOn
 public import Mathlib.Analysis.RCLike.Lemmas
 import TauCeti.Data.Set.InjOnUnion
 import TauCeti.Topology.Compactness.Injectivity
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Diffeomorphisms form an open set of maps

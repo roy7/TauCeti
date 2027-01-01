@@ -14,6 +14,7 @@ import TauCeti.Analysis.Normed.Algebra.MatrixExponential
 import TauCeti.Geometry.Lie.Exponential.OneParameter
 import TauCeti.Analysis.RCLike.Basic
 import Mathlib.Analysis.Convex.Contractible
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Global exponential coordinates for the positive triangular group

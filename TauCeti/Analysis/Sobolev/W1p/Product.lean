@@ -10,6 +10,7 @@ import TauCeti.Analysis.Sobolev.W1p.Exponent
 import TauCeti.Analysis.Sobolev.WeakDeriv.Bilinear.Gradient
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.Lp.Restriction
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Products of bounded functions in `W^{1,p}(Ω)`

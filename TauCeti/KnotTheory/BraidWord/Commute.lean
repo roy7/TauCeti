@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.BraidWord.Relabel
+import TauCeti.KnotTheory.BraidWord.Relabel
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Equivalence
 public import TauCeti.Data.List.Swap
+public import TauCeti.KnotTheory.BraidWord.PDCode
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Far commutation in braid-word closures

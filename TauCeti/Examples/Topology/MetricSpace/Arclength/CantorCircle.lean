@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Complex.PlaneSeparation.CantorCircle
 public import TauCeti.MeasureTheory.Function.MetricDerivative.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The speed of a circle traversed along the Cantor function

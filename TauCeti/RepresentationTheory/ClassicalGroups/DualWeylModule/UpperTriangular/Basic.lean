@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.SchurMatrix
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.SchurMatrix
 import TauCeti.Combinatorics.Young.OfRowLens
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Basic
 
 /-!
 # Upper triangular semi-invariants and dual Weyl modules

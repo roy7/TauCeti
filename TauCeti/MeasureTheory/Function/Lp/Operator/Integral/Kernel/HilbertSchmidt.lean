@@ -7,6 +7,8 @@ module
 
 public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Basic
 public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Unitary
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Integral operators of square-integrable functions are the Hilbert–Schmidt operators

@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.PDE.Incompressible.LerayRegularization.Solution
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Bounds on Leray's regularized solutions that are uniform in the kernel

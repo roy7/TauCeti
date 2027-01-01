@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.SetTheory.Descriptive.BorelReducibility
-public import TauCeti.SetTheory.Descriptive.InvariantSeparation
+import TauCeti.SetTheory.Descriptive.InvariantSeparation
 import TauCeti.MeasureTheory.Constructions.Polish.Analytic
 import TauCeti.MeasureTheory.Measure.BooleanPartition
+public import TauCeti.SetTheory.Descriptive.BorelColoring
 
 /-!
 # Smoothness from a local coloring

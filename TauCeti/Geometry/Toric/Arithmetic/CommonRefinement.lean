@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.Cone.Face.Comap
-public import TauCeti.Geometry.Convex.Cone.Face.Finite
-public import TauCeti.Geometry.Toric.Algebraic.Cone.RationalDuality
+import TauCeti.Geometry.Convex.Cone.Face.Comap
+import TauCeti.Geometry.Convex.Cone.Face.Finite
+import TauCeti.Geometry.Toric.Algebraic.Cone.RationalDuality
 public import TauCeti.Geometry.Toric.Arithmetic.Fan
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Geometry.Toric.Algebraic.Cone.Inf
+import TauCeti.Geometry.Convex.Cone.Basic
 
 /-!
 # Common refinements of arithmetic cone systems

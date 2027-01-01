@@ -9,6 +9,8 @@ public import TauCeti.Analysis.CStarAlgebra.Representation.Nondegenerate
 public import TauCeti.Analysis.CStarAlgebra.Trace.GNS.Basic
 import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.LeftIdeal
 import TauCeti.Topology.MetricSpace.Equicontinuity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The GNS data of a lower semicontinuous trace

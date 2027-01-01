@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.Basic
 public import TauCeti.Analysis.CStarAlgebra.Multiplier.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # The induced action on the multiplier algebra

@@ -7,7 +7,8 @@ module
 
 public import Mathlib.RingTheory.Ideal.Quotient.Defs
 public import Mathlib.RingTheory.TwoSidedIdeal.Operations
-public import TauCeti.RingTheory.Congruence.Subtractive
+import TauCeti.RingTheory.Congruence.Subtractive
+public import TauCeti.RingTheory.Congruence.Ideal
 
 /-! # Congruences with additively invertible quotients
 

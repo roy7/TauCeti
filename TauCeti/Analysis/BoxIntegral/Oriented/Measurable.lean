@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoxIntegral.Oriented.SaksHenstock
+import TauCeti.Analysis.BoxIntegral.Oriented.SaksHenstock
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 import TauCeti.MeasureTheory.Covering.OneDim
+public import TauCeti.Analysis.BoxIntegral.Oriented.Basic
 
 /-!
 # The derivative of the indefinite Henstock integral, and measurability

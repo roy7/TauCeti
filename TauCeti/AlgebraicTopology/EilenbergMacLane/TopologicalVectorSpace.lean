@@ -6,8 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Contractible
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.Covering
-public import TauCeti.Topology.Homotopy.HomotopyGroup.TopologicalVectorSpace
+import TauCeti.AlgebraicTopology.EilenbergMacLane.Covering
+import TauCeti.Topology.Homotopy.HomotopyGroup.TopologicalVectorSpace
+public import TauCeti.AlgebraicTopology.EilenbergMacLane.Basic
+public import Mathlib.Topology.Covering.Quotient
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Quotients of a real topological vector space are Eilenberg--Mac Lane spaces

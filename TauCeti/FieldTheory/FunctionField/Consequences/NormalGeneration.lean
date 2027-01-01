@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Consequences.BasePointFree
-public import TauCeti.FieldTheory.FunctionField.Consequences.Nonspecial
+import TauCeti.FieldTheory.FunctionField.Consequences.BasePointFree
+import TauCeti.FieldTheory.FunctionField.Consequences.Nonspecial
 import TauCeti.FieldTheory.FunctionField.Place.ConstantField
 import TauCeti.FieldTheory.FunctionField.RiemannRoch.Pencil
 import TauCeti.FieldTheory.FunctionField.RiemannRoch.SectionRing.Basic
+import TauCeti.FieldTheory.FunctionField.Consequences.HighDegree
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Uniqueness
+import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import TauCeti.FieldTheory.FunctionField.Place.Existence
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Normal generation of linear systems of degree at least `3g`

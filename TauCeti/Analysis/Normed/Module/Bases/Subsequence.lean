@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Bases.Block
+import TauCeti.Analysis.Normed.Module.Bases.Block
+public import Mathlib.Analysis.Normed.Module.Bases
 
 /-!
 # Subsequences of Schauder bases

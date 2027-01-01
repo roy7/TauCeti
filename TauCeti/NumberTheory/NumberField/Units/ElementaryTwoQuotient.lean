@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.ElementaryTwoQuotient.Cyclic
-public import TauCeti.Algebra.Group.ElementaryTwoQuotient.Prod
-public import TauCeti.NumberTheory.NumberField.Units.Dirichlet
+import TauCeti.Algebra.Group.ElementaryTwoQuotient.Cyclic
+import TauCeti.Algebra.Group.ElementaryTwoQuotient.Prod
+import TauCeti.NumberTheory.NumberField.Units.Dirichlet
+import TauCeti.Algebra.Group.ElementaryTwoQuotient.FreeModule
+public import TauCeti.Algebra.Group.ElementaryTwoQuotient.Basic
+public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
 
 /-!
 # The square classes of the unit group of a number field

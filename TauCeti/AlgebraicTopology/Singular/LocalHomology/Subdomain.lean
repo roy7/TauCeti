@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.OpenEmbedding
+import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.OpenEmbedding
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.RelativeFundamentalClass
 public import TauCeti.Data.Set.Image
 import TauCeti.Topology.Homeomorph.IsEmbedding
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 
 /-!
 # The shriek map of a codimension-zero subdomain

@@ -16,6 +16,8 @@ import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
 import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
 import TauCeti.CategoryTheory.Abelian.CommSq.ShortExact
 import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+public import Mathlib.Algebra.Homology.CommSq
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Extensions and kernels of finite locally free sheaves

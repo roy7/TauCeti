@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.StrongExchange
+import TauCeti.GroupTheory.Coxeter.StrongExchange
 import Mathlib.Tactic.Group
 import TauCeti.Algebra.Group.Subgroup.ZPowers
+public import Mathlib.GroupTheory.Coxeter.Length
 
 /-!
 # Standard parabolic subgroups and minimal coset representatives

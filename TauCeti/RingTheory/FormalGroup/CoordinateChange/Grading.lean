@@ -6,7 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.FormalGroup.CoordinateChange.Lazard
-public import TauCeti.RingTheory.FormalGroup.LazardRing.Polynomial
+import TauCeti.RingTheory.FormalGroup.LazardRing.Polynomial
+public import TauCeti.RingTheory.FormalGroup.LazardRing.Indecomposable
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The grading of the strict coordinate-change ring

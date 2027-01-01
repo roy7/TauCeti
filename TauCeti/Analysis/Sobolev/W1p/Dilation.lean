@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart.ChangeOfVariables
+import TauCeti.Analysis.Sobolev.W1p.BoundaryPart.ChangeOfVariables
 import TauCeti.Algebra.GroupWithZero.Action.Basic
 import TauCeti.MeasureTheory.Function.Lp.Dilation
 import TauCeti.MeasureTheory.Integral.Average.ChangeOfVariables
+public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
+import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Dilations in `W^{1,p}`

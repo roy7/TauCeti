@@ -10,6 +10,8 @@ import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
 import TauCeti.Geometry.Symplectic.Floer.SemiFredholm.Adjoint
+import TauCeti.Geometry.Symplectic.Floer.Plane.Linearization
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
 
 /-!
 # The semi-Fredholm estimate of the formal adjoint on a PSS plane

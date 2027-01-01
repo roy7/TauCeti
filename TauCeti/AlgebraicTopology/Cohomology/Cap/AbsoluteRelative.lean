@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Monoidal.Cap.Connecting
-public import TauCeti.AlgebraicTopology.Cohomology.Cap.Basic
+import TauCeti.Algebra.Homology.Monoidal.Cap.Connecting
+import TauCeti.AlgebraicTopology.Cohomology.Cap.Basic
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.Relative
 public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Relative.Pairing
 public import TauCeti.AlgebraicTopology.Singular.AlexanderWhitney.RelativeCup
+public import TauCeti.CategoryTheory.Monoidal.Preadditive
 
 /-!
 # The cap product of absolute cohomology with relative homology

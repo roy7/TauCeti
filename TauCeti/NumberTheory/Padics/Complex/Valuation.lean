@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Algebra.Polynomial.Roots
 public import Mathlib.NumberTheory.Padics.Complex
-public import TauCeti.Analysis.Normed.Ring.LogGauge.Rational
+import TauCeti.Analysis.Normed.Ring.LogGauge.Rational
 public import TauCeti.NumberTheory.Padics.LogGauge
 public import TauCeti.RingTheory.Valuation.Spectral
 import TauCeti.Analysis.Normed.Ring.Commensurable
 import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Commensurable
 import TauCeti.NumberTheory.Padics.Complex.Basic
 import TauCeti.NumberTheory.Padics.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The rational and real valuations on `ℂ_p`

@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.PadicInt.LocalizationAway
-public import TauCeti.RingTheory.AdicCompletion.Algebra
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Adjugate
+import TauCeti.RingTheory.AdicCompletion.Algebra
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Adjugate
 import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.Flat.TorsionFree
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Joint
+import Mathlib.Algebra.Order.Floor.Semifield
+public import Mathlib.RingTheory.AdicCompletion.Algebra
 
 /-!
 # Local detection of the image of the joint Taylor map

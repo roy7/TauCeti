@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Heegaard.Grid.Grading
-public import TauCeti.LowDimTopology.Heegaard.Knot.Multigrading
+import TauCeti.LowDimTopology.Heegaard.Knot.Multigrading
+public import TauCeti.LowDimTopology.Heegaard.Knot.Full.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The component gradings of a grid are the Alexander multigrading of its Heegaard diagram

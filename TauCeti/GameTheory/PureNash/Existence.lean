@@ -11,6 +11,12 @@ public import Mathlib.Analysis.Normed.Module.Basic
 import TauCeti.Analysis.Convex.KakutaniFixedPoint
 import TauCeti.Analysis.Convex.Quasiconvex
 import TauCeti.Topology.Semicontinuity.Berge
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Existence of pure Nash equilibria in continuous games

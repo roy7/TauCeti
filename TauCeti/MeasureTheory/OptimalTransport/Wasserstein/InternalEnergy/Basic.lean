@@ -11,6 +11,7 @@ public import TauCeti.Analysis.Convex.Recession.Constant
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.PotentialEnergy
 import TauCeti.MeasureTheory.Measure.Tilted
 import TauCeti.MeasureTheory.Measure.WithDensity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Internal energy and the signed Boltzmann entropy

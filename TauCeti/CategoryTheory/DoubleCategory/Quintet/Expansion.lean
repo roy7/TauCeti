@@ -8,7 +8,9 @@ module
 public import Mathlib.CategoryTheory.SingleObj
 public import Mathlib.Algebra.Ring.Nat
 public import TauCeti.CategoryTheory.DoubleCategory.Quintet.Basic
-public import TauCeti.CategoryTheory.DoubleCategory.Expansion.Coherence
+import TauCeti.CategoryTheory.DoubleCategory.Expansion.Coherence
+public import TauCeti.CategoryTheory.DoubleCategory.Expansion.Comparison
+public import TauCeti.CategoryTheory.DoubleCategory.Expansion.Extraction
 
 /-!
 # A nontrivial quintet grid under expansion and extraction

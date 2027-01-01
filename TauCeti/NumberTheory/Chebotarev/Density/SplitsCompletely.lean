@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.Contraction
-public import TauCeti.NumberTheory.Chebotarev.SplitsCompletely
-public import TauCeti.NumberTheory.NumberField.SplitsCompletely.GaloisClosure
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.Contraction
+import TauCeti.NumberTheory.Chebotarev.SplitsCompletely
+import TauCeti.NumberTheory.NumberField.SplitsCompletely.GaloisClosure
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Negligible
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Basic
+public import Mathlib.NumberTheory.NumberField.DirichletDensity
+public import TauCeti.NumberTheory.Chebotarev.FrobeniusPrimeSet
+import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The completely split primes have density `1 / [L : K]`

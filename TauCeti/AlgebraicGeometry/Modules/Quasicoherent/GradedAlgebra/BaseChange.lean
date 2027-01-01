@@ -9,9 +9,10 @@ public import Mathlib.Algebra.Category.Ring.Constructions
 public import Mathlib.RingTheory.RingHom.FiniteType
 public import Mathlib.RingTheory.TensorProduct.IsBaseChangePi
 public import TauCeti.AlgebraicGeometry.Modules.GradedAlgebra.Sections
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.BaseChange
+import TauCeti.AlgebraicGeometry.Modules.Pullback.BaseChange
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.Pullback
-public import TauCeti.RingTheory.IsTensorProduct.Pushout
+import TauCeti.RingTheory.IsTensorProduct.Pushout
+public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
 
 /-!
 # Graded rings of sections under base change

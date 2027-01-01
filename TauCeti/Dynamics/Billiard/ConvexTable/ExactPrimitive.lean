@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Billiard.ConvexTable.Exactness
-public import TauCeti.Dynamics.Billiard.ConvexTable.Smooth
+import TauCeti.Dynamics.Billiard.ConvexTable.Exactness
+import TauCeti.Dynamics.Billiard.ConvexTable.Smooth
 public import TauCeti.Dynamics.TwistMap.Exact.Basic
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.InverseDeriv
+public import TauCeti.Dynamics.Billiard.ConvexTable.BilliardMap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The billiard lift of a convex table is exact

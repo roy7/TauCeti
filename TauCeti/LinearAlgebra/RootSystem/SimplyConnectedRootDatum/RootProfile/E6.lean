@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.RootProfile.Candidate
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E6.Coefficient
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E6.Coefficient
 -- The finite certificate evaluates the existing coroot table.
 import all TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E6.Basic
 

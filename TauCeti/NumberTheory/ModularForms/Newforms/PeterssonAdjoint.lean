@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.Newforms.Newform
-public import TauCeti.NumberTheory.ModularForms.Petersson.Normal
-public import TauCeti.NumberTheory.ModularForms.Petersson.Unitary
+import TauCeti.NumberTheory.ModularForms.Petersson.Normal
+import TauCeti.NumberTheory.ModularForms.Petersson.Unitary
 import Mathlib.NumberTheory.DirichletCharacter.Bounds
 import TauCeti.NumberTheory.ModularForms.Newforms.Coefficient
 

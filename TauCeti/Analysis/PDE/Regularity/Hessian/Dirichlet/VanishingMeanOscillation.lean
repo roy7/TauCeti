@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.CurvedBoundary.VanishingMeanOscillation
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Dirichlet.Existence
+import TauCeti.Analysis.PDE.Regularity.Hessian.CurvedBoundary.VanishingMeanOscillation
+import TauCeti.Analysis.PDE.Regularity.Hessian.Dirichlet.Existence
 import TauCeti.Algebra.Order.Ring.Abs
 import TauCeti.Analysis.Fredholm.MethodOfContinuity
 import TauCeti.Analysis.InnerProductSpace.Positive.Definite
@@ -21,6 +21,19 @@ import TauCeti.Analysis.Sobolev.Wkp.Exponent
 import TauCeti.Analysis.Sobolev.Wkp.Reflexive
 import TauCeti.MeasureTheory.Function.Lp.Dual
 import TauCeti.MeasureTheory.Function.Lp.WeakConvergence
+import TauCeti.Analysis.PDE.Regularity.Hessian.HalfSpace.VanishingMeanOscillation
+import TauCeti.Analysis.PDE.Regularity.Hessian.Dirichlet.Basic
+import TauCeti.Analysis.PDE.Regularity.Hessian.Sobolev
+public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
+public import TauCeti.Analysis.InnerProductSpace.Graph.Patch
+import TauCeti.Analysis.Sobolev.Wkp.FirstOrderZero
+import TauCeti.Analysis.Sobolev.Wkp.Zero
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The `W^{2,p}` Dirichlet problem for coefficients of vanishing mean oscillation

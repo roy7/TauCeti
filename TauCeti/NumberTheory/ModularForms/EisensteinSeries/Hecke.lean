@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Normalized
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Eigenvector
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Eigenvector
 import TauCeti.NumberTheory.DirichletCharacter.Basic
 import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Bernoulli
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Hecke eigenvalues of Eisenstein series with character

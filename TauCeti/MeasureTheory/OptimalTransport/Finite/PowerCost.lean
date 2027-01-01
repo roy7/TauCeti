@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.FourPoint
+import TauCeti.Analysis.Convex.FourPoint
 public import TauCeti.MeasureTheory.OptimalTransport.Finite.Monotone
+public import TauCeti.MeasureTheory.OptimalTransport.Finite.Uncrossing.Basic
 
 /-!
 # Finite monotone transport for power-distance costs

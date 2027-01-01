@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Basic
-public import TauCeti.FieldTheory.FunctionField.AffineModel.IntegralClosure
+import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Basic
+import TauCeti.FieldTheory.FunctionField.AffineModel.IntegralClosure
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 -- Proof-only: finiteness of normalization of a polynomial chart.
 import TauCeti.RingTheory.IntegralClosure.MvPolynomial
+public import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finite polynomial charts of the two-chart model

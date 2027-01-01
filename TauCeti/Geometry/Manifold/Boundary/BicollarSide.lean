@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Local
+import TauCeti.Geometry.Manifold.Boundary.Collar.Local
 public import TauCeti.Geometry.Manifold.LocallyFlat.Bicollar
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
 import TauCeti.Topology.OpenPartialHomeomorph.Composition
+import TauCeti.Geometry.Manifold.Boundary.Collar.Basic
+public import Mathlib.Geometry.Manifold.Instances.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The side of a bicollared hypersurface is a manifold with boundary

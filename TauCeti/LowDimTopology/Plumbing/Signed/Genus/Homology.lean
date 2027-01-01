@@ -7,9 +7,13 @@ module
 
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.RingTheory.Ideal.Quotient.Defs
-public import TauCeti.Algebra.Homology.SquareZero
+import TauCeti.Algebra.Homology.SquareZero
 public import TauCeti.LowDimTopology.Plumbing.Signed.Genus.Basic
 import TauCeti.Algebra.Group.Pi.Lemmas
+import TauCeti.LowDimTopology.Plumbing.Weight.Polarization
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Lattice homology with genus decorations, and the genus-one `(-1)`-vertex

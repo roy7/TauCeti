@@ -10,7 +10,7 @@ public import Mathlib.Topology.Homotopy.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.LeftMulMatrix
 public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Covering.Basic
 public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Rotation
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Stable
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Stable
 public import TauCeti.Topology.Algebra.QuadraticForm.RealSpecialOrthogonal
 
 import Mathlib.RingTheory.Complex
@@ -20,6 +20,10 @@ import TauCeti.Analysis.Matrix.Polar.Deformation
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Euclidean
 import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Basic
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.LeftMulMatrix
+public import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The rotation loop of a coordinate plane is not nullhomotopic

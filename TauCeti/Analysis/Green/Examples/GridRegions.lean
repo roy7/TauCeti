@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Green.Division.Grid
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Divisions with a hole and with disconnected components

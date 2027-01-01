@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Bifunctor.Shift
-public import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.Algebra.Homology.Bifunctor.Shift
+import TauCeti.Algebra.Homology.Monoidal.Summand
 public import TauCeti.Algebra.Homology.Monoidal.Tensor.Map
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Symmetry
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Symmetry
+public import Mathlib.Algebra.Homology.BifunctorShift
+import TauCeti.Algebra.Homology.Monoidal.Basic
 
 /-!
 # Shifts and tensor products of cochain complexes

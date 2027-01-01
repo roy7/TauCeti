@@ -12,6 +12,7 @@ import TauCeti.RingTheory.Adjoin.Polynomial.Basic
 import TauCeti.RingTheory.Adjoin.Polynomial.Localization
 import TauCeti.RingTheory.MvPolynomial.Ideal
 import TauCeti.RingTheory.MvPolynomial.ZeroLocus
+import TauCeti.RingTheory.Nullstellensatz
 
 /-!
 # Ideals with a shape lemma

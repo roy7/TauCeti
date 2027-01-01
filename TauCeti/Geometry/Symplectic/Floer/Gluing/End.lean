@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.ModuliSpace
 import TauCeti.Geometry.Symplectic.Floer.Gluing.ConnectingTrajectory
@@ -15,6 +15,8 @@ import TauCeti.Geometry.Symplectic.Floer.Gluing.Surjectivity
 import TauCeti.Geometry.Symplectic.Floer.Gluing.Translation
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Decay
 import TauCeti.Topology.Maps.IsOpenMap.Ray
+import Mathlib.Topology.Metrizable.Urysohn
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The end of the moduli space of connecting trajectories at a broken trajectory

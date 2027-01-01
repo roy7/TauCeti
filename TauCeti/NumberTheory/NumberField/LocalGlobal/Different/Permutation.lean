@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.Different.Exponent
-public import TauCeti.NumberTheory.NumberField.FixedField
-public import TauCeti.RingTheory.DedekindDomain.Different.Tower
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Different.Exponent
+import TauCeti.NumberTheory.NumberField.FixedField
+import TauCeti.RingTheory.DedekindDomain.Different.Tower
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+public import TauCeti.RingTheory.Ideal.RamificationGroup
+public import Mathlib.RingTheory.DedekindDomain.Different
+public import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The different exponent in a fixed field

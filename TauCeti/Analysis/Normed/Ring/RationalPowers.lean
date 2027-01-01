@@ -10,7 +10,7 @@ public import Mathlib.Analysis.Normed.Module.Completion
 public import Mathlib.Analysis.Normed.Ring.Ultra
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.Analysis.Normed.Unbundled.RingSeminorm
-public import TauCeti.Topology.MetricSpace.Ultra.Completion
+import TauCeti.Topology.MetricSpace.Ultra.Completion
 import TauCeti.Algebra.Group.Action.Pow
 import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.Analysis.Normed.Operator.Completion

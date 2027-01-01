@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Basic
-public import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.PointCount
-public import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Stickelberger
+import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Basic
+import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.PointCount
+import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Stickelberger
 import Mathlib.RingTheory.AdjoinRoot
 import Mathlib.RingTheory.Algebraic.Basic
 import TauCeti.Algebra.Polynomial.Homogenize.ZeroLocus
+public import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Multiplicity
+import TauCeti.LinearAlgebra.Eigenspace.Lmul
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.LinearAlgebra.Charpoly.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Algebraic closedness in the theory of zero-dimensional ideals

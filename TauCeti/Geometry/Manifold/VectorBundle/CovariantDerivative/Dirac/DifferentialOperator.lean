@@ -14,6 +14,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.Section
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ChartGram
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Dirac operator as a formally self-adjoint operator of Dirac type

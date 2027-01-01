@@ -5,14 +5,19 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.AsymptoticCone.UnitSlice.Metric
-public import TauCeti.Topology.MetricSpace.AsymptoticCone.Angular.Intrinsic.Basic
+import TauCeti.Geometry.Manifold.Riemannian.AsymptoticCone.UnitSlice.Metric
+import TauCeti.Topology.MetricSpace.AsymptoticCone.Angular.Intrinsic.Basic
 import TauCeti.Geometry.Manifold.Riemannian.LengthSpace
 import TauCeti.Geometry.Manifold.Riemannian.SMulGroupoid.Distance
 import TauCeti.Geometry.Manifold.Riemannian.Sphere.Distance
 import TauCeti.Topology.Instances.ENNReal
 import TauCeti.Analysis.InnerProductSpace.Sphere.Chord
 import TauCeti.Topology.MetricSpace.AsymptoticCone.Angular.Euclidean
+public import TauCeti.Geometry.Manifold.Riemannian.SMulGroupoid.Basic
+import TauCeti.Topology.MetricSpace.AsymptoticCone.Angular.Chord
+public import TauCeti.Topology.MetricSpace.AsymptoticCone.Topology
+public import TauCeti.Topology.MetricSpace.Intrinsic.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
 
 /-!
 # Riemannian and intrinsic chord distances on the unit slice

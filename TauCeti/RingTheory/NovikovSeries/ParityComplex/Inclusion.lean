@@ -9,6 +9,9 @@ public import TauCeti.RingTheory.NovikovSeries.Inclusion
 public import TauCeti.RingTheory.NovikovSeries.ParityComplex.SignRefined
 import Mathlib.RingTheory.Spectrum.Prime.Noetherian
 import TauCeti.RingTheory.KrullDimension.Zero
+public import TauCeti.Algebra.Order.Hom.Basic
+public import Mathlib.GroupTheory.FiniteAbelian.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The parity torsions in different Novikov completions

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticProbability.Divisibility
+import TauCeti.NumberTheory.ArithmeticProbability.Divisibility
 public import Mathlib.Algebra.GCDMonoid.FinsetLemmas
+public import TauCeti.Probability.Process.EmpiricalMeasure
 
 /-!
 # Divisibility patterns of a uniform positive integer

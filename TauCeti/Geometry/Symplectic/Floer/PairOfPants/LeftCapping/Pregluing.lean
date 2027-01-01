@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Adjoint
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Adjoint
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Domain
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Affine
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Pre-gluing a Floer cylinder at the output end of the capped input-exchange family

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Primrec.List
+import TauCeti.Computability.Primrec.List
 public import TauCeti.Data.Nat.Pairing
+public import Mathlib.Computability.Primrec.Basic
 
 /-!
 # Primitive-recursive column membership and witness search

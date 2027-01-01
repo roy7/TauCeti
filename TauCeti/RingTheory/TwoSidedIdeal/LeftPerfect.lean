@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.Jacobson.LeftPerfect
 public import TauCeti.RingTheory.TwoSidedIdeal.Idempotent
 public import TauCeti.RingTheory.TwoSidedIdeal.RadicalQuotient
 import TauCeti.RingTheory.Ideal.Idempotent.Reduction
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Idempotent ideals of left perfect rings

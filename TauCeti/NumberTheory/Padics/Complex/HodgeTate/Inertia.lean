@@ -7,14 +7,20 @@ module
 
 public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
 public import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Descent
-public import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Twist
-public import TauCeti.NumberTheory.Padics.AlgebraicClosure.Galois
-public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
+import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Twist
+import TauCeti.NumberTheory.Padics.AlgebraicClosure.Galois
+import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
 import TauCeti.Algebra.Algebra.Tower
 import TauCeti.NumberTheory.Padics.Complex.FixedPoints
 import TauCeti.NumberTheory.Padics.Complex.CharacterPeriod.Basic
 import TauCeti.FieldTheory.Galois.IsProfiniteGaloisGroup
 import TauCeti.RingTheory.WittVector.PadicInt
+import TauCeti.NumberTheory.Padics.Complex.FontaineTheta
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.RingTheory.Valuation.ValuationSubring
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Invariants of characters with finite inertia image

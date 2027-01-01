@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Young.Addable
-public import TauCeti.Combinatorics.Young.Partitions
+import TauCeti.Combinatorics.Young.Partitions
 public import TauCeti.Combinatorics.Young.StandardTableau.Basic
 import TauCeti.Combinatorics.Young.StandardTableau.Order
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Separation of standard tableaux by transformed contents

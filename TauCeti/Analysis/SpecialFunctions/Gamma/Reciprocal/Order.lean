@@ -6,9 +6,11 @@ Authors: Claude
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Gamma.BohrMollerup
-public import TauCeti.Analysis.Complex.GrowthOrder.Logarithmic
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Reciprocal.Growth
+import TauCeti.Analysis.Complex.GrowthOrder.Logarithmic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Reciprocal.Growth
 import TauCeti.Analysis.SpecialFunctions.Gamma.Reciprocal.Reflection
+public import TauCeti.Analysis.Complex.GrowthOrder
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Deligne
 
 /-!
 # The order of the reciprocal Gamma functions

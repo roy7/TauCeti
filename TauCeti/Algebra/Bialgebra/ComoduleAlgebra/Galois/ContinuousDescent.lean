@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Galois.Torsor
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.OfInjective
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.OfInjective
 public import TauCeti.FieldTheory.Galois.Algebra.Descent
 
 /-!

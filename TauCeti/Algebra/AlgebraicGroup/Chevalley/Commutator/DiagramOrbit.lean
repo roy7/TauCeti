@@ -9,6 +9,8 @@ public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.DiagramAutomorphism
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Orthogonal
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.DiagramAutomorphism.Orbit
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Commutator.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Root subgroups of one orbit of a diagram symmetry commute

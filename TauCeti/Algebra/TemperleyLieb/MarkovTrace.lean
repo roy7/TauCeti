@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.TemperleyLieb.Trace.Basic
 public import TauCeti.LinearAlgebra.Matrix.ExtendLast
-public import TauCeti.Logic.Function.Update
+import TauCeti.Logic.Function.Update
 public import Mathlib.LinearAlgebra.Matrix.Trace
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Algebra.QuadraticAlgebra.Defs

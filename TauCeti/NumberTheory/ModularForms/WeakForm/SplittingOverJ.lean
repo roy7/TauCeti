@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Meromorphic.BivariatePolynomial
-public import TauCeti.NumberTheory.ModularForms.LevelOne.WeaklyHolomorphic
+import TauCeti.Analysis.Meromorphic.BivariatePolynomial
+import TauCeti.NumberTheory.ModularForms.LevelOne.WeaklyHolomorphic
 import TauCeti.Algebra.Polynomial.Bivariate.Evaluation
 import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Sphere
 import TauCeti.Analysis.Complex.UpperHalfPlane.Meromorphic
+public import TauCeti.Analysis.Complex.ModularForms.LevelOne.JInputs
+import Mathlib.Analysis.Complex.Polynomial.Basic
+public import Mathlib.Algebra.Polynomial.Bivariate
 
 /-!
 # Polynomials over `ℂ[j]` that split over the functions on the upper half-plane

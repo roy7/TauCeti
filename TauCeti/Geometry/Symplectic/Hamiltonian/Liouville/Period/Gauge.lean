@@ -7,12 +7,19 @@ module
 
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 public import Mathlib.Analysis.Convex.Star
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.GlobalActionAngle
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.GlobalActionAngle
 import Mathlib.Analysis.Convex.Contractible
 import TauCeti.Analysis.Calculus.DifferentialForm.SimplyConnected
 import TauCeti.Geometry.Manifold.Instances.AddCircle.Lift
 import TauCeti.Geometry.Manifold.Instances.AddCircle.Torus
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Fibration
+public import TauCeti.Geometry.Symplectic.Lagrangian.Fibration
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Descent
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The angle gauge of global action–angle coordinates is a gradient

@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.FiniteType.LongestElemen
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.RootSequence
 import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.FiniteType.FundamentalDomain
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The positive roots along a reduced word of the longest element

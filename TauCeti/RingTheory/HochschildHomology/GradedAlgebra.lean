@@ -9,6 +9,15 @@ public import TauCeti.Algebra.Category.ModuleCat.Monoidal.GradedRing
 public import TauCeti.RingTheory.HochschildHomology.Commutative
 public import TauCeti.RingTheory.HochschildHomology.CrossProduct
 import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Basic
+import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The graded algebra structure on the Hochschild homology of a commutative algebra

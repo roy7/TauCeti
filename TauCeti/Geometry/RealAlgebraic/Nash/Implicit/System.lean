@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Nash.Graph
-public import TauCeti.Analysis.Analytic.Inverse
+import TauCeti.Geometry.RealAlgebraic.Nash.Graph
+import TauCeti.Analysis.Analytic.Inverse
 import TauCeti.Analysis.Analytic.Constructions
+public import TauCeti.Geometry.RealAlgebraic.Nash.Basic
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Topology
+import TauCeti.Geometry.RealAlgebraic.CAD.Existence
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
+public import Mathlib.Analysis.Calculus.ImplicitFunction.ProdDomain
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Nash implicit functions for finite systems

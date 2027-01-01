@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
-public import TauCeti.Algebra.HopfAlgebra.Descent
+import TauCeti.Algebra.HopfAlgebra.Descent
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.FiniteType
 import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Connected.Finite
@@ -14,6 +14,12 @@ import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Components
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
 import TauCeti.LinearAlgebra.TensorProduct.Finiteness
 import TauCeti.RingTheory.TensorProduct.Maps
+public import TauCeti.Algebra.HopfAlgebra.Subalgebra
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Connectedness and finite Hopf subalgebras

@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.Div
-public import TauCeti.Algebra.LinearRecurrence.IntShift
+import TauCeti.Algebra.LinearRecurrence.IntShift
 import TauCeti.Algebra.LinearRecurrence.NatShift
 import TauCeti.Algebra.Polynomial.AlgebraMap
 import TauCeti.Algebra.Polynomial.RingDivision
 import TauCeti.LinearAlgebra.Eigenspace.Aeval
 import TauCeti.LinearAlgebra.End.Aeval
+public import Mathlib.Algebra.Polynomial.AlgebraMap
 
 /-!
 # Extending sequences annihilated by a polynomial in the shift from `ℕ` to `ℤ`

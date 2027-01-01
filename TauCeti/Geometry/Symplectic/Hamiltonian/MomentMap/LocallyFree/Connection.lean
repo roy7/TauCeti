@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
-public import TauCeti.Geometry.Manifold.GroupAction.LocallyFree.Connection
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
+import TauCeti.Geometry.Manifold.GroupAction.LocallyFree.Connection
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+public import TauCeti.Geometry.Manifold.RegularValue
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Connection forms on regular levels of moment maps

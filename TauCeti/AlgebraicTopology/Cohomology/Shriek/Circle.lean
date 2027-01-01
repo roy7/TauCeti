@@ -7,9 +7,12 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Shriek
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
-public import TauCeti.Geometry.Manifold.Degree.Circle
+import TauCeti.Geometry.Manifold.Degree.Circle
 import TauCeti.Geometry.Manifold.Algebra.LieGroup
 import TauCeti.Geometry.Manifold.Degree.Homological
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Shriek maps of the power maps of the circle

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.Limit.Edge
+import TauCeti.AlgebraicTopology.Quasicategory.Limit.Edge
 public import TauCeti.AlgebraicTopology.Quasicategory.Stable
+import TauCeti.AlgebraicTopology.SimplicialSet.Join.Pushout
+import TauCeti.AlgebraicTopology.Quasicategory.EquivalenceCartesian
+import TauCeti.AlgebraicTopology.Quasicategory.Slice
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
 
 /-!
 # Pullbacks along equivalences in a quasicategory

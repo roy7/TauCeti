@@ -7,10 +7,16 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Units.Regulator
 public import TauCeti.NumberTheory.NumberField.Units.Candidates
-public import TauCeti.NumberTheory.NumberField.Index.Discriminant
+import TauCeti.NumberTheory.NumberField.Index.Discriminant
 import TauCeti.NumberTheory.NumberField.Units.Normalization
 import TauCeti.NumberTheory.NumberField.Units.PrimeDegree
 import TauCeti.NumberTheory.NumberField.Units.Regulator.Basic
+public import TauCeti.NumberTheory.NumberField.Index.Basic
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import Mathlib.NumberTheory.Height.NumberField
+import TauCeti.NumberTheory.NumberField.Units.Dirichlet
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 
 /-!
 # Elimination certificates for fundamental units

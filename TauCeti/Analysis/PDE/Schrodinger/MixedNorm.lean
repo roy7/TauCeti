@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Schrodinger.Duhamel
-public import TauCeti.Analysis.PDE.Schrodinger.Strichartz
+import TauCeti.Analysis.PDE.Schrodinger.Strichartz
 import TauCeti.Analysis.PDE.Schrodinger.Endpoint
 import TauCeti.Data.ENNReal.Inv
 import TauCeti.MeasureTheory.Function.Lp.Integral.Functional
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm.Bounded
+import TauCeti.Analysis.PDE.Strichartz.Admissible
 
 /-!
 # Strichartz estimates for the Schrödinger equation in mixed norms

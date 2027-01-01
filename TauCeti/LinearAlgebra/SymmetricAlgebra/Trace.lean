@@ -11,7 +11,7 @@ public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.LinearAlgebra.Semisimple
 public import Mathlib.LinearAlgebra.Trace
 public import Mathlib.RingTheory.PowerSeries.Basic
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.BaseChange
+import TauCeti.LinearAlgebra.SymmetricAlgebra.BaseChange
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
 import Mathlib.Algebra.DirectSum.Module
 import Mathlib.LinearAlgebra.Charpoly.BaseChange

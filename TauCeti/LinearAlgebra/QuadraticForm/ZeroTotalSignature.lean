@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsRealClosed.Basic
-public import TauCeti.LinearAlgebra.QuadraticForm.BaseChange
-public import TauCeti.LinearAlgebra.QuadraticForm.Hyperbolic
+import TauCeti.LinearAlgebra.QuadraticForm.BaseChange
+import TauCeti.LinearAlgebra.QuadraticForm.Hyperbolic
 public import TauCeti.LinearAlgebra.QuadraticForm.UInvariant
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import TauCeti.Algebra.Order.Ring.Ordering.Semireal
@@ -16,6 +16,7 @@ import TauCeti.LinearAlgebra.QuadraticForm.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.ScalarExtension
 import TauCeti.FieldTheory.RealClosure.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Range
+public import Mathlib.LinearAlgebra.QuadraticForm.TensorProduct
 
 /-!
 # Zero total signature and the Elman–Lam `u`-invariant

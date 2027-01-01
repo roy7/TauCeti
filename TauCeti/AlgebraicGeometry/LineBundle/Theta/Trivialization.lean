@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Coordinates
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.HomogeneousCoordinates
+import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.HomogeneousCoordinates
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily
+import Mathlib.Analysis.Calculus.FDeriv.Analytic
 
 /-!
 # Theta coordinates from a trivialization along an analytic family

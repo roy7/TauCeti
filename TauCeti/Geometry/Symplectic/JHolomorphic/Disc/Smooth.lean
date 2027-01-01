@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.Normed
+import TauCeti.Analysis.Holder.Normed
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Existence
 import all TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Existence
 

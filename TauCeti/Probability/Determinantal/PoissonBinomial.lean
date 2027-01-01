@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Integral.PosSemidef
-public import TauCeti.Probability.Determinantal.Count
-public import TauCeti.Probability.Distributions.PoissonBinomial.CentralLimit
+import TauCeti.Probability.Determinantal.Count
+import TauCeti.Probability.Distributions.PoissonBinomial.CentralLimit
 import TauCeti.Analysis.Matrix.Spectrum
 import TauCeti.Probability.Distributions.PoissonBinomial.Moments
 import TauCeti.Probability.GeneratingFunction
+public import TauCeti.Probability.PointProcess.ParticleCount
+public import TauCeti.Probability.Determinantal.Ensemble
+public import TauCeti.Probability.Distributions.PoissonBinomial.Basic
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Counts of finite determinantal ensembles are Poisson-binomial

@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.ReesAlgebra.Extended
 public import TauCeti.RingTheory.ReesAlgebra.AssociatedGraded
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Symbols of the ordinary and extended Rees algebras

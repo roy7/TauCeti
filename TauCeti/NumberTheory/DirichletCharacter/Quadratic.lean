@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.NumberTheory.DirichletCharacter.Bounds
 public import Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic
 import TauCeti.NumberTheory.DirichletCharacter.Conductor
-public import TauCeti.NumberTheory.MulChar.Basic
+import TauCeti.NumberTheory.MulChar.Basic
 import TauCeti.NumberTheory.LegendreSymbol.QuadraticChar.Basic
 
 /-!

@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Cutoff
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.InducedPrime
 
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.FrobeniusOrbit
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Orbits of a-places above an inert prime

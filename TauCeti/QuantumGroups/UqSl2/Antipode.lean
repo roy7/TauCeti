@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.HopfAlgebra.InverseAntipode
+import TauCeti.Algebra.HopfAlgebra.InverseAntipode
 public import TauCeti.QuantumGroups.UqSl2.Hopf
 import Mathlib.Algebra.Ring.Action.ConjAct
 

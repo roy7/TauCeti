@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.Separated
 public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.Universally.Specializing
+import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.WeaklyFiniteType
+public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.PlusWeaklyFiniteType
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Proper and partially proper morphisms of adic spaces

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.VectorField
+import TauCeti.Geometry.Contact.VectorField
 public import TauCeti.Geometry.Manifold.Distribution.Preserving.LieSubalgebra
+public import TauCeti.Geometry.Contact.Jacobi
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Jacobi Lie algebra of a contact form

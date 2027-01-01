@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Determinant
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Multiplier
 import TauCeti.Analysis.HeisenbergModel.Fock.NegBlock
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The adelic multiplier under negation of the signs

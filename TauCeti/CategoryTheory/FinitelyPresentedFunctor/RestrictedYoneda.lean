@@ -7,9 +7,10 @@ module
 
 public import Mathlib.CategoryTheory.ObjectProperty.Equivalence
 public import TauCeti.CategoryTheory.FinitelyPresentedFunctor.Basic
-public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
-public import TauCeti.CategoryTheory.Preadditive.Projective.FiniteProducts
-public import TauCeti.CategoryTheory.Preadditive.RestrictedYoneda
+import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import TauCeti.CategoryTheory.Preadditive.Projective.FiniteProducts
+import TauCeti.CategoryTheory.Preadditive.RestrictedYoneda
+public import TauCeti.CategoryTheory.ObjectProperty.Presented
 
 /-!
 # Finitely presented functors on a subcategory of projective objects

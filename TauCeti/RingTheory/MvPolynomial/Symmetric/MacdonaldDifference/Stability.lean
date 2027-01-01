@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.Triangular
 import TauCeti.Algebra.BigOperators.Finset.Powerset
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Setting the last variable to zero in Macdonald's difference operators

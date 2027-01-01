@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Coadjoint.RootPlane
-public import TauCeti.Geometry.Lie.Subgroup.Torus
+import TauCeti.Geometry.Lie.Subgroup.Torus
 public import Mathlib.Analysis.Complex.Circle
 import TauCeti.Analysis.Normed.Operator.Exponential
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Formula
 import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
 import TauCeti.Geometry.Symplectic.AlmostComplex
+import TauCeti.Geometry.Lie.Subgroup.Commutative
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+import Mathlib.Analysis.SpecialFunctions.Complex.Circle
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Root characters of a torus

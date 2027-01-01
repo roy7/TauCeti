@@ -7,11 +7,13 @@ module
 
 public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Componentwise.Basic
 public import TauCeti.RingTheory.NovikovSeries.Reduced
-public import TauCeti.RingTheory.NovikovSeries.TotalQuotient
+import TauCeti.RingTheory.NovikovSeries.TotalQuotient
 public import Mathlib.RingTheory.LocalProperties.Reduced
 import Mathlib.Algebra.CharP.Two
 import TauCeti.Algebra.Regular.NatCast
 import TauCeti.Algebra.Homology.ReidemeisterTorsion.SquareMinor
+public import TauCeti.Algebra.MonoidAlgebra.Reduced
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # A partially acyclic complex over the Novikov ring of `ℤ/2`

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.JacobsonSpace
-public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.VerticalGeneralization
-public import TauCeti.RingTheory.Valuation.ZariskiRiemann
+import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.VerticalGeneralization
+import TauCeti.RingTheory.Valuation.ZariskiRiemann
+public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.Basic
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # The Zariski–Riemann space `ZR(K/A)` and its closed points

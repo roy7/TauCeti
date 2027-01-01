@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Group.Ultra
-public import TauCeti.NumberTheory.ComplexMultiplication.NumbersAtPrime
+import TauCeti.NumberTheory.ComplexMultiplication.NumbersAtPrime
 import Mathlib.NumberTheory.NumberField.ClassNumber
 import Mathlib.RingTheory.Valuation.Integral
 import Mathlib.Topology.Algebra.Valued.NormedValued
 import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.ComplexEmbedding
 import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Ideal
 import TauCeti.NumberTheory.NumberField.Quadratic.Prime.Decomposition
+public import TauCeti.NumberTheory.QuadraticOrder.ComplexEmbedding
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+public import Mathlib.NumberTheory.LegendreSymbol.Basic
+public import Mathlib.RingTheory.Valuation.Basic
+import TauCeti.Algebra.Squarefree
 
 /-!
 # Split-prime elements of prime-power norm in imaginary quadratic orders

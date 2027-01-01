@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.L2.Pi
 public import TauCeti.Probability.Distributions.Gaussian.Hermite.Basis
 public import TauCeti.Probability.Distributions.Gaussian.Pi
+import TauCeti.MeasureTheory.Function.Lp.CastMeasure
 
 /-!
 # The multi-index Hermite basis of a multivariate Gaussian `L²`

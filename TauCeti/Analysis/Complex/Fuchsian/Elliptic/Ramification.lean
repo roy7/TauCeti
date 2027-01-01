@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Basic
 public import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Elliptic
+import TauCeti.Analysis.SpecialFunctions.Hyperbolic
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Ramification in elliptic charts of Fuchsian quotients

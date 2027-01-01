@@ -12,6 +12,14 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing.Sing
 import TauCeti.Algebra.Polynomial.Smooth
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.XYIdealMaximal
 import TauCeti.RingTheory.RegularLocalRing.Hypersurface
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRingMap
+import TauCeti.RingTheory.Derivation.Localization
+import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.LocalRing.MaximalIdeal.Square
+import TauCeti.RingTheory.KrullDimension.Regular
+import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.LinearAlgebra.Span.Basic
 
 /-!
 # Regular points of a Weierstrass equation

@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Flat
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Flat
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.HilbertIdeal
 import Mathlib.RingTheory.Smooth.Quotient
 import TauCeti.RepresentationTheory.SymmetricAlgebra.FiniteType
 import TauCeti.RepresentationTheory.SymmetricAlgebra.Galois
 import Mathlib.RingTheory.Finiteness.Nakayama
+public import TauCeti.RepresentationTheory.Pseudoreflection
+import TauCeti.RepresentationTheory.Dual
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Tactic.Continuity
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Polynomial functions are free over the invariants of a pseudoreflection group

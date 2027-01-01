@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Basic
+import Mathlib.Probability.Moments.Variance
+import TauCeti.MeasureTheory.Group.Arithmetic
 
 /-!
 # Optimal randomized constants on finite probability filtrations

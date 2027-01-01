@@ -8,6 +8,7 @@ module
 public import Mathlib.MeasureTheory.Integral.CircleIntegral
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power.Complex
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Cpow.ContourIntegral
+import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Cpow.Basic
 
 /-!
 # Seeley's contour integral for the negative powers of a strictly positive operator

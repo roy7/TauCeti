@@ -13,6 +13,10 @@ public import TauCeti.RingTheory.FormalGroup.LazardRing.Indecomposable
 import Mathlib.Algebra.MvPolynomial.Monad
 import TauCeti.RingTheory.FormalGroup.Rescale.Basic
 import TauCeti.RingTheory.MvPolynomial.DualNumber
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Ring.Lemmas
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The Hurewicz homomorphism of the Lazard ring

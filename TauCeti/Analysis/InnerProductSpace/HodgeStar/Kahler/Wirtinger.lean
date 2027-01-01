@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Mass
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Mass
 public import TauCeti.Analysis.InnerProductSpace.Orthonormal.CalibratedFrame
 public import TauCeti.Geometry.Symplectic.Wirtinger
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
+import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
+public import TauCeti.Geometry.Symplectic.CompatibleMetric
+public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Wirtinger inequality in degree two

@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.End.OrdinaryProjection.Basic
 import TauCeti.LinearAlgebra.End.Basic
 import TauCeti.LinearAlgebra.End.CompositionRange
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Projections onto maximal generalized eigenspaces of finite modules

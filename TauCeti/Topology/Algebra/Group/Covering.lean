@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
 public import Mathlib.Topology.Covering.Quotient
-public import TauCeti.Topology.Algebra.Group.Preconnected
+import TauCeti.Topology.Algebra.Group.Preconnected
 
 /-!
 # Covering homomorphisms of topological groups

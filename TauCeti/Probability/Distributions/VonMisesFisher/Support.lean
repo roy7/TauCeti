@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Probability.Distributions.VonMisesFisher.Basic
 import TauCeti.MeasureTheory.Measure.WithDensity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Support of von Mises--Fisher distributions

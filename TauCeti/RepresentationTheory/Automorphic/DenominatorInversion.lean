@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Combinatorics.Enumerative.IncidenceAlgebra
 public import Mathlib.Data.Finset.Interval
-public import TauCeti.Algebra.Module.ZLattice.RelativeBasis
+import TauCeti.Algebra.Module.ZLattice.RelativeBasis
 public import TauCeti.RepresentationTheory.Automorphic.CorootDenominator
 import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
 import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.Regular
 import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
 import TauCeti.LinearAlgebra.Matrix.Determinant.AddSmulOne
+public import TauCeti.Analysis.InnerProductSpace.Projection.Interval
+import TauCeti.Algebra.Module.ZLattice.Covolume
 
 /-!
 # Inversion of Arthur's denominators

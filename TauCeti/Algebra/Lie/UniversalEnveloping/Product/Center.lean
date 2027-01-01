@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.Subalgebra.Centralizer
+import TauCeti.Algebra.Algebra.Subalgebra.Centralizer
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Abelian
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Prod
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality

@@ -13,6 +13,9 @@ import TauCeti.Algebra.Algebra.Subalgebra.Pi
 import TauCeti.Combinatorics.Young.StandardTableau.Swap
 import TauCeti.Data.Matrix.Basis
 import TauCeti.RingTheory.SimpleModule.Basic
+import TauCeti.Combinatorics.Young.HookLength.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.RingTheory.LocalRing.Basic
 
 /-!
 # Absolute irreducibility of the seminormal representations

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Coxeter.Realization.Demazure
-public import TauCeti.GroupTheory.Coxeter.Realization.RankTwo
-public import TauCeti.GroupTheory.Coxeter.Realization.TypeA
+import TauCeti.GroupTheory.Coxeter.Realization.RankTwo
+import TauCeti.GroupTheory.Coxeter.Realization.TypeA
 public import Mathlib.Data.ZMod.Basic
 import Mathlib.GroupTheory.Coxeter.Length
 import TauCeti.GroupTheory.Coxeter.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Realizations of Coxeter matrices in small cases

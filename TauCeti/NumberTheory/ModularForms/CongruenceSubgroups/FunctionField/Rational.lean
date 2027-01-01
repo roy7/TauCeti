@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Diagonal
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Diagonal
 import Mathlib.FieldTheory.Galois.Basic
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.LinearDisjoint
 import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.QExpansion
+public import TauCeti.NumberTheory.ModularForms.ArithmeticSubgroups
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Degree
 
 /-!
 # The function field of `X(N)` over a subfield of `ℂ`

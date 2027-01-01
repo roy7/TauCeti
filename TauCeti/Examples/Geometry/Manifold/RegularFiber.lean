@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberProduct.Manifold
+import TauCeti.Geometry.Manifold.FiberProduct.Manifold
 public import TauCeti.Geometry.Manifold.RegularValue.ManifoldLevel
 import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
 import TauCeti.Geometry.Manifold.Immersion.Curve
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Topology.Algebra.Module.PerfectSpace
+import Mathlib.Analysis.Calculus.FDeriv.Pow
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Examples: regular fibres and transverse fibre products

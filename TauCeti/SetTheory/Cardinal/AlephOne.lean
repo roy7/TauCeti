@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.SetTheory.Cardinal.Arithmetic
-public import TauCeti.SetTheory.Cardinal.HasCardinalLT
-public import TauCeti.SetTheory.Ordinal.ToType
+import TauCeti.SetTheory.Cardinal.Arithmetic
+import TauCeti.SetTheory.Cardinal.HasCardinalLT
+import TauCeti.SetTheory.Ordinal.ToType
+public import Mathlib.SetTheory.Cardinal.HasCardinalLT
 
 /-!
 # Ranks into the countable ordinals

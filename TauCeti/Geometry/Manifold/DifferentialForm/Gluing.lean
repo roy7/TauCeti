@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Descent
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.LocalDiffeomorph
 public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.PartialDiffeomorph
-public import TauCeti.Geometry.Manifold.Gluing.PartialDiffeomorph
+import TauCeti.Geometry.Manifold.Gluing.PartialDiffeomorph
+public import TauCeti.Topology.Category.TopCat.GlueData.PartialHomeomorph
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Gluing differential forms along a partial diffeomorphism

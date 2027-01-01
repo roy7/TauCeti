@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Billiard.ConvexTable
-public import TauCeti.Dynamics.Billiard.PeriodicPolygon
+import TauCeti.Dynamics.Billiard.PeriodicPolygon
 public import Mathlib.Analysis.InnerProductSpace.PiL2
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Convex tables in Euclidean coordinates

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Etale.NoetherianDescent
-public import TauCeti.RingTheory.Localization.FinitePresentation
+import TauCeti.RingTheory.Etale.NoetherianDescent
+import TauCeti.RingTheory.Localization.FinitePresentation
+public import TauCeti.Algebra.Category.CommAlgCat.Localization
+public import Mathlib.RingTheory.Etale.Basic
 
 /-!
 # Spreading finite étale algebras from a localization

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Projectivization.Action
 public import TauCeti.GroupTheory.GroupAction.Quotient.Hom
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.Simple
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.Simple
 import TauCeti.GroupTheory.DoubleCoset.Generation
 import TauCeti.GroupTheory.GroupAction.Quotient.Basic
 import TauCeti.GroupTheory.GroupAction.TwoTransitive.DoubleCoset
@@ -15,6 +15,9 @@ import TauCeti.GroupTheory.GroupAction.TwoTransitive.FixingSubgroup
 import TauCeti.GroupTheory.Perm.PermCongr
 import TauCeti.GroupTheory.QuotientGroup.Basic
 import TauCeti.LinearAlgebra.Projectivization.Action
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.Generation
+public import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.Torus
+public import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The Suzuki groups are doubly transitive

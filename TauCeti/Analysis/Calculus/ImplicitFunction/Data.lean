@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Implicit
-public import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
 
 -- Mathlib does not export equations relating the two implicit functions to the data.
 import all Mathlib.Analysis.Calculus.Implicit

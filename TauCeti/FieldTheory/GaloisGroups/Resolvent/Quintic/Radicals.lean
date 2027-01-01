@@ -7,10 +7,11 @@ module
 
 public import Mathlib.FieldTheory.AbelRuffini
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quintic.Orbit
+import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quintic.Orbit
 
 import TauCeti.FieldTheory.AbelRuffini
 import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quintic.Separable
+public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quintic.Basic
 
 /-!
 # Dummit's criterion for quintics solvable by radicals

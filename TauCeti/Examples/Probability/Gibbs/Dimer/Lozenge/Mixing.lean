@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Mixing
+import TauCeti.Probability.Gibbs.Dimer.Lozenge.Mixing
 public import TauCeti.Examples.Probability.Gibbs.Dimer.Lozenge.Frozen.Basic
 import TauCeti.Dynamics.Ergodic.Action.Mixing.Dirac
+public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Determinantal
+import TauCeti.Probability.Gibbs.Dimer.Lozenge.Frozen.Basic
+public import TauCeti.Dynamics.Ergodic.Action.Mixing
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Checks for the mixing of lozenge measures

@@ -10,6 +10,7 @@ public import Mathlib.Probability.Moments.Variance
 public import TauCeti.Analysis.Convex.FiniteMean
 import TauCeti.Probability.Moments.Mixture
 import TauCeti.Probability.Moments.Sample.Mean
+import TauCeti.MeasureTheory.Integral.Bind
 
 /-!
 # Rubin's combining rules for multiple imputation

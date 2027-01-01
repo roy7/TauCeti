@@ -6,13 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Subalgebra.RestrictScalars
-public import TauCeti.Geometry.Lie.Adjoint.Basic
-public import TauCeti.Geometry.Lie.Subgroup.Differential
-public import TauCeti.Geometry.Lie.Subgroup.Symplectic
-public import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
+import TauCeti.Geometry.Lie.Adjoint.Basic
+import TauCeti.Geometry.Lie.Subgroup.Differential
+import TauCeti.Geometry.Lie.Subgroup.Symplectic
+import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
 import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
 import TauCeti.Geometry.Manifold.Algebra.LieGroup
 public import TauCeti.Geometry.Manifold.PullbackGroupoid
+public import TauCeti.Topology.Algebra.SymplecticGroup
+public import TauCeti.Geometry.Lie.Adjoint.Units.Basic
+public import TauCeti.Geometry.Lie.Functor
+public import TauCeti.Geometry.Lie.Subgroup.Embedded
+public import TauCeti.Analysis.Matrix.Normed
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # The native symplectic Lie group

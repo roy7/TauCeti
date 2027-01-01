@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FilteredAlgebra
 import TauCeti.RingTheory.GradedAlgebra.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Symbol.Quantization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The principal symbol sequence of the full symbol algebra

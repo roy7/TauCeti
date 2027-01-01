@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Category.Grp.Ulift
 public import Mathlib.AlgebraicGeometry.Sites.Fpqc
 public import TauCeti.AlgebraicGeometry.Sites.Big.StructureSheaf
 public import TauCeti.CategoryTheory.Sites.AbelianSheafToGrpSheaf
-public import TauCeti.CategoryTheory.Sites.Over.Basic
+import TauCeti.CategoryTheory.Sites.Over.Basic
 
 /-!
 # The multiplicative group as a sheaf of groups on a big site

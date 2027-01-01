@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.AdicCompletion.Algebra
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.CompletedAtPrime.Stalk
-public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Stalk
+import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Stalk
 
 import TauCeti.RingTheory.AdicCompletion.Algebra
 import TauCeti.RingTheory.Ideal.Quotient.QuotientMap

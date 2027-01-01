@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.CartanMap.ExtendScalars
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.BaseChange
-public import TauCeti.RepresentationTheory.BaseChange.BalancedExtension
-public import TauCeti.RepresentationTheory.OfModule
+import TauCeti.RepresentationTheory.BaseChange.BalancedExtension
+import TauCeti.RepresentationTheory.OfModule
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Cartan map of a group algebra commutes with extension of scalars

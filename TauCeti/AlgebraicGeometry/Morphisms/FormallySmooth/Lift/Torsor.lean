@@ -7,10 +7,13 @@ module
 
 public import Mathlib.Algebra.Torsor.Defs
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
-public import TauCeti.AlgebraicGeometry.Morphisms.FormallySmooth
+import TauCeti.AlgebraicGeometry.Morphisms.FormallySmooth
 public import TauCeti.AlgebraicGeometry.Scheme.HomExt
 import TauCeti.AlgebraicGeometry.Restrict
-import TauCeti.AlgebraicGeometry.Scheme.Opens
+public import TauCeti.AlgebraicGeometry.Scheme.Opens
+public import TauCeti.AlgebraicGeometry.Morphisms.Thickening
+import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
+public import Mathlib.AlgebraicGeometry.Morphisms.FormallyUnramified
 
 /-!
 # Lifts along a first-order thickening form a torsor

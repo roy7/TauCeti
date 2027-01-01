@@ -12,6 +12,7 @@ public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.ThickeningIdeal
 public import TauCeti.RingTheory.AdicRing.Quotient
 import TauCeti.AlgebraicGeometry.FormalScheme.Morphism
 import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Morphism.Stalk
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Submodule
 
 /-!
 # Ideal sheaves and ideals of definition of a formal scheme

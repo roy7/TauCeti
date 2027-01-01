@@ -12,6 +12,7 @@ import Mathlib.Topology.Algebra.Valued.LocallyCompact
 import TauCeti.RingTheory.Huber.Normed
 import TauCeti.RingTheory.Huber.ValuedField
 import TauCeti.RingTheory.Perfectoid.UniformTilt.Theta
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The valuation ring of the tilt of a field

@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Potential
-public import TauCeti.Analysis.PDE.FundamentalSolution.FourierMultiplier
+import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Potential
+import TauCeti.Analysis.PDE.FundamentalSolution.FourierMultiplier
 import TauCeti.Analysis.Normed.Group.Bounded
 import TauCeti.Analysis.Normed.Lp.SmoothApprox
 import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Hessian
 import TauCeti.Analysis.SpecialFunctions.Pow.Scaling
 import TauCeti.MeasureTheory.Function.Lp.Integral.BoundedSmul
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+public import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Basic
+import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 
 /-!
 # The kernel of the Hessian Fourier multiplier and the Riesz transforms of the Newtonian potential

@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.Category.CommAlgCat.Fppf
-public import TauCeti.Algebra.Category.CommAlgCat.RestrictScalars
+import TauCeti.Algebra.Category.CommAlgCat.RestrictScalars
 public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.PointsFunctor.BaseChange
 

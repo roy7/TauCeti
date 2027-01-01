@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
 -- Non-public: the list reformulation only uses `List.ofFn` inside its proof, and the passage
 -- between the vanishing of the associated bilinear form and orthogonality for the quadratic form
 -- is likewise a proof step.
 import Mathlib.Data.List.OfFn
+public import Mathlib.LinearAlgebra.QuadraticForm.Radical
 
 /-!
 # An anisotropic orthogonal basis of a nondegenerate quadratic form

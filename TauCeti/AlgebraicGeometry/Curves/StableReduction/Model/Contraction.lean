@@ -6,17 +6,26 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Fibers
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Castelnuovo
+import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Castelnuovo
 public import TauCeti.AlgebraicGeometry.Morphisms.Contraction.Basic
 public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Image
 public import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact
-public import TauCeti.AlgebraicGeometry.Scheme.Regular.IsoLocus
+import TauCeti.AlgebraicGeometry.Scheme.Regular.IsoLocus
 public import TauCeti.AlgebraicGeometry.StructureSheaf.Stalk.Basic
 
 import TauCeti.AlgebraicGeometry.Fibers.Composition
 import TauCeti.AlgebraicGeometry.Morphisms.Proper
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
+public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
+public import TauCeti.AlgebraicGeometry.LineBundle.Ample
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Contracting a model over a discrete valuation ring

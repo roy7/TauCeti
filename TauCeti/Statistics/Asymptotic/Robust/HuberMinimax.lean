@@ -22,6 +22,7 @@ import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.AbsolutelyContin
 import TauCeti.Probability.Distributions.Gaussian.Basic
 import TauCeti.Probability.Distributions.Gaussian.Cdf
 import TauCeti.Probability.Distributions.Gaussian.PDF
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Huber's minimax property

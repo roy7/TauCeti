@@ -10,6 +10,8 @@ public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Parabolic.Basi
 import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Bracket
 import TauCeti.LinearAlgebra.RootSystem.Positive
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Levi.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Subalgebras containing the minimal parabolic subalgebra

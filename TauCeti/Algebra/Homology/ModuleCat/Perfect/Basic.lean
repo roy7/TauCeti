@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DerivedCategory.KProjective
+import TauCeti.Algebra.Homology.DerivedCategory.KProjective
 public import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Basic
 public import Mathlib.Algebra.Category.ModuleCat.Projective
 import Mathlib.Algebra.Category.ModuleCat.Biproducts
@@ -16,6 +16,7 @@ import TauCeti.Algebra.Homology.ModuleCat.Extend
 import TauCeti.Algebra.Homology.ModuleCat.Single
 public import Mathlib.RingTheory.Finiteness.Basic
 public import Mathlib.RingTheory.Noetherian.Defs
+public import Mathlib.Algebra.Homology.DerivedCategory.HomologySequence
 
 /-!
 # Perfect complexes of modules

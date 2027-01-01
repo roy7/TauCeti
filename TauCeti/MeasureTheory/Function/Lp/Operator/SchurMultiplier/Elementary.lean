@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Invariance
-public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Multiplication
+import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Multiplication
 public import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Elementary symbols and bimodularity of Schur multipliers

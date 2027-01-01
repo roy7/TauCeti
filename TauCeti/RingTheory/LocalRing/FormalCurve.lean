@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.PowerSeries.Inverse
 public import Mathlib.RingTheory.Smooth.Basic
 public import TauCeti.RingTheory.Ideal.Cotangent.LocalRing
-public import TauCeti.RingTheory.PowerSeries.Ideal
+import TauCeti.RingTheory.PowerSeries.Ideal
 import Mathlib.RingTheory.AdicCompletion.Completeness
 import Mathlib.RingTheory.Smooth.AdicCompletion
 import TauCeti.RingTheory.AdicCompletion.Pow

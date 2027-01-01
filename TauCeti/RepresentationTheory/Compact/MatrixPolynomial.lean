@@ -18,6 +18,7 @@ import TauCeti.LinearAlgebra.Matrix.MvPolynomial.MulLeft
 import TauCeti.MeasureTheory.Function.L2Space.InvariantSubspace
 import TauCeti.RingTheory.MvPolynomial.Finrank
 import TauCeti.RingTheory.MvPolynomial.RestrictTotalDegree
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Polynomials in the matrix entries of a representation of a compact group

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.DirectSum.Laurent
-public import TauCeti.Algebra.Polynomial.Laurent.Units.Connected
+import TauCeti.Algebra.Polynomial.Laurent.Units.Connected
 public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Units
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homogeneous generators on a connected spectrum

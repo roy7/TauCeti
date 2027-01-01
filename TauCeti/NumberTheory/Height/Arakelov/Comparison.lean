@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.Height.Arakelov.Basic
 public import TauCeti.NumberTheory.Height.ProjectiveTuple
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+import TauCeti.NumberTheory.Height.NumberField
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.Basic
 
 /-!
 # Comparison of Euclidean and sup heights

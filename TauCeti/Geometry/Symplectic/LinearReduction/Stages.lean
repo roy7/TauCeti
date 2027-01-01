@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Isomorphisms
-public import TauCeti.LinearAlgebra.Quotient.Map
+import TauCeti.LinearAlgebra.Quotient.Map
 public import TauCeti.Geometry.Symplectic.LinearReduction
 
 /-!

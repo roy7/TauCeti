@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
 public import TauCeti.Geometry.Manifold.Morse.Basic
 public import TauCeti.Geometry.Manifold.RegularValue
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Energy
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Energy
 import TauCeti.Geometry.Manifold.IsManifold.Pi
 import TauCeti.Geometry.Manifold.Morse.CWModel.RegularSublevel
 import TauCeti.Geometry.Manifold.Morse.Generic.PartialSmooth
 import TauCeti.Geometry.Manifold.Sard.Countable
+public import TauCeti.Topology.MetricSpace.DiscreteEnergy.Cyclic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+public import TauCeti.Topology.CWComplex.Classical.FiniteCWType
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Morse functions on the finite approximations of the free loop space

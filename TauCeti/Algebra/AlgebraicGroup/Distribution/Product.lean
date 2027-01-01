@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.Distribution.Basic
 public import TauCeti.Algebra.Bialgebra.Tensor.Product
 import Mathlib.LinearAlgebra.TensorProduct.Finiteness
 import Mathlib.RingTheory.Finiteness.Projective
+public import TauCeti.Algebra.TensorProduct.Ideal
 
 /-!
 # Distributions on a product of affine monoid schemes

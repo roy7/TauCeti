@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Points
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
 
 /-!
 # The adjoint comodule of the general linear group

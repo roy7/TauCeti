@@ -15,6 +15,8 @@ import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Classical
 import TauCeti.Analysis.Sobolev.Wkp.SmoothMultiplication
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # `W^{k,∞}(Ω)` is not separable, and smooth functions are not dense in it

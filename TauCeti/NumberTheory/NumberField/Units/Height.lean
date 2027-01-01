@@ -7,10 +7,11 @@ module
 
 public import Mathlib.NumberTheory.NumberField.House
 public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
-public import TauCeti.NumberTheory.Height.FiniteOrder
+import TauCeti.NumberTheory.Height.FiniteOrder
 
 import TauCeti.NumberTheory.Height.House
 import TauCeti.NumberTheory.Height.NumberField
+public import Mathlib.NumberTheory.Height.NumberField
 
 /-!
 # Height zero and torsion units

@@ -23,6 +23,8 @@ import TauCeti.Analysis.PDE.Vortex.ModulusBound
 import TauCeti.Analysis.Polynomial.Monic.OfCoeff
 import TauCeti.Analysis.Polynomial.SymmetricPower
 import TauCeti.Analysis.SpecialFunctions.Exp.Shift
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Exponentially decaying dependence of the normalized plane vortices on the divisor

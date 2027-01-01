@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Scheme.LocallyConstant
+import TauCeti.AlgebraicGeometry.Scheme.LocallyConstant
 public import TauCeti.RingTheory.Spectrum.Prime.Rank.Fiber
+public import Mathlib.AlgebraicGeometry.Gluing
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Affine covers by module rank fibres

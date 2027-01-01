@@ -13,6 +13,7 @@ import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkh
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.TotallyBounded
 import TauCeti.Topology.Maps.Proper.CompactClosure
 import TauCeti.Topology.UniformSpace.Complete
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Compactness and tightness for the rooted Gromov–Hausdorff–Prokhorov distance

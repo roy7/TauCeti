@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Linear
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.OrbitPreimage
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Linear
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.OrbitPreimage
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Splitting
 public import TauCeti.Topology.Algebra.GroupAction.OpenCone
 import TauCeti.GroupTheory.GroupAction.Stabilizer.DistribMulAction
 import TauCeti.GroupTheory.GroupAction.Stabilizer.GroupWithZero
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The reduced space of a linear symplectic representation is a cone

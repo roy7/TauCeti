@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Periodic.FrequencySeparation
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Periodic.Transference
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Periodic.FrequencySeparation
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Periodic.Transference
 public import Mathlib.Analysis.Fourier.AddCircleMulti
 import TauCeti.Analysis.Fourier.Torus.FrequencySeparation
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Periodic.Extension
+public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Periodic.Basic
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+public import TauCeti.Analysis.Fourier.Multiplier.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Signed coordinate Hilbert transforms of adapted polynomials

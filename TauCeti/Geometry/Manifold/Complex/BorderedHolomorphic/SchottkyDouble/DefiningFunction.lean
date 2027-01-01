@@ -11,6 +11,8 @@ import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.PartitionOfUnity.MVFDeriv
 import TauCeti.Analysis.Complex.FDerivSign
+public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # An odd defining function of the seam of a Schottky double

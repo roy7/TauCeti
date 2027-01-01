@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.ModularLambda.QExpansion
+import TauCeti.NumberTheory.ModularForms.ModularLambda.QExpansion
 public import TauCeti.RingTheory.PowerSeries.Binomial.Basic
 import TauCeti.RingTheory.PowerSeries.Binomial.Integrality
 import TauCeti.RingTheory.PowerSeries.Expand
 import TauCeti.RingTheory.PowerSeries.SubringCoeff
+public import TauCeti.NumberTheory.ModularForms.ModularLambda.Coordinate
+import TauCeti.Combinatorics.Enumerative.Pentagonal.PowerSeries
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The roots of `λ (1 - λ) / 16` at the cusp `∞`

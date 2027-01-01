@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Module.ZLattice.SuccessiveMinima
 import TauCeti.NumberTheory.GeometryOfNumbers.Covering
 import TauCeti.NumberTheory.GeometryOfNumbers.PlanarTransference
 import TauCeti.Algebra.Module.ZLattice.ShortVectorSpan
+import TauCeti.Algebra.Module.ZLattice.Basic
 
 /-!
 # Transference for the last Euclidean successive minimum

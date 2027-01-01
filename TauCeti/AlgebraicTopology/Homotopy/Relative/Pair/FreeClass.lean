@@ -8,6 +8,11 @@ module
 public import TauCeti.AlgebraicTopology.Homotopy.Relative.FundamentalGroupAction
 public import TauCeti.AlgebraicTopology.Homotopy.Relative.Pair.Class
 import TauCeti.Topology.Homotopy.Cube.SquareSweep
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Pair.Homotopy
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Disk
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Compression
+public import TauCeti.Topology.Category.TopPair
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The class of a map of pairs modulo the action of the fundamental group

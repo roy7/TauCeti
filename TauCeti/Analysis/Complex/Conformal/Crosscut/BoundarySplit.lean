@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.ClusterSet
+import TauCeti.Analysis.Complex.Conformal.ClusterSet
 import TauCeti.Analysis.Normed.Module.Ball.Cut
+import TauCeti.Topology.MetricSpace.Cut
+public import TauCeti.Topology.ClusterSet
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.Analysis.Complex.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The two boundary pieces of a crosscut, and choosing between them

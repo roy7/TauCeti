@@ -9,14 +9,16 @@ public import Mathlib.Algebra.Category.ModuleCat.Biproducts
 public import Mathlib.RingTheory.Flat.Equalizer
 public import Mathlib.RingTheory.Flat.EquationalCriterion
 public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
-public import TauCeti.Algebra.Homology.Embedding.CochainComplex
-public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
-public import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Basic
-public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
-public import TauCeti.Algebra.Homology.ModuleCat.FiniteFreeResolution
-public import TauCeti.Algebra.Homology.ModuleCat.FlatCycles
+import TauCeti.Algebra.Homology.Embedding.CochainComplex
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Basic
+import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
+import TauCeti.Algebra.Homology.ModuleCat.FiniteFreeResolution
+import TauCeti.Algebra.Homology.ModuleCat.FlatCycles
 import TauCeti.Algebra.Homology.ShortComplex.Flat
 import TauCeti.RingTheory.Flat.Pi
+public import Mathlib.Algebra.Homology.Embedding.CochainComplex
+public import Mathlib.Algebra.Homology.HomotopyCategory.MappingCone
 
 /-!
 # Base change of bounded complexes of flat modules

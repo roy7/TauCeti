@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Billiard.ConvexTable.OrientedLine.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Oriented lines of the unit circle: checks

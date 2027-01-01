@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.NNReal.Basic
-public import TauCeti.Probability.Process.SkorokhodSpace.CountingPath
+import TauCeti.Probability.Process.SkorokhodSpace.CountingPath
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Data.Set.Card.Arithmetic
 import Mathlib.Order.Interval.Set.Nat
 import TauCeti.Algebra.Order.Floor.Semiring
 import TauCeti.Data.Set.Card
 import TauCeti.Topology.Order.Cadlag.Counting
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Topology.Order.Cadlag
+import Mathlib.Algebra.Order.Ring.Star
+public import Mathlib.Topology.UniformSpace.Real
+public import Mathlib.Data.Set.Card
 
 /-!
 # Checks: counting paths

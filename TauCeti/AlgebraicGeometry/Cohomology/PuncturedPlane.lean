@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Affine
-public import TauCeti.AlgebraicGeometry.Cohomology.MayerVietoris
-public import TauCeti.AlgebraicGeometry.Cohomology.OpenImmersion
+import TauCeti.AlgebraicGeometry.Cohomology.Affine
+import TauCeti.AlgebraicGeometry.Cohomology.MayerVietoris
+import TauCeti.AlgebraicGeometry.Cohomology.OpenImmersion
 public import TauCeti.AlgebraicGeometry.PuncturedAffineSpace
 import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
 import TauCeti.CategoryTheory.Sites.SheafCohomology.SectionsQuotient.Basic
+public import TauCeti.AlgebraicGeometry.Cohomology.Basic
 
 /-!
 # The punctured plane has nonzero first cohomology

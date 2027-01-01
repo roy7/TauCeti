@@ -9,6 +9,11 @@ public import Mathlib.Algebra.Polynomial.RuleOfSigns
 public import TauCeti.Algebra.Polynomial.Sturm.Infinity
 import TauCeti.Algebra.Polynomial.Derivative
 import TauCeti.Data.SignType.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Ring.IsFormallyReal
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.List.Iterate
+import Mathlib.Tactic.NormNum.GCD
 
 /-! # The Fourier sequence of a polynomial
 

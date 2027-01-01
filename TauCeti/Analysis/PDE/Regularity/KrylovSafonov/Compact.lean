@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.KrylovSafonov.Sobolev
+import TauCeti.Analysis.PDE.Regularity.KrylovSafonov.Sobolev
 import TauCeti.Analysis.Sobolev.Wkp.InteriorMorrey
 import TauCeti.Topology.Compactness.LocalComparison
+public import TauCeti.Analysis.PDE.Ellipticity.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Krylov–Safonov Harnack inequality on compact sets

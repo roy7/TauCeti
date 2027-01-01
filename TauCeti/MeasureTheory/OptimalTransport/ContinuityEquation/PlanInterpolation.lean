@@ -11,6 +11,7 @@ public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.MeasureTheory.OptimalTransport.Cost.NoCrossing
 import TauCeti.MeasureTheory.Function.ConditionalExpectation
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
 
 /-!
 # The continuity equation along the displacement interpolation of a plan

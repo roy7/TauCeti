@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Projective
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.RingTheory.Localization.Away.AdjoinRoot
-public import TauCeti.RingTheory.Ideal.Quotient.Operations
-public import TauCeti.RingTheory.Polynomial.Ideal
+import TauCeti.RingTheory.Ideal.Quotient.Operations
+import TauCeti.RingTheory.Polynomial.Ideal
 
 /-!
 # A free resolution of an away localization

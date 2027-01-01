@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Trivial.Basic
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Linearization
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chart
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chart
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Trivialization
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The `∂bar`-derivative of a complex function in a chart

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Normed.Operator.SNumbers.Entropy.Basic
 public import TauCeti.Analysis.Normed.Operator.SNumbers.Hilbert
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Factorization
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Approximation and Hilbert numbers against entropy numbers

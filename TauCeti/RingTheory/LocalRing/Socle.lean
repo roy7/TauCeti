@@ -10,9 +10,10 @@ public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.RingTheory.Artinian.Module
 public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
 public import Mathlib.RingTheory.SimpleModule.Basic
-public import TauCeti.Algebra.Module.Submodule.Essential
+import TauCeti.Algebra.Module.Submodule.Essential
 
 import TauCeti.Algebra.Module.Injective.SelfInjective
+public import TauCeti.Order.Essential
 
 /-!
 # The socle of a module over a local ring

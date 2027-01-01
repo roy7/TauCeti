@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Integral.Average
 public import Mathlib.Probability.IdentDistrib
 public import Mathlib.Probability.ProductMeasure
-public import TauCeti.MeasureTheory.Function.LpSeminorm.Truncation
+import TauCeti.MeasureTheory.Function.LpSeminorm.Truncation
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
 import TauCeti.MeasureTheory.Integral.Bochner.TailSum

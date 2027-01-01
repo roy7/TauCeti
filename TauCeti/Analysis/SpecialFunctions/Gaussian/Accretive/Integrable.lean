@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Gaussian.Accretive.Basic
+import TauCeti.Analysis.SpecialFunctions.Gaussian.Accretive.Basic
+public import TauCeti.Analysis.Matrix.Accretive
+public import Mathlib.MeasureTheory.Function.L1Space.Integrable
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Integrability of strictly accretive complex Gaussians

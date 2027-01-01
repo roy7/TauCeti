@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Chern
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern.Prod
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Chern
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern.Prod
 public import TauCeti.Geometry.Symplectic.Manifold.Rescale
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.FubiniStudy
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+public import TauCeti.Geometry.Symplectic.Manifold.Prod
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The classes `[S² × pt]` and `[pt × S²]` have first Chern number `2`

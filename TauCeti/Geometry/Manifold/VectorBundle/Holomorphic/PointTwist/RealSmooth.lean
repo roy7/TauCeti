@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.RestrictScalars
+import TauCeti.Geometry.Manifold.VectorBundle.RestrictScalars
+import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
 
 /-!
 # The smooth real structure of a point twist

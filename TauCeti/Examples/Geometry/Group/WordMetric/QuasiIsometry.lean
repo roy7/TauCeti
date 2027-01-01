@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Group.QuasiIsometric
+import TauCeti.Geometry.Group.QuasiIsometric
 public import TauCeti.GroupTheory.GraphOfGroups.Cyclic
+import TauCeti.Geometry.Group.WordMetric.QuasiIsometry
+public import TauCeti.Topology.MetricSpace.Coarse.QuasiIsometry
+public import TauCeti.Geometry.Group.WordMetric.Space
+import TauCeti.Geometry.Group.WordMetric.Basic
 
 /-!
 # Examples of quasi-isometric and distorted groups

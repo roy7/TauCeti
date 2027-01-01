@@ -11,6 +11,7 @@ public import TauCeti.Geometry.Symplectic.Polarization.Section
 import TauCeti.Geometry.Manifold.Distribution.Kernel
 import TauCeti.Geometry.Manifold.Distribution.Submersion
 import TauCeti.Geometry.Manifold.VectorBundle.TotalSpace.MFDeriv
+import TauCeti.Geometry.Manifold.VectorBundle.Submersion
 
 /-!
 # The vertical polarization of a cotangent bundle

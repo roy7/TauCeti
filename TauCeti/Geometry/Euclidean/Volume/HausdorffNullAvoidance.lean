@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Euclidean.Volume.Sphere
-public import TauCeti.Geometry.Euclidean.Volume.Measure
+import TauCeti.Geometry.Euclidean.Volume.Sphere
+import TauCeti.Geometry.Euclidean.Volume.Measure
 public import Mathlib.Topology.MetricSpace.HausdorffDimension
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Sphere points outside Hausdorff-null sets

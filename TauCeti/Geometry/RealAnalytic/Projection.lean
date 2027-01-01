@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Analytic.Polynomial
-public import TauCeti.Geometry.RealAlgebraic.Projection.Delineability
+import TauCeti.Geometry.RealAlgebraic.Projection.Delineability
+public import TauCeti.Geometry.RealAlgebraic.Stack.Delineation
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Analytic projection families for delineation

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LocalField.Basic
-public import TauCeti.Topology.Algebra.PointTopology.Group
-public import TauCeti.Topology.Algebra.ValuativeRel.Integer
+import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Topology.Algebra.ValuativeRel.Integer
+public import TauCeti.Topology.Algebra.PointTopology.Basic
+public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
+import TauCeti.Algebra.Algebra.Hom
 
 /-!
 # Integral points over a nonarchimedean local field are compact and open

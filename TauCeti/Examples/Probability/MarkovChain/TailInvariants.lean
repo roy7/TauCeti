@@ -10,6 +10,9 @@ public import TauCeti.Combinatorics.ElectricalNetwork.RandomWalk
 public import TauCeti.Probability.MarkovChain.Harmonic
 import TauCeti.MeasureTheory.Constructions.BorelSpace.ENat
 import TauCeti.Probability.MarkovChain.Cylinder
+public import TauCeti.Probability.Process.Tail.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # A Markov chain whose tail events are not shift-invariant events

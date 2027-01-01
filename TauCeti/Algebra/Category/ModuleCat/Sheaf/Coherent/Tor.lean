@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Coherent.Restrict
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.DerivedTensor
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Restrict
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Monoidal
-public import TauCeti.Algebra.Homology.Monoidal.KFlat.DerivedTor.Zero
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Coherent.Restrict
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.DerivedTensor
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Restrict
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Monoidal
+import TauCeti.Algebra.Homology.Monoidal.KFlat.DerivedTor.Zero
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.KFlat
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.DerivedTor.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Coherent.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Flat
+import Mathlib.CategoryTheory.ExtremalEpi
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FinitePresentation
+import Mathlib.CategoryTheory.Abelian.Exact
 
 /-!
 # Tor sheaves of coherent modules are coherent

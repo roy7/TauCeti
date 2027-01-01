@@ -9,6 +9,8 @@ public import TauCeti.RingTheory.MvPolynomial.SamuelJet.Basic
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.LinearAlgebra.Basis.AdaptedSubmodule
 import TauCeti.RingTheory.MvPolynomial.Basic
+public import TauCeti.Data.Finsupp.Weight
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The monomial basis of jets at the origin

@@ -9,9 +9,10 @@ public import Mathlib.Analysis.InnerProductSpace.Positive
 public import Mathlib.Analysis.Normed.Module.Complemented
 public import Mathlib.Analysis.Normed.Module.ContinuousInverse
 public import TauCeti.Algebra.Star.Projection.Idempotent
-public import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.InnerProductSpace.Projection.Basic
-public import TauCeti.Analysis.Normed.Operator.Splitting.RangeComplement
+import TauCeti.Analysis.Normed.Operator.Splitting.RangeComplement
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # The orthogonal left inverse of an operator into a Hilbert space

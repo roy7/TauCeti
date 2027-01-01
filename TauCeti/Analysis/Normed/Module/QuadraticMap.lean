@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.LinearAlgebra.QuadraticForm.Radical
-public import TauCeti.Topology.Algebra.Module.ModuleTopology
-public import TauCeti.Topology.Algebra.QuadraticForm.Continuity
+import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.Topology.Algebra.QuadraticForm.Continuity
 import Mathlib.Analysis.Normed.Field.ProperSpace
 import Mathlib.Analysis.Normed.Module.Seminorm.Norm
 import TauCeti.LinearAlgebra.QuadraticForm.Radical

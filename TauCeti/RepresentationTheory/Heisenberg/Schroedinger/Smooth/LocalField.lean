@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.AddChar.CharacterReflexive
-public import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Smooth.Basic
+import TauCeti.NumberTheory.LocalField.AddChar.CharacterReflexive
+import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Smooth.Basic
 import TauCeti.NumberTheory.LocalField.Topology
 import TauCeti.Topology.Algebra.Module.ModuleTopology
+public import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Lp
+public import TauCeti.Topology.Algebra.GroupExtension.FactorSet
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+public import Mathlib.NumberTheory.LocalField.Basic
+import Mathlib.RingTheory.Henselian
+public import TauCeti.RepresentationTheory.Smooth.Basic
 
 /-!
 # Smooth vectors of the Schrödinger model over a nonarchimedean local field

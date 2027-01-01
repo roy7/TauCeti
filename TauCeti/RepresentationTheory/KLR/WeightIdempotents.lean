@@ -10,6 +10,7 @@ public import Mathlib.Algebra.Polynomial.AlgebraMap
 import Mathlib.RingTheory.Adjoin.Polynomial.Basic
 import TauCeti.Algebra.Algebra.Spectrum.GeneralizedIdempotents
 import TauCeti.Algebra.Polynomial.RingDivision
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Recovering quiver Hecke weight idempotents from affine dots

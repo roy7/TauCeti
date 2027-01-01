@@ -8,9 +8,11 @@ module
 public import TauCeti.Probability.PointProcess.Poisson.Basic
 public import TauCeti.Probability.PointProcess.OccurrenceTime.Basic
 public import TauCeti.MeasureTheory.Measure.NNReal
-public import TauCeti.Probability.Distributions.Gamma.Cdf
-public import TauCeti.Probability.Distributions.Poisson.Tail
+import TauCeti.Probability.Distributions.Gamma.Cdf
+import TauCeti.Probability.Distributions.Poisson.Tail
 public import Mathlib.Probability.Distributions.Exponential
+public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Basic
+import TauCeti.Probability.Distributions.Gamma.Basic
 
 /-!
 # Erlang occurrence times of a homogeneous Poisson random measure

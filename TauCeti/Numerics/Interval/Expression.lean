@@ -9,7 +9,7 @@ public import Mathlib.Data.List.Nodup
 public import Mathlib.Topology.Algebra.Ring.Real
 public import Mathlib.Topology.Order.Compact
 public import TauCeti.Numerics.Interval.Box
-public import TauCeti.Topology.ContinuousOn.Image2
+import TauCeti.Topology.ContinuousOn.Image2
 
 /-!
 # Natural interval extensions of real expressions

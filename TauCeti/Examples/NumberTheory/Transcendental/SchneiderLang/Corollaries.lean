@@ -9,6 +9,9 @@ import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
 import Mathlib.RingTheory.Algebraic.Basic
 import TauCeti.NumberTheory.Transcendental.SchneiderLang.Corollaries
+import Mathlib.Analysis.Complex.Trigonometric
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The homogeneous corollaries of the Schneider–Lang criterion in one variable

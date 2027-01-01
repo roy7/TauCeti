@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.GroupLaw
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.GroupLaw
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.OfWeierstrass
 import TauCeti.AlgebraicGeometry.EllipticCurve.Aut
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.GroupLaw
@@ -13,6 +13,7 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.VariableChange.Geom
 import TauCeti.AlgebraicGeometry.RationalPoint.Over
 import Mathlib.AlgebraicGeometry.EllipticCurve.IsomOfJ
 import Mathlib.AlgebraicGeometry.EllipticCurve.ModelsWithJ
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The geometric fibres of the j-invariant

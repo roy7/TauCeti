@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Shimura.AnalyticPoints.DoubleCosetFiber
-public import TauCeti.Geometry.Shimura.ShimuraData.Component
+import TauCeti.Geometry.Shimura.ShimuraData.Component
 public import TauCeti.Topology.Covering.BalancedProduct.ConnectedComponents
 import TauCeti.GroupTheory.GroupAction.Orbit.Card
 import TauCeti.Topology.Constructions.SumProd
 import TauCeti.Topology.Maps.OpenQuotient
+import TauCeti.Algebra.GroupAction.DiagonalOrbits
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The connected components of the analytic points

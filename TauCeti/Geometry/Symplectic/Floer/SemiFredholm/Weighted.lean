@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.FDeriv.ExpSmul
-public import TauCeti.Geometry.Symplectic.Floer.SemiFredholm
+import TauCeti.Analysis.Calculus.FDeriv.ExpSmul
+import TauCeti.Geometry.Symplectic.Floer.SemiFredholm
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+public import TauCeti.Analysis.ODE.PeriodicOrbitLimit
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The weighted semi-Fredholm estimate of the linearized Floer operator on a cylinder

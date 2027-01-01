@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Multiplier.Ideal
-public import TauCeti.Analysis.CStarAlgebra.Multiplier.Idealizer
+import TauCeti.Analysis.CStarAlgebra.Multiplier.Idealizer
 public import TauCeti.Analysis.Normed.Operator.Compact.Calkin
 import TauCeti.Algebra.Star.Subalgebra
 import TauCeti.Analysis.InnerProductSpace.RankOne
+public import TauCeti.Analysis.CStarAlgebra.Representation.Nondegenerate
+public import TauCeti.Analysis.Normed.Algebra.Multiplier.Basic
+public import TauCeti.Algebra.Star.Basic
 
 /-!
 # The multiplier algebra of the compact operators

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.AlmostSplit.Uniqueness
+import TauCeti.CategoryTheory.AlmostSplit.Uniqueness
 public import TauCeti.CategoryTheory.Minimal
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.CategoryTheory.Exact.YonedaExt.Minimal
 import TauCeti.CategoryTheory.Exact.Abelian
 import TauCeti.CategoryTheory.AlmostSplit.Kernel.Basic
+import TauCeti.Algebra.Homology.ShortComplex.LocalEnd
+public import TauCeti.CategoryTheory.AlmostSplit.Sequence
 
 /-!
 # Minimal morphisms and almost-split sequences

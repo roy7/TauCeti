@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
-public import TauCeti.LinearAlgebra.Vandermonde
+import TauCeti.LinearAlgebra.Vandermonde
 import TauCeti.Analysis.SpecialFunctions.Log.MulLog
+public import Mathlib.LinearAlgebra.Vandermonde
 
 /-!
 # Logarithms of Vandermonde determinants on separated blocks

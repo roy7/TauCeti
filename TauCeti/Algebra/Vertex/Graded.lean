@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Vertex.Axioms
 public import TauCeti.Algebra.Vertex.FieldDegree
 public import Mathlib.Algebra.DirectSum.Module
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Graded formal vertex algebras

@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.PowerSeries.Expansion
 public import TauCeti.RingTheory.LaurentSeries.Rescale
 import TauCeti.RingTheory.AdicCompletion.Fracture
 import TauCeti.RingTheory.LaurentSeries.Jet
+import TauCeti.RingTheory.Localization.Away.Basic
 
 /-!
 # Laurent expansion along a split principal ideal

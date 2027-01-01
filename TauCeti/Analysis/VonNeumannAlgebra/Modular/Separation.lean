@@ -11,6 +11,9 @@ import TauCeti.Analysis.VonNeumannAlgebra.Modulus
 import TauCeti.Analysis.VonNeumannAlgebra.Bicommutant
 import TauCeti.Analysis.LocallyConvex.WeakDual.Basic
 import TauCeti.Analysis.InnerProductSpace.ReInner
+public import TauCeti.Analysis.InnerProductSpace.Modulus
+import TauCeti.Analysis.InnerProductSpace.WeakOperatorTopology
+import TauCeti.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Simultaneous separation on the self-adjoint part of a von Neumann algebra

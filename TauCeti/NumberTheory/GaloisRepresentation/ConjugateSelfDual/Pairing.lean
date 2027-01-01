@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Block
-public import TauCeti.NumberTheory.GaloisRepresentation.ConjugateSelfDual.Contragredient
+import TauCeti.NumberTheory.GaloisRepresentation.ConjugateSelfDual.Contragredient
 import TauCeti.Algebra.Lie.GeneralLinear.TraceForm
 import TauCeti.LinearAlgebra.Matrix.BilinearForm.Invariant
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transpose
 import TauCeti.RepresentationTheory.Semisimple.TraceForm
+public import TauCeti.NumberTheory.GaloisRepresentation.ConjugateSelfDual.Basic
+public import Mathlib.RepresentationTheory.Semisimple
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Conjugate self-duality from an invariant pairing

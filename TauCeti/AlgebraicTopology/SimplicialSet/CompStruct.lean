@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.Vertex
+import TauCeti.AlgebraicTopology.SimplicialSet.Vertex
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
 import Mathlib.CategoryTheory.Limits.Types.Pullbacks
+public import Mathlib.AlgebraicTopology.SimplicialSet.CompStruct
+public import Mathlib.CategoryTheory.Monoidal.Types.Basic
+public import Mathlib.CategoryTheory.Monoidal.FunctorCategory
 
 /-!
 # Edges and composition triangles: functoriality, vertices, extensionality and restriction

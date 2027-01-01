@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.CoordinateChange.Continuity
-public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.SymbolMap
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.SymbolMap
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.AsymptoticSum
 
 /-!
 # Changes of coordinates of weakly parameter-dependent symbols

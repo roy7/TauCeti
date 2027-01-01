@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.MaurerCartan.Equation
+import TauCeti.Geometry.Lie.MaurerCartan.Equation
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.LocalPotential
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Trivial
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Trivial
+public import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Curvature
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.FundamentalVectorField
 
 /-!
 # Connections on the trivial principal bundle

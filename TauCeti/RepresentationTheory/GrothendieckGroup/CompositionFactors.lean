@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GrothendieckGroup.Artinian
+import TauCeti.RepresentationTheory.GrothendieckGroup.Artinian
+public import TauCeti.RepresentationTheory.GrothendieckGroup.SimpleBasis
 
 /-!
 # Composition factors detect Grothendieck classes

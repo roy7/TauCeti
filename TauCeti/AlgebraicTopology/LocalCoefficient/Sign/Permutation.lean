@@ -7,9 +7,10 @@ module
 
 public import TauCeti.AlgebraicTopology.LocalCoefficient.Covering
 public import TauCeti.AlgebraicTopology.LocalCoefficient.Sign.Basic
-public import TauCeti.Data.Finsupp.Fiber
+import TauCeti.Data.Finsupp.Fiber
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.CategoryTheory.Limits.FunctorCategory.EpiMono
+import TauCeti.Topology.Homotopy.Monodromy.Functoriality
 
 /-!
 # The sign and permutation local systems of a covering with an involution

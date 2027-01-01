@@ -12,6 +12,8 @@ import Mathlib.Algebra.Polynomial.Basis
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.RingTheory.Algebraic.Basic
 import TauCeti.RingTheory.TensorProduct.TriangularLift
+public import TauCeti.Algebra.Polynomial.Laurent.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The triangular decomposition of `U_q(sl₂)`

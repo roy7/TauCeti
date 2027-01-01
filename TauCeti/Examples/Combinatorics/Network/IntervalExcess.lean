@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.IntervalExcess
+import TauCeti.Combinatorics.Network.IntervalExcess
+public import TauCeti.Combinatorics.Network.Flow
+public import TauCeti.Combinatorics.Network.Shift
+import Mathlib.Algebra.Order.Group.Int
 
 /-!
 # Interval-excess examples

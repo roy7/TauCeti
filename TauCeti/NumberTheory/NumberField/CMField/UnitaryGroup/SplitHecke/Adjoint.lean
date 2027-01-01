@@ -10,6 +10,8 @@ import TauCeti.GroupTheory.DoubleCoset.Inv
 import TauCeti.NumberTheory.HeckeRing.GLn.ValuationSubring
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Commute
 import TauCeti.RepresentationTheory.HeckeAlgebra.Level
+import TauCeti.NumberTheory.HeckeRing.GLn.AdicCompletion
+import TauCeti.NumberTheory.HeckeRing.Commensurated
 
 /-!
 # Adjointness of split Hecke operators

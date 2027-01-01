@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
-public import TauCeti.Geometry.Manifold.VectorBundle.Pullback
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
-public import TauCeti.Topology.FiberBundle.Pullback.Section
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
+import TauCeti.Topology.FiberBundle.Pullback.Section
 import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+public import TauCeti.Topology.VectorBundle.Pullback
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # Pullback of sections and tangent forms along a diffeomorphism

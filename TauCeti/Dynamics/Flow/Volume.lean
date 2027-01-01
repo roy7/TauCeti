@@ -13,6 +13,8 @@ import TauCeti.Analysis.ODE.VariationalEquation
 import TauCeti.MeasureTheory.Function.Jacobian
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import TauCeti.Topology.Algebra.Module.Trace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.Exponential
 
 /-!
 # The Jacobian of a nonautonomous flow

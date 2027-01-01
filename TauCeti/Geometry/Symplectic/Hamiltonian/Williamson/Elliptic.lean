@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Toral
+import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson
+import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Toral
 import Mathlib.LinearAlgebra.Eigenspace.Minpoly
 import Mathlib.LinearAlgebra.Lagrange
+public import TauCeti.Geometry.Symplectic.Hamiltonian.NondegenerateRankZero
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Elliptic
+import TauCeti.Geometry.Symplectic.WeightDecomposition
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Williamson's classification of nondegenerate families: the elliptic case

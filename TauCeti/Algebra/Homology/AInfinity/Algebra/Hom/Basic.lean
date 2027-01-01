@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra
-public import TauCeti.LinearAlgebra.TensorCoalgebra.GradedCoalgHom
+import TauCeti.LinearAlgebra.TensorCoalgebra.GradedCoalgHom
+public import TauCeti.LinearAlgebra.TensorCoalgebra.CoalgHom
 
 /-!
 # Morphisms of A-infinity algebras

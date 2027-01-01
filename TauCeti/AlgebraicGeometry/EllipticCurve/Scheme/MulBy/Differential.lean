@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.MulBy
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Separability
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Separability
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.InvariantDifferential
+public import TauCeti.RingTheory.Kaehler.MapSemilinear
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Differential of multiplication on a projective Weierstrass curve

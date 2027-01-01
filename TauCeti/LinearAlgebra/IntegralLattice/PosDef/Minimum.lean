@@ -8,6 +8,8 @@ module
 public import Mathlib.Order.Lattice.Nat
 public import TauCeti.LinearAlgebra.IntegralLattice.Even
 public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.RepresentationNumber
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The minimum and the kissing number of a positive definite lattice

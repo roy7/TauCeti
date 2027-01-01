@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.LocalIndex
-public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Degree
+import TauCeti.Analysis.Complex.Conformal.LocalIndex
+import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Degree
 import TauCeti.Analysis.Analytic.Order
 import TauCeti.Topology.OpenPartialHomeomorph.Continuity
 import TauCeti.Topology.DiscreteSubset
+public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex
+public import Mathlib.Analysis.Analytic.Order
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The local index of a section at a holomorphic zero, and the zero count

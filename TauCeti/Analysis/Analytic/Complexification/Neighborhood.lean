@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.Complexification.Basic
+import TauCeti.Analysis.Analytic.Complexification.Basic
 import Mathlib.Analysis.Analytic.Uniqueness
 import Mathlib.Analysis.Normed.Module.Convex
 import TauCeti.Analysis.Complex.PiBall
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Complexification of real analytic functions on open sets

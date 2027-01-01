@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.QuadraticVariation.Basic
+import TauCeti.Probability.BrownianMotion.QuadraticVariation.Basic
 public import TauCeti.Probability.Process.Tail.Basic
 public import TauCeti.Topology.Instances.Real.DyadicGrid
 import TauCeti.Probability.BrownianMotion.Basic
 import TauCeti.Probability.IdentDistrib.Conditional
 import TauCeti.Probability.Martingale.Convergence
 import TauCeti.Probability.Process.FiniteDimensionalLaws
+public import TauCeti.Probability.Process.QuadraticVariation
+import TauCeti.Probability.BrownianMotion.Filtered
+public import Mathlib.Probability.BrownianMotion.Basic
+import Mathlib.Order.Fin.Clamp
 
 /-!
 # Quadratic sums of Brownian motion along nested partitions

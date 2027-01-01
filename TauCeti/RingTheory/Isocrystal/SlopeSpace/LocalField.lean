@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
+import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
 public import TauCeti.RingTheory.Isocrystal.SlopeSpace.Basic
 import TauCeti.RingTheory.Isocrystal.DecentBasis.LocalField
 import TauCeti.RingTheory.Isocrystal.SlopeSpace.Existence
+import TauCeti.NumberTheory.LocalField.Unramified.ResidueField
+public import TauCeti.NumberTheory.LocalField.Unramified.Completion
 
 /-!
 # The slope decomposition over the completed maximal unramified extension

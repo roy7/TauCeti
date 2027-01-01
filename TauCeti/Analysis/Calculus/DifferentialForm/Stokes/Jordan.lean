@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DifferentialForm.Basic
-public import TauCeti.Analysis.Green.Jordan
-public import TauCeti.Analysis.Normed.Module.Alternating.Complex
+import TauCeti.Analysis.Calculus.DifferentialForm.Basic
+import TauCeti.Analysis.Green.Jordan
+import TauCeti.Analysis.Normed.Module.Alternating.Complex
 import TauCeti.Analysis.Complex.PlaneSeparation.Inside
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.JordanCurve
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Trace
-import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Jordan.Basic
+public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Stokes' formula for one-forms on Jordan domains

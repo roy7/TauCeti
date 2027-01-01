@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.TotallyReal.Loop
-public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Continuity
+import TauCeti.LinearAlgebra.TotallyReal.Maslov.Continuity
 public import TauCeti.Topology.Circle.Degree
+public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Phase
+import TauCeti.Analysis.Normed.Module.FiniteDimension
 
 /-!
 # The Maslov index of a loop of totally real subspaces

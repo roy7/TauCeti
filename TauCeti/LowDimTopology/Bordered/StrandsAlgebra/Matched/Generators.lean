@@ -10,6 +10,8 @@ public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Matched.Basic
 import Mathlib.Algebra.Algebra.Operations
 import TauCeti.Data.Finset.Image
 import TauCeti.Data.Set.Function
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The generators `a(ρ, h)` of the matched subalgebra

@@ -5,15 +5,29 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.LocalToGlobal.Operations
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.LocalCrossSection
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Wall
+import TauCeti.Analysis.Convex.LocalToGlobal.Operations
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.LocalCrossSection
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Wall
 
 import TauCeti.Geometry.Lie.Subgroup.Differential
 import TauCeti.Geometry.Lie.Subgroup.Torus.OrbitType
 import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Convexity
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Invariance
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.CrossSection
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.Saturation
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.Wall
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+public import TauCeti.RepresentationTheory.ReflectingHyperplane.FundamentalDomain
+public import TauCeti.Analysis.Convex.LocalToGlobal
+import TauCeti.Geometry.Lie.Adjoint.InvariantForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+import TauCeti.Algebra.Group.Action.Pointwise.Set
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Kirwan convexity over a face of the Weyl chamber

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Plane.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.Sphere.Basic
+import TauCeti.Analysis.Complex.ThricePuncturedSphere.Plumbing.Clamp
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The seamed cylinder of a map of a pair of pants capped by a plane

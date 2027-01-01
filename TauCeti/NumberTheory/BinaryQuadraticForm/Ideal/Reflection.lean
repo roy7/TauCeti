@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Class
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Narrow.Equivalence
+import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Class
+import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Narrow.Equivalence
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Reflection
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Narrow.Class
+import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.NarrowPic
+import TauCeti.RingTheory.ClassGroup.Basic
 
 /-!
 # Opposite forms and inverse ideal classes

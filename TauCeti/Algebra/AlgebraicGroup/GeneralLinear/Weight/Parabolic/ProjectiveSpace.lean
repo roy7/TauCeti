@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.Stabilizer
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule.ProjectiveOrbit
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.Stabilizer
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule.ProjectiveOrbit
 public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Functoriality
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.BlockWeight
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.ProperDescent
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
+public import Mathlib.RingTheory.PicardGroup
+public import TauCeti.LinearAlgebra.Unimodular
 
 /-!
 # `GL_(n+2)/P_({0}ᶜ)` is projective space

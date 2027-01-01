@@ -8,10 +8,13 @@ module
 public import Mathlib.Algebra.Order.Star.Real
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 public import TauCeti.Analysis.Matrix.EuclideanLin
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Sum
-public import TauCeti.LinearAlgebra.Matrix.OfReal
-public import TauCeti.LinearAlgebra.TotallyReal.Complex
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Sum
+import TauCeti.LinearAlgebra.Matrix.OfReal
+import TauCeti.LinearAlgebra.TotallyReal.Complex
 import TauCeti.Analysis.Matrix.Cayley
+public import TauCeti.LinearAlgebra.SymplecticGroup.Sum
+public import TauCeti.LinearAlgebra.TotallyReal.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The real subspace of `ℂⁿ` and its images under matrices

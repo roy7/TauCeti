@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.Center.ResidueField
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.CentralCharacter.Split
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Lift
+import TauCeti.Algebra.MonoidAlgebra.Center.ResidueField
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.CentralCharacter.Split
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Lift
+public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Basic
+public import TauCeti.Algebra.MonoidAlgebra.Center
+public import Mathlib.RingTheory.Henselian
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+public import Mathlib.RepresentationTheory.FDRep
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Scalar extension of lifted block idempotents

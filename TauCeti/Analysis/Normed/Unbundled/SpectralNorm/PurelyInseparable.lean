@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Analysis.Normed.Field.WithAbs
 public import Mathlib.FieldTheory.PurelyInseparable.Basic
-public import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
+import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
 
 import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
 import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Trace
 import TauCeti.FieldTheory.PurelyInseparable.Basic
+public import Mathlib.Analysis.Normed.Unbundled.SpectralNorm
 
 /-!
 # Spectral norms on purely inseparable extensions

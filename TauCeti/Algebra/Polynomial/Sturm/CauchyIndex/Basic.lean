@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.RealClosed.Sign
+import TauCeti.Algebra.Polynomial.RealClosed.Sign
 public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Defs
 public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.Analysis.Polynomial.CauchyIndex
+public import TauCeti.Algebra.Polynomial.Eval.OneSided
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.Algebra.Polynomial.LinearFactor.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-! # The Cauchy index of a quotient of polynomials
 

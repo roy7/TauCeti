@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.l2Space
 public import Mathlib.Analysis.Normed.Operator.Compact.FiniteDimension
 public import Mathlib.RingTheory.TwoSidedIdeal.Instances
-public import TauCeti.Analysis.InnerProductSpace.RankOne
+import TauCeti.Analysis.InnerProductSpace.RankOne
 public import TauCeti.Analysis.Normed.Operator.Compact.Calkin
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import Mathlib.RingTheory.TwoSidedIdeal.Lattice

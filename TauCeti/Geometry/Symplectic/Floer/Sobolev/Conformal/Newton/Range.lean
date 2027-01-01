@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton.Puncture
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton.Puncture
 import TauCeti.Analysis.Normed.Operator.Splitting.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
 
 /-!
 # The unique solution in the range of a right inverse, along a family of approximate solutions

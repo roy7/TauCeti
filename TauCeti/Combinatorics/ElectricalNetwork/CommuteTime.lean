@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Combinatorics.ElectricalNetwork.EffectiveResistance
 public import TauCeti.Combinatorics.ElectricalNetwork.RandomWalk
-public import TauCeti.Probability.MarkovChain.MeanHittingTime.LinearSystem
+import TauCeti.Probability.MarkovChain.MeanHittingTime.LinearSystem
+public import TauCeti.Probability.MarkovChain.MeanHittingTime.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The commute time identity

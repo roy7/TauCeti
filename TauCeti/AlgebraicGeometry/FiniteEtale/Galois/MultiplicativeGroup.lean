@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import TauCeti.Algebra.Polynomial.Laurent.Basic
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Connected
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Kummer
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Connected
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Kummer
 public import TauCeti.RingTheory.RootsOfUnity.TateModule.Complex
 
 import TauCeti.Algebra.Polynomial.Laurent.Units
@@ -16,6 +16,9 @@ import TauCeti.CategoryTheory.Galois.Connected
 import TauCeti.RingTheory.Etale.LaurentPolynomial
 import TauCeti.RingTheory.RootsOfUnity.TateModule.BasisChange
 import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Units
+public import Mathlib.CategoryTheory.Galois.Topology
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Kummer
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Category
 
 /-!
 # The étale fundamental group of the multiplicative group

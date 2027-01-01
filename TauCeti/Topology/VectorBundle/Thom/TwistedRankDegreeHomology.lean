@@ -16,6 +16,9 @@ import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
 import TauCeti.Topology.VectorBundle.MayerVietoris.TwistedDirectedUnion
 import TauCeti.Topology.VectorBundle.Thom.RankDegreeHomology
 import TauCeti.Topology.VectorBundle.Thom.Sign.Restriction
+import TauCeti.AlgebraicTopology.Singular.MayerVietoris.FiniteUnion
+import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # The Thom pair in the rank degree with coefficients in the orientation system

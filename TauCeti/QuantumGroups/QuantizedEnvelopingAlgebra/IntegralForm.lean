@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Algebra.Subalgebra.MulOpposite
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.ToralBinomial
-public import TauCeti.QuantumGroups.QuantumInteger.Laurent.Binomial
+import TauCeti.QuantumGroups.QuantumInteger.Laurent.Binomial
 
 import TauCeti.Algebra.Algebra.Subalgebra.CodRestrictBase
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice

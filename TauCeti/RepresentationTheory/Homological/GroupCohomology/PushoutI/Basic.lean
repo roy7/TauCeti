@@ -7,10 +7,11 @@ module
 
 public import Mathlib.GroupTheory.PushoutI
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
-public import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import TauCeti.RepresentationTheory.Invariants
 
 import Mathlib.Tactic.Abel
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
 
 /-!
 # Low-degree cohomology of an amalgamated product

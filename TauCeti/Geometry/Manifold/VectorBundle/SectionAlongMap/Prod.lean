@@ -6,7 +6,8 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Prod.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Prod.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 
 /-!
 # Coordinates of tangent sections along product maps

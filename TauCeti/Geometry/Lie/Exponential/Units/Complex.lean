@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.OneParameter
+import TauCeti.Geometry.Lie.Exponential.OneParameter
 
 import Mathlib.Analysis.Complex.CoveringMap
 import Mathlib.Analysis.Convex.Contractible
 import Mathlib.Topology.Homotopy.Lifting
+public import TauCeti.Geometry.Lie.Exponential.Units.Basic
 
 /-!
 # Continuous one-parameter subgroups of the complex units

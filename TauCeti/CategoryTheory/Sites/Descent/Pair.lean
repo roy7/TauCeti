@@ -5,10 +5,11 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Descent.DescentData
+import TauCeti.CategoryTheory.Sites.Descent.DescentData
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.ChosenPullback
 import TauCeti.CategoryTheory.Sites.Descent.IsPrestack
 import Mathlib.CategoryTheory.Sites.Descent.DescentDataPrime
+public import Mathlib.CategoryTheory.Sites.Descent.DescentData
 
 /-!
 # Descent along a pair of monomorphisms

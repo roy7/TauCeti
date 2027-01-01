@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Green.Basic
-public import TauCeti.Analysis.Green.WindingWeight.Basic
+import TauCeti.Analysis.Green.WindingWeight.Basic
 import TauCeti.Analysis.Green.Winding
 import Mathlib.Analysis.Calculus.FDeriv.Add
 import Mathlib.Analysis.Calculus.ContDiff.Operations
+import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.UnboundedComponent
+public import TauCeti.Topology.FilledHull
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Green and flux for index-one AC curves

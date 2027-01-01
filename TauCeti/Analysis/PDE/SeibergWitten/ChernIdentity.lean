@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Energy
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Integral
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Measure
+import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Energy
+import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Integral
+import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Measure
 import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Curvature
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
 import TauCeti.Geometry.Manifold.Riemannian.FormMetric
+public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Total
+public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
 
 /-!
 # The Chern identity and the `L¹` defect bound at large parameter

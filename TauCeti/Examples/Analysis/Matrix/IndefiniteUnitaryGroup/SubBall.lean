@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.SubBall.Stabilizer
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.SubBall.Stabilizer
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.SubBall.Basic
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Examples of sub-balls

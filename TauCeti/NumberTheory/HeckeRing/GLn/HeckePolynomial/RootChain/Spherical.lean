@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Inversion
-public import TauCeti.NumberTheory.HeckeRing.GLn.HeckePolynomial.RootChain.Basic
-public import TauCeti.NumberTheory.HeckeRing.GLn.ValuationSubring
+import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Inversion
+import TauCeti.NumberTheory.HeckeRing.GLn.HeckePolynomial.RootChain.Basic
+import TauCeti.NumberTheory.HeckeRing.GLn.ValuationSubring
 
 import TauCeti.GroupTheory.DoubleCoset.Inv
+public import TauCeti.RepresentationTheory.HeckeAlgebra.GelfandTrick
+public import TauCeti.NumberTheory.HeckeRing.GLn.HeckePolynomial.Basic
+public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Minuscule
+public import Mathlib.RingTheory.Valuation.ValuationSubring
 
 /-!
 # Root symmetry for spherical Hecke eigenvectors of `GL_N`

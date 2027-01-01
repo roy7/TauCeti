@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Langlands.AdmissibleParameter.Enhanced
-public import TauCeti.RepresentationTheory.Langlands.Classical.EnhancementGroup
+import TauCeti.RepresentationTheory.Langlands.Classical.EnhancementGroup
 import TauCeti.RepresentationTheory.Irreducible
+public import TauCeti.RepresentationTheory.Langlands.Classical.Action
 
 /-!
 # Extended wild parameters for classical groups

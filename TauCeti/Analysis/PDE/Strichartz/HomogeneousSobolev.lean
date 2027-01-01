@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Homogeneous.Basic
-public import TauCeti.Analysis.Fourier.LittlewoodPaley
+import TauCeti.Analysis.Fourier.LittlewoodPaley
 import Mathlib.MeasureTheory.Function.LpSeminorm.Count
 import TauCeti.Analysis.PDE.Strichartz.HomogeneousBesov
 import TauCeti.Analysis.Fourier.LittlewoodPaley.Tail

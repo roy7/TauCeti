@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.DifferenceConnection.Modification
-public import TauCeti.AlgebraicGeometry.DifferenceConnection.Orbit
+import TauCeti.AlgebraicGeometry.DifferenceConnection.Modification
+import TauCeti.AlgebraicGeometry.DifferenceConnection.Orbit
 import TauCeti.AlgebraicGeometry.VectorBundle.LocalLattice.Gluing
+import TauCeti.AlgebraicGeometry.DifferenceConnection.LocalLattice
+public import TauCeti.AlgebraicGeometry.VectorBundle.LocalLattice.Basic
+public import TauCeti.AlgebraicGeometry.DifferenceConnection.Basic
 
 /-!
 # Regularizing a difference connection along finite orbit segments

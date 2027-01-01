@@ -17,6 +17,8 @@ import TauCeti.Analysis.Pseudodifferential.Manifold.Spectrum
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Commute
 import TauCeti.Geometry.Manifold.ContMDiffMap.L2
 import TauCeti.Geometry.Manifold.Sobolev.ComplexInterpolation
+import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.CompactResolvent
 
 /-!
 # Sobolev domains of the powers of an elliptic operator on a compact manifold

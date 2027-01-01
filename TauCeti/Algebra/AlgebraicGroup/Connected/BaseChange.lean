@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Connected.AlgebraicallyClosed
+import TauCeti.Algebra.AlgebraicGroup.Connected.AlgebraicallyClosed
 import TauCeti.Algebra.TensorProduct.CommonOverfield
 import TauCeti.RingTheory.Idempotents.Connected.Geometric
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
 
 /-!
 # Geometric connectedness under base change

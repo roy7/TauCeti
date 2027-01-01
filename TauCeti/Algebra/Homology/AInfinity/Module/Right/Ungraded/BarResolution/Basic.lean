@@ -8,10 +8,14 @@ module
 public import Mathlib.Algebra.DirectSum.Module
 public import Mathlib.LinearAlgebra.Multilinear.Curry
 public import Mathlib.LinearAlgebra.PiTensorProduct.Basic
-public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded.Relation
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded.Relation
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.LinearAlgebra.Multilinear.Family
+public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The bar resolution of an ungraded `A∞` right module

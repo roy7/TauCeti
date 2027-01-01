@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.ComponentCycles
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.Horizontal
+import TauCeti.AlgebraicGeometry.IntersectionNumber.Horizontal
+import TauCeti.AlgebraicGeometry.SpecialFiber.Horizontal
+import TauCeti.AlgebraicGeometry.SpecialFiber.Dimension
+public import TauCeti.AlgebraicGeometry.CartierDivisor.Factorial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Weil divisors against vertical cycles, and the fibre of a regular model

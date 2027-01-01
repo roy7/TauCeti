@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Induced
-public import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Smooth.Basic
+import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Smooth.Basic
 public import TauCeti.RepresentationTheory.Smooth.CompactInduction
-public import TauCeti.Topology.Algebra.GroupExtension.FactorSet
+import TauCeti.Topology.Algebra.GroupExtension.FactorSet
 
 /-!
 # The Schrödinger representation as a compactly induced representation

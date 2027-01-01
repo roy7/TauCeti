@@ -9,7 +9,7 @@ public import Mathlib.NumberTheory.NumberField.DedekindZeta
 public import TauCeti.Analysis.Meromorphic.Continuation
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Counting
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Regroup
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Weight
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Weight
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Count.Basic
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.MainTerm
 import Mathlib.NumberTheory.LSeries.Linearity

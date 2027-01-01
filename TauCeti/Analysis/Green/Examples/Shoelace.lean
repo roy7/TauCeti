@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Green.Examples.CurveArea.Basic
-public import TauCeti.Analysis.Green.Polygonal.Green
+import TauCeti.Analysis.Green.Polygonal.Green
 import Mathlib.Basic.Complex.BigOperators
+import TauCeti.Analysis.Green.Polygonal.Circulation
+public import TauCeti.Analysis.Green.Polygonal.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Signed shoelace area

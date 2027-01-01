@@ -7,6 +7,7 @@ Authors: jcguu95
 module
 public import TauCeti.Algebra.Vertex.Hom
 public import Mathlib.Algebra.Algebra.Equiv
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-! # Transport of formal vertex algebras along linear equivalences
 

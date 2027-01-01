@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Stallings.Basis
-public import TauCeti.Combinatorics.Graph.Stallings.Coset.Basic
+import TauCeti.Combinatorics.Graph.Stallings.Basis
+import TauCeti.Combinatorics.Graph.Stallings.Coset.Basic
 public import Mathlib.GroupTheory.Schreier
 public import Mathlib.Tactic.LinearCombination
+import TauCeti.GroupTheory.FreeGroup.Rank
+public import Mathlib.GroupTheory.FreeGroup.IsFreeGroup
 
 /-!
 # The Schreier index formula for subgroups of free groups

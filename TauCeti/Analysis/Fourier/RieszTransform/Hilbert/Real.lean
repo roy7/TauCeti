@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Haar.UMDBound
-public import TauCeti.Analysis.Fourier.Multiplier.Complexification
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Lp
-public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Complexification
+import TauCeti.Analysis.Fourier.Haar.UMDBound
+import TauCeti.Analysis.Fourier.Multiplier.Complexification
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Lp
+import TauCeti.Analysis.Normed.Module.UMD.Randomized.Complexification
+public import TauCeti.Probability.Distributions.Gaussian.Complexification.Space
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Basic
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The Hilbert transform on real UMD spaces

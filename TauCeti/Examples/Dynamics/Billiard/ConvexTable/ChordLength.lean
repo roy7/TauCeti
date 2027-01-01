@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Billiard.ConvexTable.ChordLength
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The chord length of the circle: checks

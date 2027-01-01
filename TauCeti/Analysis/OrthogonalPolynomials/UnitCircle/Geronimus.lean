@@ -7,8 +7,12 @@ module
 
 public import TauCeti.Analysis.Complex.Pick.Parameters
 public import TauCeti.Analysis.OrthogonalPolynomials.UnitCircle.SchurFunction
-public import TauCeti.Analysis.OrthogonalPolynomials.UnitCircle.Support
+import TauCeti.Analysis.OrthogonalPolynomials.UnitCircle.Support
 import TauCeti.Analysis.Complex.Circle.Basic
+public import TauCeti.Analysis.OrthogonalPolynomials.UnitCircle.Recursion
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Geronimus' theorem

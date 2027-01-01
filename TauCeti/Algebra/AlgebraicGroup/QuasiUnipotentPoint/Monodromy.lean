@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.QuasiUnipotentPoint.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Naturality
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Naturality
 import TauCeti.Algebra.Bialgebra.Rat
 import TauCeti.Algebra.Module.NatInt
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Logarithm
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.PointConjugation
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The monodromy operator of a quasi-unipotent point

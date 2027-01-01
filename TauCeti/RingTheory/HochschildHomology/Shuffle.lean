@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.CyclicObject.Bar.Algebra.Basic
-public import TauCeti.AlgebraicTopology.SimplicialObject.EilenbergZilber
+import TauCeti.AlgebraicTopology.CyclicObject.Bar.Algebra.Basic
+import TauCeti.AlgebraicTopology.SimplicialObject.EilenbergZilber
+public import TauCeti.AlgebraicTopology.SimplicialObject.Shuffle
+public import TauCeti.RingTheory.HochschildHomology.Functoriality
+public import TauCeti.AlgebraicTopology.SimplicialObject.AlexanderWhitney
+public import Mathlib.RingTheory.TensorProduct.Maps
 
 /-!
 # The Hochschild shuffle map

@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Algebra.FreeAlgebra.Augmentation
 public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Augmentation
-public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Grading
+import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Grading
 
 import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Primitive
 import TauCeti.RingTheory.GradedAlgebra.Generators
+import TauCeti.Algebra.FreeAlgebra
 
 /-!
 # The braided coproduct of a free algebra

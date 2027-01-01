@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.CStarAlgebra.Matrix
-public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.FiniteDimensional
-public import TauCeti.MeasureTheory.Function.Lp.CountBasis
-public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Matrix
+import TauCeti.Analysis.OperatorIdeal.Family.Schatten.FiniteDimensional
+import TauCeti.MeasureTheory.Function.Lp.CountBasis
+import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Matrix
+public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Unitary
+import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Invariance
+public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Schatten
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Hilbert–Schmidt operators on finite sets are matrices

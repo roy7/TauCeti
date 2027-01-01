@@ -11,11 +11,11 @@ public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 public import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
 public import Mathlib.Algebra.MonoidAlgebra.MapDomain
 public import Mathlib.Topology.Algebra.OpenSubgroup
-public import TauCeti.RepresentationTheory.AsModule
+import TauCeti.RepresentationTheory.AsModule
 public import TauCeti.RepresentationTheory.Intertwining
-public import TauCeti.RepresentationTheory.OfMulAction
+import TauCeti.RepresentationTheory.OfMulAction
 public import TauCeti.RepresentationTheory.WeightSpace
-public import TauCeti.GroupTheory.GroupAction.PiTransport
+import TauCeti.GroupTheory.GroupAction.PiTransport
 public import TauCeti.Topology.Algebra.Group.LocallyConstant
 import TauCeti.RepresentationTheory.Subrepresentation
 

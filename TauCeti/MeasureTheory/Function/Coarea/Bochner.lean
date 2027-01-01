@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Coarea.Lipschitz
+import TauCeti.MeasureTheory.Function.Coarea.Lipschitz
 import TauCeti.Topology.EMetricSpace.Lipschitz
+import TauCeti.MeasureTheory.Function.Coarea.Integral
+import TauCeti.MeasureTheory.Function.Coarea.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.InnerProductSpace.NormDet
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Bochner coarea formulas for Lipschitz maps

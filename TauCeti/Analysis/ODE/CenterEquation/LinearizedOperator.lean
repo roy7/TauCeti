@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Projection.RankOne
+import TauCeti.Analysis.InnerProductSpace.Projection.RankOne
 public import TauCeti.Analysis.ODE.CenterEquation.SobolevSection
 import TauCeti.Analysis.Calculus.Deriv.Basic
 import TauCeti.Analysis.ODE.CenterEquation.LpSection
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.LebesgueDifferentiationThm
+import TauCeti.Analysis.ODE.CenterEquation.Longitudinal.Projection
 
 /-!
 # The linearized operator of a degenerate end

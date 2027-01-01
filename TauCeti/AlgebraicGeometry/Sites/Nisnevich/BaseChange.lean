@@ -9,6 +9,7 @@ public import Mathlib.Topology.Sheaves.Functors
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback
 public import TauCeti.AlgebraicGeometry.Sites.Nisnevich.EtaleComparison
 public import TauCeti.AlgebraicGeometry.Sites.Nisnevich.ZariskiComparison
+import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
 
 /-!
 # Base change for the Nisnevich comparison morphisms

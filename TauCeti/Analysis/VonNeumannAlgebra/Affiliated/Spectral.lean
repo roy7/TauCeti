@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.VonNeumannAlgebra.Affiliated
-public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral.Conj
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral.Conj
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
+import TauCeti.Analysis.VonNeumannAlgebra.Unitary
+public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral
 
 /-!
 # Spectral affiliation of self-adjoint partial operators

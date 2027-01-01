@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
 public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Normal.Finite
-public import TauCeti.RingTheory.FiniteType.FiniteRange
+import TauCeti.RingTheory.FiniteType.FiniteRange
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Connected affine groups preserve normal-subgroup weight spaces

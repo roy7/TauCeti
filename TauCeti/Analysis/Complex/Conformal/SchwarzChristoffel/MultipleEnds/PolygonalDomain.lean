@@ -20,6 +20,10 @@ import TauCeti.Analysis.Complex.Conformal.LocalFrontier
 import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Converse
 import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Formula
 import TauCeti.Analysis.Normed.Field.Inversion
+import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+import Mathlib.Analysis.Normed.Module.Connected
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Schwarz--Christoffel theorem for polygonal domains with several ends

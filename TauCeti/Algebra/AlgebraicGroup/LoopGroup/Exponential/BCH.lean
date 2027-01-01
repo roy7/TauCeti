@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.CongruenceBCHGroup
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Exponential.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.BCH
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.BCH
 import TauCeti.Algebra.Coalgebra.Convolution.BCH
 import TauCeti.Algebra.Coalgebra.Convolution.PowerSeries
 import TauCeti.RingTheory.PowerSeries.Ideal
+public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Basic
+import TauCeti.Algebra.Coalgebra.Convolution.Ideal
 
 /-!
 # The Baker–Campbell–Hausdorff law for the congruence subgroups of the positive loop group

@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Exponential
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Map
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Noncompact
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Exponential
+import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Map
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Noncompact
 
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Topology.Semicontinuity.CompactInfimum
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Metric
+public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Basic
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Equivariant tubular neighbourhoods of invariant submanifolds

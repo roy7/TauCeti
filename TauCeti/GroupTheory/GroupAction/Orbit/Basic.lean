@@ -11,7 +11,7 @@ public import Mathlib.Algebra.Group.Subgroup.ZPowers.Basic
 public import Mathlib.Dynamics.PeriodicPts.Defs
 public import Mathlib.GroupTheory.GroupAction.Defs
 public import Mathlib.GroupTheory.GroupAction.IterateAct
-public import TauCeti.Algebra.Group.Action.Basic
+import TauCeti.Algebra.Group.Action.Basic
 public import TauCeti.Dynamics.ForwardOrbit
 import Mathlib.GroupTheory.GroupAction.Basic
 

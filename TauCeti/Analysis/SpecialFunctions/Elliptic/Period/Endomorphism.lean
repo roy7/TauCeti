@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Isogeny
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Lattice
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Conjugation
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Conjugation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Algebraic endomorphisms and period multipliers

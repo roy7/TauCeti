@@ -19,6 +19,9 @@ import TauCeti.Analysis.RCLike.Basic
 import TauCeti.Data.Matrix.Mul
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.LinearAlgebra.Matrix.Triangular.Factor
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Convergence of the unshifted QR algorithm

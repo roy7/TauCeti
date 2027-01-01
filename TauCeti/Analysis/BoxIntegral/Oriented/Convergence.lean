@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoxIntegral.Oriented.Lebesgue
+import TauCeti.Analysis.BoxIntegral.Oriented.Lebesgue
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
+public import TauCeti.Analysis.BoxIntegral.Oriented.Basic
 
 /-!
 # Convergence theorems for the Henstock–Kurzweil integral

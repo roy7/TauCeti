@@ -5,10 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ExteriorStabilizer.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.ExteriorStabilizer.Basic
 import TauCeti.Algebra.AlgebraicGroup.Representation.DefiningSubcomodule
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Normal.SubgroupWeights
 import TauCeti.Algebra.Coalgebra.Subcomodule.ExteriorPower
+public import TauCeti.Algebra.AlgebraicGroup.Representation.SubspaceStabilizer
+public import TauCeti.Algebra.Coalgebra.Comodule.ExteriorAlgebra.Power
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The subgroup character of a Chevalley line

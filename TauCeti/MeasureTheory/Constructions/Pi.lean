@@ -17,6 +17,7 @@ import TauCeti.Algebra.BigOperators.Group.Finset.Equiv
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Order
 import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
 import TauCeti.MeasureTheory.Measure.Prod
+import TauCeti.Data.Finset.SubtypeNe
 
 /-!
 # Coordinate projections of finite product measures

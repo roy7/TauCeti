@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Orientation.Cover.Basic
-public import TauCeti.Geometry.Manifold.Orientation.Pullback
+import TauCeti.Geometry.Manifold.Orientation.Pullback
 public import TauCeti.Geometry.Manifold.Instances.Comap.Basic
 public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # The canonical orientation of the smooth orientation cover

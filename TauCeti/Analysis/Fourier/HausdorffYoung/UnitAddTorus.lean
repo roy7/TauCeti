@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Fourier.AddCircleMulti
-public import TauCeti.MeasureTheory.Integral.RieszThorin
+import TauCeti.MeasureTheory.Integral.RieszThorin
 import TauCeti.Analysis.Fourier.Torus.FourierCoeff
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.MeasureTheory.Function.Lp.Operator.Extension

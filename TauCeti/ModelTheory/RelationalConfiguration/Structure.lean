@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.RelationalConfiguration.Basic
-public import TauCeti.ModelTheory.Infinitary.Equiv
+import TauCeti.ModelTheory.Infinitary.Equiv
+public import TauCeti.ModelTheory.Infinitary.Semantics
 
 /-!
 # Decoding relational configurations

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Basic
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.RealCokernel
+import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.RealCokernel
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Basic
 import Mathlib.Analysis.Normed.Module.Complemented
 import TauCeti.Analysis.Fredholm.ClosedRange
@@ -17,6 +17,12 @@ import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.OfSection
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Rellich.BesselPotential
 import TauCeti.LinearAlgebra.LinearMap.HodgeDecomposition
 import TauCeti.LinearAlgebra.LinearMap.Ker
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Elliptic
+import TauCeti.Analysis.Fredholm.CompactPerturbation
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Elliptic differential operators on the Sobolev spaces of distributional sections

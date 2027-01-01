@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Cone.Basic
 public import TauCeti.AlgebraicGeometry.RelativeSpec.SymmetricAlgebra.Module
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.SMulVAddDistrib
+import TauCeti.CategoryTheory.Monoidal.Cartesian.SMulVAddDistrib
+public import TauCeti.CategoryTheory.Monoidal.Mod.Basic
 
 /-!
 # Actions of vector bundles on cones

@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.NegativeCurve
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Intersection
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Intersection
 import Mathlib.Topology.Baire.LocallyCompactRegular
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.Sard.Meagre
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Exceptional
 import TauCeti.Topology.Baire.Pi
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Generic points avoid the embedded curves of negative square

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.Polar.Basic
-public import TauCeti.Analysis.Convex.FenchelMoreau
+import TauCeti.Analysis.Convex.FenchelMoreau
 public import Mathlib.Analysis.LocallyConvex.WeakSpace
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The one-sided bipolar theorem

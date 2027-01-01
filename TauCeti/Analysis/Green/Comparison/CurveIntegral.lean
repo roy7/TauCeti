@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Green.DifferentialForm
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Interval.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Interval.Basic
 import TauCeti.Analysis.Green.AbsolutelyContinuous
+public import TauCeti.Geometry.Manifold.Orientation.Interval
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The path curve integral as an actual manifold integral

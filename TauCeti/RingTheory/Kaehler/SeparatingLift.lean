@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Differential.Kaehler
+import TauCeti.FieldTheory.FunctionField.Differential.Kaehler
 public import Mathlib.RingTheory.Unramified.Basic
-public import TauCeti.RingTheory.QuasiFinite.Parameter
+import TauCeti.RingTheory.QuasiFinite.Parameter
 import TauCeti.LinearAlgebra.LinearMap.Avoidance
 import TauCeti.RingTheory.Derivation.FormallyEtale
+import TauCeti.RingTheory.KrullDimension.Parameter
+public import Mathlib.RingTheory.QuasiFinite.Basic
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
+public import Mathlib.FieldTheory.Separable
 
 /-!
 # Simultaneous separating lifts in a prescribed congruence class

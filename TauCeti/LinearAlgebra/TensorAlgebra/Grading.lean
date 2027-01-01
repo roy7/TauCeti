@@ -8,8 +8,9 @@ module
 public import Mathlib.LinearAlgebra.TensorAlgebra.ToTensorPower
 public import Mathlib.RingTheory.GradedAlgebra.AlgHom
 public import TauCeti.Algebra.Module.GradedModule.Coarsen
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Grading
+import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Grading
 import TauCeti.Algebra.DirectSum.HomogeneousExtend
+public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.GradedCoderivation
 
 /-!
 # The input-degree grading of a tensor algebra

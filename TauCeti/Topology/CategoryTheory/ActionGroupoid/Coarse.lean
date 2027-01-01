@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.CategoryTheory.ActionGroupoid.Basic
-public import TauCeti.Topology.Homeomorph.Quotient
+import TauCeti.Topology.Homeomorph.Quotient
+public import Mathlib.Topology.Homeomorph.Quotient
 
 /-!
 # The coarse space of an action groupoid

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Wedge
+import TauCeti.Geometry.Manifold.DeRham.Wedge
 public import TauCeti.Geometry.Manifold.DifferentialForm.LocalPrimitive.Basic
-public import TauCeti.Geometry.Manifold.Topology
+import TauCeti.Geometry.Manifold.Topology
 public import Mathlib.Topology.Homotopy.Lifting
 import TauCeti.Topology.Covering.SimplyConnected
+public import TauCeti.Geometry.Manifold.DeRham.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # `1`-forms on simply connected manifolds are exact

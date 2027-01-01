@@ -9,9 +9,10 @@ public import Mathlib.RingTheory.Unramified.Basic
 public import TauCeti.Algebra.Homology.Bifunctor.TwoTermSupport
 public import TauCeti.Algebra.Homology.Embedding.CochainComplex
 public import TauCeti.Algebra.Homology.HomologicalComplex.RightExact
-public import TauCeti.Algebra.Homology.ModuleCat.KFlat.DerivabilityStructure
-public import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Basic
+import TauCeti.Algebra.Homology.ModuleCat.KFlat.DerivabilityStructure
+import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Basic
 public import TauCeti.RingTheory.CotangentComplex.Basic
+import TauCeti.Algebra.Homology.Monoidal.Basic
 
 /-!
 # André–Quillen homology

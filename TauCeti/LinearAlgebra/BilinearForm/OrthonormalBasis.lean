@@ -11,6 +11,8 @@ public import Mathlib.LinearAlgebra.Matrix.SesquilinearForm
 public import Mathlib.LinearAlgebra.QuadraticForm.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Dual.Family
 import TauCeti.LinearAlgebra.QuadraticForm.Real
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Orthonormal bases of a bilinear form

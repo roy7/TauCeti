@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.FiberBundle.Associated.FiberInclusion
-public import TauCeti.Topology.FiberBundle.Associated.Map
+import TauCeti.Topology.FiberBundle.Associated.Map
 public import TauCeti.Topology.VectorBundle.Associated.Circle.Character
 
-import TauCeti.GroupTheory.QuotientGroup.LiftPeriodic
+public import TauCeti.GroupTheory.QuotientGroup.LiftPeriodic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Lines of characters pulled back to an associated bundle

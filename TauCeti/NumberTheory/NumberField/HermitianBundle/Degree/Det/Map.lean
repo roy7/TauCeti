@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.NumberField.HermitianBundle.Submodule
 
 import TauCeti.NumberTheory.NumberField.HermitianBundle.ExteriorPower.Map
 import TauCeti.RingTheory.PicardGroup.Contraction
+import TauCeti.Algebra.Module.Torsion.GenericRankOne
+import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
 
 /-!
 # The degree along an injective map

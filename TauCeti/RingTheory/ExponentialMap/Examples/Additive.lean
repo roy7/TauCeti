@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.ExponentialMap.Polynomial
 public import TauCeti.RingTheory.ExponentialMap.Examples.Polynomial
 import Mathlib.Data.ZMod.Basic
+import TauCeti.Algebra.Polynomial.AdditivePolynomial
 
 /-!
 # Exponential maps of polynomial rings: examples and counterexamples

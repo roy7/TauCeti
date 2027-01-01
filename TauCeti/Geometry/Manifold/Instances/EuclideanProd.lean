@@ -11,8 +11,9 @@ public import Mathlib.Geometry.Manifold.Algebra.Structures
 public import TauCeti.Algebra.GroupAction.Prod
 public import TauCeti.Geometry.Diffeomorphism.Group
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Prod
-public import TauCeti.Geometry.Manifold.Diffeomorph.Prod
-public import TauCeti.Geometry.Manifold.ModelTransport.Diffeomorph
+import TauCeti.Geometry.Manifold.Diffeomorph.Prod
+import TauCeti.Geometry.Manifold.ModelTransport.Diffeomorph
+public import TauCeti.Geometry.Manifold.ModelTransport.Homeomorph
 
 /-!
 # Euclidean charts on products

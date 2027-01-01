@@ -11,6 +11,7 @@ import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 import TauCeti.Analysis.Matrix.Eigenvalues.Multiplicity
 import TauCeti.Analysis.Matrix.SymmetrizeJacobi
 import TauCeti.LinearAlgebra.Matrix.Gershgorin
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Simple eigenvalues of Jacobi matrices

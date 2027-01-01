@@ -14,6 +14,8 @@ import TauCeti.Analysis.InnerProductSpace.Harmonic.Basic
 import TauCeti.Analysis.InnerProductSpace.Harmonic.Convergence
 import TauCeti.Analysis.InnerProductSpace.Harmonic.Dilation
 import TauCeti.Analysis.InnerProductSpace.Harmonic.IteratedFDeriv
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Isometry
+import Mathlib.Analysis.LocallyConvex.SeparatingDual
 
 /-!
 # Taylor polynomials of harmonic functions are harmonic

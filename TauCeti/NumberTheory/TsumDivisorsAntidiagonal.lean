@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.TsumDivisorsAntidiagonal
-public import TauCeti.Topology.Algebra.InfiniteSum.Sigma
+import TauCeti.Topology.Algebra.InfiniteSum.Sigma
 import Mathlib.Analysis.RCLike.Basic
 import TauCeti.Analysis.Normed.Ring.Basic
 import TauCeti.Analysis.SpecificLimits.Normed

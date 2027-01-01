@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Kernel.ClosedClass.Basic
+import TauCeti.Probability.Kernel.Composition.Power
 
 /-!
 # The renewal countdown chain

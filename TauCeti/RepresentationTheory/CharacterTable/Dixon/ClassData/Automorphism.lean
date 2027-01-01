@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Conj
+import TauCeti.Algebra.Group.Conj
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Fusion
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Conjugacy classes fixed by an automorphism, through class data

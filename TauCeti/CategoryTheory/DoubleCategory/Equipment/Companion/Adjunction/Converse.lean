@@ -7,6 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Companion.Adjunction.Basic
 import Mathlib.Tactic.CategoryTheory.Bicategory.Basic
+import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Opposite.Adjunction
+import TauCeti.CategoryTheory.Bicategory.Adjunction.Basic
 
 /-!
 # Converse constructions for companion–conjoint adjunctions

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Topology.Algebra.PointTopology.Basic
 public import Mathlib.RingTheory.TensorProduct.Maps
-public import TauCeti.Algebra.Algebra.Hom
+import TauCeti.Algebra.Algebra.Hom
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 public import Mathlib.RingTheory.Nilpotent.Lemmas
 

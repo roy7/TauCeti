@@ -7,9 +7,10 @@ module
 
 public import TauCeti.RingTheory.DividedPowers.Associative
 public import Mathlib.LinearAlgebra.Basis.Submodule
-public import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 public import Mathlib.Algebra.Polynomial.Basis
 import Mathlib.LinearAlgebra.Basis.SMul
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Bases of divided powers

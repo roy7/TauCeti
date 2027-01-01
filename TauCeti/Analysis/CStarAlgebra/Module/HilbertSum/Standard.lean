@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Module.CountablyGenerated.Complemented
-public import TauCeti.Analysis.CStarAlgebra.Module.CountablyGenerated.HilbertSum
-public import TauCeti.Analysis.CStarAlgebra.Module.CountablyGenerated.Self
+import TauCeti.Analysis.CStarAlgebra.Module.CountablyGenerated.Complemented
+import TauCeti.Analysis.CStarAlgebra.Module.CountablyGenerated.HilbertSum
+import TauCeti.Analysis.CStarAlgebra.Module.CountablyGenerated.Self
+public import TauCeti.Analysis.CStarAlgebra.Module.Complemented.Basic
+public import TauCeti.Analysis.CStarAlgebra.Module.HilbertSum
+public import TauCeti.Analysis.CStarAlgebra.Module.CountablyGenerated
 
 /-!
 # The standard Hilbert module of a C⋆-algebra

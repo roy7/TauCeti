@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.HalfAlgebra.Hopf.InverseBraiding
-public import TauCeti.QuantumGroups.HalfAlgebra.Hopf.Pairing
+import TauCeti.QuantumGroups.HalfAlgebra.Hopf.InverseBraiding
+import TauCeti.QuantumGroups.HalfAlgebra.Hopf.Pairing
+public import TauCeti.QuantumGroups.HalfAlgebra.Hopf
+public import TauCeti.QuantumGroups.HalfAlgebra.InverseBraiding
+import TauCeti.Algebra.Group.AddChar.Nat
 
 /-!
 # The pairing of the positive and negative halves

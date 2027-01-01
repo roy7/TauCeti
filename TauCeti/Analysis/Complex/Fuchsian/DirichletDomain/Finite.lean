@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Cusp.DirichletDomain
-public import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.Finite
+import TauCeti.Analysis.Complex.Fuchsian.Cusp.DirichletDomain
+import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.Finite
 import TauCeti.Analysis.Complex.Fuchsian.ProperAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.Basic
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Bisector.Geometry
+public import TauCeti.MeasureTheory.Group.DirichletDomain.Basic
+public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Horodisc
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Finite descriptions of cusp-truncated Dirichlet domains

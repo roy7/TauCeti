@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
 import Mathlib.Algebra.Module.Submodule.Union
-import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Holomorphic
+public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Holomorphic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Separating finitely many points by one meromorphic function

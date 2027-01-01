@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.FullSubcategory
-public import TauCeti.AlgebraicTopology.Quasicategory.Limit.Edge
+import TauCeti.AlgebraicTopology.Quasicategory.Limit.Edge
 public import TauCeti.AlgebraicTopology.Quasicategory.RightKanExtension.Comma
 import Mathlib.CategoryTheory.LiftingProperties.Limits
 import TauCeti.AlgebraicTopology.Quasicategory.Limit.ConeExtension
 import TauCeti.AlgebraicTopology.Quasicategory.Limit.Coslice
 import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Join
+import TauCeti.AlgebraicTopology.Quasicategory.Slice
 
 /-!
 # Identity vertices of comma simplicial sets

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ComparisonTree.Complexity
-public import TauCeti.Combinatorics.ComparisonTree.Counting
+import TauCeti.Combinatorics.ComparisonTree.Complexity
+import TauCeti.Combinatorics.ComparisonTree.Counting
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.NormNum
+public import TauCeti.Combinatorics.ComparisonTree.Basic
 
 /-!
 # Examples of comparison trees

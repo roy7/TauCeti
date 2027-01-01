@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.RelativeSpec.Counit
+import TauCeti.AlgebraicGeometry.RelativeSpec.Counit
 public import TauCeti.AlgebraicGeometry.RelativeSpec.PullbackAlgebra
 public import TauCeti.AlgebraicGeometry.RelativeSpec.Unit
-public import TauCeti.AlgebraicGeometry.Sites.SmallAffineZariski
+import TauCeti.AlgebraicGeometry.Sites.SmallAffineZariski
+import Mathlib.CategoryTheory.ExtremalEpi
+import TauCeti.AlgebraicGeometry.Scheme.Opens
 
 /-!
 # The universal property of relative Spec

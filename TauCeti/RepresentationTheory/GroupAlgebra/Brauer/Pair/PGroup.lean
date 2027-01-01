@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.Pair.Maximal
+import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.Pair.Maximal
 import TauCeti.RepresentationTheory.GroupAlgebra.Block.PGroup
+public import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.Pair.Basic
+public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Brauer pairs whose centralizer is a `p`-group

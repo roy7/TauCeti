@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.ChangeOfVariables
+import TauCeti.Analysis.Distribution.ChangeOfVariables
 public import TauCeti.Analysis.Distribution.MicrolocalRegularity
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
+import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
 public import TauCeti.Analysis.Distribution.WaveFrontSet.Pullback.Cone
-import TauCeti.Algebra.Module.ZLattice.Dual
+public import TauCeti.Algebra.Module.ZLattice.Dual
 import TauCeti.Algebra.Module.ZLattice.Summable
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
@@ -18,6 +18,10 @@ import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Fourier.FourierCharDeriv
 import TauCeti.Analysis.Fourier.NonstationaryPhase.Directional
 import TauCeti.Analysis.Normed.Module.Cone
+public import TauCeti.Analysis.Distribution.WaveFrontSet.Basic
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The wave front set under smooth changes of variables

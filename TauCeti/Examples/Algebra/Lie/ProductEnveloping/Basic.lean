@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Abelian
+import TauCeti.Algebra.Lie.Abelian
 public import TauCeti.Algebra.Lie.Sl2.Center
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Product.Center
+import TauCeti.Algebra.Lie.UniversalEnveloping.Product.Center
 public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
+import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
+public import Mathlib.Algebra.Lie.Prod
 
 /-!
 # Checks for the enveloping algebra of a product with an abelian factor

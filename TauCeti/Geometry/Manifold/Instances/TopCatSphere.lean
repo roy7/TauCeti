@@ -8,7 +8,7 @@ module
 public import Mathlib.Geometry.Manifold.ChartedSpace
 public import Mathlib.Topology.Category.TopCat.Sphere
 public import Mathlib.Geometry.Manifold.Instances.Sphere
-public import TauCeti.AlgebraicTopology.Disk
+import TauCeti.AlgebraicTopology.Disk
 public import TauCeti.Geometry.Manifold.ModelTransport.Finrank
 
 /-!

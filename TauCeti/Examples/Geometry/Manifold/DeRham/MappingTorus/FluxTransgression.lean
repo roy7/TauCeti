@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.MappingTorus.FluxTransgression
-public import TauCeti.Geometry.Manifold.DifferentialForm.AddCircle
+import TauCeti.Geometry.Manifold.DifferentialForm.AddCircle
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # Examples: the flux transgression on the torus

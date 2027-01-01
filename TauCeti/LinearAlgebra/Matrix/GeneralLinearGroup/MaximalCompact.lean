@@ -6,19 +6,25 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Group.Units
-public import TauCeti.Algebra.Star.Unitary.Basic
-public import TauCeti.Analysis.Matrix.Compact
-public import TauCeti.Analysis.Matrix.EuclideanLin
-public import TauCeti.Analysis.Matrix.Polar
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InvariantMatrices
+import TauCeti.Algebra.Star.Unitary.Basic
+import TauCeti.Analysis.Matrix.Compact
+import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.Matrix.Polar
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InvariantMatrices
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Positive
-public import TauCeti.RepresentationTheory.Compact.UnitaryModel
-public import TauCeti.Topology.Algebra.Group.Subgroup
-public import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.RepresentationTheory.Compact.UnitaryModel
+import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.UnitaryGroup
 
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs
 import Mathlib.Topology.Algebra.Group.Matrix
+public import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Basic
+public import Mathlib.Analysis.Matrix.Order
+import TauCeti.Topology.Algebra.Star.Unitary
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.FiniteLength
 
 /-!
 # The maximal compact subgroups of the real and complex general linear groups

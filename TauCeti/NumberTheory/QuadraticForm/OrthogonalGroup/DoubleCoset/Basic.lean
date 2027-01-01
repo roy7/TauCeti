@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Diagonal.Finite
-public import TauCeti.Topology.Algebra.RestrictedProduct.Congr.DoubleCoset
+import TauCeti.Topology.Algebra.RestrictedProduct.Congr.DoubleCoset
+public import Mathlib.GroupTheory.DoubleCoset
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Finite adelic double cosets of orthogonal and Spin groups

@@ -6,6 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.RealAlgebraic.Stack.Delineation
+import TauCeti.Analysis.Polynomial.RealRoots.Common
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.LocallyConstant.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Gluing local delineations

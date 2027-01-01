@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.YangMills.InvariantForm
+import TauCeti.Analysis.PDE.YangMills.InvariantForm
 public import TauCeti.Analysis.PDE.YangMills.Rough.CharacteristicNumber.Basic
-public import TauCeti.Analysis.PDE.YangMills.Rough.Energy
+import TauCeti.Analysis.PDE.YangMills.Rough.Energy
 public import TauCeti.Analysis.PDE.YangMills.SelfDuality
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The characteristic number of the inner product in dimension four

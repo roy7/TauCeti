@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.Algebra.Polynomial.Module.AEval
+import TauCeti.Algebra.Polynomial.Module.AEval
 public import TauCeti.Algebra.Ring.QPochhammer.Basic
 public import TauCeti.GroupTheory.DoubleCoset.Mass
 public import TauCeti.RingTheory.Nilpotent.SubMulAction
@@ -17,6 +17,7 @@ import Mathlib.LinearAlgebra.GeneralLinearGroup.Basic
 import TauCeti.Analysis.SpecialFunctions.QPochhammer
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
 import TauCeti.LinearAlgebra.Matrix.Nilpotent.Card
+public import Mathlib.Algebra.Polynomial.Module.AEval
 
 /-!
 # The mass of nilpotent endomorphisms under conjugation

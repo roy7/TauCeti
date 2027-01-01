@@ -8,6 +8,8 @@ module
 public import TauCeti.Topology.VectorBundle.FiniteRank.Pullback
 public import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 import TauCeti.Topology.Algebra.Module.Equiv.Pi
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Continuous functors on coordinate spaces and the induced bundle operations

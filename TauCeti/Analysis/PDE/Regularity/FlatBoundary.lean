@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.HalfSpace.HigherOrder.Basic
-public import TauCeti.Analysis.PDE.Regularity.Interior.Localization
+import TauCeti.Analysis.PDE.Regularity.HalfSpace.HigherOrder.Basic
+import TauCeti.Analysis.PDE.Regularity.Interior.Localization
 public import TauCeti.Analysis.Sobolev.Wkp.Restriction
 import TauCeti.Analysis.InnerProductSpace.HalfSpace
 import TauCeti.Analysis.PDE.Ellipticity.Extension
 import TauCeti.Analysis.PDE.EnergyForm.Restriction
 import TauCeti.Analysis.Sobolev.W1p.Localization
+import TauCeti.Analysis.PDE.Regularity.HalfSpace.Basic
+public import TauCeti.Analysis.PDE.DirichletProblem
+import TauCeti.Analysis.Sobolev.W1p.CompactSupport
+public import TauCeti.Analysis.Sobolev.W1p.Multiplication
+import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Local `H²` and `H^{m+2}` regularity near a flat part of the boundary

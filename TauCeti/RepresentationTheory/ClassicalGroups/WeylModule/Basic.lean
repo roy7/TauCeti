@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Algebra.CharP.Algebra
 public import Mathlib.Basic.Complex.Basic
-public import TauCeti.Algebra.Algebra.Rat
-public import TauCeti.Combinatorics.Young.StandardTableau.Reading
+import TauCeti.Algebra.Algebra.Rat
+import TauCeti.Combinatorics.Young.StandardTableau.Reading
 public import TauCeti.RepresentationTheory.ClassicalGroups.TensorPower.Basic
-public import TauCeti.RepresentationTheory.Symmetric.Relabel
+import TauCeti.RepresentationTheory.Symmetric.Relabel
 public import TauCeti.RepresentationTheory.Tensor.PermRange
 import TauCeti.RepresentationTheory.Subrepresentation
+public import TauCeti.RepresentationTheory.Symmetric.Symmetrizer
 
 /-!
 # The Weyl construction: a Young symmetrizer cuts out a `GL n k`-subrepresentation

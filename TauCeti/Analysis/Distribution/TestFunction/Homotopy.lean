@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Calculus.ContDiff.Prod
 public import TauCeti.Analysis.Distribution.TestFunction.CylinderHomotopy
-public import TauCeti.Analysis.Distribution.TestFunction.Prod
+import TauCeti.Analysis.Distribution.TestFunction.Prod
 public import TauCeti.Topology.Compactness.Compact
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
@@ -15,6 +15,8 @@ import TauCeti.Analysis.Calculus.ContDiff.ContinuousAlternatingMap
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Normed.Module.Alternating.Curry
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+import TauCeti.Data.Nat.Factorial.Basic
 
 /-!
 # The homotopy formula for currents

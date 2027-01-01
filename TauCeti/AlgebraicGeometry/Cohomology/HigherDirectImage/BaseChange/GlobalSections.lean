@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.FlatBaseChange
-public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Quasicoherent
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.FlatBaseChange
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Quasicoherent
 import Mathlib.Algebra.Category.Grp.Zero
+public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Basic
+public import TauCeti.AlgebraicGeometry.Cohomology.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
+public import Mathlib.AlgebraicGeometry.Morphisms.Flat
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cohomology of a flat base change to an affine scheme

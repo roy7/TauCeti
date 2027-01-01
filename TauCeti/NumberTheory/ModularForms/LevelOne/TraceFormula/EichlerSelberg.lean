@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LevelOne.PeriodPolynomial.EichlerShimura
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.Formula
+import TauCeti.NumberTheory.ModularForms.LevelOne.PeriodPolynomial.EichlerShimura
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.Formula
 
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.Data.Int.Sqrt
+public import TauCeti.NumberTheory.HurwitzClassNumber
+public import TauCeti.NumberTheory.ModularForms.LevelOne.Hecke
+import TauCeti.RingTheory.Polynomial.Dickson
+public import Mathlib.RingTheory.Polynomial.Dickson
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # The Eichler–Selberg trace formula at level one

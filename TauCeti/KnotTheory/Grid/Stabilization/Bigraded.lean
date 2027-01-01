@@ -8,7 +8,8 @@ module
 public import TauCeti.KnotTheory.Grid.Homology.Bigraded.Collapsed
 public import TauCeti.KnotTheory.Grid.Stabilization.Components
 public import TauCeti.KnotTheory.Grid.Stabilization.Homology
-public import TauCeti.KnotTheory.Grid.Stabilization.Map.Grading
+import TauCeti.KnotTheory.Grid.Stabilization.Map.Grading
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Bigraded stabilization invariance of unblocked grid homology

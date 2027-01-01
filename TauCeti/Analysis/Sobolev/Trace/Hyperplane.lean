@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.EndpointEstimates
-public import TauCeti.Analysis.Sobolev.W1p.Density
+import TauCeti.MeasureTheory.Integral.EndpointEstimates
+import TauCeti.Analysis.Sobolev.W1p.Density
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.Analysis.Normed.Lp.ProdLp
 import TauCeti.Analysis.Calculus.FDeriv.WithLp
@@ -15,6 +15,8 @@ import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.Analysis.Normed.Operator.Extend
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+import TauCeti.Analysis.Calculus.Gradient
 
 /-!
 # Flat traces in `W^{1,p}`

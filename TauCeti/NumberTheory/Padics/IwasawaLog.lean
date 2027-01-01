@@ -8,10 +8,10 @@ module
 public import Mathlib.Analysis.Normed.Algebra.Exponential
 public import Mathlib.Analysis.Normed.Algebra.Logarithm
 public import Mathlib.Analysis.Normed.Unbundled.RingSeminorm
-public import TauCeti.NumberTheory.Padics.Basic
+import TauCeti.NumberTheory.Padics.Basic
 public import TauCeti.NumberTheory.Padics.Distribution.Amice.Norm
 public import TauCeti.NumberTheory.Padics.LogarithmBranch
-public import TauCeti.RingTheory.Polynomial.Gauss.Norm
+import TauCeti.RingTheory.Polynomial.Gauss.Norm
 import Mathlib.Algebra.Category.Grp.Injective
 import Mathlib.Algebra.CharP.Algebra
 import Mathlib.Algebra.CharP.Frobenius
@@ -26,6 +26,13 @@ import TauCeti.Analysis.Normed.Ring.UnitBall
 import TauCeti.GroupTheory.Divisible.Basic
 import TauCeti.NumberTheory.Padics.Exp.Disc
 import TauCeti.NumberTheory.Padics.FermatLittle
+import TauCeti.Analysis.Normed.Algebra.Logarithm.Basic
+public import Mathlib.RingTheory.Polynomial.GaussNorm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.RingTheory.Henselian
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The Iwasawa logarithm

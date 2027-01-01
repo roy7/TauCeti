@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.GTree.Lifting
-public import TauCeti.GroupTheory.GraphOfGroups.SpanningTree
+import TauCeti.GroupTheory.GraphOfGroups.SpanningTree
 public import TauCeti.GroupTheory.GraphOfGroups.Hom
 public import Mathlib.GroupTheory.FreeGroup.IsFreeGroup
 import TauCeti.GroupTheory.CoprodI
 import TauCeti.GroupTheory.GraphOfGroups.NormalForm
+public import TauCeti.GroupTheory.GraphOfGroups.Path
+public import TauCeti.Combinatorics.Graph.Serre.Path.SpanningTree
 
 /-!
 # The quotient graph of groups of a group acting on a tree

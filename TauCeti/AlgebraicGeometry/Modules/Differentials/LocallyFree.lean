@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Affine
-public import TauCeti.AlgebraicGeometry.VectorBundle.OpenCover
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Affine
+import TauCeti.AlgebraicGeometry.VectorBundle.OpenCover
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Basic
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Spec
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Basic
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
 
 /-!
 # Finite local freeness of smooth relative differentials

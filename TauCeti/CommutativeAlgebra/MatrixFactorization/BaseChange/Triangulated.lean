@@ -8,6 +8,8 @@ module
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.BaseChange.Homotopy
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Triangulated
 public import TauCeti.Algebra.Homology.Curved.Triangulated
+public import TauCeti.CategoryTheory.Shift.Intertwining
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 
 /-!
 # Base change of matrix factorizations is a triangle functor

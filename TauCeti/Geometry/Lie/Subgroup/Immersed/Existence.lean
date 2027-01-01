@@ -7,10 +7,14 @@ module
 
 public import Mathlib.Algebra.Lie.Abelian
 public import TauCeti.Geometry.Lie.InvariantVectorField.Foliation
-public import TauCeti.Geometry.Lie.Subgroup.Immersed.Uniqueness
-public import TauCeti.Geometry.Manifold.Foliation.IntegralManifold
+import TauCeti.Geometry.Lie.Subgroup.Immersed.Uniqueness
+import TauCeti.Geometry.Manifold.Foliation.IntegralManifold
 import Mathlib.Algebra.Lie.IdealOperations
 import TauCeti.Geometry.Lie.Exponential.Commute
+public import TauCeti.Geometry.Lie.Subgroup.Immersed.Differential
+import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
+import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The connected immersed subgroup of a Lie subalgebra

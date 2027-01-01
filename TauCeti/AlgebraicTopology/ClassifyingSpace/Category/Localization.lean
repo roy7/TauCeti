@@ -15,6 +15,7 @@ import TauCeti.CategoryTheory.Endomorphism
 import TauCeti.CategoryTheory.Groupoid.FreeGroupoidOfCategory
 import TauCeti.CategoryTheory.Groupoid.SingleObj
 import TauCeti.CategoryTheory.Localization.Predicate
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The fundamental groupoid of a classifying space is the localization at all arrows

@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Weights.StructureConstant.Symmetry
+import TauCeti.Algebra.Lie.Weights.StructureConstant.Symmetry
+public import TauCeti.Algebra.Lie.Weights.StructureConstant.Basic
+import TauCeti.Algebra.Lie.Weights.Root.String
+import TauCeti.Algebra.Lie.Weights.Killing
 
 /-!
 # Opposite structure constants multiply to `-(p + 1)²`

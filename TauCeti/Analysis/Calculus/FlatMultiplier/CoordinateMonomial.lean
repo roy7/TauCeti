@@ -10,6 +10,7 @@ public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 public import TauCeti.Analysis.Calculus.FlatMultiplier.Basic
 import Mathlib.Analysis.InnerProductSpace.Basic
 import TauCeti.Analysis.Calculus.FlatMultiplier.Puncture
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Dividing flat functions by coordinate monomials

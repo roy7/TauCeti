@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Cusps
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Form
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Holomorphic
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Independence
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Cusps
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Form
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Holomorphic
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Independence
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Basic
+public import Mathlib.NumberTheory.ModularForms.Basic
 
 /-!
 # The slash sum descends to modular forms and to cusp forms

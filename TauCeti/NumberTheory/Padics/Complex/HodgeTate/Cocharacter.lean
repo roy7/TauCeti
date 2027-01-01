@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Complex.TateTwist
-public import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
 
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Basic
+import TauCeti.NumberTheory.Padics.Complex.GaloisAction
+public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.Algebra.Algebra.Equiv
 
 /-!
 # The Hodge–Tate cocharacter in coordinates

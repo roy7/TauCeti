@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.ExchangeMatrix.GVector
-public import TauCeti.Algebra.Cluster.Seed.Grading.Word
+import TauCeti.Algebra.Cluster.Seed.Grading.Word
 public import TauCeti.Algebra.Cluster.Seed.Principal
+public import TauCeti.Algebra.Cluster.Seed.Grading.Basic
+public import TauCeti.Algebra.Cluster.Seed.Laurent.Common
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Principal cluster gradings along mutation words

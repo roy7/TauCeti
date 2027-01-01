@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Preadditive.Projective.Resolution
-public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Contractible
-public import TauCeti.RepresentationTheory.Rep.OfMulAction
+import TauCeti.AlgebraicTopology.Singular.ModuleChains.Contractible
+import TauCeti.RepresentationTheory.Rep.OfMulAction
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
+public import TauCeti.AlgebraicTopology.TopologicalSimplex
+public import Mathlib.RepresentationTheory.Rep.Basic
 
 /-!
 # The singular chains of a contractible free `G`-space as a projective resolution

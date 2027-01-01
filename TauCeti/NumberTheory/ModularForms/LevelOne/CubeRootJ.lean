@@ -8,13 +8,13 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 public import TauCeti.Analysis.Complex.ModularForms.LevelOne.JInputs
 public import TauCeti.Combinatorics.Enumerative.Partition.AnalyticGenFun
-public import TauCeti.Combinatorics.Enumerative.Partition.WeightedGenFun
+import TauCeti.Combinatorics.Enumerative.Partition.WeightedGenFun
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ZMod.Three
-public import TauCeti.NumberTheory.ModularForms.DedekindEta.Basic
+import TauCeti.NumberTheory.ModularForms.DedekindEta.Basic
 public import TauCeti.NumberTheory.ModularForms.DedekindEta.Power
 public import TauCeti.NumberTheory.ModularForms.WeakForm.Basic
-public import TauCeti.NumberTheory.ModularForms.QExpansion.Laurent
-public import TauCeti.RingTheory.LaurentSeries.Ramified
+import TauCeti.NumberTheory.ModularForms.QExpansion.Laurent
+import TauCeti.RingTheory.LaurentSeries.Ramified
 import TauCeti.Analysis.Complex.Periodic.Basic
 import TauCeti.Combinatorics.Enumerative.Partition.DivisorSum
 import TauCeti.NumberTheory.ModularForms.DedekindEta.QExpansion
@@ -22,6 +22,9 @@ import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
 import TauCeti.NumberTheory.ModularForms.QExpansion.Growth
 import TauCeti.RingTheory.PowerSeries.EvalAt
 import TauCeti.Topology.Algebra.InfiniteSum.Basic
+import TauCeti.NumberTheory.ModularForms.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.RingTheory.PowerSeries.Basic
 
 /-!
 # The cube root of `j`

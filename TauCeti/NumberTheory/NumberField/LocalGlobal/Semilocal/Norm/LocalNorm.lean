@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Norm.Units
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Norm.Units
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Norm
+public import TauCeti.NumberTheory.NumberField.TotallyPositive
+public import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Extension
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+public import TauCeti.RingTheory.Ideal.PrimesOver
+public import TauCeti.RingTheory.Norm.Units
 
 /-!
 # Elements that are norms at a place

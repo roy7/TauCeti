@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.AdjointAction.SymmetricInvariants
-public import TauCeti.Algebra.Lie.Sl2.WeightedDiagram.Dominant
+import TauCeti.Algebra.Lie.AdjointAction.SymmetricInvariants
+import TauCeti.Algebra.Lie.Sl2.WeightedDiagram.Dominant
 import Mathlib.Data.Set.Card
 import TauCeti.Algebra.Lie.AdjointAction.ExpAdSubgroup
 import TauCeti.Algebra.Lie.HighestWeight.ChevalleyRestriction
 import TauCeti.Algebra.Lie.Sl2.JacobsonMorozov
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.Module
+public import TauCeti.Algebra.Lie.Sl2.WeightedDiagram.Finite
+public import TauCeti.Algebra.Lie.AdjointAction.InnerAutomorphismGroup
 
 /-!
 # Uniqueness of dominant neutral elements and weighted Dynkin diagrams

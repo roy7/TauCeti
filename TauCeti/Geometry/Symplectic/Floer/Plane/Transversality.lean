@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.Plane.Fredholm
 public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev
 
 /-!
 # Hamiltonian variations make the linearized operator of a PSS plane onto

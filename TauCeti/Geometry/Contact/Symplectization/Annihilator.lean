@@ -8,10 +8,11 @@ module
 public import TauCeti.Geometry.Contact.Distribution
 public import TauCeti.Geometry.Contact.Symplectization.Cotangent
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Annihilator
-public import TauCeti.Geometry.Symplectic.Manifold.Opens
-public import TauCeti.Topology.VectorBundle.EulerClass
+import TauCeti.Geometry.Symplectic.Manifold.Opens
+import TauCeti.Topology.VectorBundle.EulerClass
 import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+public import TauCeti.Topology.VectorBundle.ZeroSection
 
 /-!
 # The symplectization of a contact structure

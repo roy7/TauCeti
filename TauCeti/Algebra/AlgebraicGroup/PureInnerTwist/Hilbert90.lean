@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.PureInnerTwist.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
 import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.Hilbert90
 import TauCeti.Algebra.AlgebraicGroup.PureInnerTwist.Cohomology
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The groups `GLₙ` and `SLₙ` have no nontrivial pure inner twists

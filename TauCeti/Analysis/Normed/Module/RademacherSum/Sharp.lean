@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.BooleanCube.Influence
-public import TauCeti.Analysis.Fourier.BooleanCube.Laplacian
-public import TauCeti.Analysis.Normed.Module.RademacherSum.Basic
+import TauCeti.Analysis.Fourier.BooleanCube.Influence
+import TauCeti.Analysis.Fourier.BooleanCube.Laplacian
+import TauCeti.Analysis.Normed.Module.RademacherSum.Basic
 public import TauCeti.Analysis.Normed.Module.RademacherSum.OptimalConstant.Basic
 import TauCeti.Analysis.Normed.Module.RademacherSum.Hypercontractive
 import TauCeti.Probability.Distributions.Rademacher.Moment
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Sharp low-exponent Rademacher moment comparison

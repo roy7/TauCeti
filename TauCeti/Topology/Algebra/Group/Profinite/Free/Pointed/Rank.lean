@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.Pointed.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Rank
-public import TauCeti.Topology.Compactification.OnePoint.Finsupp
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Rank
+import TauCeti.Topology.Compactification.OnePoint.Finsupp
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.DualRank
+public import TauCeti.Topology.Algebra.ContinuousZModDual
+public import TauCeti.Topology.Algebra.Group.Profinite.Rank
+import Mathlib.Topology.MetricSpace.Polish
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # The rank of the free pro-`p` group on a pointed space

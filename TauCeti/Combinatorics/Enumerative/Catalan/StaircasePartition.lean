@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.Catalan.PatternAvoidance
+import TauCeti.Combinatorics.Enumerative.Catalan.PatternAvoidance
 public import TauCeti.Combinatorics.Enumerative.RotheDiagram
+public import TauCeti.Combinatorics.Enumerative.PermutationPattern
+public import Mathlib.Combinatorics.Enumerative.Catalan.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Set.Card
+public import Mathlib.Data.Fintype.Perm
 
 /-!
 # `132`-avoiding permutations and partitions inside a staircase

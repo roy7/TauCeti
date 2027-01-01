@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Complex
-public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Leibniz
+import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Leibniz
 public import Mathlib.LinearAlgebra.Quotient.Bilinear
+public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.AlmostComplexType
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.LinearAlgebra.LinearEquiv.Basic
 
 /-!
 # Paired wedge products in Dolbeault cohomology

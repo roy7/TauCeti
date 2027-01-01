@@ -13,6 +13,7 @@ import TauCeti.AlgebraicGeometry.Cohomology.Fiber.Restrict
 import TauCeti.AlgebraicGeometry.Modules.Pullback.TensorSections
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GeneratingSections
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
 
 /-!
 # Multiplication of sections from the fibres

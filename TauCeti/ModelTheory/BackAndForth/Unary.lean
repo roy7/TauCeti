@@ -8,6 +8,7 @@ module
 public import TauCeti.ModelTheory.BackAndForth.Equivalence
 public import Mathlib.Data.Set.Card
 import Mathlib.Data.Fin.Tuple.Reflection
+import TauCeti.Data.Fin.Tuple.Basic
 
 /-!
 # Back-and-forth levels in unary languages

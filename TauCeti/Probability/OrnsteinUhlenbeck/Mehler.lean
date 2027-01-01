@@ -9,6 +9,8 @@ public import TauCeti.Probability.OrnsteinUhlenbeck.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.Half
 import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.Probability.Distributions.Gaussian.Density
+import TauCeti.Probability.Kernel.Invariance
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Mehler's kernel and the reversibility of the Ornstein–Uhlenbeck semigroup

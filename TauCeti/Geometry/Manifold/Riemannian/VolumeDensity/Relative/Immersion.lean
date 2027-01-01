@@ -6,7 +6,8 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.TangentialTrace
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Family
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Family
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Basic
 
 /-!
 # Volume variation of a fixed immersion

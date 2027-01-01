@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdaptedPoint
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.Hom.Target
 import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Matrix.OrthoIntegral
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The induced splitting of maps into a base-adapted space is adapted

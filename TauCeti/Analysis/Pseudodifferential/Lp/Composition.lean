@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Composition.Uniform.Continuity
-public import TauCeti.Analysis.Pseudodifferential.Lp.BesselPotentialSpace
+import TauCeti.Analysis.Pseudodifferential.Lp.BesselPotentialSpace
 import TauCeti.Analysis.LocallyConvex.Multilinear
 import TauCeti.Analysis.Pseudodifferential.Lp.SymbolContinuity
+public import TauCeti.Analysis.Sobolev.BesselPotential.Schwartz
 
 /-!
 # The truncated composition expansion on `H^{s,p}`

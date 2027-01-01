@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Log.Deriv
+import TauCeti.Analysis.SpecialFunctions.Log.Deriv
 public import Mathlib.LinearAlgebra.Matrix.Symmetric
 import TauCeti.Analysis.Calculus.FDeriv.Div
 import TauCeti.Analysis.Matrix.ContinuousBilinearForm
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.Analysis.Normed.Operator.Bilinear
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Mixed derivatives of logarithms of bilinear pairings

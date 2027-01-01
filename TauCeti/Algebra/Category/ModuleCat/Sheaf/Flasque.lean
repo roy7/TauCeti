@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Yoneda
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Yoneda
 public import Mathlib.Topology.Sheaves.Flasque
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf
 
 /-!
 # Injective sheaves of modules are flasque

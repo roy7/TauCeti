@@ -11,6 +11,7 @@ import TauCeti.Analysis.Complex.IntegerCompl
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Parameters
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Transformation
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.ExpForm
+import TauCeti.Analysis.SpecialFunctions.Gamma.Reciprocal.Reflection
 
 /-!
 # The connection formula between `𝐌` and Tricomi's `U`

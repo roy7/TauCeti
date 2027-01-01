@@ -17,6 +17,7 @@ import TauCeti.Analysis.SpecialFunctions.Trigonometric.DirichletKernel
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.MeasureTheory.Integral.OddSymmetric
 import TauCeti.MeasureTheory.Measure.AddCircle
+import TauCeti.Analysis.Fourier.AddCircle
 
 /-!
 # The conjugate function on the circle

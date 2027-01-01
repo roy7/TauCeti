@@ -6,10 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Basic
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.Covering
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Pointed.Basic
-public import TauCeti.AlgebraicTopology.UniversalCover.Covering
+import TauCeti.AlgebraicTopology.EilenbergMacLane.Covering
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Pointed.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Covering
 import TauCeti.Topology.Homotopy.Monodromy.FundamentalGroup
+import TauCeti.AlgebraicTopology.ClassifyingSpace.WeakContractibility
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.LocallyPathConnected
+public import TauCeti.AlgebraicTopology.EilenbergMacLane.Basic
+public import TauCeti.AlgebraicTopology.UniversalCover.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+public import Mathlib.Topology.Homotopy.Lifting
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Milnor's classifying space is a `K(G, 1)`

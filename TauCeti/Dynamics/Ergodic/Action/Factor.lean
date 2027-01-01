@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Module.PUnit
 public import Mathlib.Dynamics.Ergodic.Action.Basic
 public import TauCeti.Dynamics.Ergodic.Factor
+import TauCeti.MeasureTheory.Measure.QuasiMeasurePreserving
 
 /-!
 # Factor maps of measure-preserving actions

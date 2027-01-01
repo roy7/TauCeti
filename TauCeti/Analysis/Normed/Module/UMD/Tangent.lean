@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Predictable.Martingale
-public import TauCeti.Probability.Martingale.Exchangeable
+import TauCeti.Analysis.Normed.Module.UMD.Predictable.Martingale
+import TauCeti.Probability.Martingale.Exchangeable
+public import TauCeti.Probability.IdentDistrib.Conditional
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+public import TauCeti.Probability.Martingale.Transform.Basic
+public import TauCeti.Probability.Martingale.OnCover
 
 /-!
 # Terminal comparison for exchangeable martingale pairs

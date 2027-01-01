@@ -9,6 +9,9 @@ public import TauCeti.QuantumGroups.QuantumInteger.Factorial
 
 import Mathlib.Tactic.Module
 import TauCeti.Algebra.Algebra.SkewCommute
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Moving an element past a quantum divided power, with an additional term

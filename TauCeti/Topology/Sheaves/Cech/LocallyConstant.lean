@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.Cochains.Basic
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Basic
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Basic
 public import TauCeti.Topology.Category.TopCat.Cech.OpenCoverNerve
-public import TauCeti.Topology.Sheaves.Cech.Pullback
+import TauCeti.Topology.Sheaves.Cech.Pullback
 public import TauCeti.Topology.Sheaves.LocallyConstant.Basic
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Functor
+public import TauCeti.Algebra.Homology.LinearYoneda
 
 /-!
 # The Čech complex of the locally constant sheaf as the cochains of the nerve

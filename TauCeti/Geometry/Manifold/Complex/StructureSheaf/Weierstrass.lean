@@ -9,7 +9,7 @@ public import Mathlib.RingTheory.PowerSeries.WeierstrassPreparation
 public import Mathlib.RingTheory.RingHom.Finite
 public import Mathlib.RingTheory.RingHom.Flat
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Germ
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Separated
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Separated
 public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
@@ -17,6 +17,8 @@ import Mathlib.RingTheory.AdjoinRoot
 import TauCeti.Analysis.Analytic.IteratedDeriv
 import TauCeti.Analysis.Analytic.Uniqueness
 import TauCeti.Analysis.Complex.Weierstrass
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LocalRing
+public import Mathlib.Analysis.Analytic.Order
 
 /-!
 # Weierstrass preparation and division in holomorphic stalks

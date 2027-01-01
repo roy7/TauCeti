@@ -8,6 +8,7 @@ module
 import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Cyclic
 import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Fusion
 import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Quaternion
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Regression examples: class-fusion maps on class data

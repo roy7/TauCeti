@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.CategoryOfOperators.Nerve
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.NatTrans
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.NatTrans
+public import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
 
 /-!
 # Inert projections of the symmetric operator nerve

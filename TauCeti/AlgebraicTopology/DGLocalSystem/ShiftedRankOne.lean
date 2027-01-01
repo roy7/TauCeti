@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Module.Right.Shift
 public import TauCeti.AlgebraicTopology.DGLocalSystem.RankOne
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Tensoring with a rank-one local system placed in a nonzero degree

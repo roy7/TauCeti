@@ -8,8 +8,9 @@ module
 public import Mathlib.Algebra.Category.Grp.AB
 public import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
 public import Mathlib.CategoryTheory.Sites.Abelian
-public import TauCeti.CategoryTheory.Sites.Continuous
-public import TauCeti.CategoryTheory.Sites.Over.Extension
+import TauCeti.CategoryTheory.Sites.Continuous
+import TauCeti.CategoryTheory.Sites.Over.Extension
+public import Mathlib.CategoryTheory.Sites.Over
 
 /-!
 # Restriction of abelian sheaves to a localized site

@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Complex.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Hom
+import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Hom
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
 import TauCeti.Analysis.Sobolev.Wkp.Restriction
 import TauCeti.Analysis.Sobolev.Wkp.SmoothCoefficients
 import TauCeti.Topology.VectorBundle.Coordinates
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth bundle maps acting on Sobolev sections

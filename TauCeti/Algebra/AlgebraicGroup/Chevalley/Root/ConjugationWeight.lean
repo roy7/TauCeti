@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.ConjugationWeight
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Scheme
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Coordinate
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The torus of a Chevalley datum acts on the root subgroups through the roots

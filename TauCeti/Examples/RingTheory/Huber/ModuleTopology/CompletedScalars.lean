@@ -7,6 +7,14 @@ module
 
 public import TauCeti.RingTheory.Huber.ModuleTopology.CompletedScalars
 public import TauCeti.RingTheory.Huber.Adic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Data.Nat.Totient
+public import Mathlib.LinearAlgebra.TensorProduct.Defs
 
 /-!
 # Checks for completed scalar actions on finite modules

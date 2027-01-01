@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
-public import TauCeti.AlgebraicGeometry.RelativeSpec.Equivalence
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
+import TauCeti.AlgebraicGeometry.RelativeSpec.Equivalence
 public import TauCeti.AlgebraicGeometry.RelativeSpec.UniversalProperty
 
 /-!

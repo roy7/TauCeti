@@ -8,6 +8,7 @@ module
 public import TauCeti.MeasureTheory.Measure.HermitianPlace.Basic
 public import TauCeti.MeasureTheory.Measure.Haar.DistribChar.Units
 import TauCeti.MeasureTheory.Group.Units
+import TauCeti.MeasureTheory.Constructions.Polish.Units
 
 /-!
 # The measures `|c|^n dc` at a hermitian place

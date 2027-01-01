@@ -18,6 +18,7 @@ import TauCeti.LinearAlgebra.Matrix.ToLin
 import TauCeti.RingTheory.FittingIdeal.BaseChange
 import TauCeti.RingTheory.FittingIdeal.Matrix
 import TauCeti.RingTheory.FittingIdeal.Semilinear
+import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
 
 /-!
 # Transposed presentations and their Fitting ideals

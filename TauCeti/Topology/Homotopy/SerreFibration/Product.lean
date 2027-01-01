@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Category.TopCat.Trivialization
-public import TauCeti.Topology.Homotopy.SerreFibration.Basic
-public import TauCeti.Topology.Homotopy.SerreFibration.Section
+import TauCeti.Topology.Homotopy.SerreFibration.Basic
+import TauCeti.Topology.Homotopy.SerreFibration.Section
+public import TauCeti.Topology.Homotopy.SerreFibration.Exact
+import TauCeti.Topology.Homotopy.Cube.Basic
 
 /-!
 # The exact homotopy sequence of a product projection

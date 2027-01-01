@@ -6,13 +6,27 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Flat.CategoryTheory
-public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Flat
-public import TauCeti.Algebra.Homology.Monoidal.Homology.Connecting
+import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Flat
+import TauCeti.Algebra.Homology.Monoidal.Homology.Connecting
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Excision
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Kunneth
-public import TauCeti.Topology.Category.TopPair
+import TauCeti.AlgebraicTopology.Singular.Cubical.Kunneth
+import TauCeti.Topology.Category.TopPair
 import TauCeti.Algebra.Homology.DerivedCategory.KProjective
 import TauCeti.AlgebraicTopology.Singular.HomologyPretheory
+public import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Complex
+import TauCeti.AlgebraicTopology.Singular.ReducedRelative
+public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Basic
+import TauCeti.Algebra.Homology.Semisimple
+import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.Algebra.Homology.Monoidal.Basic
+import TauCeti.Algebra.Homology.Bifunctor.Homotopy
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+public import Mathlib.CategoryTheory.Monoidal.Limits.Preserves
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The relative cubical Eilenberg–Zilber and Künneth theorems

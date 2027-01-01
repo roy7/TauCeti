@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.G2.Positive
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.G2.Positive
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.G2.Basic
 
 /-!
 # The Weyl dimension product in type G₂

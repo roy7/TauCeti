@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.PadicNumbers
-public import TauCeti.Analysis.Matrix.CharPowerSeries.Diagonal
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.BaseChange
-public import TauCeti.Analysis.Normed.Operator.RowCompact.Diagonal
-public import TauCeti.RingTheory.PowerSeries.TateAlgebra.EvalAt
+import TauCeti.Analysis.Matrix.CharPowerSeries.Diagonal
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.BaseChange
+import TauCeti.Analysis.Normed.Operator.RowCompact.Diagonal
+import TauCeti.RingTheory.PowerSeries.TateAlgebra.EvalAt
 public import TauCeti.RingTheory.PowerSeries.TateAlgebra.PseudoUniformizer
+public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.BaseChange
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Resolvent
+public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Diagonal
+public import TauCeti.RingTheory.PowerSeries.Entire.Topology
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Specialising a diagonal operator over the Tate algebra

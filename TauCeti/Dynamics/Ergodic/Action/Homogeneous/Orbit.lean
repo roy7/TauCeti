@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.Action.Homogeneous.Measure
-public import TauCeti.Dynamics.Ergodic.Action.Homogeneous.FiniteVolume
+import TauCeti.Dynamics.Ergodic.Action.Homogeneous.Measure
+import TauCeti.Dynamics.Ergodic.Action.Homogeneous.FiniteVolume
 public import Mathlib.MeasureTheory.Integral.IntervalAverage
+public import TauCeti.GroupTheory.Subgroup.OneParameterRange
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Equidistribution on a homogeneous orbit

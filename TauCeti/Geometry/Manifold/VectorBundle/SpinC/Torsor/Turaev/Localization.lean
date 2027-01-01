@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Support
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Torsor.Naturality
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Support
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Torsor.Naturality
 public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Torsor.Turaev
 import TauCeti.Algebra.Category.ModuleCat.OfHom
+public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntCohomology
 
 /-!
 # The difference of two classes of vector fields is supported where they differ

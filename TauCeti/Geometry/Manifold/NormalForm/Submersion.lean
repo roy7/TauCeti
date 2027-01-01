@@ -12,6 +12,10 @@ import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Geometry.Manifold.NormalForm.Theorem
 import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.LeftInverse
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Submersions from normal-form charts

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.BallChord
+import TauCeti.Analysis.InnerProductSpace.BallChord
 public import TauCeti.KnotTheory.ConnectedSum.Basic
 import Mathlib.Geometry.Manifold.Instances.Sphere
 import TauCeti.Geometry.Manifold.Boundary.Collar.Basic
@@ -14,6 +14,8 @@ import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.Immersion.ModelChange
 import TauCeti.Geometry.Manifold.Instances.ClosedBall.Chord
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Analysis.InnerProductSpace.Reflection
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # A knot plus its reverse mirror image is slice

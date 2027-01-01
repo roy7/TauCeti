@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.HochschildSerreEdge.Basic
 import TauCeti.Topology.Algebra.Group.Profinite.Section
+import Mathlib.Topology.Separation.Connected
+import Mathlib.Topology.Algebra.Group.Torsor
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The kernel of the Hochschild–Serre edge map

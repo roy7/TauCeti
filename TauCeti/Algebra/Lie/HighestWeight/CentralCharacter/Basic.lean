@@ -12,6 +12,8 @@ public import TauCeti.Algebra.Lie.UniversalEnveloping.InfinitesimalCharacter.Bas
 -- inside proofs.
 import TauCeti.Algebra.Lie.HighestWeight.Verma.Hom
 import TauCeti.Algebra.Lie.Weights.Eigenvector
+import TauCeti.Algebra.Lie.HighestWeight.Module
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The central character of a highest weight module

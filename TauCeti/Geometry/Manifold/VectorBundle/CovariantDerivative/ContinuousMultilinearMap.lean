@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.ContinuousMultilinearMap
+import TauCeti.Geometry.Manifold.VectorBundle.ContinuousMultilinearMap
 import Mathlib.Analysis.Normed.Module.Multilinear.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.ContinuousMultilinearMap.LocalFrame
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
@@ -14,6 +14,8 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Topology.VectorBundle.ContinuousMultilinearMap
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
 
 /-!
 # The induced connection on a bundle of continuous multilinear maps

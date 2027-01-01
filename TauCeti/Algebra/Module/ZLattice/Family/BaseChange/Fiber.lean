@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ZLattice.Family.BaseChange.Basic
-public import TauCeti.Algebra.Module.ZLattice.Family.Fiber
+import TauCeti.Algebra.Module.ZLattice.Family.Fiber
 public import TauCeti.Topology.Category.TopCat.Fiber
 
 /-!

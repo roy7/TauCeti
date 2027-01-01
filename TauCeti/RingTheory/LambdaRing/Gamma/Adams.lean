@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LambdaRing.Gamma.Basic
-public import TauCeti.RingTheory.LambdaRing.Special
+import TauCeti.RingTheory.LambdaRing.Gamma.Basic
+import TauCeti.RingTheory.LambdaRing.Special
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Gamma
 
 import TauCeti.Algebra.Module.Filtration.GenEigenspace
 import TauCeti.RingTheory.LambdaRing.Gamma.ZerothQuotient
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Universal
 import TauCeti.RingTheory.PowerSeries.Order
+import Mathlib.Algebra.MvPolynomial.CommRing
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The Adams operations on the γ-graded quotients

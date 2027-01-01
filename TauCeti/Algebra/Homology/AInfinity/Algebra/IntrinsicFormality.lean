@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Formal
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Comap
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Transfer.Cohomology
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Comap
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Transfer.Cohomology
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Intrinsically formal graded algebras

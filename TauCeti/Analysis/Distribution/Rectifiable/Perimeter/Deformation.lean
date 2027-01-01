@@ -5,9 +5,14 @@ Authors: Riccardo Brasca
 -/
 module
 
-public import TauCeti.Analysis.Distribution.Rectifiable.Perimeter.Basic
-public import TauCeti.Analysis.Distribution.TestFunction.Pullback
+import TauCeti.Analysis.Distribution.Rectifiable.Perimeter.Basic
+import TauCeti.Analysis.Distribution.TestFunction.Pullback
 import TauCeti.MeasureTheory.Function.Jacobian.Alternating
+public import TauCeti.Analysis.Distribution.Mass.Extension
+public import TauCeti.Analysis.Distribution.TestFunction.IntegrationCurrent
+public import TauCeti.Analysis.BoundedVariation.Perimeter
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth deformations of set currents

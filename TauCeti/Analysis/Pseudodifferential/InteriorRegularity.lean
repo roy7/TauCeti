@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.BesovSpace
+import TauCeti.Analysis.Pseudodifferential.BesovSpace
 public import TauCeti.Analysis.Pseudodifferential.BesselPotentialSpace
-public import TauCeti.Analysis.Pseudodifferential.Composition.Parametrix
+import TauCeti.Analysis.Pseudodifferential.Composition.Parametrix
 import TauCeti.Analysis.Pseudodifferential.Composition.Quantization
 import TauCeti.Analysis.Pseudodifferential.Smoothing
 import TauCeti.Analysis.Sobolev.BesselPotential.Distribution
+public import TauCeti.Analysis.Pseudodifferential.Composition.SharpTerm
+public import TauCeti.Analysis.Pseudodifferential.AsymptoticSum
+public import TauCeti.Analysis.Pseudodifferential.TemperedDistribution
+public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Little
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Elliptic
 
 /-!
 # Interior elliptic regularity on Bessel-potential and Besov spaces

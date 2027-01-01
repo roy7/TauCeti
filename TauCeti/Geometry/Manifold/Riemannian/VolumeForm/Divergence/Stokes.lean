@@ -5,8 +5,17 @@ Authors: Riccardo Brasca, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Stokes
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Divergence.Integration
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Stokes
+import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Divergence.Integration
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm
+public import TauCeti.Geometry.Manifold.DifferentialForm.Interior
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.Geometry.Manifold.Boundary.InducedOrientation
+public import TauCeti.Geometry.Manifold.Boundary.Integration
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The divergence theorem on an oriented manifold with boundary

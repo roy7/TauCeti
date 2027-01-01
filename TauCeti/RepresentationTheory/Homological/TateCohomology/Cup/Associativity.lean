@@ -5,7 +5,11 @@ Authors: Codex, Claude
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Delta
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Delta
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Product
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Coinduced
+import TauCeti.Algebra.Ring.NegOnePow
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Associativity of the Tate cup product

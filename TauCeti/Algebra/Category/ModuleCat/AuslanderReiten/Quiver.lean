@@ -8,10 +8,11 @@ module
 public import TauCeti.CategoryTheory.Preadditive.Radical.IrreducibleMorphismQuiver.Translation
 public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Translate
 public import TauCeti.Algebra.Category.ModuleCat.RepresentationFinite
-public import TauCeti.Algebra.Category.ModuleCat.Algebra
+import TauCeti.Algebra.Category.ModuleCat.Algebra
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 -- Non-public: Fitting's lemma is used only in a proof.
 import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.RingTheory.MatlisDuality.Semilocal
 
 /-!
 # The quiver of irreducible morphisms of an Artin algebra

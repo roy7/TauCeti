@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PointsFunctor
 public import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.NegativeShort
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Negative nonsimple short-root subgroups of the characteristic-three G₂ carrier

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.LocalField.MassFormula.Krasner.Basic
 public import TauCeti.NumberTheory.LocalField.MassFormula.Ore.Padic
+import TauCeti.NumberTheory.LocalField.MassFormula.Strata
+import TauCeti.NumberTheory.LocalField.MassFormula.Ore.Basic
+import TauCeti.NumberTheory.LocalField.Padic
 
 /-!
 # Closed-form Krasner counts over `ℚ_[p]`

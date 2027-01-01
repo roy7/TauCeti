@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.BackAndForth.Finite
-public import TauCeti.ModelTheory.Scott.AtomicDiagram
-public import TauCeti.ModelTheory.Scott.PotentialIso
+import TauCeti.ModelTheory.BackAndForth.Finite
+import TauCeti.ModelTheory.Scott.AtomicDiagram
+import TauCeti.ModelTheory.Scott.PotentialIso
 public import Mathlib.SetTheory.Cardinal.NatCard
+import TauCeti.ModelTheory.BackAndForth.Presentation
+public import TauCeti.ModelTheory.Scott.Sentence
 
 /-!
 # Scott sentences of finite structures

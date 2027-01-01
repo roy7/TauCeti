@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unique
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Functor
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The determinant-one subgroup scheme of an orthogonal group scheme

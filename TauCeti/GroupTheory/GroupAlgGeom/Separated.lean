@@ -7,9 +7,10 @@ module
 
 public import TauCeti.GroupTheory.GroupAlgGeom.CoeffExtension
 public import TauCeti.GroupTheory.GroupAlgGeom.EquationallyNoetherian
-public import TauCeti.GroupTheory.GroupAlgGeom.Irreducible.Basic
+import TauCeti.GroupTheory.GroupAlgGeom.Irreducible.Basic
 import Mathlib.GroupTheory.Commutator.Basic
 import TauCeti.GroupTheory.FreeGroup.TwoGenerator
+public import TauCeti.GroupTheory.GroupAlgGeom.Zariski
 
 /-!
 # Separated groups are coordinate groups

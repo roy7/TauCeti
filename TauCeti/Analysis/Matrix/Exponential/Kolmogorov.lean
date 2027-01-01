@@ -11,6 +11,7 @@ import TauCeti.Analysis.Calculus.Deriv.Matrix
 import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.Normed.Algebra.Basic
 import TauCeti.Analysis.Normed.Algebra.MatrixExponential
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Uniqueness for the Kolmogorov forward and backward equations

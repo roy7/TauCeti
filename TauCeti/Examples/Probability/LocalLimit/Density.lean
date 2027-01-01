@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Exponential
-public import TauCeti.Probability.Distributions.Bernoulli.Basic
+import TauCeti.Probability.Distributions.Bernoulli.Basic
 public import TauCeti.Probability.Distributions.IrwinHall.PDF
-public import TauCeti.Probability.LocalLimit.Density
+import TauCeti.Probability.LocalLimit.Density
 import Mathlib.Probability.HasLawExists
 import TauCeti.MeasureTheory.Measure.AbsolutelyContinuous
 import TauCeti.Probability.Distributions.Exponential.Basic
@@ -20,6 +20,10 @@ import TauCeti.Probability.Distributions.Sums
 import TauCeti.Probability.Distributions.Uniform.Affine
 import TauCeti.Probability.Distributions.Uniform.CharFun
 import TauCeti.Probability.HasLaw
+import TauCeti.Probability.Independence.ConvolutionPower
+public import TauCeti.Analysis.Bochner.CharFun.Inversion
+import TauCeti.Probability.Distributions.Gamma.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Exact densities for the local limit theorem for densities

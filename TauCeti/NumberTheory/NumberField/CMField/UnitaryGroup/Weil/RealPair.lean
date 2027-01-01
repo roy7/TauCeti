@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.DeterminantVector
+import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.DeterminantVector
 public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.TateVector
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.FockUnitary
 import TauCeti.LinearAlgebra.Matrix.Block

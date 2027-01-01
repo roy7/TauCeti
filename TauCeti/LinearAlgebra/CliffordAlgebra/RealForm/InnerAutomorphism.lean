@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Ring.Action.ConjAct
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Filtration
 public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.Pauli
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
 import TauCeti.LinearAlgebra.CliffordAlgebra.Vectors.Basic

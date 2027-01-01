@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Circle.FreeLoop.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.FreeLoop.Basic
 public import TauCeti.Topology.Homotopy.Isotopy.MappingClassGroup.Ambient
+public import TauCeti.Topology.Circle.FreeLoop
 
 /-!
 # Ambient mapping classes of the circle

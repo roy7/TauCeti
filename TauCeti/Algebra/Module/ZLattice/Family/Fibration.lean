@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
+import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
 public import TauCeti.Algebra.Module.ZLattice.Family.Fiber
 public import TauCeti.Algebra.Module.ZLattice.Family.HomeomorphProd
 public import TauCeti.Topology.Algebra.Module.Quotient
 public import TauCeti.Topology.Homotopy.HurewiczFibration.Transport
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Parallel transport and Hurewicz fibration structure of a family of tori

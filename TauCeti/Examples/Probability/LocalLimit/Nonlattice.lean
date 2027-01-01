@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LocalLimit.Nonlattice
+import TauCeti.Probability.LocalLimit.Nonlattice
 import TauCeti.Probability.Distributions.Gaussian.Smooth
 
 /-!

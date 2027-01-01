@@ -5,16 +5,27 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Regularity
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Tangent
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Regularity
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
-import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
+public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
 import TauCeti.RingTheory.Spectrum.Prime.Topology
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Flat
 import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
 import TauCeti.Algebra.Lie.Submodule.Finrank
 import TauCeti.RingTheory.KrullDimension.FiniteType
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Map
+import TauCeti.Algebra.AlgebraicGroup.Tangent.KrullDimension
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Dimension
+public import Mathlib.RingTheory.Smooth.Basic
+import TauCeti.Algebra.Algebra.Hom
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Geometric dimensions of scheme-theoretic kernels

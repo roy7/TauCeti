@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Preorder.CommSq
-public import TauCeti.CategoryTheory.Subfunctor.Basic
-public import TauCeti.CategoryTheory.Subfunctor.MayerVietoris
+import TauCeti.CategoryTheory.Subfunctor.Basic
+import TauCeti.CategoryTheory.Subfunctor.MayerVietoris
 public import TauCeti.CategoryTheory.Subfunctor.RelativeFree
 import Mathlib.Algebra.Category.Grp.Biproducts
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+public import Mathlib.Algebra.Homology.CommSq
+public import Mathlib.CategoryTheory.Abelian.FunctorCategory
+public import Mathlib.Algebra.Category.Grp.Abelian
 
 /-!
 # The relative Mayer–Vietoris sequence of relative free abelian functors

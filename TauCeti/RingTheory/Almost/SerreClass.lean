@@ -10,8 +10,12 @@ public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 public import Mathlib.CategoryTheory.Abelian.SerreClass.MorphismProperty
 import TauCeti.Algebra.Homology.ModuleCat.Basic
 import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
-public import TauCeti.Algebra.Category.ModuleCat.Annihilated
+import TauCeti.Algebra.Category.ModuleCat.Annihilated
 public import TauCeti.RingTheory.Almost.BasicSetup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Serre class of almost zero modules

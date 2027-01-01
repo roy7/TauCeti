@@ -7,14 +7,17 @@ module
 
 public import TauCeti.AlgebraicTopology.FatRealization
 public import TauCeti.Topology.Category.TopCat.Limits.Basic
-public import TauCeti.Topology.Category.TopCat.Normal
-public import TauCeti.Topology.Category.TopCat.Paracompact
+import TauCeti.Topology.Category.TopCat.Normal
+import TauCeti.Topology.Category.TopCat.Paracompact
 import Mathlib.CategoryTheory.Limits.Types.Pullbacks
 import Mathlib.CategoryTheory.Limits.Types.Pushouts
 import TauCeti.Topology.Category.TopCat.ClosedEmbedding
 import TauCeti.Topology.Category.TopCat.Lindelof
 import TauCeti.Topology.Category.TopCat.Pushout
 import TauCeti.Topology.Compactness.Lindelof
+import TauCeti.Topology.Compactness.Paracompact
+public import Mathlib.Topology.Compactness.Paracompact
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The skeletal filtration of the fat realization

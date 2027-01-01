@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Analytic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Analytic
 public import Mathlib.Topology.Separation.Hausdorff
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.MaximalPointClosure
 import TauCeti.Topology.Separation.Quotient
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Spectral
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Basic
+public import TauCeti.RingTheory.Huber.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The fibres of the maximal Hausdorff quotient of an adic spectrum

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DividedPowers.RootString.B2.Basic
+import TauCeti.Algebra.Ring.Commutator
 
 /-!
 # Multiplication coefficients for positive type-B₂ monomials

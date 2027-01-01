@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.ContinuousSMul
-public import TauCeti.Geometry.Symplectic.Manifold.Sphere.ProductCurve
+import TauCeti.Geometry.Manifold.Instances.OnePoint.ContinuousSMul
+import TauCeti.Geometry.Symplectic.Manifold.Sphere.ProductCurve
 public import TauCeti.Geometry.Symplectic.Manifold.Sphere.Ruling.Moduli
-public import TauCeti.Geometry.Symplectic.Nonsqueezing.ProductCurve
-public import TauCeti.Topology.ContinuousMap.UnparametrizedMap
+import TauCeti.Geometry.Symplectic.Nonsqueezing.ProductCurve
+import TauCeti.Topology.ContinuousMap.UnparametrizedMap
 import Mathlib.Analysis.Complex.Polynomial.Basic
+public import TauCeti.Geometry.Symplectic.Manifold.Torus.Basic
+import TauCeti.Analysis.Complex.RiemannSurface.MappingDegree
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Moebius
 
 /-!
 # The one-marked moduli space of class-`A` spheres in `S² × M`

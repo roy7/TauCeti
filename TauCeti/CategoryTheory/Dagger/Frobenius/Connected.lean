@@ -7,7 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Dagger.QSystem.Rescale
 public import TauCeti.CategoryTheory.Dagger.Standard
-public import TauCeti.CategoryTheory.Monoidal.Mon.Connected
+import TauCeti.CategoryTheory.Monoidal.Mon.Connected
 
 /-!
 # Connected dagger Frobenius objects are standard

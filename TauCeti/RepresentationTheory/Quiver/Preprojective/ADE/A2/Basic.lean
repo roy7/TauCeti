@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Admissible
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Admissible
 public import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Basic
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Truncation
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Truncation
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.ADE.Basic
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Basic
 
 /-!
 # The preprojective algebra of `A₂`

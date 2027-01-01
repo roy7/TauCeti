@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Support
+import TauCeti.Topology.Algebra.Support
 public import TauCeti.Topology.LocallyConstant.CompactSupport
 public import TauCeti.Topology.Sets.CompactOpens
 import TauCeti.Topology.LocallyConstant.Compact

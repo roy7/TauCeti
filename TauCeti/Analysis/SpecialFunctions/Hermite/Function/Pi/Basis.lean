@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.L2.Pi
-public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.HilbertBasis
+import TauCeti.Analysis.SpecialFunctions.Hermite.Function.HilbertBasis
+public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Lp
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The multi-index Hermite-function basis of `L²(ℝ^ι)`

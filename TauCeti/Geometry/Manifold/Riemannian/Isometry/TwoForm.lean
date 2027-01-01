@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.ExteriorSquare
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.ExteriorSquare
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.TwoForm
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
 
 /-!
 # Naturality of the two-form curvature operator

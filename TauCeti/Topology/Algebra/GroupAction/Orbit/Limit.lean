@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Algebra.GroupAction.Quotient
 import Mathlib.Topology.Algebra.OpenSubgroup
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+import TauCeti.Data.Setoid.Basic
+public import Mathlib.Topology.Algebra.MulAction
 
 /-!
 # Recovering a space from its orbit spaces by small subgroups

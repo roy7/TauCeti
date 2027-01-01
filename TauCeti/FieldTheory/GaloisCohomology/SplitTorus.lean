@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisCohomology.Hilbert90
+import TauCeti.FieldTheory.GaloisCohomology.Hilbert90
 public import TauCeti.RepresentationTheory.Tensor.Product
+public import TauCeti.FieldTheory.GaloisCohomology.Coefficients
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Hilbert 90 and inflation for the points of a split torus

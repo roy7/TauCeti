@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.CharacterModule.Bidual
+import TauCeti.Algebra.Module.CharacterModule.Bidual
 import TauCeti.Algebra.Module.CharacterModule.MulOpposite
 import TauCeti.RingTheory.AdicCompletion.Basic
+public import Mathlib.RingTheory.AdicCompletion.Functoriality
+public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Characters and adic completion

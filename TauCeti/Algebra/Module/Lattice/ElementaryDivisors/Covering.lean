@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.Lattice.ElementaryDivisors.Chain
-public import TauCeti.Algebra.Module.Lattice.LengthIndex
+import TauCeti.Algebra.Module.Lattice.LengthIndex
 import TauCeti.Algebra.BigOperators.Pi
 import TauCeti.Data.Fintype.Fiber.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Steps of length one between lattices

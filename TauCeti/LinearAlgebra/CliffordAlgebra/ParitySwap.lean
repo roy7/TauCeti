@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Contraction
+import TauCeti.LinearAlgebra.CliffordAlgebra.Contraction
 -- Private: `Module.Projective.exists_dual_eq_one` occurs only inside the proof that a nonzero
 -- vector space carries a parity-swapping pair; it is not named by an exported statement.
 import Mathlib.LinearAlgebra.Dual.Lemmas
+public import Mathlib.LinearAlgebra.CliffordAlgebra.Contraction
 
 /-!
 # An odd linear automorphism of a Clifford algebra

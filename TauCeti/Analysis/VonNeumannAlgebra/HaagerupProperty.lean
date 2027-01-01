@@ -12,6 +12,8 @@ public import TauCeti.Analysis.VonNeumannAlgebra.NormalFunctional
 public import Mathlib.Analysis.Normed.Operator.Compact.FiniteDimension
 import TauCeti.Analysis.InnerProductSpace.Schmidt
 import TauCeti.Topology.MetricSpace.SimultaneousApproximation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Haagerup approximation of a von Neumann algebra

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Holder.Normed
-public import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Topology.MetricSpace.Holder
 
 /-!
 # Patching local bounds for the bounded Hölder norm

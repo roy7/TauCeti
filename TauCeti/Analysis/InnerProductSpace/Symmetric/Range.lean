@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.MoorePenrose
-public import TauCeti.Analysis.InnerProductSpace.Positive.SquareRoot
+import TauCeti.Analysis.InnerProductSpace.Positive.SquareRoot
 
 /-!
 # Inverting a symmetric operator on its range

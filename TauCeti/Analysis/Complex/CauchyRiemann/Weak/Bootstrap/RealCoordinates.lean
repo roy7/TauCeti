@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Bootstrap
+import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Bootstrap
 import TauCeti.Analysis.Sobolev.WeakDeriv.MeasurePreserving
 import TauCeti.MeasureTheory.Measure.Haar.Prod.Basic
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex.EquivRealProd
+public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
+import TauCeti.Topology.Sets.Opens
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Interior elliptic bootstrapping in the real coordinates `(s, t)`

@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.Holder.Little.OpenSet
 public import TauCeti.Analysis.Holder.OpenSet.Cutoff
 import TauCeti.Analysis.Holder.Jet.Bounds
+import TauCeti.Analysis.Holder.Localization
+import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Multiplication of little Hölder spaces by smooth cutoffs

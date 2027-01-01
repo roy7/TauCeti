@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.List.AppendCons
+import TauCeti.Data.List.AppendCons
 public import TauCeti.KnotTheory.BraidWord.ArtinEquivalence
 public import TauCeti.KnotTheory.BraidWord.SeifertMatrix.Basic
 

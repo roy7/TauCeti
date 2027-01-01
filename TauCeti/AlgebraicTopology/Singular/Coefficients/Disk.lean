@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Coefficients.Sphere
-public import TauCeti.AlgebraicTopology.Singular.DiskSphere
+import TauCeti.AlgebraicTopology.Singular.Coefficients.Sphere
+import TauCeti.AlgebraicTopology.Singular.DiskSphere
 public import TauCeti.AlgebraicTopology.Singular.IntervalGenerator
 
 /-!

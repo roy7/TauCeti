@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Billiard.ConvexTable.BilliardMap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The derivative of the exit parameter on the circle: checks

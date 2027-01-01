@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
 public import TauCeti.AlgebraicTopology.Singular.Torus.Lattice
 import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
 import TauCeti.Algebra.Module.Equiv.IntLinear
 import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.DegreeOne
 import TauCeti.LinearAlgebra.FreeModule.Int
+public import TauCeti.AlgebraicTopology.Cohomology.Kronecker
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # The first cohomology of a lattice quotient

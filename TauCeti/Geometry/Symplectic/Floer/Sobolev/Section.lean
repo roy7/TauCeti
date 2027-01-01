@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Cylinder.W1p
-public import TauCeti.Analysis.Sobolev.QuasilinearSection.Newton
-public import TauCeti.Analysis.Sobolev.QuasilinearSection.Smooth
+import TauCeti.Analysis.Sobolev.QuasilinearSection.Newton
+import TauCeti.Analysis.Sobolev.QuasilinearSection.Smooth
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
 import Mathlib.Topology.MetricSpace.UniformConvergence
 import TauCeti.Analysis.Calculus.ContDiff.Differentiable
 import TauCeti.Analysis.Calculus.FDeriv.Measurable
 import TauCeti.Analysis.Calculus.MeanValue
+public import TauCeti.Analysis.Sobolev.QuasilinearSection
+public import TauCeti.Analysis.Calculus.ContDiff.UniformOn
 
 /-!
 # The Floer section on spaces of `W^{1,p}` jets

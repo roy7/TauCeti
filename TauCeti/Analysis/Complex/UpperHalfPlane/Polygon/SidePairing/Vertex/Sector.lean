@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.VertexSector
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Geometry
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Geometry
 import Mathlib.Order.Interval.Set.Union
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Sides
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 
 /-!
 # Local polygon pieces around a vertex cycle

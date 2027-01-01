@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Complex.LeviForm.RealTrace
 import TauCeti.Analysis.PDE.Ellipticity.PosDef
 import TauCeti.Analysis.PDE.MaximumPrinciple.HopfLemma
 import Mathlib.Topology.Instances.Matrix
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The strong maximum principle for a Levi-form operator

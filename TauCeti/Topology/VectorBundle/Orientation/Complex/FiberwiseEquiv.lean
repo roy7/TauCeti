@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.EulerClass
-public import TauCeti.Topology.VectorBundle.Orientation.FiberwiseEquiv
+import TauCeti.Topology.VectorBundle.Orientation.FiberwiseEquiv
+import TauCeti.LinearAlgebra.Orientation.Basic
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Euler class of a complex vector bundle under complex- and conjugate-linear isomorphisms

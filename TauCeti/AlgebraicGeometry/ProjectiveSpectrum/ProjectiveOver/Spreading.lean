@@ -9,7 +9,7 @@ import TauCeti.AlgebraicGeometry.Descent.Proper
 import TauCeti.AlgebraicGeometry.Limits.Affine.Integral
 import TauCeti.AlgebraicGeometry.Limits.ClosedImmersion
 import TauCeti.AlgebraicGeometry.Pullback.Over
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.BaseChange
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.BaseChange
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.LinearAction
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.BaseChange
 import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
@@ -18,6 +18,7 @@ import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
 public import Mathlib.Algebra.Field.Defs
 import Mathlib.RingTheory.Jacobson.Ring
 import Mathlib.RingTheory.TensorProduct.Finite
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
 
 /-!
 # Projectivity after extension of scalars

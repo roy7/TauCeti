@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Chebotarev.GaloisCharacter.Cyclotomic.Conductor
-public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.KroneckerWeber
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.KroneckerWeber
 public import TauCeti.NumberTheory.NumberField.RamifiedPrimes
 
 import TauCeti.FieldTheory.IntermediateField.NormalSubfield.Basic
@@ -17,6 +17,8 @@ import TauCeti.NumberTheory.Cyclotomic.OddLevel
 import TauCeti.NumberTheory.NumberField.Cyclotomic.RootDiscr
 import TauCeti.NumberTheory.NumberField.Discriminant.Basic
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.AdmissibleModulus.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The least cyclotomic field containing an abelian extension of `ℚ`

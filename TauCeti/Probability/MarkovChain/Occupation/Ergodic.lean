@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.Invariant
-public import TauCeti.Probability.MarkovChain.Occupation
+import TauCeti.Probability.MarkovChain.Invariant
+import TauCeti.Probability.MarkovChain.Occupation
+import TauCeti.Probability.Process.Occupation
+public import TauCeti.Combinatorics.Enumerative.SuccessorArray
+public import TauCeti.Probability.Process.Markov.Chain
+public import Mathlib.Probability.Kernel.Irreducible
+public import Mathlib.Probability.Kernel.Invariance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Occupation frequencies of irreducible Markov chains

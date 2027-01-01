@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
-public import TauCeti.Geometry.Manifold.Morse.NormalizedChart
+import TauCeti.Geometry.Manifold.Morse.NormalizedChart
 import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.MetricSpace.Pseudo.Lemmas
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Disjoint Morse charts at a critical level

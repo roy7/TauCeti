@@ -12,6 +12,10 @@ import TauCeti.AlgebraicGeometry.IntersectionNumber.Blowup
 import TauCeti.AlgebraicGeometry.IntersectionNumber.CurveImage
 import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.SpecialFiber
 import TauCeti.AlgebraicGeometry.SpecialFiber.Blowup
+import TauCeti.AlgebraicGeometry.SpecialFiber.Dimension
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The intersection matrix of a point blowup of a regular model

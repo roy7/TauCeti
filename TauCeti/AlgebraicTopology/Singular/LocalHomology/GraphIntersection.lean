@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Holomorphic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Holomorphic
 public import Mathlib.Analysis.Analytic.Order
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 import Mathlib.Analysis.Calculus.Deriv.Comp
@@ -19,6 +19,9 @@ import TauCeti.Analysis.Normed.Module.Ball.Retraction
 import TauCeti.LinearAlgebra.LinearIndependent.Prod
 import TauCeti.LinearAlgebra.LinearMap.Coprod
 import TauCeti.Topology.Algebra.Group.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Local intersection numbers of holomorphic discs with a holomorphic graph

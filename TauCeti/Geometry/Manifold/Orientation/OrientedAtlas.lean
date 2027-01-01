@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiff.Defs
+import TauCeti.Geometry.Manifold.ContMDiff.Defs
 public import Mathlib.Analysis.Calculus.FDeriv.Prod
 public import Mathlib.LinearAlgebra.Determinant
+public import Mathlib.Geometry.Manifold.IsManifold.ExtChartAt
 
 /-!
 # Orientation-preserving coordinate changes and oriented atlases

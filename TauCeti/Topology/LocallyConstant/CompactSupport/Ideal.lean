@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Ideal.Pure
+import TauCeti.RingTheory.Ideal.Pure
 public import TauCeti.Topology.LocallyConstant.CharFn
 public import TauCeti.Topology.LocallyConstant.CompactSupport
+public import Mathlib.RingTheory.Ideal.Pure
 
 /-!
 # The ideal of compactly supported locally constant functions

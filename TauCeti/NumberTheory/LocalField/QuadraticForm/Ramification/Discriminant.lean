@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Ramification.Basic
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Sharpness
-public import TauCeti.NumberTheory.LocalField.Norm.Conductor
-public import TauCeti.NumberTheory.LocalField.Different.Hilbert
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Ramification.Basic
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Sharpness
+import TauCeti.NumberTheory.LocalField.Norm.Conductor
+import TauCeti.NumberTheory.LocalField.Different.Hilbert
 public import TauCeti.NumberTheory.LocalField.Discriminant.Basic
 import TauCeti.FieldTheory.Separable.PrimeDegree
+import TauCeti.NumberTheory.LocalField.Norm.Surjectivity
+public import TauCeti.NumberTheory.LocalField.Herbrand.Jump
+public import TauCeti.NumberTheory.LocalField.QuadraticForm.Defect.Basic
+import TauCeti.RingTheory.Norm.Quadratic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.NumberTheory.LocalField.Henselian
+public import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Quadratic discriminants from the defect

@@ -7,7 +7,13 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Basic
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Character
-public import TauCeti.NumberTheory.ModularForms.Cusps.LevelRaise
+import TauCeti.NumberTheory.ModularForms.Cusps.LevelRaise
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.E2.Bounds
+public import TauCeti.NumberTheory.ModularForms.Cusps.ConstantTerm
+import TauCeti.NumberTheory.ModularForms.BoundedAtCusp
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Constant terms of weight-two Eisenstein series at the cusps

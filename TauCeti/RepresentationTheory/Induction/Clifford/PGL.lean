@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Clifford.ProjectiveExtension
-public import TauCeti.RepresentationTheory.ProjectiveRepresentation.PGL.Basic
+import TauCeti.RepresentationTheory.Induction.Clifford.ProjectiveExtension
+import TauCeti.RepresentationTheory.ProjectiveRepresentation.PGL.Basic
 public import Mathlib.LinearAlgebra.GeneralLinearGroup.Basic
+import TauCeti.RepresentationTheory.FDRep.Scalar
+public import TauCeti.RepresentationTheory.Induction.Inertia
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Projective
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
+import TauCeti.Algebra.Module.Equiv.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The canonical projective extension to the inertia group

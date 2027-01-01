@@ -8,9 +8,10 @@ module
 public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 public import Mathlib.Topology.Algebra.OpenSubgroup
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Extension
-public import TauCeti.FieldTheory.Galois.Quotient
+import TauCeti.FieldTheory.Galois.Quotient
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.FieldTheory.Galois.OpenSubgroup
+import TauCeti.Topology.Algebra.Group.ClosedSubgroup
 
 /-!
 # The absolute Galois group of a finite separable extension as an open subgroup

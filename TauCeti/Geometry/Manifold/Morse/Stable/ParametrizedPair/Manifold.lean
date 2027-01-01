@@ -12,6 +12,17 @@ import TauCeti.Geometry.Manifold.Boundary.LocalModels
 import TauCeti.Geometry.Manifold.IsManifold.Prod
 import TauCeti.Geometry.Manifold.MFDeriv.Parametric.Chart
 import TauCeti.Geometry.Manifold.TangentCone.Preimage
+import TauCeti.Geometry.Manifold.TangentCone.Prod
+import TauCeti.Geometry.Manifold.Morse.Stable.Manifold
+import TauCeti.Geometry.Manifold.LinearSlice
+import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+import TauCeti.Analysis.Calculus.TangentCone.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # Parametrized intersections are manifolds, with endpoints at transverse edge points

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Current.Vacuum.Center
-public import TauCeti.Algebra.Lie.Current.Vacuum.VectorField
+import TauCeti.Algebra.Lie.Current.Vacuum.Center
+import TauCeti.Algebra.Lie.Current.Vacuum.VectorField
 public import TauCeti.LinearAlgebra.Matrix.Manin
 import TauCeti.Algebra.Lie.GeneralLinear.Basic
 import TauCeti.Algebra.Lie.Matrix.Single
@@ -14,6 +14,8 @@ import TauCeti.Algebra.Ring.Commutator
 import TauCeti.LinearAlgebra.Matrix.Commute.Single
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.NoncommRing
+public import TauCeti.Algebra.Lie.Current.Vacuum.VertexAlgebra
+public import TauCeti.Algebra.Vertex.Center
 
 /-!
 # Higher Segal--Sugawara states of the vacuum module

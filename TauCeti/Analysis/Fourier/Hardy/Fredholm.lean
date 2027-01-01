@@ -5,15 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Hardy.Compact
-public import TauCeti.Analysis.Fourier.Hardy.Index
+import TauCeti.Analysis.Fourier.Hardy.Compact
+import TauCeti.Analysis.Fourier.Hardy.Index
 public import TauCeti.Analysis.Fourier.Winding
-public import TauCeti.Analysis.Fredholm.CompactPerturbation
+import TauCeti.Analysis.Fredholm.CompactPerturbation
 
 import Mathlib.Topology.CompactOpen
 import Mathlib.Topology.ContinuousMap.Units
 import TauCeti.Analysis.Fourier.Hardy.Coburn
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import TauCeti.Analysis.Fourier.Hardy.Toeplitz
+import TauCeti.Analysis.Fredholm.ContinuousFamily
+import TauCeti.Analysis.Fredholm.SmallPerturbation
+import TauCeti.MeasureTheory.Function.Lp.ContinuousFunctions
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 
 /-!
 # The Gohberg–Krein Fredholm index theorem for continuous Toeplitz operators

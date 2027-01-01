@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.EMetricSpace.Lipschitz
-public import TauCeti.Analysis.ODE.Gronwall.Discrete
+import TauCeti.Analysis.ODE.Gronwall.Discrete
 public import TauCeti.Analysis.ODE.OneStep.Basic
 import Mathlib.Analysis.Normed.Group.Uniform
+public import Mathlib.Analysis.ODE.Gronwall
 
 /-!
 # Discrete stability of one-step methods

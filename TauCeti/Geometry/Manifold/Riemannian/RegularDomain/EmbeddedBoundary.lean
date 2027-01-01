@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.RegularValue.Embedding
-public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Boundary
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Normal.Bundle
-public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Outward
+import TauCeti.Geometry.Manifold.RegularValue.Embedding
+import TauCeti.Geometry.Manifold.RegularValue.Scalar.Boundary
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Normal.Bundle
+import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Outward
+public import TauCeti.Geometry.Manifold.Riemannian.Boundary.OutwardUnitNormal
+public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Basic
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Boundary atlas and outward normals of an embedded regular level

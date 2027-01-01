@@ -7,12 +7,12 @@ module
 
 public import Mathlib.LinearAlgebra.Dimension.Free
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.RightTransversal
-public import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
+import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
 public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Points
-public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Product
+import TauCeti.Algebra.Coalgebra.Comodule.Induced.Product
 public import TauCeti.Algebra.Coalgebra.Comodule.Product
-public import TauCeti.RepresentationTheory.Coinduced.Precomp
-public import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.Coinduced.Precomp
+import TauCeti.RepresentationTheory.Intertwining
 
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 import TauCeti.LinearAlgebra.Dimension.Pi

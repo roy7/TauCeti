@@ -5,9 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Arc
-public import TauCeti.Topology.Algebra.Group.InvariantTests
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Arc
+import TauCeti.Topology.Algebra.Group.InvariantTests
 import TauCeti.Topology.Algebra.Group.Quotient.Representatives
+public import TauCeti.RingTheory.MvPolynomial.Matrix.Unipotent.Representation
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.MatrixGroup
+import TauCeti.Topology.Algebra.Group.MatrixCoordinates
+public import TauCeti.Analysis.Polynomial.Path
+public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Basic
+public import TauCeti.Topology.Algebra.Group.Connected
+public import Mathlib.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Lifts of arcs of invariant tests

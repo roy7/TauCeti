@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Morse.DG.Continuation.RankOneTwist
 public import TauCeti.Geometry.Manifold.Morse.DG.Opposite.Continuation
 public import TauCeti.Geometry.Manifold.Morse.DG.Opposite.OrientationTwist
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Continuation maps between twisted backward DG Morse complexes

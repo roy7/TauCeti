@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Basic
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
+import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
+import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
+public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Flat base change of conductor ideal sheaves

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Invariant.EquivalenceRelation.Local
-public import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+import TauCeti.RingTheory.Invariant.EquivalenceRelation.Local
+import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
 
 import Mathlib.Algebra.Category.Ring.Colimits
 import Mathlib.RingTheory.Flat.Rank
 import Mathlib.RingTheory.LocalRing.Module
+public import TauCeti.RingTheory.Invariant.EquivalenceRelation.Basic
 
 /-!
 # The rank of a finite locally free equivalence relation is constant on orbits

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.Derivative.ValueSpan
+public import Mathlib.Basic.Complex.Basic
 
 /-!
 # Examples for actual value spans

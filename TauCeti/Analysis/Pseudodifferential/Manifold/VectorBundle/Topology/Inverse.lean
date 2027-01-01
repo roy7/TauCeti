@@ -14,6 +14,7 @@ import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Topology.Compac
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Topology.Composition
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Topology.Elliptic
 import TauCeti.Topology.Algebra.IsOpenUnits
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of the inverse of an elliptic operator

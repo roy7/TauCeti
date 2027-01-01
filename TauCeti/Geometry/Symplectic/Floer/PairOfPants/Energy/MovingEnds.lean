@@ -11,6 +11,7 @@ import TauCeti.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.Topology.Separation.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.Fatou
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Energy bounds and asymptotic loops on spheres with moving input ends

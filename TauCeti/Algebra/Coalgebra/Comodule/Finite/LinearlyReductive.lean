@@ -6,9 +6,20 @@ Authors: Codex
 module
 
 public import Mathlib.CategoryTheory.Retract
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Abelian
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.MatrixCoefficient
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Splitting
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Abelian
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.MatrixCoefficient
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Splitting
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+import TauCeti.Algebra.Coalgebra.Comodule.Abelian
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Adjoin
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
+import Mathlib.CategoryTheory.Monoidal.Mon
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Linear reductivity and split exact sequences

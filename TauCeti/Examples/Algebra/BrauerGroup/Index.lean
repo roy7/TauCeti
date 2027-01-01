@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BrauerGroup.Quaternion
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.Period
+import TauCeti.Algebra.BrauerGroup.Quaternion
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.Period
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Algebra.CentralSimple.ReducedTrace
+public import TauCeti.Algebra.BrauerGroup.Index
+public import TauCeti.Algebra.Central.Quaternion
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Checks: period and index of the Hamilton quaternion class

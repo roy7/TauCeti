@@ -10,6 +10,10 @@ public import Mathlib.LinearAlgebra.Quotient.Basic
 public import TauCeti.Algebra.Polynomial.Laurent.Polynomial
 import TauCeti.Algebra.Polynomial.Laurent.Basic
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The tower module `R[U, U⁻¹] ⧸ U R[U]`

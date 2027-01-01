@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Naturality
+import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Naturality
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Closed subgroups of smooth unipotent affine groups

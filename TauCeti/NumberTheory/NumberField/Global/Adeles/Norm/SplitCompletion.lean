@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Pointwise
-public import TauCeti.NumberTheory.NumberField.AutomorphismAction
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Galois
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
+import TauCeti.NumberTheory.NumberField.AutomorphismAction
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Galois
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
 import TauCeti.NumberTheory.NumberField.FinitePlace.Transport
 import TauCeti.RingTheory.DedekindDomain.HeightOneSpectrumAction
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Basic
 
 /-!
 # Finite adele norm of a single-place adele at a split place

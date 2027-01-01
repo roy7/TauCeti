@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RationalFram
 import TauCeti.LinearAlgebra.Matrix.Block.Congruence
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.OrthogonalSum
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.QuasiReflection
+import Mathlib.RingTheory.Henselian
+import TauCeti.Data.Matrix.Block
 
 /-!
 # Complementary unitary groups as rational frame stabilizers

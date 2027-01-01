@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Intertwining
-public import TauCeti.RepresentationTheory.OfModule
+import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.OfModule
 public import TauCeti.RingTheory.Idempotents.Primitive.Basic
 
 import TauCeti.Algebra.MonoidAlgebra.Trace
+public import Mathlib.RepresentationTheory.Character
 
 /-!
 # Intertwining maps out of, and the character of, the left ideal of a quasi-idempotent

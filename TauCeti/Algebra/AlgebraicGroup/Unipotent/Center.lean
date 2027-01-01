@@ -6,11 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Center.Connected
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Commutative
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Commutative
 import TauCeti.Algebra.AlgebraicGroup.Center.Nilpotent
 import TauCeti.Algebra.AlgebraicGroup.Connected.AlgebraicallyClosed
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Vanishing
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.ClosedSubgroup
+public import TauCeti.Algebra.Bialgebra.SymmetricAlgebra.Lift
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Embedding
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The centre of a unipotent group

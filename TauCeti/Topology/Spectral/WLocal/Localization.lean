@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Spectral.WLocal.Basic
-public import TauCeti.Topology.Spectral.Limits.Basic
+import TauCeti.Topology.Spectral.Limits.Basic
 import TauCeti.Topology.Spectral.SpectralMap
 import TauCeti.Topology.Spectral.ConnectedComponents
 import Mathlib.Topology.WithTopology
+public import TauCeti.Topology.Spectral.ProConstructible
+import TauCeti.Topology.Spectral.ConstructibleTopology
+import TauCeti.Topology.Spectral.Prespectral
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The w-localization of a spectral space

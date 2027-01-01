@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.CartanInvolution
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.CartanInvolution
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Conjugation
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.CentralIsogeny
 import TauCeti.Analysis.Matrix.UnitaryGroup.Basic
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.InnerConjugation
+public import TauCeti.Algebra.AlgebraicGroup.CartanInvolution
 
 /-!
 # A Cartan involution of `PGL₂`

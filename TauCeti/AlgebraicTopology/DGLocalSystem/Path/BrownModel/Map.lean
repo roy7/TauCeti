@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Module.Augmentation
+import TauCeti.Algebra.Homology.DG.Module.Augmentation
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Map
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.QuasiIso
-public import TauCeti.AlgebraicTopology.DGLocalSystem.LoopAlgebra.WeakHomotopyEquivalence
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.SemifreeModel
-public import TauCeti.AlgebraicTopology.Homotopy.CWApproximation.Basic
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ConnectedMap
-public import TauCeti.Topology.CWComplex.Abstract.Classical
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.QuasiIso
+import TauCeti.AlgebraicTopology.DGLocalSystem.LoopAlgebra.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.SemifreeModel
+import TauCeti.AlgebraicTopology.Homotopy.CWApproximation.Basic
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ConnectedMap
+import TauCeti.Topology.CWComplex.Abstract.Classical
 public import TauCeti.Topology.PathSpace.Moore.From.Map
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Basic
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.From
+import TauCeti.Topology.PathSpace.Moore.Comparison.Between
+public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
 
 /-!
 # Brown models along weak homotopy equivalences

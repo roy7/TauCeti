@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 -- Public: the row directing measure and its invariant law occur in the conclusion and proof.
-public import TauCeti.Probability.Exchangeability.Arrays.DeFinetti
+import TauCeti.Probability.Exchangeability.Arrays.DeFinetti
 -- Public: the coded marginal process and its conditional factorization occur in the conclusion.
-public import TauCeti.Probability.Exchangeability.RandomMeasure.Block
+import TauCeti.Probability.Exchangeability.RandomMeasure.Block
+import TauCeti.Probability.Exchangeability.RandomMeasure.Basic
+public import TauCeti.Probability.Process.PathLaw.Marginals
+public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
+public import TauCeti.Probability.Exchangeability.Arrays.Basic
 
 /-!
 # Coded coordinate marginals of an invariant random row law

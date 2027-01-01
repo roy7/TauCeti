@@ -11,6 +11,7 @@ import Mathlib.Algebra.Lie.CartanCriterion
 import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.NoCompactFactors
 import TauCeti.Geometry.Lie.Covering
 import TauCeti.Geometry.Lie.Prod
+import TauCeti.Geometry.Lie.UniversalCover
 
 /-!
 # Real Lie groups with no compact factors

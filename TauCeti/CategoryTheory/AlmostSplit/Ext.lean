@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.AlmostSplit.Sequence
-public import TauCeti.CategoryTheory.Exact.YonedaExt.Abelian.Derived
+import TauCeti.CategoryTheory.Exact.YonedaExt.Abelian.Derived
 import TauCeti.Algebra.Homology.Ext.Basic
 import TauCeti.CategoryTheory.AlmostSplit.Minimal
 import TauCeti.CategoryTheory.Exact.YonedaExt.AlmostSplit
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.ExtClass
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Almost-split maps and their derived extension classes

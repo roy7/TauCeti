@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Moments.SubGaussian.ExponentialMoments
-public import TauCeti.Probability.Moments.SubExponential
+import TauCeti.Probability.Moments.SubGaussian.ExponentialMoments
+import TauCeti.Probability.Moments.SubExponential
+import TauCeti.Probability.Moments.Basic
+public import Mathlib.Probability.Moments.SubGaussian
 
 /-!
 # Concentration of sums of squared sub-Gaussian variables

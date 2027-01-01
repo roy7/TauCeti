@@ -6,8 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Over
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Reductive.Basic
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.Reductive.Basic
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.Semisimple.Over
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The symplectic group is reductive over a ring

@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Smoothness
-public import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Analysis.Matrix.L2OpNorm
 public import TauCeti.NumberTheory.ModularForms.Adelization.Basic
 public import TauCeti.RepresentationTheory.Automorphic.SmoothFunction
 import Mathlib.Topology.Algebra.OpenSubgroup
 import TauCeti.NumberTheory.ModularForms.UnitarySlash.GroupDerivative
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.GLPos.Basic
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # The adelization of a smooth function is smooth

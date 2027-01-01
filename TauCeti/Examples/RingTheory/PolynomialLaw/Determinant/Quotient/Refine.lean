@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.RingTheory.PolynomialLaw.Determinant.Quotient.Refine
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Examples: refining the group quotient of a determinant

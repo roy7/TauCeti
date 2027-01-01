@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.Point.Ramification
-public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Blowup
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Castelnuovo
+import TauCeti.AlgebraicGeometry.Blowup.Point.Ramification
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Blowup
+import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Castelnuovo
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
 import TauCeti.AlgebraicGeometry.Fibers.Composition
 
@@ -15,6 +15,29 @@ import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.FlatBaseChange
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.SchematicDensity
 import TauCeti.AlgebraicGeometry.IdealSheaf.ResidueField
 import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
+import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.LocalContraction
+import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Blowup
+import TauCeti.AlgebraicGeometry.IdealSheaf.IsoLocus
+import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Pullback
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Basic
+import TauCeti.AlgebraicGeometry.Blowup.Regular
+import TauCeti.AlgebraicGeometry.Blowup.Cohomology
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Ramification
+public import TauCeti.AlgebraicGeometry.Blowup.UniversalProperty
+public import TauCeti.AlgebraicGeometry.Blowup.EffectiveCartier
+import TauCeti.AlgebraicGeometry.RelativeProj.Proper
+public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.ProjectionFormula
+import TauCeti.AlgebraicGeometry.Morphisms.Modification.Centre
+public import TauCeti.AlgebraicGeometry.Morphisms.Contraction.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Pullback
+public import TauCeti.AlgebraicGeometry.VectorBundle.ProjectionFormula
+public import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Contraction on regular schemes

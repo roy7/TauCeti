@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.Algebra.LieGroup
 public import Mathlib.GroupTheory.FreeGroup.Basic
-public import TauCeti.Geometry.Manifold.IsManifold.Pi
+import TauCeti.Geometry.Manifold.IsManifold.Pi
 
 /-!
 # Finite products of Lie groups

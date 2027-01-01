@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Examples.Cospan.Basic
-public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.UnitPure
+import TauCeti.CategoryTheory.DoubleCategory.Pseudo.UnitPure
+public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.LooseArrow.Basic
 
 /-!
 # The double category of cospans is unit-pure

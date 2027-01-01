@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CoordTensor.ForcedValue
+import TauCeti.LinearAlgebra.CoordTensor.ForcedValue
 public import TauCeti.LinearAlgebra.CoordTensor.Sample.Basic
-public import TauCeti.NumberTheory.Height.Arakelov.Arch
+import TauCeti.NumberTheory.Height.Arakelov.Arch
 import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.NumberTheory.NumberField.Global.Places.Height
+public import TauCeti.LinearAlgebra.CoordTensor.OfMatrix
 
 /-!
 # A lower bound for every choice of samples

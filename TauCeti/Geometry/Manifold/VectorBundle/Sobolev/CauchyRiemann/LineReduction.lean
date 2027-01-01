@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.LineSplitting.FirstChernClass
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Splitting
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.LineSplitting.FirstChernClass
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Splitting
 import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Existence
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.LineSplitting
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Atlas
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Trivial.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Subbundle
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Cauchy–Riemann index on a closed surface reduces to complex lines

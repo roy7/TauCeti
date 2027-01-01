@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.CauchyProblem
+import TauCeti.Analysis.PDE.Parabolic.Holder.CauchyProblem
 import TauCeti.Analysis.Normed.Operator.ContinuousLinearEquiv
+import TauCeti.Analysis.PDE.Parabolic.Holder.Schauder
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Backward
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The initial-data and terminal-data isomorphisms of parabolic problems

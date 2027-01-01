@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.Energy
 import TauCeti.Analysis.PDE.SeibergWitten.Rescaling
 import TauCeti.MeasureTheory.Integral.Dilation
 import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The quadratic defect bound in blown-up coordinates

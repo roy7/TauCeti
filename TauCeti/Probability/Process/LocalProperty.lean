@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Probability.Process.LocalProperty
 public import Mathlib.MeasureTheory.Measure.WithDensityFinite
-public import TauCeti.Probability.Process.Progressive
+import TauCeti.Probability.Process.Progressive
 public import TauCeti.Probability.Process.StopIndicator
-public import TauCeti.Probability.Process.Stopping
+import TauCeti.Probability.Process.Stopping
 import TauCeti.Algebra.Notation.Indicator
 import Mathlib.Topology.Metrizable.Urysohn
 import TauCeti.MeasureTheory.Constructions.BorelSpace.RightContinuous
@@ -17,6 +17,7 @@ import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.Basic
 import TauCeti.MeasureTheory.OuterMeasure.BorelCantelli
 import TauCeti.Probability.Process.StoppedValue.Basic
+import TauCeti.Topology.Order.WithTop
 
 /-!
 # Adapted representatives of local processes and filtration enlargement

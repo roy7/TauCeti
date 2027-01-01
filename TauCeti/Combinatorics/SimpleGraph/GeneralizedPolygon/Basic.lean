@@ -8,11 +8,12 @@ module
 public import Mathlib.Combinatorics.SimpleGraph.Coloring.Vertex
 public import Mathlib.Combinatorics.SimpleGraph.Diam
 public import Mathlib.Combinatorics.SimpleGraph.Girth
-public import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
+import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
 import Mathlib.Tactic.Ring
 import TauCeti.Combinatorics.SimpleGraph.Diam
 import TauCeti.Combinatorics.SimpleGraph.Girth
 import TauCeti.Combinatorics.SimpleGraph.Metric
+public import Mathlib.Logic.Equiv.Bool
 
 /-!
 # Generalized polygons

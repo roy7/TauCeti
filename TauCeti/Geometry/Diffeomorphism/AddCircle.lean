@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.AddCircle
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
 public import TauCeti.Geometry.Diffeomorphism.Topology
 public import Mathlib.Topology.Homotopy.Basic
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
@@ -16,6 +16,9 @@ import TauCeti.Topology.Instances.AddCircle.Lift
 import TauCeti.Geometry.Diffeomorphism.Diffeotopy.AddCircle
 import TauCeti.Geometry.Manifold.Algebra.LieGroup
 import TauCeti.Geometry.Manifold.Instances.AddCircle.Lift
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Topology.Instances.AddCircle.Real
 
 /-!
 # Straightening circle diffeomorphisms

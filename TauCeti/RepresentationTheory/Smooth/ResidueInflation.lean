@@ -10,6 +10,10 @@ public import Mathlib.Topology.Algebra.Valued.ValuativeRel
 public import TauCeti.RepresentationTheory.Smooth.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ValuationSubring
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.ValuationSubring
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Smoothness of representations inflated from the residue field

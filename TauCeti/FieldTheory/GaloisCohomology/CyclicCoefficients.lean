@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.GaloisCohomology.Coefficients
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Bockstein.CharacterCarry
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Bockstein.CharacterCarry
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Bockstein.Rational
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CarryCocycle
 
 /-!
 # The Brauer class of the connecting class of a character

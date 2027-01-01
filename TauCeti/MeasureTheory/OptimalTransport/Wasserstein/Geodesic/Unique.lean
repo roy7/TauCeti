@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Brenier
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Geodesic.DisplacementInterpolation
+import TauCeti.MeasureTheory.OptimalTransport.Brenier
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Geodesic.DisplacementInterpolation
 import Mathlib.Analysis.InnerProductSpace.Convex
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Infinity.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Cost.Quadratic
+public import TauCeti.MeasureTheory.OptimalTransport.Monge
+public import TauCeti.Topology.MetricSpace.GeodesicPath
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniqueness of Wasserstein geodesics

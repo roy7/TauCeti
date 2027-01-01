@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.MonoidAlgebra.Basic
 public import Mathlib.RingTheory.MvPolynomial.Basic
-public import TauCeti.RingTheory.MvPolynomial.MonomialOrder
+import TauCeti.RingTheory.MvPolynomial.MonomialOrder
+public import Mathlib.RingTheory.MvPolynomial.MonomialOrder
 
 /-!
 # Initial algebras and SAGBI bases

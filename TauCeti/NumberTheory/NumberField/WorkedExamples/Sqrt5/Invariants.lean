@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt5.Basic
-public import TauCeti.NumberTheory.NumberField.Index.Basic
+import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt5.Basic
+import TauCeti.NumberTheory.NumberField.Index.Basic
 public import TauCeti.NumberTheory.NumberField.IntrinsicLabel
 public import TauCeti.NumberTheory.NumberField.Monogenic
 public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
@@ -18,6 +18,7 @@ import TauCeti.NumberTheory.NumberField.Index.Discriminant
 import TauCeti.NumberTheory.NumberField.Quadratic.Splitting
 import TauCeti.NumberTheory.RamificationInertia.Inert
 import Mathlib.NumberTheory.RamificationInertia.Unramified
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # Invariants of `ℚ(√5)`

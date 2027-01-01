@@ -20,6 +20,22 @@ import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Dominant
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Rigidity
 import TauCeti.Algebra.Lie.Reductive.CompleteReducibility
 import TauCeti.Algebra.Lie.Solvable.Basic
+import TauCeti.Algebra.AlgebraicGroup.Derived.Tangent
+import TauCeti.Algebra.AlgebraicGroup.Derived.Abelianization
+import TauCeti.Algebra.Lie.Reductive.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Smooth.LieAlgebra
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Injective
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Comap
+import Mathlib.RingTheory.Smooth.Flat
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Dimension
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Reductive Lie subalgebras that are Lie algebras of closed subgroups

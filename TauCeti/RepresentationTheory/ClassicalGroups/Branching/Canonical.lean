@@ -5,9 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Decomposition
+import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Decomposition
 import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Weight.HighestWeight
 import TauCeti.RepresentationTheory.Rep.DirectSum.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Rationality
+import TauCeti.RepresentationTheory.ClassicalGroups.Unitary.Trick
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rationality
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rational
+import TauCeti.RepresentationTheory.Semisimple
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Count
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Succ
+import TauCeti.RepresentationTheory.Irreducible
+import Mathlib.Analysis.Complex.Polynomial.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Canonical summands in the branching of rational Weyl modules

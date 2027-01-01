@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Connected
-public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
+import TauCeti.Geometry.Manifold.Morse.Connected
+import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
 import Mathlib.Analysis.Normed.Module.Connected
 import TauCeti.AlgebraicTopology.Singular.Sphere
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Counts satisfying the weak Morse inequalities and Euler's equality but not the strong ones

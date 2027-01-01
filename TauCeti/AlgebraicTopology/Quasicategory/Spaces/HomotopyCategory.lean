@@ -7,9 +7,10 @@ module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.Spaces.Basic
 public import TauCeti.AlgebraicTopology.SimplicialCategory.HomotopyCategory
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
 public import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence
 import TauCeti.AlgebraicTopology.SimplicialSet.PiZero
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Morphisms in the homotopy category of spaces

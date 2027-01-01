@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Boundary.ProductHalfSpace.Model
 public import TauCeti.Geometry.Manifold.ModelTransport.Homeomorph
 public import TauCeti.Geometry.Manifold.PLGroupoid.Basic
+public import TauCeti.Geometry.Manifold.Instances.HalfSpace
 
 /-!
 # Changing the model space of a PL manifold

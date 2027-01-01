@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Normed.Module.Dual
 public import TauCeti.Analysis.Normed.Order.DualOrderContinuity
 import TauCeti.Algebra.Order.BigOperators.Group.Finset
 import TauCeti.Topology.Instances.Real.NotTendstoZero
-public import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
+import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
 import Mathlib.Algebra.BigOperators.Intervals
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Tactic.Linarith

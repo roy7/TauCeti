@@ -7,7 +7,7 @@ module
 
 public import TauCeti.GroupTheory.TwistedReduction
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.GenericClass.Basic
-public import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
+import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.DoubleCoset.LengthAdditive
 import TauCeti.NumberTheory.HeckeStacks.ADLV.Lang
 import TauCeti.NumberTheory.HeckeStacks.ADLV.MinimalDisplacement
@@ -17,6 +17,11 @@ import TauCeti.RingTheory.LocalRing.DifferenceEquation
 import TauCeti.RingTheory.LocalRing.Frobenius.Lift
 import TauCeti.RingTheory.WittVector.Complete
 import TauCeti.RingTheory.WittVector.ResidueField
+import TauCeti.RingTheory.WittVector.FractionRing
+import TauCeti.NumberTheory.LocalField.Unramified.ResidueField
+public import TauCeti.NumberTheory.LocalField.Unramified.DiscreteValuation
+import Mathlib.Analysis.Normed.Field.Instances
+import Mathlib.Analysis.Normed.Module.Completion
 
 /-!
 # Affine Deligne–Lusztig sets of `GL_n` for elements of minimal length

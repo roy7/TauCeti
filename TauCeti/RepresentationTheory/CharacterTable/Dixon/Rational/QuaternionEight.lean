@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.CentralCharacterCount
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.CentralCharacterCount
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Quaternion
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Quaternion
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.Quaternion
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Rational.Solver
+import TauCeti.Data.ZMod.ValMinAbs
 
 /-!
 # The rational Dixon computation for the quaternion group of order eight

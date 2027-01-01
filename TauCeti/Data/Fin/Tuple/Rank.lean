@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Data.Fin.Tuple.Sort
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
-public import TauCeti.Order.Preorder.StrictRank
+import TauCeti.Order.Preorder.StrictRank
 
 import Mathlib.Data.Fintype.Fin
 import TauCeti.Data.Fin.Tuple.Sort
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Order
+public import TauCeti.Order.Preorder.Finite
 
 /-!
 # Ranks of the entries of a finite tuple

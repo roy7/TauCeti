@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Jump.Basic
+import TauCeti.Computability.Jump.Basic
 import TauCeti.Computability.Join
 import TauCeti.Computability.RE
+public import Mathlib.Computability.RE
 
 /-!
 # A noncomputable subset of a computable set

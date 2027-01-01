@@ -8,8 +8,11 @@ module
 public import TauCeti.LinearAlgebra.ExteriorPower.Coordinates
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.Analysis.Calculus.ContDiff.Matrix
+import TauCeti.Analysis.Calculus.ContDiff.Matrix
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Kronecker
+import TauCeti.Topology.Algebra.Module.Equiv.Fin
+import TauCeti.Topology.Algebra.Module.Equiv.Pi
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Exterior powers of coordinate operators

@@ -19,6 +19,7 @@ import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
 import TauCeti.Analysis.Normed.Module.Basic
 import TauCeti.MeasureTheory.Integral.Lebesgue.DominatedConvergence
 import TauCeti.Topology.Compactness.SigmaCompact
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Dominated convergence in `Lᵖ`

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TemperleyLieb.Category
-public import TauCeti.Algebra.TemperleyLieb.Dimension
+import TauCeti.Algebra.TemperleyLieb.Dimension
 public import TauCeti.Combinatorics.PlanarMatching.Generator
 import Mathlib.RingTheory.FiniteType
+public import TauCeti.Algebra.TemperleyLieb.Basic
+import TauCeti.CategoryTheory.Linear.Endomorphism
 
 /-!
 # The diagram algebras of the linear Temperley–Lieb category

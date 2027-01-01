@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.CWComplex.Classical.Skeleton.Induction
-public import TauCeti.Topology.Homotopy.Extension.Ball
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Induction
+import TauCeti.Topology.Homotopy.Extension.Ball
+public import Mathlib.Topology.CWComplex.Classical.Basic
+public import Mathlib.Topology.Homotopy.Contractible
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Extending maps over a relative CW complex

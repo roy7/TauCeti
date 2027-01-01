@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Sobolev.Trace.Extension
 public import TauCeti.Analysis.Sobolev.W1p.Multiplication
+import TauCeti.Analysis.Sobolev.W1p.Density
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Localization of the flat Sobolev trace

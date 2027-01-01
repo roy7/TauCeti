@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Stack.ActionQuotient
-public import TauCeti.CategoryTheory.Sites.Descent.Action.Quotient.Trivial
+import TauCeti.CategoryTheory.Sites.Descent.Action.Quotient.Trivial
 
 /-!
 # The fppf quotient by the trivial group

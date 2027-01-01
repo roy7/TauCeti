@@ -6,7 +6,11 @@ Authors: Claude
 module
 
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.ChangeOfGroup
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Delta
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Delta
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Product
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Coinduced
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Tate cup product under change of group in positive degrees

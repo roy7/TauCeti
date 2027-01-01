@@ -9,6 +9,10 @@ public import TauCeti.Geometry.Symplectic.JHolomorphic.GeneralizedTangent
 public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Linearization
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Pullback
 import TauCeti.Geometry.Symplectic.JHolomorphic.TangentialLinearization
+import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linearization along a curve preserves its generalized tangent bundle

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Family.LogGauge.Diffeomorph
-public import TauCeti.Geometry.Manifold.Gluing.Regluing
+import TauCeti.Algebra.Module.ZLattice.Family.LogGauge.Diffeomorph
+import TauCeti.Geometry.Manifold.Gluing.Regluing
+public import TauCeti.Geometry.Manifold.Gluing.PartialDiffeomorph
+public import TauCeti.Algebra.Module.ZLattice.Family.LogGauge.ContMDiff
+public import TauCeti.Algebra.Module.ZLattice.Family.Topology
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 
 /-!
 # Regluing a cyclic quotient: the logarithmic transform

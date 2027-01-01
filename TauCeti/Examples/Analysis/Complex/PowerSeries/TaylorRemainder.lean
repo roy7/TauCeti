@@ -12,6 +12,13 @@ import Mathlib.Analysis.Analytic.OfScalars
 import Mathlib.Tactic.FinCases
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.Analysis.Calculus.Deriv.Pow
+public import TauCeti.Analysis.Analytic.MultiIndex.Coeff
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import TauCeti.Analysis.Complex.PowerSeries.TaylorRemainder
+import TauCeti.Analysis.Analytic.ExtractZeros
+import TauCeti.Analysis.Analytic.Order
+import TauCeti.Topology.Algebra.Module.LocalFactorization
+import TauCeti.Analysis.Calculus.IteratedDeriv.Leibniz
 
 /-!
 # Worked examples for Schwarz's lemma, Cauchy's inequality and Taylor remainders

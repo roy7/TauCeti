@@ -7,7 +7,11 @@ module
 
 public import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Jordan.Basic
 public import TauCeti.Analysis.Green.Examples.CurveArea.RectifiableSignedArea
-public import TauCeti.Analysis.Green.Examples.CurveArea.Winding
+import TauCeti.Analysis.Green.Examples.CurveArea.Winding
+import TauCeti.Topology.MetricSpace.Arclength.SimpleClosed
+import TauCeti.MeasureTheory.Function.MetricDerivative.ConstantSpeed
+import TauCeti.Topology.MetricSpace.Arclength.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Signed area of simple closed curves

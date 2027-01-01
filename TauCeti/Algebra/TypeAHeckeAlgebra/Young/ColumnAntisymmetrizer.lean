@@ -9,6 +9,8 @@ import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Nonvanishing
 public import Mathlib.LinearAlgebra.Unimodular
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.PermutationModule
 import TauCeti.LinearAlgebra.Unimodular
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A unit coordinate for integral Young column antisymmetrization

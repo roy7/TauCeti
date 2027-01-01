@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.Action.ComponentKernel.Domain
+public import TauCeti.MeasureTheory.Group.TranslationStabilizer
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Limits of two orbit segments

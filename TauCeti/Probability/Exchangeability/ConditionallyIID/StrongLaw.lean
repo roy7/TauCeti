@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Categorical.Basic
-public import TauCeti.Probability.Exchangeability.ConditionallyIID.PathDisintegration
+import TauCeti.Probability.Exchangeability.ConditionallyIID.PathDisintegration
 public import TauCeti.Probability.Process.EmpiricalMeasure
 -- Non-public: the fibrewise strong law and its measurable tagged form are used only inside proofs.
 import TauCeti.Probability.StrongLaw
+public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
+import TauCeti.MeasureTheory.Measure.ProductKernel
 
 /-!
 # The conditional strong law of large numbers

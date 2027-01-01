@@ -6,16 +6,21 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import Mathlib.Analysis.Complex.Circle
-public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.ArcLength
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import TauCeti.Geometry.Manifold.Riemannian.ArcLength
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Filling.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Polar
+import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Polar
 import Mathlib.Analysis.Normed.Module.Connected
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
-import TauCeti.Analysis.Normed.Module.Ball.Radial.Cone
+public import TauCeti.Analysis.Normed.Module.Ball.Radial.Cone
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Distortion
 import TauCeti.Topology.EMetricSpace.Lipschitz.Compact
+import TauCeti.Geometry.Manifold.Riemannian.Distance
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Parametric area of Riemannian exponential cones over loops

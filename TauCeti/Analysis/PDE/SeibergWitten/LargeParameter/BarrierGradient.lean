@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Canonical.ProjectedDirac
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.HermitianBarrier
+import TauCeti.Analysis.PDE.SeibergWitten.Canonical.ProjectedDirac
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.HermitianBarrier
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Multilinear
 import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Curvature
+public import TauCeti.Analysis.PDE.SeibergWitten.FlatWeitzenbock
+import TauCeti.Analysis.PDE.SeibergWitten.Canonical.Line
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Hermitian
+import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
+public import TauCeti.Analysis.Calculus.DifferentialForm.Codifferential
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The gradient term of the Hermitian barrier at solutions of the Dirac equation

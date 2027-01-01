@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Analysis.Normed.Algebra.ApproximateDiagonal
 public import TauCeti.Analysis.Normed.Algebra.Arens.Basic
-public import TauCeti.Analysis.Normed.Module.Dual.Bimodule
+import TauCeti.Analysis.Normed.Module.Dual.Bimodule
 import TauCeti.Analysis.Normed.Module.Dual.ClusterPt
 import TauCeti.Analysis.Normed.Module.Dual.Goldstine
+import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Virtual diagonals of Banach algebras

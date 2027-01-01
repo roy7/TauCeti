@@ -7,9 +7,14 @@ module
 
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Cocompact
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.RamificationDegree
-public import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.SidePairing
-public import TauCeti.Analysis.Complex.Fuchsian.Polygon.EulerCharacteristic
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.RamificationDegree
+import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.SidePairing
+import TauCeti.Analysis.Complex.Fuchsian.Polygon.EulerCharacteristic
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Map
+import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Basic
+public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Finite
+public import TauCeti.Analysis.Complex.RiemannSurface.Ramification
+import TauCeti.MeasureTheory.Group.FundamentalDomain
 
 /-!
 # The Euler characteristic and area of a cocompact Fuchsian group

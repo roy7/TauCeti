@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Contractible
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 public import TauCeti.AlgebraicTopology.Singular.Torus.Lattice
 public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Basic
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Algebra.GroupAction.Quotient
 import TauCeti.GroupTheory.GroupAction.Orbit.Ker
+import TauCeti.Geometry.Lie.Exponential.Smoothness
 
 /-!
 # The first homology of a connected commutative Lie group

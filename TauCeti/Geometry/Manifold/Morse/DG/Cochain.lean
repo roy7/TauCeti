@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.RestrictedCoefficients
+import TauCeti.Algebra.Homology.DG.Twisted.RestrictedCoefficients
 public import TauCeti.Algebra.Homology.DG.Twisted.Transpose
 public import TauCeti.AlgebraicTopology.DGLocalSystem.LoopAlgebra.Reversal
 public import TauCeti.Geometry.Manifold.Morse.DG.Parametrized
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # DG Morse cochains and the cochain pullback along a map

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Eigenvector
+import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Eigenvector
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Eigenvalue
+public import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Line
+public import TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic
+public import TauCeti.Algebra.Lie.GeneralLinear.GelfandInvariant.HighestWeight
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rationality
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The Gelfand–Tsetlin lines are the joint eigenspaces of the Gelfand–Tsetlin generators

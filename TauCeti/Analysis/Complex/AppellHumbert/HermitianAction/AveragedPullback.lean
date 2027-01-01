@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.AppellHumbert.HermitianAction
 import TauCeti.Analysis.Complex.AppellHumbert.Frobenius
+import TauCeti.Analysis.Complex.AppellHumbert.PoincareSeries
 
 /-!
 # Averaged pull-backs along multiplications on a Hermitian torus

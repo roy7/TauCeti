@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Frobenius
-public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.RootDatum
+import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.RootDatum
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Frobenius
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeB.Two.Index
 public import TauCeti.LinearAlgebra.RootSystem.RootLength
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Assembly
 
 /-!
 # The two families on the rank-two diagram `B₂`

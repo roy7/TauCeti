@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Character
+import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Character
 import TauCeti.Algebra.Bialgebra.GroupLike.ScalarTower
+public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Splitting
+public import TauCeti.Algebra.Coalgebra.GroupLike.ScalarAut
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Geometric characters of a descended group algebra

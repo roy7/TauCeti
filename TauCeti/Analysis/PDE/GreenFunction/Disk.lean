@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.GreenFunction.Planar
-public import TauCeti.Analysis.InnerProductSpace.Harmonic.Dilation
-public import TauCeti.Analysis.Normed.Module.Ball
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Dilation
+import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.Topology.MetricSpace.Defs
+import TauCeti.Analysis.Complex.Conformal.PseudoHyperbolic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The planar Green kernel on a disk

@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Operations
-public import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
-public import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
-public import TauCeti.Combinatorics.SimpleGraph.Kneser.ErdosKoRado
-public import TauCeti.Combinatorics.SimpleGraph.Matching.Numbers
+import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
+import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
+import TauCeti.Combinatorics.SimpleGraph.Kneser.ErdosKoRado
+import TauCeti.Combinatorics.SimpleGraph.Matching.Numbers
 
 /-!
 # Matching, edge cover, independence and vertex cover numbers of small graphs

@@ -21,6 +21,8 @@ import TauCeti.Analysis.PositiveDefinite.FourierAtom
 import TauCeti.Analysis.PositiveDefinite.Integral
 import TauCeti.Analysis.SpecialFunctions.Gaussian.FourierTransform
 import TauCeti.MeasureTheory.Measure.OpenPos
+import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace.Prod
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Positive definiteness of integrable functions through the Fourier transform

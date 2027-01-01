@@ -9,6 +9,8 @@ public import Mathlib.NumberTheory.LocalField.Basic
 public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
 import TauCeti.NumberTheory.LocalField.PowerSubgroup.Open
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.AutomaticContinuity
+import Mathlib.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Automatic continuity of homomorphisms on local units

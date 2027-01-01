@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NewtonPolygon.SkewLaurent.Factorization
-public import TauCeti.NumberTheory.NewtonPolygon.SkewLaurent.Module
-public import TauCeti.RingTheory.LaurentSeries.Valuation.Rescale
+import TauCeti.NumberTheory.NewtonPolygon.SkewLaurent.Factorization
+import TauCeti.NumberTheory.NewtonPolygon.SkewLaurent.Module
+import TauCeti.RingTheory.LaurentSeries.Valuation.Rescale
+public import TauCeti.RingTheory.LaurentSeries.Valuation.Basic
+public import TauCeti.NumberTheory.NewtonPolygon.SkewLaurent.Basic
+public import TauCeti.RingTheory.LaurentSeries.Rescale
 
 /-!
 # Threshold slope factorization over formal Laurent series

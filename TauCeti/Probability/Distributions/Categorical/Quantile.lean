@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Distributions.Categorical.Basic
 public import TauCeti.Probability.Quantile.Finite
+import TauCeti.Probability.Cdf
 
 /-!
 # Quantiles of labeled categorical laws

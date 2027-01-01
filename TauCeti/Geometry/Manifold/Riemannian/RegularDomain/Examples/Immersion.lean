@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Immersion
+import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Immersion
 public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Examples.Ball
 public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Examples.Exterior
 public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Examples.ProjectionSublevel
+public import TauCeti.Geometry.Manifold.Riemannian.Immersion.SecondFundamentalForm.Norm
+import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Boundary
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Balls, exteriors and cylinders: the boundary as an immersed hypersurface

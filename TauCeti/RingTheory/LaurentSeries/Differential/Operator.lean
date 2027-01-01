@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LaurentSeries.CompleteFiltration
+import TauCeti.RingTheory.LaurentSeries.CompleteFiltration
 import TauCeti.RingTheory.LaurentSeries.Derivative
 import TauCeti.RingTheory.Polynomial.Pochhammer
+public import TauCeti.RingTheory.LaurentSeries.Lattice
 
 /-!
 # Scalar differential operators on Laurent series of large order

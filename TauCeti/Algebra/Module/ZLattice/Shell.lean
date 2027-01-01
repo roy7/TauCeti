@@ -9,6 +9,10 @@ public import Mathlib.Data.Set.Card
 public import TauCeti.Algebra.Module.ZLattice.Determinant
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Topology.MetricSpace.DiscreteAddSubgroup
+import TauCeti.Algebra.Module.ZLattice.Covolume
+import TauCeti.Algebra.Module.ZLattice.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Shells and representation numbers of a lattice

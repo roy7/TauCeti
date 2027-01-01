@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Shtuka.Global.BaseChange
-public import TauCeti.AlgebraicGeometry.Shtuka.NoLeg
+import TauCeti.AlgebraicGeometry.Shtuka.NoLeg
 public import TauCeti.AlgebraicGeometry.VectorBundle.Free.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-!
 # Global shtukas without legs

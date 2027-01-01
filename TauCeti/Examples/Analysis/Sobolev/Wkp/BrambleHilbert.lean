@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Cube
-public import TauCeti.Analysis.Sobolev.Wkp.BrambleHilbert
+import TauCeti.Analysis.Sobolev.Wkp.BrambleHilbert
 public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.AveragedTaylor
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Bramble–Hilbert lemma on cubes and simplices

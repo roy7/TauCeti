@@ -8,13 +8,14 @@ module
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Topology.Homeomorph.Quotient
 public import TauCeti.AlgebraicTopology.Disk
-public import TauCeti.Analysis.Normed.Module.FiniteDimension
-public import TauCeti.Topology.Homotopy.Cube.Basic
-public import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Map
+import TauCeti.Analysis.Normed.Module.FiniteDimension
+import TauCeti.Topology.Homotopy.Cube.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+import TauCeti.Topology.Homotopy.HomotopyGroup.Map
 public import TauCeti.Topology.Homotopy.HomotopyGroup.Product
 public import TauCeti.Topology.Homotopy.Homotopic.Rel
 import TauCeti.Geometry.Sphere.LinearIsometry
+public import TauCeti.Topology.Homotopy.HomotopyGroup.Collar
 
 /-!
 # The cube modulo its boundary is a sphere

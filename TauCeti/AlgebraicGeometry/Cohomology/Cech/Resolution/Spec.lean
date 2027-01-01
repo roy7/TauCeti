@@ -16,6 +16,9 @@ import TauCeti.AlgebraicGeometry.Modules.Sections
 import TauCeti.CategoryTheory.Limits.Lattice
 import TauCeti.CategoryTheory.ObjectProperty.Extensions
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
+import TauCeti.AlgebraicGeometry.Modules.Biprod
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 
 /-!
 # Čech resolution on an affine base

@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Data.Finsupp.Weight
 public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Multiplicity
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Additivity and length of finite flags

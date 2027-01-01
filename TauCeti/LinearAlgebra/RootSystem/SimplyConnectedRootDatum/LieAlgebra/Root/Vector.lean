@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.System
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The Chevalley system of the pinned rational Lie algebra

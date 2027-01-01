@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.ExponentialBounds
-public import TauCeti.Analysis.InnerProductSpace.UnitVector
+import TauCeti.Analysis.InnerProductSpace.UnitVector
+public import Mathlib.Analysis.InnerProductSpace.Defs
 
 /-!
 # A tangent chord estimate for Gaussian perimeter comparison

@@ -13,6 +13,7 @@ import TauCeti.Analysis.Normed.Module.TensorProduct.Associator
 import TauCeti.Analysis.Normed.Module.TensorProduct.IntegralBilinearForm
 import TauCeti.Analysis.Normed.Module.TensorProduct.Series
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Dual
+public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Discrete
 
 /-!
 # The approximation property and completed tensor products

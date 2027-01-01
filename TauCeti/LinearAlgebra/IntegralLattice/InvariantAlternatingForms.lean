@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Reflection
+import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Reflection
 import TauCeti.LinearAlgebra.Alternating.RowOperation
 import TauCeti.LinearAlgebra.Determinant.Basic
 import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Proper
+public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Group
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Invariant alternating forms of an integral lattice

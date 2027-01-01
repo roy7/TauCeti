@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import TauCeti.Analysis.Normed.Algebra.Sympathetic.VectorSpace
 import Mathlib.Algebra.Category.ModuleCat.Biproducts
-import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.CategoryTheory.Preadditive.FunctorCategory
 
 /-!

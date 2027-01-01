@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LocalLimit.Lattice.Basic
+import TauCeti.Probability.LocalLimit.Lattice.Basic
 import TauCeti.Analysis.Bochner.CharFun.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.PowerScaling
 import TauCeti.Analysis.SpecificLimits.Normed
@@ -22,6 +22,9 @@ import TauCeti.Probability.LocalLimit.Analytic
 import TauCeti.Probability.LocalLimit.CharFun
 import TauCeti.Probability.Moments.AbsThird
 import TauCeti.Probability.Moments.WeakConvergence
+public import TauCeti.Probability.LocalLimit.MaximalSpan.One
+import TauCeti.Probability.Distributions.Gaussian.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # The local limit theorem for triangular arrays of integer laws

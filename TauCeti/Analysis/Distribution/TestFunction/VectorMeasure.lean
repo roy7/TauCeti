@@ -10,6 +10,7 @@ public import Mathlib.MeasureTheory.VectorMeasure.Integral
 import TauCeti.Analysis.Distribution.TestFunction.Approximation
 import TauCeti.Analysis.Distribution.TestFunction.Integral
 import TauCeti.MeasureTheory.VectorMeasure.Uniqueness
+import TauCeti.MeasureTheory.VectorMeasure.ScalarIntegral
 
 /-!
 # Scalar measures are determined by their integrals of test functions

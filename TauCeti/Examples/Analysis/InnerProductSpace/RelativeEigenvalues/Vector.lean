@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.RelativeEigenvalues.Vector
 public import Mathlib.Analysis.InnerProductSpace.PiL2
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Examples: eigenvalue vectors relative to a non-standard metric on `ℂ²`

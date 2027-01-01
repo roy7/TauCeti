@@ -11,13 +11,14 @@ public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.LinearAlgebra.Matrix.Bilinear
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.Analysis.Normed.Operator.Banach
-public import TauCeti.Analysis.Complex.Laurent.Expansion
+import TauCeti.Analysis.Complex.Laurent.Expansion
 import TauCeti.Analysis.SpecificLimits.Normed
 import TauCeti.Analysis.Normed.Operator.WeightedSequence
 import TauCeti.LinearAlgebra.Matrix.Resonance
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 public import TauCeti.Topology.Algebra.Module.Matrix
+public import TauCeti.Analysis.Complex.Laurent.Series
 
 /-!
 # Single-block holomorphic q-difference solver on `ℂˣ`

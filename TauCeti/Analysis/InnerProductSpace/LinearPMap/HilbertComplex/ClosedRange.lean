@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedRange
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedRange
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.HilbertComplex.Laplacian
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint
 
 /-!
 # Closed ranges in a Hilbert complex whose Laplacian has closed range

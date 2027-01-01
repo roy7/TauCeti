@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.HomExtension
+import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.HomExtension
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.Section
+public import Mathlib.Topology.VectorBundle.Hom
+public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Fibrewise operations of the endomorphisms of a vector bundle

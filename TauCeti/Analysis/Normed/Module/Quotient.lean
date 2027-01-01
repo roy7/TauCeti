@@ -12,6 +12,10 @@ public import Mathlib.Analysis.Normed.Operator.Banach
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Quotient
 public import Mathlib.Topology.Algebra.SeparationQuotient.Basic
 import TauCeti.Analysis.Normed.Operator.RingOpNorm
+import TauCeti.Analysis.Normed.Group.Quotient
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.Normed.Group.Quotient
 
 /-!
 # Norm estimates on quotient modules

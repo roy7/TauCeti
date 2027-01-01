@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Class
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle
-public import TauCeti.Topology.VectorBundle.Complex.Orientation
-public import TauCeti.Topology.VectorBundle.Complex.Subbundle
+import TauCeti.Topology.VectorBundle.Complex.Orientation
+import TauCeti.Topology.VectorBundle.Complex.Subbundle
 import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Metric
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.CompatibleMetric
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Complex negative and positive normal bundles of Morse–Bott functions

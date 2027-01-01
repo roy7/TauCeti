@@ -5,9 +5,10 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Splits
+import TauCeti.Algebra.Polynomial.Splits
 public import Mathlib.RingTheory.Localization.BaseChange
 public import Mathlib.RingTheory.PolynomialAlgebra
+public import Mathlib.Algebra.Polynomial.Splits
 
 /-!
 # Units after localizing split polynomials and extending a domain

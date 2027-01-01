@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.QuasiIso
-public import TauCeti.AlgebraicTopology.Singular.Additivity
+import TauCeti.AlgebraicTopology.Singular.Additivity
 public import TauCeti.Geometry.Manifold.SmoothSingular.Basic
 import TauCeti.AlgebraicTopology.SimplicialSet.Subcomplex
 import TauCeti.CategoryTheory.Subfunctor.Coproduct
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coproduct
+public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.Basic
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
 
 /-!
 # Additivity of smooth singular chains over disjoint open sets

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Connectivity.Menger.CutValue
-public import TauCeti.Combinatorics.Network.MinimumCut.GomoryHu
+import TauCeti.Combinatorics.Graph.Connectivity.Menger.CutValue
+import TauCeti.Combinatorics.Network.MinimumCut.GomoryHu
 import TauCeti.Combinatorics.SimpleGraph.Finite
+public import TauCeti.Combinatorics.Network.MinimumCut.CutTree
+public import TauCeti.Combinatorics.Graph.Connectivity.CutCapacity
+public import TauCeti.Combinatorics.Graph.Connectivity.EdgeConnectivity
 
 /-!
 # Cut trees for weighted multigraphs

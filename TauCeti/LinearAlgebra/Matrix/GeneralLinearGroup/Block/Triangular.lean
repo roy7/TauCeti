@@ -12,14 +12,18 @@ public import Mathlib.RingTheory.Ideal.Quotient.Defs
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
 public import TauCeti.LinearAlgebra.Matrix.LDU
-public import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
+import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 public import TauCeti.LinearAlgebra.Matrix.Block.DiagonalPart
-public import TauCeti.LinearAlgebra.Matrix.Triangular
-public import TauCeti.Algebra.Module.Submodule.Pointwise
+import TauCeti.LinearAlgebra.Matrix.Triangular
+import TauCeti.Algebra.Module.Submodule.Pointwise
 import TauCeti.LinearAlgebra.Matrix.Diagonal
-public import TauCeti.Data.Set.BoolIndicator
+import TauCeti.Data.Set.BoolIndicator
 import TauCeti.LinearAlgebra.Matrix.Block
 import TauCeti.LinearAlgebra.Matrix.RaisesDegree.SpanFiltration
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Block triangular, unitriangular, Levi, and parahoric subgroups of `GL n R`

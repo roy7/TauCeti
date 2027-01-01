@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Group.Action.Sigma
 public import Mathlib.FieldTheory.Galois.Infinite
 public import Mathlib.FieldTheory.IsSepClosed
 public import Mathlib.GroupTheory.GroupAction.Transitive
-public import TauCeti.Topology.Algebra.GroupAction.Discrete
+import TauCeti.Topology.Algebra.GroupAction.Discrete
 public import Mathlib.Topology.Algebra.Group.Quotient
 public import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
 import TauCeti.FieldTheory.Galois.OpenSubgroup

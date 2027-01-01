@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ContinuousMap.WeakLpNorm
+import TauCeti.Topology.ContinuousMap.WeakLpNorm
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 public import Mathlib.MeasureTheory.Measure.Regular
@@ -20,6 +20,8 @@ import TauCeti.Analysis.Normed.Order.PositiveLinearMap
 import TauCeti.MeasureTheory.Function.Lorentz.MixedDomination
 import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Compact
 import TauCeti.Topology.ContinuousMap.Compact
+public import TauCeti.Analysis.Normed.Lp.Weak.Basic
+public import Mathlib.Topology.ContinuousMap.Compact
 
 /-!
 # Pisier's domination theorem on `C(K)`

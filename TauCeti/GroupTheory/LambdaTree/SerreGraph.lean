@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Serre.Line
-public import TauCeti.Combinatorics.Quiver.Vertices
-public import TauCeti.GroupTheory.LambdaTree.GromovProduct
+import TauCeti.Combinatorics.Quiver.Vertices
+import TauCeti.GroupTheory.LambdaTree.GromovProduct
 public import Mathlib.Data.List.GetD
+public import TauCeti.GroupTheory.LambdaTree.Basic
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # Simplicial trees and `ℤ`-trees

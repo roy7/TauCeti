@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.EReal.Operations
-public import TauCeti.MeasureTheory.Integral.Bochner.Basic
+import TauCeti.Data.EReal.Operations
+import TauCeti.MeasureTheory.Integral.Bochner.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.Cost.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.Clipping
 

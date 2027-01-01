@@ -6,11 +6,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Algebra.GroupAction.DiagonalOrbits
-public import TauCeti.Geometry.Manifold.Instances.Quotient
-public import TauCeti.Geometry.Manifold.Instances.Sphere.IntUnitsAction
-public import TauCeti.Geometry.Manifold.Algebra.SMul.IntUnitsReal
+import TauCeti.Geometry.Manifold.Instances.Quotient
+import TauCeti.Geometry.Manifold.Instances.Sphere.IntUnitsAction
+import TauCeti.Geometry.Manifold.Algebra.SMul.IntUnitsReal
 import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
 import TauCeti.Topology.Covering.Quotient
+public import TauCeti.Analysis.Normed.Module.Ball.IntUnitsAction
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import Mathlib.Geometry.Manifold.Instances.Sphere
 
 /-!
 # The antipodal sphere-line quotient

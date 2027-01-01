@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Stack.Compare
+import TauCeti.Geometry.RealAlgebraic.Stack.Compare
 public import TauCeti.Geometry.RealAlgebraic.Stack.Root.Index
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Comparing indexed roots across the base of a delineation

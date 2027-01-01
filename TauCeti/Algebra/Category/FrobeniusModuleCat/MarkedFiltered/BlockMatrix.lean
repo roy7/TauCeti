@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.MarkedFiltered.Basic
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Basic
+import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Basic
 public import TauCeti.CategoryTheory.Limits.Shapes.ZeroMorphisms
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Block.LeadingBlocks
 public import TauCeti.LinearAlgebra.Matrix.Block.Leading
@@ -14,6 +14,11 @@ import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
 import TauCeti.LinearAlgebra.Matrix.ToLin
 import TauCeti.CategoryTheory.Exact.KernelCokernelPair
 public import TauCeti.Order.Fin.Basic
+import TauCeti.LinearAlgebra.ExtendByZero
+public import TauCeti.LinearAlgebra.Matrix.Block
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Block-matrix models for marked filtered Frobenius modules

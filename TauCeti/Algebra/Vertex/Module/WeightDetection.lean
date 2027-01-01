@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Vertex.Module.Ordinary.Basic
 public import TauCeti.Algebra.Vertex.Module.Simple
 public import Mathlib.Order.RelSeries
 import TauCeti.Algebra.Vertex.Module.KernelImage
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Simple subquotients of ordinary modules and weight detection

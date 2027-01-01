@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.SpectralSequence.Bicomplex.Basic
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Edge
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Edge
+public import TauCeti.Algebra.Homology.SpectralObject.Edge
+import TauCeti.Algebra.Homology.SpectralObject.PageHomology
 
 /-!
 # The edge map of the spectral sequence of a first-quadrant bicomplex

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.Tower.LimitTopology
 public import TauCeti.NumberTheory.LocalField.Norm.PrincipalUnits
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Norm-compatible families of principal units

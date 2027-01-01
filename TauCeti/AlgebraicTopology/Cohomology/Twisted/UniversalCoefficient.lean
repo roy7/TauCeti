@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.HomologicalComplex.Projective.Dimension
-public import TauCeti.Algebra.Homology.UniversalCoefficient.Naturality
+import TauCeti.Algebra.Homology.UniversalCoefficient.Naturality
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Kronecker
+public import TauCeti.Algebra.Homology.UniversalCoefficient.Basic
+public import TauCeti.Algebra.Homology.Split
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The universal coefficient theorem for singular cohomology with local coefficients

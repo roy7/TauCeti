@@ -7,7 +7,8 @@ module
 
 public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
 public import Mathlib.RingTheory.MvPolynomial.Ideal
-public import TauCeti.RingTheory.MvPolynomial.Ideal
+import TauCeti.RingTheory.MvPolynomial.Ideal
+public import Mathlib.RingTheory.Noetherian.Defs
 
 /-!
 # Local and non-Noetherian quotients of polynomial rings

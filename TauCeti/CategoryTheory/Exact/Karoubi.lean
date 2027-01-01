@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.Biproduct
+import TauCeti.CategoryTheory.Exact.Biproduct
 public import TauCeti.CategoryTheory.Exact.Functor
 public import TauCeti.CategoryTheory.Idempotents.Karoubi
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Retract
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Retract
 import TauCeti.CategoryTheory.Retract.Biproduct
 
 /-!

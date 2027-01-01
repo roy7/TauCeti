@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Basic
-public import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.IntegralWeight
-public import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Isogeny
+import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Basic
+import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.IntegralWeight
+import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Isogeny
 public import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Tempered
 import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Eigenvalue
 import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Isogeny
 import TauCeti.Algebra.Group.Hom.Powers
+public import TauCeti.Algebra.AlgebraicGroup.Isogeny.Basic
 
 /-!
 # Integral weights of lifts of the semisimplification of a parameter

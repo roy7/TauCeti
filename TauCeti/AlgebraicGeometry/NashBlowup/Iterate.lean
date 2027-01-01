@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.NashBlowup.Setting
+import TauCeti.AlgebraicGeometry.NashBlowup.Setting
 public import TauCeti.AlgebraicGeometry.Scheme.CopointedIterate
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.Composition
+public import TauCeti.AlgebraicGeometry.NashBlowup.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Nash iteration

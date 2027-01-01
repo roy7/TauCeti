@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Probability.MarkovChain.DirichletForm
 public import TauCeti.Probability.MarkovChain.Examples.RandomTransposition.Basic
-public import TauCeti.Probability.MarkovChain.RandomWalk
+import TauCeti.Probability.MarkovChain.RandomWalk
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.Probability.FiniteGroup.Comparison
 

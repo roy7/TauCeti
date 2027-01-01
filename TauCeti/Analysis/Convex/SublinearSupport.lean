@@ -10,6 +10,7 @@ import Mathlib.Analysis.InnerProductSpace.Completion
 import Mathlib.Topology.Algebra.SeparationQuotient.FiniteDimensional
 import TauCeti.Analysis.Convex.Cone.Extension
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Sum
+import Mathlib.Analysis.InnerProductSpace.Dual
 
 /-!
 # The convex set with a given sublinear support function

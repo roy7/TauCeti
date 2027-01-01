@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Young.Frobenius.Sets
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The Young diagram with a given list of Frobenius coordinates

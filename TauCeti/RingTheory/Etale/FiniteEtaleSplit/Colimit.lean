@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.LocallyConstant.Algebra
-public import TauCeti.Algebra.Colimit.FinitePresentation
-public import TauCeti.RingTheory.Etale.DirectLimit
+import TauCeti.Algebra.Colimit.FinitePresentation
+import TauCeti.RingTheory.Etale.DirectLimit
 public import TauCeti.RingTheory.Etale.FiniteEtaleSplit.Basic
+import TauCeti.RingTheory.Etale.NoetherianDescent
+public import Mathlib.Algebra.Colimit.Ring
 
 /-!
 # Filtered colimits of rings without nonsplit finite étale covers

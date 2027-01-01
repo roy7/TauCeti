@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Probability.GaltonWatson.GenerationSize
-public import TauCeti.Probability.GaltonWatson.BranchingNumber
+import TauCeti.Probability.GaltonWatson.BranchingNumber
 import TauCeti.Probability.Percolation.Tree.KAryTree
+public import TauCeti.Probability.Percolation.Tree.Basic
+public import TauCeti.Probability.GaltonWatson.Tree
+public import TauCeti.Combinatorics.Tree.BranchingNumber
 
 /-!
 # The critical probability and growth of some Bienaymé–Galton–Watson trees

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DifferentialForm.Coordinates
-public import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+import TauCeti.Analysis.Calculus.DifferentialForm.Coordinates
+import TauCeti.MeasureTheory.Measure.Haar.OfBasis
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.MeasureTheory.Integral.IntegrableOn
 public import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Specializations
@@ -14,6 +14,8 @@ import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 import TauCeti.Analysis.Calculus.DifferentialForm.Regularity
 import TauCeti.Analysis.Calculus.DifferentialForm.Wedge
 import TauCeti.MeasureTheory.Integral.DivergenceTheorem.CompactSupport
+public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Compactly supported exact top forms on a vector space

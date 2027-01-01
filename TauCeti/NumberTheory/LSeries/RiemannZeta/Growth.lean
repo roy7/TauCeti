@@ -19,6 +19,7 @@ import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Growth
 import TauCeti.NumberTheory.LSeries.RiemannZeta.Bounds
 import TauCeti.NumberTheory.LSeries.RiemannZeta.FunctionalEquation
 import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.NearOne
+import TauCeti.Analysis.SpecialFunctions.Gamma.LogDeriv
 
 /-!
 # Growth of the pole-removed Riemann zeta function

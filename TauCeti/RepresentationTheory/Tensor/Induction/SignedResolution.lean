@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.PiTensorProduct.SignedDifferential
 public import TauCeti.RepresentationTheory.Tensor.Induction.Resolution
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The signed differential of a tensor-induced resolution

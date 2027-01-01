@@ -8,6 +8,7 @@ module
 public import Mathlib.Data.ZMod.Basic
 public import TauCeti.Combinatorics.Young.Abacus.Basic
 import Mathlib.Tactic.Linarith
+public import TauCeti.Combinatorics.Young.Diagram
 
 /-!
 # Residue counts, weights and cores of Young diagrams

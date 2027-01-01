@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ProjectiveCover.Existence
-public import TauCeti.RingTheory.KrullSchmidt.Cancellation
+import TauCeti.Algebra.Module.ProjectiveCover.Existence
+import TauCeti.RingTheory.KrullSchmidt.Cancellation
+public import Mathlib.RingTheory.FiniteLength
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Surjections from a projective module over a semiprimary ring

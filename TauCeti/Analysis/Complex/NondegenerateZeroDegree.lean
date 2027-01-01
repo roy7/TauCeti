@@ -14,6 +14,7 @@ import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Topology.Circle.Degree.Disc
 import TauCeti.Topology.Circle.Normalize
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.RegularValue
 
 /-!
 # The degree of a planar map around a nondegenerate zero

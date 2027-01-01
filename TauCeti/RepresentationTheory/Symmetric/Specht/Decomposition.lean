@@ -5,17 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.AsAlgebraHom
-public import TauCeti.RepresentationTheory.OfModule
+import TauCeti.RepresentationTheory.AsAlgebraHom
+import TauCeti.RepresentationTheory.OfModule
 public import TauCeti.RepresentationTheory.QuasiIdempotent
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Character
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Character
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Orthogonality
+import TauCeti.RepresentationTheory.Symmetric.Specht.Character
+import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Character
+import TauCeti.RepresentationTheory.Symmetric.Specht.Orthogonality
 
 import Mathlib.LinearAlgebra.DirectSum.Basis
 import Mathlib.LinearAlgebra.DirectSum.Finite
 import TauCeti.LinearAlgebra.LinearMap.Range
 import TauCeti.LinearAlgebra.TensorProduct.Separation
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Complex
+import Mathlib.RingTheory.PicardGroup
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Young-symmetrizer decomposition of a representation of the symmetric group

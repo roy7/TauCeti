@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Stallings.Folded
-public import TauCeti.GroupTheory.FreeGroup.Computability
+import TauCeti.GroupTheory.FreeGroup.Computability
+import TauCeti.Computability.Primrec.List
+public import Mathlib.Computability.Primrec.List
 
 /-!
 # Primitive-recursive membership in finite Stallings graphs

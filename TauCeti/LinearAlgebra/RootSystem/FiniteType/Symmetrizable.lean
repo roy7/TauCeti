@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Cartan.Symmetrizable
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classification
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Indecomposable
+import TauCeti.LinearAlgebra.Matrix.Cartan.Symmetrizable
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classification
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Indecomposable
 public import TauCeti.LinearAlgebra.RootSystem.LacingNumber
 
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.Dynkin
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.Irreducible
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Basic
 
 /-!
 # Symmetrizers of indecomposable finite-type Cartan matrices

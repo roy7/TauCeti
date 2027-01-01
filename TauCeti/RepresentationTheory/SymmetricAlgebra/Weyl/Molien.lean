@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.ActsBy
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Molien
-public import TauCeti.RepresentationTheory.Weyl.Reflections
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Molien
+import TauCeti.RepresentationTheory.Weyl.Reflections
 import TauCeti.LinearAlgebra.Charpoly.Dual
 import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
 import TauCeti.RepresentationTheory.SymmetricAlgebra.Degrees
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+public import Mathlib.RingTheory.MvPowerSeries.Inverse
+public import Mathlib.RingTheory.PowerSeries.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity
 
 /-!
 # Molien's formula for a Weyl group, and degrees from the Cartan matrix

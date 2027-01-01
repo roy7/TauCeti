@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Multiplier.Basic
-public import TauCeti.Analysis.Fourier.Partition
+import TauCeti.Analysis.Fourier.Partition
 public import TauCeti.MeasureTheory.Measure.Lebesgue.DyadicCube.Whitney
 import Mathlib.MeasureTheory.Function.LpSpace.Complete
+import TauCeti.Analysis.Fourier.Continuous
 
 /-!
 # Reconstructing multipliers from Whitney cubes

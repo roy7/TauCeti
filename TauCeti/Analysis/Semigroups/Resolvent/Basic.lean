@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Semigroups.Generator.Basic
-public import TauCeti.Analysis.Semigroups.ExponentialShift
+import TauCeti.Analysis.Semigroups.ExponentialShift
 import TauCeti.Analysis.LaplaceTransform.Real
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
 import TauCeti.MeasureTheory.Integral.Exp.Decay
 public import Mathlib.MeasureTheory.Integral.ExpDecay
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 public import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+public import TauCeti.Analysis.Semigroups.GrowthBound
 
 /-!
 # Laplace-transform resolvents of strongly continuous semigroups

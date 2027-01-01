@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Quaternion.AffineFace
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.UnitCube
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.UnitCube
+public import TauCeti.Geometry.Manifold.Orientation.UnitCube
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Affine face integrals as integrals of top forms

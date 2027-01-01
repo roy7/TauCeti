@@ -12,6 +12,12 @@ import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.ClosedSurface
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Conformal
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.CompatibleMetric
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The compatible hyperbolic metric on a compact Riemann surface

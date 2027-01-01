@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Function.StronglyMeasurable.Basic
 public import Mathlib.Order.Setoid.Partition
-public import TauCeti.MeasureTheory.MeasurableSpace.CountablyGenerated
+import TauCeti.MeasureTheory.MeasurableSpace.CountablyGenerated
 
 /-!
 # Measurable atoms of finite σ-algebras

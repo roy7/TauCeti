@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Basic
-public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
+import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 
 /-!
 # Restriction of scalars of derivation self-extensions

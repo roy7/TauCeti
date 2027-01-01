@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Comma.StructuredArrow.Basic
 public import Mathlib.CategoryTheory.Groupoid
 public import Mathlib.CategoryTheory.SingleObj
-public import TauCeti.CategoryTheory.Groupoid.Basic
+import TauCeti.CategoryTheory.Groupoid.Basic
 public import TauCeti.CategoryTheory.Groupoid.Mass.Basic
 
 import Mathlib.Algebra.BigOperators.Field

@@ -7,9 +7,9 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Tangent
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.RootSpace
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Subgroup
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Map
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Subgroup
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Map
 
 /-!
 # Differential of a matrix root subgroup

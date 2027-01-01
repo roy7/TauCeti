@@ -6,7 +6,9 @@ Authors: Jin-Cheng Guu
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Chart
-public import TauCeti.Geometry.Manifold.PLGroupoid.Transport
+import TauCeti.Geometry.Manifold.PLGroupoid.Transport
+public import TauCeti.Geometry.Manifold.PLGroupoid.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # PL structure in collar coordinates

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.Isometry
-public import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.OutwardUnitNormal
+import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.Isometry
+import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.OutwardUnitNormal
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.LeviCivita
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.LeviCivita
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.VectorSpace
+public import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.Basic
+import TauCeti.Geometry.Manifold.VectorField.Regularity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The second fundamental form of the unit sphere bounding the closed unit ball

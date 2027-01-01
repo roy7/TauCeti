@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Projectivization.LineBundle
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.EulerNumber.Complex.LineSum
+import TauCeti.Geometry.Manifold.VectorBundle.Section.EulerNumber.Complex.LineSum
 import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Linearization
+public import TauCeti.AlgebraicTopology.Cohomology.Cup.DegreeTwo
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+public import TauCeti.Geometry.Manifold.Complex.Orientation
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The hyperplane class of complex projective space

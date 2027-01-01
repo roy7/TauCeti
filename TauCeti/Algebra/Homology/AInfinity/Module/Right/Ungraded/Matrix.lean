@@ -17,6 +17,8 @@ import TauCeti.Data.Matrix.Update
 import TauCeti.LinearAlgebra.Multilinear.Comp.Split
 import TauCeti.LinearAlgebra.Pi.Prod
 import TauCeti.LinearAlgebra.TensorAlgebra.MatrixPower
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The matrix module of an ungraded `A∞` right module

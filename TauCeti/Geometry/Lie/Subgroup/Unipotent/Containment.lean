@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.Unipotent.Maximal
-public import TauCeti.Topology.Algebra.Algebra.Nilpotent
+import TauCeti.Topology.Algebra.Algebra.Nilpotent
 import TauCeti.RepresentationTheory.Unipotent.NormalJoin
 import TauCeti.Topology.ContinuousOn.Image2
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Normalizers of maximal unipotent subgroups

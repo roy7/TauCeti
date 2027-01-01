@@ -11,6 +11,7 @@ import TauCeti.Algebra.Lie.Weights.Basic
 import TauCeti.Algebra.Lie.Weights.Killing
 import TauCeti.Algebra.Lie.Weights.Sl2System
 import TauCeti.LinearAlgebra.RootSystem.Basic
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # Serre systems in a split semisimple Lie algebra

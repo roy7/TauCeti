@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Order
-public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.DeterminantOne
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Order
+import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.DeterminantOne
 public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.PointsFunctor
 
 /-!

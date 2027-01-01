@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Idempotents.Lifting.Integral
+import TauCeti.RingTheory.Idempotents.Lifting.Integral
 public import Mathlib.Algebra.DirectSum.Internal
 public import Mathlib.RingTheory.IntegralClosure.Algebra.Basic
 

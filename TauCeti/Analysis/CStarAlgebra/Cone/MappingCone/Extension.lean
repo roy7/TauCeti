@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Cone.MappingCone.Basic
-public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Basic
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Basic
 import TauCeti.Algebra.Algebra.Unitization.Matrix
 import TauCeti.Analysis.CStarAlgebra.ContinuousMap.ZeroAtInfty
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The mapping cone of the first map of an extension

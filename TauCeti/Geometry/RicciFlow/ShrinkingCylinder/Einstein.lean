@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.RicciFlow.ShrinkingCylinder.Basic
 public import TauCeti.Geometry.RicciFlow.Einstein
 import TauCeti.Algebra.Order.Field.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The shrinking cylinder as a translated Einstein flow

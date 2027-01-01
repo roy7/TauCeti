@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Four
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Four
 -- Private: the conjugation lemma for units, conjugation by homogeneous units, the Clifford-group
 -- characterization of the Lipschitz group, the reversal calculus on odd elements in dimension five,
 -- the volume element, the orthogonal basis, the vanishing of central vectors and the dichotomy for
@@ -17,6 +17,9 @@ import TauCeti.LinearAlgebra.CliffordAlgebra.Vectors.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalBasis
 import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Units
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.EvenUnitary
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Spin group in dimensions one to five

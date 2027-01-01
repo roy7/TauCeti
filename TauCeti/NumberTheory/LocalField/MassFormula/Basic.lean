@@ -7,7 +7,7 @@ module
 
 public import Mathlib.FieldTheory.SeparableClosure
 public import TauCeti.NumberTheory.LocalField.Discriminant.Height
-public import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
+import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
 public import TauCeti.NumberTheory.LocalField.Unramified.Maximal
 
 /-!

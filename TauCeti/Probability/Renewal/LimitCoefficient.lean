@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Renewal.Equation
-public import TauCeti.Probability.Renewal.LocalBound
+import TauCeti.Probability.Renewal.Equation
+import TauCeti.Probability.Renewal.LocalBound
+public import TauCeti.Probability.Renewal.Measure
 
 /-!
 # Constant local renewal limits

@@ -10,6 +10,35 @@ import TauCeti.NumberTheory.Padics.Measure.ExtendCoefficients.BaseChange
 import TauCeti.NumberTheory.Padics.Measure.ExtendCoefficients.Clopen
 import TauCeti.NumberTheory.Padics.Measure.IntegralUnitBall
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.Topology.ContinuousMap.AutomaticContinuity
+import TauCeti.NumberTheory.Padics.Measure.CoefficientRestriction
+import TauCeti.NumberTheory.Padics.Measure.MahlerDuality
+import TauCeti.Analysis.Normed.Group.NullFamily
+import TauCeti.Topology.Order.OrderClosed
+import TauCeti.Topology.ContinuousMap.Bounded.FiniteSupport
+import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Huber.RingOfDefinition
+import TauCeti.Analysis.Normed.Ring.UnitBall
+import TauCeti.RingTheory.Huber.ZeroSequenceOfUnits
+import TauCeti.Algebra.Ring.Submonoid
+import TauCeti.Analysis.SpecialFunctions.Log.Base
+import TauCeti.Analysis.Normed.Unbundled.SmoothingSeminorm
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.Analysis.Normed.Ring.MulUnit
+import TauCeti.Analysis.Normed.Ring.Units
+import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
+import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Topology.Algebra.IsOpenUnits
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.ConnectedComponents
+import TauCeti.Topology.PathComponent
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
 
 /-!
 # Arithmetic examples of coefficient extension

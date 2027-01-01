@@ -10,6 +10,10 @@ public import TauCeti.Algebra.Lie.Multiplicity
 import TauCeti.Algebra.Lie.HighestWeight.Irreducible
 import TauCeti.Algebra.Lie.Submodule.Atom
 import TauCeti.Algebra.Lie.Weights.Eigenvector
+import TauCeti.Algebra.Lie.HighestWeight.Module
+import TauCeti.Algebra.Lie.Schur
+import TauCeti.Algebra.Lie.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Endomorphisms of split highest-weight modules

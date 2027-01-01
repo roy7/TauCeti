@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.FiniteField
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.FiniteField
 public import TauCeti.FieldTheory.FunctionField.Zeta.Basic
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.FieldTheory.FunctionField.Place.BoundedDegree
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Fibre
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Point counts of constant field extensions

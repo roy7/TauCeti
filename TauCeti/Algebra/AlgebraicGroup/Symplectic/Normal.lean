@@ -5,13 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Center
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Basic
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.Center
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Separation
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.Smooth
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Simple
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Perfect
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Central.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Proper normal subgroups of the symplectic group

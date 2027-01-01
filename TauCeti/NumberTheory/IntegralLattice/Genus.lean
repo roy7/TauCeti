@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.IntegralLattice.Localization.Operations
-public import TauCeti.NumberTheory.IntegralLattice.Localization.Unimodular
-public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
-public import TauCeti.LinearAlgebra.IntegralLattice.Signature
+import TauCeti.NumberTheory.IntegralLattice.Localization.Operations
+import TauCeti.NumberTheory.IntegralLattice.Localization.Unimodular
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
+import TauCeti.LinearAlgebra.IntegralLattice.Signature
 public import TauCeti.LinearAlgebra.IntegralLattice.Ideals
 public import Mathlib.Data.Nat.PrimeFin
 import Mathlib.Data.Int.Associated
@@ -16,6 +16,9 @@ import TauCeti.NumberTheory.IntegralLattice.Localization.Ideals
 import TauCeti.LinearAlgebra.BilinearForm.Characteristic
 import TauCeti.LinearAlgebra.BilinearForm.Isometry.Basic
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+public import TauCeti.NumberTheory.IntegralLattice.Localization.Basic
+public import TauCeti.LinearAlgebra.IntegralLattice.Scaling
+public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Group
 
 /-!
 # The genus of an integral lattice

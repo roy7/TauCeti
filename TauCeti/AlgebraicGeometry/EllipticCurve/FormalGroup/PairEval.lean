@@ -5,9 +5,9 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Add.Unit
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Add.Unit
 public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Eval
-public import TauCeti.RingTheory.MvPowerSeries.Substitution
+import TauCeti.RingTheory.MvPowerSeries.Substitution
 -- Proof-only: supplies `MvPowerSeries.aeval_rename`, the transport of an evaluation along a
 -- renaming, named in no statement here.
 import TauCeti.RingTheory.MvPowerSeries.Rename
@@ -19,6 +19,9 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Add.PairSubst
 import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Add.Inverse
 -- Proof-only: supplies the series-level associativity `F(F(z₁,z₂),z₃) = F(z₁,F(z₂,z₃))`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Add.Assoc
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Add.Series
+import TauCeti.RingTheory.MvPowerSeries.Evaluation.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 
 /-!
 # Evaluating the chord construction at a pair of parameters

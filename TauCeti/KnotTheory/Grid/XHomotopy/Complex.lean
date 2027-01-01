@@ -11,7 +11,11 @@ public import Mathlib.Algebra.Homology.Homotopy
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import TauCeti.KnotTheory.Grid.Chain.Complex
 public import TauCeti.KnotTheory.Grid.Diagram.Components
-public import TauCeti.KnotTheory.Grid.XHomotopy.Annulus
+import TauCeti.KnotTheory.Grid.XHomotopy.Annulus
+public import TauCeti.KnotTheory.Grid.XHomotopy.Basic
+import TauCeti.KnotTheory.Grid.Differential.Square.Zero
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Multiplication by the grid variables is homotopic along a link component

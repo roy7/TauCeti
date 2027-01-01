@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AffineSpace.Simplex
-public import TauCeti.AlgebraicGeometry.Chow.Cubical.Basic
+import TauCeti.AlgebraicGeometry.Chow.Cubical.Basic
 import TauCeti.AlgebraicGeometry.Fibers.Dimension.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
 import TauCeti.Order.Fin.Induction
+public import TauCeti.AlgebraicGeometry.Chow.Basic
+import TauCeti.Topology.LocallyFinsupp.Supported
+import TauCeti.AlgebraicGeometry.AffineSpace.Basic
 
 /-!
 # Face-admissible cycles on algebraic simplices

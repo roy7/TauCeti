@@ -6,14 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz.Eigenspace
-public import TauCeti.Analysis.Normed.Operator.Compact.SpectralProjection
+import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz.Eigenspace
+import TauCeti.Analysis.Normed.Operator.Compact.SpectralProjection
 import TauCeti.Analysis.Normed.Algebra.Spectrum
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.Analysis.Normed.Operator.NilpotentPerturbation
 import TauCeti.Analysis.Normed.Operator.Restrict
 import TauCeti.Data.Set.Basic
-import TauCeti.Topology.Algebra.Module.Trace
+public import TauCeti.Topology.Algebra.Module.Trace
+public import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz.Continuity
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Eigenvalue errors in the spectral approximation of an operator

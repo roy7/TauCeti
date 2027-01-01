@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.Sequence.FiniteSlopeMultiset
-public import TauCeti.Analysis.Convex.Sequence.Minkowski.Face
+import TauCeti.Analysis.Convex.Sequence.Minkowski.Face
+public import TauCeti.Analysis.Convex.Sequence.Minkowski.Basic
 
 /-!
 # Minkowski sums of finite slope data

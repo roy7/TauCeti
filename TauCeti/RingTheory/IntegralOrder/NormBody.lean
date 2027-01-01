@@ -18,6 +18,8 @@ import TauCeti.LinearAlgebra.TensorProduct.Basis
 import TauCeti.MeasureTheory.Group.GeometryOfNumbers
 import TauCeti.RingTheory.Discriminant.Equiv
 import TauCeti.RingTheory.NormTrace.BaseChange
+import TauCeti.RingTheory.Semisimple.Trace.Form
+import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # The regular norm body of a rational algebra

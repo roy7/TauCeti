@@ -12,6 +12,9 @@ public import Mathlib.RingTheory.Valuation.ValuationRing
 import TauCeti.AlgebraicGeometry.AbelianScheme.UnramifiedTorsion
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.ValuativeCriterion
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Inertia fixes the division points of an abelian scheme

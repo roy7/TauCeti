@@ -7,6 +7,8 @@ module
 
 public import TauCeti.KnotTheory.Grid.Rectangle.Relabeling
 public import TauCeti.KnotTheory.Grid.Unblocked
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The unblocked and fully blocked grid differentials under the half-turn

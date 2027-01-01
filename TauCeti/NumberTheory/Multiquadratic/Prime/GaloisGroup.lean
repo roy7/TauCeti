@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Multiquadratic.Galois.Group
-public import TauCeti.NumberTheory.Multiquadratic.Prime.Radicands
+import TauCeti.NumberTheory.Multiquadratic.Prime.Radicands
+public import Mathlib.Analysis.Real.Sqrt
 
 /-!
 # The Galois group of a prime-radicand multiquadratic field

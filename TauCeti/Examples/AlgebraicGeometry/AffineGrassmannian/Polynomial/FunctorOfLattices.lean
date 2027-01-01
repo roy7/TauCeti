@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Polynomial.FunctorOfLattices
+import TauCeti.AlgebraicGeometry.AffineGrassmannian.Polynomial.FunctorOfLattices
+public import Mathlib.Algebra.Polynomial.Degree.Defs
 
 /-!
 # Checks for the polynomial Beilinson–Drinfeld Grassmannian of `GL_n`

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyForm.HyperplaneReflection
-public import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.Basic
+import TauCeti.Analysis.PDE.EnergyForm.HyperplaneReflection
+import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.Basic
 import TauCeti.Data.ENNReal.Inv
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.W1p.HyperplaneReflection
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Hölder continuity of the gradient up to a flat boundary

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Basic
+import TauCeti.Geometry.Manifold.DeRham.Basic
 public import TauCeti.Geometry.Manifold.DifferentialForm.HomotopyOperator
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.ChernWeil.Basic
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Path
+import TauCeti.Topology.FiberBundle.Trivialization
 
 /-!
 # The Chern–Weil class does not depend on the connection

@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Haar.DistribChar
+import TauCeti.MeasureTheory.Measure.Haar.DistribChar
 public import TauCeti.MeasureTheory.Measure.Haar.MultHaar
-public import TauCeti.MeasureTheory.Constructions.Polish.Units
+import TauCeti.MeasureTheory.Constructions.Polish.Units
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
 import Mathlib.MeasureTheory.Constructions.HaarToSphere
 import TauCeti.MeasureTheory.Group.Units
 import Mathlib.MeasureTheory.Integral.CircleAverage
 import TauCeti.MeasureTheory.Integral.Circle.LIntegral
 import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # The multiplicative Haar measures of `ℝˣ` and `ℂˣ`

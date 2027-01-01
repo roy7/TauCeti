@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TotallyReal.Lagrangian
-public import TauCeti.LinearAlgebra.TotallyReal.Maslov.RealImage
+import TauCeti.LinearAlgebra.TotallyReal.Lagrangian
+import TauCeti.LinearAlgebra.TotallyReal.Maslov.RealImage
+public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Index
+public import TauCeti.LinearAlgebra.TotallyReal.Euclidean
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Deforming loops of totally real subspaces to Lagrangian loops

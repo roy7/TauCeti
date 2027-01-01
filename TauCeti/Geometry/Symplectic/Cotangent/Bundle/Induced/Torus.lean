@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.NormalForm.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
-public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.CharacterAction
-public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Slice
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.NormalForm.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.CharacterAction
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Slice
 import TauCeti.Analysis.Convex.LocalToGlobal.Operations
 import TauCeti.Analysis.LocallyConvex.Transpose
 import TauCeti.Geometry.Lie.Subgroup.Commutative
@@ -17,6 +17,12 @@ import TauCeti.GroupTheory.GroupAction.Hom
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Precomp
 import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Topology.OpenPartialHomeomorph.Germ
+public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Basic
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Model
+public import TauCeti.Analysis.Convex.LocalToGlobal
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Complex.Circle
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The local model of a proper Hamiltonian action of a torus

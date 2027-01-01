@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Projection
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.ExternalTensor
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.Spectrum
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SobolevH1.ExternalTensor
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Projection
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.ExternalTensor
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.Spectrum
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SobolevH1.ExternalTensor
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.ExternalTensor
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SobolevH1
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ExternalTensor
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Volume
+public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Riemannian
+public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Spectral truncation of the rough Laplacian on `H¹`

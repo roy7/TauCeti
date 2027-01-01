@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Strip.Jet
+import TauCeti.Analysis.Sobolev.Strip.Jet
 public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.Manifold
 import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.Manifold.W1p
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hamiltonian variations of Floer maps into a manifold on the strip

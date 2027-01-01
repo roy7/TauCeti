@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.Kneser
-public import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Basic
+import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Basic
 import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Toughness
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
+public import Mathlib.Combinatorics.SimpleGraph.Hamiltonian
 
 /-!
 # Hamiltonian vertex deletions and toughness of the Petersen graph

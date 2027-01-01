@@ -9,6 +9,7 @@ public import Mathlib.CategoryTheory.GradedObject.Monoidal
 public import Mathlib.CategoryTheory.Limits.Preserves.Basic
 import TauCeti.CategoryTheory.Limits.Pi
 import TauCeti.CategoryTheory.Limits.Preserves.Shapes.Products
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Tensoring with a graded object preserves colimits

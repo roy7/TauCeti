@@ -7,8 +7,8 @@ module
 
 public import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 public import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
-public import TauCeti.NumberTheory.LocalField.Frobenius.Basic
-public import TauCeti.NumberTheory.LocalField.Unramified.Criterion
+import TauCeti.NumberTheory.LocalField.Frobenius.Basic
+import TauCeti.NumberTheory.LocalField.Unramified.Criterion
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.Algebra.Group.Pow
 import TauCeti.FieldTheory.Galois.Basic
@@ -19,6 +19,9 @@ import TauCeti.GroupTheory.OrderOfElement.Basic
 import TauCeti.NumberTheory.Cyclotomic.Adjoin
 import TauCeti.NumberTheory.LocalField.Unramified.BaseChange
 import TauCeti.RingTheory.RootsOfUnity.Adjoin
+public import TauCeti.NumberTheory.LocalField.ResidueCorrespondence
+import TauCeti.NumberTheory.LocalField.Teichmuller
+public import TauCeti.NumberTheory.LocalField.Henselian
 
 /-!
 # Existence and uniqueness of unramified extensions

@@ -15,6 +15,7 @@ import TauCeti.Probability.LevyProcesses.PathLaw
 import TauCeti.Probability.LevyProcesses.StrongMarkov
 import TauCeti.Probability.Process.Indistinguishable
 import TauCeti.Probability.Process.SkorokhodSpace.IndepIncrements
+import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 
 /-!
 # Lévy processes as laws on the Skorokhod space

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Divisor.GlobalSections
-public import TauCeti.Geometry.Toric.Algebraic.Fan.Divisor.LineBundle
+import TauCeti.Geometry.Toric.Algebraic.Fan.Divisor.LineBundle
 import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
 import TauCeti.CategoryTheory.Thin
 

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.BackAndForth.Graph
-public import TauCeti.ModelTheory.Interpolation.Malitz
+import TauCeti.ModelTheory.BackAndForth.Graph
+import TauCeti.ModelTheory.Interpolation.Malitz
+public import TauCeti.ModelTheory.Infinitary.QuantifierClass
+public import TauCeti.ModelTheory.Infinitary.Satisfiability
+public import Mathlib.ModelTheory.Graph
 
 /-!
 # Examples: Malitz interpolation for `L_{ω₁ω}`

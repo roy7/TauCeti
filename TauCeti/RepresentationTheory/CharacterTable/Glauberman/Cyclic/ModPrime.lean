@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Cyclic.Transport
+import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Cyclic.Transport
 public import Mathlib.Algebra.CharP.Defs
 import Mathlib.Algebra.CharP.Reduced
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Subgroups
 import TauCeti.RepresentationTheory.CharacterTable.ModPrime
+public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Cyclic.Correspondence
+import TauCeti.RepresentationTheory.CharacterTable.Values
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The cyclic Glauberman correspondence modulo a prime

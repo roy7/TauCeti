@@ -12,11 +12,16 @@ public import Mathlib.RingTheory.LocalRing.Module
 public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
 public import Mathlib.RingTheory.Localization.BaseChange
 public import Mathlib.RingTheory.TensorProduct.Finite
-public import TauCeti.RingTheory.FittingIdeal.Generators
+import TauCeti.RingTheory.FittingIdeal.Generators
 import Mathlib.RingTheory.Etale.Kaehler
 import TauCeti.Algebra.Module.Projective.Complement
 import TauCeti.RingTheory.Ideal.TensorProduct
 import TauCeti.RingTheory.Kaehler.UnramifiedBase
+public import TauCeti.RingTheory.FittingIdeal.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.LinearAlgebra.Determinant.Basic
+import TauCeti.LinearAlgebra.Multilinear.Span
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Base change of Fitting ideals

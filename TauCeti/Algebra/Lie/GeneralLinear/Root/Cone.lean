@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Group.Submonoid.Operations
 public import Mathlib.Data.Matrix.Mul
-public import TauCeti.Algebra.Lie.GeneralLinear.TwoRho
+import TauCeti.Algebra.Lie.GeneralLinear.TwoRho
 import Mathlib.Algebra.BigOperators.Pi
 import Mathlib.Algebra.Group.Submonoid.BigOperators
 import Mathlib.Data.Fintype.Sort

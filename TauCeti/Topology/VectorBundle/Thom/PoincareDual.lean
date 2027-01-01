@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
 public import TauCeti.Topology.VectorBundle.Thom.Tube.Basic
+import TauCeti.Algebra.Module.Equiv.SpanSingleton
 
 /-!
 # The tubular extension of a Thom class is Poincaré dual to the core

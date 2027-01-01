@@ -7,14 +7,18 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Trace
 public import Mathlib.MeasureTheory.Group.Circle
-public import TauCeti.MeasureTheory.Integral.AddChar
-public import TauCeti.MeasureTheory.Measure.Haar.Quotient
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar
+import TauCeti.MeasureTheory.Integral.AddChar
+import TauCeti.MeasureTheory.Measure.Haar.Quotient
+import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.CompactQuotient.Matrix
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ReadsAt
-import Mathlib.LinearAlgebra.Matrix.Bilinear
+public import Mathlib.LinearAlgebra.Matrix.Bilinear
 import TauCeti.Algebra.Group.AddChar.Quotient
 import TauCeti.Analysis.Fourier.CompactAbelian
+import TauCeti.MeasureTheory.Measure.Haar.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Periodic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # Fourier coefficients on the additive quotient of adelic matrices

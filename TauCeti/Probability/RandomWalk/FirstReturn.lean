@@ -6,9 +6,11 @@ Authors: Tau Ceti contributors
 module
 
 public import Mathlib.Dynamics.HittingTime
-public import TauCeti.Probability.RandomWalk.Ballot
+import TauCeti.Probability.RandomWalk.Ballot
 import TauCeti.Probability.Process.PathLaw.Filtration
 import TauCeti.Probability.RandomWalk.Endpoints
+public import TauCeti.Probability.RandomWalk.Simple
+public import TauCeti.Probability.IndependentSeries.PartialSum
 
 /-!
 # First returns of the simple random walk

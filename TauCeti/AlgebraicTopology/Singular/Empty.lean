@@ -13,6 +13,8 @@ import all TauCeti.AlgebraicTopology.Singular.Relative
 public import TauCeti.AlgebraicTopology.Singular.Relative
 public import Mathlib.AlgebraicTopology.SimplicialSet.Nonempty
 public import Mathlib.AlgebraicTopology.SimplicialSet.TopAdj
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Relative singular homology of a space modulo the empty subspace

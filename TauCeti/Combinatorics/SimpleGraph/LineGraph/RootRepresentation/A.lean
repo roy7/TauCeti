@@ -10,6 +10,7 @@ public import Mathlib.Combinatorics.SimpleGraph.LineGraph
 public import TauCeti.Combinatorics.SimpleGraph.RootRepresentation
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.CoordinateRoots
 import TauCeti.Data.Matrix.DotProduct
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Root representations in `Aₙ` are line graphs of bipartite graphs

@@ -6,7 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm
-public import TauCeti.RepresentationTheory.Coinduced.FiniteLevel
+import TauCeti.RepresentationTheory.Coinduced.FiniteLevel
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Finite dimension of algebraic modular forms at a character level

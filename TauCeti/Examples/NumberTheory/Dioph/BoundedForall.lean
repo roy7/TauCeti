@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Dioph.BoundedForall
+import TauCeti.NumberTheory.Dioph.BoundedForall
 public import Mathlib.Data.Nat.Prime.Defs
+public import Mathlib.NumberTheory.Dioph
 
 /-!
 # The set of prime numbers is Diophantine

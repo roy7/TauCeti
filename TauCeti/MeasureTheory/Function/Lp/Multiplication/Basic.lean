@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
-public import TauCeti.MeasureTheory.Function.Lp.ContinuousFunctions
+import TauCeti.MeasureTheory.Function.Lp.ContinuousFunctions
 public import TauCeti.MeasureTheory.Function.Lp.Operator.LpMultiplication
 import TauCeti.MeasureTheory.Function.Lp.Holder
 import TauCeti.MeasureTheory.Function.Lp.Norm

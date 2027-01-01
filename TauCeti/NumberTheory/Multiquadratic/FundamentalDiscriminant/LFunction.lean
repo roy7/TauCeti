@@ -7,9 +7,11 @@ module
 
 public import Mathlib.NumberTheory.Real.GoldenRatio
 public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Realization
-public import TauCeti.NumberTheory.LSeries.Quadratic.Character
+import TauCeti.NumberTheory.LSeries.Quadratic.Character
 import TauCeti.NumberTheory.NumberField.Quadratic.DedekindZeta
 import TauCeti.NumberTheory.QuadraticOrder.Field
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
+import TauCeti.NumberTheory.FundamentalDiscriminant
 
 /-!
 # Positive continued L-values and lower bounds at one for fundamental discriminants

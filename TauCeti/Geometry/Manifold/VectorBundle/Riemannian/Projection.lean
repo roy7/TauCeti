@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Hermitian
 public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth orthogonal projection onto a nowhere-zero complex section

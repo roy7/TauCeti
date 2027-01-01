@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.Trace.Orthogonal
-public import TauCeti.CategoryTheory.Abelian.SerreClass.Orthogonal
+import TauCeti.CategoryTheory.Abelian.SerreClass.Orthogonal
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.CategoryTheory.Abelian.Subcategory
 public import Mathlib.CategoryTheory.Preadditive.Projective.Preserves
+import TauCeti.CategoryTheory.ObjectProperty.Orthogonal
+public import Mathlib.CategoryTheory.Adjunction.Reflective
 
 /-!
 # Reflection by the trace quotient of a projective family

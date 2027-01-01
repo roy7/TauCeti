@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.FixedSubmodule
-public import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
+import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
+public import Mathlib.MeasureTheory.Function.LpSpace.Basic
 
 /-!
 # Fixed points of a measure-preserving transformation on `Lᵖ`

@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.TerminalVertex
 public import TauCeti.AlgebraicTopology.SimplicialSet.Comma
-public import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration.Fiber
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration.Fiber
+public import TauCeti.AlgebraicTopology.SimplicialSet.WeaklyContractible
 
 /-!
 # Final maps of simplicial sets

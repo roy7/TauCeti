@@ -8,8 +8,8 @@ module
 public import Mathlib.FieldTheory.Galois.Basic
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
-public import TauCeti.Algebra.Field.Subfield.Quadratic
-public import TauCeti.FieldTheory.IntermediateField.Adjoin.Basic
+import TauCeti.Algebra.Field.Subfield.Quadratic
+import TauCeti.FieldTheory.IntermediateField.Adjoin.Basic
 import Mathlib.Algebra.Polynomial.Degree.IsMonicOfDegree
 import Mathlib.Algebra.QuadraticDiscriminant
 import TauCeti.Algebra.Field.Basic

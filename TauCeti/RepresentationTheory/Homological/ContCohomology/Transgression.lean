@@ -7,8 +7,12 @@ module
 
 public import TauCeti.GroupTheory.Coset.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiveTerm
-public import TauCeti.Topology.Algebra.Group.Profinite.Section
+import TauCeti.Topology.Algebra.Group.Profinite.Section
 import TauCeti.GroupTheory.Index.Exact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.Restriction
+import TauCeti.Topology.Algebra.Group.Quotient.Section
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The transgression

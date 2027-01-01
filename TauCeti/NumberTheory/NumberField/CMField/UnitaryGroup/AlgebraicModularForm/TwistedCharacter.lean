@@ -13,6 +13,9 @@ import TauCeti.Algebra.Group.End
 import TauCeti.LinearAlgebra.Matrix.Kronecker.TwistedTrace
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.IntegralForms
 import TauCeti.NumberTheory.NumberField.CMType.Induced.Cyclic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.RingTheory.Coalgebra.CoassocSimps
 
 /-!
 # Twisted characters of base changed weights

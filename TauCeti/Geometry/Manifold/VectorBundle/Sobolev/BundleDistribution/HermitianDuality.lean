@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.MetricDuality
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.MetricDuality
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.ComplexStructure
-import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.DualDensity
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.Duality
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hermitian duality of the Bessel-potential spaces of a complex vector bundle

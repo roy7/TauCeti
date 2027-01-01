@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 public import Mathlib.RingTheory.Valuation.ValuationRing
-public import TauCeti.LinearAlgebra.Matrix.Colength
+import TauCeti.LinearAlgebra.Matrix.Colength
 public import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.DivisorConstant
 public import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.Edge.Pairing.Map
 public import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.Edge.Restriction
@@ -17,6 +17,7 @@ import TauCeti.LinearAlgebra.Matrix.Range
 import TauCeti.LinearAlgebra.Pi
 import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.Edge.Colength
 import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.Edge.Determinant
+public import TauCeti.Algebra.Module.Submodule.ColengthDvd
 
 /-!
 # Elementary-divisor colength bounds for edge pairings

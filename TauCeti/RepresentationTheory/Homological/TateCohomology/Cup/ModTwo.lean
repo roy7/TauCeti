@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.OneCocycles
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.OneCocycles
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.ZModCoefficients
 import Mathlib.GroupTheory.SpecificGroups.Cyclic
 import TauCeti.Data.ZMod.Four
 import TauCeti.Data.ZMod.Two
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+public import Mathlib.GroupTheory.Nilpotent
 
 /-!
 # The mod-two Tate cup square and one-periodicity

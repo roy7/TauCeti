@@ -9,6 +9,8 @@ public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.WeilRestriction
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.WeilRestriction
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.BaseChange
+public import Mathlib.RingTheory.AdicCompletion.Noetherian
+public import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The relative norm of Weil restrictions on ideles

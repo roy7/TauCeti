@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.Vacuum.Symbol
-public import TauCeti.Algebra.Lie.Killing.CurrentInvariants
+import TauCeti.Algebra.Lie.Killing.CurrentInvariants
+public import Mathlib.Algebra.Lie.Killing
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Free generation of the center of the affine vertex algebra from symbols

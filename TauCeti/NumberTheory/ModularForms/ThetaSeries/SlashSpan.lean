@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Inversion
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Inversion
 import Mathlib.LinearAlgebra.Matrix.FixedDetMatrices
+public import TauCeti.NumberTheory.ModularForms.ThetaSeries.DiscriminantGroup
 
 /-!
 # The span of the coset theta series under the modular group

@@ -7,7 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Slant
 public import TauCeti.CategoryTheory.Linear.Int
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Additive
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Additive
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Slant products of first Chern classes on a product

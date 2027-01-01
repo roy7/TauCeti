@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Matrix.Symmetric.NullityLaw
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Algebra.Ring.QPochhammer.Order
 import TauCeti.Analysis.SpecialFunctions.QPochhammer
+import TauCeti.Analysis.Normed.Ring.Basic
 
 /-!
 # The limit of the symmetric nullity law

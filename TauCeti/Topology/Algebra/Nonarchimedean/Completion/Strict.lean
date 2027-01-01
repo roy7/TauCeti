@@ -7,8 +7,13 @@ module
 
 public import Mathlib.Algebra.Exact.Basic
 public import Mathlib.Topology.Maps.Strict.Group
-public import TauCeti.Topology.Algebra.GroupCompletion
-public import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Surjective
+import TauCeti.Topology.Algebra.GroupCompletion
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Surjective
+public import Mathlib.Topology.Algebra.Nonarchimedean.Completion
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Completion of strict exact sequences of nonarchimedean groups

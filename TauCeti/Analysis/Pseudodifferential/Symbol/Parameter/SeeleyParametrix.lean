@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.LaplaceType
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.LocalParametrix
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.OperatorParametrix
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.LocalParametrix
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.OperatorParametrix
 
 /-!
 # Seeley's resolvent parametrix as an operator

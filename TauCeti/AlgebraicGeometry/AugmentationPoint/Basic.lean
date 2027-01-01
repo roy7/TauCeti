@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 import TauCeti.Algebra.Algebra.Hom.Ker
+public import Mathlib.AlgebraicGeometry.Scheme
 
 /-!
 # The spectrum point and section defined by an augmentation

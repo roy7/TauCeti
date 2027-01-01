@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.Gauge.Regularity
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm.Pointwise
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The group of Sobolev gauge functions

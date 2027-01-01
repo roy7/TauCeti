@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.IntegralClosure.Algebra.Basic
 public import TauCeti.Algebra.Polynomial.Laurent.Basic
 import TauCeti.Algebra.MonoidAlgebra.MapDomain
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Power substitutions in Laurent polynomials

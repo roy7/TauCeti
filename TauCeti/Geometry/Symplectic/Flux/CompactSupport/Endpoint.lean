@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Flux.CompactSupport
-public import TauCeti.Geometry.Symplectic.Flux.Endpoint
+import TauCeti.Geometry.Symplectic.Flux.Endpoint
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The compactly supported flux group and endpoint flux

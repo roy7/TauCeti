@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicGeometry.Geometrically.Connected
 public import Mathlib.AlgebraicGeometry.Geometrically.Reduced
-public import TauCeti.AlgebraicGeometry.Cohomology.FlatBaseChange
+import TauCeti.AlgebraicGeometry.Cohomology.FlatBaseChange
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.Cohomology.Grauert
 import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
@@ -15,6 +15,14 @@ import TauCeti.AlgebraicGeometry.Geometrically.Connected
 import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
 import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.StructureSheaf
+public import TauCeti.AlgebraicGeometry.Cohomology.BaseChange.Canonical
+import TauCeti.AlgebraicGeometry.LineBundle.Stalk
+import TauCeti.AlgebraicGeometry.Geometrically.GlobalSections
+public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # `f_* 𝒪_X = 𝒪_S` for proper flat families with geometrically reduced connected fibres

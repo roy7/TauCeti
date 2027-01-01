@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.MinimalGenus
-public import TauCeti.KnotTheory.SeifertSurface.Basic
-public import TauCeti.LowDimTopology.DehnSurgery.Unknot
+import TauCeti.KnotTheory.SeifertSurface.Basic
+import TauCeti.LowDimTopology.DehnSurgery.Unknot
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
 
 /-!
 # Gabai's theorem on the genus of the zero-surgery

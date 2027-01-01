@@ -10,6 +10,9 @@ public import Mathlib.Geometry.Manifold.Diffeomorph
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
 import TauCeti.Analysis.Calculus.ContDiff.Star
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import TauCeti.Analysis.Matrix.Cartan.Basic
+import TauCeti.Geometry.Lie.Exponential.Smoothness
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The global Cartan decomposition of a real reductive group

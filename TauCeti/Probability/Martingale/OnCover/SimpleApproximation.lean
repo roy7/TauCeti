@@ -13,6 +13,7 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.Indicator
 import TauCeti.MeasureTheory.Function.SimpleFunc.Lp
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.Basic
 import TauCeti.MeasureTheory.MeasurableSpace.Card
+import TauCeti.MeasureTheory.Function.SimpleFunc.Basic
 
 /-!
 # Approximation of martingales on a cover by simple martingales

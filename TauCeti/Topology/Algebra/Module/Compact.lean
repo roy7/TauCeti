@@ -13,12 +13,19 @@ public import Mathlib.Topology.Algebra.IsUniformGroup.Basic
 public import Mathlib.Topology.Algebra.LinearTopology
 public import Mathlib.Topology.Algebra.Module.ModuleTopology
 public import Mathlib.Topology.Algebra.Nonarchimedean.TotallyDisconnected
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
-public import TauCeti.Topology.Algebra.Module.Quotient
-public import TauCeti.Topology.Algebra.Nonarchimedean.Quotient
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+import TauCeti.Topology.Algebra.Module.Quotient
+import TauCeti.Topology.Algebra.Nonarchimedean.Quotient
 import Mathlib.Topology.Separation.Connected
 import TauCeti.Topology.Algebra.Module.AutomaticContinuity
 import TauCeti.Topology.Algebra.Module.Finite
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Topology.Metrizable.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.Algebra.Algebra.Operations
 
 /-!
 # Compact modules over a compact ring

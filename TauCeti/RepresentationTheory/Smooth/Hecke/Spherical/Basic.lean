@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
-public import TauCeti.RepresentationTheory.Smooth.Hecke.Level
+import TauCeti.RepresentationTheory.Smooth.Hecke.Level
 import TauCeti.LinearAlgebra.Dimension.FinrankOne
 import TauCeti.RepresentationTheory.Smooth.Hecke.Corner
 import TauCeti.RepresentationTheory.Smooth.Schur
 import TauCeti.RingTheory.Semisimple.Schur
+public import TauCeti.RepresentationTheory.OfMulAction.Hecke.Level
+public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
+public import TauCeti.RepresentationTheory.Smooth.Basic
 
 /-!
 # The invariants of an irreducible representation at a level with commutative Hecke algebra

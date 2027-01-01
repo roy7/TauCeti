@@ -9,6 +9,7 @@ public import TauCeti.Probability.Gibbs.Ising.PlusState
 import TauCeti.Probability.Gibbs.Ising.HighTemperature
 import TauCeti.Probability.Gibbs.Ising.Magnetization
 import TauCeti.Probability.Gibbs.Ising.OneDimension
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Examples: the magnetization of the plus state

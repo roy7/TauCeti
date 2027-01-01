@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.ComplexPower
+import TauCeti.Analysis.Analytic.ComplexPower
 public import TauCeti.Analysis.Asymptotics.LaplaceMethod.Coefficients
 public import TauCeti.Analysis.Contour.Residue.Basic
 
 import TauCeti.Analysis.Complex.BranchLogRoot
+public import TauCeti.Analysis.Analytic.TaylorSeries
 
 /-!
 # The residue formula for the coefficients of Laplace's method

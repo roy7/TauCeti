@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Inertia
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Inertia
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Galois
 public import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Basic
 
 import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel.ValuativeExtension
 import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Inertia acts trivially on the Tate module at good reduction

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.Trace.Basic
 import TauCeti.Analysis.InnerProductSpace.BilinearForm.End
 import TauCeti.Analysis.InnerProductSpace.Positive.Trace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Metric trace of positive semidefinite forms

@@ -13,6 +13,7 @@ import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Tame.Basic
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
 import TauCeti.RingTheory.Valuation.PowSubPow
+import TauCeti.RingTheory.RootsOfUnity.Basic
 
 /-!
 # The norm-residue symbol at a place not dividing `n`

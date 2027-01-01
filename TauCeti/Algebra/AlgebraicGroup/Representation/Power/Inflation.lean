@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.IteratedTensorProduct.Map
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Power.Pullback
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Exact
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Projective
 
 /-!
 # Inflation of representations of the powers of an affine group

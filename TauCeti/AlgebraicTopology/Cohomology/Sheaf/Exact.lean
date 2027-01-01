@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.LocallyContractible
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Universe
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Universe
 public import TauCeti.AlgebraicTopology.Cohomology.Sheaf
 import TauCeti.AlgebraicTopology.Cohomology.Point
 import TauCeti.Topology.Sheaves.Stalks
+import TauCeti.Algebra.Homology.Functor.AsFunctor
+public import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Local exactness of singular cochain sheaves

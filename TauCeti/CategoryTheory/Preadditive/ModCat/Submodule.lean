@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Group.Subgroup.Order
 public import Mathlib.CategoryTheory.Simple
 public import Mathlib.CategoryTheory.Subobject.Lattice
 public import Mathlib.Order.CompactlyGenerated.Basic
-public import TauCeti.CategoryTheory.Abelian.Subobject.Modular
+import TauCeti.CategoryTheory.Abelian.Subobject.Modular
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Basic
 
 import Mathlib.Algebra.Homology.ShortComplex.Ab
@@ -19,6 +19,12 @@ import TauCeti.CategoryTheory.Abelian.Subobject
 import TauCeti.CategoryTheory.Abelian.Subobject.Coatom
 import TauCeti.CategoryTheory.Preadditive.ModCat.Proj
 import TauCeti.CategoryTheory.Subobject.Limits
+public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+public import Mathlib.CategoryTheory.Subobject.Limits
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Submodules of a module over a preadditive category

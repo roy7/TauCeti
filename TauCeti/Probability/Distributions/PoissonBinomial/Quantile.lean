@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.PoissonBinomial.Cdf
-public import TauCeti.Probability.Quantile.Discrete
+import TauCeti.Probability.Distributions.PoissonBinomial.Cdf
+import TauCeti.Probability.Quantile.Discrete
 public import Mathlib.Topology.Instances.EReal.Lemmas
+public import TauCeti.Probability.Distributions.PoissonBinomial.Basic
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of Poisson-binomial laws

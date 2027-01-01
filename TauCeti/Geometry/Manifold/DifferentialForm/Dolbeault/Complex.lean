@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.ComplexManifold
+import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.ComplexManifold
 public import TauCeti.Algebra.Homology.ModuleCat.Basic
 public import Mathlib.Algebra.Homology.Embedding.Extend
+public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Dolbeault complex and its cohomology

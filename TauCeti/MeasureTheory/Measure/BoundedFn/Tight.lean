@@ -16,6 +16,7 @@ import TauCeti.MeasureTheory.Measure.LocallyNull
 import TauCeti.Probability.Moments.Chebyshev
 import TauCeti.Topology.ContinuousMap.Ascoli
 import TauCeti.Topology.MetricSpace.Bounded
+import TauCeti.MeasureTheory.Measure.Tight.Basic
 
 /-!
 # Tight Borel measures on `ℓ^∞(T)` and intrinsic semimetrics

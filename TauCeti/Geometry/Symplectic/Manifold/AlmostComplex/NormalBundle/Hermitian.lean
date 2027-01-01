@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle
 public import TauCeti.Topology.VectorBundle.Complex.Hermitian
 import Mathlib.Topology.VectorBundle.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lengths in the complex normal bundle

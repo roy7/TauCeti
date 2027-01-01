@@ -8,6 +8,7 @@ module
 public import TauCeti.KnotTheory.PDCode.Kauffman
 import Mathlib.Tactic.LinearCombination
 import TauCeti.GroupTheory.Perm.SumCongr
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The first Reidemeister move on PD-codes

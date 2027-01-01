@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Etale.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Center.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
+import TauCeti.Algebra.AlgebraicGroup.Center.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
 public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Tangent.SpecialLinear
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Sl2Triple.Basic
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
@@ -17,6 +17,8 @@ import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Etale
 import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.SpecialLinear
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Center.FiniteFlat
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Connected
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Tangent
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The central kernel of an integrated `sl₂` triple and `PGL₂` factorization

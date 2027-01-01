@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.KacMoody.Verma
-public import TauCeti.Algebra.Lie.Submodule.Atom
-public import TauCeti.Algebra.Lie.Quotient
+import TauCeti.Algebra.Lie.Submodule.Atom
+import TauCeti.Algebra.Lie.Quotient
 
 /-!
 # The simple highest-weight modules `L(λ)` of a Kac–Moody algebra

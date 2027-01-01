@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Edge.Family
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.RealTranslate
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.RealTranslate
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.WeightedSeesaw
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The seesaw of periods along two edge families

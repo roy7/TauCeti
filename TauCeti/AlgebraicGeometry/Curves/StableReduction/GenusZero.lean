@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Genus.Zero
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.ProjectiveLine
+import TauCeti.AlgebraicGeometry.Curves.Genus.Zero
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.ProjectiveLine
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NodalReduction
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Degree.Basic
+public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
+public import TauCeti.AlgebraicGeometry.Curves.Basic
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Nodal reduction of curves of genus zero

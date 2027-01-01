@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PiTensorProduct
-public import TauCeti.RingTheory.PiTensorProduct.Basic
+import TauCeti.RingTheory.PiTensorProduct.Basic
 
 /-!
 # Factorwise algebra homomorphisms and product maps on indexed tensor products

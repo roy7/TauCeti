@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Limits.Shapes.IsTerminal
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.NatTrans
-public import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.NatTrans
+import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence
+public import TauCeti.AlgebraicTopology.SimplicialSet.WeaklyContractible
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.PiZero
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Weakly contractible nerves

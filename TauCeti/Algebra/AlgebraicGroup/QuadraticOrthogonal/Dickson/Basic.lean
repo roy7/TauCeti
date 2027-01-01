@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
-public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.ZModTwo
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
+import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.ZModTwo
+import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Split.Determinant
-public import TauCeti.LinearAlgebra.QuadraticForm.Split
+import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Split.Determinant
+import TauCeti.LinearAlgebra.QuadraticForm.Split
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Split.Dickson
+public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Dickson invariant of the split orthogonal group scheme

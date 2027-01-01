@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianScheme.Basic
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp
+import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp
+public import Mathlib.CategoryTheory.Monoidal.CommGrp_
 
 /-!
 # Homomorphisms of commutative abelian schemes as morphisms of commutative group objects

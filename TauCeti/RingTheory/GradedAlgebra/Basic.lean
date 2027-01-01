@@ -75,7 +75,7 @@ public section
 
 namespace TauCeti.GradedAlgebra
 
-open DirectSum
+open _root_.DirectSum
 
 section Mul
 

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Spectrum.Box
-public import TauCeti.Analysis.Sobolev.W1p.Basic
+import TauCeti.Analysis.Sobolev.W1p.Basic
 import TauCeti.Analysis.Complex.Euclidean.Plane
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Examples.Planar
 import TauCeti.Analysis.Sobolev.LipschitzDomain.RellichKondrachov
+import TauCeti.Analysis.Complex.Euclidean.Prod
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Rellich compactness on the unit square box

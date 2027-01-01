@@ -13,6 +13,8 @@ import Mathlib.Data.Matrix.ColumnRowPartitioned
 import TauCeti.Analysis.Matrix.Sqrt
 import TauCeti.LinearAlgebra.Matrix.Gram.RCLike
 import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.Algebra.Lie.Orthogonal.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The rectangular matrix domain and fractional-linear action of `U(p, q)`

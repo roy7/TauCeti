@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Reflection.Integrable
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Reflection.Integrable
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Boundary.Function
+public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Reflection.Limit
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The boundary function of the non-linear Fourier transform

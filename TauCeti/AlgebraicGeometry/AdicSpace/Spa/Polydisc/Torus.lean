@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.HuberPair
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.UniversalProperty.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.UniversalProperty.Basic
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.Polydisc
 
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Integral
 import TauCeti.RingTheory.Huber.Henselian.Basic
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
 
 /-!
 # The affinoid relative torus inside the relative closed polydisc

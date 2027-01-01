@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.GroupTheory.Sylow
-public import TauCeti.Algebra.Group.Subgroup.ZPowers
-public import TauCeti.GroupTheory.Complement.Prod
+import TauCeti.Algebra.Group.Subgroup.ZPowers
+import TauCeti.GroupTheory.Complement.Prod
+public import TauCeti.GroupTheory.Complement.Local
+import TauCeti.GroupTheory.Complement.Basic
 
 /-!
 # Sharpness of the invariant-complement theorem

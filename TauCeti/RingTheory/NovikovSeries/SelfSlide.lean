@@ -6,8 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SelfSlide.CyclicQuotient
-public import TauCeti.RingTheory.NovikovSeries.Norm
+import TauCeti.RingTheory.NovikovSeries.Norm
 import TauCeti.RingTheory.NovikovSeries.Grading
+import TauCeti.RingTheory.NovikovSeries.ExpLog
+public import TauCeti.RingTheory.NovikovSeries.Functoriality
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.ExpLog
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+import TauCeti.Topology.Algebra.IsUniformGroup.Subring
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+public import Mathlib.RingTheory.Norm.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Logarithmic norm elimination for self-slides

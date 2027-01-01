@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Combinatorics.DecoratedGraph.Rado
 import Mathlib.Data.ZMod.Units
-import TauCeti.Algebra.CharP.Two
+public import TauCeti.Algebra.CharP.Two
 import TauCeti.Data.ZMod.Cast
 import TauCeti.Data.ZMod.Two
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The free data of a decorated graph

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ThetaLift.StandardData.Tame
+import TauCeti.NumberTheory.ThetaLift.StandardData.Tame
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ReadsAt
+public import TauCeti.NumberTheory.ThetaLift.StandardData.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The standard row datum read at a set of places

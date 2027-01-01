@@ -9,13 +9,15 @@ public import Mathlib.Algebra.Module.LinearMap.Polynomial
 public import Mathlib.Analysis.Normed.Algebra.Ultra
 public import Mathlib.Topology.Algebra.Valued.NormedValued
 public import TauCeti.NumberTheory.Padics.Coupling.NormalForm
-public import TauCeti.NumberTheory.ThetaLift.Direction.NormBudget
+import TauCeti.NumberTheory.ThetaLift.Direction.NormBudget
 import Mathlib.Data.Matrix.Block
 import TauCeti.NumberTheory.Padics.Coupling.LinearSubstitution
 import TauCeti.RingTheory.MvPolynomial.LinearSubst
 import TauCeti.RingTheory.MvPowerSeries.Basic
 import TauCeti.RingTheory.MvPowerSeries.NormCoeff
 import TauCeti.Topology.Algebra.Valued.NormedValued
+public import TauCeti.NumberTheory.ThetaLift.Direction.Congruences
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Charged linear substitutions for theta jets

@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.GaloisRepresentation.GlobalRamification
 public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Restriction
 import TauCeti.NumberTheory.NumberField.RestrictedRamification.Inertia
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Representations unramified outside `S` factor through `G_{F,S}`

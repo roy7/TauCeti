@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Computability.RE
 public import TauCeti.GroupTheory.FreeGroup.EqIneqSystem.SubBasisConstraint
-public import TauCeti.GroupTheory.FreeGroup.Substitution
+import TauCeti.GroupTheory.FreeGroup.Substitution
 import Mathlib.Algebra.Order.BigOperators.Group.List
 import Mathlib.Data.List.GetD
 import TauCeti.Computability.Primrec.Basic
 import TauCeti.GroupTheory.FreeGroup.Basic
+import TauCeti.GroupTheory.FreeGroup.Computability
+import TauCeti.Computability.Primrec.List
 
 /-!
 # Bounded solvability of systems over a free group is primitive recursive

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
-public import TauCeti.Algebra.Group.MulOpposite
+import TauCeti.Algebra.Group.MulOpposite
 
 /-!
 # The automorphism of a continuous involutive anti-automorphism

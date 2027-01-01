@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.InfinityType.Units
+import TauCeti.NumberTheory.NumberField.Global.InfinityType.Units
+public import TauCeti.NumberTheory.NumberField.Global.InfinityType.Basic
+public import TauCeti.RingTheory.AlgebraicCharacter
+public import Mathlib.NumberTheory.NumberField.CMField
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # Parallel weights on units

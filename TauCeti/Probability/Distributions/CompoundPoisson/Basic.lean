@@ -5,12 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Bochner.CharFun.Basic
+import TauCeti.Analysis.Bochner.CharFun.Basic
 public import Mathlib.Probability.HasLaw
 public import Mathlib.Probability.Independence.Basic
 public import TauCeti.Probability.Distributions.Poisson.Basic
-public import TauCeti.Probability.Distributions.Poisson.Measurability
-public import TauCeti.MeasureTheory.Group.Convolution.Power
+import TauCeti.Probability.Distributions.Poisson.Measurability
+import TauCeti.MeasureTheory.Group.Convolution.Power
 import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
 
 /-!

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Remainder
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.Smoothing
+import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Remainder
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.Smoothing
 import TauCeti.Analysis.Normed.Group.ScaleBootstrap
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Recognising classical operators between bundles from remainders gaining Sobolev orders

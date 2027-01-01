@@ -7,8 +7,12 @@ module
 
 public import TauCeti.ModelTheory.ModelExistence.Morleyization
 public import TauCeti.ModelTheory.RelationalConfiguration.LanguageMap
-public import TauCeti.ModelTheory.RelationalConfiguration.Topology
+import TauCeti.ModelTheory.RelationalConfiguration.Topology
 public import TauCeti.SetTheory.Descriptive.Antichain
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Morleyization of relational configurations

@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Unique
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Unique
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Place
-public import TauCeti.FieldTheory.FunctionField.AffineModel.Prime
+import TauCeti.FieldTheory.FunctionField.AffineModel.Prime
 -- Proof-only: `Valuation.algebraMap_coordinateRing_le_one`, the integrality of the coordinate ring
 -- at a valuation with no pole at `x`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.CoordinateRingIntegral
 import TauCeti.FieldTheory.FunctionField.Place.ConstantField
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Basic
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing
+public import TauCeti.FieldTheory.FunctionField.Place.Adic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Rational points as degree-one places of an elliptic function field

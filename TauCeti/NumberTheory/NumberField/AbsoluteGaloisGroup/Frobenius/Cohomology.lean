@@ -18,6 +18,7 @@ import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.Restr
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.Vanishing
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Procyclic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Unramified
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Continuous first cohomology on inertia and decomposition groups

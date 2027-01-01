@@ -11,6 +11,7 @@ public import TauCeti.LinearAlgebra.RootSystem.Opposition.BasedAut
 public import TauCeti.LinearAlgebra.RootSystem.WeightAction
 import TauCeti.LinearAlgebra.RootSystem.Base.SpanInt
 import TauCeti.LinearAlgebra.RootSystem.Indivisible
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Twisting elements of a based root pairing with an action

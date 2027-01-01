@@ -6,8 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.SpecialOrthogonal.StandardComodule
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
-public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.CoordinateRotation
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
+import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.CoordinateRotation
 
 /-!
 # Irreducibility of the special orthogonal standard comodule

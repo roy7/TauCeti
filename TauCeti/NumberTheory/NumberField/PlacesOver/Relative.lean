@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.NumberField.PlacesOver.Ramification
 import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+public import Mathlib.Analysis.AbsoluteValue.Equivalence
 
 /-!
 # Relative absolute values at finite places

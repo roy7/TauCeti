@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Analytic.Germ
-public import TauCeti.Analysis.Analytic.Complexification.Basic
+import TauCeti.Analysis.Analytic.Complexification.Basic
 import TauCeti.Analysis.Complex.PiBall
+public import Mathlib.Analysis.Complex.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Complexification of analytic germs

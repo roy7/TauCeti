@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticStatistics.FormDensity.FirstMoment
-public import TauCeti.NumberTheory.ArithmeticStatistics.FormDensity.TwoPoint
+import TauCeti.NumberTheory.ArithmeticStatistics.FormDensity.FirstMoment
+import TauCeti.NumberTheory.ArithmeticStatistics.FormDensity.TwoPoint
 
 import Mathlib.Algebra.Order.Field.GeomSum
 import TauCeti.Data.ZMod.Ideal
 import TauCeti.Data.ZMod.LocalRing
 import TauCeti.LinearAlgebra.Unimodular.MinorsIdeal
+public import TauCeti.NumberTheory.ArithmeticStatistics.FormDensity.LocalDensity
+public import TauCeti.RingTheory.FittingIdeal.Basic
 
 /-!
 # The second moment and the variance of local densities modulo `pʳ`

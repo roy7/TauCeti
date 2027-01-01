@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Schrodinger.Stationary
+import TauCeti.Analysis.PDE.Schrodinger.Stationary
 public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
 import TauCeti.Analysis.Distribution.TestFunction.Lp
 import TauCeti.Analysis.Sobolev.BesselPotential.Operator

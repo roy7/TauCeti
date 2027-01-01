@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.LevelTransport
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.RegularLevel
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.LevelTransport
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.RegularLevel
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
 
 import TauCeti.Dynamics.Flow.Diffeomorph
 import TauCeti.Geometry.Manifold.RegularValue.Open
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
+public import Mathlib.Dynamics.Flow
+public import Mathlib.Geometry.Manifold.Instances.Real
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Identifying the levels of a moment map over a segment of regular values

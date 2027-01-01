@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Affinoid.ContractiveRenorming
-public import TauCeti.RingTheory.Affinoid.Pushout.Basic
+import TauCeti.RingTheory.Affinoid.ContractiveRenorming
+import TauCeti.RingTheory.Affinoid.Pushout.Basic
 public import TauCeti.RingTheory.Affinoid.Subdomain.Basic
 
 import TauCeti.RingTheory.Affinoid.QuotientNorm
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Inverse images and intersections of affinoid subdomains

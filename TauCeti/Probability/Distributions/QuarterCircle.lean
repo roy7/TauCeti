@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.MeasureTheory.Measure.WithDensity
 public import TauCeti.Probability.Distributions.MarchenkoPastur.Basic
-public import TauCeti.Probability.Distributions.Semicircle.LocationScale
-public import TauCeti.Probability.Distributions.Semicircle.Moments
+import TauCeti.Probability.Distributions.Semicircle.LocationScale
+import TauCeti.Probability.Distributions.Semicircle.Moments
 import TauCeti.Analysis.SpecialFunctions.Beta.Basic
 import TauCeti.MeasureTheory.Measure.Support
 import TauCeti.Probability.Distributions.Beta.Symmetric
 import TauCeti.Probability.Distributions.MarchenkoPastur.Moments
 import TauCeti.Probability.Moments.CompactDeterminacy
+import TauCeti.Probability.Distributions.Beta.Square
+import TauCeti.MeasureTheory.Measure.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Combinatorics.Enumerative.Catalan.Basic
 
 /-!
 # The quarter-circle law

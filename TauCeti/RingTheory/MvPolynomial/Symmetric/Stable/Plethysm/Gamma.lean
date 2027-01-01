@@ -6,13 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.LambdaRing.Gamma.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Degree
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Degree
 
 import TauCeti.Algebra.DirectSum.DegreeTail
 import TauCeti.Combinatorics.Enumerative.Inversion
 import TauCeti.RingTheory.FilteredAlgebra.Basic
 import TauCeti.RingTheory.GradedAlgebra.Degree.Filtration
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.PowerSum
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.LambdaRing
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Basic
+import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.RingTheory.GradedAlgebra.DirectSum
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Plethysm in the γ-structure

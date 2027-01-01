@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Bicategory.Adj.Basic
+import TauCeti.CategoryTheory.Bicategory.Adj.Basic
 public import TauCeti.CategoryTheory.Bicategory.Adjunction.Basic
+public import Mathlib.CategoryTheory.Bicategory.Adjunction.Adj
 
 /-!
 # Strictness of the bicategory of specified adjunctions

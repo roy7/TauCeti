@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Topology.Algebra.Group.OpenMapping
 public import TauCeti.GroupTheory.GroupAction.Transitive
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Algebra.GroupAction.Quotient
 import Mathlib.Topology.Algebra.ProperAction.Basic
+public import Mathlib.Topology.Algebra.Group.Quotient
 
 /-!
 # Topological orbit-stabilizer for transitive actions

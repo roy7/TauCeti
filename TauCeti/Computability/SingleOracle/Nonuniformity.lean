@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.SingleOracle.Evaln
+import TauCeti.Computability.SingleOracle.Evaln
 public import TauCeti.Computability.TuringDegree
+public import TauCeti.Computability.SingleOracle.Code
 
 /-!
 # Pointwise representation does not give a uniform oracle program

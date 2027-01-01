@@ -7,10 +7,14 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.SIdeles
 public import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.PlacePermutation.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.Global.PlacePermutation.Basic
 import Mathlib.NumberTheory.NumberField.ClassNumber
 import TauCeti.Algebra.Module.Torsion.Localization
 import TauCeti.RingTheory.DedekindDomain.SInteger.Rank
+import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
+import TauCeti.RingTheory.DedekindDomain.ValuationOfNeZero
+public import TauCeti.NumberTheory.RamificationInertia.Galois
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The Galois-equivariant valuation of S-units

@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Renewal.StrongLaw
-public import TauCeti.Probability.HasLaw
-public import TauCeti.Probability.Distributions.Exponential.Basic
-public import TauCeti.Probability.Distributions.Gamma.Cdf
-public import TauCeti.Probability.Distributions.Gamma.Sum
+import TauCeti.Probability.Renewal.StrongLaw
+import TauCeti.Probability.HasLaw
+import TauCeti.Probability.Distributions.Exponential.Basic
+import TauCeti.Probability.Distributions.Gamma.Cdf
+import TauCeti.Probability.Distributions.Gamma.Sum
 public import TauCeti.Probability.Distributions.Poisson.Basic
-public import TauCeti.Probability.Distributions.Poisson.SizeBias
-public import TauCeti.Probability.Distributions.Poisson.Tail
+import TauCeti.Probability.Distributions.Poisson.SizeBias
+import TauCeti.Probability.Distributions.Poisson.Tail
+public import TauCeti.Probability.Renewal.Count
+public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Basic
+public import Mathlib.Probability.Distributions.Exponential
 
 /-!
 # Renewal processes with exponential increments

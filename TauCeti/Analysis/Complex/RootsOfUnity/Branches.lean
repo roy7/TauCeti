@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RootsOfUnity.Descent
-public import TauCeti.GroupTheory.Perm.Cycle.Enumeration
+import TauCeti.GroupTheory.Perm.Cycle.Enumeration
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.Dynamics.PeriodicPts.Lemmas
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
@@ -14,6 +14,8 @@ import Mathlib.RingTheory.RootsOfUnity.Complex
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.Analysis.Normed.Module.Connected
 import TauCeti.Topology.Connected.FiniteFamily
+import TauCeti.Analysis.Complex.RootsOfUnity.Quotient
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 
 /-!
 # Labelled branches permuted by a rotation, and their orbits

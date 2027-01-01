@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Complexification
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Complexification
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.WithFiberMetric.Lp
+public import TauCeti.MeasureTheory.Function.LpSection.Dense
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Real `Lᵖ` sections as complex `Lᵖ` sections of the complexification

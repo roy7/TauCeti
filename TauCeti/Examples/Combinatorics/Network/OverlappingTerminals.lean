@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Combinatorics.Network.Menger.Reduction.Vertex.SetToSet
 public import TauCeti.Combinatorics.Network.Path.Trimming
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Sym.Sym2.Init
+public import Mathlib.Algebra.Group.End
 
 /-!
 # A split network with overlapping terminal sets

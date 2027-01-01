@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Basic
-public import TauCeti.Geometry.Diffeomorphism.HaarAverage
+import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Basic
+import TauCeti.Geometry.Diffeomorphism.HaarAverage
 public import TauCeti.Geometry.Manifold.Sobolev.Diffeomorph
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Basic
+public import TauCeti.Geometry.Diffeomorphism.Group
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Haar averages of pseudodifferential operators on the Sobolev scale

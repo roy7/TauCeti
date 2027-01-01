@@ -7,8 +7,9 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Naturality
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.RestrictScalars
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Naturality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.RestrictScalars
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Comparison
 
 /-!
 # The local Tate-duality pairing on explicit cocycles

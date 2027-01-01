@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Lie.IndefiniteUnitary.Orthogonal
 public import TauCeti.Algebra.Lie.Orthogonal.Split
 import TauCeti.Data.Matrix.Basis
+import TauCeti.Algebra.Lie.CartanInvolution.Matrix
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # A maximal abelian subspace of `𝔭` for `𝔰𝔲(p, q)`

@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Hilbert.Basic
-public import TauCeti.Analysis.Normed.Module.UMD.DirectSum
-public import TauCeti.Analysis.Normed.Lp.Basic
+import TauCeti.Analysis.Normed.Module.UMD.Hilbert.Basic
+import TauCeti.Analysis.Normed.Module.UMD.DirectSum
+import TauCeti.Analysis.Normed.Lp.Basic
 import TauCeti.Analysis.Normed.Module.UMD.Bochner
 import TauCeti.Analysis.Normed.Module.UMD.Duality
 import TauCeti.Analysis.Normed.Lp.Dual
 import TauCeti.Probability.Distributions.Stable.LpSpan
+import TauCeti.Analysis.Normed.Module.UMD.Burkholder.LowerBound
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+public import Mathlib.Analysis.Normed.Lp.lpSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sharp UMD constants of scalar sequence spaces

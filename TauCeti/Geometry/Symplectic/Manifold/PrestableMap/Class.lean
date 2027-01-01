@@ -8,7 +8,9 @@ module
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Spherical
 public import TauCeti.AlgebraicTopology.Singular.MinimalGenus
 public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
-public import TauCeti.Geometry.Symplectic.Manifold.PrestableMap
+import TauCeti.Geometry.Symplectic.Manifold.PrestableMap
+public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The homology class of a prestable map

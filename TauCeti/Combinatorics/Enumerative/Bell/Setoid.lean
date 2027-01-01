@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.Bell.Finpartition
+import TauCeti.Combinatorics.Enumerative.Bell.Finpartition
 public import TauCeti.Order.Setoid.Partition.Sizes
+public import Mathlib.Combinatorics.Enumerative.Bell
 
 /-!
 # Equivalence relations counted by their block sizes

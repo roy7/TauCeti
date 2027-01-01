@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.WhiteNoise.Skorokhod
 import TauCeti.MeasureTheory.Measure.Prod
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Wick-ordered mild solutions of linear equations with multiplicative noise

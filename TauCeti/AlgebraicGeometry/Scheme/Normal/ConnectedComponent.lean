@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Noetherian
 public import TauCeti.AlgebraicGeometry.Scheme.Connected.Component
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
 import TauCeti.AlgebraicGeometry.IrreducibleOfConnectedDomainStalk
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Connected components of normal schemes

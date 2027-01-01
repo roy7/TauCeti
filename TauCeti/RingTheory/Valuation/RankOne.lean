@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Valued.NormedValued
+import TauCeti.Topology.Algebra.Valued.NormedValued
 public import TauCeti.RingTheory.Valuation.NormNormalization
-public import TauCeti.RingTheory.Valuation.RealEquiv
+import TauCeti.RingTheory.Valuation.RealEquiv
+import TauCeti.RingTheory.Valuation.AddValuation
+public import Mathlib.Topology.Algebra.Valued.NormedValued
 
 /-!
 # The real additive valuation of a rank-one valuation

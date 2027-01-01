@@ -11,6 +11,8 @@ public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Orthogonal
 public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Basic
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.Probability.Distributions.Gaussian.Affine
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # Laws, moments, conjugation invariance, and entry characterizations of the GOE and GUE

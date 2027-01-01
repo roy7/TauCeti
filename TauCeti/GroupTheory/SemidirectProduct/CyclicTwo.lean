@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.SemidirectProduct
-public import TauCeti.Data.ZMod.Two
+import TauCeti.Data.ZMod.Two
 import TauCeti.Data.ZMod.IntUnitsPower
 import TauCeti.GroupTheory.GroupAction.Involution
 

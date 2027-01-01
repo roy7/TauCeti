@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.GradientFlow.EVI.MinimizingMovement
+import TauCeti.Analysis.GradientFlow.EVI.MinimizingMovement
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.GeneralizedGeodesic.Convex
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Complete
+public import TauCeti.Analysis.GradientFlow.EVI.Semigroup
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Wasserstein `EVI_λ` gradient flows and convergence of JKO schemes

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ResidueLevel.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ResidueLevel.Basic
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Idempotent
 import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.ProjectPlaces
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Basic
 
 /-!
 # Reduction at split places for a unimodular hermitian form

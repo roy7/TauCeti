@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Incompressible.MildSolution.Basic
-public import TauCeti.Analysis.PDE.HeatKernel.OffDiagonal
+import TauCeti.Analysis.PDE.HeatKernel.OffDiagonal
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Analysis.ODE.WeaklySingular.Quadratic
 import TauCeti.Data.ENNReal.Holder
+import TauCeti.Analysis.ODE.WeaklySingular.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Kato's theorem on mild solutions of the Navier–Stokes equations

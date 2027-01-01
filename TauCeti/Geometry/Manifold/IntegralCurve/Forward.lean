@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.Geometry.Manifold.IntegralCurve.Transform
-public import TauCeti.Geometry.Manifold.IntegralCurve.Interval
+import TauCeti.Geometry.Manifold.IntegralCurve.Interval
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+public import Mathlib.Geometry.Manifold.IntegralCurve.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Forward integral curves

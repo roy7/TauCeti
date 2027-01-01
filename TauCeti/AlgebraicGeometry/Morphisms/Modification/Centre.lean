@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
 public import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
+import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 
 /-!
 # The centre of a modification

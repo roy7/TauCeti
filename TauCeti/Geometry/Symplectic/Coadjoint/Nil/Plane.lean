@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Coadjoint.Nil
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Comoment
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Comoment
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
 import TauCeti.Geometry.Symplectic.Manifold.Plane
 import TauCeti.Geometry.Symplectic.Manifold.Rescale
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The coadjoint orbits of Nil as Hamiltonian planes

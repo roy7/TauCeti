@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.ExchangeMatrix.Word.Principal
-public import TauCeti.Algebra.Cluster.Laurent.FrozenOrder
-public import TauCeti.Algebra.Cluster.Laurent.Specialization
-public import TauCeti.Algebra.Cluster.Seed.Laurent.Classical
+import TauCeti.Algebra.Cluster.Laurent.FrozenOrder
+import TauCeti.Algebra.Cluster.Laurent.Specialization
+import TauCeti.Algebra.Cluster.Seed.Laurent.Classical
 public import TauCeti.Algebra.Cluster.Seed.Regular
 public import TauCeti.Algebra.Cluster.YSeed.Principal.Point
 public import TauCeti.Algebra.MvPolynomial.Laurent.Sum
@@ -16,6 +16,10 @@ public import TauCeti.Algebra.MvPolynomial.Laurent.Sum
 import Mathlib.Data.Rat.Cast.CharZero
 import TauCeti.Algebra.Cluster.ExchangeMatrix.Compatibility
 import TauCeti.Algebra.Group.Units.Basic
+public import TauCeti.Algebra.MvPolynomial.Laurent.FractionRing
+import TauCeti.Algebra.Cluster.Seed.Laurent.Common
+public import TauCeti.Algebra.Cluster.Seed.ClusterAlgebra
+import TauCeti.Algebra.MonoidAlgebra.Basic
 
 /-!
 # Classical seeds at unit parameter and principal Laurent expansions

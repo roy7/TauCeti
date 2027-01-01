@@ -11,6 +11,11 @@ import TauCeti.Geometry.Manifold.Morse.Stable.Broken.IndexTwo
 import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Slice
 import TauCeti.Topology.Order.OrderClosed
 import TauCeti.Topology.PathSpace.Moore.Comparison.Homotopic
+import TauCeti.Geometry.Manifold.Morse.Boundary.Gluing
+public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.TrajectorySpace
+import TauCeti.Geometry.Manifold.Boundary.LocalModels
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Morse boundary with local coefficients squares to zero

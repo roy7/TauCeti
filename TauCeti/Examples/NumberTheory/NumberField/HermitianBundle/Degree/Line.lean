@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Line
+import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Line
 
 /-!
 # The Arakelov degree of a hermitian line: examples

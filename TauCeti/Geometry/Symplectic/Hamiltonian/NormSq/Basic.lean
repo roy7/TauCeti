@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.AlmostComplex.Rotation
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Hessian
+import TauCeti.Geometry.Symplectic.AlmostComplex.Rotation
+import TauCeti.Geometry.Symplectic.Hamiltonian.Hessian
 import TauCeti.Geometry.Symplectic.CompatibleMetric
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Periodic orbits of the quadratic Hamiltonians `a ‖x‖²`

@@ -8,6 +8,7 @@ module
 public import Mathlib.LinearAlgebra.TensorProduct.RightExactness
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.BaseChange
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.RelevantPair.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Base change of relevant pairs

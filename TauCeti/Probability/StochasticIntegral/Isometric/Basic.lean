@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Extend
-public import TauCeti.Probability.Martingale.SquareIntegrable.Complete
+import TauCeti.Probability.Martingale.SquareIntegrable.Complete
 public import TauCeti.Probability.Martingale.SquareIntegrable.InnerProduct
 public import TauCeti.Probability.Process.SimpleProcess.Density
 public import TauCeti.Probability.Process.SimpleProcess.Martingale

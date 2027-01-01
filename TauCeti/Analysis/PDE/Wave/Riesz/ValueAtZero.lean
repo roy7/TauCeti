@@ -13,6 +13,9 @@ import TauCeti.Analysis.MellinTransform.NormalizedContinuation
 import TauCeti.Analysis.PDE.Wave.Riesz.Laplace
 import TauCeti.Topology.Algebra.Support.Prod
 import TauCeti.Topology.Order.Compact
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Riesz distribution at zero is the Dirac measure

@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.Prod
+import TauCeti.Geometry.Symplectic.Manifold.Prod
 public import TauCeti.Geometry.Symplectic.Manifold.SymplecticMap
-public import TauCeti.Geometry.Symplectic.Manifold.Torus.Basic
-public import TauCeti.Geometry.Symplectic.Standard.Compatible
+import TauCeti.Geometry.Symplectic.Manifold.Torus.Basic
+import TauCeti.Geometry.Symplectic.Standard.Compatible
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Graph
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+public import TauCeti.Geometry.Manifold.IsManifold.Pi
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Examples: symplectic neighbourhood germs along `T² × {0}` depend on the ambient derivative

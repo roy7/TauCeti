@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.StrongMarkov.Basic
+import TauCeti.Probability.MarkovChain.StrongMarkov.Basic
+import TauCeti.Probability.Process.PathLaw.Shift
+public import TauCeti.Probability.Process.Markov.Chain
+import TauCeti.Probability.Process.PathLaw.Filtration
+import TauCeti.Probability.Process.StoppedValue.Basic
 
 /-!
 # The strong Markov property for nonnegative functionals of the future path

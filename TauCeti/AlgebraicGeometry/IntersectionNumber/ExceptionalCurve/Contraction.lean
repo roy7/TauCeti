@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Basic
-public import TauCeti.AlgebraicGeometry.Normalization.Proper
+import TauCeti.AlgebraicGeometry.Normalization.Proper
 import TauCeti.AlgebraicGeometry.Fibers.Composition
 import TauCeti.Topology.KrullDimension.Irreducible
+public import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
+public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
+public import Mathlib.AlgebraicGeometry.Normalization
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A normal contraction from a morphism with exceptional fibre

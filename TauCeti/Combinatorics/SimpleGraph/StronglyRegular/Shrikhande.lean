@@ -9,10 +9,12 @@ public import Mathlib.Combinatorics.SimpleGraph.Cayley
 public import Mathlib.Combinatorics.SimpleGraph.Clique
 public import Mathlib.Data.ZMod.Defs
 public import TauCeti.Combinatorics.SimpleGraph.SpectralDetermination
-public import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Lattice
-public import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Multiplicity
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Lattice
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Multiplicity
 import Mathlib.Combinatorics.SimpleGraph.Copy
 import TauCeti.Combinatorics.SimpleGraph.Clique.Translation
+public import TauCeti.Combinatorics.SimpleGraph.Prod
+public import Mathlib.Combinatorics.SimpleGraph.StronglyRegular
 
 /-!
 # The Shrikhande graph

@@ -6,7 +6,8 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.DeTurck.Principal
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Jet.Regularity
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Jet.Regularity
+import TauCeti.Analysis.Calculus.ContDiff.Matrix
 
 /-!
 # Smooth dependence of the Ricci–DeTurck coordinate source

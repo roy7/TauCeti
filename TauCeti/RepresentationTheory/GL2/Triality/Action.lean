@@ -12,6 +12,10 @@ import Mathlib.LinearAlgebra.PiTensorProduct.Basis
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import TauCeti.Algebra.Group.Action.End
 import TauCeti.LinearAlgebra.Matrix.StdBasis
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Tactic.Continuity
 
 /-!
 # The triality action of `GL₂ ≀ S₃` on `M₂ ⊗ R²`

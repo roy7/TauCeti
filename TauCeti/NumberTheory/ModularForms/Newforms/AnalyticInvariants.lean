@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LFunction.Basic
+import TauCeti.NumberTheory.ModularForms.LFunction.Basic
 public import TauCeti.NumberTheory.ModularForms.Newforms.Newform
+public import Mathlib.NumberTheory.ModularForms.LFunction
+public import Mathlib.NumberTheory.LSeries.Basic
 
 /-!
 # Analytic rank and conductor of a newform

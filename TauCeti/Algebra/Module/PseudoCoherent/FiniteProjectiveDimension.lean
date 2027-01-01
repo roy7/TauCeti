@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
-public import TauCeti.Algebra.Module.PseudoCoherent.TwoOutOfThree
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import TauCeti.Algebra.Module.PseudoCoherent.TwoOutOfThree
 import TauCeti.Algebra.Exact.Basic
 import TauCeti.Algebra.Module.Equiv.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+public import TauCeti.Algebra.Module.PseudoCoherent.Basic
+import TauCeti.Algebra.Module.Projective.Schanuel
+import Mathlib.RingTheory.Finiteness.Projective
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Modules of finite projective dimension

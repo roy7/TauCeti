@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Incidence
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Incidence operators for equal complex structures on a real vector bundle

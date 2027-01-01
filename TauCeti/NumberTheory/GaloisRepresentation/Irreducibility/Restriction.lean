@@ -7,9 +7,12 @@ module
 
 public import Mathlib.FieldTheory.Galois.Abelian
 public import Mathlib.GroupTheory.IsPerfect
-public import TauCeti.RepresentationTheory.Irreducible.Absolute.OfGL
-public import TauCeti.RepresentationTheory.Irreducible.Absolute.Restriction
+import TauCeti.RepresentationTheory.Irreducible.Absolute.OfGL
+import TauCeti.RepresentationTheory.Irreducible.Absolute.Restriction
 import TauCeti.FieldTheory.Galois.Restriction
+public import TauCeti.RepresentationTheory.OfGL
+public import TauCeti.RepresentationTheory.Irreducible.Absolute
+public import Mathlib.LinearAlgebra.SpecialLinearGroup
 
 /-!
 # Absolute irreducibility on subgroups of a Galois group

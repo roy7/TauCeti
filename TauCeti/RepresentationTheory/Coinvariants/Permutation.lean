@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Coinvariants
+import TauCeti.RepresentationTheory.Coinvariants
 import TauCeti.RepresentationTheory.NormInvariants
 import TauCeti.RepresentationTheory.OfMulAction.Coinvariants
 import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+public import Mathlib.RepresentationTheory.Coinvariants
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.GroupTheory.Index
 
 /-!
 # Permutation representations inside a representation, on coinvariants

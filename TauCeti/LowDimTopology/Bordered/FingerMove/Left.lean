@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LowDimTopology.Bordered.FingerMove
 public import TauCeti.LowDimTopology.Bordered.Reverse.Beta
+import Mathlib.Analysis.Normed.Group.Basic
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Finger moves of a bordered diagram across a `β`-arc having the finger on its left

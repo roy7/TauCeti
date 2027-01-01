@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SpectralMeasure.ConjugateGradient.Lanczos
+import TauCeti.Analysis.Matrix.SpectralMeasure.ConjugateGradient.Lanczos
 public import TauCeti.Examples.Analysis.Matrix.IterativeMethods.ConjugateGradient
 import Mathlib.Tactic.NormNum
 import TauCeti.Analysis.Matrix.SpectralMeasure.Krylov
 import TauCeti.Examples.Analysis.Matrix.IterativeMethods.HestenesStiefel
+public import TauCeti.Analysis.OrthogonalPolynomials.GaussQuadrature
+import TauCeti.Analysis.Matrix.SpectralMeasure.ConjugateGradient
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Vector
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Checks for conjugate gradients through Lanczos

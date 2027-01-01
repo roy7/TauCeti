@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact.NuclearlyEmbeddable
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact.NuclearlyEmbeddable
+public import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact
+public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Nuclear
 
 /-!
 # Nuclear C*-algebras are exact

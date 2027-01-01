@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.AtMostOneNontrivialComponent
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
 import Mathlib.Combinatorics.SimpleGraph.Acyclic
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import TauCeti.Probability.Independence.DisjointBlocks
 
 /-!
 # Components of binomial random graphs and the cut sum

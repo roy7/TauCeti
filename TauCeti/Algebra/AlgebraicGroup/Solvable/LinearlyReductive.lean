@@ -5,11 +5,21 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.LieKolchin
-public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.LinearlyReductive
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Characterization
-public import TauCeti.Algebra.Coalgebra.Comodule.Weight.CompletelyReducible
+import TauCeti.Algebra.AlgebraicGroup.Solvable.LieKolchin
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.LinearlyReductive
+import TauCeti.Algebra.AlgebraicGroup.Torus.Characterization
+import TauCeti.Algebra.Coalgebra.Comodule.Weight.CompletelyReducible
 import TauCeti.Algebra.Coalgebra.Comodule.Weight.Decomposition
+public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
+public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.GroupTheory.Solvable
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.HopkinsLevitzki
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Connected solvable linearly reductive groups are tori

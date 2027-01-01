@@ -8,6 +8,7 @@ module
 public import TauCeti.Statistics.Samples.EmpiricalCdf
 import TauCeti.Probability.Distributions.Uniform.Basic
 import TauCeti.MeasureTheory.Constructions.Pi
+import TauCeti.Probability.Cdf
 
 /-!
 # Distribution-free goodness-of-fit statistics

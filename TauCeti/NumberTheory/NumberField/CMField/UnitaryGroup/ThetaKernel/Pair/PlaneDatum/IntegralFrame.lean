@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.PlaneDatum
-public import TauCeti.NumberTheory.ThetaLift.StandardData.IntegralFrame
+import TauCeti.NumberTheory.ThetaLift.StandardData.IntegralFrame
+public import TauCeti.NumberTheory.ThetaLift.StandardData.Frame
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.Hom.Target.Adapted
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The plane row datum in two integral frames

@@ -13,6 +13,8 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.SchemeTheoreticallyDominant
 import TauCeti.AlgebraicGeometry.Morphisms.Etale.QuasiFinite
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.UnionOfSections
+import TauCeti.AlgebraicGeometry.Morphisms.Dominant
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Good reduction of a pair of points

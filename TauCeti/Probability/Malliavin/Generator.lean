@@ -9,6 +9,9 @@ public import TauCeti.Probability.Malliavin.Divergence
 public import TauCeti.Probability.Malliavin.OrnsteinUhlenbeck
 import TauCeti.Analysis.InnerProductSpace.Projection.Inner
 import TauCeti.Probability.Malliavin.IntegrationByParts
+import TauCeti.Probability.Malliavin.Chaos.Derivative
+import TauCeti.Probability.Malliavin.Decomposition
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Ornstein–Uhlenbeck generator as a divergence

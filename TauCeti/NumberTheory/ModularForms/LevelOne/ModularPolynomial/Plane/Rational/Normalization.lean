@@ -7,12 +7,16 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Plane.Normalization
 public import TauCeti.AlgebraicGeometry.Normalization.Modification
-public import TauCeti.AlgebraicGeometry.Normalization.Regular
-public import TauCeti.AlgebraicGeometry.Morphisms.Modification.FunctionField
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
+import TauCeti.AlgebraicGeometry.Normalization.Regular
+import TauCeti.AlgebraicGeometry.Morphisms.Modification.FunctionField
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
 import Mathlib.Algebra.Algebra.Hom.Rat
 import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
 import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Plane.Projection
+import Mathlib.RingTheory.Radical.NatInt
+public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Normalization of the modular-polynomial plane curve over ℚ

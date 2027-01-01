@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Charpoly.Basic
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 public import Mathlib.LinearAlgebra.Trace
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
 public import TauCeti.Topology.Algebra.ApproximatingMonoid
 
 import Mathlib.LinearAlgebra.Charpoly.ToMatrix
@@ -16,6 +16,7 @@ import Mathlib.Topology.Algebra.IsUniformGroup.Basic
 import Mathlib.Topology.Algebra.UniformMulAction
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Basic
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Newton
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Characteristic polynomial approximation along approximating monoids

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Wave.Endpoint
+import TauCeti.Analysis.PDE.Wave.Endpoint
 public import TauCeti.Analysis.PDE.Wave.Energy
 import TauCeti.Analysis.Fourier.Bernstein
 import TauCeti.Analysis.PDE.Strichartz.LittlewoodPaley
@@ -15,6 +15,8 @@ import TauCeti.Analysis.PDE.Wave.Sobolev.Strichartz
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm
 import TauCeti.MeasureTheory.Function.Lp.Star
+import TauCeti.Analysis.PDE.Wave.Strichartz
+public import TauCeti.Analysis.Calculus.BumpFunction.LittlewoodPaley
 
 /-!
 # Strichartz estimates for the wave equation at the pairs `(2, r)`

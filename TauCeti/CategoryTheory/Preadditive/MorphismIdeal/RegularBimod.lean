@@ -8,6 +8,9 @@ module
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.Basic
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Submodule
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Two-sided morphism ideals as submodules of the regular bimodule

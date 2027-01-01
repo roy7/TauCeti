@@ -8,10 +8,12 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.RingTheory.KrullDimension.Basic
 public import Mathlib.RingTheory.Localization.FractionRing
-public import TauCeti.Algebra.Category.ModuleCat.DirectedUnion
+import TauCeti.Algebra.Category.ModuleCat.DirectedUnion
 import Mathlib.Algebra.Category.ModuleCat.Ulift
 import Mathlib.CategoryTheory.Abelian.DiagramLemmas.Four
 import Mathlib.RingTheory.Ideal.AssociatedPrime.Finiteness
+public import Mathlib.CategoryTheory.Limits.Preserves.Filtered
+public import Mathlib.CategoryTheory.MorphismProperty.Limits
 
 /-!
 # Testing monomorphisms of coefficient functors on prime quotients

@@ -21,6 +21,10 @@ import TauCeti.Probability.Exchangeability.MixedIID.Implications
 -- Non-public: supplies `MeasurableSingletonClass (ProbabilityMeasure α)`, which the
 -- exchangeable-σ-algebra fixed-function lemma needs to apply to the directing measure.
 import TauCeti.MeasureTheory.Measure.FiniteMeasure.Basic
+public import TauCeti.Probability.Exchangeability.Basic
+import TauCeti.Algebra.GroupAction.FiniteSupportPerm
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The conditional summit from contractability

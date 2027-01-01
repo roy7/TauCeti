@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Manifold
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Manifold
 -- Private: used only inside proofs.
 import TauCeti.Geometry.Manifold.IsManifold.Prod
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Manifold.TangentCone.Curve
 import TauCeti.Topology.Maps.GraphGerm
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Transverse
+import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Trees of length zero are interior points of the tree slice

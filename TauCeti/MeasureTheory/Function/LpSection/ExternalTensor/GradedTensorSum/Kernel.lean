@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.ExternalProductBlock.Kernel
+import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.ExternalProductBlock.Kernel
 public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor.GradedTensorSum
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The kernels of the external product block on `L²` sections

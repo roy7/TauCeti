@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Star.Basic
-public import TauCeti.GroupTheory.DoubleCoset.Basic
+import TauCeti.GroupTheory.DoubleCoset.Basic
 import TauCeti.GroupTheory.Coset.Card
+public import Mathlib.GroupTheory.DoubleCoset
+public import Mathlib.Algebra.Notation.Indicator
 
 /-!
 # Inverting a double coset

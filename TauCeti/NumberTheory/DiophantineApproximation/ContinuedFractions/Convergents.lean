@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Basic
+import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Basic
+public import Mathlib.NumberTheory.DiophantineApproximation.Basic
+import TauCeti.Algebra.ContinuedFractions.Approximations
+public import Mathlib.Algebra.ContinuedFractions.Computation.Basic
 
 /-!
 # Integer convergents and their signed errors

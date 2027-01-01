@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Singular
-public import TauCeti.Algebra.Polynomial.QuadraticDiscriminant
+import TauCeti.Algebra.Polynomial.QuadraticDiscriminant
 import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Basic
+public import Mathlib.Algebra.QuadraticDiscriminant
 
 /-!
 # The node polynomial of a Weierstrass curve

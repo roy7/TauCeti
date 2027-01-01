@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.DayConvolution.Closed
-public import TauCeti.CategoryTheory.Monoidal.DayConvolution.Basic
+import TauCeti.CategoryTheory.Monoidal.DayConvolution.Basic
+public import Mathlib.CategoryTheory.Monoidal.DayConvolution.DayFunctor
 
 /-!
 # Day convolution is closed

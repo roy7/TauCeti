@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.DeRham.Pullback
 public import TauCeti.RingTheory.Kaehler.FormallyEtale
 import TauCeti.LinearAlgebra.Basis.Semilinear
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Coordinates
+public import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 
 /-!
 # Coordinates of differential forms along a formally étale extension

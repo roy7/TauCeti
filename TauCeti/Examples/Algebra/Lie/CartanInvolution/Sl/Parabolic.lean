@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.SpecialLinear.RestrictedRoot.Parabolic
+import TauCeti.Algebra.Lie.SpecialLinear.RestrictedRoot.Parabolic
+import TauCeti.Algebra.Lie.SpecialLinear.RestrictedRoot.Positive
+public import TauCeti.Algebra.Lie.SpecialLinear.RestrictedRoot.RootPairing
+public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Parabolic.Basic
+import TauCeti.Algebra.Lie.Sl2.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The standard parabolic subalgebras of `𝔰𝔩₂(ℝ)` and `𝔰𝔩₃(ℝ)`

@@ -8,9 +8,11 @@ module
 public import Mathlib.Algebra.Group.Submonoid.Units
 public import Mathlib.GroupTheory.Index
 public import Mathlib.GroupTheory.QuotientGroup.Basic
-public import TauCeti.NumberTheory.Quaternion.Order.Basic
+import TauCeti.NumberTheory.Quaternion.Order.Basic
 import Mathlib.Algebra.GroupWithZero.Units.Fintype
 import Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup
+public import TauCeti.Algebra.Quaternion.NormForm
+public import TauCeti.RingTheory.IntegralOrder.Basic
 
 /-!
 # Unit groups of quaternion orders

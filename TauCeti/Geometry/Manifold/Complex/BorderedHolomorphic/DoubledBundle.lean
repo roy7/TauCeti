@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.SchottkyDouble.Basic
 public import TauCeti.Topology.VectorBundle.FiniteRank.DoubleAlong
-public import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
+import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
 public import Mathlib.Geometry.Manifold.Diffeomorph
 
 /-!

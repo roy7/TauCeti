@@ -8,6 +8,7 @@ module
 public import Mathlib.RepresentationTheory.Basic
 public import TauCeti.AlgebraicGeometry.Sites.Etale.ConstantSheaf.Module
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.MulActionSheaf.Linear
+public import TauCeti.AlgebraicGeometry.Sites.Etale.ConstantSheaf
 
 /-!
 # The constant étale sheaf attached to a representation

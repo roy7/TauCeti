@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Multiplicative
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.FormalPoint
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Multiplicative
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.FormalPoint
 import TauCeti.RingTheory.PowerSeries.Derivative
 import TauCeti.RingTheory.FormalGroup.Logarithm.Naturality
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Basic
+public import TauCeti.RingTheory.FormalGroup.Height.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.InvariantDifferential
+public import TauCeti.RingTheory.PowerSeries.Swap
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Ring.Lemmas
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The formal group of the Tate curve

@@ -7,11 +7,20 @@ module
 
 public import TauCeti.RingTheory.TwoSidedIdeal.Heredity.Basic
 public import TauCeti.RingTheory.Morita.Corner.Multiplication.Basic
-public import TauCeti.RingTheory.Idempotents.Corner.Semisimple
+import TauCeti.RingTheory.Idempotents.Corner.Semisimple
 public import TauCeti.RingTheory.Jacobson.Semilocal
 import Mathlib.RingTheory.SimpleModule.InjectiveProjective
 import TauCeti.RingTheory.Morita.Corner.Multiplication.Opposite
 import TauCeti.RingTheory.TwoSidedIdeal.Idempotent
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import Mathlib.RingTheory.SimpleModule.WedderburnArtin
+import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The multiplication criterion for heredity ideals

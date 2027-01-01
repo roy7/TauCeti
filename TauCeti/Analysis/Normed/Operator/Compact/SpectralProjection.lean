@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz.ClusterSpace
+import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz.ClusterSpace
 public import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz.Continuity
-public import TauCeti.Analysis.Normed.Operator.Compact.Decomposition
+import TauCeti.Analysis.Normed.Operator.Compact.Decomposition
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 import TauCeti.Analysis.Normed.Algebra.GelfandRadius
 import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz.Eigenspace
 import TauCeti.Analysis.Normed.Algebra.Spectrum
 import TauCeti.Analysis.Normed.Operator.RangePow
+public import TauCeti.LinearAlgebra.Eigenspace.ClusterSpace
+public import TauCeti.Analysis.Normed.Module.Submodule.DistanceGap
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 
 /-!
 # Riesz idempotents of compact operators

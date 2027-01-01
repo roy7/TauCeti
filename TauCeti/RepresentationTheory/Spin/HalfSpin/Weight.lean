@@ -11,6 +11,7 @@ public import TauCeti.RepresentationTheory.Spin.Weight
 -- `HalfSpin/Basic.lean` imports this module privately too, so it is not available transitively.
 import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
 import TauCeti.Algebra.DirectSum.Internal
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The weights of the half-spin summands

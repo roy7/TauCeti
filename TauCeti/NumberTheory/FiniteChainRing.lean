@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 public import Mathlib.Algebra.Order.Field.Rat
 public import Mathlib.Order.Interval.Finset.Nat
-public import TauCeti.Algebra.Order.Floor.Div
+import TauCeti.Algebra.Order.Floor.Div
 public import TauCeti.Algebra.Ring.QInteger
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Tactic.FieldSimp
@@ -16,6 +16,7 @@ import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
 import TauCeti.Data.Nat.Interval
 import TauCeti.Data.Nat.RoundUp
+public import Mathlib.Algebra.Order.Floor.Div
 
 /-!
 # Index arithmetic for finite-chain-ring exponents

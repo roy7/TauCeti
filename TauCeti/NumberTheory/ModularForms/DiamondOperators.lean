@@ -9,13 +9,15 @@ public import Mathlib.NumberTheory.ModularForms.QExpansion
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.LinearAlgebra.Projection
 public import Mathlib.NumberTheory.ModularForms.CuspFormSubmodule
-public import TauCeti.NumberTheory.ModularForms.Basic
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Units
+import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Units
 public import TauCeti.NumberTheory.ModularForms.SlashActionRat
 import TauCeti.Algebra.Group.Semiconj
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
 import TauCeti.RingTheory.PowerSeries.Basic
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+public import Mathlib.Data.ZMod.Units
 
 /-!
 # Diamond operators and modular forms with character

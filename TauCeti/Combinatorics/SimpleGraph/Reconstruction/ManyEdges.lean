@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Log.Base
-public import TauCeti.Combinatorics.SimpleGraph.Reconstruction.NashWilliams
+import TauCeti.Combinatorics.SimpleGraph.Reconstruction.NashWilliams
 import TauCeti.Combinatorics.SimpleGraph.Counting
 import TauCeti.Data.Nat.Factorial.Basic
+public import TauCeti.Combinatorics.SimpleGraph.Reconstruction.Edge
 
 /-!
 # Lovász's and Müller's edge reconstruction theorems

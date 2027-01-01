@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.CombinatorialMap.PlaneTree
-public import TauCeti.Examples.Combinatorics.CombinatorialMap.ContourMap
+import TauCeti.Combinatorics.CombinatorialMap.PlaneTree
+import TauCeti.Examples.Combinatorics.CombinatorialMap.ContourMap
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Examples of rooted tree maps

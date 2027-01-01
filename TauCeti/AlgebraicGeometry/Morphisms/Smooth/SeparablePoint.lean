@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
-public import TauCeti.RingTheory.Smooth.SeparablePoint
+import TauCeti.RingTheory.Smooth.SeparablePoint
 
 /-!
 # Smooth schemes over a field have points over finite separable extensions

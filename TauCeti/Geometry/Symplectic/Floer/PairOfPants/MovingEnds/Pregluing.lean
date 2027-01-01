@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Chart
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Chart
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
 public import TauCeti.Geometry.Symplectic.Floer.SemiFredholm.Patching
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Matrix
 import TauCeti.Algebra.MvPolynomial.PDeriv
+import TauCeti.RingTheory.MvPolynomial.RestrictTotalDegree
+import Mathlib.Analysis.Complex.Trigonometric
 
 /-!
 # The rank of Waldschmidt's interpolation matrix

@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.Equivariant
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.Equivariant
 import TauCeti.Analysis.InnerProductSpace.Positive.Relative
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Positivity
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.Homotopy
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.Positivity
 import TauCeti.Geometry.Manifold.VectorBundle.Section.IsometricAction
+public import TauCeti.Geometry.Diffeomorphism.Group
 
 /-!
 # The equivariant index along continuous homotopies of invariant symbols

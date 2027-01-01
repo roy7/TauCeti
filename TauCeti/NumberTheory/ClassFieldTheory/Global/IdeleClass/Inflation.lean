@@ -9,6 +9,10 @@ public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.Invariant
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.GaloisDescent
 public import TauCeti.RepresentationTheory.Rep.OfMulDistribMulAction
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import TauCeti.Algebra.AddCircle
 
 /-!
 # Inflation of the second cohomology of the idele classes

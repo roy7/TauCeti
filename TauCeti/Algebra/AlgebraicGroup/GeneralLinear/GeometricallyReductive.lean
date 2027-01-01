@@ -15,6 +15,9 @@ import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Representation.Coinvariants
 import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.NaturalAction
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.GeometricReductivity
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Semilinear
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The general linear group is geometrically reductive

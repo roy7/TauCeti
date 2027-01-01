@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Polynomial.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Polynomial.BaseChange
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.LeftResolution.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.ThickClosure.Dual
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Polynomial.Resolution
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Polynomial.SymmetricPower
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Polynomial.Twist
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Representation.BaseChange
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # An integral tensor generator for `GLₙ`

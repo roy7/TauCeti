@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic
-public import TauCeti.Geometry.Manifold.Sobolev.LocalMap.Atlas.Higher
+import TauCeti.Geometry.Manifold.Sobolev.LocalMap.Atlas.Higher
 import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Bootstrap
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Interior regularity of weak pseudoholomorphic maps

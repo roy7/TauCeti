@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.SymbolQuantization
+import TauCeti.Analysis.Pseudodifferential.Manifold.SymbolQuantization
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart.Frequency
+public import TauCeti.Analysis.Pseudodifferential.Manifold.ChartQuantization
+public import TauCeti.Analysis.Pseudodifferential.Manifold.PrincipalSymbol
 
 /-!
 # The principal symbol of a sum of chart quantizations

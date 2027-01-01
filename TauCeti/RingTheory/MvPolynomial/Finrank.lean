@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.LinearAlgebra.InvariantBasisNumber
-public import TauCeti.RingTheory.MvPolynomial.RestrictSupport
+import TauCeti.RingTheory.MvPolynomial.RestrictSupport
 import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas

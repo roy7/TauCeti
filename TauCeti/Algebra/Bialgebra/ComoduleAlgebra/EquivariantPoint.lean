@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
-public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
+import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
 
 /-!
 # Equivariant points of a comodule algebra

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Basic
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Weighted parametric integrals

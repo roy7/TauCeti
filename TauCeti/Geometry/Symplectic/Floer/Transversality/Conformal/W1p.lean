@@ -8,10 +8,12 @@ module
 public import Mathlib.Analysis.Convex.Uniform.Space
 public import Mathlib.RingTheory.Finiteness.Cofinite
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
-public import TauCeti.Geometry.Symplectic.Floer.Transversality.WeakCokernel
+import TauCeti.Geometry.Symplectic.Floer.Transversality.WeakCokernel
 import TauCeti.LinearAlgebra.Submodule.Quotient
 import TauCeti.MeasureTheory.Function.Lp.Dual.SupSpan
 import TauCeti.MeasureTheory.Measure.OpenPos
+import TauCeti.Geometry.Symplectic.Floer.Perturbation.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hamiltonian variations and the cokernel of the linearized Floer operator on `W^{1,p}`

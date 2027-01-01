@@ -13,6 +13,8 @@ import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.Basic.ENNReal.Real
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 import TauCeti.MeasureTheory.Integral.LayerCake.Threshold
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # `Lᵖ` bounds from superlevel set integrals

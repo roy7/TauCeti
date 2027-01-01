@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Subalgebra
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Triangular
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Triangular
 public import TauCeti.Algebra.Lie.Weights.Borel
 import TauCeti.Algebra.Lie.Subalgebra.Complement
 

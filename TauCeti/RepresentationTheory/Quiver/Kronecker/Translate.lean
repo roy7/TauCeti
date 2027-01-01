@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Representation.Translate
-public import TauCeti.RepresentationTheory.Quiver.Kronecker.Injective
+import TauCeti.RepresentationTheory.Quiver.Kronecker.Injective
 import TauCeti.RepresentationTheory.Quiver.Kronecker.AlmostSplit
 import Mathlib.Algebra.Category.ModuleCat.Injective
+import TauCeti.RepresentationTheory.Quiver.Kronecker.Indecomposable
+public import TauCeti.RepresentationTheory.Quiver.Kronecker.Basic
+public import TauCeti.RepresentationTheory.Quiver.Representation.Simple
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Auslander–Reiten translation for the one-arrow quiver

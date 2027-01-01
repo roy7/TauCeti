@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.Probability.Distributions.ChiSquared.Tail
 import TauCeti.Probability.Distributions.Gaussian.ChiSquared
 import TauCeti.Probability.Distributions.Gaussian.Transforms
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Gaussian random projections

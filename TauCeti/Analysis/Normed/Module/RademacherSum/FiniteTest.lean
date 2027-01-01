@@ -11,6 +11,7 @@ import TauCeti.Analysis.Normed.Module.RademacherSum.PowerGrowth
 import TauCeti.Analysis.Normed.Lp.PiLp.ExponentComparison
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # Nontrivial type and finite cotype from strict finite tests

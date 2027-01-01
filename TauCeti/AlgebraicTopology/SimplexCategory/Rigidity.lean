@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplexCategory.Faithful
+import TauCeti.AlgebraicTopology.SimplexCategory.Faithful
 public import Mathlib.Order.Preorder.Finite
+public import Mathlib.AlgebraicTopology.SimplexCategory.Augmented.Basic
 
 /-!
 # Rigidity of simplex endofunctors

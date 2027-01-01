@@ -15,6 +15,10 @@ import TauCeti.Algebra.Ring.Units
 import TauCeti.Algebra.TypeAHeckeAlgebra.AtomicModel.L2.Trace
 import TauCeti.Algebra.TypeAHeckeAlgebra.OcneanuTrace.Geometric
 import TauCeti.Algebra.TypeAHeckeAlgebra.OcneanuTrace.Positive
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.CStarAlgebra.Classes
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Atomic models of the positive Markov traces at real parameters

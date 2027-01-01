@@ -9,6 +9,9 @@ public import TauCeti.Algebra.Group.PowerClassGroup.Reduction
 public import TauCeti.Algebra.Ring.CyclicDilog.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Kummer values of the cyclic dilogarithm

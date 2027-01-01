@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Immersion.Basic
-public import TauCeti.Geometry.Manifold.MFDeriv.Prod
-public import TauCeti.Geometry.Manifold.ContMDiff.Atlas
-public import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import TauCeti.Geometry.Manifold.ContMDiff.Atlas
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem
 public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
 import Mathlib.Analysis.Normed.Module.FiniteDimension
@@ -17,6 +17,9 @@ import TauCeti.Analysis.Normed.Operator.Banach
 import TauCeti.Geometry.Manifold.IsManifold.Interior.Chart
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.LeftInverse
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Immersion normal forms from split differentials

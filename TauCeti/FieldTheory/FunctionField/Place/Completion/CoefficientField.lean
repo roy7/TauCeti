@@ -7,6 +7,8 @@ module
 
 public import TauCeti.FieldTheory.FunctionField.Place.Completion.Basic
 public import TauCeti.RingTheory.LocalRing.CoefficientField
+import Mathlib.RingTheory.Etale.Field
+public import Mathlib.RingTheory.Etale.Basic
 
 /-!
 # The coefficient field of the completion at a place

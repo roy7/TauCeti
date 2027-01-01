@@ -9,6 +9,9 @@ public import TauCeti.KnotTheory.PDCode.Reidemeister.Circle
 public import TauCeti.KnotTheory.PDCode.Reidemeister.One.Basic
 public import TauCeti.KnotTheory.PDCode.ResolvedCircle.Transport
 public import TauCeti.KnotTheory.PDCode.VertexResolution
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Resolving the crossing of a first Reidemeister move

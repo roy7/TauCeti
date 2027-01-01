@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.MarkovProperty
-public import TauCeti.Probability.Process.StoppedValue.Basic
+import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.Process.StoppedValue.Basic
+public import TauCeti.Probability.Process.PathLaw.ProcessShift
+public import TauCeti.Probability.Process.Markov.Chain
+import TauCeti.Probability.Process.PathLaw.Filtration
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Strong Markov laws for arbitrary realizations

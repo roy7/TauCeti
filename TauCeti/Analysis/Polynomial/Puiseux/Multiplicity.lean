@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Roots
-public import TauCeti.Analysis.Polynomial.Puiseux.RootDifference.Basic
+import TauCeti.Algebra.Polynomial.Roots
+import TauCeti.Analysis.Polynomial.Puiseux.RootDifference.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Root collisions and multiplicities on the Puiseux hyperplane

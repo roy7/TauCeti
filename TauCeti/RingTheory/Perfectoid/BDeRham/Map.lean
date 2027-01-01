@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.AlgHom
+import TauCeti.RingTheory.AdicCompletion.AlgHom
 public import TauCeti.RingTheory.Perfectoid.BDeRham.Filtration
 public import TauCeti.RingTheory.Perfectoid.BDeRham.Thickening
-public import TauCeti.RingTheory.Perfectoid.BDeRham.Valuation
+import TauCeti.RingTheory.Perfectoid.BDeRham.Valuation
 import TauCeti.RingTheory.Perfectoid.Integral.Map
+import TauCeti.RingTheory.Perfectoid.Integral.Tilt
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Functoriality of `BDeRhamPlus` and `BDeRham`

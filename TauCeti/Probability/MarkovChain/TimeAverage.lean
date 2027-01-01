@@ -15,6 +15,7 @@ import TauCeti.Probability.Kernel.Matrix.Spectral
 import TauCeti.Probability.MarkovChain.Mixing.PathLaw
 import TauCeti.Probability.MarkovChain.Cylinder
 import TauCeti.Probability.Moments.Variance
+import TauCeti.Probability.Process.PathLaw.Shift
 
 /-!
 # The error of time averages of a finite Markov chain

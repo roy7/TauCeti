@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.MainPair
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Cutoff
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Cutoff
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.DescentPair.Jumps
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Weight.Admissible
 

@@ -10,6 +10,9 @@ public import TauCeti.Probability.GaltonWatson.KestenTree.Basic
 import TauCeti.Probability.GaltonWatson.GenerationSize
 import TauCeti.Probability.GaltonWatson.SizeBias
 import TauCeti.Probability.Moments.Variance.SecondMoment
+import TauCeti.Combinatorics.Tree.Plane.LocalTopology
+import TauCeti.Probability.Process.PathLaw.FiniteMarginals
+import TauCeti.Probability.Process.PathLaw.Filtration
 
 /-!
 # The generation sizes of Kesten's tree

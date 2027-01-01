@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Quotient.Basic
 import Mathlib.Algebra.DualNumber
 import TauCeti.Algebra.AlgebraicGroup.LoopGroup.MultiplicativeGroup
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Nonreduced points of the loop Grassmannian of the multiplicative group

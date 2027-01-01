@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.Integral.Tilt
-public import TauCeti.RingTheory.Perfectoid.Plus
+import TauCeti.RingTheory.Perfectoid.Integral.Tilt
+import TauCeti.RingTheory.Perfectoid.Plus
+import TauCeti.RingTheory.Huber.Pair.Complete
+public import TauCeti.RingTheory.Perfectoid.Basic
+public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+import TauCeti.RingTheory.Perfectoid.FontaineTheta
+public import TauCeti.RingTheory.WittVector.Primitive.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Fontaine's map and integral perfectoid structure on perfectoid Huber pairs

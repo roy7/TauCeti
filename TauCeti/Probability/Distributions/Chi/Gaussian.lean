@@ -6,13 +6,14 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.Chi.Basic
-public import TauCeti.Probability.Distributions.Gaussian.ChiSquared
+import TauCeti.Probability.Distributions.Gaussian.ChiSquared
 public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 public import Mathlib.Probability.CDF
 import Mathlib.Probability.Distributions.Gaussian.Fernique
 import TauCeti.Probability.Distributions.Chi.Moments
 import TauCeti.Probability.Distributions.Gaussian.Cdf
 import TauCeti.Probability.Distributions.Tilted
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Gaussian constructions of chi laws

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Distribution.LocalRegularity
 public import TauCeti.Analysis.Distribution.MicrolocalRegularity
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Tempered
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Tempered
 import TauCeti.Analysis.Distribution.ChangeOfVariables.Tempered
 import TauCeti.Analysis.Distribution.OfFun
 import TauCeti.Analysis.Distribution.Sobolev
@@ -19,6 +19,8 @@ import TauCeti.Analysis.Sobolev.BesselPotential.ChangeOfVariables
 import TauCeti.Analysis.Sobolev.BesselPotential.Conjugation
 import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
 import TauCeti.Analysis.Sobolev.BesselPotential.MatrixMultiplier
+public import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.SingularSupport
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local `H^{s,p}` regularity of distributions

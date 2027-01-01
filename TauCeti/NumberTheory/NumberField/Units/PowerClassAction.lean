@@ -7,7 +7,9 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Basic
 public import Mathlib.RingTheory.TensorProduct.Basic
-public import TauCeti.Algebra.Group.PowerClassGroup.QuotSMulTop
+import TauCeti.Algebra.Group.PowerClassGroup.QuotSMulTop
+import Mathlib.Data.Rat.Floor
+public import Mathlib.RingTheory.QuotSMulTop
 
 /-!
 # The Galois action on unit power classes

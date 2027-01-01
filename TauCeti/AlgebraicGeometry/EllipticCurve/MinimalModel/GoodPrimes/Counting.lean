@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.GoodPrimes.Finite
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.GoodPrimes.Finite
 import Mathlib.NumberTheory.LSeries.WeakPNT
+public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.GoodPrimes
 
 /-!
 # The prime number theorem for the good primes of an elliptic curve

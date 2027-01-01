@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.QuotSMulTop
+import TauCeti.RepresentationTheory.QuotSMulTop
 public import TauCeti.RepresentationTheory.Smooth.Basic
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Module
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Module
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
 
 /-!
 # Continuous actions on adic modules

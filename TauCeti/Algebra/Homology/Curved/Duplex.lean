@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
+public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Functor
 
 /-!
 # Curved duplexes and their homotopy category

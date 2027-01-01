@@ -11,6 +11,8 @@ import Mathlib.Analysis.Normed.Group.Bounded
 import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
 import TauCeti.Topology.Instances.Real.Periodic
 import TauCeti.Topology.MetricSpace.CoboundedImage
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Self-maps of the strip commuting with the deck translations

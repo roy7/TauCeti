@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.GeneralizedPareto.Cdf
-public import TauCeti.Probability.Distributions.Pareto.Basic
+import TauCeti.Probability.Distributions.GeneralizedPareto.Cdf
+import TauCeti.Probability.Distributions.Pareto.Basic
 public import TauCeti.Probability.Distributions.Uniform.Basic
 import TauCeti.Probability.Distributions.Affine
+public import TauCeti.Probability.Distributions.GeneralizedPareto.Basic
+public import Mathlib.Probability.Distributions.Pareto
 
 /-!
 # Special cases of the generalized Pareto distribution

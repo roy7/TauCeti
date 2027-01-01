@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.LocalField.Padic
 public import TauCeti.NumberTheory.LocalField.Tame.Presentation
+public import Mathlib.NumberTheory.Padics.LocalField
 
 /-!
 # The marked tame quotient of `ℚ₂`

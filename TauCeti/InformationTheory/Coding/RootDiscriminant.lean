@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.Coding.A2
-public import TauCeti.InformationTheory.Coding.Hexacode.D4
+import TauCeti.InformationTheory.Coding.A2
+import TauCeti.InformationTheory.Coding.Hexacode.D4
 public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.CoordinatePower
+public import TauCeti.InformationTheory.Coding.Hexacode.Basic
+public import TauCeti.InformationTheory.Coding.D4
+public import TauCeti.InformationTheory.Coding.TernaryGolay
+public import TauCeti.InformationTheory.Coding.Tetracode
+public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Named codes in root-lattice discriminant groups

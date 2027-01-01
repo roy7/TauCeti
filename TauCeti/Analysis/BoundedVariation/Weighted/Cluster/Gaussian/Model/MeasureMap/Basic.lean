@@ -10,6 +10,7 @@ public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.CellMeasure
 import TauCeti.Analysis.BoundedVariation.Weighted.Gaussian.Basic
 import TauCeti.Probability.Distributions.Gaussian.Density
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The measure map of the canonical Gaussian model clusters

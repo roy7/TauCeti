@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.Abelian.Basic
+import TauCeti.FieldTheory.Galois.Abelian.Basic
 public import Mathlib.Order.RelSeries
 import Mathlib.GroupTheory.SpecificGroups.Cyclic
 import Mathlib.Order.Atoms.Finite
 import Mathlib.Data.SetLike.Fintype
 import TauCeti.FieldTheory.IntermediateField.Adjoin.PrimitiveElement
 import TauCeti.FieldTheory.IntermediateField.Lift
+public import Mathlib.FieldTheory.Galois.Abelian
 
 /-!
 # Prime-degree towers in abelian Galois extensions

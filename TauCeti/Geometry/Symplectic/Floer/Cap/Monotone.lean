@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Basic
+import TauCeti.Geometry.Symplectic.Floer.Cap.Basic
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.Geometry.Symplectic.Floer.PeriodGroup
+public import Mathlib.Algebra.Torsor.Defs
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The energy of capped coefficients is pinned by the index on monotone targets

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Renewal.Countdown.Basic
-public import TauCeti.Probability.Renewal.Nat
+import TauCeti.Probability.Renewal.Nat
+public import TauCeti.Probability.Renewal.Measure
+import TauCeti.Probability.Kernel.Composition.Power
 
 /-!
 # Renewal masses as countdown return probabilities

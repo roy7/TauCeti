@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.RatFunc.Polynomial.Luroth
+import TauCeti.FieldTheory.RatFunc.Polynomial.Luroth
 import Mathlib.Algebra.Polynomial.Degree.IsMonicOfDegree
-import Mathlib.FieldTheory.Relrank
+public import Mathlib.FieldTheory.Relrank
 import TauCeti.Algebra.Polynomial.Decomposition.Basic
+public import Mathlib.FieldTheory.RatFunc.Basic
+import TauCeti.Algebra.Polynomial.Degree.Comp
 
 /-!
 # Engstrom's theorem

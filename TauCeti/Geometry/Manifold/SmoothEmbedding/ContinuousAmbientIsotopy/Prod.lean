@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.ContinuousAmbientIsotopy.Basic
-public import TauCeti.Topology.Homotopy.Isotopy.Prod
+import TauCeti.Topology.Homotopy.Isotopy.Prod
 
 /-!
 # Products of continuously ambient-isotopic smooth embeddings

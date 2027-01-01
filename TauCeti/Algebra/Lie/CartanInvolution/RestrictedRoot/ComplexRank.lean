@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
-public import TauCeti.Algebra.Lie.BaseChange.Cartan
+import TauCeti.Algebra.Lie.BaseChange.Cartan
 public import TauCeti.Algebra.Lie.CartanInvolution.RealRank
 public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.MaximallySplit
+public import Mathlib.Algebra.Lie.Rank
 
 /-!
 # The real rank and the rank of the complexification

@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Cylinder.CauchyRiemann
-public import TauCeti.Analysis.Sobolev.Strip.CauchyRiemann
+import TauCeti.Analysis.Sobolev.Cylinder.CauchyRiemann
+import TauCeti.Analysis.Sobolev.Strip.CauchyRiemann
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
 import TauCeti.Analysis.Sobolev.Cylinder.Periodization
 import TauCeti.Analysis.Sobolev.Cylinder.Regularity
 import TauCeti.Analysis.Sobolev.Cylinder.WeakDeriv
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+public import TauCeti.Analysis.Sobolev.Cylinder.W1p
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Regularity of Floer cylinders, and of Floer strips in the interior, in `W^{1,p}`

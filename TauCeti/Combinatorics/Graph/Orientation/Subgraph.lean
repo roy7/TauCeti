@@ -8,6 +8,7 @@ module
 public import TauCeti.Combinatorics.Graph.Orientation.Indegree
 public import TauCeti.Combinatorics.Graph.Orientation.Walk
 public import TauCeti.Combinatorics.Graph.Union
+public import TauCeti.Combinatorics.Graph.Connectivity.Walk.Maps
 
 /-!
 # Orientations of subgraphs and unions

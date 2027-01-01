@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Flux.CompactSupport.Hamiltonian
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.VectorSpace
+import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.VectorSpace
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Flow
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hamiltonian flows of a symplectic vector space in `Ham_c`

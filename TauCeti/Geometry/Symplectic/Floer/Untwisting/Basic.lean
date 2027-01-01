@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Flow.Periodic
+import TauCeti.Geometry.Manifold.Flow.Periodic
 public import TauCeti.Geometry.Symplectic.Floer.Manifold
-public import TauCeti.Geometry.Symplectic.Hamiltonian.CommutingFlow
+import TauCeti.Geometry.Symplectic.Hamiltonian.CommutingFlow
+public import TauCeti.Geometry.Manifold.Flow.TimeDependent.Complete
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Untwisting Floer cylinders by the Hamiltonian flow

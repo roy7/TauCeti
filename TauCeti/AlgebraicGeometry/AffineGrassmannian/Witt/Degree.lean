@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.LocallyConstant.Algebra
-public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Perfect
+import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Perfect
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.SchubertBound
-public import TauCeti.RingTheory.AffineGrassmannian.Lattice.Degree
-public import TauCeti.RingTheory.Spectrum.Prime.LocallyConstant.Basic
+import TauCeti.RingTheory.AffineGrassmannian.Lattice.Degree
+import TauCeti.RingTheory.Spectrum.Prime.LocallyConstant.Basic
 public import TauCeti.RingTheory.Spectrum.Prime.LocallyConstant.FilteredColimit
 import TauCeti.CategoryTheory.Subfunctor.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
@@ -21,6 +21,10 @@ import TauCeti.RingTheory.WittVector.Teichmuller.Basic
 import TauCeti.RingTheory.Idempotents.Combination
 import TauCeti.RingTheory.Length.Subquotient
 import Mathlib.Data.ENat.BigOperators
+import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Incidence
+public import TauCeti.Algebra.Module.ProjectiveLattice.Degree
+import Mathlib.RingTheory.KrullDimension.PID
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The degree of a Witt vector lattice

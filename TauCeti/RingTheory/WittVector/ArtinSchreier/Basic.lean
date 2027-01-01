@@ -11,6 +11,8 @@ public import TauCeti.RingTheory.WittVector.PadicConstants
 
 import Mathlib.Algebra.Polynomial.Degree.IsMonicOfDegree
 import TauCeti.RingTheory.WittVector.Complete
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Scalar Artin–Schreier–Witt equations

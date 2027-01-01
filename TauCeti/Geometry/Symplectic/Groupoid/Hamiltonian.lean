@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.ActionGroupoid.Lie.Action
+import TauCeti.Geometry.Manifold.GroupAction.ActionGroupoid.Lie.Action
 public import TauCeti.Geometry.Symplectic.Groupoid.Action
 public import TauCeti.Geometry.Symplectic.Groupoid.Cotangent
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
 import TauCeti.Geometry.Lie.FundamentalVectorField.OrbitMap
+public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Action
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hamiltonian actions as actions of the cotangent groupoid

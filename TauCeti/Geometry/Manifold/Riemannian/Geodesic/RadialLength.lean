@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Length
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Length
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Length of radial geodesic segments

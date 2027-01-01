@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Newforms.CoprimeFilter.Basic
-public import TauCeti.NumberTheory.ModularForms.Newforms.Descent.CharacterSpace
+import TauCeti.NumberTheory.ModularForms.Newforms.CoprimeFilter.Basic
+import TauCeti.NumberTheory.ModularForms.Newforms.Descent.CharacterSpace
 import Mathlib.Data.Nat.Squarefree
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 import TauCeti.NumberTheory.ModularForms.QExpansion.Sum
 import TauCeti.Algebra.BigOperators.Group.Finset.Attach
+public import TauCeti.NumberTheory.ModularForms.Degeneracy
 
 /-!
 # The squarefree decomposition of a form with vanishing coprime coefficients

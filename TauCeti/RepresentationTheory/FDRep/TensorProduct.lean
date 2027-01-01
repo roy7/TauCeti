@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.FDRep.Basic
+public import Mathlib.RepresentationTheory.FDRep
 
 /-!
 # Morphisms out of a tensor product of finitely generated representations

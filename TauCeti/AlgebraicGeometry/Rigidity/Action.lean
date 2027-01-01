@@ -5,9 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Rigidity.Relative
+import TauCeti.AlgebraicGeometry.Rigidity.Relative
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.Action
 import TauCeti.CategoryTheory.Monoidal.Grp.Difference
+public import Mathlib.AlgebraicGeometry.Geometrically.Integral
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Actions on maps to group schemes

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LocalLimit.MaximalSpan.One
+import TauCeti.Probability.LocalLimit.MaximalSpan.One
 
 /-!
 # Examples of integer laws of maximal span `d`

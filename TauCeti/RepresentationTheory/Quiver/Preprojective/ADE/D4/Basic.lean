@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Ring.ThreeArmVanishing
+import TauCeti.Algebra.Ring.ThreeArmVanishing
 public import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Basic
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Admissible
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.ADE.Preprojective
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Admissible
+import TauCeti.RepresentationTheory.Quiver.Zigzag.ADE.Preprojective
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.ADE.Basic
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless
+public import TauCeti.Combinatorics.SimpleGraph.Finite
 
 /-!
 # The preprojective algebra of `D₄` is finite-dimensional

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Triangulated
 public import TauCeti.Algebra.Homology.Curved.Triangulated
+public import TauCeti.CategoryTheory.Shift.Intertwining
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
 
 /-!
 # Finite matrix factorizations in the curved homotopy category

@@ -11,9 +11,9 @@ public import Mathlib.RingTheory.Flat.Basic
 public import TauCeti.Algebra.Homology.DG.Algebra.Augmentation
 public import TauCeti.Algebra.Homology.DG.Module.Right.Restriction.Basic
 public import TauCeti.Algebra.Homology.DG.Module.Right.Truncation
-public import TauCeti.Algebra.Homology.GradedCochainComplex
+import TauCeti.Algebra.Homology.GradedCochainComplex
 public import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
-public import TauCeti.Algebra.Module.GradedModule.Opposite
+import TauCeti.Algebra.Module.GradedModule.Opposite
 public import TauCeti.Algebra.MonoidAlgebra.Grading
 
 /-!

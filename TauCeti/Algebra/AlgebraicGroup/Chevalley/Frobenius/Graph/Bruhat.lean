@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.Bruhat
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.Steinberg
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.GraphAutomorphism
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.GraphAutomorphism
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Transport
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Bruhat decomposition of the fixed points of a graph–Frobenius map

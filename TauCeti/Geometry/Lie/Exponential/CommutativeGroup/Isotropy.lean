@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Character
-public import TauCeti.Geometry.Lie.Subgroup.Stabilizer
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Character
+import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 
 import TauCeti.Geometry.Lie.Subgroup.PeriodLattice
 import TauCeti.Topology.Algebra.ConstMulAction
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+public import TauCeti.Geometry.Toric.Algebraic.Lattice.Basic
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
 
 /-!
 # Isotropy algebras of actions of compact commutative Lie groups are rational

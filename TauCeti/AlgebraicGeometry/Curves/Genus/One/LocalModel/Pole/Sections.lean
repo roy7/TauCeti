@@ -5,12 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Genus.One.LocalModel.Pole.Relation
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.PoleRelation.Independence
+import TauCeti.AlgebraicGeometry.Curves.Genus.One.LocalModel.Pole.Relation
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.PoleRelation.Independence
 import TauCeti.AlgebraicGeometry.Cohomology.Fiber.StructureSheaf
 import TauCeti.AlgebraicGeometry.RationalPoint.Basic
 import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.Curves.Genus.One.SectionPowers
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Section.LineBundle
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.PoleRelation
+public import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
+public import Mathlib.AlgebraicGeometry.Geometrically.Connected
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # A weight-six equation for a genus-one family over a Noetherian local ring

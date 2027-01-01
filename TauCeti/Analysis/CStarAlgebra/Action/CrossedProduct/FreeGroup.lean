@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Discrete
 public import TauCeti.Analysis.CStarAlgebra.UniversalUnitary
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The full group C⋆-algebra of a free group

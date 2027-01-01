@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.PowerSeries.Holonomic.Integral
-public import TauCeti.NumberTheory.ModularForms.ModularLambda.Kummer
+import TauCeti.NumberTheory.ModularForms.ModularLambda.Kummer
 public import TauCeti.NumberTheory.ModularForms.UnboundedDenominators.BoundedDenominatorSpan
 import TauCeti.Algebra.Polynomial.Bivariate.Evaluation
 import TauCeti.Analysis.Complex.PowerSeries.Holonomic.Algebraic
@@ -15,6 +15,10 @@ import TauCeti.NumberTheory.ModularForms.WeakForm.IntegralOverJ
 import TauCeti.NumberTheory.ModularForms.WeakForm.SplittingOverJ
 import TauCeti.RingTheory.HahnSeries.Multiplication
 import TauCeti.RingTheory.LaurentSeries.Substitution.Coordinate
+import TauCeti.NumberTheory.ModularForms.LevelOne.WeaklyHolomorphic
+import TauCeti.Analysis.Meromorphic.LaurentSeries.Algebraic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.Algebra.Polynomial.Bivariate.Basic
 
 /-!
 # The bounded-denominator span lies in a span of integral holonomic series

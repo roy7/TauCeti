@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
 public import Mathlib.RingTheory.PrincipalIdealDomain
 import Mathlib.RingTheory.PowerSeries.Inverse
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Division
+public import TauCeti.RingTheory.PowerSeries.GaussNorm
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The ideals of the ring of restricted power series in one variable

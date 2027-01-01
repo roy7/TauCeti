@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.TwoSidedIdeal.Quotient
 public import TauCeti.Logic.Equiv.Basic
 public import TauCeti.Order.Hom.Set
 import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
 
 /-!
 # Generating a two-sided ideal by an idempotent

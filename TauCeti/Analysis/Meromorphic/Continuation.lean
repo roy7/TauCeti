@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Meromorphic.Identity
+import TauCeti.Analysis.Meromorphic.Identity
 public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Analysis.Meromorphic.NormalForm
 
 /-!
 # Canonical meromorphic continuation from a half-plane

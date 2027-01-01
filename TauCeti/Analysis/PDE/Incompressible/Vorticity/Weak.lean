@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Incompressible.Vorticity.Pairing
+import TauCeti.Analysis.PDE.Incompressible.Vorticity.Pairing
 public import TauCeti.Analysis.PDE.Incompressible.WeakSolution
 import TauCeti.Analysis.Sobolev.Ladyzhenskaya.Embedding
+public import TauCeti.Analysis.PDE.Incompressible.Vorticity.Basic
+public import TauCeti.Analysis.Distribution.TestFunction.Curl
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The weak vorticity equation in the plane

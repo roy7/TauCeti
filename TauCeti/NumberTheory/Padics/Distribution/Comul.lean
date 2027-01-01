@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Distribution.AnalyticStage
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Bilinear.Discrete
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Matrix.Basic
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Bilinear.Discrete
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Matrix.Basic
+public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Bilinear
+public import TauCeti.Topology.MetricSpace.Ultra.ContinuousMaps
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Two-variable addition re-expansion on analytic stages

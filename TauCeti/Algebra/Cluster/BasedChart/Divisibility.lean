@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.BasedChart.Subalgebra
-public import TauCeti.Algebra.QuantumTorus.Divisibility
+import TauCeti.Algebra.QuantumTorus.Divisibility
 
 /-!
 # Separated divisibility in a based chart

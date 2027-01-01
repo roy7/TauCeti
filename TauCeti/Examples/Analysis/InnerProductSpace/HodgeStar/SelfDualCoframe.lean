@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.ComplexStructure
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.ComplexStructure
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Basic
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks: self-dual two-forms in an oriented orthonormal coframe

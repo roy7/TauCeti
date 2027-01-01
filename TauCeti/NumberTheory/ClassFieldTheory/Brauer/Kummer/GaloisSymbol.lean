@@ -12,6 +12,8 @@ public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.Symbol
 import TauCeti.FieldTheory.Galois.Profinite
 import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.BaseChange
 import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.SymbolAlgebra
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.Contraction
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Comparison
 
 /-!
 # The Brauer symbol is the contracted Galois symbol

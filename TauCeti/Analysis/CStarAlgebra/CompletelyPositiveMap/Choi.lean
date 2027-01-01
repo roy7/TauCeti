@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Tactic.TFAE
-public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap
+import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap
 public import TauCeti.Analysis.CStarAlgebra.Kraus
 public import TauCeti.Analysis.CStarAlgebra.Matrix.MatrixUnit.Basic
 import TauCeti.Analysis.CStarAlgebra.CStarMatrix

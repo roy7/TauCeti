@@ -11,6 +11,8 @@ import TauCeti.Analysis.SpecialFunctions.Artanh
 import TauCeti.MeasureTheory.Measure.Tilted
 import TauCeti.Topology.Algebra.InfiniteSum.Basic
 import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Dobrushin's coefficients of a potential with an a priori measure

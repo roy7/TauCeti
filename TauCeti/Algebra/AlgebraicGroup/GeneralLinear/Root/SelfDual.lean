@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Base
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootDatum.SelfDual
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootDatum.SelfDual
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Flip
 
 /-!
 # `GL_n` is self-dual

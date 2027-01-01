@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Analysis.Normed.Module.TensorProduct.Associator
 public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct
+import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct
+public import TauCeti.Topology.VectorBundle.TensorProduct.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 
 /-!
 # A point twist as a tensor product with the point line

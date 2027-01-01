@@ -8,6 +8,13 @@ module
 public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Map
 import TauCeti.Algebra.MonoidAlgebra.ComapDomain
 import TauCeti.Topology.Algebra.Group.Generation.Basic
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The completed group algebra of a product with a finite group

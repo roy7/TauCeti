@@ -8,9 +8,10 @@ module
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 public import Mathlib.NumberTheory.Height.Projectivization
 public import TauCeti.LinearAlgebra.Projectivization.Forms
-public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Projective.Nullstellensatz
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Projective.Nullstellensatz
 
 import Mathlib.NumberTheory.Height.MvPolynomial
+public import Mathlib.RingTheory.Nullstellensatz
 
 /-!
 # Height comparison for projective forms

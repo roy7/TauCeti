@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Continuation
-public import TauCeti.Geometry.Symplectic.Floer.Continuation.AlmostComplex
+import TauCeti.Geometry.Symplectic.Floer.Continuation
+import TauCeti.Geometry.Symplectic.Floer.Continuation.AlmostComplex
+import TauCeti.Geometry.Symplectic.Cayley.Basic
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # The path of Floer data between two sets of data

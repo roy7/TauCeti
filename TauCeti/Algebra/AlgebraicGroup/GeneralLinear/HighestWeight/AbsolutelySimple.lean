@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.BaseChange
 public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
-public import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
+import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight.Existence
 import TauCeti.Algebra.Coalgebra.Comodule.AbsolutelySimple
 import TauCeti.Algebra.Coalgebra.Subcomodule.Corestrict
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Simple representations of `GLₙ` are absolutely simple

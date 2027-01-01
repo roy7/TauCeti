@@ -9,6 +9,9 @@ public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Normalize.Basic
 import TauCeti.Analysis.Calculus.ContDiff.Matrix
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.Analysis.Matrix.Rpow.Bounds
+import TauCeti.Analysis.Matrix.PosDef
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Bounded coefficients of the normalized system

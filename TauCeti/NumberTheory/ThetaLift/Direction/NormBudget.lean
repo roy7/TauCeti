@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ThetaLift.Direction.Matrices
+import TauCeti.NumberTheory.ThetaLift.Direction.Matrices
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.RingTheory.Valuation.ValuationSubring
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
 import Mathlib.RingTheory.Valuation.Integral
 import Mathlib.RingTheory.Valuation.ValuationRing
+public import TauCeti.NumberTheory.ThetaLift.Direction.Congruences
 
 /-!
 # Norm budgets for changes of theta directions

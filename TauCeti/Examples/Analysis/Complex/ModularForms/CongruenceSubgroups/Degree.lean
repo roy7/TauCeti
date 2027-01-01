@@ -12,6 +12,7 @@ import TauCeti.Analysis.Complex.Fuchsian.Compactification.FreeFiber
 import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.Degree
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Elliptic.Gamma.One
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Index
+import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Basic
 
 /-!
 # Checks for the function field of `X₁(13)`: degree `84` over `ℂ(j)` and the fibre over `1728`

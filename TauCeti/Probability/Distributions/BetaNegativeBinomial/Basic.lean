@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Beta.Basic
-public import TauCeti.Probability.Distributions.NegativeBinomial.Measurability
+import TauCeti.Probability.Distributions.Beta.Basic
+import TauCeti.Probability.Distributions.NegativeBinomial.Measurability
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.Probability.Distributions.Beta.Measurability
 import TauCeti.MeasureTheory.Measure.Measurability
+public import TauCeti.Probability.Distributions.NegativeBinomial.Basic
+public import Mathlib.Probability.Distributions.Beta
 
 /-!
 # The beta-negative-binomial distribution

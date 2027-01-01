@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.FixedField
-public import TauCeti.FieldTheory.IntermediateField.Adjoin.Square
-public import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Dirichlet.GaussSum
+import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.FieldTheory.IntermediateField.Adjoin.Square
+import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Dirichlet.GaussSum
 public import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Dirichlet.Group
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Character.Subfield
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.GaussSum
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Character.Subfield
+import TauCeti.NumberTheory.NumberField.Cyclotomic.GaussSum
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+public import Mathlib.NumberTheory.NumberField.Cyclotomic.Galois
 
 /-!
 # The cyclotomic subfield cut out by a prime-discriminant character group

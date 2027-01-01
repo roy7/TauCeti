@@ -5,8 +5,16 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Adjoint.Root
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.Tangent
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.Adjoint.Root
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.Basic
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Adjoint
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.Base
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Positive adjoint weights of the symplectic flag subgroup

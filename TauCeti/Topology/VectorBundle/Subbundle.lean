@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.Topology.VectorBundle.Basic
-public import TauCeti.Analysis.Normed.Module.ContinuousInverse
-public import TauCeti.Topology.VectorBundle.Smul
+import TauCeti.Analysis.Normed.Module.ContinuousInverse
+import TauCeti.Topology.VectorBundle.Smul
 import TauCeti.Topology.VectorBundle.Section.Basic
 
 /-!

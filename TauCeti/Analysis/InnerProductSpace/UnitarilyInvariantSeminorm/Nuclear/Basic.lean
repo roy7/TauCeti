@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Operator.TraceInner
-public import TauCeti.Analysis.InnerProductSpace.Polar.Norm
-public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Basic
+import TauCeti.Analysis.InnerProductSpace.Polar.Norm
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Basic
 public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.OpNorm
 
 import TauCeti.Analysis.InnerProductSpace.Trace.Free
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Analysis.InnerProductSpace.Polar.Finite
+import TauCeti.Analysis.InnerProductSpace.Trace.Projection
+import TauCeti.Analysis.InnerProductSpace.SingularValues
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Nuclear-norm trace duality, orthogonal additivity, and low-rank decomposition

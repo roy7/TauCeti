@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.RegularValue.ManifoldLevel
 import TauCeti.Geometry.Manifold.Immersion.Diffeomorph
+public import TauCeti.Geometry.Manifold.RegularValue.Level.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Independence of regular-fibre atlases

@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Analysis.Asymptotics.AsymptoticEquivalent
 public import Mathlib.Probability.Moments.Variance
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.IsolatedCount
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.IsolatedCount
 public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.LogTime
 import TauCeti.Analysis.SpecificLimits.Log.Threshold
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.NeighborSet
 import TauCeti.Probability.Moments.PaleyZygmund
+public import TauCeti.Combinatorics.SimpleGraph.IsolatedCount
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # Isolated vertices of `G(n, p)` near the threshold `log n / n`

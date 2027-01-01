@@ -6,9 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.LoopAlgebra
-public import TauCeti.Algebra.Homology.DG.Module.Right.Homology
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.QuasiIso
+import TauCeti.Algebra.Homology.DG.Module.Right.Homology
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.QuasiIso
 import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Aspherical
+import TauCeti.AlgebraicTopology.Singular.Homotopy.HomotopyDiscrete
+import TauCeti.Topology.PathSpace.Moore.Comparison.HomotopyGroup
+public import TauCeti.Algebra.Homology.DG.Twisted.Map
+public import TauCeti.Algebra.Homology.DG.Module.Right.Cohomology
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The loop chain algebra of an aspherical space

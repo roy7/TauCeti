@@ -11,7 +11,10 @@ public import Mathlib.CategoryTheory.Monoidal.Types.Basic
 public import Mathlib.CategoryTheory.Sites.CartesianMonoidal
 public import TauCeti.CategoryTheory.Sites.Descent.IsPrestack
 public import TauCeti.CategoryTheory.Sites.Descent.IsomTorsor.Basic
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.Basic
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.Basic
+public import TauCeti.CategoryTheory.Sites.AbelianSheafToGrpSheaf
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Basic
+public import Mathlib.Algebra.Category.Grp.Adjunctions
 
 /-!
 # The sheaf of isomorphisms of a banded gerbe is a torsor

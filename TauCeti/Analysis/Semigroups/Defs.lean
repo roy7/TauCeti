@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Resolvent.Deriv
-public import TauCeti.Analysis.Semigroups.Resolvent.PowerBounds
-public import TauCeti.Analysis.Semigroups.BoundedGenerator
-public import TauCeti.Analysis.Semigroups.Generator
+import TauCeti.Analysis.Semigroups.Resolvent.Deriv
+import TauCeti.Analysis.Semigroups.Resolvent.PowerBounds
+import TauCeti.Analysis.Semigroups.BoundedGenerator
+import TauCeti.Analysis.Semigroups.Generator
 
 /-!
 # Strongly continuous semigroups

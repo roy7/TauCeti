@@ -5,9 +5,19 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.Homogeneous
-public import TauCeti.Algebra.AlgebraicGroup.Torus.SolvableRadical
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Homogeneous
+import TauCeti.Algebra.AlgebraicGroup.Torus.SolvableRadical
 import TauCeti.Algebra.AlgebraicGroup.Torus.SmoothConnected
+import TauCeti.Algebra.AlgebraicGroup.Parabolic.Homogeneous
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
+import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.Mod
+public import Mathlib.AlgebraicGeometry.Group.Affine
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Proper homogeneous schemes of a torus

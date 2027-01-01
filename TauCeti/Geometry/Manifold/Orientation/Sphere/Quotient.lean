@@ -5,9 +5,15 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Degree.Quotient
-public import TauCeti.Geometry.Manifold.Orientation.Sphere.FixedPointFree
+import TauCeti.Geometry.Manifold.Degree.Quotient
+import TauCeti.Geometry.Manifold.Orientation.Sphere.FixedPointFree
 import TauCeti.Geometry.Sphere.Connected
+import TauCeti.Geometry.Manifold.Orientation.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Orientation.Basic
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Orientations of free sphere quotients

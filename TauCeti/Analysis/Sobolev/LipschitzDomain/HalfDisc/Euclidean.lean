@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.HalfDisc.Complex
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.HalfDisc.FlatTrace
-public import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
+import TauCeti.Analysis.Sobolev.LipschitzDomain.HalfDisc.Complex
+import TauCeti.Analysis.Sobolev.LipschitzDomain.HalfDisc.FlatTrace
+import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
 import TauCeti.Analysis.Sobolev.Trace.Reflection.Seeley
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.HalfDisc.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Euclidean half-disc

@@ -16,6 +16,7 @@ import TauCeti.Algebra.Category.ModuleCat.Telescope
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
 import TauCeti.CategoryTheory.Preadditive.ModCat.Evaluation
+import Mathlib.Algebra.Category.ModuleCat.Colimits
 
 /-!
 # Sequential telescopes in module categories

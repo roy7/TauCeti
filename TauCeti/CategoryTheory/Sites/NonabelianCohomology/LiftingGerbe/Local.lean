@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Comma.Over
+import TauCeti.CategoryTheory.Comma.Over
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.LiftingGerbe.Restrict
 
 /-!

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.ConnectedMap
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.Disk
+import TauCeti.AlgebraicTopology.Homotopy.Relative.ConnectedMap
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Disk
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Compression
+public import Mathlib.Topology.CWComplex.Classical.Basic
+import TauCeti.Topology.Homotopy.Extension.Ball
+import TauCeti.Topology.Category.TopPair
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Compression into subspaces with connected inclusion

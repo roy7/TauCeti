@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Beta.Basic
+import TauCeti.Analysis.SpecialFunctions.Beta.Basic
 import TauCeti.Analysis.Calculus.RealCharts
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Analysis.SpecialFunctions.Pow.Scaling
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.PowerBounds
 import Mathlib.Topology.Order.MonotoneContinuity
+public import Mathlib.Probability.Distributions.Beta
 
 /-!
 # The regularized incomplete beta function

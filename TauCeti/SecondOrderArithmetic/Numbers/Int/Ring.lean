@@ -11,6 +11,7 @@ public import Mathlib.Algebra.Ring.MinimalAxioms
 public import TauCeti.SecondOrderArithmetic.Numbers.Int.Basic
 import Mathlib.Algebra.Order.Ring.Abs
 import Mathlib.Tactic.Ring
+public import TauCeti.SecondOrderArithmetic.Subsystems.Arithmetic
 
 /-!
 # The discrete ordered integral domain of coded integers

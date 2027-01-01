@@ -13,6 +13,7 @@ import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Join
 import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Slice
 import TauCeti.AlgebraicTopology.SimplicialSet.Subcomplex
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Lift
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
 
 /-!
 # Colimits along an exhaustive filtration of the shape

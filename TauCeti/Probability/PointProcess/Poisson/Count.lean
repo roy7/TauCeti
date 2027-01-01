@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.PointProcess.Poisson.Basic
-public import TauCeti.Probability.PointProcess.Poisson.IntegerValued
-public import TauCeti.Probability.PointProcess.Poisson.Superposition.Basic
+import TauCeti.Probability.PointProcess.Poisson.IntegerValued
+import TauCeti.Probability.PointProcess.Poisson.Superposition.Basic
 public import TauCeti.MeasureTheory.Measure.NNReal
 public import Mathlib.Probability.Independence.Process.HasIndepIncrements.Basic
 import Mathlib.MeasureTheory.Function.Floor
 import TauCeti.Probability.RandomMeasure.Cumulative
 import TauCeti.MeasureTheory.Measure.IntegerValued.Stieltjes
 import TauCeti.Order.Interval.Set.Subdivision
+import Mathlib.Algebra.Order.Floor.Extended
 
 /-!
 # Counts of temporal Poisson random measures

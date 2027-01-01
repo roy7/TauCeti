@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.HahnSeries.Derivation
-public import TauCeti.RingTheory.HahnSeries.Multiplication
-public import TauCeti.RingTheory.LaurentSeries.Basic
-public import TauCeti.RingTheory.LaurentSeries.HasseDeriv
+import TauCeti.RingTheory.HahnSeries.Multiplication
+import TauCeti.RingTheory.LaurentSeries.Basic
+import TauCeti.RingTheory.LaurentSeries.HasseDeriv
 public import TauCeti.RingTheory.LaurentSeries.Ramified
 public import Mathlib.RingTheory.Derivation.Lie
 public import Mathlib.Algebra.Lie.TransferInstance
+import TauCeti.RingTheory.HahnSeries.PowerSeries
+import TauCeti.Data.Rat.NumDenDvd
 
 /-!
 # Differentiation of Laurent series

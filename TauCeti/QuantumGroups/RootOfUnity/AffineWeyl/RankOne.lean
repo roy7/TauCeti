@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.RootOfUnity.AffineWeyl.Basic
+import TauCeti.QuantumGroups.RootOfUnity.AffineWeyl.Basic
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.RankOne
+public import TauCeti.QuantumGroups.RootOfUnity.LevelPairing.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Basic
+public import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
 
 /-!
 # The level-`ℓ` affine Weyl group in semisimple rank one

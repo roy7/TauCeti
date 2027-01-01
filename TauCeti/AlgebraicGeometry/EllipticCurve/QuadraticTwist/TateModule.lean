@@ -8,7 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Galois
 public import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Basic
-public import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Invariants
+public import TauCeti.RingTheory.Henselian.Basic
+public import Mathlib.RepresentationTheory.Invariants
 
 /-!
 # Tate modules of quadratic twists

@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Determinantal.Count
+import TauCeti.Probability.Determinantal.Count
 public import TauCeti.Probability.Determinantal.Kernel.Matrix
 public import Mathlib.LinearAlgebra.Vandermonde
-public import TauCeti.Probability.Distributions.Gamma.Cdf
+import TauCeti.Probability.Distributions.Gamma.Cdf
 public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
 import Mathlib.Analysis.Complex.Isometry
 import TauCeti.Analysis.SpecialFunctions.Exp.Half
@@ -22,6 +22,12 @@ import TauCeti.Probability.Determinantal.PolynomialEnsemble
 import TauCeti.Probability.Distributions.Gaussian.ProperComplex.MixedMoments
 import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Product
 import TauCeti.Topology.Instances.Matrix
+public import TauCeti.Probability.PointProcess.ParticleCount
+public import TauCeti.Probability.Determinantal.Ensemble
+public import Mathlib.Probability.Distributions.Gamma
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The kernel of the complex Ginibre ensemble

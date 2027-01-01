@@ -12,6 +12,7 @@ import TauCeti.GroupTheory.GroupAction.Orbit.Basic
 import TauCeti.GroupTheory.GroupAction.Orbit.Closure
 import TauCeti.GroupTheory.GroupAction.Transitive
 import TauCeti.GroupTheory.Perm.PermCongr
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Connectedness, Euler characteristic and genus of a combinatorial map

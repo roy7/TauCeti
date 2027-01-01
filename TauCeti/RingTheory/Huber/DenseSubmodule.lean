@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Perturbation
+import TauCeti.RingTheory.Huber.Perturbation
+public import TauCeti.RingTheory.Huber.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Dense submodules of a module-finite Baire module over a Tate ring

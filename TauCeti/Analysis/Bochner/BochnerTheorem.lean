@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Fourier.FourierTransform
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 public import Mathlib.MeasureTheory.Measure.WithDensity
-public import TauCeti.Analysis.PositiveDefinite.AddGroup
+import TauCeti.Analysis.PositiveDefinite.AddGroup
 public import TauCeti.Analysis.PositiveDefinite.FourierAtom
 -- The remaining imports are proof-only: Fourier inversion, the existence form of Lévy's
 -- continuity theorem, the Fourier-convention bridge with its uniqueness theorem, the

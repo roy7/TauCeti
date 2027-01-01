@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Components
+import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Components
 import TauCeti.AlgebraicGeometry.Curves.Cohomology.HighDegree.Basic
 import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.BranchTwist
 import TauCeti.AlgebraicGeometry.Curves.Node.Normalization.Vanishing
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ClosedPoint
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Cohomology
+public import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Basic
+import TauCeti.AlgebraicGeometry.Curves.SingularLocus.Smooth
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.Power
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Degree bounds for vanishing and global generation on a prestable curve

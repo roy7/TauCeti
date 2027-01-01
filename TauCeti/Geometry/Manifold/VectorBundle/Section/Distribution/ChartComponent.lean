@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.ChartComponent
-public import TauCeti.Geometry.Manifold.VectorBundle.Density.PreferredFrames
+import TauCeti.Geometry.Manifold.VectorBundle.Density.PreferredFrames
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.CoordChange
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
 
 /-!
 # Change of chart for the components of distributional sections

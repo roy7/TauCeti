@@ -15,6 +15,7 @@ import TauCeti.Probability.Distributions.Gaussian.Basic
 import TauCeti.Probability.Distributions.Gaussian.Moments
 import TauCeti.Probability.Distributions.Gaussian.PDF
 import TauCeti.Probability.Distributions.Gaussian.PolynomialMemLp
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Soft thresholding and its Gaussian risk

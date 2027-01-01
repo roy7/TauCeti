@@ -12,6 +12,9 @@ import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Invertible
 import TauCeti.LinearAlgebra.Dimension.Pi
 import TauCeti.RingTheory.DedekindDomain.ModuleDecomposition
 import TauCeti.RingTheory.FractionalIdeal.LinearEquiv
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Ring
+public import Mathlib.RingTheory.Henselian
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # From ideal classes to locally free classes

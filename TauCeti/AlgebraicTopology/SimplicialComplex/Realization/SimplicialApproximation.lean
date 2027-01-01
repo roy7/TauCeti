@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Homotopy
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Homotopy
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Basic
 import Mathlib.Topology.Homotopy.Path
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Restriction
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Compact
+public import Mathlib.Topology.Homotopy.Basic
+public import Mathlib.Topology.Connected.PathConnected
 
 /-!
 # Simplicial approximations

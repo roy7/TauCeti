@@ -12,6 +12,8 @@ public import TauCeti.RingTheory.Node.Basic
 import TauCeti.Algebra.DualNumber.Basic
 import TauCeti.RingTheory.Node.Normalization
 import TauCeti.RingTheory.Node.Reduced
+import TauCeti.RingTheory.RegularLocalRing.Normal
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Examples of reduced and regular stacks

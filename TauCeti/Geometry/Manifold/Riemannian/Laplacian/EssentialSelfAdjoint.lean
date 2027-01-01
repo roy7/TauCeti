@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.Riemannian.Laplacian.Friedrichs.Basic
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjointMaximal
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint
 import TauCeti.Geometry.Manifold.Riemannian.Laplacian.CompleteLiouville
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
 
 /-!
 # Essential self-adjointness of the Laplacian of a complete Riemannian manifold

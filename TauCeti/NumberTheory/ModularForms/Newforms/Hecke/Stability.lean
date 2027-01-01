@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Degeneracy
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Composite
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Degeneracy
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Composite
 public import TauCeti.NumberTheory.ModularForms.Newforms.Basic
 import TauCeti.NumberTheory.ModularForms.Petersson.Hecke
+public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.Composite
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Basic
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Action
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
 
 /-!
 # Hecke stability of the old and new subspaces

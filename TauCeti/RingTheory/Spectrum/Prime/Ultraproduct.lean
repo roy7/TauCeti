@@ -7,7 +7,8 @@ module
 
 public import Mathlib.RingTheory.Spectrum.Prime.Topology
 public import Mathlib.Topology.Compactification.StoneCech
-public import TauCeti.RingTheory.Localization.Ultraproduct
+import TauCeti.RingTheory.Localization.Ultraproduct
+public import TauCeti.RingTheory.Localization.EventuallyOne
 
 /-!
 # Ultraproduct fibres of product spectra

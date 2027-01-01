@@ -23,6 +23,7 @@ import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Flat
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Homogeneous
 import TauCeti.Analysis.InnerProductSpace.NormPow
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Bilinear.Basic
 
 /-!
 # Symbol classes at a puncture

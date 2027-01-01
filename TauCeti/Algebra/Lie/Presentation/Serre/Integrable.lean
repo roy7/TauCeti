@@ -7,8 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.Eigenspace.Pi
 public import TauCeti.Algebra.Lie.Presentation.Serre
-public import TauCeti.Algebra.Lie.Weights.Eigenvector
+import TauCeti.Algebra.Lie.Weights.Eigenvector
 import TauCeti.Algebra.Lie.AdjointAction.Basic
+import TauCeti.Algebra.Lie.Basic
+public import Mathlib.Algebra.Lie.EngelSubalgebra
 
 /-!
 # The adjoint representation of a Serre system is integrable

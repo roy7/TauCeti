@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Map
 public import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.QuadraticForm
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Spin projection in standard coordinates

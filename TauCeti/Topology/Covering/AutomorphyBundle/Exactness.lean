@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Topology.Covering.AutomorphyBundle
 import Mathlib.Algebra.Exact.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Fibrewise exactness of automorphy bundles

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Folding.Reflection
-public import TauCeti.LinearAlgebra.Matrix.NormTwoShell.TrialityD4
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classical
+import TauCeti.LinearAlgebra.Matrix.NormTwoShell.TrialityD4
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classical
+public import TauCeti.LinearAlgebra.RootSystem.DiagramPermutations.Basic
 
 /-!
 # Folding the D₄ Cartan datum and Weyl reflections along triality to G₂

@@ -10,7 +10,8 @@ public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Monoidal
 import TauCeti.CategoryTheory.Monoidal.Braided.Adjunction
 import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
 import TauCeti.CategoryTheory.Monoidal.Subcategory
-import TauCeti.AlgebraicGeometry.Modules.Tilde.Monoidal
+public import TauCeti.AlgebraicGeometry.Modules.Tilde.Monoidal
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
 
 /-!
 # Tensor compatibility of the affine vector-bundle equivalence

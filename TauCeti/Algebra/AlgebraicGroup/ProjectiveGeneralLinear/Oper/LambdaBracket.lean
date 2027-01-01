@@ -9,6 +9,10 @@ public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.Regula
 public import TauCeti.RingTheory.DifferentialPolynomial.LambdaBracket.Mode
 public import TauCeti.RingTheory.DifferentialPolynomial.LambdaBracket.Virasoro
 import TauCeti.Algebra.Ring.Invertible
+import Mathlib.RingTheory.MvPolynomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Poisson bracket on `PGL₂`-opers and the Virasoro λ-bracket

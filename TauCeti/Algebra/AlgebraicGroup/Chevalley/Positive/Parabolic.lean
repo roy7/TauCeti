@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Positive.Basic
 import TauCeti.Algebra.Group.Subgroup.Pointwise
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.Parabolic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Simple-root factorization of positive Chevalley points

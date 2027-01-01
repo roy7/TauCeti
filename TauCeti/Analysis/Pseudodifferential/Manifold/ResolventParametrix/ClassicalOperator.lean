@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.ResolventParametrix.PositivePower
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Remainder
-public import TauCeti.Geometry.Manifold.ContMDiffMap.L2
+import TauCeti.Analysis.Pseudodifferential.Manifold.ResolventParametrix.PositivePower
+import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Remainder
+import TauCeti.Geometry.Manifold.ContMDiffMap.L2
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Pseudodifferential.Manifold.Parametrix
 import TauCeti.Analysis.Pseudodifferential.Manifold.Power.Classical
@@ -15,6 +15,10 @@ import TauCeti.Analysis.Pseudodifferential.Manifold.Power.Remainder
 import TauCeti.Analysis.Pseudodifferential.Manifold.PrincipalSymbol.ChartQuantization
 import TauCeti.Analysis.Pseudodifferential.Symbol.ChartCompression
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+import TauCeti.Analysis.Pseudodifferential.Manifold.ResolventParametrix.ClassicalPower
+public import TauCeti.Analysis.Pseudodifferential.Manifold.L2
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The powers of an operator of Laplace type are classical pseudodifferential operators

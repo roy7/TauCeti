@@ -7,7 +7,10 @@ module
 
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Flag.Basic
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Flag
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Standard.Comparison
+import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Standard.Comparison
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.End
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Comparison of proper and ordinary costandard factors

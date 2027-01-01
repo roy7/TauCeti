@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Vertex.Zhu.Ideal
 public import Mathlib.LinearAlgebra.Quotient.Bilinear
 public import Mathlib.Algebra.Algebra.Defs
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Zhu's algebra

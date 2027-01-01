@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
 public import TauCeti.NumberTheory.LFunctions.Hecke.Basic
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Weight.Rat
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Weight.Rat
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Dirichlet
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The rational Hecke-to-Dirichlet L-function dictionary

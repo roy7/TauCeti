@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Deriv
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Deriv
 
 import Mathlib.NumberTheory.EulerProduct.ExpLog
 import TauCeti.Analysis.Calculus.Deriv.Bounded
@@ -13,6 +13,11 @@ import TauCeti.Analysis.SpecialFunctions.Log.NegLogOneSub
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Convergence
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.ResidueDegree
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Basic
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Weight
+public import Mathlib.NumberTheory.LSeries.Basic
+public import Mathlib.Analysis.Calculus.LogDeriv
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Prime sums of a bounded multiplicative weight

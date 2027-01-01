@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Generator.OrbitDerivative
+import TauCeti.Analysis.Semigroups.Generator.OrbitDerivative
+public import TauCeti.Analysis.Semigroups.Generator.Basic
 
 /-!
 # The abstract Cauchy problem for a semigroup generator

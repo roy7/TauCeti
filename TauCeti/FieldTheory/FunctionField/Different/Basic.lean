@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.Different.Basic
+import TauCeti.RingTheory.DedekindDomain.Different.Basic
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Fundamental
 
 -- Proof-only: the scalar tower `k → 𝒪_P → 𝒪_{P'}` of valuation rings.
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Degree
+import TauCeti.FieldTheory.FunctionField.AffineModel.Extension
+public import Mathlib.RingTheory.DedekindDomain.Different
+import Mathlib.RingTheory.Valuation.LocalSubring
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The different exponent of a place

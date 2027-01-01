@@ -8,10 +8,14 @@ module
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.LinearAlgebra.TensorProduct.Basis
 public import TauCeti.Algebra.Lie.BaseChange.Hom
-public import TauCeti.Algebra.Lie.NormTwoShell.BaseChange
+import TauCeti.Algebra.Lie.NormTwoShell.BaseChange
 public import TauCeti.Algebra.Lie.NormTwoShell.TrialityD4.Basic
 public import TauCeti.Algebra.Lie.Subalgebra.Fixed.Basic
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Folding.TrialityD4
+public import TauCeti.Algebra.Lie.NormTwoShell.FixedBasis
+import TauCeti.LinearAlgebra.WeightedCycle.Family.SignedPerm
+import TauCeti.GroupTheory.Perm.SumCongr
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classical
 
 /-!
 # Integral fixed basis and scalar extension for D₄ triality

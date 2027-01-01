@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Level
-public import TauCeti.RingTheory.Perfectoid.PreTilt.ValuationRing
+import TauCeti.RingTheory.Perfectoid.PreTilt.ValuationRing
 
 import TauCeti.RingTheory.WittVector.Complete
 import TauCeti.Topology.Algebra.Valued.NormedValued
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The infinite Witt specialization kernel

@@ -8,7 +8,7 @@ module
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Basic
 public import TauCeti.Algebra.Homology.Curved.Biproduct
 public import TauCeti.Algebra.Category.FGModuleCat.Projective
-public import TauCeti.Algebra.Category.FGModuleCat.Zero
+import TauCeti.Algebra.Category.FGModuleCat.Zero
 
 /-!
 # Direct sums of finite-projective matrix factorizations

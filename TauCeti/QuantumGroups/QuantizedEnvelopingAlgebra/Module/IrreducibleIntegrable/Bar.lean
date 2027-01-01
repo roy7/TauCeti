@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Bar.Half
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Semilinear
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Bar.Half
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Semilinear
 
 import TauCeti.Algebra.Module.LinearMap.Semilinear.Tower
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Kashiwara.WeightSpace
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Kashiwara.Bar
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Kashiwara.Embedding
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IrreducibleIntegrable
+public import TauCeti.QuantumGroups.HalfAlgebra.Bar
 
 /-!
 # The bar involutions of `V(λ)`

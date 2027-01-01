@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.Basic
-public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Moebius
-public import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Moebius
+import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
 
 /-!
 # Diffeomorphisms of the projective line fixing at most two points

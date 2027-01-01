@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Complex.KummerChart.Basic
-public import TauCeti.RingTheory.Perfectoid.Chart.Presentation
+import TauCeti.RingTheory.Perfectoid.Chart.Presentation
 import Mathlib.RingTheory.WittVector.DiscreteValuationRing
 import TauCeti.Algebra.Polynomial.Derivative
 import TauCeti.Analysis.Polynomial.DominantTerm
 import TauCeti.Analysis.Normed.Ring.Ultra
+public import TauCeti.RingTheory.Perfectoid.Chart.Constants
+import TauCeti.RingTheory.Perfectoid.Untilt
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The different bound of a Kummer chart

@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.RingTheory.Polynomial.Jacobi.Gegenbauer.GeneratingFunction
+import TauCeti.RingTheory.Polynomial.Jacobi.Gegenbauer.GeneratingFunction
 import Mathlib.Analysis.Normed.Ring.InfiniteSum
 import TauCeti.Analysis.Analytic.Binomial
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Analysis.Complex.SlitPlane
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
+public import TauCeti.RingTheory.Polynomial.Jacobi.Gegenbauer
 
 /-!
 # The generating function of the Gegenbauer polynomials

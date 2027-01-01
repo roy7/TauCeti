@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FittingIdeal.BaseChange
-public import TauCeti.RingTheory.FittingIdeal.LocalRing
-public import TauCeti.RingTheory.Kaehler.Conormal
+import TauCeti.RingTheory.FittingIdeal.BaseChange
+import TauCeti.RingTheory.FittingIdeal.LocalRing
+import TauCeti.RingTheory.Kaehler.Conormal
 public import Mathlib.RingTheory.Etale.Field
-public import TauCeti.RingTheory.Unramified.LocalRing
+import TauCeti.RingTheory.Unramified.LocalRing
+public import TauCeti.RingTheory.FittingIdeal.Basic
 
 /-!
 # The cotangent space at a nodal point

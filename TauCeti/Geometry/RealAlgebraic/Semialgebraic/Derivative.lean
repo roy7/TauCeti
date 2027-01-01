@@ -6,10 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.LineDeriv.Basic
-public import TauCeti.Analysis.Analytic.IteratedDeriv
+import TauCeti.Analysis.Analytic.IteratedDeriv
 public import TauCeti.Analysis.Complex.Euclidean.Space
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Topology
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Topology
 import TauCeti.ModelTheory.Order
+public import TauCeti.Analysis.Calculus.IteratedDeriv.Basic
+import TauCeti.Geometry.RealAlgebraic.CAD.Existence
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
+public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Function
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.QuantifierElimination
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Formula
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Directional derivatives of semialgebraic functions

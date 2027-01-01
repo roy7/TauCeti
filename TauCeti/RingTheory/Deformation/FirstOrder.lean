@@ -7,12 +7,15 @@ module
 
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DualNumber
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Crossed
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Crossed
 public import TauCeti.RepresentationTheory.OfGL
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Orbit
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.InnerConjugation
 
 import TauCeti.Algebra.Lie.GeneralLinear.Basic
+public import TauCeti.Algebra.Group.Hom.Lift.Through
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+public import Mathlib.Tactic.Continuity
 
 /-!
 # First-order deformations of a matrix representation and `H¹(G, ad ρ)`

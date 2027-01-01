@@ -10,6 +10,7 @@ public import Mathlib.Probability.Distributions.Exponential
 import TauCeti.MeasureTheory.Measure.CharacteristicFunction.WithDensity
 import TauCeti.Probability.Distributions.Exponential.Basic
 import TauCeti.Probability.Distributions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Square integrability of the characteristic function of an exponential law

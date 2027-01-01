@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Cyclic.Index
-public import TauCeti.GroupTheory.Index.Basic
-public import TauCeti.NumberTheory.NumberField.FixedField
-public import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
+import TauCeti.GroupTheory.SpecificGroups.Cyclic.Index
+import TauCeti.GroupTheory.Index.Basic
+import TauCeti.NumberTheory.NumberField.FixedField
+import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.NumberTheory.RamificationInertia.Galois
+public import Mathlib.RingTheory.Frobenius
+public import Mathlib.RingTheory.RamificationInertia.Inertia
+public import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.RingTheory.RamificationInertia.Ramification
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Ramification and residue degrees below a fixed field

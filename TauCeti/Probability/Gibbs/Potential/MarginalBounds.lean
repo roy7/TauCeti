@@ -6,6 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Gibbs.Potential.APriori
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Finite-window domination for Gibbs measures

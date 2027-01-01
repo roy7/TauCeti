@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.FittingIdeal.Pullback
-public import TauCeti.AlgebraicGeometry.VectorBundle.ExteriorPower.Basic
+import TauCeti.AlgebraicGeometry.Modules.FittingIdeal.Pullback
+import TauCeti.AlgebraicGeometry.VectorBundle.ExteriorPower.Basic
 import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.FiniteType
 import TauCeti.AlgebraicGeometry.Modules.FittingIdeal.Cokernel
 import TauCeti.RingTheory.FittingIdeal.ExteriorPower
 import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Pullback.Basic
 import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
+import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Quasicoherent
+public import TauCeti.AlgebraicGeometry.Modules.FittingIdeal.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExteriorPower.Basic
+public import TauCeti.AlgebraicGeometry.VectorBundle.Rank
+import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
+public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
+public import TauCeti.AlgebraicGeometry.Modules.FiniteType
+public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Cokernels
 
 /-!
 # The Fitting ideal of the determinant of a bundle map

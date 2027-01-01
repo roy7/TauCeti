@@ -14,6 +14,7 @@ import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Radial
 import TauCeti.Geometry.Manifold.Riemannian.Hessian.SquaredDistance
 import TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple
 import TauCeti.MeasureTheory.Covering.NetMultiplicity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Barriers from density bounds, and uniform bounds through thin sets

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.W1p.Extension
-public import TauCeti.MeasureTheory.Function.Lp.Translation
+import TauCeti.MeasureTheory.Function.Lp.Translation
 import TauCeti.Analysis.Distribution.TestFunction.Translation
 import Mathlib.MeasureTheory.Group.Integral
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The `Lᵖ` translation estimate on `W^{1,p}_0`

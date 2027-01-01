@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.Basis
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.Basis
 import all TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.Basic
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.ForkCorner
 
 /-!
 # The terminal power of the type-`D` fork backtracks

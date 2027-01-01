@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Invariant.Artinian
-public import TauCeti.RingTheory.IntegralClosure.ReducedArtinian
+import TauCeti.RingTheory.Invariant.Artinian
+import TauCeti.RingTheory.IntegralClosure.ReducedArtinian
 import TauCeti.RingTheory.Localization.Reduced
+import TauCeti.Algebra.Ring.Action.Invariant
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 
 /-!
 # Normality of invariant rings

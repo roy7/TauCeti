@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Left.Representation
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Left.Representation
 public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Globular
+import TauCeti.CategoryTheory.Bicategory.Adjunction.Mate
 
 /-!
 # Evaluating boundary actions and globular naturality under mates

@@ -16,6 +16,10 @@ import TauCeti.MeasureTheory.OuterMeasure.BorelCantelli
 import TauCeti.Probability.Distributions.Gaussian.ProperComplex.SmallBall
 import TauCeti.Probability.RandomMatrix.ColumnDistance.Basic
 import Mathlib.Analysis.PSeries
+import TauCeti.Probability.HasLaw
+import TauCeti.MeasureTheory.Measure.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Small singular values of shifted complex Ginibre matrices

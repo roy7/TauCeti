@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GrothendieckGroup.ExtEulerMatrix
+import TauCeti.RepresentationTheory.GrothendieckGroup.ExtEulerMatrix
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.ProjectiveCover
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Matrix
+public import TauCeti.RepresentationTheory.GrothendieckGroup.Cartan.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
 
 /-!
 # The Cartan and Ext-Euler matrices of a semisimple ring

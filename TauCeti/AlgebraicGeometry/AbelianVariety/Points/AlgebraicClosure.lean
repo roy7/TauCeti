@@ -7,7 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Points.Basic
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
-public import TauCeti.Algebra.Module.Torsion.Basic
+import TauCeti.Algebra.Module.Torsion.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Geometric points over a perfect field

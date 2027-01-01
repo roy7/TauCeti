@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.InverseTranspose
 import TauCeti.Algebra.HopfAlgebra.Antipode
+import TauCeti.Algebra.HopfAlgebra.Basic
 
 /-!
 # The transpose anti-involution of the general linear group scheme

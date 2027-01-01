@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Azumaya.Defs
 public import Mathlib.LinearAlgebra.TensorProduct.Opposite
 public import Mathlib.RingTheory.TensorProduct.Maps
 public import TauCeti.Algebra.Algebra.BimoduleCommutator
-public import TauCeti.Algebra.TensorProduct.Module
+import TauCeti.Algebra.TensorProduct.Module
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Basic
 
 /-!

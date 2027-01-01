@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Character
-public import TauCeti.RepresentationTheory.Induction.Restriction
+import TauCeti.RepresentationTheory.Induction.Character
+import TauCeti.RepresentationTheory.Induction.Restriction
 public import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
+public import TauCeti.RepresentationTheory.Induction.ClassFunction
 
 /-!
 # Induction, restriction, and virtual characters

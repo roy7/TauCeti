@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Jacobson.Radical
-public import TauCeti.RingTheory.TwoSidedIdeal.Full
+import TauCeti.RingTheory.TwoSidedIdeal.Full
 import Mathlib.Algebra.BigOperators.Fin
 import TauCeti.RingTheory.Jacobson.Basic
+public import Mathlib.RingTheory.TwoSidedIdeal.Operations
 
 /-!
 # Two-sided spans and generation modulo the radical

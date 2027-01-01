@@ -12,6 +12,10 @@ public import TauCeti.Algebra.Lie.Oper.Miura.Basic
 public import TauCeti.LinearAlgebra.BilinearForm.Basic
 import Mathlib.Algebra.CharZero.Infinite
 import TauCeti.Algebra.Lie.Current.HamiltonianReduction.Restriction
+import TauCeti.Algebra.Lie.Sl2.Principal
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The Miura transformation is Poisson

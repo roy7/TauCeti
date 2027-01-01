@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.PadicNumbers
-public import TauCeti.RingTheory.Valuation.HenselConfiguration
+import TauCeti.RingTheory.Valuation.HenselConfiguration
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.LinearCombination
 import TauCeti.NumberTheory.Padics.ValuationSubring
+public import Mathlib.Algebra.Polynomial.Eval.Defs
 
 /-!
 # Tests for Hensel configurations

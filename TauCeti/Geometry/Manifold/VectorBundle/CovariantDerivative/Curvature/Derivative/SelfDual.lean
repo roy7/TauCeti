@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Bianchi
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Bianchi
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Derivative.Form
 public import Mathlib.Topology.VectorBundle.Riemannian
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Derivative.Connection
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.HodgeStar
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Derivative.Connection
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.HodgeStar
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.VectorValued
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Smoothness
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The divergence of the curvature of a connection over a four-manifold

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NahmSeries.FormalSeries.Admissible
+import TauCeti.NumberTheory.NahmSeries.FormalSeries.Admissible
 import TauCeti.Examples.NumberTheory.NahmSeries.FormalSeries.ShiftRatio
+public import TauCeti.RingTheory.QCalculus.Plethystic.Admissible
+public import TauCeti.NumberTheory.NahmSeries.FormalSeries.Basic
 
 /-!
 # Plethystic coefficients of the formal Nahm series for `A = 0` and `A = 1`

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Descent.Banding
 public import TauCeti.CategoryTheory.Sites.Descent.LocallyEssSurj
+import TauCeti.CategoryTheory.Aut.Conjugation
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Bandings and locally essentially surjective transformations

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.Complex.Module
 public import Mathlib.LinearAlgebra.Matrix.Hermitian
-public import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
+import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 public import Mathlib.LinearAlgebra.Matrix.Trace
 import Mathlib.Data.Matrix.Basis
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Adjugation of two-by-two matrices

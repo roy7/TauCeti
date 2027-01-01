@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Monomorphism
-public import TauCeti.AlgebraicGeometry.Sites.Fpqc
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.Monomorphism
+import TauCeti.AlgebraicGeometry.Sites.Fpqc
 public import TauCeti.AlgebraicGeometry.Stack.Monomorphism
-public import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe
+import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe
 
 /-!
 # Rigidity of monomorphisms of stacks in groupoids

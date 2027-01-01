@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.SerreCondition.Normal
-public import TauCeti.RingTheory.RegularLocalRing.Flat
-public import TauCeti.RingTheory.Depth.Flat
+import TauCeti.RingTheory.SerreCondition.Normal
+import TauCeti.RingTheory.RegularLocalRing.Flat
+import TauCeti.RingTheory.Depth.Flat
 
 import Mathlib.RingTheory.Flat.Localization
 import TauCeti.RingTheory.Ideal.Quotient.QuotientMap
+import TauCeti.RingTheory.KrullDimension.Fiber
+public import Mathlib.RingTheory.Depth.Basic
+import TauCeti.RingTheory.Flat.Noetherian
+public import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Normality along flat maps that are surjective modulo an ideal

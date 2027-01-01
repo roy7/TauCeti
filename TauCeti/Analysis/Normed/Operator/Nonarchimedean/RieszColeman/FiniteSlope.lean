@@ -6,16 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Idempotents
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.PrModule
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Splitting
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.PrModule
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Splitting
 public import TauCeti.NumberTheory.NewtonPolygon.Factorization
-public import TauCeti.NumberTheory.NewtonPolygon.Preparation
+import TauCeti.NumberTheory.NewtonPolygon.Preparation
 import TauCeti.Algebra.Polynomial.Reverse
 import TauCeti.Algebra.Polynomial.Reverse.Coprime
 import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Coprime
 import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.Product
 import TauCeti.RingTheory.PowerSeries.Entire.Coprime
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Intertwining
+public import TauCeti.RingTheory.PowerSeries.Entire.Preparation
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.Basic
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Basic
+public import TauCeti.NumberTheory.NewtonPolygon.Multiplicity
+import Mathlib.RingTheory.Henselian
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finite-slope decompositions of compact operators

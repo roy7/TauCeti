@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.PolyaUrn.TwoColours
+import TauCeti.Probability.PolyaUrn.TwoColours
 import TauCeti.Probability.Distributions.Beta.Uniform
 import TauCeti.Probability.Exchangeability.Contractability
+public import TauCeti.Probability.PolyaUrn.Basic
 
 /-!
 # Pólya urns with two colours: the rule of succession and a uniform limit

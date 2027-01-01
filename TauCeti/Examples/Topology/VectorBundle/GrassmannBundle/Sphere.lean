@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Degree.HairyBall
+import TauCeti.Geometry.Manifold.Degree.HairyBall
 public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
 public import TauCeti.Topology.VectorBundle.GrassmannBundle.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Check: the Grassmann bundle `G_1(S²)` of the round sphere

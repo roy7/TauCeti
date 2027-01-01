@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary.Suslin
-public import TauCeti.RingTheory.TwoSidedIdeal.Double
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary.Suslin
+import TauCeti.RingTheory.TwoSidedIdeal.Double
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Pullback
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary.Relative
 
 /-!
 # The relative commutator formula

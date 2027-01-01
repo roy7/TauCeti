@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Casimir
-public import TauCeti.Algebra.Lie.Weights.WeylInvariance
+import TauCeti.Algebra.Lie.HighestWeight.Casimir
+import TauCeti.Algebra.Lie.Weights.WeylInvariance
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.Algebra.Lie.HighestWeight.Separation
+import TauCeti.Algebra.Lie.Weights.Casimir
+public import TauCeti.Algebra.Lie.Weights.String
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+public import TauCeti.Algebra.Lie.HighestWeight.Basic
+public import TauCeti.Algebra.Lie.Weights.InvariantForm
+import TauCeti.Algebra.Lie.Weights.Diagonalizable
+import TauCeti.Algebra.Lie.Submodule.Finrank
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Algebra.CharP.Invertible
 
 /-!
 # Freudenthal's multiplicity recursion

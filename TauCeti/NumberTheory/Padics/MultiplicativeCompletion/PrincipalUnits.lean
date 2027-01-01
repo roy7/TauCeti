@@ -6,9 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.TensorProduct
-public import TauCeti.NumberTheory.Padics.PadicInt.TensorProduct
+import TauCeti.NumberTheory.Padics.PadicInt.TensorProduct
 import TauCeti.NumberTheory.LocalField.RootsOfUnity.Torsion
 import Mathlib.RingTheory.Flat.TorsionFree
+import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Graded
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Principal units in the kernel of the multiplicative tensor comparison

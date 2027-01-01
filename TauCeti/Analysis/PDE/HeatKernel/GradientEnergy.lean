@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic
+import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic
 public import TauCeti.Analysis.PDE.HeatKernel.Semigroup
 public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 import TauCeti.Analysis.PDE.HeatKernel.HomogeneousSobolev
 import TauCeti.Analysis.PDE.HeatKernel.Smoothing
 import TauCeti.MeasureTheory.Function.Lp.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The gradient of the heat flow of real functions

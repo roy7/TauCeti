@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Signed.Cochain
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Signed.Cohomology
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Naturality of the integral Morse cup product under continuation

@@ -6,6 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.SequentCalculus.Subformula
+public import Mathlib.ModelTheory.Syntax
+import TauCeti.ModelTheory.SequentCalculus.Derivation
+import TauCeti.ModelTheory.Substitution
+import TauCeti.ModelTheory.Infinitary.FreeVarSupport
+import TauCeti.ModelTheory.Semantics
+import TauCeti.ModelTheory.Syntax
 
 /-!
 # Examples: the subformula property of the sequent calculus `LK`

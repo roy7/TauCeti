@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.LineGraph.CompleteBipartite
+import TauCeti.Combinatorics.SimpleGraph.LineGraph.CompleteBipartite
 public import TauCeti.Combinatorics.SimpleGraph.Perfect.DoubleSplit
-public import TauCeti.Combinatorics.SimpleGraph.Perfect.LineGraph
+import TauCeti.Combinatorics.SimpleGraph.Perfect.LineGraph
 
 import Mathlib.Combinatorics.SimpleGraph.Coloring.Constructions
 import Mathlib.Tactic.ENatToNat
@@ -15,6 +15,7 @@ import TauCeti.Combinatorics.SimpleGraph.Coloring.Compl
 import TauCeti.Combinatorics.SimpleGraph.Maps
 import TauCeti.Combinatorics.SimpleGraph.Perfect.Complement
 import TauCeti.Combinatorics.SimpleGraph.Perfect.MinimalImperfect
+public import TauCeti.Combinatorics.SimpleGraph.LineGraph.Bipartite
 
 /-!
 # Basic graphs in the decomposition theorem for Berge graphs

@@ -6,10 +6,12 @@ Authors: Claude
 module
 
 public import Mathlib.Analysis.Normed.Algebra.Spectrum
-public import TauCeti.Dynamics.Entropy.Language
+import TauCeti.Dynamics.Entropy.Language
 public import TauCeti.Dynamics.SymbolicDynamics.FiniteType
 import TauCeti.Analysis.Asymptotics.ExpGrowth
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Growth
+public import Mathlib.Dynamics.TopologicalEntropy.CoverEntropy
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Topological entropy of one-step subshifts of finite type

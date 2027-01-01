@@ -10,6 +10,10 @@ public import TauCeti.Topology.Category.BasedTopologicalSpace.JamesReducedProduc
 import TauCeti.AlgebraicTopology.JamesReducedProduct.CWComplex
 import TauCeti.AlgebraicTopology.JamesReducedProduct.Homotopy
 import TauCeti.Topology.CWComplex.Classical.Zero
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The James reduced product on the pointed homotopy category

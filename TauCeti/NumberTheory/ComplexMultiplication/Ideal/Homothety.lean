@@ -9,6 +9,7 @@ public import TauCeti.Analysis.SpecialFunctions.Elliptic.Isogeny
 public import TauCeti.NumberTheory.ComplexMultiplication.Ideal.Lattice
 import TauCeti.Analysis.SpecialFunctions.Elliptic.LatticeClassification
 import TauCeti.NumberTheory.ComplexMultiplication.LatticeClass
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Principal rescalings of CM ideal curves

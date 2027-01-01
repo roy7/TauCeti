@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.AlgebraHom
-public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Differential
+import TauCeti.Geometry.Lie.AlgebraHom
+import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Differential
+public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Projection
+public import TauCeti.LinearAlgebra.CliffordAlgebra.StandardBivector
 
 /-!
 # Differentiating Clifford actions of compact real Spin

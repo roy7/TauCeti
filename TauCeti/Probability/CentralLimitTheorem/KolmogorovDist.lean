@@ -12,6 +12,7 @@ public import TauCeti.Probability.Cdf.KolmogorovDist
 import TauCeti.Probability.Cdf.Polya
 import TauCeti.Probability.IdentDistrib.Basic
 import TauCeti.Probability.Moments.Sample.Studentized
+import TauCeti.Probability.Cdf
 
 /-!
 # The central limit theorem in the Kolmogorov distance

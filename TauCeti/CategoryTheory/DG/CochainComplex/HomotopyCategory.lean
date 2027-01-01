@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.HomotopyCategory
-public import TauCeti.CategoryTheory.DG.ClosedCategory
-public import TauCeti.CategoryTheory.DG.CochainComplex.Basic
+import TauCeti.CategoryTheory.DG.ClosedCategory
+import TauCeti.CategoryTheory.DG.CochainComplex.Basic
 public import TauCeti.CategoryTheory.DG.FullSubcategory
-public import TauCeti.CategoryTheory.DG.Functor.Basic
+import TauCeti.CategoryTheory.DG.Functor.Basic
+public import TauCeti.Algebra.Homology.LinearHomComplex.Enrichment
 
 /-!
 # The homotopy category of the DG category of cochain complexes

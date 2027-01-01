@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ScalarExtension
+import TauCeti.Algebra.AlgebraicGroup.Representation.ScalarExtension
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.GroupFunctor
+import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Equivalence
 
 /-!
 # Tannakian reconstruction using natural point representations

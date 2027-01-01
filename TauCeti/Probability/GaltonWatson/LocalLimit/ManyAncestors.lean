@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Levy.Gaussian
+import TauCeti.Probability.Distributions.Levy.Gaussian
 public import TauCeti.Probability.Distributions.Stable.SpectrallyPositive
-public import TauCeti.Probability.GaltonWatson.LocalLimit.DomainOfAttraction
+import TauCeti.Probability.GaltonWatson.LocalLimit.DomainOfAttraction
 import Mathlib.Analysis.Normed.Group.Tannery
 import TauCeti.Analysis.Asymptotics.RegularVariation.Sequence
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
@@ -24,6 +24,9 @@ import TauCeti.Probability.GaltonWatson.TailBounds
 import TauCeti.Probability.Independence.IdenticallyDistributed
 import TauCeti.Probability.InfinitelyDivisible.DomainOfAttraction.Norming
 import TauCeti.Topology.Compactness.Compact
+public import TauCeti.Probability.GaltonWatson.Forest
+public import TauCeti.Probability.InfinitelyDivisible.Stable
+public import TauCeti.Probability.Distributions.Levy.Basic
 
 /-!
 # The total progeny of many ancestors in a stable domain of attraction

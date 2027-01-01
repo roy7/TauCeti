@@ -9,6 +9,9 @@ public import TauCeti.Algebra.Module.Lattice.ElementaryDivisors.Chain
 public import TauCeti.Algebra.Module.Lattice.WeightedLengthIndex
 public import TauCeti.Order.HarderNarasimhan.Modification
 import Mathlib.RingTheory.OrderOfVanishing.Noetherian
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Harder–Narasimhan series and modifications of bounded type at finitely many places

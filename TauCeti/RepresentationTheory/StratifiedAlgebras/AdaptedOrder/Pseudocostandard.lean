@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.CommonFactor
+import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.CommonFactor
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Pseudocostandard
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Support
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Pseudocostandards and adapted orders

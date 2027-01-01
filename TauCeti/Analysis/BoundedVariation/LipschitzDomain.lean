@@ -19,6 +19,8 @@ import TauCeti.Analysis.InnerProductSpace.OfLinearIsometry
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Ball.Basic
 import TauCeti.Analysis.Sobolev.LipschitzDomain.RellichKondrachov
 import TauCeti.Analysis.Sobolev.W1p.LocalCompactness
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Global `L¹` compactness of BV functions and sets of finite perimeter on bounded Lipschitz domains

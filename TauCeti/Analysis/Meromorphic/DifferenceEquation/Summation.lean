@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Meromorphic.DifferenceEquation.BirkhoffGuenther
-public import TauCeti.Analysis.Meromorphic.DifferenceEquation.Block.Equation
+import TauCeti.Analysis.Meromorphic.DifferenceEquation.Block.Equation
 public import TauCeti.Analysis.Meromorphic.DifferenceEquation.PoleBound
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Block.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Block.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Matrix
 import TauCeti.Algebra.GroupWithZero.Basic
 import TauCeti.Data.Int.Bounds

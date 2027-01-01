@@ -8,10 +8,13 @@ module
 public import Mathlib.Analysis.Matrix.MeasurableSpace
 public import TauCeti.RepresentationTheory.SU2.Adjoint
 public import TauCeti.RepresentationTheory.SU2.Euler.Basic
-public import TauCeti.RepresentationTheory.SU2.MatrixElement.Orthogonality
+import TauCeti.RepresentationTheory.SU2.MatrixElement.Orthogonality
 import Mathlib.MeasureTheory.Measure.FiniteMeasureExt
 import TauCeti.Analysis.SpecialFunctions.Integrals.FourierCharacter.Basic
 import TauCeti.Topology.MetricSpace.Polish.Matrix
+public import TauCeti.RepresentationTheory.SU2.Borel
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The Haar measure of `SU(2)` in Euler angles

@@ -7,10 +7,13 @@ module
 
 public import Mathlib.LinearAlgebra.Lagrange
 public import TauCeti.Algebra.Polynomial.Smeval.Minpoly
-public import TauCeti.LinearAlgebra.Lagrange
-public import TauCeti.RingTheory.AdjoinRoot.FormallyReal
+import TauCeti.LinearAlgebra.Lagrange
+import TauCeti.RingTheory.AdjoinRoot.FormallyReal
 import TauCeti.FieldTheory.Minpoly.Squarefree
 import TauCeti.FieldTheory.Separable.Splits
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+import TauCeti.Algebra.Ring.IsFormallyReal
+public import Mathlib.Algebra.Ring.IsFormallyReal
 
 /-!
 # Spectral interpolation in power-associative algebras

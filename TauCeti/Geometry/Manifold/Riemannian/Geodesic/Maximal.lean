@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Smoothness
-public import TauCeti.Geometry.Manifold.IntegralCurve.Maximal
-public import TauCeti.Topology.FiberBundle.Separation
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Smoothness
+import TauCeti.Geometry.Manifold.IntegralCurve.Maximal
+import TauCeti.Topology.FiberBundle.Separation
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Uniqueness
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Geodesic.Maximal
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Maximal intervals of geodesics

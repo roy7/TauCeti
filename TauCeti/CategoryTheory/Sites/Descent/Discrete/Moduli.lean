@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.Descent.Discrete
-public import TauCeti.CategoryTheory.Sites.Descent.Moduli
+import TauCeti.CategoryTheory.Sites.Descent.Moduli
+public import TauCeti.CategoryTheory.Sites.Descent.LocallyEssSurj
+public import TauCeti.CategoryTheory.Bicategory.Functor.ModuliFunctor
 
 /-!
 # Isomorphism classes and transformations to discrete pseudofunctors

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.TrajectorySpace
 public import TauCeti.Topology.Order.Interval.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Spaces of broken trajectories of the reversed pseudo-gradient

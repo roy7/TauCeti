@@ -10,7 +10,7 @@ public import Mathlib.RingTheory.Binomial
 public import Mathlib.RingTheory.PowerSeries.Basic
 public import Mathlib.RingTheory.Polynomial.HilbertPoly
 public import TauCeti.Combinatorics.Enumerative.LinearExtension.Basic
-public import TauCeti.Combinatorics.Enumerative.PPartition
+import TauCeti.Combinatorics.Enumerative.PPartition
 public import TauCeti.Combinatorics.Enumerative.PPartition.ComplLabel
 import TauCeti.Algebra.Polynomial.Reverse
 import TauCeti.Combinatorics.Enumerative.PPartition.Chain

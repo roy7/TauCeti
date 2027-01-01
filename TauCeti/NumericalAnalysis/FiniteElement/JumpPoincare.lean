@@ -12,6 +12,11 @@ import TauCeti.Analysis.BoundedVariation.Simplex
 import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.MeasureTheory.Integral.Average.InnerProduct
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import TauCeti.Geometry.Euclidean.Incenter
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A discrete Poincaré inequality for cell values

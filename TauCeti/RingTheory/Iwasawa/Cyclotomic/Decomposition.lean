@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.LinearMap.QuotientPair
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.SignedControl.Ideal
+import TauCeti.RingTheory.Polynomial.Cyclotomic.SignedControl.Ideal
 public import TauCeti.RingTheory.TensorProduct.CentralBaseChange.Basic
 public import Mathlib.RingTheory.PowerSeries.WeierstrassPreparation
 import Mathlib.RingTheory.Ideal.Quotient.Index
@@ -14,6 +14,8 @@ import TauCeti.LinearAlgebra.Isomorphisms
 import TauCeti.LinearAlgebra.TensorProduct.Basic
 import TauCeti.RingTheory.Finiteness.Cardinality
 import TauCeti.RingTheory.PowerSeries.Weierstrass.Charpoly
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.SignedControl.Basic
+import Mathlib.RingTheory.Polynomial.Cyclotomic.Eval
 
 /-!
 # Finite-level signed decomposition over the Iwasawa algebra

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.DoubleDual
-public import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.Hom
+public import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Double duality with values in a line bundle

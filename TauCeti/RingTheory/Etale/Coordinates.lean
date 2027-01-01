@@ -8,13 +8,14 @@ module
 public import Mathlib.Algebra.TrivSqZeroExt.Basic
 public import Mathlib.RingTheory.RingHom.Etale
 public import Mathlib.RingTheory.TensorProduct.Maps
-public import TauCeti.RingTheory.Kaehler.FormallyEtale
+import TauCeti.RingTheory.Kaehler.FormallyEtale
 import Mathlib.Algebra.TrivSqZeroExt.Ideal
 import Mathlib.RingTheory.Unramified.Finite
 import TauCeti.RingTheory.FinitePresentation.MvPolynomial
 import TauCeti.RingTheory.MvPolynomial.OrderAt
 import TauCeti.RingTheory.RingHom.Etale
 import TauCeti.RingTheory.TensorProduct.Maps
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Infinitesimal lifting criterion for étale coordinates

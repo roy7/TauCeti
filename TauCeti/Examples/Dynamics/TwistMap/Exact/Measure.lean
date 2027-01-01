@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.TwistMap.Exact.Measure
-public import TauCeti.Examples.Dynamics.TwistMap.Exact.Area
+import TauCeti.Dynamics.TwistMap.Exact.Measure
+import TauCeti.Examples.Dynamics.TwistMap.Exact.Area
+import TauCeti.Examples.Dynamics.TwistMap.Exact.Basic
+public import TauCeti.Examples.Dynamics.TwistMap.OpenStrip.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Exact monotone twist maps preserve `ρ dx dy`: checks

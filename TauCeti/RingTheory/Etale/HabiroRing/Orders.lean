@@ -9,6 +9,8 @@ public import Mathlib.Order.Setoid.Partition
 public import Mathlib.RingTheory.Idempotents
 public import TauCeti.RingTheory.Etale.HabiroRing
 import TauCeti.RingTheory.AdicCompletion.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The arithmetic Habiro ring on a set of orders

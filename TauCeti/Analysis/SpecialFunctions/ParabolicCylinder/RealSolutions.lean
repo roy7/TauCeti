@@ -10,6 +10,7 @@ import TauCeti.Analysis.ODE.Wronskian
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Values
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.Analysis.SpecialFunctions.ParabolicCylinder.Wronskian
+import TauCeti.Analysis.SpecialFunctions.ParabolicCylinder.WeberEquation
 
 /-!
 # The real solutions `W(a, ±x)` of the oscillatory Weber equation

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Schwartz
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Schwartz
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Duality
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Norming
+public import TauCeti.Analysis.Sobolev.BesselPotential.Besov
 
 /-!
 # The dual space of `B^s_{p,q}`

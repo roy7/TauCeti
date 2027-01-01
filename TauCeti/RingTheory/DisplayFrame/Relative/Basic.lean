@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Span.Basic
 public import TauCeti.RingTheory.DisplayFrame.Basic
+import TauCeti.RingTheory.Ideal.Span.Basic
 
 /-!
 # Relative frames (`O`-frames)

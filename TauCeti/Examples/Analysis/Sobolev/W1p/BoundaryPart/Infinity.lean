@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.Interval.Infinity
-public import TauCeti.Analysis.Sobolev.W1p.Interval.Trace
+import TauCeti.Analysis.Sobolev.W1p.Interval.Infinity
+import TauCeti.Analysis.Sobolev.W1p.Interval.Trace
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Example: `x ∉ W^{1,∞}_{{0}}(0, 1)`

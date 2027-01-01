@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Relative
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Constant.Naturality
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Relative
+import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
+import TauCeti.AlgebraicTopology.Singular.Twisted.Constant.Naturality
 public import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Basic
 public import TauCeti.Topology.VectorBundle.Thom.Sign.Class
+import TauCeti.AlgebraicTopology.Cohomology.Local.Basic
 
 /-!
 # Chains of the Thom pair of the orientation cover as orientation-twisted chains

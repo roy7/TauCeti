@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Submersion.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Submersion.Curvature
 public import TauCeti.Geometry.Manifold.Riemannian.Submersion.ONeill.NormSq
 public import TauCeti.Geometry.Manifold.VectorField.Prod
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Prod
+import TauCeti.Geometry.Manifold.Riemannian.Submersion.Integrability
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Riemann
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # O'Neill tensors and horizontal curvature of Riemannian product projections

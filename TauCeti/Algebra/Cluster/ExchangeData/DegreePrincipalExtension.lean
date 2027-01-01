@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.ExchangeData.Basic
-public import TauCeti.Algebra.Cluster.ExchangeMatrix.PrincipalDegrees
-public import TauCeti.Algebra.Cluster.ExchangeMatrix.Word.Rank
+import TauCeti.Algebra.Cluster.ExchangeMatrix.PrincipalDegrees
+import TauCeti.Algebra.Cluster.ExchangeMatrix.Word.Rank
 
 /-!
 # Degree-principal extensions of exchange data

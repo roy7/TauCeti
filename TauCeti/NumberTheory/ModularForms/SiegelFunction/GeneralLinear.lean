@@ -11,6 +11,7 @@ import TauCeti.Data.Fin.VecNotation
 import TauCeti.Data.ZMod.Units
 import TauCeti.LinearAlgebra.Matrix.Diagonal
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The action of `GL(2, ℤ/Nℤ)` on Siegel modular units

@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Geometry.Contact.ConformalSymplecticNormal.Bundle
 public import TauCeti.Geometry.Manifold.MFDeriv.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 import TauCeti.Algebra.Module.Submodule.Map
+import TauCeti.Topology.VectorBundle.Trivialization
 
 /-!
 # Contactomorphisms induce isomorphisms of conformal symplectic normal bundles

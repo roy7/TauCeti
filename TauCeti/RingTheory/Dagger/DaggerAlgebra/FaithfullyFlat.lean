@@ -9,7 +9,7 @@ public import Mathlib.RingTheory.RegularLocalRing.Defs
 public import Mathlib.RingTheory.RingHom.FaithfullyFlat
 public import TauCeti.RingTheory.AdicCompletion.AlgHom
 public import TauCeti.RingTheory.Dagger.DaggerAlgebra.Completion
-public import TauCeti.RingTheory.Dagger.FaithfullyFlat
+import TauCeti.RingTheory.Dagger.FaithfullyFlat
 
 import TauCeti.RingTheory.Affinoid.FiniteQuotient
 import TauCeti.RingTheory.Affinoid.MaximalSpectrum
@@ -21,6 +21,9 @@ import TauCeti.RingTheory.RegularLocalRing.Flat
 import TauCeti.RingTheory.RegularLocalRing.Maximal
 import TauCeti.RingTheory.RingHom.FaithfullyFlat
 import TauCeti.RingTheory.RingHom.Quotient
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Faithful flatness of the completion of a dagger algebra

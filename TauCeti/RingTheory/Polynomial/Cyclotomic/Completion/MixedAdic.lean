@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Map
-public import TauCeti.RingTheory.Polynomial.FamilyLimit.MixedAdic
+import TauCeti.RingTheory.Polynomial.FamilyLimit.MixedAdic
 import TauCeti.Algebra.Polynomial.Map.Basic
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Comaximal
+public import Mathlib.RingTheory.AdicCompletion.Algebra
 
 /-!
 # Cyclotomic completions over a complete ring as adic completions

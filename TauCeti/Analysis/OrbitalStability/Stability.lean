@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.EMetricSpace.Lipschitz
-public import TauCeti.Analysis.OrbitalStability.Lyapunov
+import TauCeti.Analysis.OrbitalStability.Lyapunov
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Topology.Order.IntermediateValue
 import TauCeti.Analysis.Normed.Operator.Exponential
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.Analysis.InnerProductSpace.Defs
 
 /-!
 # Bound states of abstract Hamiltonian equations: stability of the orbit

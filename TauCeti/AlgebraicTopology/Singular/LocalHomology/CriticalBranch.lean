@@ -24,6 +24,7 @@ import TauCeti.Analysis.Calculus.FDeriv.Perturbation
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Calculus.InverseFunctionTheorem
 import TauCeti.Geometry.Symplectic.Complex.HolomorphicGraph
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Holomorphic
 
 /-!
 # Splitting a critical branch into an ordinary multiple point

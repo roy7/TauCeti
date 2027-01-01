@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Basic
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Genus
 import TauCeti.FieldTheory.FunctionField.Elliptic.Nonsingular
 import TauCeti.FieldTheory.FunctionField.Elliptic.Weierstrass.Model
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Basic
+import TauCeti.FieldTheory.FunctionField.Consequences.GenusZero
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The source of an isogeny to an elliptic curve is elliptic

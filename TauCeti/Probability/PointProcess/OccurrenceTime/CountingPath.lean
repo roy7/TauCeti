@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.IntegerValued.Stieltjes
+import TauCeti.MeasureTheory.Measure.IntegerValued.Stieltjes
 public import TauCeti.Probability.PointProcess.OccurrenceTime.Reconstruction
-public import TauCeti.Topology.Order.Cadlag
+import TauCeti.Topology.Order.Cadlag
+import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Order
 
 /-!
 # The counting measure of a counting path

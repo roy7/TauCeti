@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.FiniteRank.CoordinateFunctor
-public import TauCeti.Geometry.Manifold.VectorBundle.CoordinateHom
+import TauCeti.Geometry.Manifold.VectorBundle.CoordinateHom
+public import Mathlib.Geometry.Manifold.VectorBundle.Basic
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Smooth and holomorphic bundle operations from coordinate functors

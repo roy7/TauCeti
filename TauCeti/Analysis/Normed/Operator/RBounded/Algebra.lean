@@ -8,11 +8,12 @@ module
 public import Mathlib.Algebra.Group.Pointwise.Set.Scalar
 public import Mathlib.Analysis.Normed.Operator.NormedSpace
 public import TauCeti.Analysis.Normed.Operator.RBounded.Basic
-public import TauCeti.Probability.RandomSums.Norm.Sign
+import TauCeti.Probability.RandomSums.Norm.Sign
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Analysis.Normed.Operator.LinearIsometry
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 import TauCeti.Probability.RandomSums.Norm.Map
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Algebra of operator-family bounds

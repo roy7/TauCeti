@@ -8,9 +8,14 @@ module
 public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.CechClass
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Lagrangian.Section
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Quotient
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Restrict
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Restrict
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 import TauCeti.Geometry.Manifold.DifferentialForm.Cutoff
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Manifold.MFDeriv.Opens
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The torsor cocycle and the Lagrangian class of a regular Lagrangian torus fibration

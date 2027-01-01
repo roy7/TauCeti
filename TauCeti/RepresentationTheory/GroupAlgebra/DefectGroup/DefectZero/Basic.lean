@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Basic
-public import TauCeti.RepresentationTheory.GroupAlgebra.TraceSplit
+import TauCeti.RepresentationTheory.GroupAlgebra.TraceSplit
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Blocks of defect zero

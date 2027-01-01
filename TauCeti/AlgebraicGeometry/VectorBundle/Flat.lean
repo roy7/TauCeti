@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
+import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
 import TauCeti.AlgebraicGeometry.Modules.Restriction.Tensor
 import TauCeti.AlgebraicGeometry.Modules.Tilde.Monoidal
+import TauCeti.AlgebraicGeometry.Modules.Localization
+public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Dualizable
 
 /-!
 # Finite locally free sheaves are the flat sheaves of finite presentation

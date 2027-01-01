@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.MayerVietoris
-public import TauCeti.Geometry.Manifold.DeRham.SimplyConnected
+import TauCeti.Geometry.Manifold.DeRham.MayerVietoris
+import TauCeti.Geometry.Manifold.DeRham.SimplyConnected
 import TauCeti.AlgebraicTopology.FundamentalGroup.Product
+public import TauCeti.Geometry.Manifold.DeRham.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The first de Rham cohomology of a union of two products

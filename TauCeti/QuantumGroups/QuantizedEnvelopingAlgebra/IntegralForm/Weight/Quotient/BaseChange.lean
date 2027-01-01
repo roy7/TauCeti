@@ -8,6 +8,7 @@ module
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Weight.Quotient
 import TauCeti.LinearAlgebra.TensorProduct.BaseChange
 import TauCeti.RingTheory.TensorProduct.Quotient
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Base change of the modules `U_R 1_μ`

@@ -6,12 +6,16 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.MonoidScheme.Pullback
-public import TauCeti.AlgebraicGeometry.Geometrically.Integral.Over
-public import TauCeti.AlgebraicGeometry.Morphisms.Proper.Over
+import TauCeti.AlgebraicGeometry.Geometrically.Integral.Over
+import TauCeti.AlgebraicGeometry.Morphisms.Proper.Over
 public import Mathlib.Algebra.Category.Grp.CartesianMonoidal
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.FunctorCategory
 import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Kernel
 import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.ResidueFiber
+import TauCeti.AlgebraicGeometry.LineBundle.Rigidified.Automorphisms
+public import Mathlib.AlgebraicGeometry.Geometrically.Integral
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Translation-invariant rigidified Picard classes on products

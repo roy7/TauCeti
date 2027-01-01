@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Minpoly.IsIntegrallyClosedIn
+import TauCeti.FieldTheory.Minpoly.IsIntegrallyClosedIn
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Basic
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 import TauCeti.FieldTheory.IntermediateField.LinearDisjoint
 import TauCeti.FieldTheory.IntermediateField.Map
+public import Mathlib.FieldTheory.Relrank
+public import Mathlib.FieldTheory.LinearDisjoint
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 
 /-!
 # The geometric degree of an extension of function fields

@@ -18,6 +18,8 @@ import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.SmoothIsotopy.Velocity.Curve
 import TauCeti.Topology.Algebra.Group.Shear
 import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Tubes around paths in a manifold

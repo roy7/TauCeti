@@ -11,6 +11,8 @@ import Mathlib.Algebra.Field.ZMod
 import TauCeti.KnotTheory.Grid.Grading.Unblocked.BaseChange
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Kernel
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finite generation of homogeneous unblocked cycle pieces in characteristic two

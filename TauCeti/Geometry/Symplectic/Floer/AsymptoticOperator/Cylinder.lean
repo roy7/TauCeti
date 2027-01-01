@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Circle.LinearODE.Cylinder
-public import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.Trivialization
+import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.Trivialization
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.SpectralFlow
 import TauCeti.Topology.Algebra.Module.ComplexSmulI
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+import TauCeti.Analysis.Sobolev.Circle.LinearODE.Eigenbasis
+public import TauCeti.Analysis.ODE.FrameTrivialization
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Sobolev invertibility of the stationary cylinder operator at a Hamiltonian orbit

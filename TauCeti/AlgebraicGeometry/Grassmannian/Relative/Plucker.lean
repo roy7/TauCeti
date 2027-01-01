@@ -7,12 +7,14 @@ module
 
 public import TauCeti.AlgebraicGeometry.Grassmannian.Plucker.Basic
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Classified
-public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Pullback.Sections
+import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Pullback.Sections
 public import TauCeti.AlgebraicGeometry.VectorBundle.ExteriorPower.Quotient
 import TauCeti.AlgebraicGeometry.Grassmannian.Comap
 import TauCeti.AlgebraicGeometry.Grassmannian.Plucker.BaseChange
 import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Comap.Classified
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
+public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Quasicoherent
+import TauCeti.AlgebraicGeometry.Cover.Open
 
 /-!
 # The relative Plücker morphism

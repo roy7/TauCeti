@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Character
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Character
 public import TauCeti.CategoryTheory.Semisimple.FrobeniusPerron
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.GlobalDim
+public import TauCeti.CategoryTheory.Preadditive.Schur
+public import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-!
 # Categorical dimensions are bounded by Frobenius–Perron dimensions

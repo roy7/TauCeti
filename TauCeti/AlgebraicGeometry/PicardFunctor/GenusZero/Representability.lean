@@ -5,9 +5,13 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.ConstRepresentability
+import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.ConstRepresentability
 public import TauCeti.AlgebraicGeometry.PicardFunctor.GenusZero.Basic
 import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.LocallyConstant
+public import TauCeti.AlgebraicGeometry.PicardFunctor.Coproduct
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Picard scheme of a genus-zero curve

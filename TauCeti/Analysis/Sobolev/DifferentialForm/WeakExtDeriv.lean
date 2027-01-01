@@ -15,6 +15,8 @@ import TauCeti.Analysis.Normed.Module.Alternating.Uncurry.Fin
 import TauCeti.Analysis.Sobolev.DifferentialForm.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import TauCeti.Analysis.Calculus.LineDeriv.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Weak exterior derivatives

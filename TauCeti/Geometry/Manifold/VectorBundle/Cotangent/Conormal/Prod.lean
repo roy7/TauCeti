@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Conormal.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Prod
 
 /-!
 # Conormal sets of products and slices

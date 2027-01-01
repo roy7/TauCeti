@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Pair.Basic
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Corepresentable
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Corepresentable
+public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.NaturalAction
 
 /-!
 # Simultaneous conjugation of pairs as a coaction

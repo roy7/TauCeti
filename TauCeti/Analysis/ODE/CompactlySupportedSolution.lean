@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 public import TauCeti.Analysis.ODE.DysonSeries
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import TauCeti.Analysis.Calculus.LineDeriv.IntegrationByParts
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
+public import Mathlib.Analysis.Distribution.TestFunction
 
 /-!
 # Compactly supported solutions of linear equations on the line

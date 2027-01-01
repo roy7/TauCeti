@@ -8,8 +8,9 @@ module
 public import Mathlib.LinearAlgebra.BilinearForm.Hom
 public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 public import Mathlib.RingTheory.Trace.Basic
-public import TauCeti.Algebra.Algebra.Frobenius.DivisionRing
+import TauCeti.Algebra.Algebra.Frobenius.DivisionRing
 public import TauCeti.LinearAlgebra.BilinearForm.PiSimilitude
+public import TauCeti.Algebra.Algebra.Frobenius.Basic
 
 /-!
 # Transfer of bilinear forms along a linear functional

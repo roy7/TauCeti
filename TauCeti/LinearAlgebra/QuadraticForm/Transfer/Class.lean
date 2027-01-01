@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Module.LinearMap.DivisionRing
 public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Basic
 public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.TensorProduct
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Scharlau transfer of isometry classes

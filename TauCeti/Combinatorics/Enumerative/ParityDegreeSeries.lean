@@ -10,6 +10,8 @@ import Mathlib.Data.Int.Interval
 import TauCeti.InformationTheory.Coding.Binary.Basic
 public import TauCeti.InformationTheory.Coding.Weight.Enumerator
 import TauCeti.RingTheory.PowerSeries.ProdOneSubXPow
+import Mathlib.Topology.MetricSpace.Bounded
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Counting integer degree vectors with prescribed parities

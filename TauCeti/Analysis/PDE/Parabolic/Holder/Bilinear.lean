@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Interpolation.Basic
+import TauCeti.Analysis.PDE.Parabolic.Holder.Interpolation.Basic
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Trace
 public import TauCeti.Analysis.Holder.Bilinear
 import Mathlib.Analysis.Calculus.FDeriv.Bilinear
 import Mathlib.Analysis.Calculus.Deriv.Mul
+import TauCeti.Topology.MetricSpace.Holder
 
 /-!
 # Continuous bilinear operations on order-two parabolic Hölder spaces

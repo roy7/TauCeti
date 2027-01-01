@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Pullback
+import TauCeti.Geometry.Contact.Pullback
 public import TauCeti.Geometry.Contact.Standard
-public import TauCeti.Geometry.Contact.Transition
-public import TauCeti.Geometry.Manifold.Distribution.Coorientation.Pullback
+import TauCeti.Geometry.Contact.Transition
+import TauCeti.Geometry.Manifold.Distribution.Coorientation.Pullback
 public import TauCeti.Geometry.Manifold.Distribution.Coorientation.Quotient.Pullback
 import TauCeti.Geometry.Contact.Family
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
+import TauCeti.Geometry.Manifold.DifferentialForm.Proportional
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 
 /-!
 # Contactomorphisms

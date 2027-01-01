@@ -7,9 +7,9 @@ module
 
 public import Mathlib.CategoryTheory.Functor.Derived.Adjunction
 public import TauCeti.Algebra.Homology.Adjunction
-public import TauCeti.AlgebraicGeometry.Modules.Derived.Tensor
+import TauCeti.AlgebraicGeometry.Modules.Derived.Tensor
 public import TauCeti.AlgebraicGeometry.Modules.Derived.TotalDirectImage
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.KFlat
+import TauCeti.AlgebraicGeometry.Modules.Pullback.KFlat
 import Mathlib.CategoryTheory.Functor.Derived.RightDerivedCommShift
 import Mathlib.CategoryTheory.Functor.Derived.RightDerivedCompositionCommShift
 import Mathlib.CategoryTheory.Triangulated.Adjunction
@@ -17,6 +17,9 @@ import TauCeti.Algebra.Homology.HomotopyCategory.Functor
 import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedFunctor
 import TauCeti.CategoryTheory.Functor.Derived.RightDerived.Composition
 import TauCeti.CategoryTheory.Shift.Adjunction
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # The derived pullback of complexes of module sheaves

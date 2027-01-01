@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Module.Projective
 public import Mathlib.RingTheory.Finiteness.Basic
 public import TauCeti.Algebra.Module.Injective.Envelope.Basic
 import TauCeti.Algebra.Module.Projective.Complement
+import TauCeti.Algebra.Module.Submodule.Essential
 
 /-!
 # Projective injective envelopes of finitely generated modules

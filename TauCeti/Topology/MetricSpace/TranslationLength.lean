@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.IsometricSMul
+import TauCeti.Topology.MetricSpace.IsometricSMul
+public import Mathlib.Topology.MetricSpace.IsometricSMul
 
 /-!
 # Translation length of an isometric action

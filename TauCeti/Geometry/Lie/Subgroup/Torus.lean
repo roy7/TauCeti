@@ -5,19 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Commutative
-public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Classification
+import TauCeti.Geometry.Lie.Subgroup.Commutative
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Classification
 public import TauCeti.Geometry.Lie.Subgroup.Embedded
 public import TauCeti.Topology.Algebra.Group.Subgroup
 import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Kronecker
 import TauCeti.Algebra.Lie.Basic
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Formula
 import TauCeti.Geometry.Lie.Subgroup.Differential
-import Mathlib.GroupTheory.NoncommCoprod
+public import Mathlib.GroupTheory.NoncommCoprod
 import Mathlib.Topology.Algebra.Group.OpenMapping
 import Mathlib.Topology.Baire.LocallyCompactRegular
 import TauCeti.Topology.Connected.TypeTags
 import TauCeti.Topology.Separation.TypeTags
+import TauCeti.Geometry.Lie.Subgroup.CartanChart
+import TauCeti.Geometry.Lie.Exponential.Trotter
+import TauCeti.Geometry.Lie.Exponential.Smoothness
+public import Mathlib.Analysis.Complex.Circle
+import TauCeti.Topology.Algebra.Group.Basic
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Tori and maximal tori

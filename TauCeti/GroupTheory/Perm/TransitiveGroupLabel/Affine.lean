@@ -8,8 +8,9 @@ module
 import TauCeti.Algebra.GroupAction.PermutationRepresentation
 import TauCeti.Data.ZMod.FinEquiv
 import Mathlib.Algebra.Field.ZMod
-public import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
 public import TauCeti.GroupTheory.SpecificGroups.Affine.Basic
+public import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Basic
 
 /-!
 # The Frobenius reference permutation group in degree five

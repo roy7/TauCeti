@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.CyclicCover.FunctionField
-public import TauCeti.FieldTheory.FunctionField.AffineModel.IntegrallyClosed
+import TauCeti.FieldTheory.FunctionField.AffineModel.IntegrallyClosed
 -- Proof-only: the finite chart of a model integral over `K[x]`.
 import TauCeti.FieldTheory.FunctionField.Place.Extension.RatFunc
+import TauCeti.FieldTheory.FunctionField.AffineModel.Prime
+public import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Basic
+public import TauCeti.FieldTheory.FunctionField.AffineModel.Place
+import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The affine ring of a cyclic cover is the coordinate ring of the curve minus `∞`

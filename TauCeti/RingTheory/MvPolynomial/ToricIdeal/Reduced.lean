@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Groebner.Reduced
-public import TauCeti.RingTheory.MvPolynomial.ToricIdeal.IntegerProgramming
+import TauCeti.RingTheory.MvPolynomial.ToricIdeal.IntegerProgramming
+public import TauCeti.RingTheory.MvPolynomial.ToricIdeal.Basic
+import TauCeti.RingTheory.MvPolynomial.MonomialOrder
 
 /-!
 # Reduced Gröbner bases of toric ideals

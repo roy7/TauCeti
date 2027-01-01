@@ -8,11 +8,16 @@ module
 public import Mathlib.Geometry.Manifold.Immersion
 public import Mathlib.Geometry.Manifold.Submersion
 public import TauCeti.Geometry.Manifold.Flow.Ordered
-public import TauCeti.Geometry.Manifold.VectorField.Chart.Spanning
+import TauCeti.Geometry.Manifold.VectorField.Chart.Spanning
 import TauCeti.Geometry.Manifold.Submersion.Split
 import TauCeti.Geometry.Manifold.Flow.Complete
 import TauCeti.Geometry.Manifold.Immersion.Differential
 import TauCeti.Geometry.Manifold.RegularValue.Partial
+import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Spanning vector fields and their submersive flow families

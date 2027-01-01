@@ -9,9 +9,10 @@ public import Mathlib.Analysis.Calculus.FDeriv.Equiv
 public import Mathlib.Geometry.Manifold.ChartedSpace
 public import Mathlib.Topology.DiscreteSubset
 public import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
-public import TauCeti.Analysis.Fredholm.Criteria
+import TauCeti.Analysis.Fredholm.Criteria
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
-public import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
 
 /-!
 # Regular level sets of a Fredholm map

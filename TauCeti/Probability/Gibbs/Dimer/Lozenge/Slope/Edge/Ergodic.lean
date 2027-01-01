@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Slope.Edge.Basic
-public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Symmetry
+import TauCeti.Probability.Gibbs.Dimer.Lozenge.Slope.Edge.Basic
+import TauCeti.Probability.Gibbs.Dimer.Lozenge.Symmetry
 import TauCeti.Probability.Ergodic.Bernoulli.Block
 import TauCeti.Probability.Distributions.Bernoulli.Basic
 import TauCeti.Probability.Ergodic.Bernoulli.TwoSided
+public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Slope.Basic
 
 /-!
 # Two ergodic Gibbs measures at each non-corner slope of the boundary

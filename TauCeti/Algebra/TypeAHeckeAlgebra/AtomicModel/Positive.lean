@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Algebra.Order.Ring.Star
 public import TauCeti.Algebra.TypeAHeckeAlgebra.AtomicModel.Basic
-public import TauCeti.Algebra.TypeAHeckeAlgebra.OcneanuTrace.Geometric
+import TauCeti.Algebra.TypeAHeckeAlgebra.OcneanuTrace.Geometric
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Star.Basic
 import TauCeti.Algebra.Order.Star.Basic
 import TauCeti.Algebra.Star.SelfAdjoint
 import TauCeti.LinearAlgebra.Finsupp.LSum
+public import TauCeti.Algebra.TypeAHeckeAlgebra.WenzlParam.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Positivity of atomic traces

@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Transfer
 public import TauCeti.RepresentationTheory.WeilDeligne.Induction.Basic
 public import TauCeti.RepresentationTheory.WeilDeligne.Local.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Restriction and induction of local Weil–Deligne parameters along a finite extension

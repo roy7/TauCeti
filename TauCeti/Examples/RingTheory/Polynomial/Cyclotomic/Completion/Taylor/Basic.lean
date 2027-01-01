@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Basic
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Basic
 
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Roots
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Evaluation at a root and the universal residue: reference values

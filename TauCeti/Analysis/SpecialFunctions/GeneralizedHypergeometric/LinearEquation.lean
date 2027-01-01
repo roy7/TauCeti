@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Analysis.Calculus.EulerDeriv.ThetaShift.Product
 public import TauCeti.Analysis.ODE.Complex.LinearEquation
-public import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Derivative
+import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Derivative
 import Mathlib.Data.Nat.Choose.Cast
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Equation
 import TauCeti.Topology.Separation.Hausdorff
+public import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Basic
 
 /-!
 # The generalized hypergeometric equation in powers of `d/dz`

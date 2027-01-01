@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Tensor.Induction.DoubleCoset.Contraction
 public import TauCeti.RepresentationTheory.Tensor.Induction.PiResolution
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The restricted norm through the resolutions of the Mackey subgroups

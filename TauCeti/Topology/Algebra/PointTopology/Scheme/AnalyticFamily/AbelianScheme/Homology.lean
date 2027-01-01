@@ -8,6 +8,7 @@ module
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.AbelianScheme.Lattice
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Uniformization.Homology
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.Functor
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 
 /-!
 # The first homology of a complex abelian scheme

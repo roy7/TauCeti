@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.BrownianMotion.Bridge.Standard
 public import TauCeti.Probability.BrownianMotion.Excursion.Marginal
 import TauCeti.Topology.UnitInterval.Half
+public import Mathlib.Topology.UnitInterval
 
 /-!
 # Examples: the normalized excursion and the Brownian bridge at a fixed time

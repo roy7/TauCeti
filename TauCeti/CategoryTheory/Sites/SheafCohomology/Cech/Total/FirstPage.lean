@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralObject.SpectralSequenceMap
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Concentrated
+import TauCeti.Algebra.Homology.SpectralObject.SpectralSequenceMap
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Concentrated
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.LongExactSequence
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.SpectralObject
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.FirstPage
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The first page of the spectral sequences of total Čech complexes

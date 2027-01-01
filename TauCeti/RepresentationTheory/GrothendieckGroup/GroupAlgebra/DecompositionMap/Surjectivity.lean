@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.DecompositionMap.Basic
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.SimpleLift
-public import TauCeti.RepresentationTheory.GrothendieckGroup.SimpleBasis
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.SimpleLift
+import TauCeti.RepresentationTheory.GrothendieckGroup.SimpleBasis
 public import TauCeti.GroupTheory.Elementary
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.StableLattice
+import TauCeti.RepresentationTheory.Lattice
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Surjectivity of the decomposition map for groups with a normal Sylow subgroup

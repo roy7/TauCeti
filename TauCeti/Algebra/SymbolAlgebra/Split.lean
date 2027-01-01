@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.Hom
+import TauCeti.Algebra.Algebra.Hom
 public import TauCeti.Algebra.SymbolAlgebra.CentralSimple
 import TauCeti.LinearAlgebra.Matrix.WeightedShift
 import TauCeti.RingTheory.RootsOfUnity.Basic

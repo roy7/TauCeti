@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Frobenius
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
-public import TauCeti.GroupTheory.GroupAction.Closure
+import TauCeti.GroupTheory.GroupAction.Closure
 import Mathlib.RingTheory.IntegralDomain
 import TauCeti.FieldTheory.Finite.EulerCriterion
 import TauCeti.RingTheory.RootsOfUnity.Basic

@@ -7,12 +7,13 @@ module
 
 public import Mathlib.RingTheory.TensorProduct.Basic
 public import TauCeti.LinearAlgebra.Dual.Opposite.Actions
-public import TauCeti.LinearAlgebra.Dual.Opposite.Basic
+import TauCeti.LinearAlgebra.Dual.Opposite.Basic
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Associator
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Unit
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.DualHom
 import TauCeti.Algebra.TensorProduct.Module
 import TauCeti.LinearAlgebra.TensorProduct.Balanced.Opposite.Basic
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
 
 /-!
 # Right duals of ordinary bimodules

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PositiveDefinite.CircleMoment
+import TauCeti.Analysis.PositiveDefinite.CircleMoment
 import TauCeti.Analysis.Bochner.Herglotz
+public import TauCeti.Analysis.PositiveDefinite.Toeplitz
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Complex.Circle
+public import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-!
 # Positive-definite sequences with a singular Toeplitz section

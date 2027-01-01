@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Restriction
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.UnitCompatibility
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.UnitCompatibility
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FiniteComponent
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.PrincipalFinite
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Congruence.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The finite restriction of an algebraic Hecke character

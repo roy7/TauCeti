@@ -11,6 +11,7 @@ import Mathlib.FieldTheory.Finiteness
 import Mathlib.RingTheory.AdicCompletion.LocalRing
 import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
 import TauCeti.RingTheory.Perfect.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Strict lifts and unramified extensions of coefficients

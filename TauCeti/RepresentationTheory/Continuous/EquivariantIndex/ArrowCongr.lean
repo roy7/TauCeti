@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex
-public import TauCeti.RepresentationTheory.Continuous.GraphSpace.ArrowCongr
+import TauCeti.RepresentationTheory.Continuous.GraphSpace.ArrowCongr
+public import TauCeti.RepresentationTheory.Continuous.GraphSpace
+public import TauCeti.LinearAlgebra.LinearPMap.ArrowCongr
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The equivariant index of a transported operator

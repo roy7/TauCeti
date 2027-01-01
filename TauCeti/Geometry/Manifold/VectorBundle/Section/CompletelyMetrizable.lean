@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Complete
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.CountableSeminorms
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Complete
+import TauCeti.Geometry.Manifold.VectorBundle.Section.CountableSeminorms
+import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
 public import Mathlib.Topology.Baire.CompleteMetrizable
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The compact derivative topology on bundle sections is completely metrizable

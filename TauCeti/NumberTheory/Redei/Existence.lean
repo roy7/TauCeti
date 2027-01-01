@@ -11,6 +11,7 @@ import TauCeti.NumberTheory.Redei.ConicField.GaloisGroup
 import TauCeti.NumberTheory.Redei.ConicField.Symbol
 import TauCeti.NumberTheory.Redei.DyadicTwist
 import TauCeti.RingTheory.Coprime.Primitive
+import TauCeti.Algebra.Squarefree
 
 /-!
 # Existence of minimally ramified conic fields

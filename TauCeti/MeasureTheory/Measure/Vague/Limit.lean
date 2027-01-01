@@ -7,12 +7,13 @@ module
 
 public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 public import Mathlib.Topology.Metrizable.Urysohn
-public import TauCeti.MeasureTheory.Measure.Vague.Comparison
-public import TauCeti.Topology.Compactification.OnePoint.SecondCountable
+import TauCeti.MeasureTheory.Measure.Vague.Comparison
+import TauCeti.Topology.Compactification.OnePoint.SecondCountable
 import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
 import Mathlib.MeasureTheory.Measure.Portmanteau
 import Mathlib.MeasureTheory.Measure.Prokhorov
 import TauCeti.MeasureTheory.Measure.AEMeasurable
+public import Mathlib.Topology.Compactification.OnePoint.Basic
 
 /-!
 # Vague limits of probability measures

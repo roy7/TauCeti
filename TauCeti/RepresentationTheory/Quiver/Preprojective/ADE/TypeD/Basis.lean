@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.ForkCorner
 import TauCeti.RepresentationTheory.Quiver.Representation.AsModule
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Independence of the type-`D` fork words

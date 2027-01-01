@@ -12,6 +12,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Four
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Family
 import TauCeti.Geometry.RicciFlow.Sectional.Contact
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Family
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sectional curvature preservation on compact three-manifolds

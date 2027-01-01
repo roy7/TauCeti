@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Pairing.Bilinear
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.HilbertSchmidt
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Pairing.Bilinear
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.HilbertSchmidt
 import TauCeti.Topology.VectorBundle.Riemannian.Basic
 import TauCeti.Topology.VectorBundle.Section.Basic
+public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Inner
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Basic
+public import TauCeti.Geometry.Manifold.Measure.PositiveDensity
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Metric pairings of native Sobolev sections

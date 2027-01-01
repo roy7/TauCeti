@@ -7,9 +7,13 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.AB
 public import Mathlib.CategoryTheory.Sites.Abelian
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.LongExactSequence
-public import TauCeti.Topology.Sheaves.Cech.LocallyZero
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.LongExactSequence
+import TauCeti.Topology.Sheaves.Cech.LocallyZero
 import TauCeti.CategoryTheory.Limits.Preserves.Shapes.Kernels
+public import TauCeti.Topology.Sheaves.Cech.Colimit
+public import Mathlib.Topology.Compactness.Paracompact
+import Mathlib.Topology.Sheaves.SheafCondition.Sites
+public import Mathlib.CategoryTheory.Sites.LocallyBijective
 
 /-!
 # Sheafification invariance of Čech cohomology

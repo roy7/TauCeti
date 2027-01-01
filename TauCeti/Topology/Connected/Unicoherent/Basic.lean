@@ -10,7 +10,7 @@ public import Mathlib.Topology.Connected.LocallyConnected
 public import Mathlib.Topology.Connected.TotallyDisconnected
 public import Mathlib.Topology.Homeomorph.Defs
 public import Mathlib.Topology.Separation.Regular
-public import TauCeti.Topology.Connected.Basic
+import TauCeti.Topology.Connected.Basic
 import Mathlib.Topology.Homeomorph.Lemmas
 import TauCeti.Topology.Connected.TotallyDisconnected
 

@@ -12,6 +12,10 @@ import TauCeti.MeasureTheory.Constructions.UnitInterval
 import TauCeti.Topology.MetricSpace.GromovHausdorff.Diameter
 import TauCeti.Topology.MetricSpace.RealTree.Unimodal
 import TauCeti.Topology.UnitInterval.Distance
+import TauCeti.Topology.MetricSpace.RealTree.CodedTree
+import TauCeti.Topology.MetricSpace.RealTree.FourPoint
+import TauCeti.Topology.MetricSpace.Isometry.Path
+import TauCeti.Topology.MetricSpace.GromovHausdorff.Basic
 
 /-!
 # Examples of Gromov–Hausdorff distances between coded trees

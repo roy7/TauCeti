@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Fin.VecNotation
-public import TauCeti.Order.Partition.ProductFactors
+import TauCeti.Order.Partition.ProductFactors
 import Mathlib.Order.Fin.Tuple
+import TauCeti.Order.Partition.Finpartition
+public import Mathlib.Order.Partition.Finpartition
 
 /-!
 # Examples: products of partition lattices and their factors

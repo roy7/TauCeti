@@ -7,12 +7,18 @@ module
 
 public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.CommutingProjection
 public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Interpolation
-public import TauCeti.NumericalAnalysis.FiniteElement.FacetTrace
+import TauCeti.NumericalAnalysis.FiniteElement.FacetTrace
 import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Commuting
 import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Sobolev
 import TauCeti.NumericalAnalysis.FiniteElement.Cell.Green
 import TauCeti.Analysis.Convex.Combination
 import TauCeti.Analysis.Convex.Measure
+import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.MixedPoisson
+import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Basic
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Simplex
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Raviart–Thomas comparison fields for Sobolev fluxes

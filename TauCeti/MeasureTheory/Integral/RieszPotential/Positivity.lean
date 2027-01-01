@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
-public import TauCeti.MeasureTheory.Integral.RieszPotential.Composition
+import TauCeti.MeasureTheory.Integral.RieszPotential.Composition
 public import TauCeti.MeasureTheory.Integral.RieszPotential.Energy
 
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Integral.MeanInequalities
+public import TauCeti.MeasureTheory.Integral.RieszPotential.Fourier
 
 /-!
 # Riesz energy as the square of a potential, and its positivity

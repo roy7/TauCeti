@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Contact.Distribution
 public import TauCeti.Geometry.Contact.Jacobi
 public import TauCeti.Geometry.Manifold.Distribution.Preserving
+import TauCeti.Geometry.Contact.Levi
+import TauCeti.Geometry.Manifold.DifferentialForm.VectorField
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Contact vector fields of a contact structure

@@ -12,6 +12,8 @@ import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.Analysis.PositiveDefinite.Strip
 import TauCeti.MeasureTheory.Integral.Cosh
 import TauCeti.MeasureTheory.Integral.Sinh
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Poitou's test function and lower bound for discriminants

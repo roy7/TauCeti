@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.NilHecke.Restriction.OuterTensor
-public import TauCeti.Algebra.NilHecke.Coinvariant.Duality
+import TauCeti.Algebra.NilHecke.Restriction.OuterTensor
+import TauCeti.Algebra.NilHecke.Coinvariant.Duality
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Coinvariant.Duality
+import TauCeti.Algebra.NilHecke.Restriction.Socle
+public import TauCeti.Algebra.NilHecke.Restriction.Basic
+public import TauCeti.Algebra.NilHecke.Symmetries
+public import TauCeti.Algebra.TensorProduct.External.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The socle of a parabolic nilHecke restriction

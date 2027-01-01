@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Basic
+import TauCeti.NumberTheory.NumberField.RestrictedRamification.Basic
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.Examples.NumberTheory.NumberField.RestrictedRamification.Roots
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Finrank
+public import Mathlib.NumberTheory.NumberField.Basic
+public import Mathlib.RingTheory.Unramified.Locus
+public import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
 
 /-!
 # Checks: Hermite's finiteness needs the degree bound

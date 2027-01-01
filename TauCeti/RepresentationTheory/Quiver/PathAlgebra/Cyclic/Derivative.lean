@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Algebra.CyclicQuotient
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Basic
+import Mathlib.Combinatorics.Quiver.Path.Vertices
 
 /-!
 # Cyclic derivatives in a path algebra

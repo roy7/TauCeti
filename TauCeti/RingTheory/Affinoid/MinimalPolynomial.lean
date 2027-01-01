@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Affinoid.SupSeminorm
-public import TauCeti.FieldTheory.Minpoly.TorsionFree
+import TauCeti.FieldTheory.Minpoly.TorsionFree
 import TauCeti.Algebra.Polynomial.AlgebraMap
 
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.RingTheory.Ideal.GoingUp
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+import TauCeti.Analysis.Normed.Unbundled.RootBound
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 
 /-!
 # Minimal polynomials and the supremum seminorm

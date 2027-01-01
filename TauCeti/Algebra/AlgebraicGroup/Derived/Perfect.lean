@@ -5,10 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Derived.Abelianization
+import TauCeti.Algebra.AlgebraicGroup.Derived.Abelianization
 public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Exactness
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Separation
+import TauCeti.Algebra.AlgebraicGroup.Derived.Functoriality
+public import TauCeti.Algebra.AlgebraicGroup.Derived.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Perfect affine groups and commutative images

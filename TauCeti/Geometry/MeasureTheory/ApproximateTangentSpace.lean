@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.ContinuousMap.CompactlySupported
-public import TauCeti.Geometry.Euclidean.Volume.Measure
+import TauCeti.Geometry.Euclidean.Volume.Measure
 public import TauCeti.Geometry.MeasureTheory.Density
 import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Naturality
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.CrossProduct
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Künneth spectral sequence for singular homology

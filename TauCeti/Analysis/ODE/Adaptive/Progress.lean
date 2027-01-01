@@ -6,8 +6,8 @@ Authors: jcguu95
 module
 
 public import TauCeti.Analysis.ODE.Adaptive.Run
-public import TauCeti.Algebra.Order.Floor.Semifield
-public import TauCeti.Algebra.Order.Ring.Basic
+import TauCeti.Algebra.Order.Floor.Semifield
+import TauCeti.Algebra.Order.Ring.Basic
 
 import Mathlib.Tactic.Linarith
 

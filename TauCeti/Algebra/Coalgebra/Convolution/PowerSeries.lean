@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Algebra.Rat
-public import TauCeti.Algebra.Coalgebra.Convolution.Ideal
-public import TauCeti.RingTheory.PowerSeries.AdicSum
+import TauCeti.Algebra.Coalgebra.Convolution.Ideal
+import TauCeti.RingTheory.PowerSeries.AdicSum
+public import Mathlib.RingTheory.PowerSeries.Basic
+public import Mathlib.RingTheory.Coalgebra.Convolution
+public import Mathlib.RingTheory.Ideal.Quotient.Operations
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Convolution series with coefficients in a power series ring

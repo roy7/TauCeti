@@ -7,10 +7,11 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basic
 public import TauCeti.RingTheory.Huber.LocalizationTopology.CompleteSeparated.RefinementCategory
-public import TauCeti.Topology.Category.TopCommRingCat.CompleteSeparated.Limits
+import TauCeti.Topology.Category.TopCommRingCat.CompleteSeparated.Limits
 
 import Mathlib.Algebra.Category.Ring.Constructions
 import TauCeti.RingTheory.Huber.OpenIdeal
+import TauCeti.Topology.Category.TopCommRingCat.Limits
 
 /-!
 # The presentation-indexed limit behind the structure presheaf

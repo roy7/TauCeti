@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.ObjectProperty.ColimitsOfShape
-public import TauCeti.CategoryTheory.NatTrans
+import TauCeti.CategoryTheory.NatTrans
 
 /-!
 # Equifiers of natural transformations

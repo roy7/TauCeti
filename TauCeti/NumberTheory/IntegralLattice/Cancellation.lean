@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Neighbor.Hyperbolic
-public import TauCeti.NumberTheory.IntegralLattice.EvenUnimodular.Genus
+import TauCeti.LinearAlgebra.IntegralLattice.Neighbor.Hyperbolic
+import TauCeti.NumberTheory.IntegralLattice.EvenUnimodular.Genus
 import TauCeti.LinearAlgebra.IntegralLattice.Neighbor.Two
 import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.D8Plus.Isometry
+public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.EvenUnimodular
+public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Plus.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Cancellation fails over `ℤ`

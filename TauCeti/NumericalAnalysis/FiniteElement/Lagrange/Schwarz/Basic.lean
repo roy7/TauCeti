@@ -8,10 +8,15 @@ module
 public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.OverlappingDecomposition
 public import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
 public import TauCeti.Analysis.InnerProductSpace.SubspaceCorrection.AbstractSchwarz
-public import TauCeti.Analysis.InnerProductSpace.SubspaceCorrection.ProjectionSum
+import TauCeti.Analysis.InnerProductSpace.SubspaceCorrection.ProjectionSum
 public import TauCeti.Analysis.PDE.Parabolic.Galerkin.Projection
 
 import TauCeti.NumericalAnalysis.FiniteElement.CellwiseEnergy
+public import Mathlib.Analysis.InnerProductSpace.Positive
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exact local Schwarz corrections for Lagrange elements

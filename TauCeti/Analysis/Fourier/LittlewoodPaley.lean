@@ -25,6 +25,7 @@ import TauCeti.MeasureTheory.Function.Lp.SequenceValued
 import TauCeti.MeasureTheory.Function.Lp.SquareFunction
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 import TauCeti.MeasureTheory.Integral.CalderonZygmund.InnerProductSpace
+import TauCeti.Analysis.Distribution.SchwartzSpace.Convolution
 
 /-!
 # The Littlewood–Paley square function theorem

@@ -5,9 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive.IdentityComponent
+import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive.IdentityComponent
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.TensorGeneration
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.TensorGeneration
+public import TauCeti.CategoryTheory.Monoidal.TensorPow.RetractHull
+public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Projective.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+public import TauCeti.Algebra.AlgebraicGroup.Connected.GroupScheme
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Tensor generation from a faithful representation

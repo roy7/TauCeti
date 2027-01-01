@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Integral
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Varying
-public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import TauCeti.Geometry.Symplectic.Complex.Module.Basic
 import TauCeti.Geometry.Symplectic.TameMetric
 import TauCeti.Geometry.Symplectic.Area.Basic
 import TauCeti.Geometry.Symplectic.Area.Plane

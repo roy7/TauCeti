@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Derived.OpenImmersion
+import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Basic
+import TauCeti.AlgebraicGeometry.Modules.Derived.OpenImmersion
 public import TauCeti.AlgebraicGeometry.Modules.Perfect.Basic
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiSeparated
 import Mathlib.CategoryTheory.ObjectProperty.ClosureShift
@@ -24,6 +24,12 @@ import TauCeti.CategoryTheory.Triangulated.Compact.Localization
 import TauCeti.CategoryTheory.Triangulated.Dense
 import TauCeti.CategoryTheory.Triangulated.FullSubcategory
 import TauCeti.CategoryTheory.Triangulated.VerdierLocalization
+import TauCeti.CategoryTheory.Triangulated.Compact.Factorization
+import TauCeti.CategoryTheory.Triangulated.Orthogonal.Generators
+import TauCeti.CategoryTheory.ObjectProperty.ColimitsOfShape
+import TauCeti.CategoryTheory.Preadditive.AdditiveFunctor.Basic
+import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
 
 /-!
 # Extending perfect objects from a quasi-compact open

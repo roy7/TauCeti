@@ -11,6 +11,8 @@ public import TauCeti.RingTheory.CohenMacaulay.Ring
 import Mathlib.RingTheory.RegularLocalRing.Polynomial
 import TauCeti.RingTheory.CohenMacaulay.Flat
 import TauCeti.RingTheory.NoetherNormalization
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 
 /-!
 # Finite type algebras over a field are generically Cohen–Macaulay

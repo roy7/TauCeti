@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.WeightSupport.Submodule
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Serre.Presentation
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Serre.Presentation
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Basic
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Serre.Sum
 
 /-!
 # Matrix representations of the quantized enveloping algebra from weight bases

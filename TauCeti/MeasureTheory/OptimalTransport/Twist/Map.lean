@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Twist.Basic
-public import TauCeti.MeasureTheory.OptimalTransport.MeasurableSelection
+import TauCeti.MeasureTheory.OptimalTransport.Twist.Basic
+import TauCeti.MeasureTheory.OptimalTransport.MeasurableSelection
 public import TauCeti.MeasureTheory.OptimalTransport.Monge
+public import TauCeti.MeasureTheory.OptimalTransport.Duality.Certificate
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # Optimal transport maps from the twist condition

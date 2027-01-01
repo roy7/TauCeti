@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.OfAssociative
-public import TauCeti.Algebra.Lie.LowerCentralSeries
-public import TauCeti.LinearAlgebra.Submodule.OppositeFiltration
+import TauCeti.Algebra.Lie.LowerCentralSeries
+import TauCeti.LinearAlgebra.Submodule.OppositeFiltration
+public import Mathlib.Algebra.Lie.Nilpotent
 
 /-!
 # A normalizer and the opposite filtration

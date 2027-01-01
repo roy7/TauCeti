@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Coefficients
-public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Trivialization
-public import TauCeti.AlgebraicTopology.Singular.Coinvariants
+import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Trivialization
+import TauCeti.AlgebraicTopology.Singular.Coinvariants
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Resolution
 public import TauCeti.AlgebraicTopology.Singular.Transfer.PermutationLocalSystem
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Resolution
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Resolution
+public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Exact
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
+public import TauCeti.Algebra.Homology.LinearYoneda
 
 /-!
 # Local-coefficient cohomology of the base of a contractible free cover is group cohomology

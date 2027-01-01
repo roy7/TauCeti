@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
 public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
-public import TauCeti.Algebra.AlgebraicGroup.FiniteType.CommHopfAlgCat
+import TauCeti.Algebra.AlgebraicGroup.FiniteType.CommHopfAlgCat
 public import TauCeti.Algebra.AlgebraicGroup.Representation.GeometricSemisimplePoint
 public import TauCeti.Algebra.AlgebraicGroup.Solvable.Basic
 import TauCeti.Algebra.AlgebraicGroup.FiniteType.BaseChange
@@ -16,6 +16,12 @@ import TauCeti.Algebra.AlgebraicGroup.Solvable.Derived.PointCommutator
 import TauCeti.Algebra.AlgebraicGroup.Solvable.Reduced
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Semisimple
 import TauCeti.Algebra.Coalgebra.BaseChange
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Connected solvable groups with semisimple points are commutative

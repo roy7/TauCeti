@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LaurentSeries.Convergence
+import TauCeti.RingTheory.LaurentSeries.Convergence
 public import TauCeti.RingTheory.LaurentSeries.Substitution.Basic
-public import TauCeti.RingTheory.PowerSeries.Coordinate.Basic
+import TauCeti.RingTheory.PowerSeries.Coordinate.Basic
 
 /-!
 # The valuation topology on formal power series

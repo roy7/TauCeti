@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Legendre.Descent
+import TauCeti.AlgebraicGeometry.EllipticCurve.Legendre.Descent
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Legendre.TwoTorsion
 public import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
-public import TauCeti.Data.ZMod.MonoidHomEquiv
+import TauCeti.Data.ZMod.MonoidHomEquiv
 
 /-!
 # A subgroup `ℤ/2 × ℤ/4` of a Legendre curve over a finite field

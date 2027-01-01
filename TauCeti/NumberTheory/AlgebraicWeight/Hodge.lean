@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.BigOperators.Intervals
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylDimension.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylDimension.Basic
 import Mathlib.Data.Finset.Sort
 import TauCeti.Data.Fin.Rev
+public import TauCeti.RepresentationTheory.ClassicalGroups.DominantWeight
 
 /-!
 # The Hodge–Tate numbers of a dominant `GL n` weight

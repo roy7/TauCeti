@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.Vertex.VertexOperatorAlgebra
 public import TauCeti.Algebra.Vertex.Module.Hom
-public import TauCeti.Algebra.DirectSum.HomogeneousExtend
+import TauCeti.Algebra.DirectSum.HomogeneousExtend
 import TauCeti.Algebra.Vertex.Module.Identities
 import TauCeti.LinearAlgebra.Submodule.EqOn
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Zero modes and level spaces of a weak module

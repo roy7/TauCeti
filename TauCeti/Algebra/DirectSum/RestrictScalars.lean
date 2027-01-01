@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.DirectSum.Internal
 public import Mathlib.Algebra.Module.Submodule.RestrictScalars
+public import Mathlib.Algebra.DirectSum.Decomposition
 
 /-!
 # Restriction of scalars for internal decompositions

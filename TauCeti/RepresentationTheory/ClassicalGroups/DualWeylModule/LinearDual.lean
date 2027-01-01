@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MvPolynomial.Map
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.UpperTriangular.Basic
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.WeylEquiv
+import TauCeti.Algebra.MvPolynomial.Map
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.UpperTriangular.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.WeylEquiv
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rational
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.SchurMatrix
+public import TauCeti.RepresentationTheory.OfGL
+import TauCeti.RepresentationTheory.Irreducible
 
 /-!
 # The Weyl module as the linear dual of the polynomial model

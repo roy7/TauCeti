@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.SemiFredholm
-public import TauCeti.Analysis.Fredholm.ContinuousFamily
+import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.SemiFredholm
+import TauCeti.Analysis.Fredholm.ContinuousFamily
 import TauCeti.Analysis.Fredholm.ClosedRange
 import TauCeti.Analysis.Fredholm.CompactPerturbation
 import TauCeti.Analysis.InnerProductSpace.Symmetric.Basic
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
+import TauCeti.Analysis.Sobolev.GraphStep.AubinLions
+public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
+import TauCeti.Analysis.Fredholm.Basic
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Fredholm property and index of the trajectory operator over a compactly embedded domain

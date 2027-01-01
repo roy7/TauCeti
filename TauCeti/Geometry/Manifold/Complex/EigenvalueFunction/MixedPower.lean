@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.EigenvalueFunction
-public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Pow.Esymm
+import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Pow.Esymm
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Mixed powers and relative eigenvalues on a Hermitian manifold

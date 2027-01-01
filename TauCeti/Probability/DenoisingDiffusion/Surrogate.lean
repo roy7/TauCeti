@@ -12,6 +12,7 @@ import TauCeti.Probability.Distributions.Gaussian.Conditional.BayesUpdate
 import TauCeti.InformationTheory.KullbackLeibler.ChainRule
 import TauCeti.InformationTheory.KullbackLeibler.Gaussian
 import TauCeti.Probability.Distributions.Chi.Gaussian
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The posterior-conditioned surrogate of a denoising diffusion model

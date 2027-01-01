@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Algebra.Subalgebra.Basic
 public import Mathlib.CategoryTheory.Center.Linear
 public import TauCeti.CategoryTheory.Linear.Endomorphism
-public import TauCeti.CategoryTheory.Linear.FunctorCategory
+import TauCeti.CategoryTheory.Linear.FunctorCategory
+public import Mathlib.CategoryTheory.Linear.FunctorCategory
 
 /-!
 # The centre of a preadditive or linear category and its scalar action

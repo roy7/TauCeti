@@ -7,14 +7,16 @@ module
 
 public import Mathlib.NumberTheory.LegendreSymbol.Basic
 import Mathlib.NumberTheory.LegendreSymbol.QuadraticReciprocity
-public import TauCeti.LinearAlgebra.IntegralLattice.RankOne.Basic
+import TauCeti.LinearAlgebra.IntegralLattice.RankOne.Basic
 public import TauCeti.NumberTheory.IntegralLattice.Dyadic.Symbol.JordanSplitting
-public import TauCeti.NumberTheory.IntegralLattice.JordanSplitting
+import TauCeti.NumberTheory.IntegralLattice.JordanSplitting
 public import TauCeti.NumberTheory.IntegralLattice.Symbol.Excess
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.NumberTheory.Padics.Squares
 import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.NumberTheory.IntegralLattice.Localization.Unimodular
+import TauCeti.LinearAlgebra.Matrix.BilinearForm
 
 /-!
 # The genus symbol determines the genus

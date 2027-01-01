@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Flow
+import TauCeti.Geometry.Contact.Flow
 public import TauCeti.Geometry.Symplectic.Hamiltonian.AlmostExistence
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reeb.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reeb.Basic
 import Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique
 import TauCeti.Analysis.Calculus.IntervalIntegral.Periodic
 import TauCeti.Geometry.Manifold.IntegralCurve.Basic
 import TauCeti.Geometry.Manifold.IntegralCurve.Reparam
 import TauCeti.Topology.Homotopy.AddCircle
 import TauCeti.Topology.Order.IntermediateValue
+import TauCeti.Geometry.Contact.Pullback
+public import TauCeti.Geometry.Contact.Reeb
 
 /-!
 # Closed Reeb orbits are closed characteristics

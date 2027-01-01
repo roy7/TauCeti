@@ -18,6 +18,11 @@ import TauCeti.LinearAlgebra.FixedSubmodule
 import TauCeti.LinearAlgebra.LinearMap.RegularRestriction
 import TauCeti.Topology.Algebra.Module.ComplexSmulI
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import TauCeti.Analysis.Fredholm.DeterminantLine.Transport
+public import TauCeti.Analysis.ODE.DysonSeries
+import TauCeti.Analysis.Fredholm.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # The determinant line of a periodic loop operator and the return map

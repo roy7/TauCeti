@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Unramified
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Unramified
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Unramified
 
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.FiniteDescent
 import TauCeti.FieldTheory.FunctionField.Different.Tame
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Tower
+public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Unramifiedness in algebraic extensions of constants

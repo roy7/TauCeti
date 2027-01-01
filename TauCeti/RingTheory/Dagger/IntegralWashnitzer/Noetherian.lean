@@ -13,6 +13,12 @@ import TauCeti.Analysis.Normed.Ring.UnitBall
 import TauCeti.RingTheory.Dagger.Weierstrass
 import TauCeti.RingTheory.Ideal.Colon
 import TauCeti.RingTheory.Ideal.Quotient.Finite
+import TauCeti.RingTheory.Dagger.Distinguished
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The integral Monsky–Washnitzer algebra is noetherian

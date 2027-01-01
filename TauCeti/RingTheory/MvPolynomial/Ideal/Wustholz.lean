@@ -13,6 +13,10 @@ import Mathlib.LinearAlgebra.Projection
 import TauCeti.Data.Finsupp.Multiset
 import TauCeti.Data.Finsupp.Weight
 import TauCeti.RingTheory.Derivation.DerivativeMonomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Wüstholz's lower bound for multidegree Hilbert functions

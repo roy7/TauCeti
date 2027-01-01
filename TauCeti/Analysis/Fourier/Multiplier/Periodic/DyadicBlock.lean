@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Multiplier.Mihlin.DyadicBlock
-public import TauCeti.Analysis.Fourier.Multiplier.Periodic.Norm
+import TauCeti.Analysis.Fourier.Multiplier.Periodic.Norm
 import TauCeti.MeasureTheory.Integral.Average.Tendsto
 import TauCeti.MeasureTheory.Measure.Lebesgue.DyadicCube.LatticeDilation
+import TauCeti.Analysis.Fourier.Multiplier.TorusRestriction
+public import Mathlib.Analysis.Fourier.AddCircleMulti
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Restriction of signed dyadic block multipliers to the circle

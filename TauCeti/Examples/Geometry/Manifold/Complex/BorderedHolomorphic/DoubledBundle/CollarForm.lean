@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.DoubledBundle.CollarForm
-public import TauCeti.Examples.Geometry.Manifold.Complex.BorderedHolomorphic.SchottkyDouble.CollarProjection
+import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.DoubledBundle.CollarForm
+import TauCeti.Examples.Geometry.Manifold.Complex.BorderedHolomorphic.SchottkyDouble.CollarProjection
+public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.ClosedDisc
+public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.DoubledBundle
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Smooth doubled bundles over the Riemann sphere

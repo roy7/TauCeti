@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Lie.ContinuousFunctor
 public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Basic
 import TauCeti.Algebra.Module.ZLattice.BaseChange
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Homomorphisms of commutative Lie groups and the kernels of their exponentials

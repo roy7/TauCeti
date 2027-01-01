@@ -8,7 +8,10 @@ module
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Affine
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Extension
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Borel
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.ScalarAcyclicity
+import TauCeti.RepresentationTheory.Homological.GroupHomology.ScalarAcyclicity
+public import TauCeti.RingTheory.UnitSubsetSums
+public import Mathlib.RepresentationTheory.Homological.GroupHomology.Functoriality
+public import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
 
 /-!
 # Homology of groups of block triangular matrices

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Acyclic.Map
-public import TauCeti.Examples.AlgebraicTopology.Singular.Acyclic.Space
+import TauCeti.Examples.AlgebraicTopology.Singular.Acyclic.Space
+public import Mathlib.Analysis.Complex.Circle
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Acyclic maps: checks

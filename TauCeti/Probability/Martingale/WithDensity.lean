@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation.WithDensity
-public import TauCeti.Probability.Martingale.Basic
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.WithDensity
+import TauCeti.Probability.Martingale.Basic
 import TauCeti.MeasureTheory.Measure.WithDensity.Trim.Basic
 import TauCeti.MeasureTheory.Measure.WithDensity.Trim.Bochner
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Martingales under a change of measure

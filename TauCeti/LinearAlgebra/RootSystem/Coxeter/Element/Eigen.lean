@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RootsOfUnity.Complex
-public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Every
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Every
 import TauCeti.RingTheory.RootsOfUnity.Complex.Exp
+public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.ActsBy
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Cyclotomic
+public import TauCeti.LinearAlgebra.RootSystem.DynkinType
 
 /-!
 # Eigenvalues of Coxeter elements: `exp (2πi e / h)` over the exponents

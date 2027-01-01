@@ -10,6 +10,9 @@ public import TauCeti.Examples.Combinatorics.ElectricalNetwork.TwoWell
 import Mathlib.Tactic.FinCases
 import TauCeti.Examples.Combinatorics.ElectricalNetwork.EscapeProbability
 import TauCeti.Examples.Combinatorics.ElectricalNetwork.SaddleLimit
+import TauCeti.Combinatorics.ElectricalNetwork.EquilibriumHittingTime
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Metastable points of the two-well network

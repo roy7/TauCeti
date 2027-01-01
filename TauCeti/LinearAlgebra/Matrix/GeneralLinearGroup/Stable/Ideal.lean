@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.TwoSidedIdeal.Kernel
 public import Mathlib.RingTheory.TwoSidedIdeal.Operations
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary.Relative
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable.BlockSum
+import TauCeti.Algebra.Colimit.CommonStage
 
 /-!
 # Relative algebraic `K₁` of a two-sided ideal

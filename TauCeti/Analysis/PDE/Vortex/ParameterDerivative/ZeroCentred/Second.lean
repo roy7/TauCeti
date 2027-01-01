@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.ParameterDerivative
+import TauCeti.Analysis.PDE.Vortex.ParameterDerivative
 import TauCeti.Analysis.PDE.Vortex.ParameterDerivative.Adjoint.Second
 import TauCeti.Analysis.PDE.Vortex.ParameterDerivative.Adjoint.ZeroCentred
 import TauCeti.Analysis.PDE.Vortex.ParameterDerivative.ZeroCentred
 import TauCeti.MeasureTheory.Measure.Restrict
+import TauCeti.Analysis.PDE.Vortex.ParameterDerivative.Splitting
+import TauCeti.Analysis.PDE.Vortex.WindowEstimate
+public import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.SoftMin
+public import TauCeti.Analysis.PDE.Vortex.Sobolev.Realization
+public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
+public import TauCeti.Analysis.Complex.ZeroMultiplicity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weighted Sobolev estimates centred on the zeros for the second parameter derivatives

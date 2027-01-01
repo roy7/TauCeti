@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.Lipschitz.Representative
+import TauCeti.Analysis.Sobolev.W1p.Lipschitz.Representative
 public import TauCeti.Analysis.Sobolev.W1p.Restriction
 import TauCeti.MeasureTheory.Function.Lp.BoundedContinuous
 import TauCeti.Topology.EMetricSpace.Lipschitz
+import TauCeti.Analysis.Sobolev.W1p.Convex
+public import TauCeti.Analysis.Holder.Normed
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
 
 /-!
 # Bounded continuous representatives of whole-space `W^{1,∞}` functions

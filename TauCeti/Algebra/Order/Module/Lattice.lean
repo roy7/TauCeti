@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Order.Module.Field
-public import TauCeti.Algebra.Order.Group.Lattice
+import TauCeti.Algebra.Order.Group.Lattice
 public import Mathlib.Algebra.BigOperators.GroupWithZero.Action
 public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 public import Mathlib.Algebra.Module.LinearMap.Defs

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Evaluation
 import TauCeti.Topology.Constructions.Pi
+import Mathlib.Data.EReal.Inv
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The complex of continuous inhomogeneous cochains

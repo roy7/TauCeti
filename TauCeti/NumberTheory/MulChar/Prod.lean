@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Group.Pi.Units
 public import Mathlib.NumberTheory.MulChar.Basic
-public import TauCeti.Algebra.Group.Prod
+import TauCeti.Algebra.Group.Prod
 import TauCeti.NumberTheory.MulChar.PiPrimitivity
 
 /-!

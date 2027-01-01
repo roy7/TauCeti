@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Adjoin.FG
-public import TauCeti.RingTheory.MvPolynomial.Ideal
-public import TauCeti.RingTheory.MvPolynomial.SAGBI.Criterion
-public import TauCeti.RingTheory.MvPolynomial.SAGBI.Finite
+import TauCeti.RingTheory.MvPolynomial.Ideal
+import TauCeti.RingTheory.MvPolynomial.SAGBI.Criterion
+import TauCeti.RingTheory.MvPolynomial.SAGBI.Finite
 import Mathlib.Basic.Finite.Sum
 import TauCeti.Algebra.MvPolynomial.Eval
 import TauCeti.Algebra.MvPolynomial.Rename
+import TauCeti.RingTheory.MvPolynomial.SAGBI.Monic
+public import TauCeti.RingTheory.MvPolynomial.SAGBI.Remainder
+public import TauCeti.RingTheory.MvPolynomial.ToricIdeal.Basic
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
 
 /-!
 # Certified SAGBI completion and termination

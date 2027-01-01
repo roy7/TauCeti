@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.IndependentSeries.PartialSum
-public import TauCeti.Probability.Moments.Bernstein.Basic
+import TauCeti.Probability.Moments.Bernstein.Basic
 import TauCeti.Probability.IndependentSeries.MaximalChernoff
 import TauCeti.Probability.Moments.Basic
+public import Mathlib.Probability.Independence.Basic
+public import Mathlib.Probability.Notation
 
 /-!
 # Maximal forms of Bernstein's inequality for independent sums

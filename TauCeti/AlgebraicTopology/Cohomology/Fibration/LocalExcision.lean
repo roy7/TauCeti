@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Cup.Excisive
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Excision
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Cup.Excisive
+import TauCeti.AlgebraicTopology.Singular.Fibration.Excision
+public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Cup
+public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Excision
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import TauCeti.Topology.CWComplex.Classical.Subcomplex
 
 /-!
 # Relative cup products with local coefficients over subcomplexes of the base of a Serre fibration

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.MarkovProperty
-public import TauCeti.Probability.Process.HittingTime.Basic
-public import TauCeti.Probability.Process.PathLaw.Filtration
-public import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.Process.HittingTime.Basic
+import TauCeti.Probability.Process.PathLaw.Filtration
+import TauCeti.Probability.Process.PathLaw.Shift
 import TauCeti.Order.WithBot
+public import TauCeti.Probability.Process.Markov.Chain
 
 /-!
 # First-step analysis of hitting probabilities

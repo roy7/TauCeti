@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Replete
-public import TauCeti.CategoryTheory.Abelian.Tower.ProIsomorphism
+import TauCeti.Algebra.Category.ModuleCat.Replete
+import TauCeti.CategoryTheory.Abelian.Tower.ProIsomorphism
+public import Mathlib.CategoryTheory.Functor.Basic
+public import Mathlib.Data.Int.Notation
 
 /-!
 # Check: the torsion subtower of a pro-torsion tower of abelian groups

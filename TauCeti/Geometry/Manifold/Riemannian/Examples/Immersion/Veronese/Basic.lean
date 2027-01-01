@@ -6,8 +6,9 @@ Authors: Giada Franz
 module
 
 public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
-public import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+import TauCeti.Analysis.Calculus.Bilinear
 
 /-!
 # The Veronese map of the two-sphere into the four-sphere

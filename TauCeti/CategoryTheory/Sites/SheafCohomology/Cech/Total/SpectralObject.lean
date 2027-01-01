@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.SpectralSequence.Colimit
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Naturality
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Naturality
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Stupid
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Spectral objects of total Čech complexes and their refinement independence

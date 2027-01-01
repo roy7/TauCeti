@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Instances.Rectangle
 public import TauCeti.Geometry.Manifold.Orientation.Interval
 public import TauCeti.Geometry.Manifold.Orientation.Prod
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Orientation of the rectangle manifold

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Basic
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
+import TauCeti.Analysis.Complex.Basic
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
 public import TauCeti.NumberTheory.LSeries.Quadratic.Pair.Basic
 public import TauCeti.Analysis.Contour.Residue.Basic
 import TauCeti.NumberTheory.LSeries.RiemannZeta.Meromorphic

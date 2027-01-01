@@ -12,6 +12,7 @@ import TauCeti.Logic.Equiv.Fin.Rotate
 import TauCeti.Data.Finset.Inversions
 import TauCeti.GroupTheory.Coxeter.LongestElement
 import TauCeti.LinearAlgebra.RootSystem.Weyl.ParabolicQuotient
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Length
 
 /-!
 # The maximal parabolic subgroup of `GL_(n+1)` with Levi subgroup `GL_n × GL_1`

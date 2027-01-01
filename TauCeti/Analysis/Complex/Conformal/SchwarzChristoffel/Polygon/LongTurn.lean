@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.GlobalTurning
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.ShortTurn
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.UnboundedEdge
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.GlobalTurning
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.ShortTurn
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.UnboundedEdge
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.ClosingSide
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Basic
 
 /-!
 # Separation of bounded Schwarz--Christoffel sides

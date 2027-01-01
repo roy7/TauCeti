@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Holomorphic.Basic
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Holomorphic.Basic
 public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.TangentLattice
 public import TauCeti.Geometry.Manifold.Algebra.Monoid
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Uniformization
@@ -16,6 +16,7 @@ import TauCeti.Algebra.Algebra.Tower
 import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
 import TauCeti.Geometry.Lie.Exponential.HolomorphicHom
 import TauCeti.Topology.Algebra.PointTopology.Scheme.Manifold.Immersion
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The uniformising space is the tangent space at the origin

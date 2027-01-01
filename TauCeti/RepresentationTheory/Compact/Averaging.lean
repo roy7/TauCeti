@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.Compact.Haar
 public import Mathlib.Topology.ContinuousMap.Compact
 public import TauCeti.MeasureTheory.Integral.LocallyConvex.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+import Mathlib.MeasureTheory.Group.Integral
 
 /-!
 # Averaging over compact groups

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.InfinitelyDivisible.Gaussian
-public import TauCeti.Probability.LevyProcesses.Triplet
+import TauCeti.Probability.InfinitelyDivisible.Gaussian
+import TauCeti.Probability.LevyProcesses.Triplet
+public import TauCeti.Probability.LevyProcesses.Basic
 
 /-!
 # Lévy processes with Gaussian marginals

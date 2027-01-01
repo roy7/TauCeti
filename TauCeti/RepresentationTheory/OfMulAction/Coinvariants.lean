@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Coinvariants
+import TauCeti.RepresentationTheory.Coinvariants
 public import TauCeti.RepresentationTheory.IsPermutation
 import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.Algebra.MonoidAlgebra.Basis
 import TauCeti.Algebra.MonoidAlgebra.MapDomain
+public import Mathlib.RepresentationTheory.Coinvariants
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Coinvariants of a permutation representation

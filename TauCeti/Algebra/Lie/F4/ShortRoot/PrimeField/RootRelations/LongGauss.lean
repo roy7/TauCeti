@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.PointsFunctor
-public import TauCeti.Algebra.Lie.F4.ShortRoot.RootRelations.LongGauss
+import TauCeti.Algebra.Lie.F4.ShortRoot.RootRelations.LongGauss
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Long-root Gauss relations for the F₄ carrier over 𝔽₂

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Localization
+import TauCeti.AlgebraicGeometry.Modules.Localization
 public import TauCeti.AlgebraicGeometry.Modules.Stalk
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Generators
 public import Mathlib.RingTheory.Finiteness.Basic

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Hofer
-public import TauCeti.Analysis.Calculus.FDeriv.Comp
+import TauCeti.Analysis.Calculus.FDeriv.Comp
 public import Mathlib.Analysis.SpecialFunctions.Sqrt
 
 /-!

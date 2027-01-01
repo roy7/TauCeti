@@ -6,10 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.ChangeOfGroup
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Transfer.StrictDimension
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Transfer.StrictDimension
 import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClosedSubgroup
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Basic
-import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Transfer.Basic
+import TauCeti.Topology.Algebra.Group.Transfer
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import TauCeti.GroupTheory.Transfer.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.GroupTheory.GroupAction.ConjAct
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Inflation of the pro-p class module along `V ≤ W`

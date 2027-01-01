@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Character
+import TauCeti.RepresentationTheory.Induction.Character
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
+public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+import TauCeti.RepresentationTheory.FDRep.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Inducing a linear character

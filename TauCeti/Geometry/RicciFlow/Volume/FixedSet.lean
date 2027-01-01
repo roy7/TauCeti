@@ -6,10 +6,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.Equation
-public import TauCeti.Geometry.RicciFlow.Volume.Density
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.CompactSupport
+import TauCeti.Geometry.RicciFlow.Volume.Density
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.CompactSupport
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Deriv
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Total
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
 
 /-!
 # Volume change on a fixed set under Ricci flow

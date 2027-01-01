@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.FiniteDimensional
+import TauCeti.Algebra.Lie.HighestWeight.FiniteDimensional
 public import TauCeti.Algebra.Lie.Isotypic
 public import TauCeti.Algebra.Lie.Multiplicity
 public import TauCeti.Algebra.Lie.Weights.FormalCharacter
@@ -13,6 +13,10 @@ public import TauCeti.Algebra.Lie.Weights.FormalCharacter
 import TauCeti.Algebra.Lie.HighestWeight.CompleteReducibility
 import TauCeti.Algebra.Lie.HighestWeight.Irreducible
 import TauCeti.Algebra.Lie.Submodule.Decomposition
+public import TauCeti.Algebra.Lie.HighestWeight.Verma
+import TauCeti.Algebra.Lie.Submodule.DirectSum
+import TauCeti.Algebra.Lie.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The packaged isotypic decomposition `M ≅ ⨁ L(λ)^{m λ}`

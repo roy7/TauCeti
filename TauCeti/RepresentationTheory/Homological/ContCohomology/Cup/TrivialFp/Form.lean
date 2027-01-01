@@ -7,6 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.BilinearForm.Properties
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialFp.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The cup form of a linear functional on `H²(G, 𝔽_p)`

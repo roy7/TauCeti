@@ -6,9 +6,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.LieDerivative
-public import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.Symmetric
+import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.Symmetric
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
 public import TauCeti.Geometry.RicciFlow.DeTurck
+public import TauCeti.Topology.VectorBundle.SymmetricBilinear
 
 /-!
 # The Ricci–DeTurck tensor

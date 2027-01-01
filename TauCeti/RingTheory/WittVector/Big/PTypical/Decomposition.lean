@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Ring.Pi
-public import TauCeti.RingTheory.WittVector.Big.Identities
+import TauCeti.RingTheory.WittVector.Big.Identities
 public import TauCeti.RingTheory.WittVector.Big.PTypical.Basic
 public import TauCeti.RingTheory.WittVector.Big.TruncationSet.PTypicalLength
 import Mathlib.Data.Nat.PadicValNat

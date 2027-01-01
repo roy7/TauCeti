@@ -7,7 +7,9 @@ module
 
 public import Mathlib.Data.Fintype.BigOperators
 public import TauCeti.LowDimTopology.Plumbing.Characteristic
-public import TauCeti.LowDimTopology.Plumbing.NegativeDefinite
+import TauCeti.LowDimTopology.Plumbing.NegativeDefinite
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Blowing up a plumbing graph at a vertex

@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.LTensor
-public import TauCeti.LowDimTopology.Bordered.TypeA.Invariance
+import TauCeti.LowDimTopology.Bordered.TypeA.Invariance
 public import TauCeti.LowDimTopology.Bordered.TypeA.TypeDD
-public import TauCeti.LowDimTopology.Bordered.TypeA.TypeDD.RowMatrix
+import TauCeti.LowDimTopology.Bordered.TypeA.TypeDD.RowMatrix
 import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded.ConeHom
+import TauCeti.LowDimTopology.Bordered.TypeA.Composition
+public import TauCeti.LowDimTopology.Bordered.TypeA.Homotopy
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Morphisms of type `A` modules on the box tensor product with a type `DD` structure

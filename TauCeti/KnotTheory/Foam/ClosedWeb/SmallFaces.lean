@@ -5,11 +5,16 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.KnotTheory.Foam.ClosedWeb.Faces.Basic
+import TauCeti.KnotTheory.Foam.ClosedWeb.Faces.Basic
 import TauCeti.Dynamics.PeriodicPts.FinRotate
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.IntervalCases
+public import TauCeti.KnotTheory.Foam.ClosedWeb.Labeled
+public import TauCeti.KnotTheory.Foam.ClosedWeb.Planar
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Simple digon and square boundaries in closed webs

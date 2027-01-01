@@ -9,6 +9,8 @@ public import TauCeti.Combinatorics.CombinatorialMap.Bipartite
 import TauCeti.Combinatorics.CombinatorialMap.Connectivity
 import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
 import TauCeti.Combinatorics.SimpleGraph.Metric
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Distances in the graph of a combinatorial map

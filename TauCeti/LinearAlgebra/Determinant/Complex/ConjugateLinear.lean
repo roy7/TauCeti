@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Determinant.Semilinear
-public import TauCeti.Basic.Complex.Basic
+import TauCeti.LinearAlgebra.Determinant.Semilinear
+import TauCeti.Basic.Complex.Basic
 import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Basic.Complex.Basic
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # Even dimension from a negative conjugate-linear square

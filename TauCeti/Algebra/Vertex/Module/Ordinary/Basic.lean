@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Vertex.Module.Quotient
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 import TauCeti.LinearAlgebra.Eigenspace.Separation
 import TauCeti.LinearAlgebra.Eigenspace.Transport
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Ordinary modules of a vertex operator algebra

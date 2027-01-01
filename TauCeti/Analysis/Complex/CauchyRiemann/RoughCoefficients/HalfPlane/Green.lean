@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.HalfPlane
 import TauCeti.Analysis.Sobolev.Local.Reflection.InnerIntegrationByParts
 import TauCeti.Analysis.Sobolev.WeakDeriv.Bilinear.Holder
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Green's formula up to the real axis for Sobolev solutions

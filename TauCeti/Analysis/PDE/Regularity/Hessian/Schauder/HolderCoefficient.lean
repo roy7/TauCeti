@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.Interior
+import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.Interior
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.PDE.Ellipticity.BilinearForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Topology.MetricSpace.Holder
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # The interior Schauder estimate for Hölder coefficients

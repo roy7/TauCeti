@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.RestrictedProduct.Congr.Basic
-public import TauCeti.Topology.Algebra.RestrictedProduct.TopologicalSpace
+import TauCeti.Topology.Algebra.RestrictedProduct.TopologicalSpace
 
 /-!
 # Diagonal homomorphisms into restricted products

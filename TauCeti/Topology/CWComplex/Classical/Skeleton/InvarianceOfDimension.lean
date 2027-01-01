@@ -10,6 +10,7 @@ public import Mathlib.Topology.CWComplex.Classical.Basic
 public import Mathlib.Geometry.Manifold.ChartedSpace
 import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
 import TauCeti.Topology.CWComplex.Classical.OpenCells.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Invariance of dimension for skeleta

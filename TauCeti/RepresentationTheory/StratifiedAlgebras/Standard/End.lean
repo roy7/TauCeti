@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Cover
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Cover
 import TauCeti.CategoryTheory.Abelian.Projective.SimpleHead
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Head
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Division endomorphisms of standard modules

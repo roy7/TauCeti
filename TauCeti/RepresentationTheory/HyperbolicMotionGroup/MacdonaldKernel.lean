@@ -9,6 +9,9 @@ public import TauCeti.Analysis.SpecialFunctions.Bessel.K.Basic
 public import TauCeti.RepresentationTheory.HyperbolicMotionGroup.HyperbolaModel
 import TauCeti.Analysis.SpecialFunctions.Bessel.K.Schlafli
 import TauCeti.Analysis.SpecialFunctions.MacdonaldIntegral
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Macdonald kernel of the hyperbola model

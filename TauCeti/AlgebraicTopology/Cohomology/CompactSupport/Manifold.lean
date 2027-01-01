@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Euclidean.Basic
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Vanishing
-public import TauCeti.Geometry.Manifold.MayerVietoris
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Euclidean.Basic
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Vanishing
+import TauCeti.Geometry.Manifold.MayerVietoris
+public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Basic
+public import Mathlib.Geometry.Manifold.ChartedSpace
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Cohomology with compact supports of a manifold vanishes above its dimension

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.LowRank
-public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.TensorProduct
+import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.LowRank
+import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.TensorProduct
 import TauCeti.FieldTheory.Finite.Nonsquare
 import TauCeti.LinearAlgebra.QuadraticForm.FiniteField
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Henselian
@@ -14,6 +14,8 @@ import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 import TauCeti.LinearAlgebra.QuadraticForm.Prod
 import TauCeti.LinearAlgebra.QuadraticForm.Radical
 import TauCeti.LinearAlgebra.QuadraticForm.UInvariant
+public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Discriminant
+public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Decomposition
 
 /-!
 # Regular quadratic forms over finite fields

@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Category.ModuleCat.Tower.AddCommGroup
 public import TauCeti.Data.Nat.Cast.IsUnit
 public import TauCeti.FieldTheory.GaloisCohomology.Kummer.Basic
 public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Basic
+import TauCeti.Algebra.Group.PowMonoidHom
 
 /-!
 # The limit Kummer map `lim_m Kˣ/(Kˣ)^(p^m) ≃ lim_m H¹(G_K, μ_{p^m})`

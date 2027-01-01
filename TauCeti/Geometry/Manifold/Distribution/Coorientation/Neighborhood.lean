@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Distribution.Coorientation
+import TauCeti.Geometry.Manifold.Distribution.Coorientation
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
 import TauCeti.LinearAlgebra.Dual.Lemmas
 import TauCeti.Topology.VectorBundle.ZeroSection
+import TauCeti.Geometry.Manifold.Distribution.Annihilator
+public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Annihilator
+public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
 
 /-!
 # Defining forms of a hyperplane field near a subset

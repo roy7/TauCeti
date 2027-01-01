@@ -12,6 +12,7 @@ public import Mathlib.RingTheory.WittVector.Frobenius
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.RingTheory.WittVector.PadicConstants
 import TauCeti.RingTheory.WittVector.Units
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The map `ℤ_p → 𝕎 R` for a ring `R` of characteristic `p`

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Order.Interval.Basic
-public import TauCeti.Numerics.Interval.MeanValue.Basic
+import TauCeti.Numerics.Interval.MeanValue.Basic
+public import TauCeti.Numerics.Interval.Box
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # The mean-value form

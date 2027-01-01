@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Algebra.Module.Projective
 public import TauCeti.RingTheory.Derivation.DifferentialOperator.PrincipalParts.Atiyah
-public import TauCeti.RingTheory.Kaehler.MultilinearLift
-import TauCeti.Algebra.Module.LinearMap.CompHom
+import TauCeti.RingTheory.Kaehler.MultilinearLift
+public import TauCeti.Algebra.Module.LinearMap.CompHom
 import TauCeti.LinearAlgebra.Exact
+public import Mathlib.LinearAlgebra.TensorPower.Symmetric
 
 /-!
 # The symbol of a differential operator

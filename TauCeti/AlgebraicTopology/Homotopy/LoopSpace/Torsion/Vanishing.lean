@@ -5,12 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Torsion.Basic
-public import TauCeti.AlgebraicTopology.Homotopy.TorsionVanishing
-public import TauCeti.Topology.PathSpace.Moore.Comparison.HomotopyGroup
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Torsion.Basic
+import TauCeti.AlgebraicTopology.Homotopy.TorsionVanishing
+import TauCeti.Topology.PathSpace.Moore.Comparison.HomotopyGroup
 import TauCeti.Algebra.Module.Torsion.Int
 import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Acyclic
 import TauCeti.AlgebraicTopology.Singular.Coefficients.FlatBaseChange
+import TauCeti.AlgebraicTopology.Singular.Acyclic.Space
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ReducedHomology
+public import TauCeti.Topology.PathSpace.Moore
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+public import TauCeti.AlgebraicTopology.Singular.Reduced
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+public import Mathlib.CategoryTheory.Limits.Lattice
+public import Mathlib.CategoryTheory.Limits.Sifted
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.RingTheory.Localization.Defs
+import TauCeti.Algebra.Module.Torsion.Basic
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Torsion homotopy groups from the homology of loop spaces

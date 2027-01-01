@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Geometry.Manifold.Algebra.LeftInvariantDerivation
 public import TauCeti.Geometry.Manifold.DerivationBundle
-public import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Dual
 import TauCeti.Geometry.Manifold.VectorField.Derivation
+public import Mathlib.Geometry.Manifold.GroupLieAlgebra
+import TauCeti.Geometry.Manifold.VectorField.Regularity
 
 /-!
 # Evaluation of left-invariant derivations

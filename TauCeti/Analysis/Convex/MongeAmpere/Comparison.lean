@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.MongeAmpere.Basic
-public import TauCeti.Analysis.Convex.Extrema
+import TauCeti.Analysis.Convex.Extrema
 import TauCeti.Analysis.Convex.Function.Topology
 import TauCeti.Analysis.Convex.MongeAmpere.Affine
 import TauCeti.Topology.Frontier
+import TauCeti.Analysis.Convex.Subgradient.Image
+import TauCeti.Analysis.Convex.Differentiability
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
 
 /-!
 # The comparison principle for the Monge–Ampère equation

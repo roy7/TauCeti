@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.VectorBundle.LocalLattice.Smith
-public import TauCeti.Algebra.Module.Submodule.Modification.CovBy
+import TauCeti.Algebra.Module.Submodule.Modification.CovBy
 import TauCeti.Algebra.Module.Lattice.ElementaryDivisors.Covering
+public import TauCeti.Algebra.Module.Submodule.Modification
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Elementary modifications at a simple zero or pole

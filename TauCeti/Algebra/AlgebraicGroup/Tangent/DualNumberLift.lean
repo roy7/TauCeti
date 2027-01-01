@@ -7,8 +7,10 @@ module
 
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Adjoint.Rep
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Crossed
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Crossed
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Orbit
+public import TauCeti.Algebra.Group.Hom.Lift.Through
+public import TauCeti.GroupTheory.CrossedCocycle.Basic
 
 /-!
 # Dual number lifts of a homomorphism into an affine group

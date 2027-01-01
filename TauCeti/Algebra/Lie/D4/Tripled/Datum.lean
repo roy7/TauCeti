@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.MinusculeWeightTable
 public import TauCeti.Algebra.Lie.D4.Tripled.AdmissibleLattice
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The tripled D₄ Chevalley datum

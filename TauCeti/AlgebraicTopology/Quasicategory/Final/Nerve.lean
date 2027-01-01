@@ -8,13 +8,14 @@ module
 public import Mathlib.CategoryTheory.Limits.Final
 public import Mathlib.CategoryTheory.Retract
 public import TauCeti.AlgebraicTopology.Quasicategory.Final
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Comma
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Op
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.ULift
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.WeaklyContractible
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Comma
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Op
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.ULift
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.WeaklyContractible
 import Mathlib.CategoryTheory.Adjunction.Comma
 import Mathlib.CategoryTheory.Adjunction.Opposites
 import TauCeti.AlgebraicTopology.Quasicategory.Final.TrivialFibrationCancellation
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.NatTrans
 
 /-!
 # Finality for maps of nerves

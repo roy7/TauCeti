@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Free
 public import TauCeti.Algebra.Coalgebra.Comodule.Free.Dual
 public import TauCeti.Algebra.HopfAlgebra.Opposite
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Corestrict
 
 /-!
 # Duals of coalgebras over a Hopf algebra

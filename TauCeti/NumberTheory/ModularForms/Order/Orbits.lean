@@ -13,6 +13,9 @@ public import TauCeti.NumberTheory.ModularForms.Order.OfVanishing
 import Mathlib.Algebra.FiniteSupport.Basic
 import TauCeti.NumberTheory.Modular.Orbits
 import TauCeti.NumberTheory.ModularForms.FiniteZeros
+import TauCeti.NumberTheory.ModularForms.Basic
+public import Mathlib.NumberTheory.ModularForms.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The vanishing order on `SL(2, ℤ)`-orbits

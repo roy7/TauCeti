@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 import TauCeti.Analysis.InnerProductSpace.Projection.LinearMap
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Projections onto subspaces fixed by linear isometries

@@ -6,10 +6,12 @@ Authors: witeg4
 module
 
 public import Mathlib.RingTheory.RingHom.Smooth
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Injective
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Smooth
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
+import Mathlib.Topology.Sheaves.Init
+public import Mathlib.Algebra.Category.CommHopfAlgCat
 
 /-!
 # Smoothness of dominant homomorphisms in characteristic zero

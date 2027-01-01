@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
+import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
 public import TauCeti.Topology.ContinuousMap.SmulAdd
+public import Mathlib.MeasureTheory.Group.Measure
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # The maps `x ↦ c x + b` and Haar measure

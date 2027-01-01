@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Complex.Splitting
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.BundleMap
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.Exact
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Short exact sequences of Sobolev `(0,1)`-forms

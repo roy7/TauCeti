@@ -8,8 +8,8 @@ module
 public import TauCeti.Combinatorics.Young.Schensted.ReverseRowInsertBy
 public import Mathlib.Data.List.Chain
 public import Mathlib.Data.List.MinMax
-public import TauCeti.Data.List.GetD
-public import TauCeti.Order.Monotone.Basic
+import TauCeti.Data.List.GetD
+import TauCeti.Order.Monotone.Basic
 
 /-!
 # Schensted row insertion into a tableau

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
-public import TauCeti.Algebra.Group.Subgroup.Map
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
+import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
 
 /-!
 # General-linear points cut out by Hopf ideals

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.CoordTensor.LocalPrice
 public import TauCeti.LinearAlgebra.CoordTensor.OfMatrix
-public import TauCeti.Analysis.AbsoluteValue.ValuationSubring
+import TauCeti.Analysis.AbsoluteValue.ValuationSubring
 public import TauCeti.LinearAlgebra.Matrix.SmithNormalForm.DivisorPrice
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Equivalence
 import TauCeti.LinearAlgebra.Matrix.Rank

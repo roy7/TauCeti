@@ -6,8 +6,12 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.Lie.Graded.Truncation
-public import TauCeti.Algebra.PositiveDegrees.RestrictScalars
-public import TauCeti.LinearAlgebra.Submodule.CompleteFiltration
+import TauCeti.Algebra.PositiveDegrees.RestrictScalars
+import TauCeti.LinearAlgebra.Submodule.CompleteFiltration
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finite-order filtration-raising Lie actions

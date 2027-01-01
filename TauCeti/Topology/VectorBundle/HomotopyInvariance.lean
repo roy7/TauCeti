@@ -12,6 +12,7 @@ import TauCeti.Topology.FiberBundle.Pullback
 import TauCeti.Topology.Homotopy.CylinderSubdivision
 import TauCeti.Topology.VectorBundle.Hom
 import TauCeti.Topology.VectorBundle.Pullback
+import Mathlib.Topology.PartitionOfUnity
 
 /-!
 # Homotopy invariance of vector bundles over paracompact bases

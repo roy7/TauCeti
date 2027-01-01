@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.OrdinaryTwoRank
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.OrdinaryTwoRank
 import TauCeti.NumberTheory.FundamentalDiscriminant
 import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Factorization
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.NarrowClassGroup
+public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Basic
+import TauCeti.NumberTheory.NumberField.Quadratic.RingOfIntegers
+public import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.OfSquarefree
 
 /-!
 # The narrow class of `(√d)` in the principal genus

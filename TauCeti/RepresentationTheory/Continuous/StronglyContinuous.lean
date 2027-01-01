@@ -10,7 +10,7 @@ public import TauCeti.RepresentationTheory.Continuous.Subrepresentation
 import Mathlib.Analysis.Normed.Operator.BanachSteinhaus
 import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 import Mathlib.Analysis.Normed.Module.FiniteDimension
-import Mathlib.Topology.Instances.RealVectorSpace
+public import Mathlib.Topology.Instances.RealVectorSpace
 import Mathlib.Topology.Baire.Lemmas
 import Mathlib.Topology.Baire.LocallyCompactRegular
 import TauCeti.Analysis.Normed.Operator.Dense.Basic

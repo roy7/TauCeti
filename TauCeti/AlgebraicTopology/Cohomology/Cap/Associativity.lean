@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.Basic
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Basic
+import TauCeti.AlgebraicTopology.SimplexCategory.Subinterval
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Associativity of the singular cap product

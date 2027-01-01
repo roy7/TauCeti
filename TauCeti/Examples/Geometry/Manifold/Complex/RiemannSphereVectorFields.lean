@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Geometry.Manifold.Instances.OnePoint.VectorField
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples: holomorphic vector fields on the Riemann sphere

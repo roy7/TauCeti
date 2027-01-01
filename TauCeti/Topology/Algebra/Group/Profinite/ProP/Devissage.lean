@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Index.Exact
-public import TauCeti.GroupTheory.Torsion.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Devissage
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.FixedPoints
+import TauCeti.GroupTheory.Index.Exact
+import TauCeti.GroupTheory.Torsion.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Devissage
+import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.FixedPoints
 import TauCeti.LinearAlgebra.Exact
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.ShortExact
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Dévissage of finite `p`-primary coefficients for pro-`p` groups

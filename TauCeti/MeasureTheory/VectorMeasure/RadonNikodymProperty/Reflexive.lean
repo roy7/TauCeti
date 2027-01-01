@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Basic
 public import Mathlib.Analysis.Normed.Module.DoubleDual
-public import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.LpDual
+import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.LpDual
 import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.BochnerDual
 import TauCeti.Analysis.Convex.Uniform.Basic
 import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
@@ -15,6 +15,8 @@ import TauCeti.Analysis.Normed.Module.Dual.Reflexive.RestrictScalars
 import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Submodule
 import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.SeparableDual
 import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Trim
+public import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Basic
+public import TauCeti.MeasureTheory.Function.Holder
 
 /-!
 # Reflexive spaces have the Radon–Nikodým property

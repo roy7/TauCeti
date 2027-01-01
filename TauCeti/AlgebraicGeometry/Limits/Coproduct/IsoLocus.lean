@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
 import TauCeti.AlgebraicGeometry.Limits.Coproduct.Basic
+import TauCeti.AlgebraicGeometry.Restrict
 
 /-!
 # Isomorphism loci of maps from coproducts

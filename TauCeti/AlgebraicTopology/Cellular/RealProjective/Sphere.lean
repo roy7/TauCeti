@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.LocalDegree
-public import TauCeti.AlgebraicTopology.Cellular.RealProjective.Homology
-public import TauCeti.AlgebraicTopology.Sphere.Puncture
+import TauCeti.AlgebraicTopology.Cellular.LocalDegree
+import TauCeti.AlgebraicTopology.Cellular.RealProjective.Homology
+import TauCeti.AlgebraicTopology.Sphere.Puncture
+public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Basic
+import TauCeti.AlgebraicTopology.Cellular.Homology
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Basic
+import TauCeti.AlgebraicTopology.Singular.Basic
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import Mathlib.Topology.CWComplex.Classical.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # The collapse map from real projective space to the sphere

@@ -9,6 +9,10 @@ public import Mathlib.FieldTheory.IsAlgClosed.Spectrum
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs
 public import Mathlib.LinearAlgebra.Matrix.Hessenberg.Defs
 public import TauCeti.Analysis.Matrix.JacobiSOR
+import TauCeti.Data.Matrix.Basic
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Consistently ordered matrices and Young's eigenvalue relation

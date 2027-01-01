@@ -14,6 +14,11 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.Rank
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
 import TauCeti.AlgebraicGeometry.RationalPoint.Basic
 import TauCeti.RingTheory.DiscreteValuationRing.Length
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Finite
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Stalk
+import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.Smooth
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
+import TauCeti.Algebra.BigOperators.Finprod
 
 /-!
 # Relative degree of effective Cartier divisors on curves

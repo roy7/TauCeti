@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Coprime
+import TauCeti.Algebra.Group.Coprime
 public import TauCeti.Algebra.MonoidAlgebra.Twisted.Basic
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 

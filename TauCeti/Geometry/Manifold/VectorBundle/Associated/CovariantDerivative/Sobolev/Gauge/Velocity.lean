@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.CoulombSlice
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The velocity of the gauge action on Sobolev connections

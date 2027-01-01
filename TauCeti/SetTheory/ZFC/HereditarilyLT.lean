@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.SetTheory.ZFC.Basic
-public import TauCeti.SetTheory.ZFC.Cardinal
+import TauCeti.SetTheory.ZFC.Basic
+import TauCeti.SetTheory.ZFC.Cardinal
 public import TauCeti.SetTheory.ZFC.TransitiveClosure
-public import TauCeti.SetTheory.ZFC.VonNeumann
+import TauCeti.SetTheory.ZFC.VonNeumann
+public import Mathlib.SetTheory.Cardinal.Regular
 
 /-!
 # The sets of hereditary cardinality below a cardinal

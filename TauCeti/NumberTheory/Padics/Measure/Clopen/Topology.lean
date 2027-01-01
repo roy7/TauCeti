@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Measure.Clopen.Basic
-public import TauCeti.NumberTheory.Padics.Measure.Pushforward
+import TauCeti.NumberTheory.Padics.Measure.Pushforward
+public import Mathlib.NumberTheory.Padics.Measure.Topology
 
 /-!
 # Topologies on clopen measure decompositions

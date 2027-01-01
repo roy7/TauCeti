@@ -5,8 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.HilbertSeries.ZigzagCartan
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.NonTree
+import TauCeti.RepresentationTheory.Quiver.Preprojective.HilbertSeries.ZigzagCartan
+import TauCeti.RepresentationTheory.Quiver.Preprojective.NonTree
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.CartanMatrix
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.HilbertSeries.Basic
+import TauCeti.Combinatorics.SimpleGraph.NeighborChoice
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Hilbert series for every orientation of a graph containing a cycle

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.FiniteAdeleRing
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
-public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
+import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
 import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 

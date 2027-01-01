@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.Normed.Module.Connected
 public import TauCeti.Analysis.Normed.Module.Ball.Action
-public import TauCeti.Analysis.Quaternion.Basic
-public import TauCeti.Topology.Algebra.ProperAction.Basic
+import TauCeti.Analysis.Quaternion.Basic
+import TauCeti.Topology.Algebra.ProperAction.Basic
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+public import Mathlib.Analysis.Quaternion
 
 /-!
 # Quaternionic projective space as a quotient of a sphere

@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.LivesOver
-public import TauCeti.Geometry.Manifold.Morse.DG.Sphere.Fibration
+import TauCeti.Geometry.Manifold.Morse.DG.LivesOver
+import TauCeti.Geometry.Manifold.Morse.DG.Sphere.Fibration
+import TauCeti.Geometry.Manifold.Morse.DG.Sphere.AttachingCoefficient
+import TauCeti.Geometry.Manifold.Morse.DG.Sphere.PathLoop
+public import TauCeti.Geometry.Manifold.Morse.Sphere.Boundary
+public import TauCeti.Geometry.Manifold.Morse.DG.Fibration
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LivesOver
+public import TauCeti.Topology.CWComplex.Classical.Sphere.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Classes living over the fundamental class of the sphere, read at the north pole

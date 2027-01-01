@@ -9,6 +9,7 @@ public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 import Mathlib.Data.Matrix.Basis
 import TauCeti.Algebra.BigOperators.Finset.OffDiagonal
 import TauCeti.Combinatorics.SimpleGraph.SpanningForest
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.EdgeSide
 
 /-!
 # Flows on a simple graph with values in an abelian group

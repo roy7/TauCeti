@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Fibration
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Compact
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Fibration
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Compact
 public import TauCeti.Topology.VectorBundle.Lattice
-public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
 public import Mathlib.Geometry.Manifold.VectorBundle.LocalFrame
 import TauCeti.Geometry.Manifold.DifferentialForm.LocalPrimitive.Basic
 import TauCeti.Geometry.Manifold.Topology
 import TauCeti.Geometry.Manifold.VectorBundle.FrameTrivialization
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Lattice
+import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
+import TauCeti.Topology.VectorBundle.Section.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linear monodromy of the period lattice

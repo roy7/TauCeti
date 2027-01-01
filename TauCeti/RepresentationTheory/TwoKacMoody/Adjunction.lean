@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Bicategory.Adj.Mate
-public import TauCeti.CategoryTheory.Preadditive.Mat
+import TauCeti.CategoryTheory.Bicategory.Adj.Mate
+import TauCeti.CategoryTheory.Preadditive.Mat
 public import TauCeti.RepresentationTheory.TwoKacMoody.Family
+import TauCeti.CategoryTheory.Bicategory.Adjunction.Mate
+public import Mathlib.CategoryTheory.Bicategory.Adjunction.Mate
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Changing right adjoints in a Kac–Moody family

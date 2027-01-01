@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
 public import Mathlib.Algebra.Group.Equiv.TypeTags
 public import Mathlib.GroupTheory.SemidirectProduct
 public import TauCeti.Algebra.GroupAction.PermutationRepresentation
+public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
 
 /-!
 # The integral special linear action on the plane

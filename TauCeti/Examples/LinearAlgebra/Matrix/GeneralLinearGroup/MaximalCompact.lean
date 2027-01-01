@@ -8,6 +8,78 @@ module
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MaximalCompact
 import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.Tactic.FinCases
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Basic.Complex.Basic
+public import Mathlib.Algebra.Star.Unitary
+import TauCeti.Analysis.Matrix.Compact
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InvariantMatrices
+import TauCeti.Analysis.RCLike.Units
+import TauCeti.Analysis.Matrix.Polar
+import TauCeti.Analysis.Matrix.Rpow
+import TauCeti.Analysis.Matrix.Spectrum
+import TauCeti.RepresentationTheory.Compact.UnitaryModel
+import TauCeti.Analysis.InnerProductSpace.Positive.Definite
+import TauCeti.RepresentationTheory.Compact.Unitarizable
+import TauCeti.MeasureTheory.Integral.ContinuousMap
+import TauCeti.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.InnerProductSpace.Reflection
+import TauCeti.Analysis.Normed.Module.Ball.Action
+import TauCeti.RepresentationTheory.Continuous.Conjugate
+import TauCeti.Analysis.InnerProductSpace.ConjOperator
+import TauCeti.Analysis.InnerProductSpace.Isometry
+import TauCeti.RepresentationTheory.Continuous.TensorProduct
+import TauCeti.Analysis.InnerProductSpace.TensorProduct.Basic
+import TauCeti.Analysis.InnerProductSpace.SesquilinearForm
+import TauCeti.MeasureTheory.Measure.Haar.Unique
+import TauCeti.MeasureTheory.Group.Measure
+import TauCeti.Topology.Algebra.Module.Trace
+import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Topology.Algebra.Star.Unitary
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import TauCeti.RepresentationTheory.Dual
+import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Neighborhood
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unipotent.Basic
+import TauCeti.Algebra.Star.PartialIsometry
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.CategoryTheory.Skeletal
+import TauCeti.RepresentationTheory.Rep.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.Algebra.BigOperators.Finset.Pairs
+import TauCeti.RingTheory.PicardGroup.Contraction
+import TauCeti.RingTheory.Nilpotent.Units
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.Topology.Algebra.ProperAction.Basic
+import TauCeti.Topology.Maps.Proper.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Algebra.Group.Subgroup.Ker
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Algebra.Group.Submonoid.Units
+import TauCeti.GroupTheory.GroupAction.FixedPoints
+import TauCeti.GroupTheory.GroupAction.Closure
+import TauCeti.Data.Matrix.Basis
+import TauCeti.LinearAlgebra.LinearEquiv.Basic
+import TauCeti.Algebra.Algebra.StrictPositivity
+import TauCeti.Algebra.Group.Prod
+import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.LinearAlgebra.BilinearForm.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Basic
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
 
 /-!
 # Compact subgroups meet the positive upper-triangular group trivially: checks

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.SingleOracle.FiniteUse
+import TauCeti.Computability.SingleOracle.FiniteUse
+public import TauCeti.Computability.SingleOracle.Evaln
 
 /-!
 # Regression examples: finite use on total oracles

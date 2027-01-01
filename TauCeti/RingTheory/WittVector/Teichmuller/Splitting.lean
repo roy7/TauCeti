@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PicardGroup
-public import TauCeti.LinearAlgebra.Pi.Map
+import TauCeti.LinearAlgebra.Pi.Map
 public import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
 
 import TauCeti.RingTheory.PicardGroup.Contraction

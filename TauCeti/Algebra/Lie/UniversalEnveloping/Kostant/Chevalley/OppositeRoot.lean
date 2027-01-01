@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Chevalley.BaseChange
-public import TauCeti.Algebra.Lie.Sl2.Straightening
+import TauCeti.Algebra.Lie.Chevalley.BaseChange
+import TauCeti.Algebra.Lie.Sl2.Straightening
+public import TauCeti.Algebra.Lie.Chevalley.Basic
+public import Mathlib.Algebra.Lie.UniversalEnveloping
+public import TauCeti.RingTheory.DividedPowers.Associative
+public import TauCeti.Algebra.Module.Rat
+public import Mathlib.RingTheory.Binomial
+public import Mathlib.Algebra.Lie.BaseChange
 
 /-!
 # Opposite-root straightening over the full Chevalley lattice

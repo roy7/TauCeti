@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.BrauerCharacter.Basic
-public import TauCeti.RepresentationTheory.BrauerNesbitt
+import TauCeti.RepresentationTheory.BrauerNesbitt
 import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Frobenius
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Newton
 import TauCeti.RingTheory.Polynomial.Roots
+public import TauCeti.RepresentationTheory.Semisimplification
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Recognition by Brauer characters

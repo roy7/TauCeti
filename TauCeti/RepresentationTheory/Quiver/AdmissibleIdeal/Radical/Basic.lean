@@ -9,6 +9,9 @@ public import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Basic
 public import TauCeti.RepresentationTheory.Quiver.SemisimpleQuotient
 import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.Jacobson.Basic
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The radical of a bound quiver algebra

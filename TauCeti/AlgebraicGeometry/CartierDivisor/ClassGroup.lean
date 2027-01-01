@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.CartierDivisor.Principal
+import TauCeti.AlgebraicGeometry.CartierDivisor.Principal
+public import TauCeti.AlgebraicGeometry.CartierDivisor.Picard
 
 /-!
 # The Cartier class group and the Picard group

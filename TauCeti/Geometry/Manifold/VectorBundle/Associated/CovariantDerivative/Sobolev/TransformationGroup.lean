@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivat
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.SmoothAction
 import Mathlib.Algebra.Group.Graph
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.SectionTopology
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The group of Sobolev gauge transformations of the space of connections

@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Homology.Homotopy
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic
 public import TauCeti.RepresentationTheory.FunLeft
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Contraction
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Contraction
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.FiniteSupport.Basic
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat

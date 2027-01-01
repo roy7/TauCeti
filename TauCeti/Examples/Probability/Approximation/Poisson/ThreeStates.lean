@@ -11,6 +11,7 @@ import TauCeti.Examples.Probability.Approximation.Poisson.TwoStateChain
 import TauCeti.Probability.Approximation.Poisson.LocalDependence
 import TauCeti.Probability.Approximation.Poisson.NeighbourhoodDependence
 import TauCeti.Probability.MarkovChain.Examples.TwoState.PathLaw
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The terms `b₁`, `b₂` and `b₃` for three states of a Markov chain

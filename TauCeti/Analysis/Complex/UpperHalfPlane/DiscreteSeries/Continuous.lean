@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.DiscreteSeries
-public import TauCeti.Analysis.Complex.HolomorphicFunctions.Bergman.Kernel
+import TauCeti.Analysis.Complex.HolomorphicFunctions.Bergman.Kernel
 public import TauCeti.Analysis.InnerProductSpace.StrongUnitary.Basic
-public import TauCeti.RepresentationTheory.Continuous.Unitary.StronglyContinuous
+import TauCeti.RepresentationTheory.Continuous.Unitary.StronglyContinuous
 public import Mathlib.Topology.Algebra.Group.Matrix
 import Mathlib.Analysis.Complex.UpperHalfPlane.ProperAction
+public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
 
 /-!
 # Strong continuity of the holomorphic discrete series

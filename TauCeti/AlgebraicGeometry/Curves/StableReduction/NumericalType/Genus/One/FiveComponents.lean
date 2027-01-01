@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Genus.One.Basic
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Genus.One.Basic
 import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.ProperSubgraph
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Minimal
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Five-component paths of minimal numerical types of genus one

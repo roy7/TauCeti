@@ -21,6 +21,10 @@ import TauCeti.Basic.Complex.OfRealSub
 import TauCeti.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Arctan
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Poisson and Schwarz integrals on the upper half-plane

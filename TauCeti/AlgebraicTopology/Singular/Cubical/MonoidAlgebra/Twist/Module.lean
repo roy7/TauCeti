@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Twist.Pairing
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Twist.Pairing
+public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Twist
+public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Bimodule
 
 /-!
 # Twisting the chain module of a space with monoid actions by a weight

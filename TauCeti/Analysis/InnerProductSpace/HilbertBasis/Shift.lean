@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Isometry
 public import TauCeti.Analysis.Normed.Lp.Shift
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
 
 /-!
 # The unilateral shift of a Hilbert basis

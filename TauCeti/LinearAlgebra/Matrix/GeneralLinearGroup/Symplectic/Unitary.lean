@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
-public import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Basic
 public import TauCeti.LinearAlgebra.Matrix.Realify
 import TauCeti.LinearAlgebra.Matrix.SymplecticMultiplier
+import TauCeti.LinearAlgebra.SymplecticGroup
 
 /-!
 # The unitary group as the intersection of the symplectic, orthogonal and complex groups

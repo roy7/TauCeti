@@ -6,12 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Cohomology
-public import TauCeti.Geometry.Manifold.Morse.Boundary.RealProjectivePlane
-public import TauCeti.Geometry.Manifold.Morse.Stable.RealProjectivePlane
-public import TauCeti.Geometry.Manifold.Projectivization.Map
+import TauCeti.Geometry.Manifold.Morse.Boundary.RealProjectivePlane
+import TauCeti.Geometry.Manifold.Morse.Stable.RealProjectivePlane
+import TauCeti.Geometry.Manifold.Projectivization.Map
 import TauCeti.Algebra.Homology.ModuleCat.Bilinear
 import TauCeti.Geometry.Manifold.Morse.Stable.Diffeomorph
 import TauCeti.LinearAlgebra.Finsupp.LSum
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Bockstein
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Diffeomorph
+public import TauCeti.Geometry.Manifold.Morse.Projectivization
+import TauCeti.Geometry.Manifold.Morse.LocalDiffeomorph
+import TauCeti.Analysis.Calculus.TangentCone.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The mod-two Morse cup product of the real projective plane

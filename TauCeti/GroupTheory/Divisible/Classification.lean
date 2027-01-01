@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Divisible.Prufer
-public import TauCeti.GroupTheory.Divisible.Splitting
+import TauCeti.GroupTheory.Divisible.Splitting
 public import Mathlib.LinearAlgebra.Basis.VectorSpace
 public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.LinearAlgebra.Dimension.Basic
-public import TauCeti.GroupTheory.Divisible.RatModule
+import TauCeti.GroupTheory.Divisible.RatModule
 
 import TauCeti.Algebra.DirectSum.Torsion
 import TauCeti.Algebra.Group.Finsupp
@@ -23,6 +23,7 @@ import TauCeti.Algebra.Module.Torsion.Subgroup
 import Mathlib.Algebra.Category.Grp.Injective
 import Mathlib.Algebra.Module.LinearMap.Rat
 import Mathlib.LinearAlgebra.Dimension.Constructions
+import TauCeti.GroupTheory.Divisible.Torsion
 
 /-!
 # Classification of divisible abelian groups

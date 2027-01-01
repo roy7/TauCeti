@@ -10,6 +10,9 @@ public import TauCeti.RingTheory.Perfectoid.Chart
 import Mathlib.RingTheory.PowerSeries.Order
 import Mathlib.RingTheory.WittVector.Domain
 import TauCeti.RingTheory.WittVector.MapEquiv
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Injectivity and power-series isomorphism for the ring of a chart

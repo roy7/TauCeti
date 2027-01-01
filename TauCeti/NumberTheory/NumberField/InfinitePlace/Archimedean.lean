@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Log.Base
 public import Mathlib.NumberTheory.NumberField.Completion.InfinitePlace
-public import TauCeti.Analysis.AbsoluteValue.Rpow
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
+import TauCeti.Analysis.AbsoluteValue.Rpow
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
 import Mathlib.Analysis.Normed.Field.Ultra
 import TauCeti.Analysis.AbsoluteValue.Completion
 import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Basic
 import TauCeti.NumberTheory.NumberField.PlacesOver.Place
+public import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # Archimedean absolute values as powers of infinite places

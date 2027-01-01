@@ -5,7 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.Representable
+import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.Representable
+public import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.Group
+public import TauCeti.Algebra.AlgebraicGroup.FiniteType.ConnectedComponents
+public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Scheme
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The component group is finite etale

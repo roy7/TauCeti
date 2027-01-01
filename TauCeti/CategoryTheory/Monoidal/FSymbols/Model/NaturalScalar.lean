@@ -8,6 +8,9 @@ module
 public import Mathlib.Algebra.Group.Pi.Units
 public import Mathlib.CategoryTheory.Endomorphism
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Natural endomorphisms of the identity functor of the model of F-symbols

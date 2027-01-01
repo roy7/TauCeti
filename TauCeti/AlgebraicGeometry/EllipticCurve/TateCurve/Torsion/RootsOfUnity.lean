@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Laurent
-public import TauCeti.Algebra.Module.Torsion.Map
-public import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.Algebra.Module.Torsion.Map
+import TauCeti.RingTheory.RootsOfUnity.Basic
 
 /-!
 # The canonical roots of unity on the Tate curve over `K⸨q⸩`

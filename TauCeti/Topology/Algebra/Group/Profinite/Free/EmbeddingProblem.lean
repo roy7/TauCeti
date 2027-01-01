@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Solutions
+import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Solutions
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.ProP
+public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.PGroupKernel
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # Finite embedding problems for free pro-p groups

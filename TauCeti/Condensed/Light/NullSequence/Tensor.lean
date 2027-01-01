@@ -7,13 +7,15 @@ module
 
 public import TauCeti.Topology.Category.LightProfinite.Sequence.Smash
 public import TauCeti.Condensed.Light.NullSequence.Basic
-public import TauCeti.Condensed.Light.Monoidal
+import TauCeti.Condensed.Light.Monoidal
 
 import TauCeti.Condensed.Light.Basic
 import TauCeti.Condensed.Light.NullSequence.Sections
 import Mathlib.CategoryTheory.Monoidal.Limits.Cokernels
 import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 import Mathlib.Condensed.Light.EffectiveEpi
+public import Mathlib.Condensed.Light.Monoidal
+import TauCeti.CategoryTheory.Sites.Monoidal.Exact
 
 /-!
 # Tensor products of null-sequence modules

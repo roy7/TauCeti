@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Basic
 public import TauCeti.AlgebraicGeometry.RelativeProj.ClosedImmersion
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The canonical closed immersion of relative Proj into a projective bundle

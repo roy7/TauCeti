@@ -7,13 +7,14 @@ module
 
 public import TauCeti.AlgebraicTopology.EilenbergMacLane.Basic
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Map
-public import TauCeti.Topology.MappingTorus.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.Map
+import TauCeti.Topology.MappingTorus.Basic
 import TauCeti.AlgebraicTopology.EilenbergMacLane.HomotopyEquiv
-import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+public import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
 import TauCeti.Topology.Homotopy.HomotopyGroup.Covering
 import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
 import TauCeti.Topology.MappingTorus.Covering
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Aspherical mapping tori

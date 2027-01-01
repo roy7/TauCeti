@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Solvable
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Solvable
 public import TauCeti.Geometry.Lie.RealReductive.Basic
 public import Mathlib.Geometry.Convex.Cone.Pointed
 import Mathlib.Analysis.Convex.Cone.Dual
@@ -16,6 +16,10 @@ import TauCeti.Geometry.Lie.RealReductive.Iwasawa.ExpSubgroup
 import TauCeti.Geometry.Lie.RealReductive.Iwasawa.Model
 import TauCeti.Geometry.Lie.RealReductive.Polar
 import TauCeti.Geometry.Lie.RealReductive.Quotient
+public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Basic
+public import TauCeti.Algebra.Lie.Subalgebra.Complement
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Iwasawa data of a real reductive group

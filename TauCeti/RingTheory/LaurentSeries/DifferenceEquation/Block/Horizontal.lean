@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RingTheory.LaurentSeries.DifferenceEquation.Block.Gauge
 import Mathlib.LinearAlgebra.Eigenspace.Minpoly
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Formal horizontal matrices between integral-slope blocks

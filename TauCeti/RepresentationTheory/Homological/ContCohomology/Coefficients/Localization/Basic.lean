@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.LocalizedModule.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
-public import TauCeti.Algebra.Module.Submodule.Divisible
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
-public import TauCeti.Topology.Algebra.Module.ContinuousMapLocalization
+import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
+import TauCeti.Algebra.Module.Submodule.Divisible
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
+import TauCeti.Topology.Algebra.Module.ContinuousMapLocalization
 import Mathlib.Algebra.Ring.Hom.InjSurj
 import TauCeti.LinearAlgebra.Quotient.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Functoriality
+import TauCeti.Algebra.Homology.Linear
+public import TauCeti.Algebra.Regular.SMul
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Continuous cohomology commutes with localization of the coefficients

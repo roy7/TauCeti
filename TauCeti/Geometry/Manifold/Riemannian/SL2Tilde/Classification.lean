@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Descent
-public import TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Vertical
+import TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Descent
+import TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Vertical
+public import TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Projection
 
 /-!
 # Descent of all `SL₂ℝ~` isometries

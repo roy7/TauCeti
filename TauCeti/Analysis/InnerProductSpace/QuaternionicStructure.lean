@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.LinearMap
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
-public import TauCeti.Analysis.InnerProductSpace.Isometry
+import TauCeti.Analysis.InnerProductSpace.Isometry
 
 /-!
 # Antiunitary quaternionic structures

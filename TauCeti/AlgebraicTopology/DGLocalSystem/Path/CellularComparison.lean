@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BaseChain
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Excision
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Free
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BaseChain
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Excision
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Free
 import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Triple
 import TauCeti.LinearAlgebra.Basis.Basic
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.SemifreeModel
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Additivity
+import TauCeti.Topology.Homotopy.Cube.Radius
 
 /-!
 # The cellular comparison of Brown's twisting cocycle

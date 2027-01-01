@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
 
 /-!
 # Associativity of embedded fibre products

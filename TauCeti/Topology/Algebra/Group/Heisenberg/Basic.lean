@@ -11,6 +11,10 @@ public import Mathlib.Topology.Homeomorph.Lemmas
 public import Mathlib.Topology.Homeomorph.TransferInstance
 public import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Basic
 public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Closed
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The topology of the Heisenberg group

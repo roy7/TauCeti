@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Polyhedron.Face
+import TauCeti.Analysis.Convex.Polyhedron.Face
 import Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic
+import TauCeti.Analysis.Convex.ZeroLocus
+public import Mathlib.LinearAlgebra.AffineSpace.AffineMap
+public import Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Directions of finite intersections of affine halfspaces

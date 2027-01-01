@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Landen
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Landen
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Monotonicity
 import TauCeti.Analysis.SpecialFunctions.ArithmeticGeometricMean
 import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Gauss
+public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Legendre
+public import Mathlib.Analysis.SpecialFunctions.ArithmeticGeometricMean
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # AGM evaluation of the complete elliptic integral of the second kind

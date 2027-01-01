@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Analysis.Normed.Group.Quotient
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Quotient
-public import TauCeti.Analysis.LocallyConvex.NullSequence
-public import TauCeti.Analysis.LocallyConvex.WithSeminorms
-public import TauCeti.Analysis.Normed.Lp.Basic
-public import TauCeti.Topology.Semicontinuity.Basic
+import TauCeti.Analysis.LocallyConvex.NullSequence
+import TauCeti.Analysis.LocallyConvex.WithSeminorms
+import TauCeti.Analysis.Normed.Lp.Basic
+import TauCeti.Topology.Semicontinuity.Basic
 import TauCeti.Analysis.Normed.Group.Seminorm
+public import Mathlib.Analysis.Normed.Lp.lpSpace
+public import Mathlib.Analysis.LocallyConvex.WithSeminorms
 
 /-!
 # Separable Banach spaces of smooth directions from weighted series

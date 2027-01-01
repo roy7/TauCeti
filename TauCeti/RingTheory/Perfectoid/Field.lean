@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.Normed
-public import TauCeti.RingTheory.Perfectoid.PerfectRing
+import TauCeti.RingTheory.Perfectoid.PerfectRing
 import TauCeti.Analysis.Normed.Field.Basic
+public import TauCeti.RingTheory.Perfectoid.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Perfectoid fields

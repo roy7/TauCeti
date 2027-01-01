@@ -9,7 +9,7 @@ public import Mathlib.LinearAlgebra.Determinant
 public import Mathlib.LinearAlgebra.TensorProduct.Basis
 public import Mathlib.LinearAlgebra.Trace
 public import Mathlib.RingTheory.Norm.Defs
-public import TauCeti.Algebra.Module.LinearMap.CompHom
+import TauCeti.Algebra.Module.LinearMap.CompHom
 import TauCeti.Algebra.Module.LinearMap.End
 import TauCeti.LinearAlgebra.Determinant.Semilinear
 import TauCeti.LinearAlgebra.Pi

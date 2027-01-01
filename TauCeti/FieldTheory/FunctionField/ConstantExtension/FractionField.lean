@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.LinearDisjoint
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.LinearDisjoint
 public import TauCeti.FieldTheory.Separable.Regular
 public import TauCeti.RingTheory.TensorProduct.FractionRing
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basic
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+public import TauCeti.FieldTheory.FunctionField.Basic
+import TauCeti.FieldTheory.IntermediateField.LinearDisjoint
+public import TauCeti.RingTheory.TensorProduct.IsDomain
 
 /-!
 # Constant extension through the fraction field of a tensor product

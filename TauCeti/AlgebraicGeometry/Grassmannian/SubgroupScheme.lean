@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.BaseChange
 public import TauCeti.RingTheory.Grassmannian.QuotientHopfAlgebra
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Classification
+public import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Basic
+public import TauCeti.AlgebraicGeometry.GroupScheme.ClosedSubgroup.BaseChange
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Subgroup schemes classified by the Hopf-ideal locus

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.MorphismProperty.Factorization
-public import TauCeti.CategoryTheory.Exact.QConstruction.Opposite
+import TauCeti.CategoryTheory.Exact.QConstruction.Opposite
+public import TauCeti.CategoryTheory.Exact.QConstruction
 
 /-!
 # The two factorization systems of the Q-construction

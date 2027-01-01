@@ -9,7 +9,7 @@ public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.WitnessCocycle
 public import TauCeti.CategoryTheory.Limits.Shapes.FunctorToTypes
 public import TauCeti.CategoryTheory.ObjectProperty.Resolved
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.FreeYoneda
-public import TauCeti.CategoryTheory.Sites.Hypercover.One
+import TauCeti.CategoryTheory.Sites.Hypercover.One
 public import Mathlib.CategoryTheory.Limits.Shapes.WidePullbacks
 
 /-!

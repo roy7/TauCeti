@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.KrylovSafonov.MeasureEstimate
-public import TauCeti.MeasureTheory.Integral.CalderonZygmund.KrylovSafonov
+import TauCeti.Analysis.PDE.Regularity.KrylovSafonov.MeasureEstimate
+import TauCeti.MeasureTheory.Integral.CalderonZygmund.KrylovSafonov
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.Basic
 import TauCeti.Basic.ENNReal.Real
 import TauCeti.MeasureTheory.Measure.Lebesgue.DyadicCube.Euclidean
 import TauCeti.Topology.MetricSpace.IsometricSMul
+public import TauCeti.Analysis.PDE.Ellipticity.Basic
+public import TauCeti.MeasureTheory.Measure.Lebesgue.DyadicCube
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+import Mathlib.Combinatorics.Matroid.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Power decay of the superlevel sets of a supersolution

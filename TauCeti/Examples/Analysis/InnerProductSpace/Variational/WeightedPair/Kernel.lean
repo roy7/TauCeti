@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Variational.Form.Kernel
-public import TauCeti.Examples.Analysis.InnerProductSpace.Variational.WeightedPair.Basic
+import TauCeti.Examples.Analysis.InnerProductSpace.Variational.WeightedPair.Basic
+public import TauCeti.Examples.Analysis.Normed.Lp.Diagonal.HarmonicDiagonal
+import TauCeti.Analysis.Normed.Lp.Basic
 
 /-!
 # Examples: the kernel-orthogonal Poincaré connector of a weighted pair

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Full
-public import TauCeti.AlgebraicTopology.SimplexCategory.Rigidity
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Full
+import TauCeti.AlgebraicTopology.SimplexCategory.Rigidity
 public import Mathlib.CategoryTheory.IsoCat
 public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Terminal
 import TauCeti.CategoryTheory.EqToHom
+import TauCeti.AlgebraicTopology.SimplexCategory.Faithful
 
 /-!
 # The positive hom-category of the walking adjunction

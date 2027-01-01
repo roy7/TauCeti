@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.AddCircle
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Extend
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Disjoint
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.AddCircle
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Extend
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Disjoint
+public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Basic
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
 
 /-!
 # Extending prescribed boundary-circle maps to the ambient manifold

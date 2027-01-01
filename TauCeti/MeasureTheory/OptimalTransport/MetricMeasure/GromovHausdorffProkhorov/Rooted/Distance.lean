@@ -9,6 +9,9 @@ public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdor
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
 import TauCeti.Topology.EMetricSpace.Continuity
 import TauCeti.Topology.Instances.ENNReal
+import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Realization
+import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The rooted Gromov–Hausdorff–Prokhorov distance

@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Exploration.Component
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.ExtensionWitness
-public import TauCeti.Probability.Distributions.Binomial.StochasticOrder
-public import TauCeti.Probability.ProductMeasure
+import TauCeti.Combinatorics.SimpleGraph.Exploration.Component
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.ExtensionWitness
+import TauCeti.Probability.Distributions.Binomial.StochasticOrder
+import TauCeti.Probability.ProductMeasure
 import TauCeti.Combinatorics.SimpleGraph.Exploration.History
 import TauCeti.Probability.Distributions.Binomial.TwoRounds
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+public import TauCeti.Combinatorics.SimpleGraph.Exploration.Basic
+public import TauCeti.Combinatorics.SimpleGraph.Connectivity.ComponentSize
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import TauCeti.Probability.Distributions.Binomial.Basic
+public import Mathlib.Probability.Distributions.Binomial
 
 /-!
 # The size of the component of a vertex of a binomial random graph

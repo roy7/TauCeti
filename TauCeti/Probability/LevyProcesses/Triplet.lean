@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Probability.InfinitelyDivisible.Basic
 public import TauCeti.Probability.InfinitelyDivisible.Exponent
-public import TauCeti.Probability.LevyProcesses.CharFun
+import TauCeti.Probability.LevyProcesses.CharFun
 import TauCeti.Probability.InfinitelyDivisible.Representation
 import TauCeti.Probability.InfinitelyDivisible.Uniqueness
+public import TauCeti.Probability.LevyProcesses.Basic
 
 /-!
 # The law at time `t` of a Lévy process in law, in triplet form

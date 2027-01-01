@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Mathieu.TwentyFour.Order
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Mathieu.TwentyFour.Order
 import Mathlib.Algebra.Group.Pointwise.Set.Card
 import Mathlib.Data.Nat.Factorization.PrimePow
 import TauCeti.GroupTheory.GroupAction.FixedBy
 import TauCeti.GroupTheory.Perm.FixedBy
 import TauCeti.GroupTheory.Presentation.PowerConjugate.NormalForm
 import TauCeti.GroupTheory.Sylow.Basic
+public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Mathieu.TwentyFour.PermutationModel
 
 /-!
 # The point stabilizers in the Mathieu group M₂₄

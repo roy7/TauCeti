@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyForm.Linearity
+import TauCeti.Analysis.PDE.EnergyForm.Linearity
+public import TauCeti.Analysis.PDE.EnergyForm.Basic
 
 /-!
 # Continuity of pointwise PDE energy integrands in the coefficients

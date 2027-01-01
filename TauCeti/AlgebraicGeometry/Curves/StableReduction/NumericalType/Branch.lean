@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.ProperSubgraph
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.ProperSubgraph
 import TauCeti.Data.Fintype.Card.LT
 import Mathlib.Tactic.IntervalCases
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.IntersectionForm
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Branched chains of `(-2)`-indices in a numerical type

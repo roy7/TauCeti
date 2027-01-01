@@ -7,6 +7,12 @@ module
 
 public import TauCeti.Combinatorics.Young.SkewTableau.Basic
 public import TauCeti.Combinatorics.Young.StandardTableau.Basic
+import TauCeti.Combinatorics.Young.Partitions
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Standard skew Young tableaux

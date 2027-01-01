@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.FreeGroup.Reduce
-public import TauCeti.GroupTheory.Coprod.Basic
+import TauCeti.GroupTheory.Coprod.Basic
 public import TauCeti.GroupTheory.Coprod.FreelyIndecomposable.Basic
-public import TauCeti.GroupTheory.CoprodI.Split
+import TauCeti.GroupTheory.CoprodI.Split
 
 /-!
 # Freely indecomposable groups as free products of many factors

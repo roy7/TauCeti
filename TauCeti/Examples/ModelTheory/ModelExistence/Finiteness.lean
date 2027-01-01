@@ -7,6 +7,7 @@ module
 
 public import TauCeti.ModelTheory.ModelExistence.Presentation
 public import Mathlib.ModelTheory.Satisfiability
+import TauCeti.ModelTheory.Semantics
 
 /-!
 # Finiteness and the omitted types in a first-order presentation

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.BinaryQuadraticForm.ConjugacyClass
+import TauCeti.NumberTheory.BinaryQuadraticForm.ConjugacyClass
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Split.Classes
+public import TauCeti.NumberTheory.BinaryQuadraticForm.OfMatrix
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Conj.Act
+public import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Conjugacy classes of integer matrices with distinct integer eigenvalues

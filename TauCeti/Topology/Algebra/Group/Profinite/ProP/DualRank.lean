@@ -6,13 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Dual.Lemmas
-public import TauCeti.Topology.Algebra.Group.Profinite.DualRank
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.ContinuousDual
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Rank
+import TauCeti.Topology.Algebra.Group.Profinite.DualRank
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.ContinuousDual
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Rank
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import TauCeti.Algebra.Module.ZMod.Exponent
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.Topology.Algebra.Group.Profinite.Section
+public import TauCeti.Topology.Algebra.ContinuousZModDual
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Burnside
+public import TauCeti.Topology.Algebra.Group.Profinite.Rank
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The generator rank of a pro-`p` group and its continuous `𝔽_p`-dual

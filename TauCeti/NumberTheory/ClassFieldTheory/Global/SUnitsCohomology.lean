@@ -6,10 +6,16 @@ Authors: Codex, Claude
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.SIdeles
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.PlacePermutation.Basic
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.FiniteGeneration
+import TauCeti.NumberTheory.ClassFieldTheory.Global.PlacePermutation.Basic
+import TauCeti.RepresentationTheory.Homological.TateCohomology.FiniteGeneration
 import Mathlib.NumberTheory.NumberField.ClassNumber
 import TauCeti.NumberTheory.NumberField.Units.SUnit.Basic
+import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
+import TauCeti.RingTheory.DedekindDomain.SInteger.Rank
+import TauCeti.RingTheory.DedekindDomain.ValuationOfNeZero
+public import TauCeti.NumberTheory.RamificationInertia.Galois
+import TauCeti.RepresentationTheory.Rep.TensorShortExact
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Tate cohomology of `S`-units

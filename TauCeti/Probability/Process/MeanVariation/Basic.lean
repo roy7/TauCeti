@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Martingale.Basic
-public import TauCeti.Probability.Process.SimpleProcess.FiniteGrid
+import TauCeti.Probability.Process.SimpleProcess.FiniteGrid
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.Real
 import Mathlib.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.ConditionalExpectation
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.Indicator
 import TauCeti.Probability.Process.Stopping
+public import TauCeti.Probability.Process.SimpleProcess.NormalForm
+public import TauCeti.Data.Finset.GridNext
 
 /-!
 # Mean variation along a finite set of times, before a random time

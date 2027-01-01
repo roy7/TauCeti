@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Sites.Big.Pushforward
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Leray.FiveTerm.Basic
+public import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Leray's exact sequence for big sites of schemes

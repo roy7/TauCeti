@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Derivation.Basic
-public import TauCeti.Algebra.Lie.Derivation.LocallyNilpotent
+import TauCeti.Algebra.Lie.Derivation.LocallyNilpotent
 public import TauCeti.Algebra.Lie.Derivation.Quotient
 public import Mathlib.RingTheory.Finiteness.Nilpotent
 

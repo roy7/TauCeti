@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Module.DiagonalLimit
+import TauCeti.Topology.Algebra.Module.DiagonalLimit
 public import Mathlib.Logic.Function.Iterate
 import Mathlib.Order.Filter.AtTopBot.Basic
+public import Mathlib.Topology.Algebra.Ring.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Forward and backward limits of a function along an orbit

@@ -7,8 +7,13 @@ module
 
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Symplectic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Circle
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Naturality
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Naturality
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
+import TauCeti.Geometry.Lie.Subgroup.Commutative
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The reduced spaces of `ℂⁿ⁺¹` by the diagonal circle are complex projective spaces

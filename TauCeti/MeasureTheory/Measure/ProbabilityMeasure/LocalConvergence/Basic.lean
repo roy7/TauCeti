@@ -10,6 +10,8 @@ public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 import TauCeti.Data.Finset.Pi
 import TauCeti.MeasureTheory.Integral.Bochner.SetwiseConvergence
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cylinder
+import TauCeti.MeasureTheory.Constructions.Cylinder.FullShift
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Dirac
 
 /-!
 # The topology of local convergence

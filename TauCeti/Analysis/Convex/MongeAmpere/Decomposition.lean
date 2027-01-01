@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.MongeAmpere.Basic
-public import TauCeti.Analysis.Convex.Alexandrov
+import TauCeti.Analysis.Convex.Alexandrov
 import TauCeti.Analysis.Convex.Extrema
 import TauCeti.Analysis.InnerProductSpace.Coercive
 import TauCeti.Analysis.InnerProductSpace.Positive.Determinant
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.Analysis.Calculus.Gradient
 import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
+import TauCeti.Analysis.Convex.Subgradient.Image
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+import TauCeti.Analysis.InnerProductSpace.Spectrum
+import Mathlib.Analysis.Convex.Continuous
 
 /-!
 # Lebesgue decomposition of the Monge–Ampère measure

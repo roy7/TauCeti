@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Complex.Basic
 public import TauCeti.Analysis.Normed.Operator.IntrinsicStar
 public import TauCeti.Topology.VectorBundle.FiniteRank.CoordinateFunctor
-public import TauCeti.Topology.VectorBundle.FiniteRank.Pullback
+import TauCeti.Topology.VectorBundle.FiniteRank.Pullback
 
 /-!
 # Conjugation of complex finite-rank bundle cores

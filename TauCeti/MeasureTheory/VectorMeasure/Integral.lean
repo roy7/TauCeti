@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Integral.SetToL1.ChangeMeasure
 public import Mathlib.MeasureTheory.VectorMeasure.SetIntegral
-public import TauCeti.MeasureTheory.VectorMeasure.Variation.Basic
+import TauCeti.MeasureTheory.VectorMeasure.Variation.Basic
 import Mathlib.Topology.EMetricSpace.Basic
 import TauCeti.MeasureTheory.Integral.MeanInequalities
 import TauCeti.Topology.MetricSpace.Pseudo.Basic

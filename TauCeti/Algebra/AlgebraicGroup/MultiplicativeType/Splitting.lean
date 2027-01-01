@@ -5,14 +5,18 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.CharacterLattice
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.CharacterLattice
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Basic
-public import TauCeti.Algebra.HopfAlgebra.GroupLike.FiniteExtension
-public import TauCeti.Algebra.Bialgebra.GroupLike.PurelyInseparable
-public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Reconstruction
+import TauCeti.Algebra.HopfAlgebra.GroupLike.FiniteExtension
+import TauCeti.Algebra.Bialgebra.GroupLike.PurelyInseparable
+import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Reconstruction
 public import Mathlib.FieldTheory.Galois.GaloisClosure
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Finite
 import TauCeti.Algebra.Bialgebra.GroupLike.ScalarTower
+public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Hopf
+public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Basic
+import Mathlib.Topology.Sheaves.Init
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 
 /-!
 # Finite Galois splitting fields for groups of multiplicative type

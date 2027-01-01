@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.VonMangoldtCoeff
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.VonMangoldtCoeff
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.Boundary
 import Mathlib.NumberTheory.LSeries.Injectivity
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Trivial
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Deriv
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Analytic
+public import Mathlib.NumberTheory.NumberField.DedekindZeta
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The von Mangoldt series of all prime ideals is `-ζ_K'/ζ_K`

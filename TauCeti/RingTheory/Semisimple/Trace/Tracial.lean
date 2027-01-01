@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Trace
-public import TauCeti.RingTheory.Semisimple.Trace.Basic
+import TauCeti.RingTheory.Semisimple.Trace.Basic
 import TauCeti.LinearAlgebra.Matrix.Trace.Pi
 import TauCeti.RingTheory.Semisimple.Burnside
+import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Tracial functionals on split semisimple algebras

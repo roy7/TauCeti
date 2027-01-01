@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.E7.Minuscule.Frobenius
-public import TauCeti.Algebra.Lie.E7.Minuscule.Braid
+import TauCeti.Algebra.Lie.E7.Minuscule.Braid
 public import TauCeti.Algebra.Lie.E7.Minuscule.Weyl
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Minus the identity as a root word in the E7 minuscule carrier

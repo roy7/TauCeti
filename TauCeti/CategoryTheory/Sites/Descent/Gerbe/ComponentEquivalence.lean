@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Descent.DescentData
-public import TauCeti.CategoryTheory.Sites.Descent.Gerbe.HomSheaf
+import TauCeti.CategoryTheory.Sites.Descent.DescentData
+import TauCeti.CategoryTheory.Sites.Descent.Gerbe.HomSheaf
 public import TauCeti.CategoryTheory.Sites.Descent.Gerbe.ObjectDescent
-public import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe
+import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe
+public import TauCeti.CategoryTheory.Sites.Descent.LocallyEssSurj
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Band-preserving morphisms of gerbes are equivalences on fibres

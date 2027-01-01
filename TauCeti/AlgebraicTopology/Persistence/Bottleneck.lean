@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Persistence.Diagram
-public import TauCeti.Data.EReal.Dist
+import TauCeti.Data.EReal.Dist
 public import Mathlib.Basic.PEquiv
 public import Mathlib.Basic.ENNReal.Inv
 import Mathlib.Data.FunLike.Fintype
+public import Mathlib.Topology.EMetricSpace.Weak
 
 /-!
 # Matchings of persistence diagrams and the bottleneck distance

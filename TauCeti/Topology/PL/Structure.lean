@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.CombinatoriallyTriangulable
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Compact
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.EulerCharacteristic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Compact
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.EulerCharacteristic
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Ball
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.BoundarySphere
 public import TauCeti.Topology.PL.Map
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.PL.Coords
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # PL structures

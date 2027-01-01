@@ -26,6 +26,7 @@ import Mathlib.Analysis.Calculus.FDeriv.Bilinear
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.MeasureTheory.Function.Holder
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.Inner
+import TauCeti.MeasureTheory.Function.Lp.Restriction
 
 /-!
 # Weak product rules for symmetric bilinear forms

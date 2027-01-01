@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassNumberOne.ConjugateProduct
+import TauCeti.NumberTheory.ClassNumberOne.ConjugateProduct
 public import TauCeti.NumberTheory.ModularForms.SiegelFunction.GammaTwo.Basic
 import TauCeti.NumberTheory.ClassNumberOne.ThreeRamified
 import TauCeti.NumberTheory.ModularForms.SiegelFunction.GammaTwo.FunctionField
 import TauCeti.NumberTheory.NumberField.Quadratic.Units
+import TauCeti.NumberTheory.ComplexMultiplication.RingClassField.CMPoint
+public import TauCeti.NumberTheory.BinaryQuadraticForm.ComplexMultiplication
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The singular value `γ₂(τ_D)`

@@ -9,6 +9,10 @@ public import TauCeti.Algebra.Ring.QInteger
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.PrincipalSpecialization
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Specialization
 import TauCeti.RingTheory.PowerSeries.QInteger
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The q-exponential specialization

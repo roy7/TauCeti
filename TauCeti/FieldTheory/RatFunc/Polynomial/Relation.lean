@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.RatFunc.Transcendental
+import TauCeti.FieldTheory.RatFunc.Transcendental
 public import Mathlib.RingTheory.Polynomial.Content
-public import TauCeti.Algebra.Polynomial.Bivariate.Basic
+import TauCeti.Algebra.Polynomial.Bivariate.Basic
 import Mathlib.RingTheory.Localization.Integral
+public import Mathlib.Algebra.Polynomial.Bivariate
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
 
 /-!
 # Primitive polynomial relations

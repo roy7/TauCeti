@@ -16,6 +16,9 @@ import TauCeti.Geometry.Symplectic.Complex.ImInner.QuadraticHamiltonian
 import TauCeti.Geometry.Symplectic.Floer.Plane.Index
 import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.EndLift
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.BandChart.AsymptoticLoop
+import TauCeti.Geometry.Symplectic.Floer.Plane.Quadratic
+import TauCeti.Analysis.Complex.EquivRealProd
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of a Cauchy–Riemann operator on a PSS plane with a nondegenerate asymptotic loop

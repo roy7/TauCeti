@@ -13,6 +13,8 @@ import Mathlib.Data.Nat.Prime.Factorial
 import Mathlib.RingTheory.Ideal.Colon
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.RingTheory.QuotSMulTop
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Ordinary and modified Tate lattices

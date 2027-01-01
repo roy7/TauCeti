@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.LeftCapping
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Capping
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Capping
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Exchange
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Reflection
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Almost complex structures along the input-exchange family capped at `0` in a manifold

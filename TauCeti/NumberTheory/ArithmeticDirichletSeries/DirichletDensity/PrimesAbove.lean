@@ -12,6 +12,8 @@ import TauCeti.Analysis.SpecialFunctions.Log.OneDivSub
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Negligible
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.Contraction
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.IdealZetaSum
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Basic
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Convergence
 
 /-!
 # Density bounds for the primes above a set of primes

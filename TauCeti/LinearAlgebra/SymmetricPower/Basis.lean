@@ -9,7 +9,8 @@ public import Mathlib.Data.Sym.NatCard
 public import Mathlib.LinearAlgebra.PiTensorProduct.Basis
 public import Mathlib.LinearAlgebra.Trace
 public import TauCeti.Data.Sym.Basic
-public import TauCeti.LinearAlgebra.SymmetricPower.Lift
+import TauCeti.LinearAlgebra.SymmetricPower.Lift
+public import TauCeti.LinearAlgebra.SymmetricPower.Basic
 
 /-!
 # A basis of a symmetric tensor power

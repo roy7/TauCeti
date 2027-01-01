@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.RingTheory.AdjoinRoot.Basic
+public import Mathlib.RingTheory.AdjoinRoot
 
 /-!
 # Multiplication by the adjoined root

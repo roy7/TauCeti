@@ -10,6 +10,7 @@ import TauCeti.LinearAlgebra.Matrix.Determinant.Paths
 import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.LinearAlgebra.Matrix.ToLin
 import TauCeti.Order.Grade
+import TauCeti.LinearAlgebra.Matrix.Determinant.Rectangular
 
 /-!
 # Disjoint saturated chains from raising operators

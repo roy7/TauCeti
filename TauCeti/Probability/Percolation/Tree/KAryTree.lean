@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Percolation.KAryTree
-public import TauCeti.Probability.Percolation.Tree.Lyons
+import TauCeti.Probability.Percolation.Tree.Lyons
 
 import TauCeti.Combinatorics.Tree.Growth
+public import TauCeti.Probability.Percolation.Tree.Basic
+import TauCeti.Probability.Distributions.SetBernoulli
 
 /-!
 # Percolation on the complete `b`-ary plane tree

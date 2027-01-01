@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Weyl
 public import TauCeti.RepresentationTheory.Langlands.Arthur.Restriction
 import TauCeti.Algebra.Group.Prod
 import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+import TauCeti.Topology.Algebra.PointTopology.Group
 
 /-!
 # Arthur parameters

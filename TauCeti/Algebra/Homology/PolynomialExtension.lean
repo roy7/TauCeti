@@ -10,7 +10,8 @@ public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 public import Mathlib.Algebra.Homology.Additive
 public import Mathlib.Algebra.Polynomial.Eval.SMul
 public import Mathlib.Algebra.Polynomial.RingDivision
-public import TauCeti.Algebra.Homology.HomotopyCofiber
+import TauCeti.Algebra.Homology.HomotopyCofiber
+public import Mathlib.Algebra.Homology.HomotopyCofiber
 
 /-!
 # Mapping cones of `X - a` on a polynomial extension of a complex

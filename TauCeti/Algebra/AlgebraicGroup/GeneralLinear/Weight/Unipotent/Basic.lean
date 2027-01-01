@@ -6,9 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Scheme
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
 public import Mathlib.LinearAlgebra.Matrix.Block
 import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Weight-unipotent subgroup schemes of the general linear group

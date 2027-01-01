@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Sl2.WeightedDiagram.Finite
-public import TauCeti.LinearAlgebra.RootSystem.Opposition.BasedAut
+import TauCeti.LinearAlgebra.RootSystem.Opposition.BasedAut
 import TauCeti.Algebra.Lie.HighestWeight.ChevalleyRestriction
+import TauCeti.Algebra.Lie.AdjointAction.SymmetricInvariants
+import TauCeti.Algebra.Lie.Sl2.Weyl.Cartan
+public import TauCeti.LinearAlgebra.RootSystem.Opposition.Basic
+import TauCeti.Algebra.Lie.Sl2.RangeKer
+public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Basic
 
 /-!
 # Opposition fixes the characteristic of an sl₂ triple

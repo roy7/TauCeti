@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Lattice
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
+import TauCeti.Algebra.Lie.HighestWeight.Lattice
+import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.KostantForm
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Fundamental.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.HighestWeight
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Basis
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.Algebra.Module.Lattice.Full
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The admissible lattices of the fundamental modules

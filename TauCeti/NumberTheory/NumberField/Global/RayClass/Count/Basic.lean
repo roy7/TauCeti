@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Ideal.Quotient.HasFiniteQuotients.Norm
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Basic
-public import TauCeti.Order.Northcott.Basic
+import TauCeti.Order.Northcott.Basic
 
 /-!
 # Counting the integral ideals of a ray class

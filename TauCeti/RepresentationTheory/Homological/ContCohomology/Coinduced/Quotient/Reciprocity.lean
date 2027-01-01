@@ -7,7 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Quotient.RelativeTrace
-public import TauCeti.Topology.Algebra.GroupAction.InternalHom.Basic
+import TauCeti.Topology.Algebra.GroupAction.InternalHom.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Equivariant homomorphisms out of the cokernel of the unit of coinduction

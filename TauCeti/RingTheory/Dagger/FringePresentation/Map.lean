@@ -16,6 +16,10 @@ import TauCeti.RingTheory.Dagger.FringePresentation.Topology
 import TauCeti.RingTheory.Dagger.Radius
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.BoundedEval
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.ClosedIdeal
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Polynomial
+import TauCeti.Analysis.Normed.Group.Quotient
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.Data.Finsupp.Weight
 
 /-!
 # Morphisms of dagger algebras respect fringe systems

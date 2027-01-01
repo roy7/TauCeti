@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.MonoidAlgebra.Basic
 public import Mathlib.Analysis.Complex.Basic
-import TauCeti.Algebra.MonoidAlgebra.Star
+public import TauCeti.Algebra.MonoidAlgebra.Star
 import TauCeti.Algebra.Star.Subring
 import TauCeti.Analysis.RCLike.Basic
 

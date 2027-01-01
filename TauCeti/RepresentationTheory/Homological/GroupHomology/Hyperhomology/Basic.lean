@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Homological.GroupHomology.Basic
-public import TauCeti.Algebra.Homology.Bifunctor.Homotopy
+import TauCeti.Algebra.Homology.Bifunctor.Homotopy
 public import TauCeti.Algebra.Homology.SpectralSequence.Bicomplex.Basic
 public import TauCeti.RepresentationTheory.Homological.CoinvariantsTensor
+public import TauCeti.RepresentationTheory.Rep.CoinvariantsTensor
+public import Mathlib.Algebra.Homology.Bifunctor
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # Group hyperhomology

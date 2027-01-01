@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.PDE.Spectrum.Mixed.MinMax
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Eigenspace
+import TauCeti.Analysis.Sobolev.LipschitzDomain.RellichKondrachov
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The multiplicities of the mixed eigenvalues

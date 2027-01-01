@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
 import TauCeti.Probability.GaltonWatson.GenerationSize
 import TauCeti.Probability.Independence.ConvolutionPower
 import TauCeti.Probability.ProductMeasure
+import TauCeti.MeasureTheory.Group.Convolution.Nat
 
 /-!
 # The depth-first word of Bienaymé–Galton–Watson trees and forests

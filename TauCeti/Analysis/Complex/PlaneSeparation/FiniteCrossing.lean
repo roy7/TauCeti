@@ -12,6 +12,8 @@ import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Complex.ContinuousLog.Basic
 import TauCeti.Analysis.Complex.PlaneSeparation.Basic
 import TauCeti.Topology.Algebra.Module.AddSMul
+import Mathlib.Analysis.Normed.Module.Convex
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Jordan curves around a disc with finitely many crossings

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Proj
-public import TauCeti.CategoryTheory.Preadditive.Projective.Cover
+import TauCeti.CategoryTheory.Preadditive.Projective.Cover
 public import TauCeti.CategoryTheory.Preadditive.Semiperfect
 import TauCeti.CategoryTheory.FinitelyPresentedFunctor.Simple
 import TauCeti.CategoryTheory.Functor.RingEquivEnd
@@ -15,6 +15,17 @@ import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Uniqueness
 import TauCeti.CategoryTheory.Preadditive.ModCat.Projective.Cover
 import TauCeti.CategoryTheory.Preadditive.Projective.Basic
 import TauCeti.CategoryTheory.Preadditive.Projective.Semiperfect
+import TauCeti.CategoryTheory.Functor.LocalEnd
+import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Semiperfect
+import TauCeti.RingTheory.Idempotents.Semiperfect
+public import TauCeti.CategoryTheory.Projective.Cover
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Modules over semiperfect preadditive categories

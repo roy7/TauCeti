@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Modules
 public import TauCeti.RepresentationTheory.KLR.ResolutionIntertwiner.Word
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The reverse map of the cyclotomic induction resolution

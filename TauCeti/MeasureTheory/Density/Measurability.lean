@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Density.ApproximateContinuity
-public import TauCeti.MeasureTheory.Function.Lusin
+import TauCeti.MeasureTheory.Function.Lusin
 
 /-!
 # Denjoy's measurability criterion

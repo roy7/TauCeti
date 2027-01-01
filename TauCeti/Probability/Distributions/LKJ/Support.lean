@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Distributions.LKJ.Basic
 public import Mathlib.MeasureTheory.Measure.Support
+import Mathlib.Topology.Algebra.Star.Real
 
 /-!
 # Topological support of the LKJ law

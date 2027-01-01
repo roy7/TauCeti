@@ -8,6 +8,9 @@ module
 public import Mathlib.Algebra.Star.Free
 public import TauCeti.QuantumGroups.QuantumInteger.Factorial
 import TauCeti.Algebra.Star.Free
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Quantum divided powers and word reversal

@@ -16,6 +16,8 @@ import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
 import TauCeti.MeasureTheory.Measure.OpenPos
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Weak–strong uniqueness for the Navier–Stokes equations

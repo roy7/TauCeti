@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Basic
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Coroots of a Chevalley datum

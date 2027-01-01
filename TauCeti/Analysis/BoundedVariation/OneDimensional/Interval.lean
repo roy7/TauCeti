@@ -10,6 +10,7 @@ import TauCeti.Analysis.BoundedVariation.Convex
 import TauCeti.Analysis.BoundedVariation.OneDimensional.EssentialBoundary
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import Mathlib.MeasureTheory.Measure.Regular
+import TauCeti.MeasureTheory.Covering.EssentialBoundary.Real
 
 /-!
 # Variation measure of an interval

@@ -7,6 +7,10 @@ module
 
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.Quadratic.Basic
 public import Mathlib.Algebra.Group.Graph
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Orthogonal.Complement
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Graphs of opposite-form isometries

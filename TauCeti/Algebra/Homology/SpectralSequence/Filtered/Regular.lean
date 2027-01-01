@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.BoundedBelow
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.BoundedBelow
 public import TauCeti.Algebra.Homology.SpectralObject.Regular
-public import TauCeti.Algebra.Homology.ModuleCat.Cokernel
-public import TauCeti.Algebra.Homology.ModuleCat.Subobject
+import TauCeti.Algebra.Homology.ModuleCat.Cokernel
+import TauCeti.Algebra.Homology.ModuleCat.Subobject
 public import TauCeti.LinearAlgebra.Submodule.CompleteFiltration
+import TauCeti.Algebra.Homology.SpectralObject.ModuleCat
+public import TauCeti.Algebra.Homology.SpectralObject.Abutment
+import TauCeti.Algebra.Homology.SpectralObject.Image
+public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.SpectralObject
+import TauCeti.CategoryTheory.Thin
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Weak convergence of the regular spectral sequence of a complete filtration

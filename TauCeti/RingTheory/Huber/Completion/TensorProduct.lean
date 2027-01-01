@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Completion.Basic
+import TauCeti.RingTheory.Huber.Completion.Basic
 public import Mathlib.RingTheory.TensorProduct.Maps
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+public import TauCeti.RingTheory.Huber.Basic
+public import TauCeti.Topology.Algebra.IsUniformGroup.Subring
 
 /-!
 # Completion by extension of scalars from a ring of definition

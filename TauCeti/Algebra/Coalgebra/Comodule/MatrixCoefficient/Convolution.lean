@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Basic
 public import TauCeti.LinearAlgebra.Matrix.Triangular
 import Mathlib.RingTheory.Nilpotent.Lemmas
+public import Mathlib.RingTheory.Bialgebra.Convolution
 
 /-!
 # The matrix of the convolution action in a basis

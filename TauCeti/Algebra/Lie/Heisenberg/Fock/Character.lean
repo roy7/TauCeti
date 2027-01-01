@@ -6,12 +6,12 @@ Authors: jcguu95
 module
 
 public import TauCeti.Combinatorics.Enumerative.Partition.Colored
-public import TauCeti.Algebra.Order.Antidiag.Finsupp.Equiv
+import TauCeti.Algebra.Order.Antidiag.Finsupp.Equiv
 public import TauCeti.Algebra.Lie.Heisenberg.Fock.Grading
 public import Mathlib.Combinatorics.Enumerative.Partition.GenFun
 public import Mathlib.RingTheory.PowerSeries.Inverse
-public import TauCeti.RingTheory.MvPowerSeries.Inverse
-public import TauCeti.RingTheory.PowerSeries.PiTopology
+import TauCeti.RingTheory.MvPowerSeries.Inverse
+import TauCeti.RingTheory.PowerSeries.PiTopology
 public import Mathlib.Topology.Instances.Int
 
 /-!

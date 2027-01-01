@@ -8,8 +8,8 @@ module
 public import Mathlib.FieldTheory.Galois.Basic
 public import Mathlib.FieldTheory.Normal.Closure
 public import Mathlib.NumberTheory.NumberField.Basic
-public import TauCeti.Algebra.Algebra.Hom.Rat
-public import TauCeti.NumberTheory.NumberField.CMType.Basic
+import TauCeti.Algebra.Algebra.Hom.Rat
+import TauCeti.NumberTheory.NumberField.CMType.Basic
 public import TauCeti.NumberTheory.NumberField.CMType.Generalized.Reflex
 import Mathlib.RingTheory.Trace.Basic
 import TauCeti.FieldTheory.Galois.FixedField

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ResidueLevel.Basic
-public import TauCeti.RepresentationTheory.WeightSpace
+import TauCeti.RepresentationTheory.WeightSpace
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm
 import TauCeti.RepresentationTheory.Intertwining.Transport
 

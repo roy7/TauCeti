@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Tower.Compact
+import TauCeti.Algebra.Category.ModuleCat.Tower.Compact
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Exact
-public import TauCeti.Algebra.Category.ModuleCat.Tower.MittagLeffler.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Tower.Padic
+import TauCeti.Algebra.Category.ModuleCat.Tower.MittagLeffler.Basic
+import TauCeti.Algebra.Category.ModuleCat.Tower.Padic
 public import Mathlib.NumberTheory.Padics.RingHoms
 public import TauCeti.NumberTheory.Padics.RingHoms
+public import TauCeti.Algebra.Category.ModuleCat.Tower.ProZero
 
 /-!
 # Towers of abelian groups

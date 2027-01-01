@@ -4,11 +4,14 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: The Tau Ceti contributors
 -/
 module
-public import TauCeti.NumberTheory.Padics.GeneratedClosedSubgroups
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.NumberTheory.Padics.GeneratedClosedSubgroups
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+public import TauCeti.NumberTheory.Padics.DyadicUnits
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The orientations of the Demushkin normal forms

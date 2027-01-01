@@ -9,6 +9,12 @@ public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.DiagonalLift.Basic
 public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Stabilization.Basic
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Covering.Basic
+public import TauCeti.Topology.Algebra.QuadraticForm.RealSpecialOrthogonal
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Compact
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Topology and uniqueness of the compact real diagonal Spin lift

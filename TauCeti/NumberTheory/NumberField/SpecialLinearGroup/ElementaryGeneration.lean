@@ -15,6 +15,7 @@ import TauCeti.RingTheory.DedekindDomain.Localization.Basic
 import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
 import TauCeti.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
 import TauCeti.RingTheory.MennickeSymbol.RelativeK1.Equiv
+import TauCeti.RingTheory.StableRange.Commutative
 
 /-!
 # Elementary generation of `SLₙ` over the `S`-integers of a number field

@@ -8,10 +8,13 @@ module
 public import TauCeti.AlgebraicTopology.Singular.Lipschitz.ManifoldChartCurrent.Comass
 public import TauCeti.AlgebraicTopology.Singular.Lipschitz.Volume.Basic
 public import TauCeti.Geometry.Manifold.Current.Mass
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.AreaFormula
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.AreaFormula
 import Mathlib.Analysis.Calculus.Rademacher
 import TauCeti.Analysis.Convex.Measure
 import TauCeti.Topology.EMetricSpace.Lipschitz
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.ChangeOfVariables
+import TauCeti.AlgebraicTopology.Singular.Lipschitz.ManifoldChartCurrent.Riemannian
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Volume bounds for chart-local simplex evaluations

@@ -7,7 +7,8 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.FrameAction
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Basic
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Restriction
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Restriction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The split Weil representation and the normalised torus of a complete splitting

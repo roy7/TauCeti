@@ -10,6 +10,8 @@ public import TauCeti.KnotTheory.Grid.Commutation.Move
 import TauCeti.KnotTheory.Grid.CyclicInterval.Rotate
 import TauCeti.KnotTheory.Grid.CyclicInterval.Subdivision
 import TauCeti.KnotTheory.Grid.Rectangle.Swap
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Pentagons of a column commutation

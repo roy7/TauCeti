@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FilteredAlgebra.Exp.Map
+import TauCeti.RingTheory.FilteredAlgebra.Exp.Map
 public import TauCeti.RingTheory.FilteredAlgebra.TensorProduct.Basic
+public import TauCeti.RingTheory.FilteredAlgebra.Exp.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Completed exponentials in completed tensor products

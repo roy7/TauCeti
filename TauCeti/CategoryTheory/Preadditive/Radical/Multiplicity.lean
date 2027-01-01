@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
-public import TauCeti.CategoryTheory.Linear.Biproduct
+import TauCeti.CategoryTheory.Linear.Biproduct
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.LinearAlgebra.Quotient.Defs
 import TauCeti.LinearAlgebra.Quotient.Pi.Basic

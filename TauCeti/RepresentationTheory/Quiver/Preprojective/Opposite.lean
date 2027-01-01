@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Opposite.Basic
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Gauge
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Gauge
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless
 
 /-!

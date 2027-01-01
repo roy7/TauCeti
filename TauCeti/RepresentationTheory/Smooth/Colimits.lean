@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Smooth.Abelian
+import TauCeti.RepresentationTheory.Smooth.Abelian
 import TauCeti.RepresentationTheory.Rep.Colimits
+public import TauCeti.RepresentationTheory.Smooth.Category
 
 /-!
 # Colimits of smooth representations

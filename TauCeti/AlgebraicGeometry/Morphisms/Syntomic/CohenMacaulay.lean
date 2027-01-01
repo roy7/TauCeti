@@ -7,7 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.CohenMacaulay
-public import TauCeti.RingTheory.Syntomic.CohenMacaulay
+import TauCeti.RingTheory.Syntomic.CohenMacaulay
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Syntomic morphisms and Cohen–Macaulay schemes

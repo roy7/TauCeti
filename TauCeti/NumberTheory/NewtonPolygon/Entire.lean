@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NewtonPolygon.GaussNorm
-public import TauCeti.NumberTheory.NewtonPolygon.Mul
+import TauCeti.NumberTheory.NewtonPolygon.GaussNorm
+import TauCeti.NumberTheory.NewtonPolygon.Mul
 public import TauCeti.RingTheory.PowerSeries.Entire.Basic
+public import TauCeti.NumberTheory.NewtonPolygon.Basic
+public import TauCeti.Analysis.Convex.Sequence.Minkowski.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Newton polygons of products of restricted and entire series

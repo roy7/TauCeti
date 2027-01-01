@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Quotient
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Quotient
 public import TauCeti.NumberTheory.ArtinRepresentation.ArtinField
 
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.RepresentationTheory.Continuous.Hom
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 
 /-!
 # Artin representations at a finite level

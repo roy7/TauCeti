@@ -11,10 +11,15 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Differential.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Degree
 -- Proof-only: `[m] ∘ [n] = [m n]`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Comp
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Hom
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Hom
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Separability
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Differential
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.InvariantDifferential
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.InvariantDifferential
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.MapsInfinity
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Analysis.Normed.Ring.Lemmas
 
 /-!
 # Separability of multiplication by `n`

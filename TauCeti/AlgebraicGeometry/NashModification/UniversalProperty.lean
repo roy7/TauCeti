@@ -6,10 +6,12 @@ Authors: Codex
 module
 
 public import TauCeti.AlgebraicGeometry.NashModification.Basic
-public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Functor
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Functor
 
 import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
+public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Classified
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Properties
 
 /-!
 # The universal property of the Nash modification

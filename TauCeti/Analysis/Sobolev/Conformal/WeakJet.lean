@@ -14,6 +14,8 @@ import TauCeti.Analysis.Sobolev.Local.FirstOrder.Mollification
 import TauCeti.Analysis.Calculus.BumpFunction.Convolution
 import TauCeti.Analysis.Sobolev.Mollification.Interior
 import TauCeti.Topology.MetricSpace.Thickening
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Weak jets for a conformal metric

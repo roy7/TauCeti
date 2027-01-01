@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Basic
-public import TauCeti.RingTheory.Connection.Contraction
-public import TauCeti.RingTheory.Connection.Horizontal
+import TauCeti.RingTheory.Connection.Contraction
+import TauCeti.RingTheory.Connection.Horizontal
 public import TauCeti.RingTheory.Connection.TensorProduct
 public import TauCeti.RingTheory.Derivation.DifferentialEndomorphism
 

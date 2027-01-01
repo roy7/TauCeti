@@ -23,6 +23,12 @@ import TauCeti.FieldTheory.FunctionField.Place.Zeros
 import TauCeti.FieldTheory.FunctionField.RiemannRoch.Equiv
 import TauCeti.FieldTheory.FunctionField.RiemannRoch.Principal
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Inv
+import TauCeti.FieldTheory.FunctionField.Divisor.Equiv
+import TauCeti.FieldTheory.AlgebraicClosure
+import TauCeti.FieldTheory.Minpoly.IsIntegrallyClosedIn
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The point-count bound by the gonality over a finite field

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Enumeration.Domain
+import TauCeti.Computability.Enumeration.Domain
 import Mathlib.Data.Set.Finite.Basic
 import TauCeti.Computability.RE
+public import Mathlib.Computability.RE
 
 /-!
 # Total, partial-range, and injective enumerations of c.e. sets

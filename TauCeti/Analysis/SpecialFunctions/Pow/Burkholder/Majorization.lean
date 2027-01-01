@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Pow.Burkholder.Basic
-public import TauCeti.Basic.Real.ConjExponents
+import TauCeti.Basic.Real.ConjExponents
 import Mathlib.Analysis.Calculus.DerivativeTest
 import Mathlib.Analysis.Convex.Deriv
 import Mathlib.Analysis.MeanInequalities
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import Mathlib.Analysis.Convex.SpecificFunctions.Pow
 import TauCeti.Analysis.MeanInequalities.Pow
+public import Mathlib.Basic.Real.ConjExponents
 
 /-!
 # Radial Burkholder majorization

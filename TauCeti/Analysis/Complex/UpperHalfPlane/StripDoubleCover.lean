@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Log
+import TauCeti.Analysis.Complex.UpperHalfPlane.Log
 import TauCeti.Analysis.Complex.UpperLogContinuity
 import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 import TauCeti.Analysis.RCLike.Basic
@@ -13,6 +13,9 @@ public import Mathlib.Data.Set.Card
 import Mathlib.Algebra.QuadraticDiscriminant
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 import Mathlib.Analysis.Complex.Polynomial.Basic
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.Analysis.SpecialFunctions.Complex.Log
 
 /-!
 # A branched double cover of the strip by the upper half-plane

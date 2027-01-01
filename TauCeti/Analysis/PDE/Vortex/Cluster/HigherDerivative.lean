@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Cluster.UnitaryGauge
+import TauCeti.Analysis.PDE.Vortex.Cluster.UnitaryGauge
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 import Mathlib.Analysis.Complex.OperatorNorm
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
@@ -17,6 +17,12 @@ import TauCeti.Analysis.PDE.Vortex.UniformDerivativeDecay
 import TauCeti.Analysis.SpecialFunctions.Exp.Deriv
 import TauCeti.Analysis.SpecialFunctions.Exp.Overlap
 import TauCeti.Analysis.SpecialFunctions.Log.NormSq
+import TauCeti.Analysis.PDE.Vortex.Cluster
+public import TauCeti.Analysis.PDE.Vortex.Product
+import TauCeti.Analysis.PDE.Vortex.Flux.Basic
+import TauCeti.Analysis.PDE.Vortex.Divisor.Basic
+public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A split plane vortex is exponentially close to its clusters in every `Cⁿ` norm

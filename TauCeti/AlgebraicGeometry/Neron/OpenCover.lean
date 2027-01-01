@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cover.Open
-public import TauCeti.AlgebraicGeometry.Neron.BaseChange
+import TauCeti.AlgebraicGeometry.Cover.Open
+import TauCeti.AlgebraicGeometry.Neron.BaseChange
+public import TauCeti.AlgebraicGeometry.Neron.MappingProperty
 
 /-!
 # The Néron mapping property is local on the base

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Flat.Balanced.SingleObj
+import TauCeti.RingTheory.Flat.Balanced.SingleObj
 
 import Mathlib.Algebra.Category.ModuleCat.Products
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
@@ -14,6 +14,9 @@ import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Colimits
 import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.ShortExact
 import TauCeti.CategoryTheory.Preadditive.ModCat.IdealAction.SingleObj
 import TauCeti.CategoryTheory.Preadditive.ModCat.ULift.Flat
+public import TauCeti.RingTheory.Flat.Balanced.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Closure properties of flat modules over a ring

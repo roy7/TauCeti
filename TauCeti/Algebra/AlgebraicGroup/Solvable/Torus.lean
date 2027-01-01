@@ -5,13 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Commutative
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Commutative
 public import TauCeti.Algebra.AlgebraicGroup.Solvable.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Recognition
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Semisimple
+import TauCeti.Algebra.AlgebraicGroup.Torus.Recognition
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Semisimple
 import TauCeti.Algebra.AlgebraicGroup.Solvable.Derived.PointCommutator
 import TauCeti.Algebra.AlgebraicGroup.Solvable.SemisimplePoints
 import TauCeti.Algebra.AlgebraicGroup.Torus.AlgebraicallyClosed
+import TauCeti.Algebra.AlgebraicGroup.Torus.Characterization
+public import TauCeti.Algebra.AlgebraicGroup.Representation.GeometricSemisimplePoint
+public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
+public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Connected solvable groups without unipotent points are tori

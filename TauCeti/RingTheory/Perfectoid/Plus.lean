@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Pair.Complete
-public import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Existence
+import TauCeti.RingTheory.Huber.Pair.Complete
+import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Existence
+public import TauCeti.RingTheory.Perfectoid.Basic
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Frobenius on rings of integral elements of perfectoid rings

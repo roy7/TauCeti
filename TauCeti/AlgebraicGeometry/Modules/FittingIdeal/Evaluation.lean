@@ -5,9 +5,15 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.FittingIdeal.Pullback
+import TauCeti.AlgebraicGeometry.Modules.FittingIdeal.Pullback
 public import TauCeti.AlgebraicGeometry.Modules.Pushforward.BaseChange
 import TauCeti.AlgebraicGeometry.Modules.FittingIdeal.Cokernel
+public import TauCeti.AlgebraicGeometry.Modules.FittingIdeal.Basic
+public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
+public import TauCeti.AlgebraicGeometry.Modules.FiniteType
+public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Cokernels
+public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Base change of the degeneracy loci of evaluation

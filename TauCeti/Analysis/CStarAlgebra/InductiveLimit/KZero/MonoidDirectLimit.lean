@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Colimit.Module
-public import TauCeti.Analysis.CStarAlgebra.InductiveLimit.KZero.Basic
+import TauCeti.Analysis.CStarAlgebra.InductiveLimit.KZero.Basic
+public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Basic
+public import TauCeti.Analysis.CStarAlgebra.InductiveLimit.Basic
 
 /-!
 # The projection monoid of a C⋆-inductive limit is the direct limit

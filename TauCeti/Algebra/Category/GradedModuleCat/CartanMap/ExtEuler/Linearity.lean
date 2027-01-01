@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ExtEuler.Poincare
-public import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Poincare
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ExtEuler.Poincare
+import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Poincare
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.SimpleBasis
+import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.MinimalResolution
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Poincare.Basic
+public import TauCeti.Algebra.Module.GradedModule.Resolution
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Bigraded Ext diagonality and the Cartan--Poincare identity

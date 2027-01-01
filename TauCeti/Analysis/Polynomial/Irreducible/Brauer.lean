@@ -10,6 +10,7 @@ import Mathlib.Algebra.Polynomial.Degree.IsMonicOfDegree
 import TauCeti.Analysis.Complex.ContinuousLog.Rouche
 import TauCeti.Analysis.Polynomial.Irreducible.Complex
 import TauCeti.Order.Interval.Finite
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Brauer's irreducibility criterion

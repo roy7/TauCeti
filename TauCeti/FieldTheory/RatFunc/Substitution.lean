@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.RatFunc.Transcendental
+import TauCeti.FieldTheory.RatFunc.Transcendental
 import TauCeti.FieldTheory.RatFunc.Automorphism
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
 
 /-!
 # Morphisms of polynomial extensions of the rational function field

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors, Codex
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Augmentation.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Augmentation.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Grading
 public import TauCeti.Algebra.Lie.Graded.Coarsen
 public import TauCeti.RingTheory.GradedAlgebra.Degree.Filtration
+public import TauCeti.Algebra.Lie.UniversalEnveloping.HopfAlgebra
+public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Augmentation
 
 /-!
 # Degree filtrations on graded universal enveloping algebras

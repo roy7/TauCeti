@@ -11,6 +11,7 @@ import TauCeti.NumberTheory.WeilPolynomial.SplittingField
 import TauCeti.FieldTheory.IntermediateField.ScalarTower
 import TauCeti.NumberTheory.NumberField.CMField.Basic
 import TauCeti.NumberTheory.NumberField.ComplexConjugation.MaximalRealSubfield
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # The number field of an irreducible Weil polynomial

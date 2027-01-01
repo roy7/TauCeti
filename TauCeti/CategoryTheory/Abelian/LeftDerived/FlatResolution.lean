@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologicalComplex.Augmented
-public import TauCeti.CategoryTheory.Abelian.LeftDerived
-public import TauCeti.CategoryTheory.Abelian.LeftDerived.Additive
+import TauCeti.Algebra.Homology.HomologicalComplex.Augmented
+import TauCeti.CategoryTheory.Abelian.LeftDerived
+import TauCeti.CategoryTheory.Abelian.LeftDerived.Additive
 import TauCeti.Algebra.Homology.Bifunctor.Augmentation
+public import Mathlib.CategoryTheory.Abelian.LeftDerived
 
 /-!
 # Left derived functors of a bifunctor from flat resolutions

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.SchottkyDouble.CollarProjection
-public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.DoubledBundle
+import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.SchottkyDouble.CollarProjection
+import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.DoubledBundle
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.ClosedDisc
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # A collar projection of the closed unit disc

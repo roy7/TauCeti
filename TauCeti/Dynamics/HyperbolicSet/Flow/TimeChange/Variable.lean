@@ -23,6 +23,8 @@ import TauCeti.Geometry.Manifold.MFDeriv.Parametric.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.LinearAlgebra.Submodule.Shear
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Variable time changes of hyperbolic sets of flows

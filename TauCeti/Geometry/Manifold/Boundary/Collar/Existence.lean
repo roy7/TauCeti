@@ -12,6 +12,10 @@ import TauCeti.Geometry.Manifold.Boundary.Depth
 import TauCeti.Geometry.Manifold.Boundary.BoundaryFlow.Basic
 import TauCeti.Geometry.Manifold.Boundary.BoundaryFlow.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.Boundary.OutwardExistence
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The smooth collar theorem

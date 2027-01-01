@@ -11,6 +11,7 @@ import TauCeti.RingTheory.Localization.AtPrime.FractionRing
 import TauCeti.RingTheory.Localization.Normal
 import TauCeti.RingTheory.PruferDomain.Localization
 import TauCeti.RingTheory.Valuation.ValuationRing.Overring
+import TauCeti.RingTheory.Valuation.ValuationRing.Criterion
 
 /-!
 # Overrings and integral closures of Prüfer domains

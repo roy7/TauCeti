@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Homotopy
-public import TauCeti.Geometry.Manifold.FixedPointIndex.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Homotopy
+import TauCeti.Geometry.Manifold.FixedPointIndex.Basic
 import TauCeti.Topology.Homotopy.LabelOpens
+public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Retract
 
 /-!
 # Signed counts of labelled fixed points along a homotopy

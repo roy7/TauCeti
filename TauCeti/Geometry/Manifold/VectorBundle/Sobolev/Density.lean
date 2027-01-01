@@ -6,19 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.Geometry.Manifold.PartitionOfUnity
-public import TauCeti.Analysis.Sobolev.Wkp.FiniteCover
+import TauCeti.Analysis.Sobolev.Wkp.FiniteCover
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.AEZeroOff
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Chart.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Chart.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Exponent
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SMul
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Transfer
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SMul
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Transfer
 import TauCeti.Analysis.Sobolev.Local.Coordinates
 import TauCeti.Analysis.Sobolev.Local.Wkp
 import TauCeti.Analysis.Sobolev.Wkp.MeyersSerrin
 import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Interior
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth sections are dense in `W^{k,p}(V)`, and extension by zero

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicTopology.Quasicategory.Nerve
 public import Mathlib.Tactic.Simproc.Factors
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.DescentIndex
+import TauCeti.RingTheory.Polynomial.Cyclotomic.DescentIndex
 
 /-!
 # Checks for the prime-chain index of cyclotomic descent

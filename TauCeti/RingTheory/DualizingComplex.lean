@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.Homology.DerivedCategory.DerivedHom
 public import TauCeti.Algebra.Homology.DerivedCategory.FiniteInjectiveDimension
 public import TauCeti.Algebra.Homology.DerivedCategory.Homology.In
-public import TauCeti.Algebra.Homology.DerivedCategory.HomFromProjective.Basic
+import TauCeti.Algebra.Homology.DerivedCategory.HomFromProjective.Basic
 public import TauCeti.Algebra.Homology.ModuleCat.KInjective
 public import Mathlib.Algebra.Category.FGModuleCat.Basic
 public import Mathlib.Algebra.Category.ModuleCat.Projective
@@ -18,6 +18,7 @@ import Mathlib.Algebra.Category.ModuleCat.Injective
 import TauCeti.Algebra.Category.FGModuleCat.Basic
 import TauCeti.Algebra.Homology.DerivedCategory.Homology.SingleShift
 import TauCeti.Algebra.Homology.ModuleCat.DerivedCategory.Generator
+import TauCeti.Algebra.Homology.DerivedCategory.TStructure
 
 /-!
 # Dualizing complexes over a commutative ring

@@ -7,6 +7,20 @@ module
 
 import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.SMul
 import TauCeti.CategoryTheory.FinitelyPresentedFunctor.ProjectiveCover
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import TauCeti.RingTheory.Finiteness.Nakayama.SMul
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Biproduct
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.CategoryTheory.Preadditive.Endomorphism
+import TauCeti.CategoryTheory.Linear.FullSubcategory
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
+import TauCeti.CategoryTheory.GrothendieckGroup.ProjectiveResolution
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Sum
+import TauCeti.Algebra.Category.FGModuleCat.Zero
+import TauCeti.Algebra.Homology.ShortComplex.Opposite
+import TauCeti.CategoryTheory.Preadditive.Mono
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.Limits.Shapes.Kernels
 
 /-!
 # Tests: a finitely presented functor on `proj ℤ` without a projective cover

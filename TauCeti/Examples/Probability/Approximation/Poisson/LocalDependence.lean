@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Approximation.Poisson.LocalDependence
+import TauCeti.Probability.Approximation.Poisson.LocalDependence
 public import TauCeti.Probability.RestrictedBoltzmannMachine.Examples
 import Mathlib.Analysis.Complex.ExponentialBounds
 import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
+public import TauCeti.Probability.Approximation.Poisson.ChenStein
 
 /-!
 # The terms `b₃` and `b₃′` in the theorem of Arratia, Goldstein and Gordon

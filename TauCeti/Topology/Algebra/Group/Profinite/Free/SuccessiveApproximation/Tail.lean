@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Group.List
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.SuccessiveApproximation.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Topology.Algebra.Group.Profinite.Free.SuccessiveApproximation.Basic
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.Burnside
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.BasisModification.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Comparison
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentralSeries
+import TauCeti.Topology.Algebra.Group.Profinite.Limit
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.GroupTheory.QuotientGroup.Basic
 
 /-!
 # Successive approximation of a relator carrying the `p`-power tails

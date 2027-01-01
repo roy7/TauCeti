@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.FockUnitary
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum.Components
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Diagonal
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
 
 /-!
 # Components of block diagonal real points

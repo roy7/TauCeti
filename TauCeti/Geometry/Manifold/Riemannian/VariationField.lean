@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Acceleration
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Variation
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Variation
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The transverse derivatives of the metric pairings along a variation

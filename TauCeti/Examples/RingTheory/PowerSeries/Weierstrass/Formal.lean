@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.PadicIntegers
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Formal
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Formal
 import Mathlib.RingTheory.PowerSeries.Inverse
 import TauCeti.NumberTheory.Padics.Basic
 import TauCeti.RingTheory.PowerSeries.Restricted
+public import TauCeti.RingTheory.PowerSeries.Weierstrass.DiscreteValuationRing
+public import TauCeti.RingTheory.PowerSeries.GaussNorm
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Formal and normed Weierstrass degrees over `ℤ_[p]`

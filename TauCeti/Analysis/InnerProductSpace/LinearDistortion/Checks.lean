@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearDistortion
-public import TauCeti.Analysis.InnerProductSpace.SingularValues.Planar
+import TauCeti.Analysis.InnerProductSpace.SingularValues.Planar
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Checks for the outer and inner distortion of a linear map

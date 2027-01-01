@@ -15,6 +15,9 @@ import TauCeti.RingTheory.Henselian.SmoothSection
 import TauCeti.RingTheory.Idempotents.Jacobson
 import TauCeti.RingTheory.Ideal.Quotient.Radical
 import TauCeti.RingTheory.Smooth.SeparablePoint
+import TauCeti.RingTheory.Henselian.Integral
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Finite algebras over henselian local rings

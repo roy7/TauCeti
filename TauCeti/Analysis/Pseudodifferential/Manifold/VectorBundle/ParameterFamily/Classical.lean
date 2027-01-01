@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Topology
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ParameterFamily
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Topology.Compact
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Powers of continuous families of elliptic pseudodifferential operators

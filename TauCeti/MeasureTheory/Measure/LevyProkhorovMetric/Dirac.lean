@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric
+import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric
+public import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
 
 /-!
 # Lévy–Prokhorov distance between point masses

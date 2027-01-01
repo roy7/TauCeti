@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Normalization
+import TauCeti.AlgebraicGeometry.Curves.Normalization
 public import TauCeti.AlgebraicGeometry.Curves.ProjectiveLine.Places
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RationallyFramed
+public import TauCeti.AlgebraicGeometry.Curves.ProjectiveLine.Basic
+public import TauCeti.RingTheory.Nagata
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Rationally framed line bundles of ideles on the projective line

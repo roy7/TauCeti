@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Nat.Choose.Multinomial
-public import TauCeti.Combinatorics.Matroid.CharacteristicPolynomial.Uniform
+import TauCeti.Combinatorics.Matroid.CharacteristicPolynomial.Uniform
 public import TauCeti.Combinatorics.Matroid.KazhdanLusztig.Existence
 import Mathlib.SetTheory.Cardinal.NatCard
 import TauCeti.Combinatorics.Matroid.KazhdanLusztig.ConstantCoeff
 import TauCeti.Data.Nat.Choose.Multinomial
+public import TauCeti.Combinatorics.Matroid.Uniform
 
 /-!
 # The Kazhdan–Lusztig polynomials of uniform matroids

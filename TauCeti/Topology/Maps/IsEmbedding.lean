@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Constructions
-public import TauCeti.Logic.Function.Basic
+import TauCeti.Logic.Function.Basic
 
 /-!
 # Embeddings onto the complement of a closed set

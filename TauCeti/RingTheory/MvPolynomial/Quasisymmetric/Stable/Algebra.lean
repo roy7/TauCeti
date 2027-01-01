@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Basic
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Algebra
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.DirectSum
+import TauCeti.Algebra.MvPolynomial.Rename
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The graded algebra of quasisymmetric functions

@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Shimura.ShimuraData.AdjointHodge
 import TauCeti.Algebra.Algebra.Tower
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Points
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
 
 /-!
 # The axiom SV1 for representations with weights `z₁` and `z₂`

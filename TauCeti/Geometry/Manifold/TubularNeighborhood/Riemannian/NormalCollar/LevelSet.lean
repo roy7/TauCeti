@@ -7,12 +7,19 @@ module
 
 public import TauCeti.Geometry.Manifold.RegularValue.Level.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.Along
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Unit
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.NormalCollar.Smooth
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.Unit
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.NormalCollar.Smooth
 import TauCeti.Analysis.Calculus.Deriv.LevelCrossing
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.RegularValue
 import TauCeti.Geometry.Manifold.Riemannian.Hessian.Geodesic
 import TauCeti.Geometry.Manifold.Riemannian.Immersion.LevelSet
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.Normed.Module.Normalize
 
 /-!
 # The normal exponential of a regular level set

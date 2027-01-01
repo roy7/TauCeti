@@ -16,6 +16,9 @@ import TauCeti.Geometry.Lie.Subgroup.PeriodLattice
 import TauCeti.Geometry.Lie.Subgroup.Torus.OrbitType
 import TauCeti.Geometry.Lie.Subgroup.Weyl.AdjointOrbit
 import TauCeti.Geometry.Symplectic.Coadjoint.Height.Length
+import TauCeti.Geometry.Lie.Adjoint.Representation.Stabilizer
+import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Integral normal vectors in a maximal torus

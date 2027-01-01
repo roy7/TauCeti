@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Integral.Basic
-public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.OrthogonalBasis
+import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.OrthogonalBasis
 import Mathlib.Topology.Order.Compact
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Closed
 
 /-!
 # Compact orthogonal subgroups containing coordinate reflections

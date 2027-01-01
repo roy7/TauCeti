@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 public import Mathlib.Data.Fintype.Card
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 public import TauCeti.Data.Finset.Laminar
 import TauCeti.Combinatorics.SimpleGraph.Maps
 import TauCeti.Data.Sym.Sym2

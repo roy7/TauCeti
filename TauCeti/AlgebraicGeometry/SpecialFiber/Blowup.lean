@@ -12,6 +12,9 @@ import TauCeti.AlgebraicGeometry.Blowup.Regular
 import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Order
 import TauCeti.RingTheory.DiscreteValuationRing.LocalOrder
 import TauCeti.RingTheory.RegularLocalRing.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Special-fibre multiplicities of a point blowup

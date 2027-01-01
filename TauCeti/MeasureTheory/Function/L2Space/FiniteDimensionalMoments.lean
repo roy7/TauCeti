@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Dual.Lemmas
-public import TauCeti.MeasureTheory.Function.L2Space.BilinForm
+import TauCeti.MeasureTheory.Function.L2Space.BilinForm
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Moment representation on finite-dimensional function spaces

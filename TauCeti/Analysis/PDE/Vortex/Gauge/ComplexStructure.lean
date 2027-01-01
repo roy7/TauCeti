@@ -9,7 +9,9 @@ public import TauCeti.Analysis.PDE.Vortex.FieldSpace
 public import TauCeti.Analysis.PDE.Vortex.Gauge.Symbol
 public import TauCeti.Analysis.PDE.Vortex.PrincipalPart
 public import TauCeti.Analysis.PDE.Vortex.Sobolev.Realization
-public import TauCeti.Geometry.Symplectic.AlmostComplex.Lp
+import TauCeti.Geometry.Symplectic.AlmostComplex.Lp
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The gauge-fixed vortex operator is complex linear

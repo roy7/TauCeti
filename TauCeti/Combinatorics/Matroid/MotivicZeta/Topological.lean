@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.Matroid.Minor.Contract
-public import TauCeti.Combinatorics.Matroid.Flat.Lattice
+import TauCeti.Combinatorics.Matroid.Flat.Lattice
 public import TauCeti.Combinatorics.Matroid.MotivicZeta.FlagExpansion
 public import TauCeti.RingTheory.PowerSeries.TopologicalSpecialization
 import Mathlib.Algebra.BigOperators.Field

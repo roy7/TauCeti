@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Surface.Revolution.Geodesic
+import TauCeti.Geometry.Manifold.Riemannian.Surface.Revolution.Geodesic
 public import Mathlib.Analysis.Calculus.Deriv.Prod
+public import TauCeti.Geometry.Manifold.Riemannian.Surface.Revolution.Metric
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Cylindrical geodesics and planar polar coordinates

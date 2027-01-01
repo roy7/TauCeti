@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.AdmissibleData
 public import TauCeti.NumberTheory.ThetaLift.LiftDiagram
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Row.Budget
 import TauCeti.NumberTheory.ThetaLift.LiftDiagram.BoxCount
+import TauCeti.Combinatorics.Young.Diagram
 
 /-!
 # Box budget for admissible theta-lift diagrams

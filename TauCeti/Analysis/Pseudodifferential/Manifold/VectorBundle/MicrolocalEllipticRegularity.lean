@@ -6,13 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.CharacteristicSet
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Microlocality
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Microlocality
 import TauCeti.Analysis.InnerProductSpace.Dual
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Symbol.Quantization
-import TauCeti.Analysis.Pseudodifferential.ProperSupport.Adjoint
+public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Adjoint
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart.Frequency
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.ComplexLinear
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Distribution
+import TauCeti.Analysis.Pseudodifferential.ProperSupport.Microlocality
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.ChangeOfVariables
+import TauCeti.Analysis.Distribution.WaveFrontSet.ChangeOfVariables
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Localization
+import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
+import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Microlocal elliptic regularity and elliptic test operators between bundles

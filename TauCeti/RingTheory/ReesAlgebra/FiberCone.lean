@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
-public import TauCeti.RingTheory.ReesAlgebra.Reduction
+import TauCeti.RingTheory.ReesAlgebra.Reduction
 
 import Mathlib.RingTheory.MvPolynomial.Tower
 import Mathlib.RingTheory.Nakayama
@@ -16,6 +16,8 @@ import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 import TauCeti.RingTheory.Finiteness.Range
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Congruence
+public import TauCeti.RingTheory.Ideal.Reduction
+public import TauCeti.RingTheory.ReesAlgebra.Grading
 
 /-!
 # Reductions through the fibre cone

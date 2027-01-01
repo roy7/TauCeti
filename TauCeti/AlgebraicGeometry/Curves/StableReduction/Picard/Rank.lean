@@ -10,6 +10,7 @@ public import Mathlib.LinearAlgebra.FreeModule.PID
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Picard.Basic
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 import TauCeti.LinearAlgebra.Span.Primitive
+import TauCeti.LinearAlgebra.Matrix.Connected
 
 /-!
 # Rank of the Picard group of a numerical type

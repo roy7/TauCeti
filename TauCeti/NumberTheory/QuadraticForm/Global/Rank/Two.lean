@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.QuadraticForm.Global.Classification
+import TauCeti.NumberTheory.QuadraticForm.Global.Classification
 import TauCeti.NumberTheory.QuadraticForm.Global.CorrectionPlanes
 import TauCeti.NumberTheory.QuadraticForm.Global.ProductFormula
 import TauCeti.NumberTheory.QuadraticForm.Global.SignPrescription
+public import TauCeti.NumberTheory.QuadraticForm.Global.LocalRealization
+public import TauCeti.NumberTheory.QuadraticForm.Global.FormInvariants
+import TauCeti.FieldTheory.SquareClassGroup.Real
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Realization of binary global invariant systems

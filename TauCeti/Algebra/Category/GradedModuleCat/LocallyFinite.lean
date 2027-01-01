@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.Free
-public import TauCeti.Algebra.Category.GradedModuleCat.Shift
+import TauCeti.Algebra.Category.GradedModuleCat.Free
+import TauCeti.Algebra.Category.GradedModuleCat.Shift
 import TauCeti.Algebra.Module.GradedModule.Finite.Basic
 import TauCeti.Algebra.Module.GradedModule.HomogeneousGenerators
+public import TauCeti.Algebra.Category.GradedModuleCat.Basic
+public import Mathlib.CategoryTheory.Preadditive.Projective.Basic
+public import Mathlib.RingTheory.GradedAlgebra.Basic
 
 /-!
 # Finitely generated graded modules over locally finite graded algebras

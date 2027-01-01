@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Cyclotomic.Tower
-public import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import TauCeti.Topology.Algebra.ContinuousMulEquiv
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
 
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.Algebra.Group.ClosedSubgroup
 import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The cyclotomic tower character and principal units

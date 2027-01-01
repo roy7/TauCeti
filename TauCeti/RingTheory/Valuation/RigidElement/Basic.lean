@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Algebra.Field.Basic
 public import Mathlib.Algebra.Group.Subgroup.Lattice
-public import TauCeti.Algebra.Group.Submonoid.OfUnits
+import TauCeti.Algebra.Group.Submonoid.OfUnits
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.IntervalCases
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
+public import Mathlib.Algebra.Group.Submonoid.Units
 
 /-!
 # Rigid elements

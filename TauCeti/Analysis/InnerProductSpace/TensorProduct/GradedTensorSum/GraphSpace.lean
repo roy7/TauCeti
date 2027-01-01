@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.Basic
-public import TauCeti.Analysis.InnerProductSpace.TensorProduct.GraphSpace
+import TauCeti.Analysis.InnerProductSpace.TensorProduct.GraphSpace
 import TauCeti.Analysis.InnerProductSpace.TensorProduct.Completion.Equiv
+public import TauCeti.Analysis.Normed.Operator.LinearPMap.GraphSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The graph domain of the graded tensor sum

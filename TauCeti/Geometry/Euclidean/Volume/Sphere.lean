@@ -8,8 +8,8 @@ module
 public import Mathlib.MeasureTheory.Constructions.HaarToSphere
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 public import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
-public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
-public import TauCeti.MeasureTheory.Function.AreaFormula.Basic
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import TauCeti.MeasureTheory.Function.AreaFormula.Basic
 
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 import TauCeti.Analysis.Calculus.FDeriv.Norm
@@ -18,6 +18,7 @@ import TauCeti.Analysis.SpecialFunctions.Pow.Integral
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
 import TauCeti.MeasureTheory.Integral.Bochner.CauchySchwarz
 import TauCeti.Topology.MetricSpace.EBall
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # Hausdorff measure of spheres

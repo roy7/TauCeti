@@ -7,6 +7,11 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.LFunction.EulerProduct
 import TauCeti.Analysis.SpecialFunctions.Pow.EulerFactor
+import TauCeti.NumberTheory.LSeries.EulerProduct
+import TauCeti.NumberTheory.ModularForms.LFunction.Basic
+import TauCeti.NumberTheory.LSeries.Term
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Removing Euler factors from a modular L-function

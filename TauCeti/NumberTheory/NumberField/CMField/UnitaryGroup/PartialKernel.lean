@@ -11,6 +11,7 @@ import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.Algebra.Group.Units.Countable
 import TauCeti.Data.Matrix.Countable
 import TauCeti.NumberTheory.NumberField.Countable
+import Mathlib.Topology.Algebra.Group.Units
 
 /-!
 # Partial automorphic kernels on adelic unitary groups

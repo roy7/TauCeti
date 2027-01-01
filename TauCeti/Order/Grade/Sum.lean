@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Grade
+import TauCeti.Order.Grade
 public import TauCeti.Order.Sum.Cover
 import TauCeti.Order.Grade.Height
+public import Mathlib.Order.Grade
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Gradings of disjoint and ordinal sums

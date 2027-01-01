@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.BaseChange
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Weight
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.CM
+import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Residue.Basic
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Residue.Level
 
 /-!
 # Tame local components of a norm-one pullback

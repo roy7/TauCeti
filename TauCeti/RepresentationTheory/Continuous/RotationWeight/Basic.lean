@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Trigonometric.MatrixFinTwo.Basic
 public import TauCeti.Geometry.Lie.Exponential.Units.Basic
-public import TauCeti.RepresentationTheory.Continuous.Basic
+import TauCeti.RepresentationTheory.Continuous.Basic
 public import TauCeti.RepresentationTheory.WeightSpace
+public import Mathlib.RepresentationTheory.Continuous.Basic
 
 /-!
 # Weight spaces of representations of `SL(2, ℝ)` under the rotations

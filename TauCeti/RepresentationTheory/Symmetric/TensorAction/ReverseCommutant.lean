@@ -5,9 +5,10 @@ Authors: Claude Code
 -/
 module
 
-public import TauCeti.RepresentationTheory.Symmetric.TensorAction.DoubleCentralizer
+import TauCeti.RepresentationTheory.Symmetric.TensorAction.DoubleCentralizer
 public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Hecke
 public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Right
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The commutant of the Schur algebra on tensor space

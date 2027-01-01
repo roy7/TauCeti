@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.WeightedSampleTotal
-public import TauCeti.GroupTheory.DoubleCoset.ClassSum
-public import TauCeti.RepresentationTheory.HeckeOperator.WeightedTrace
+import TauCeti.GroupTheory.DoubleCoset.ClassSum
+import TauCeti.RepresentationTheory.HeckeOperator.WeightedTrace
+public import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
+public import Mathlib.RepresentationTheory.Coinduced
+public import Mathlib.LinearAlgebra.Trace
+import TauCeti.GroupTheory.Coset.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Twisted traces of Hecke operators as sample totals

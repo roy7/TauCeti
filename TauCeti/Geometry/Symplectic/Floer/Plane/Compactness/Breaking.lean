@@ -5,11 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.End
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.LimitOrbit
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Regularity
+import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.End
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.LimitOrbit
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Regularity
 import TauCeti.Geometry.Symplectic.Floer.Plane.End.Data
 import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.CompactSet
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+public import TauCeti.Analysis.Complex.RealChart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.ContMDiff.Prod
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Floer cylinder breaking off at the end of PSS planes in a closed manifold

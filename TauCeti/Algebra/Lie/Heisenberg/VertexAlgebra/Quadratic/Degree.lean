@@ -6,9 +6,12 @@ Authors: jcguu95
 -- Prepared by jcguu95@gmail.com, aided by Muse Spark, Codex, Claude.
 module
 
-public import TauCeti.Algebra.Lie.Heisenberg.VertexAlgebra.Quadratic.Contraction
+import TauCeti.Algebra.Lie.Heisenberg.VertexAlgebra.Quadratic.Contraction
 public import TauCeti.Algebra.Lie.Heisenberg.Fock.Grading
 public import TauCeti.Algebra.Lie.Heisenberg.Fock.Quadratic.Defs
+public import TauCeti.Algebra.Lie.Heisenberg.VertexAlgebra.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The first quadratic coefficient and creation-weight eigenvalues

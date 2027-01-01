@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Reducing
-public import TauCeti.RepresentationTheory.Continuous.Basic
+import TauCeti.RepresentationTheory.Continuous.Basic
 public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
-public import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Invariants
+public import Mathlib.RepresentationTheory.Invariants
 
 /-!
 # Invariant vectors of a finite unitary group action reduce equivariant operators

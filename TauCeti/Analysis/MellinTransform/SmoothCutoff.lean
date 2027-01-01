@@ -10,6 +10,7 @@ import TauCeti.Analysis.MellinTransform.Decay
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
 import TauCeti.MeasureTheory.Measure.Haar.MultHaar
 import TauCeti.Topology.Instances.Real.TSupport
+import TauCeti.Analysis.MellinTransform.Basic
 
 /-!
 # Delta spikes and smoothed cutoffs for the measure `dx/x`

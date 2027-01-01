@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Monoidal.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Dual
-public import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Basic
-public import TauCeti.AlgebraicGeometry.VectorBundle.OpenCover
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Monoidal.Basic
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Dual
+import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Basic
+import TauCeti.AlgebraicGeometry.VectorBundle.OpenCover
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
+public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Basic
 
 /-!
 # Dualizable quasicoherent sheaves are finite locally free

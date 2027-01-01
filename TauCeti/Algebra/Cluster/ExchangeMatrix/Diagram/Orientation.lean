@@ -17,6 +17,7 @@ import Mathlib.Data.ZMod.Defs
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
+import TauCeti.Combinatorics.SimpleGraph.Acyclic
 
 /-!
 # Chordless cycles and orientations of acyclic exchange diagrams

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.E7.Minuscule.Carrier
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Weyl.RankOne
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Rank-one Weyl products in the E₇ minuscule carrier

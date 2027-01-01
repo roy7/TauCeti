@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Bialgebra.Hom
-public import TauCeti.Algebra.Bialgebra.Primitive
+import TauCeti.Algebra.Bialgebra.Primitive
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
+public import Mathlib.RingTheory.Bialgebra.Primitive
+public import TauCeti.RingTheory.DividedPowers.Associative
+public import TauCeti.Algebra.Module.Rat
+public import Mathlib.RingTheory.Binomial
 
 /-!
 # The bialgebra structure on a universal enveloping algebra

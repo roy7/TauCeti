@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.AddCircle
-public import TauCeti.AlgebraicTopology.Singular.Kunneth.Sphere
+import TauCeti.AlgebraicTopology.Singular.Kunneth.Sphere
 import TauCeti.AlgebraicTopology.Cohomology.AddCircle
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 
 /-!
 # The homology of `(ℝ / pℤ) × B`

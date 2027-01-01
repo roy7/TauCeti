@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Morse.Boundary.Broken.Sign
 public import TauCeti.Geometry.Manifold.Morse.Boundary.WittenIntegral
 import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient.Differential
 import TauCeti.Data.Set.Card
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Witten integral of a closed one-form is a Morse cocycle

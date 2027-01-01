@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.AlgebraMap
-public import TauCeti.RingTheory.FormalGroup.SymmetricCocycle.Classification
+import TauCeti.RingTheory.FormalGroup.SymmetricCocycle.Classification
+public import TauCeti.RingTheory.FormalGroup.SymmetricCocycle.Basic
 
 /-!
 # Symmetric 2-cocycles over rings with `2 = 0`

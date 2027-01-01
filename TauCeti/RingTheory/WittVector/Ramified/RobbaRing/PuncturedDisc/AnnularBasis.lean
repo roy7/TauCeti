@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Ultra.Mul
+import TauCeti.Analysis.Matrix.Ultra.Mul
 public import TauCeti.RingTheory.WittVector.Ramified.IntervalRing.Boundary
 public import TauCeti.RingTheory.WittVector.Ramified.RobbaRing.PuncturedDisc.Basic
 
@@ -16,6 +16,8 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 import TauCeti.RingTheory.WittVector.Ramified.RobbaRing.PuncturedDisc.Integral
 import TauCeti.Topology.Instances.Matrix
 import TauCeti.Topology.MetricSpace.Ultra.Completion
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Extending a Frobenius matrix to a punctured disc after a change of basis over an annulus

@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Cyclotomic.Galois
-public import TauCeti.NumberTheory.JacobiSum.Cubic
+import TauCeti.NumberTheory.JacobiSum.Cubic
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.RootsOfUnity
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.Three.Primary
-public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.JacobiSum
+import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.JacobiSum
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Three.Basic
+public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.Basic
+public import Mathlib.NumberTheory.JacobiSum.Basic
 
 /-!
 # The Jacobi sum of the cubic residue symbol

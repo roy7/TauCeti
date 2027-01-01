@@ -12,6 +12,8 @@ import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.OpenSubgroup
 import TauCeti.FieldTheory.IntermediateField.Adjoin.AlgebraicClosure
 import TauCeti.FieldTheory.IsAlgClosed.Automorphism
 import TauCeti.FieldTheory.Separable.AlgHom
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.FieldTheory.Galois.FixedField
 
 /-!
 # Drinfeld's lemma for the Frobenius–Weil group

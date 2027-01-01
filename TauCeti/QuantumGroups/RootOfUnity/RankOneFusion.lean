@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Semisimple.GrothendieckRing
-public import TauCeti.QuantumGroups.QuantumInteger.ClebschGordan
+import TauCeti.QuantumGroups.QuantumInteger.ClebschGordan
 public import TauCeti.RepresentationTheory.ModularData.TypeA1
 import Mathlib.RingTheory.Adjoin.Polynomial.Basic
+import TauCeti.CategoryTheory.Linear.Biproduct
+public import TauCeti.QuantumGroups.QuantumInteger.Chebyshev
 
 /-!
 # Rank-one fusion from tensoring with the standard object

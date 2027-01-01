@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Group.Smooth
-public import TauCeti.RingTheory.Smooth.GeometricallyReduced
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.FiniteType
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.GeometricallyReduced
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Smooth
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.FiniteType
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.GeometricallyReduced
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Smooth
 import Mathlib.Algebra.Field.ULift
 import TauCeti.Algebra.AlgebraicGroup.GeometricallyReduced.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.GeometricallyReduced.CommHopfAlgCat
+public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
 
 /-!
 # Smoothness and geometric reducedness of affine groups

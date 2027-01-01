@@ -6,7 +6,9 @@ Authors: Codex
 module
 
 public import Mathlib.LinearAlgebra.Unimodular
-public import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
+import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Basic
+public import Mathlib.RingTheory.HopfAlgebra.Basic
 
 /-!
 # Matrix coefficients of a unimodular vector

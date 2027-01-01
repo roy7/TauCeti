@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Octonion.Normalizer
+import TauCeti.Algebra.Octonion.Normalizer
 public import TauCeti.RepresentationTheory.ClassicalGroups.Restriction
 public import TauCeti.GroupTheory.SemidirectProduct.CyclicTwo
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.SignedReversal
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.SignedReversal
 import TauCeti.Data.ZMod.Two
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Normalizer
 import TauCeti.RepresentationTheory.Dual
 import TauCeti.RepresentationTheory.Invariants
 import TauCeti.RepresentationTheory.Irreducible.Dual
+public import TauCeti.Algebra.Octonion.Stabilizer
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Basic
+import TauCeti.Data.ZMod.MonoidHomEquiv
 
 /-!
 # Centralizers of subgroups of the long-root `SL₃` in split `G₂`

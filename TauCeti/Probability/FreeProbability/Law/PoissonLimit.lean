@@ -7,10 +7,14 @@ module
 
 public import TauCeti.Probability.Distributions.FreePoisson.Basic
 public import TauCeti.Probability.FreeProbability.Law.AdditiveConvolution
-public import TauCeti.Probability.FreeProbability.Law.Convergence
-public import TauCeti.Probability.FreeProbability.PoissonLimit
+import TauCeti.Probability.FreeProbability.Law.Convergence
+import TauCeti.Probability.FreeProbability.PoissonLimit
 import TauCeti.MeasureTheory.Integral.Bochner.Set
 import TauCeti.Probability.Distributions.FreePoisson.Moments
+import TauCeti.Probability.FreeProbability.Law.Realization
+import TauCeti.Probability.Moments.WeakConvergence
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Weak convergence in the free Poisson limit theorem

@@ -7,13 +7,18 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 public import TauCeti.Examples.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Finite
-public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.ChangeOfMeasure
-public import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Invariance
-public import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Symmetry
+import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.ChangeOfMeasure
+import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Invariance
+import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Symmetry
 public import TauCeti.MeasureTheory.Measure.Count.AbsolutelyContinuous
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Measure.AbsolutelyContinuous
 import TauCeti.MeasureTheory.Measure.Decomposition.Lebesgue
+public import TauCeti.MeasureTheory.Function.Lp.AbsolutelyContinuous
+public import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.CompletelyBounded
+import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Transpose
+public import TauCeti.MeasureTheory.Function.RnDerivL2Isometry
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Examples: Schur multipliers under changes of the measure

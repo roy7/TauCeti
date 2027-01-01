@@ -8,11 +8,14 @@ module
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.AdjointComp
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Green
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.HilbertComplex.Basic
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProdL2
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProdL2
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint
 
 import TauCeti.LinearAlgebra.LinearPMap.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.CompactResolvent
+import TauCeti.Topology.Algebra.Module.LinearPMap.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
 
 /-!
 # The Laplacian of a Hilbert complex

@@ -8,10 +8,11 @@ module
 public import TauCeti.Analysis.Fourier.STFT.Localization.Trace
 public import TauCeti.Analysis.Fourier.STFT.Weyl.Basic
 public import TauCeti.MeasureTheory.Function.Lp.Convolution.Basic
-public import TauCeti.MeasureTheory.Measure.Haar.Prod.Basic
+import TauCeti.MeasureTheory.Measure.Haar.Prod.Basic
 import TauCeti.Analysis.Convolution.Pairing
 import TauCeti.Analysis.Convolution.Young
 import TauCeti.Analysis.Fourier.STFT.Weyl.Translation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Weyl symbol of a localization operator

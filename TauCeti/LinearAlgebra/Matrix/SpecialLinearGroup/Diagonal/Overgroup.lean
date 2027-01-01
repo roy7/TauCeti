@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Borel
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Monomial
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Monomial
 import TauCeti.GroupTheory.DoubleCoset.Generation
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ModularGroup
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Monomial
 
 /-!
 # Subgroups of `SL₂` containing the diagonal torus

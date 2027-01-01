@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.Macaulay.Operators
+import TauCeti.Combinatorics.Enumerative.Macaulay.Operators
 public import Mathlib.Order.Filter.AtTopBot.Basic
+public import TauCeti.Combinatorics.Enumerative.Macaulay.Expansion
 
 /-!
 # Gotzmann representations and maximal growth

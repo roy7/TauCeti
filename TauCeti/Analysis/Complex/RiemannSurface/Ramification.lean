@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Basic
 public import Mathlib.Topology.DiscreteSubset
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The ramification divisor of a finite holomorphic map

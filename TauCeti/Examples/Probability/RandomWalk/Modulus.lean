@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomWalk.Modulus
+import TauCeti.Probability.RandomWalk.Modulus
 import TauCeti.Probability.Distributions.Rademacher.Basic
 import TauCeti.Probability.Independence.InfinitePi
 

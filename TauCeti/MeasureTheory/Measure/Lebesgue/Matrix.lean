@@ -10,7 +10,7 @@ public import TauCeti.LinearAlgebra.Matrix.CornerBlockSucc
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 public import Mathlib.Data.Matrix.ColumnRowPartitioned
 public import Mathlib.LinearAlgebra.Matrix.RowCol
-public import TauCeti.Data.Matrix.ColumnRowPartitioned
+import TauCeti.Data.Matrix.ColumnRowPartitioned
 public import TauCeti.Topology.Instances.Matrix
 public import Mathlib.Algebra.Star.UnitaryStarAlgAut
 public import Mathlib.LinearAlgebra.UnitaryGroup

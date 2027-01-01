@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Dense
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Dense
+public import TauCeti.AlgebraicTopology.Singular.Cubical.ChainComplex
+public import Mathlib.Topology.Category.TopPair
+public import Mathlib.Geometry.Manifold.ChartedSpace
+public import Mathlib.Algebra.Homology.HomologicalComplexLimits
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Top-dimensional cubical classes are determined along a dense union

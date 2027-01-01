@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Reindex
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Reindex
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Basic
+import TauCeti.NumberTheory.ModularForms.Basic
 
 /-!
 # The slash sum of an invariant function depends only on the double coset

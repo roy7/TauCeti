@@ -8,10 +8,12 @@ module
 public import TauCeti.AlgebraicTopology.Quasicategory.Cartesian.Basic
 public import TauCeti.AlgebraicTopology.SimplicialSet.Fiber
 public import TauCeti.AlgebraicTopology.SimplicialSet.Op
-public import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
+import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
 import TauCeti.AlgebraicTopology.SimplicialSet.CompStruct
 import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Component
 import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.OfEdge
+import TauCeti.AlgebraicTopology.Quasicategory.InnerFibration
+import TauCeti.AlgebraicTopology.SimplicialSet.Horn
 
 /-!
 # CoCartesian edges and coCartesian fibrations

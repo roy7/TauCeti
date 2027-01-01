@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.DoubleCoset.ClassSum
-public import TauCeti.RepresentationTheory.Compact.Intertwiner.Branching
+import TauCeti.RepresentationTheory.Compact.Intertwiner.Branching
+public import TauCeti.RepresentationTheory.Compact.MatrixCoefficient
 
 /-!
 # Petersson pairings after restriction of type

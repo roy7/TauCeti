@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.L1Space.Integrable
-public import TauCeti.Geometry.Manifold.DifferentialForm.Chart
-public import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Support
+import TauCeti.MeasureTheory.Function.L1Space.Integrable
+import TauCeti.Geometry.Manifold.DifferentialForm.Chart
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Support
 public import Mathlib.MeasureTheory.Function.Jacobian
 import TauCeti.Geometry.Manifold.ExtChartAt.Integral
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
+public import TauCeti.Geometry.Manifold.DifferentialForm.ExtDeriv
 
 /-!
 # Signed top-form integrals in preferred charts

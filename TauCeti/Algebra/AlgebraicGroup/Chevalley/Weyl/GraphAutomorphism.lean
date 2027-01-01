@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Perfect
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Perfect
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.GraphAutomorphism
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Quotient
-public import TauCeti.GroupTheory.FixedSubgroup.Torus
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Quotient
+import TauCeti.GroupTheory.FixedSubgroup.Torus
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Transport
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Weyl
+import TauCeti.GroupTheory.FixedSubgroup.Lang
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
 
 /-!
 # Graph automorphisms on the Weyl subgroup and fixed Weyl representatives

@@ -11,6 +11,7 @@ public import TauCeti.Dynamics.TwistMap.OpenStrip.InvariantGraph
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import TauCeti.Dynamics.Billiard.TwistLift
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Invariant graphs of the billiard map are Lipschitz

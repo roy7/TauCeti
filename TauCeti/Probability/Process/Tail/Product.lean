@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Constructions.Cylinder.Events
+import TauCeti.MeasureTheory.Constructions.Cylinder.Events
 public import TauCeti.Probability.Process.Tail.Basic
 public import Mathlib.Probability.Process.Filtration
 

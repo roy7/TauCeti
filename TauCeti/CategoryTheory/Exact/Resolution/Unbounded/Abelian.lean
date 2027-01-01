@@ -7,7 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Exact.Resolution.Unbounded.Basic
 public import TauCeti.CategoryTheory.Abelian.Projective.Resolution
-public import TauCeti.Algebra.Homology.ChainComplex.Exact
+import TauCeti.Algebra.Homology.ChainComplex.Exact
 
 /-!
 # Relative projective resolutions in an abelian category

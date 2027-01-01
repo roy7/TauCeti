@@ -8,10 +8,12 @@ module
 public import TauCeti.Algebra.GroupAction.DiagonalOrbits
 public import TauCeti.AlgebraicTopology.Singular.MinimalGenus
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient
-public import TauCeti.Geometry.Manifold.GroupAction.LocallyFree.Exponent
-public import TauCeti.Topology.Algebra.ProperAction.Basic
-public import TauCeti.Topology.Covering.BalancedProduct.Basic
+import TauCeti.Geometry.Manifold.GroupAction.LocallyFree.Exponent
+import TauCeti.Topology.Algebra.ProperAction.Basic
+import TauCeti.Topology.Covering.BalancedProduct.Basic
 public import TauCeti.Topology.VectorBundle.Associated.Circle.Character.OrbitSpace
+import TauCeti.Geometry.Lie.Interior
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Rational first Chern classes of orbit spaces read on bundles of orbits

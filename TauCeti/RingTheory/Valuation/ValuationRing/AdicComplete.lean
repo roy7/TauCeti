@@ -7,8 +7,16 @@ module
 
 public import Mathlib.RingTheory.Localization.AtPrime.Basic
 public import Mathlib.RingTheory.Valuation.ValuationRing
-public import TauCeti.RingTheory.AdicCompletion.BoundedQuotient
+import TauCeti.RingTheory.AdicCompletion.BoundedQuotient
 import TauCeti.RingTheory.Valuation.ValuationRing.Basic
+public import Mathlib.RingTheory.AdicCompletion.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Localizations of adically complete valuation rings

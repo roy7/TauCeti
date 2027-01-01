@@ -14,6 +14,7 @@ import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 
 /-!
 # The homotopy operator on forms on a cylinder `M × [0, 1]`

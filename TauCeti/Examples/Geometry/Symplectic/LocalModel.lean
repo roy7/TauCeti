@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Model
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Circle
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Circle
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Checks: the Marle–Guillemin–Sternberg model with trivial and with full stabilizer

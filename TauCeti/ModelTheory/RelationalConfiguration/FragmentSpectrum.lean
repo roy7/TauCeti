@@ -8,13 +8,19 @@ module
 public import TauCeti.ModelTheory.Infinitary.FirstOrderImage
 public import TauCeti.ModelTheory.ModelExistence.FragmentType
 public import TauCeti.ModelTheory.RelationalConfiguration.ModelsOf
-public import TauCeti.ModelTheory.RelationalConfiguration.Separation
+import TauCeti.ModelTheory.RelationalConfiguration.Separation
 public import Mathlib.SetTheory.Cardinal.Continuum
 import Mathlib.SetTheory.Cardinal.Ordinal
 import TauCeti.Data.Setoid.Basic
 import TauCeti.ModelTheory.Scott.Formula
 import TauCeti.SetTheory.Cardinal.AlephOne
 import TauCeti.SetTheory.Descriptive.Silver
+public import TauCeti.ModelTheory.RelationalConfiguration.BackAndForth
+public import TauCeti.SetTheory.Descriptive.Antichain
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Fragment type spectra of relational configurations

@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.WeilDeligne.Exponential
 public import TauCeti.RepresentationTheory.WeilDeligne.Local.Basic
 public import Mathlib.Analysis.Normed.Module.Basic
 import TauCeti.NumberTheory.GaloisRepresentation.GrothendieckMonodromy
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # `ℓ`-adic representations of the Weil group and Weil–Deligne parameters

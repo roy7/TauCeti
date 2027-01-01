@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Holder.IteratedCovariantDerivative
-public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Little.ParallelTransport
+import TauCeti.Geometry.Manifold.VectorBundle.Holder.IteratedCovariantDerivative
+import TauCeti.Geometry.Manifold.VectorBundle.Holder.Little.ParallelTransport
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ContinuousMultilinearMap
 import TauCeti.Geometry.Manifold.VectorBundle.Holder.Little.Atlas
 import TauCeti.Geometry.Manifold.VectorBundle.Holder.Little.Characterization
 import TauCeti.Geometry.Manifold.VectorBundle.Holder.Little.CovariantDerivative
 import TauCeti.Topology.VectorBundle.Riemannian.ContinuousMultilinearMap
+public import TauCeti.Geometry.Manifold.VectorBundle.Holder.ParallelTransport
+import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.IteratedCovariantDerivative
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.IteratedCovariantDerivative
+public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Little.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.ContinuousMultilinearMap
 
 /-!
 # Little Hölder sections through iterated covariant derivatives

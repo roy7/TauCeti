@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Data.Fin.Tuple.NatAntidiagonal
 public import Mathlib.Order.PiLex
-public import TauCeti.Algebra.BigOperators.Pi
-public import TauCeti.Data.Finset.Sort
+import TauCeti.Algebra.BigOperators.Pi
+import TauCeti.Data.Finset.Sort
 public import TauCeti.LinearAlgebra.Projectivization.ZeroLocus
+public import TauCeti.LinearAlgebra.Projectivization.Basic
 
 /-!
 # The Veronese map of projective space

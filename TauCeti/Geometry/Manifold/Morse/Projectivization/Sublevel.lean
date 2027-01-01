@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Perfect
+import TauCeti.Geometry.Manifold.Morse.Perfect
 public import TauCeti.Geometry.Manifold.Morse.Projectivization
 public import TauCeti.Topology.CWComplex.Classical.ComplexProjective
 public import TauCeti.Topology.CWComplex.Classical.RealProjective.Basic
-public import TauCeti.Topology.Homotopy.DeformationRetract
+import TauCeti.Topology.Homotopy.DeformationRetract
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import TauCeti.Analysis.Normed.Group.Basic
 import TauCeti.LinearAlgebra.Dimension.Pi
 import TauCeti.Topology.Algebra.Projectivization
+public import TauCeti.AlgebraicTopology.Singular.BettiNumber
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sublevels of the moment function on projective space

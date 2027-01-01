@@ -13,13 +13,17 @@ public import Mathlib.CategoryTheory.Endomorphism
 public import Mathlib.RingTheory.Flat.Basic
 public import Mathlib.RingTheory.RingHom.FaithfullyFlat
 
-public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
-public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Point.Action
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Point.Action
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Product
 public import TauCeti.Algebra.Bialgebra.BaseChange
 public import TauCeti.Algebra.Category.CommAlgCat.RestrictScalars
-public import TauCeti.Algebra.Group.Subgroup.FiniteRange
+import TauCeti.Algebra.Group.Subgroup.FiniteRange
+public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
+public import TauCeti.Algebra.AlgebraicGroup.PointsFunctor
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Base change of commutative Hopf algebras

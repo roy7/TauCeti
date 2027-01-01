@@ -7,7 +7,11 @@ module
 
 import Mathlib.Data.ZMod.Basic
 public import Mathlib.Topology.Instances.ZMod
-public import TauCeti.Topology.Constructions.SmallSupport
+import TauCeti.Topology.Constructions.SmallSupport
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
+public import Mathlib.Topology.Constructions
+public import Mathlib.Logic.Small.Defs
 
 /-!
 # Small support in the large binary cube

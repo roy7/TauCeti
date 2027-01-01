@@ -7,14 +7,16 @@ module
 
 public import Mathlib.Geometry.Manifold.IsManifold.ExtChartAt
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.LinearExtension.Basic
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.ChartedSpace
-public import TauCeti.Geometry.Manifold.PLGroupoid.Transition
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.ChartedSpace
+import TauCeti.Geometry.Manifold.PLGroupoid.Transition
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Coordinates
 import TauCeti.Analysis.Convex.Combination
 import TauCeti.Analysis.Convex.StdSimplex.Faces
 import TauCeti.Topology.Closure
 import TauCeti.Topology.OpenPartialHomeomorph.Constructions
 import TauCeti.Topology.PL.Inverse
+public import TauCeti.Geometry.Manifold.PLGroupoid.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Basic
 
 /-!
 # PL atlases from linear vertex-star charts

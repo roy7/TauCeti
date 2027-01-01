@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.LocallyConvex.WeakDual.Annihilator
+import TauCeti.Analysis.LocallyConvex.WeakDual.Annihilator
 public import Mathlib.Analysis.LocallyConvex.SeparatingDual
+public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
 
 /-!
 # Weak-star density and separation of points

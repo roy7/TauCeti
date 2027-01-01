@@ -14,6 +14,10 @@ import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Primitive
 import TauCeti.Algebra.AlgebraicGroup.OneParameter.Exponential
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.CoordinateRing
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.LocallyNilpotent
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Sections of homomorphisms from unipotent groups to the additive group

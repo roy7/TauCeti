@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Group.ElementaryTwoQuotient.Basic
 public import TauCeti.FieldTheory.SquareClassGroup.Basic
+import TauCeti.Algebra.Group.PowMonoidHom
 
 /-!
 # Multiplicative square classes

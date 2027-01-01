@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.ConditionalExpectation.CondexpLp
-public import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Basic
+import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Basic
 public import TauCeti.Probability.Martingale.SquareIntegrable.Space
 import TauCeti.MeasureTheory.Function.UniformIntegrable
 import TauCeti.Probability.Martingale.Convergence.UniformIntegrable

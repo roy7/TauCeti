@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Affine
+import TauCeti.Probability.Distributions.Gaussian.Affine
 public import TauCeti.Probability.Distributions.LogNormal.Basic
-public import TauCeti.Analysis.InnerProductSpace.PiL2
+import TauCeti.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import TauCeti.MeasureTheory.Measure.Dirac
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Multivariate log-normal laws

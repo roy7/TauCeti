@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomField.GaussianField.Dudley
+import TauCeti.Probability.RandomField.GaussianField.Dudley
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
 import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import TauCeti.Probability.RandomField.GaussianField.Basic
 import TauCeti.Probability.RandomField.LogModulus
+public import TauCeti.Probability.RandomField.MetricEntropy
+public import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Def
 
 /-!
 # Continuity of Gaussian fields from finite entropy and from a logarithmic modulus

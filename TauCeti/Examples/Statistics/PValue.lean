@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Statistics.Testing.PValue
+import TauCeti.Statistics.Testing.PValue
 import TauCeti.Algebra.Order.Group.Indicator
 import TauCeti.Analysis.SpecialFunctions.Pow.Integral
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Checks of p-variables and calibrators

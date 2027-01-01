@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.LinearMap.FiniteRange
-public import TauCeti.Analysis.InnerProductSpace.Schmidt
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax
+import TauCeti.Analysis.InnerProductSpace.Schmidt
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax
 public import TauCeti.Topology.Order.DecreasingRearrangement.Basic
 import Mathlib.Data.Fin.Tuple.Sort
 import TauCeti.Analysis.InnerProductSpace.RankOne
 import TauCeti.Analysis.Normed.Operator.Compact.Finite.Rank
+import TauCeti.Analysis.InnerProductSpace.OrthogonalFamily
+public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Approximation numbers from a Schmidt series

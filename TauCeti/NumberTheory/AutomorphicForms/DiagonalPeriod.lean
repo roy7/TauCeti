@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Algebra.Group.Pi.Hom
 public import Mathlib.Algebra.GroupWithZero.Action.Defs
-public import TauCeti.Data.Fintype.Fiber.Basic
+import TauCeti.Data.Fintype.Fiber.Basic
 import Mathlib.Algebra.BigOperators.GroupWithZero.Action
 import Mathlib.Data.ZMod.Basic
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 # The finite diagonal period

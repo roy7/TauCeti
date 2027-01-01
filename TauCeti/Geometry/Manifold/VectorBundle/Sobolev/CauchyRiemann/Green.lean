@@ -7,11 +7,14 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Adjoint.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Integral
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Integral
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Pairing
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density
 import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Green's formula for Sobolev sections

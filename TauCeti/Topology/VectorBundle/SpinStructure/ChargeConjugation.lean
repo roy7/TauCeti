@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.SpinStructure.FirstChernClass
-public import TauCeti.Topology.VectorBundle.Associated.Equiv
+import TauCeti.Topology.VectorBundle.Associated.Equiv
 import TauCeti.Topology.VectorBundle.Associated.Extension
 import TauCeti.Topology.VectorBundle.Orientation.Complex.FiberwiseEquiv
+public import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # Charge conjugation of `Spinᶜ` structures

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Mixed.LeftRight.Basic
 import TauCeti.KnotTheory.Grid.CyclicInterval.Subdivision
+import TauCeti.KnotTheory.Grid.Differential.Square.OverlapOrder
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Geometric characterization of mixed `left = right` recut partners

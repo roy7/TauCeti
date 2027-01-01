@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Disjoint.Pairing
+import TauCeti.KnotTheory.Grid.Commutation.Disjoint.Pairing
+public import TauCeti.KnotTheory.Grid.Commutation.Disjoint.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The disjoint contribution to the pentagon chain-map equation

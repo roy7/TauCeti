@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Bialgebra.Module.TensorProduct
-public import TauCeti.Algebra.HopfAlgebra.FiniteDual.Basic
+import TauCeti.Algebra.HopfAlgebra.FiniteDual.Basic
 public import TauCeti.Algebra.HopfAlgebra.FiniteDual.Subcoalgebra
 public import Mathlib.LinearAlgebra.Basis.VectorSpace
 

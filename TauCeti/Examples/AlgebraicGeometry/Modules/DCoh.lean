@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Derived.DCoh
+import TauCeti.AlgebraicGeometry.Modules.Derived.DCoh
 
 import Mathlib.Data.ZMod.Basic
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic

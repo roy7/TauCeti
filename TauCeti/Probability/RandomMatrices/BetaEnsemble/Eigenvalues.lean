@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.CoordVolume
-public import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.SpectralIntegration
+import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.SpectralIntegration
 public import TauCeti.Probability.RandomMatrices.BetaEnsemble.OneBody
+public import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+public import TauCeti.RepresentationTheory.Compact.Haar
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Topology.Algebra.UnitaryGroup
 
 /-!
 # Self-adjoint matrices whose eigenvalues form a beta ensemble

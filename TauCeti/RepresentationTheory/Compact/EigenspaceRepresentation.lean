@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.Continuous.Representative
 public import TauCeti.RepresentationTheory.Continuous.RightRegular
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
+import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 /-!
 # The finite-dimensional representations carried by convolution eigenspaces

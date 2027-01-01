@@ -17,6 +17,11 @@ import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.KatzMazurQuotient
 import TauCeti.AlgebraicGeometry.ModularCurve.KatzMazurQuotient.StandardLevel
 import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Smooth
 import TauCeti.AlgebraicGeometry.Scheme.CoefficientInvertibility
+import TauCeti.AlgebraicGeometry.Pullback.SpecMap
+import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
+import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Flatness of `Y_full(N)` over the `j`-line

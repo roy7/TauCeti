@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Bicategory.Adj.Strict
-public import TauCeti.CategoryTheory.Bicategory.Adjunction.Mate
+import TauCeti.CategoryTheory.Bicategory.Adjunction.Mate
 public import TauCeti.CategoryTheory.DoubleCategory.Quintet.Basic
 public import TauCeti.CategoryTheory.DoubleCategory.Comap
 public import TauCeti.CategoryTheory.DoubleCategory.Transport

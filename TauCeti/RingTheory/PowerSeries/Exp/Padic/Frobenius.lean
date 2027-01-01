@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Exp.Padic.Integrality
+import TauCeti.RingTheory.PowerSeries.Exp.Padic.Integrality
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import TauCeti.Analysis.Normed.Ring.Ultra
 import TauCeti.RingTheory.PowerSeries.Cubic.Basic
@@ -15,6 +15,12 @@ import TauCeti.RingTheory.PowerSeries.Log.Basic
 import TauCeti.RingTheory.PowerSeries.Order
 import TauCeti.RingTheory.PowerSeries.Rescale
 import TauCeti.RingTheory.PowerSeries.Substitution
+import TauCeti.RingTheory.PowerSeries.GaussNorm.CoeffBound
+public import Mathlib.NumberTheory.Padics.PadicNumbers
+public import Mathlib.RingTheory.PowerSeries.Exp
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # From a low-degree congruence to a congruence in a formal parameter

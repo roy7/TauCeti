@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SpectralMeasure.Lanczos.JFraction
+import TauCeti.Analysis.Matrix.SpectralMeasure.Lanczos.JFraction
 public import TauCeti.Examples.Analysis.Matrix.SpectralMeasure.GaussQuadrature
 import Mathlib.Tactic.NormNum
+import TauCeti.Analysis.Matrix.SpectralMeasure.Lanczos.GaussQuadrature
+import TauCeti.Analysis.Matrix.SpectralMeasure.Support
+public import TauCeti.Analysis.OrthogonalPolynomials.MonicRecurrence
+public import TauCeti.Algebra.ContinuedFractions.JFraction
 
 /-!
 # Checks for the J-fraction of a spectral measure

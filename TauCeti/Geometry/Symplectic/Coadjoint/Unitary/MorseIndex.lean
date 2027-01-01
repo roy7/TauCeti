@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.Betti
-public import TauCeti.Geometry.Symplectic.Coadjoint.Height.RootPlane
+import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.Betti
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.RootPlane
 import TauCeti.Analysis.CStarAlgebra.Basic
+public import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.GroupRootPlane
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.Perfect
+import TauCeti.Analysis.Matrix.UnitaryGroup.MaximalTorus
+import TauCeti.Geometry.Lie.Adjoint.InvariantForm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Morse indices of heights on the coadjoint orbits of `U(n)`

@@ -10,13 +10,16 @@ public import Mathlib.Algebra.Homology.DerivedCategory.TStructure
 public import Mathlib.CategoryTheory.ObjectProperty.ColimitsOfShape
 public import Mathlib.CategoryTheory.Triangulated.Subcategory
 public import Mathlib.CategoryTheory.Triangulated.TStructure.Induced
-public import TauCeti.Algebra.Homology.DerivedCategory.ExactFunctor
-public import TauCeti.Algebra.Homology.DerivedCategory.TStructure
-public import TauCeti.CategoryTheory.ObjectProperty.Extensions
+import TauCeti.Algebra.Homology.DerivedCategory.ExactFunctor
+import TauCeti.Algebra.Homology.DerivedCategory.TStructure
+import TauCeti.CategoryTheory.ObjectProperty.Extensions
 
 import TauCeti.CategoryTheory.ObjectProperty.Homology
 import TauCeti.CategoryTheory.ObjectProperty.Kernels
 import TauCeti.CategoryTheory.ObjectProperty.Shift
+public import Mathlib.Algebra.Homology.DerivedCategory.ExactFunctor
+public import Mathlib.CategoryTheory.ObjectProperty.Extensions
+public import Mathlib.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Objects of the derived category with homology in a given class

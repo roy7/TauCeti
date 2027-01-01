@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.AsModule
+import TauCeti.RepresentationTheory.AsModule
+public import Mathlib.RepresentationTheory.Intertwining
 
 /-!
 # Group-algebra bases of representations equivalent to free ones

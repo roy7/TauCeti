@@ -8,6 +8,12 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Conjugation
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Groupoid
 import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Tangent.SpecialLinear
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Lifting connections from `PGLₙ` to `SLₙ`

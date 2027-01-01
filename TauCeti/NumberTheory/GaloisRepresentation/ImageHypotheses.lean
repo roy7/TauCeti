@@ -11,7 +11,7 @@ public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 public import Mathlib.GroupTheory.IsPerfect
 public import Mathlib.GroupTheory.Solvable
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.RepresentationTheory.Irreducible.Absolute.OfGL
+import TauCeti.RepresentationTheory.Irreducible.Absolute.OfGL
 import TauCeti.Algebra.Group.Subgroup.Ker
 import TauCeti.GroupTheory.IsPerfect
 import TauCeti.LinearAlgebra.Matrix.Spanning
@@ -23,6 +23,8 @@ import TauCeti.NumberTheory.Cyclotomic.FixingSubgroup
 import TauCeti.NumberTheory.GaloisRepresentation.NonsolvableImage
 import TauCeti.RepresentationTheory.Irreducible.Absolute.Restriction
 import TauCeti.RepresentationTheory.SolvableImage
+public import TauCeti.RepresentationTheory.OfGL
+public import TauCeti.RepresentationTheory.Irreducible.Absolute
 
 /-!
 # Image hypotheses on residual Galois representations

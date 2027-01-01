@@ -7,7 +7,8 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 public import Mathlib.AlgebraicGeometry.Sites.Fpqc
-public import TauCeti.CategoryTheory.MorphismProperty.Representable.Basic
+import TauCeti.CategoryTheory.MorphismProperty.Representable.Basic
+public import Mathlib.CategoryTheory.MorphismProperty.Representable
 
 /-!
 # Algebraic spaces

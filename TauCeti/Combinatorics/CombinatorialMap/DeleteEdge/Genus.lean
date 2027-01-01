@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.CombinatorialMap.DeleteEdge.Component
+import TauCeti.Combinatorics.CombinatorialMap.DeleteEdge.Component
+public import TauCeti.Combinatorics.CombinatorialMap.DeleteEdge.Basic
 
 /-!
 # Total genus after edge deletion

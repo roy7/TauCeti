@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Repartition.Cokernel
-public import TauCeti.FieldTheory.FunctionField.Repartition.Quotient
+import TauCeti.FieldTheory.FunctionField.Repartition.Cokernel
+import TauCeti.FieldTheory.FunctionField.Repartition.Quotient
 public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+public import TauCeti.FieldTheory.FunctionField.Repartition.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Existence
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The index of specialty is the dimension of a repartition cokernel

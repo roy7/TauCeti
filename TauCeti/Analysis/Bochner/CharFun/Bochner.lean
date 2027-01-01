@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Bochner.BochnerTheorem
-public import TauCeti.Analysis.Bochner.CharFun.PositiveDefinite
+import TauCeti.Analysis.Bochner.CharFun.PositiveDefinite
 import TauCeti.Analysis.Bochner.Fourier.Convention
+import TauCeti.Analysis.Bochner.CharFun.Basic
+public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
 
 /-!
 # Bochner's theorem in characteristic-function form

@@ -18,6 +18,7 @@ import TauCeti.GroupTheory.DoubleCoset.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Bruhat
 -- Non-public: `Matrix.trace_transvection_mul`.
 import TauCeti.LinearAlgebra.Matrix.Transvection.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Transvection
 
 /-!
 # The trace on the upper-triangular group and off it

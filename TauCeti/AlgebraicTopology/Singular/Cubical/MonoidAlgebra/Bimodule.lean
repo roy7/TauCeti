@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Action
 public import TauCeti.Algebra.Homology.DG.Bimodule.Category
+import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Assoc
 
 /-!
 # Cubical chains on a space with commuting left and right monoid actions

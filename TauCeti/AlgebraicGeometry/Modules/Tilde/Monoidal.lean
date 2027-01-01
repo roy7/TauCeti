@@ -8,14 +8,15 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Adjunction
 public import Mathlib.AlgebraicGeometry.Modules.Tilde
 public import Mathlib.CategoryTheory.Monoidal.Braided.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Colimits
-public import TauCeti.Algebra.Category.ModuleCat.Presheaf.Evaluation
+import TauCeti.Algebra.Category.ModuleCat.Colimits
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.Evaluation
 public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
 import TauCeti.Algebra.Category.ModuleCat.Monoidal.ChangeOfRings
-public import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
 import TauCeti.CategoryTheory.Monoidal.Braided.Adjunction
 import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # The sheaf associated with a tensor product of modules

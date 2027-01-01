@@ -9,6 +9,9 @@ public import TauCeti.Algebra.Lie.UniversalEnveloping.Bialgebra
 
 import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Equiv
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Primitive
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Injective
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Primitive elements of universal enveloping algebras

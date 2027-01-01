@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.CartanChart
-public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+import TauCeti.Geometry.Lie.Subgroup.CartanChart
+import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
 
 import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.Geometry.Lie.Subgroup.IdentityComponent
 import TauCeti.Topology.Algebra.Group.Conjugacy
 import TauCeti.Topology.Algebra.Group.Compact.Endomorphism
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Compact subgroups are not conjugate to proper subgroups of themselves

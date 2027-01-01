@@ -7,6 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Fiber.Action
 public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Restriction
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Restriction of fibre isomorphisms as a natural transformation

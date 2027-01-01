@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Algebra.Algebra.Pi
 public import TauCeti.NumberTheory.Padics.LogarithmBranch
-public import TauCeti.RingTheory.Robba.Differentiation
+import TauCeti.RingTheory.Robba.Differentiation
 public import TauCeti.RingTheory.Robba.LogarithmicPrimitive
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Calculus.Deriv.Mul
+public import TauCeti.RingTheory.Robba.Evaluation
 
 /-!
 # Pointwise realization of logarithmic Laurent series

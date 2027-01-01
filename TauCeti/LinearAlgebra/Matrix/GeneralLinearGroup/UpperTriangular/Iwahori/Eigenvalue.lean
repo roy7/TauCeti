@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Congruence.Eigenvalue
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Congruence.Eigenvalue
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
 import TauCeti.Analysis.Normed.Ring.UnitBall
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Analysis.Normed.Field.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Algebra.Algebra.Spectrum.Basic
 
 /-!
 # Eigenvalues of pro-`p` Iwahori matrices

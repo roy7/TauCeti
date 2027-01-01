@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.KLR.Grading
 public import TauCeti.Algebra.NilHecke.Grading
 public import TauCeti.RingTheory.Idempotents.Corner.Grading
 import Mathlib.Algebra.Module.Submodule.Equiv
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Degrees in the single-colour nilHecke comparison

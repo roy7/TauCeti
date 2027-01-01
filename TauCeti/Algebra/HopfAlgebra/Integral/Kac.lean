@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.HopfAlgebra.Integral.ModularAutomorphism
+import TauCeti.Algebra.HopfAlgebra.Integral.ModularAutomorphism
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.Schur
 import TauCeti.Algebra.Coalgebra.Comodule.Unitary.SchurOrthogonality
 import TauCeti.Algebra.HopfAlgebra.Integral.CompactType
 import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.Unitary.UnitarizingMatrix
 
 /-!
 # The Kac equivalence for algebraic Haar functionals

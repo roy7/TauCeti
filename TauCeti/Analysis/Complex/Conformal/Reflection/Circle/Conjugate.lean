@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Reflection.Basic
-public import TauCeti.Geometry.Euclidean.Inversion
+import TauCeti.Analysis.Complex.Conformal.Reflection.Basic
+import TauCeti.Geometry.Euclidean.Inversion
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.Calculus.FDeriv.Add
+public import Mathlib.Geometry.Euclidean.Inversion.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # Conjugating a holomorphic map by circle reflections

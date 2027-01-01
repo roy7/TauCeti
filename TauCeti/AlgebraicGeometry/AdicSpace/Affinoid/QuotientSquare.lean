@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.AdicSpace.Affinoid.Basic
 
 import TauCeti.RingTheory.Huber.LocalizationTopology.IdealQuotient
 import TauCeti.Topology.Algebra.Ring.Ideal
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Rational-localization pullback squares for ideal quotients of affinoid adic spaces

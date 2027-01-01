@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Basic
-public import TauCeti.Geometry.Symplectic.Cayley.Smooth
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Basic
+import TauCeti.Geometry.Symplectic.Cayley.Smooth
 import Mathlib.Geometry.Manifold.Algebra.SMul
+public import TauCeti.Analysis.Complex.ThricePuncturedSphere.End.Coordinate
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Domain-dependent almost complex structures on the pair of pants

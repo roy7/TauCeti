@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Divisor
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Divisor
 public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Finite
-public import TauCeti.Analysis.Complex.RiemannSurface.Branch.EulerCharacteristic
+import TauCeti.Analysis.Complex.RiemannSurface.Branch.EulerCharacteristic
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Degree
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.FiniteHolomorphicMap
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Elliptic.LocalMultiplicity
+public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Ramification
+public import TauCeti.Analysis.Complex.RiemannSurface.Branch.Values
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Riemann--Hurwitz formula for finite-index maps of Fuchsian quotients

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Basis
-public import TauCeti.Algebra.Lie.Weights.Chevalley.BaseSquare
+import TauCeti.Algebra.Lie.Weights.Chevalley.BaseSquare
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Killing
 import TauCeti.Algebra.Lie.Sl2.RangeKer
+import TauCeti.Algebra.Lie.Basis.Root
+public import TauCeti.Algebra.Lie.Weights.Chevalley.System
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Chevalley systems for the pinned rational Lie algebra

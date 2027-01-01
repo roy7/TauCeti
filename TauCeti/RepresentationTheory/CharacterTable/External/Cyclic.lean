@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.External.Basic
+import TauCeti.RepresentationTheory.CharacterTable.External.Basic
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.Algebra.BigOperators.Finset.Periodic
 import TauCeti.RingTheory.RootsOfUnity.Orthogonality
+import TauCeti.RepresentationTheory.FDRep.Basic
+public import Mathlib.RepresentationTheory.Character
 
 /-!
 # Characters of `A × C` with a cyclic factor that are constant off a subgroup

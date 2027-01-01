@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
-public import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 import Mathlib.AlgebraicGeometry.FunctionField
 import TauCeti.AlgebraicGeometry.IdealSheaf.Reduced
 

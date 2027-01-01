@@ -12,6 +12,9 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Divisor.Line
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GenericPoint.Reduction
 -- Proof-only: `(1, 0)` is not twice a point when `2` is not a square.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Legendre.NegOne.Torsion
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Divisor.Sum
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Basic.Sign.Basic
 
 /-!
 # Worked example: Bloch's construction for the two-torsion of `y² = x³ - x`

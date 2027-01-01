@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Vertex.Axioms
 import TauCeti.Data.Finset.JointCutoff
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Joint lower truncation of state-product families

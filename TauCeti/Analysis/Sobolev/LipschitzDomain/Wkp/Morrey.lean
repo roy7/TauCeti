@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Morrey
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Intrinsic
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Wkp.Embedding
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Morrey
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Intrinsic
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Wkp.Embedding
 public import TauCeti.Data.ENNReal.Mul
 import TauCeti.Data.ENNReal.Inv
+import TauCeti.Analysis.Sobolev.Wkp.Embedding
+import TauCeti.Analysis.Sobolev.LipschitzDomain.SobolevEmbedding
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+import TauCeti.Analysis.Sobolev.W1p.SobolevEmbedding
+public import TauCeti.Analysis.Holder.Normed
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Higher-order Morrey embeddings on bounded Lipschitz domains

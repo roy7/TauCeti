@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.Conjugation
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.Conjugation
 public import TauCeti.NumberTheory.GaloisRepresentation.FromU1
 
 /-!

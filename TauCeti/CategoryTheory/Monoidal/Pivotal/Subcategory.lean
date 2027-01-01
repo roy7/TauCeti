@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Functor.FullyFaithful
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.LeftDual
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Subcategory
+import TauCeti.CategoryTheory.Monoidal.Pivotal.LeftDual
+import TauCeti.CategoryTheory.Monoidal.Rigid.Subcategory
 import TauCeti.CategoryTheory.Monoidal.Rigid.Functor.Subcategory
 
 /-!

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Dynamics.HyperbolicSet.Linear.Basic
+import TauCeti.Dynamics.HyperbolicSet.Linear
 
 /-!
 # The splitting of the hyperbolic fixed point of `diag(2, 1/2)`

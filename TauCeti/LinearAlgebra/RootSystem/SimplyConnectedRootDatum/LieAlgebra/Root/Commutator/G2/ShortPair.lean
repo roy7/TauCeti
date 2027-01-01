@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.Commutator.Basic
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.Commutator.Basic
 import TauCeti.Algebra.Lie.UniversalEnveloping.Commutator.G2.ShortPair
 import TauCeti.LinearAlgebra.RootSystem.Finite.G2.RootString
 import TauCeti.LinearAlgebra.RootSystem.Finite.G2.StructureConstants
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.Subgroup
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.StructureConstant
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The native G₂ short-pair Chevalley relation

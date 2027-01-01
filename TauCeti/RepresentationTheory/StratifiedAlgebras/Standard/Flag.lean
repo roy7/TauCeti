@@ -8,11 +8,12 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.RingTheory.Finiteness.Defs
 public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Closure
-public import TauCeti.CategoryTheory.ObjectProperty.OfObjOn
+import TauCeti.CategoryTheory.ObjectProperty.OfObjOn
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Basic
 import TauCeti.Algebra.Category.FGModuleCat.Exact
 import TauCeti.Algebra.Category.ModuleCat.Quotient
 import TauCeti.CategoryTheory.Filtration.FiniteFlag.Orthogonal
+import TauCeti.Algebra.Category.FGModuleCat.Basic
 
 /-!
 # Standard flags

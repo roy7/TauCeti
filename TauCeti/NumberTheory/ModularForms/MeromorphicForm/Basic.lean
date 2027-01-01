@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField
 public import TauCeti.NumberTheory.ModularForms.LevelOne.FunctionField.UpperHalfPlane
 public import TauCeti.NumberTheory.ModularForms.WeakForm.Basic
 import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Order
+import TauCeti.Analysis.Complex.UpperHalfPlane.Growth
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Meromorphic modular forms

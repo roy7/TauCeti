@@ -9,6 +9,13 @@ public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Tangent.Cotangent
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
 public import TauCeti.Algebra.Lie.SpecialLinear.BaseChange
+public import TauCeti.Algebra.Lie.BaseChange.Hom
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Base change of the special-linear tangent Lie algebra

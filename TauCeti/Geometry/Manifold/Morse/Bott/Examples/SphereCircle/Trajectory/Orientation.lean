@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.KleinBottle.Orientation
+import TauCeti.AlgebraicTopology.KleinBottle.Orientation
 public import TauCeti.Geometry.Manifold.Morse.Bott.Examples.SphereCircle.Trajectory.Space
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Homological
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The space of trajectories from `(N, π)` to `(S, π)` is not orientable

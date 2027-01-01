@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Basic
-public import TauCeti.Analysis.Fredholm.LevelSet.Inclusion
-public import TauCeti.Geometry.Manifold.Immersion.Differential
+import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Analysis.Fredholm.LevelSet.Inclusion
+import TauCeti.Geometry.Manifold.Immersion.Differential
 public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Basic
 public import TauCeti.Geometry.Symplectic.Lagrangian.Manifold
 import Mathlib.Analysis.LocallyConvex.SeparatingDual
 import TauCeti.Analysis.Normed.Module.FiniteDimension
+import TauCeti.Analysis.Fredholm.LevelSet.Manifold
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Generating families

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gamma.Poisson
-public import TauCeti.Probability.Kernel.Posterior
+import TauCeti.Probability.Distributions.Gamma.Poisson
+import TauCeti.Probability.Kernel.Posterior
+public import Mathlib.Probability.Kernel.Posterior
+public import TauCeti.Probability.Distributions.NegativeBinomial.Basic
+public import Mathlib.Probability.Distributions.Poisson.Basic
+public import Mathlib.Probability.Distributions.Gamma
 
 /-!
 # The Gamma–Poisson conjugate update

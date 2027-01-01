@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.Multiplier.DoubleCentralizer
+import TauCeti.Analysis.Normed.Algebra.Multiplier.DoubleCentralizer
+import TauCeti.Analysis.Normed.Algebra.Multiplier.Basic
+public import Mathlib.Analysis.CStarAlgebra.Multiplier
+import TauCeti.Topology.ApproximateUnit
 
 /-!
 # Extending essential Banach modules to multipliers

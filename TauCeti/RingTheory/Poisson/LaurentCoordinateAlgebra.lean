@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.LaurentSeries.CoordinateAlgebra.Basic
-public import TauCeti.RingTheory.Poisson.Extension
-public import TauCeti.RingTheory.Poisson.MvPolynomial
+import TauCeti.RingTheory.Poisson.Extension
+import TauCeti.RingTheory.Poisson.MvPolynomial
 import TauCeti.RingTheory.Derivation.Ideal
+public import TauCeti.RingTheory.Poisson.Basic
 
 /-!
 # Poisson brackets on the coordinate algebra of Laurent tuples

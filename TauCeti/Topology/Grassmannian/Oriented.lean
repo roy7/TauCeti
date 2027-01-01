@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.PNat.Basic
-public import TauCeti.Topology.Grassmannian.Plucker
+import TauCeti.Topology.Grassmannian.Plucker
 public import TauCeti.Topology.Grassmannian.Tautological
-public import TauCeti.Topology.SeparatedMap
-public import TauCeti.Topology.VectorBundle.Orientation.Proper
-public import TauCeti.Topology.VectorBundle.Orientation.Tautological
+import TauCeti.Topology.SeparatedMap
+import TauCeti.Topology.VectorBundle.Orientation.Proper
+import TauCeti.Topology.VectorBundle.Orientation.Tautological
+public import TauCeti.Topology.VectorBundle.Orientation.Cover
+public import TauCeti.Topology.Grassmannian.Orthonormal
 
 /-!
 # Finite oriented real Grassmannians

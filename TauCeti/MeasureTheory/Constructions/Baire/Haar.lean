@@ -9,7 +9,7 @@ public import Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasur
 public import Mathlib.MeasureTheory.Function.StronglyMeasurable.Basic
 public import Mathlib.MeasureTheory.Group.Measure
 public import Mathlib.Topology.GDelta.Basic
-public import TauCeti.MeasureTheory.Constructions.Baire.Regular
+import TauCeti.MeasureTheory.Constructions.Baire.Regular
 import Mathlib.Topology.CompactOpen
 import Mathlib.Topology.Metrizable.ContinuousMap
 import TauCeti.MeasureTheory.Group.Measure
@@ -18,6 +18,10 @@ import TauCeti.MeasureTheory.Measure.Typeclasses.SFinite
 import TauCeti.Topology.Algebra.Group.LocallyConstant
 import TauCeti.Topology.Algebra.Group.SigmaCompact
 import TauCeti.Topology.GDelta.Basic
+public import TauCeti.MeasureTheory.Constructions.Baire.Basic
+import TauCeti.MeasureTheory.Group.SigmaCompactSupport
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Completion regularity of Haar measure

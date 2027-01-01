@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.ProductLogNorm
+import TauCeti.Analysis.PDE.Regularity.Hessian.ProductLogNorm
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
@@ -23,6 +23,11 @@ import TauCeti.Analysis.InnerProductSpace.ReInner
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Analysis.Sobolev.WeakDeriv.Laplacian
 import TauCeti.Analysis.Sobolev.WeakDeriv.Lipschitz
+public import Mathlib.Analysis.Distribution.TestFunction
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The indicator of a sector does not give `C^{1,1}` solutions of Poisson's equation

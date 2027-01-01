@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Pregluing.Convergence
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Pregluing.ThinNeck
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Pregluing.Convergence
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Pregluing.ThinNeck
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
 import TauCeti.Analysis.SpecialFunctions.Exp.NeckBounds
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Action
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # The a priori estimate near a sphere with moving input ends broken at an end

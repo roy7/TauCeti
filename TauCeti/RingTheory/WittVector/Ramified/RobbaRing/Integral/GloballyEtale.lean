@@ -5,16 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Exact
+import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Exact
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Model.Basic
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.FiniteExact
+import TauCeti.Algebra.Category.FrobeniusModuleCat.FiniteExact
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Twist
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Functor.Subcategory
-public import TauCeti.CategoryTheory.ObjectProperty.Biproducts
+import TauCeti.CategoryTheory.Monoidal.Rigid.Functor.Subcategory
+import TauCeti.CategoryTheory.ObjectProperty.Biproducts
 public import TauCeti.RingTheory.WittVector.Ramified.RobbaRing.FrobeniusModule
 public import TauCeti.RingTheory.WittVector.Ramified.RobbaRing.Integral.Embedding
 
 import TauCeti.CategoryTheory.EssentialImage
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Globally étale Frobenius modules over the relative Robba ring

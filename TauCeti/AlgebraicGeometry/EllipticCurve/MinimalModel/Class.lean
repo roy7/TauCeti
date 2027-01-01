@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.DefectIdeal
-public import TauCeti.RingTheory.ClassGroup.Basic
+import TauCeti.RingTheory.ClassGroup.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel
 
 /-!

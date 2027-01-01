@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.InnerProductSpace.OrthogonalLeftInverse
 public import TauCeti.Analysis.PDE.Vortex.Sobolev.Adjoint.Basic
 import TauCeti.Analysis.Fredholm.Criteria
+import TauCeti.Analysis.PDE.Vortex.Fredholm
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The complementary inverse of the adjoint vortex operator and the cokernel projection

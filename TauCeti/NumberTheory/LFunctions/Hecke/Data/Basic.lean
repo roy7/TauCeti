@@ -8,8 +8,12 @@ module
 public import TauCeti.NumberTheory.LFunctions.Data.Growth
 public import TauCeti.NumberTheory.LFunctions.Data.Series
 public import TauCeti.NumberTheory.LFunctions.Hecke.Primitive.Basic
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.RealParity
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.RealParity
 import TauCeti.Analysis.Meromorphic.Continuation.Conjugate
+public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.InfinityType
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
+import TauCeti.Analysis.SpecialFunctions.Pow.Complex
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Analytic cards of primitive ray class characters

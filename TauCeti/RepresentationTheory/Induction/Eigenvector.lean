@@ -7,6 +7,7 @@ module
 
 public import Mathlib.RepresentationTheory.Basic
 public import TauCeti.RepresentationTheory.Induction.ClassFunction
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Subgroup eigenvectors from induced class-function sums

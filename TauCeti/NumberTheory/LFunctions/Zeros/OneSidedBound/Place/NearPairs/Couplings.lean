@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.NearPairs.Basic
 public import TauCeti.NumberTheory.Padics.Coupling.SelectedExponents
 import TauCeti.NumberTheory.Padics.Coupling.ShortOrbits
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.SparsePlaces
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Sparsity
 
 /-!
 # Near-pair couplings in cyclotomic place coordinates

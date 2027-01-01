@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.NNRat.Encodable
 public import Mathlib.Topology.MetricSpace.HausdorffDimension
-public import TauCeti.Probability.BrownianMotion.Vector.InnerProduct
+import TauCeti.Probability.BrownianMotion.Vector.InnerProduct
 import TauCeti.Probability.BrownianMotion.Vector.HausdorffDimension
 import TauCeti.Topology.Instances.NNRat
 import TauCeti.Topology.MetricSpace.HausdorffDimension

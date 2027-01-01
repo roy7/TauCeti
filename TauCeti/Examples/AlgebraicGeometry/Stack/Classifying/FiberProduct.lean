@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Stack.ActionQuotient
+import TauCeti.AlgebraicGeometry.Stack.ActionQuotient
 public import TauCeti.CategoryTheory.Sites.Descent.Action.Quotient.Cartesian
+public import Mathlib.CategoryTheory.Sites.SubcanonicalOver
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
+public import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic
 
 /-!
 # `pt ×_{BG} pt = G` on the big fppf site

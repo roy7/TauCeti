@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Foam.CircleAlgebra.Elimination
-public import TauCeti.KnotTheory.Foam.CircleAlgebra.Spanning
-public import TauCeti.Algebra.Algebra.Frobenius.AdjoinRoot.PerfectPairing
-public import TauCeti.Algebra.Algebra.Frobenius.Coalgebra.Transport
+import TauCeti.KnotTheory.Foam.CircleAlgebra.Elimination
+import TauCeti.KnotTheory.Foam.CircleAlgebra.Spanning
+import TauCeti.Algebra.Algebra.Frobenius.AdjoinRoot.PerfectPairing
+import TauCeti.Algebra.Algebra.Frobenius.Coalgebra.Transport
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.FullColumns
 import Mathlib.Algebra.MvPolynomial.Equiv
 import Mathlib.Tactic.Ring
+public import TauCeti.KnotTheory.Foam.CircleAlgebra.Schur
+public import TauCeti.Combinatorics.Young.Rect.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import TauCeti.Algebra.Algebra.Frobenius.AdjoinRoot.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # One-labelled equivariant circle algebras

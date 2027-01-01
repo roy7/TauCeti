@@ -18,6 +18,7 @@ import TauCeti.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Sqrt
 import Mathlib.Analysis.SpecialFunctions.Sqrt
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Total curvature estimates for periodic curves

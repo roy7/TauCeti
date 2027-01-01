@@ -7,6 +7,7 @@ module
 
 public import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.SectionLaw
 public import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.TwoPoint
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 
 /-!
 # Section laws and eccentricities of the uniform two-point kernel

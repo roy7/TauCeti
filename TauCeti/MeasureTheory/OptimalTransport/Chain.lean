@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Kernel.IonescuTulcea.Traj
+import TauCeti.Probability.Kernel.IonescuTulcea.Traj
 public import TauCeti.MeasureTheory.OptimalTransport.Coupling
-public import TauCeti.Probability.Kernel.Composition.MeasureCompProd
+import TauCeti.Probability.Kernel.Composition.MeasureCompProd
+public import Mathlib.Order.Restriction
 
 /-!
 # Gluing a countable chain of transport plans

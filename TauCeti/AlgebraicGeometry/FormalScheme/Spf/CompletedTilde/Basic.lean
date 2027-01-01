@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Modules
+import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Modules
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.ToSpec
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
 public import Mathlib.Algebra.Category.FGModuleCat.Abelian
 
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
+public import TauCeti.AlgebraicGeometry.FormalScheme.Modules
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
 
 /-!
 # The sheaf `M^Δ` on a formal spectrum associated with a module

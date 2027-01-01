@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.PositiveCell
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Skeleton
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.ZeroCell
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.PositiveCell
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Skeleton
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.ZeroCell
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.SemifreeModel
 import TauCeti.LinearAlgebra.Finsupp.Supported
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Fibration
+public import TauCeti.Algebra.Homology.DG.Module.Filtration
 
 /-!
 # Brown's theorem for the Brown model of a CW complex

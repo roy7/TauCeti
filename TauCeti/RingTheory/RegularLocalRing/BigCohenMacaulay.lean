@@ -13,6 +13,8 @@ import TauCeti.RingTheory.CohenMacaulay.Height
 import TauCeti.RingTheory.Regular.Tor
 import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
 import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Tor.Basic
+import Mathlib.RingTheory.Flat.Tensor
 
 /-!
 # Balanced big Cohen–Macaulay modules over a regular local ring are faithfully flat

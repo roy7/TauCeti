@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Free
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Cokernel
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Scalar.Action
-public import TauCeti.RingTheory.Polynomial.Projective
-public import TauCeti.Algebra.Module.Projective.Regular
-public import TauCeti.RingTheory.Idempotents.Corner.Projective
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Free
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Cokernel
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Scalar.Action
+import TauCeti.RingTheory.Polynomial.Projective
+import TauCeti.Algebra.Module.Projective.Regular
+import TauCeti.RingTheory.Idempotents.Corner.Projective
+public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Differential
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Projectivity of cyclotomic quiver Hecke algebras over smaller ones

@@ -11,6 +11,7 @@ import TauCeti.Algebra.AlgebraicGroup.Dynamic.ClosedImmersion.Parabolic
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
 import TauCeti.Algebra.Polynomial.Idempotent
 import TauCeti.Algebra.Polynomial.Laurent.Idempotent
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.ClosedImmersion.Basic
 
 /-!
 # Dynamic parabolic subgroups of a semidirect product with a finite group

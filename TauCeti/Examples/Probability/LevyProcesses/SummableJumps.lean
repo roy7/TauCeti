@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.InfinitelyDivisible.Affine
-public import TauCeti.Probability.InfinitelyDivisible.Gaussian
+import TauCeti.Probability.InfinitelyDivisible.Affine
+import TauCeti.Probability.InfinitelyDivisible.Gaussian
 public import TauCeti.Probability.InfinitelyDivisible.Poisson
-public import TauCeti.Probability.LevyProcesses.Jump.Summable
+import TauCeti.Probability.LevyProcesses.Jump.Summable
 import TauCeti.Probability.LevyProcesses.Jump.Poisson
+public import TauCeti.Probability.LevyProcesses.Jump.Measure
+public import TauCeti.Probability.LevyProcesses.Basic
 
 /-!
 # Examples: Lévy processes which are the sum of their jumps

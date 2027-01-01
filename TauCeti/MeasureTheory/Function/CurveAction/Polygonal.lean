@@ -10,6 +10,7 @@ public import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Gluing
 import TauCeti.Algebra.Order.Floor.UniformMesh
 import TauCeti.Algebra.Order.Interval.Set.Ring
 import TauCeti.Analysis.SpecialFunctions.Hat
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Polygonal interpolation on a uniform grid and its action

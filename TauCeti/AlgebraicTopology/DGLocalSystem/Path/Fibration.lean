@@ -7,8 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Fibration
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.CompositeChange
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Prism
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Prism
 public import TauCeti.Topology.PathSpace.Moore.Replacement.Append
+import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.Lift
 
 /-!
 # Changing the basepoint of the DG local system of a map

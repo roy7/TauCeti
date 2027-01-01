@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-public import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
-public import TauCeti.MeasureTheory.Integral.CalderonZygmund.StandardKernel
-public import TauCeti.MeasureTheory.Integral.CalderonZygmund.StrongType
+import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
+import TauCeti.MeasureTheory.Integral.CalderonZygmund.StandardKernel
+import TauCeti.MeasureTheory.Integral.CalderonZygmund.StrongType
 public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
 import Mathlib.MeasureTheory.Group.Integral
 import TauCeti.MeasureTheory.Function.BoundedMeanOscillation.ChangeOfVariables
@@ -18,6 +18,9 @@ import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.Lp.Operator.Extension
 import TauCeti.MeasureTheory.Integral.CalderonZygmund.Commutator
+import TauCeti.MeasureTheory.Integral.CalderonZygmund.WeakType
+public import Mathlib.MeasureTheory.Function.L2Space
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Calderón–Zygmund operators on a finite-dimensional inner product space

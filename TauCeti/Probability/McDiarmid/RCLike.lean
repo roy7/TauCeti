@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.McDiarmid.Independent
+import TauCeti.Probability.McDiarmid.Independent
 
 import TauCeti.Analysis.RCLike.Basic
+public import Mathlib.Probability.Independence.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Bounded differences for complex-valued functions

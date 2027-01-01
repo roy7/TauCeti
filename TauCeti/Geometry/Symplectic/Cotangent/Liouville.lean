@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
 public import TauCeti.Geometry.Symplectic.Cotangent.StrongDual
 public import TauCeti.LinearAlgebra.BilinearMap.Multilinear
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Liouville form on a linear cotangent space

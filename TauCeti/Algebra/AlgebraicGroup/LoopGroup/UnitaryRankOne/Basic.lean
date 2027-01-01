@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Category.Grp.Basic
 public import TauCeti.Algebra.Category.CommAlgCat.BaseChange
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.RankOne.LatticeStabilizer
-public import TauCeti.RingTheory.LaurentSeries.Basic
+import TauCeti.RingTheory.LaurentSeries.Basic
 public import TauCeti.RingTheory.LaurentSeries.LoopTwist
 
 /-!

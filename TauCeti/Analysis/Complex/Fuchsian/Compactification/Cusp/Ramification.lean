@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Map
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Cusp.Chart
 public import TauCeti.Analysis.Complex.Fuchsian.Cusp.WidthRatio
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # The local form of a compactified quotient map at a cusp

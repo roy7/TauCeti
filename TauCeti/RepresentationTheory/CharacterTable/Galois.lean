@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.End.FiniteOrder
+import TauCeti.LinearAlgebra.End.FiniteOrder
 public import TauCeti.RepresentationTheory.CharacterTable.ClassFunction.Basic
-public import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
 public import Mathlib.FieldTheory.Minpoly.IsConjRoot
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.LinearAlgebra.End.FiniteOrder.Cyclotomic
 import TauCeti.RepresentationTheory.BaseChange
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+public import Mathlib.Basic.Complex.Basic
+public import Mathlib.Tactic.Continuity
 
 /-!
 # The Galois action on character values

@@ -6,17 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Coordinates
-public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Exact
-public import TauCeti.AlgebraicTopology.Singular.Coinvariants
+import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Exact
+import TauCeti.AlgebraicTopology.Singular.Coinvariants
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.GroupHomology
-public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Resolution
+import TauCeti.AlgebraicTopology.Singular.ModuleChains.Resolution
 public import TauCeti.AlgebraicTopology.Singular.Transfer.PermutationLocalSystem
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Constant.Basic
+import TauCeti.AlgebraicTopology.Singular.Twisted.Constant.Basic
 public import Mathlib.RepresentationTheory.Homological.GroupHomology.Basic
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Naturality
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Naturality
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
 public import Mathlib.RepresentationTheory.Homological.GroupHomology.LongExactSequence
 import TauCeti.RepresentationTheory.Homological.GroupHomology.Resolution
+import TauCeti.AlgebraicTopology.Singular.Basic
 
 /-!
 # Twisted homology of the base of a contractible free cover is group homology

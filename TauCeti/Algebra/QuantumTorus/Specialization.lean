@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.QuantumTorus.Map
+import TauCeti.Algebra.QuantumTorus.Map
 public import TauCeti.Algebra.Polynomial.Laurent.Basic
 public import Mathlib.LinearAlgebra.Finsupp.Defs
 
 import TauCeti.Algebra.Polynomial.Laurent.Augmentation
 import TauCeti.RingTheory.Ideal.Extended
 import TauCeti.RingTheory.Ideal.Operations
+public import TauCeti.Algebra.QuantumTorus.Basic
 
 /-!
 # Specializations of based quantum tori

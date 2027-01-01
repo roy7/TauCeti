@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Maschke
-public import TauCeti.Algebra.CharP.LinearMaps
+import TauCeti.Algebra.CharP.LinearMaps
 public import TauCeti.Algebra.MonoidAlgebra.TotalQuotient
-public import TauCeti.RepresentationTheory.GrothendieckGroup.Cartan.Multiplicative
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Cartan.Induction
-public import TauCeti.RepresentationTheory.Induction.Artin.Spanning
+import TauCeti.RepresentationTheory.GrothendieckGroup.Cartan.Multiplicative
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Cartan.Induction
+import TauCeti.RepresentationTheory.Induction.Artin.Spanning
 import TauCeti.Algebra.CharP.Lemmas
+public import TauCeti.RepresentationTheory.GrothendieckGroup.Cartan.ZBlock
+public import TauCeti.RingTheory.CompositionSeries.MultiplicativeFunctions
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.InducedClasses
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Nonsingularity of the Cartan matrix of a finite group algebra

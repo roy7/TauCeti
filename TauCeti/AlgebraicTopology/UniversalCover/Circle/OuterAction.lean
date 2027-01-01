@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
 public import TauCeti.AlgebraicTopology.FundamentalGroup.OuterAction
-public import TauCeti.GroupTheory.Automorphism.InfiniteCyclic
+import TauCeti.GroupTheory.Automorphism.InfiniteCyclic
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 
 /-!
 # The outer action of homeomorphisms of the circle on its fundamental group

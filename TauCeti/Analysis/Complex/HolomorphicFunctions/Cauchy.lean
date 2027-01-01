@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Analytic.Constructions
-public import TauCeti.Analysis.Complex.HolomorphicFunctions.Basic
+import TauCeti.Analysis.Complex.HolomorphicFunctions.Basic
 public import TauCeti.Analysis.Complex.HolomorphicFunctions.Germ
-public import TauCeti.Analysis.Contour.Cycle.Grid
-public import TauCeti.Analysis.Contour.Cycle.Residue
+import TauCeti.Analysis.Contour.Cycle.Grid
+import TauCeti.Analysis.Contour.Cycle.Residue
 import TauCeti.Analysis.Convex.Segment.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+public import TauCeti.Analysis.Contour.Cycle.Basic
 
 /-!
 # Cauchy kernels and Cauchy Riemann sums in algebras of holomorphic functions

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.SpecialLinear.GraphAutomorphism
 public import TauCeti.Algebra.Lie.Subalgebra.Fixed.Basic
-public import TauCeti.LinearAlgebra.Matrix.SkewAdjoint
+import TauCeti.LinearAlgebra.Matrix.SkewAdjoint
 import TauCeti.Logic.Equiv.Fin.Basic
 
 /-!

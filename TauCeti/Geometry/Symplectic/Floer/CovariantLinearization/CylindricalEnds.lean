@@ -16,6 +16,10 @@ import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.ParametrizedChar
 import TauCeti.Geometry.Symplectic.Floer.Cylinder.Coefficient
 import TauCeti.Topology.VectorBundle.FiniteDimensional
 import TauCeti.Topology.VectorBundle.Riemannian.LinearFamily
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The coefficients of the Floer equation in exponential charts over a domain with cylindrical ends

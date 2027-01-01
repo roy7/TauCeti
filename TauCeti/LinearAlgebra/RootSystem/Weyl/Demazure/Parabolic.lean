@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Demazure.Braid
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.ParabolicQuotient
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Demazure.Braid
+import TauCeti.LinearAlgebra.RootSystem.Weyl.ParabolicQuotient
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Demazure.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Presentation
+import TauCeti.LinearAlgebra.RootSystem.Reduced
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Demazure operators on parabolic cosets

@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.Hom
-public import TauCeti.Analysis.Normed.Algebra.CayleyChart
+import TauCeti.Analysis.Normed.Algebra.CayleyChart
 public import TauCeti.Geometry.Symplectic.Cayley.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ContMDiff
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Endomorphism.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.Algebra.Ring.Units
 
 /-!
 # Cayley charts of almost complex structures of finite regularity

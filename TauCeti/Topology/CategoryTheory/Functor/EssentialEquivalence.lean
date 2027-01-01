@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.CategoryTheory.Functor.Continuous
-public import TauCeti.Topology.CategoryTheory.Groupoid.Basic
+import TauCeti.Topology.CategoryTheory.Groupoid.Basic
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Topological essential equivalences

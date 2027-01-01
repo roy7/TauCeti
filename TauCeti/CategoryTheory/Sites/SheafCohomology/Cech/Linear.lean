@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Linear
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
+import TauCeti.Algebra.Homology.Linear
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Colimit
-public import TauCeti.CategoryTheory.Linear.FunctorCategory
+import TauCeti.CategoryTheory.Linear.FunctorCategory
+public import Mathlib.CategoryTheory.Linear.FunctorCategory
 
 /-!
 # Linearity of Čech cohomology in the coefficient presheaf

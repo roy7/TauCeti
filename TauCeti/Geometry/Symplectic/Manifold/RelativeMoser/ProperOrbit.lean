@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.BalancedProduct.FiberScaling
-public import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser
-public import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser.Orbit
+import TauCeti.Geometry.Lie.Subgroup.BalancedProduct.FiberScaling
+import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser
+import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser.Orbit
 import TauCeti.Geometry.Manifold.DifferentialForm.Opens
 import TauCeti.Geometry.Manifold.DifferentialForm.Relative.Homotopy
 import TauCeti.Geometry.Manifold.GroupAction.InvariantForm
@@ -19,6 +19,11 @@ import TauCeti.Geometry.Symplectic.Manifold.Opens
 import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.Topology.Algebra.ConstMulAction.Invariant
 public import TauCeti.Geometry.Symplectic.Manifold.SymplecticMap
+import TauCeti.Geometry.Manifold.GroupAction.Slice.Prescribed
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # Moser's argument along a noncompact orbit

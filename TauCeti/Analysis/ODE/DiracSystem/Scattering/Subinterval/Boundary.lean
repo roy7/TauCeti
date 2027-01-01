@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.DiracSystem.Scattering.NonlinearFourier.Basic
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Subinterval.Limit
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Subinterval.Limit
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Subinterval.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The boundary function of the non-linear Fourier transform of a cut-off potential

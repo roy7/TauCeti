@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.GroupAction.SubMulAction
-public import TauCeti.Topology.Algebra.ProperAction.Orbit
+import TauCeti.Topology.Algebra.ProperAction.Orbit
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # Slices of proper actions of discrete groups

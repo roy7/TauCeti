@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Diagonalization
+import TauCeti.LinearAlgebra.BilinearForm.Diagonalization
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.GradedClass
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.DegreeOneForm
 import Mathlib.Algebra.CharP.Reduced
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
+import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
+public import Mathlib.LinearAlgebra.SymplecticGroup
 
 /-!
 # Labute's normal forms modulo `λ_2`

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.FactorOrder
+import TauCeti.Analysis.Analytic.FactorOrder
 public import Mathlib.RingTheory.Polynomial.IntegralNormalization
+import TauCeti.Analysis.Analytic.ConstantOrder.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Laurent forms of nonmonic polynomial roots

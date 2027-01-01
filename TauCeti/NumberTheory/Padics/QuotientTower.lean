@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.Padics.PrincipalUnits
 public import TauCeti.Topology.Algebra.Group.Profinite.QuotientTower
 import Mathlib.NumberTheory.Padics.ProperSpace
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # The congruence towers of `ℤ_pˣ` and `ℤ_p`

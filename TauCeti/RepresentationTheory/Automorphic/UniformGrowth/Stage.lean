@@ -9,6 +9,7 @@ public import Mathlib.Analysis.LocallyConvex.WithSeminorms
 public import Mathlib.Topology.Algebra.UniformFilterBasis
 public import TauCeti.RepresentationTheory.Automorphic.UniformGrowth.Basic
 import TauCeti.Analysis.Normed.Module.Seminorm.WeightedSup
+public import TauCeti.Topology.Algebra.Group.Height
 
 /-!
 # The topology of functions of uniform moderate growth with fixed level and exponent

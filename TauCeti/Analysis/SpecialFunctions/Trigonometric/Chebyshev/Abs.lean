@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.ValleePoussin
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.ValleePoussin
 import TauCeti.Analysis.SpecialFunctions.Integrals.AbsSin.Basic
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Series.BoundedVariation
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Series.Convergence
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Abs
 import TauCeti.Topology.EMetricSpace.BoundedVariation
+public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Series.Basic
+public import TauCeti.Analysis.Polynomial.BestApproximation
 
 /-!
 # The Chebyshev series of `|x|` and the order `1/n` of its polynomial approximation

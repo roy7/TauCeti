@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Basic
 public import Mathlib.Algebra.Module.FinitePresentation
 public import Mathlib.CategoryTheory.Presentable.Finite
-public import TauCeti.CategoryTheory.FinitelyPresentedFunctor.Basic
+import TauCeti.CategoryTheory.FinitelyPresentedFunctor.Basic
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Proj
 public import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Basic
 

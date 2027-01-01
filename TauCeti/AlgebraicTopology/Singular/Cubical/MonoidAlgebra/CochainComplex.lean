@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Embedding.HomEquiv
-public import TauCeti.Algebra.Homology.GradedCochainComplex
-public import TauCeti.AlgebraicTopology.Singular.Cubical.ChainComplex
+import TauCeti.Algebra.Homology.Embedding.HomEquiv
+import TauCeti.Algebra.Homology.GradedCochainComplex
+import TauCeti.AlgebraicTopology.Singular.Cubical.ChainComplex
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Action
+public import Mathlib.Algebra.Homology.Embedding.Extend
 
 /-!
 # The cochain complex of the cubical chain module

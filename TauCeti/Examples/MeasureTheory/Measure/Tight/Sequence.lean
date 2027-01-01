@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Tight.Sequence
+import TauCeti.MeasureTheory.Measure.Tight.Sequence
 import Mathlib.SetTheory.Ordinal.Topology
 import TauCeti.MeasureTheory.Measure.Tight.Basic
 import TauCeti.Probability.Process.SkorokhodSpace.Aldous

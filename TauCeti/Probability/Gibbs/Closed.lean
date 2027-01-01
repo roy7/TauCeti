@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Gibbs.Specification
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cylinder
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Action
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cylinder
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Action
 public import Mathlib.MeasureTheory.Measure.Prokhorov
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Weak closedness of the Gibbs measures of a quasilocal specification

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Resolvent.Identity
+import TauCeti.Analysis.Semigroups.Resolvent.Identity
 public import Mathlib.Topology.Algebra.Module.LinearPMap
+public import TauCeti.Analysis.Semigroups.Resolvent.Basic
 
 /-!
 # Closedness of semigroup generators

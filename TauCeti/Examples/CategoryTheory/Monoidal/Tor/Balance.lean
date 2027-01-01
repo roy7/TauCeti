@@ -9,6 +9,28 @@ public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 public import Mathlib.RingTheory.Flat.CategoryTheory
 public import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
 public import TauCeti.CategoryTheory.Monoidal.Tor.Balance
+import Mathlib.Tactic.Positivity.Finset
+import TauCeti.Algebra.Homology.Functor.AsFunctor
+import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
+import TauCeti.Algebra.Homology.Single.Basic
+import TauCeti.CategoryTheory.ObjectProperty.Homology
+import TauCeti.Algebra.Category.ModuleCat.FiniteLength.Basic
+import TauCeti.Algebra.Category.ModuleCat.Quotient
+import TauCeti.Algebra.Homology.Linear
+import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+import TauCeti.RingTheory.Jacobson.Semiprimary
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+import TauCeti.RingTheory.LocalRing.Residue
+import TauCeti.RingTheory.Jacobson.MulOpposite
+import TauCeti.Algebra.Module.SpanRank
+import TauCeti.Algebra.Ring.Units
+import TauCeti.Algebra.Module.Submodule.Map
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Checks for the balance of `Tor₁`

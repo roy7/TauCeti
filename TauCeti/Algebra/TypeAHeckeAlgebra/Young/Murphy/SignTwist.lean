@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Cellular.Rescale
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Murphy.Cellular
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Murphy's cellular basis under the sign twist

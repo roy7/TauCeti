@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tiling.Lozenge.Hole
+import TauCeti.Combinatorics.Tiling.Lozenge.Hole
+public import TauCeti.Combinatorics.Tiling.Lozenge.Cochain
 
 /-!
 # The boundary of a finite simply connected region is preconnected

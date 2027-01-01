@@ -4,6 +4,11 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: The Tau Ceti contributors
 -/
 module
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.GroupExtension
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ContinuousMulEquiv
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Data.EReal.Inv
 
 public import
   TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.GroupExtension

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.CodedTree
+import TauCeti.Topology.MetricSpace.CodedTree
 
 /-!
 # The distance to the root of a coded tree

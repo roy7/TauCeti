@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
 import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.GreenTau.Degree
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Green's degree formula for `Ξ_c = labelChar T c`

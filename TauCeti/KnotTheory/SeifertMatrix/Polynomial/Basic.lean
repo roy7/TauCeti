@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Laurent.Symmetric
+import TauCeti.Algebra.Polynomial.Laurent.Symmetric
 public import TauCeti.KnotTheory.Alexander
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Polynomial descent of the Seifert Alexander invariant

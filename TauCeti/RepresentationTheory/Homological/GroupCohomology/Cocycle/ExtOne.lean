@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
-public import TauCeti.Algebra.Category.ModuleCat.Algebra
-public import TauCeti.Algebra.Homology.Ext.Presentation
+import TauCeti.Algebra.Category.ModuleCat.Algebra
+import TauCeti.Algebra.Homology.Ext.Presentation
 public import TauCeti.Algebra.MonoidAlgebra.Augmentation.Quotient
 public import TauCeti.RepresentationTheory.GroupAlgebra.Torsion
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Pushforward
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.RelationIdeal
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.RelationIdeal
 
 import TauCeti.RepresentationTheory.Intertwining
+public import TauCeti.RepresentationTheory.Homological.Augmentation.Lift
+public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Augmentation
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Ribet classes as `Ext¹` over a quotient of the group algebra

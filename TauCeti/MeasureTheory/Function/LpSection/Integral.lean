@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.LpSection.Dense
+import TauCeti.MeasureTheory.Function.LpSection.Dense
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.MeasureTheory.Function.LpSection.StrongContinuity
+public import TauCeti.MeasureTheory.Function.LpSection.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.Basic
 
 /-!
 # Integrals of continuous families of `L²` sections

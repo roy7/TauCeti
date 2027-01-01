@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.ImplicitAtlas.FiberProduct
-public import TauCeti.Topology.ImplicitAtlas.LocallyOrientable.Prod
+import TauCeti.Topology.ImplicitAtlas.LocallyOrientable.Prod
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Slice.Basic
+public import TauCeti.Topology.ImplicitAtlas.LocallyOrientable.Basic
 
 /-!
 # Local orientability of transverse cuts and fiber products

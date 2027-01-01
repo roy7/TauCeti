@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.FiniteRank.Hom
-public import TauCeti.Geometry.Manifold.ContMDiff.Kronecker
+import TauCeti.Geometry.Manifold.ContMDiff.Kronecker
 public import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.Picard
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Smooth and holomorphic Hom cores

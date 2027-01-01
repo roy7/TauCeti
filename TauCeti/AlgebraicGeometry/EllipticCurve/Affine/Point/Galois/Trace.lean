@@ -7,9 +7,10 @@ module
 
 public import Mathlib.FieldTheory.Galois.Basic
 public import Mathlib.LinearAlgebra.TensorProduct.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisDescent
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisDescent
 
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.MapEquiv
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
 
 /-!
 # The trace and the normalised average of a Galois orbit of points

@@ -6,14 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.QuadraticForm.Signature
-public import TauCeti.Geometry.Manifold.DeRham.Harmonic.SelfDual.Basic
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.SelfDual.Basic
 public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.IntersectionForm
-public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Energy
+import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Energy
 import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Duality
 import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Pairing
 import TauCeti.Geometry.Manifold.Riemannian.L2Form.Adjoint
 import TauCeti.LinearAlgebra.QuadraticForm.LightCone
 import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.HodgeTheorem
+public import TauCeti.Geometry.Manifold.DeRham.Harmonic
+public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
+public import TauCeti.Analysis.Calculus.CoordinateDeriv
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Self-dual harmonic forms and the signature of the intersection form

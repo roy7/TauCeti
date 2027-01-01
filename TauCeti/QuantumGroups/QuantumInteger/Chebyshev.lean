@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Star.SelfAdjoint
-public import TauCeti.RingTheory.Polynomial.Chebyshev.Divisibility
+import TauCeti.RingTheory.Polynomial.Chebyshev.Divisibility
 import TauCeti.Data.Nat.Factorial.NatCast
+public import Mathlib.RingTheory.Polynomial.Chebyshev
 
 /-!
 # Quantum integers at a loop parameter

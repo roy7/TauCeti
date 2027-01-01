@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.BFZ.Quiver.Elementary
-public import TauCeti.Algebra.Cluster.BFZ.Rank
+import TauCeti.Algebra.Cluster.BFZ.Rank
 
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
+public import TauCeti.Algebra.Cluster.BFZ.ExchangeMatrix
+public import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-!
 # The BFZ double-word quiver

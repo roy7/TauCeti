@@ -8,9 +8,13 @@ module
 public import Mathlib.AlgebraicGeometry.Limits
 public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
 public import TauCeti.AlgebraicGeometry.Scheme.LocallyDirected
-public import TauCeti.AlgebraicGeometry.Gluing.Pushout
-public import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Localization
+import TauCeti.AlgebraicGeometry.Gluing.Pushout
+import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Localization
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+public import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The scheme of a function field glued from two affine charts

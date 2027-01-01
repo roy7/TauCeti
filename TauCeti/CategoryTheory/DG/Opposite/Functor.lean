@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Enriched.OppositeFunctor
-public import TauCeti.CategoryTheory.DG.Opposite.Basic
+import TauCeti.CategoryTheory.DG.Opposite.Basic
 public import TauCeti.CategoryTheory.DG.Functor.Basic
+public import TauCeti.Algebra.Homology.Monoidal.Braiding
 
 /-!
 # Opposite differential graded functors

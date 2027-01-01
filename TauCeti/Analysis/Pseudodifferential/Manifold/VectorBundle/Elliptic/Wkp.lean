@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.CompactPerturbation
-public import TauCeti.Analysis.Fredholm.Regularity
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.BesselPotential
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.KernelProjection.SobolevSection
+import TauCeti.Analysis.Fredholm.CompactPerturbation
+import TauCeti.Analysis.Fredholm.Regularity
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.BesselPotential
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.KernelProjection.SobolevSection
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Wkp
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
@@ -20,6 +20,16 @@ import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Rellich
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CriticalEmbedding.Infinity
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CriticalEmbedding.Smooth
 import TauCeti.Topology.VectorBundle.Trivialization
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Pairing.Complement
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CutoffReading
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Parametrix
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Algebra.Module.LinearMap.Index
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Elliptic estimates and regularity between bundles on `W^{k,p}`

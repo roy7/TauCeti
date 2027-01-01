@@ -8,9 +8,12 @@ module
 public import Mathlib.CategoryTheory.Adjunction.CompositionIso
 public import Mathlib.CategoryTheory.Adjunction.Unique
 public import Mathlib.RepresentationTheory.Coinduced
-public import TauCeti.RepresentationTheory.Induction.Basic
-public import TauCeti.RepresentationTheory.Induction.Restriction
+import TauCeti.RepresentationTheory.Induction.Basic
+import TauCeti.RepresentationTheory.Induction.Restriction
 import TauCeti.RepresentationTheory.Coinduced
+public import Mathlib.RepresentationTheory.Induced
+import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Transitivity of induction and coinduction

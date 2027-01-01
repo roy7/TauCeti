@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.Seed.UniversalCoefficients.Basic
-public import TauCeti.Algebra.Cluster.Seed.Laurent.Common
+import TauCeti.Algebra.Cluster.Seed.Laurent.Common
+public import TauCeti.Algebra.Cluster.Seed.Expansion
+public import TauCeti.Algebra.Cluster.Seed.Word
 
 /-!
 # Universal polynomial Laurent coordinates

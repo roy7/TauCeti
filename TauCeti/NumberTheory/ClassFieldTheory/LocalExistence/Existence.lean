@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.LocalExistence.UpwardClosure
+import TauCeti.NumberTheory.ClassFieldTheory.LocalExistence.UpwardClosure
 public import TauCeti.Algebra.Group.PowerClassGroup.Basic
 public import Mathlib.FieldTheory.Galois.GaloisClosure
 
@@ -17,6 +17,11 @@ import TauCeti.NumberTheory.ClassFieldTheory.Local.HilbertPairing
 import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
 import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
 import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.LocalExistence.NormSubgroup
+import TauCeti.NumberTheory.ClassFieldTheory.Local.CyclicClass
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+public import TauCeti.NumberTheory.LocalField.Henselian
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Local existence

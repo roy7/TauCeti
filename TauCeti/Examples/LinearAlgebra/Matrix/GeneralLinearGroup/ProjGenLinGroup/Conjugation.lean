@@ -8,6 +8,9 @@ module
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Conjugation
 public import Mathlib.Algebra.Field.ZMod
 import TauCeti.Data.ZMod.Five
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A diagonal outer automorphism of PSL₂ over the field of five elements

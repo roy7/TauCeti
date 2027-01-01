@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.HalfDiscriminant
-public import TauCeti.RepresentationTheory.Spin.Polarization.Split.Even
+import TauCeti.RepresentationTheory.Spin.Polarization.Split.Even
 public import TauCeti.RepresentationTheory.Spin.Polarization.Split.Odd
 import TauCeti.LinearAlgebra.Matrix.Determinant.FromBlocks
 import TauCeti.LinearAlgebra.QuadraticForm.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Hyperbolic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Nondegeneracy of the standard split forms, and splitting by hyperbolic families

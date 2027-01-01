@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Group.Subgroup.Pointwise
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.InnerConjugation
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.GroupHomology.InnerConjugation
+import TauCeti.RepresentationTheory.Homological.GroupHomology.LongExactSequence
+public import Mathlib.RepresentationTheory.Homological.GroupHomology.LongExactSequence
+public import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
 
 /-!
 # Conjugation and corestriction in group homology

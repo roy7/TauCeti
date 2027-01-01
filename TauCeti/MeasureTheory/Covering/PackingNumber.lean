@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Metric
-public import TauCeti.Topology.MetricSpace.CoveringNumbers
+import TauCeti.Topology.MetricSpace.CoveringNumbers
+public import Mathlib.Topology.MetricSpace.CoveringNumbers
 
 /-!
 # Packing and covering numbers from lower bounds on the measure of balls

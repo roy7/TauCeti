@@ -8,6 +8,7 @@ module
 public import Mathlib.LinearAlgebra.AffineSpace.AffineEquiv
 public import TauCeti.Geometry.RealAnalytic.Semianalytic.Basic
 import TauCeti.Algebra.MvPolynomial.AffineMap
+import TauCeti.MeasureTheory.SetAlgebra
 
 /-!
 # Partially semialgebraic sets

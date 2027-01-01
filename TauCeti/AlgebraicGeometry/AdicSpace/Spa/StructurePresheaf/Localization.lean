@@ -9,7 +9,11 @@ public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.BaseChan
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Rational.Basic
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.CompletedRationalSubset
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Point
-public import TauCeti.RingTheory.Huber.LocalizationTopology.Iterated
+import TauCeti.RingTheory.Huber.LocalizationTopology.Iterated
+import TauCeti.Topology.Category.TopCommRingCat.Basic
+import TauCeti.RingTheory.Huber.OpenIdeal
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The presentation limit on a rational subset of a rational localisation

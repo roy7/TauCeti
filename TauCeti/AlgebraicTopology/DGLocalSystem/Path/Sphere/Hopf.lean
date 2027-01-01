@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.OrbitHomology
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Sphere.Basic
+import TauCeti.AlgebraicTopology.DGLocalSystem.OrbitHomology
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Sphere.Basic
 public import TauCeti.AlgebraicTopology.DGLocalSystem.SphereResolution
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Cohomology
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.HomologyZero
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Cohomology
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.HomologyZero
 public import TauCeti.Topology.ComplexProjectiveSpace.Sphere2
 import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
 import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Exact
+public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Action
+public import TauCeti.Topology.PathSpace.Moore.Replacement.Basic
 
 /-!
 # The attaching class of `S²` acting on the fibre of the Hopf fibration

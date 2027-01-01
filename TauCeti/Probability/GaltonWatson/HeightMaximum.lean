@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.GaltonWatson.Kernel
-public import TauCeti.Probability.GaltonWatson.Regeneration
+import TauCeti.Probability.GaltonWatson.Regeneration
 import Mathlib.Algebra.Order.Floor.Semifield
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Analysis.Subadditive
@@ -20,6 +20,9 @@ import TauCeti.Probability.Independence.ConvolutionPower
 import TauCeti.Probability.Independence.IdenticallyDistributed
 import TauCeti.Probability.IndependentSeries.LevyOttaviani
 import TauCeti.Probability.ProductMeasure
+import TauCeti.Combinatorics.Tree.Plane.LocalTopology
+public import TauCeti.Combinatorics.Tree.Plane.Lukasiewicz
+public import Mathlib.Probability.ProductMeasure
 
 /-!
 # The maximum of the height process of a critical forest

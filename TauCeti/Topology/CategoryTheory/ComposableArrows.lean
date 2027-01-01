@@ -7,7 +7,11 @@ module
 
 public import TauCeti.Topology.CategoryTheory.Groupoid.Basic
 public import TauCeti.Topology.CategoryTheory.Nerve
-public import TauCeti.Topology.IsLocalHomeomorph.Basic
+import TauCeti.Topology.IsLocalHomeomorph.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The nerve as iterated fiber products of arrows

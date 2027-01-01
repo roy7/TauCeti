@@ -10,6 +10,9 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RationalFram
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.FockUnitary.SinglePlace
 public import TauCeti.RepresentationTheory.DiscreteSeries.MaximalCompact.FrameStabilizer
 import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Group.Basic
 
 /-!
 # The adelic stabilizer of a rational frame

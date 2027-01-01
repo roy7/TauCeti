@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Trace
-public import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
+public import Mathlib.LinearAlgebra.BilinearForm.Properties
 
 /-!
 # Traces with respect to a nondegenerate bilinear form

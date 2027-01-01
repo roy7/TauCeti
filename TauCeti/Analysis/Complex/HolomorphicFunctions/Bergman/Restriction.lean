@@ -9,7 +9,8 @@ public import TauCeti.Analysis.Complex.HolomorphicFunctions.Bergman.Basic
 public import TauCeti.Analysis.Complex.HolomorphicFunctions.Bounded
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import TauCeti.Analysis.Normed.Operator.Compact.Pi
-import TauCeti.MeasureTheory.Function.Lp.CastMeasure
+public import TauCeti.MeasureTheory.Function.Lp.CastMeasure
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Compact restriction from Bergman spaces

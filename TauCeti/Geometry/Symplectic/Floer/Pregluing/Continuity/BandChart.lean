@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.W1p
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.W1p
 public import TauCeti.Geometry.Symplectic.Floer.Pregluing.EndChart
 import TauCeti.Analysis.Sobolev.Strip.Increment
+public import TauCeti.Analysis.Sobolev.Conformal.BandChart
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
 
 /-!
 # Continuity of pre-glued maps in the gluing parameter, along a conformal band chart

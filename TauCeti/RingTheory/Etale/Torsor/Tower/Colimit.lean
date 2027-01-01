@@ -15,6 +15,7 @@ import TauCeti.RingTheory.Etale.Torsor.Splitting
 import TauCeti.RingTheory.Etale.Weakly.Frobenius
 import TauCeti.RingTheory.Flat.FaithfullyFlat.Colimit
 import TauCeti.RingTheory.IntegralClosure.DirectLimit
+import TauCeti.Algebra.Colimit.Ring.Basic
 
 /-!
 # The colimit of a finite étale torsor tower over its base

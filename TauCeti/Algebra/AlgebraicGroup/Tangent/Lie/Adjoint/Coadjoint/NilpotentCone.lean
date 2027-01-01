@@ -9,6 +9,15 @@ public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.NilpotentCone.B
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Smooth
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Equivariance
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Projective
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Differential
+import TauCeti.Algebra.AlgebraicGroup.Representation.ComoduleAlgebra
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.Algebra.Algebra.Hom
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The coadjoint nilpotent cone

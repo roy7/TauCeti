@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Hadamard
-public import TauCeti.LinearAlgebra.Matrix.Rank
+import TauCeti.LinearAlgebra.Matrix.Hadamard
+import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.Algebra.BigOperators.Finset.Pairs
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.LinearAlgebra.Matrix.Hadamard
 
 /-!
 # Ranks of entrywise products

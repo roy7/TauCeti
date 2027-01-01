@@ -14,6 +14,7 @@ import Mathlib.MeasureTheory.Measure.Haar.Disintegration
 import TauCeti.Geometry.Manifold.Submersion.Split
 import TauCeti.MeasureTheory.Constructions.HaarToSphere
 import TauCeti.MeasureTheory.Measure.Haar.Differentiable
+import TauCeti.Geometry.Manifold.Submersion.Basic
 
 /-!
 # Null preimages under submersions of finite-dimensional spaces

@@ -8,9 +8,10 @@ module
 public import Mathlib.Algebra.MvPolynomial.Funext
 public import Mathlib.Algebra.MvPolynomial.Monad
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.Analysis.Matrix.SingularValues
+import TauCeti.Analysis.Matrix.SingularValues
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.PolynomialFunctions.Basic
 import TauCeti.Analysis.Normed.Module.Sphere
+public import Mathlib.LinearAlgebra.UnitaryGroup
 
 /-!
 # The unitary group is Zariski dense in the complex matrices

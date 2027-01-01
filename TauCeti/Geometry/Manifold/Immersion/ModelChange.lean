@@ -8,8 +8,9 @@ module
 public import Mathlib.Geometry.Manifold.Diffeomorph
 public import Mathlib.Geometry.Manifold.Immersion
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
-public import TauCeti.Geometry.Manifold.ModelTransport.Diffeomorph
-public import TauCeti.Geometry.Manifold.ModelWithCorners.ModelHomeomorph
+import TauCeti.Geometry.Manifold.ModelTransport.Diffeomorph
+import TauCeti.Geometry.Manifold.ModelWithCorners.ModelHomeomorph
+public import TauCeti.Geometry.Manifold.ModelTransport.Homeomorph
 
 /-!
 # Immersions and diffeomorphisms across a linear change of models

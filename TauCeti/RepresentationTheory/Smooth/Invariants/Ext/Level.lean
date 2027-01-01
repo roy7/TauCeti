@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.OfMulAction.Coset.Transfer
 public import TauCeti.RepresentationTheory.Smooth.Invariants.Ext
 import TauCeti.Algebra.Group.Subgroup.Map
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Restriction and corestriction for `Ext` groups out of `A[G ⧸ U]`

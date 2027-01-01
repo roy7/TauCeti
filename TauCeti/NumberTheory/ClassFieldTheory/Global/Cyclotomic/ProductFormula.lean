@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Cyclotomic.ArtinNorm
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Cyclotomic.ArtinNorm
 import Mathlib.NumberTheory.Padics.HeightOneSpectrum
 import TauCeti.Data.Nat.Prime.Basic
 import TauCeti.NumberTheory.ClassFieldTheory.Local.ExplicitCyclotomicSymbol.ArtinMap
 import TauCeti.NumberTheory.ClassFieldTheory.Local.ExplicitCyclotomicSymbol.ProductFormula
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Archimedean.ArtinMap
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Cyclotomic
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.ArtinMap
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 
 /-!
 # The product formula for the cyclotomic characters of local Artin symbols

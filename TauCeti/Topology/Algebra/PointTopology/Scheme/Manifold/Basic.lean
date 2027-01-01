@@ -7,11 +7,16 @@ module
 
 public import Mathlib.Geometry.Manifold.ContMDiff.Defs
 public import Mathlib.Geometry.Manifold.Diffeomorph
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Chart
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.FiberProduct
+import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Chart
+import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.FiberProduct
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Geometry.Manifold.ContMDiff.Atlas
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.FiberProduct
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily
+public import TauCeti.AlgebraicGeometry.Morphisms.Etale.Coordinates
+import Mathlib.RingTheory.PicardGroup
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # The analytic manifold of points of a smooth scheme

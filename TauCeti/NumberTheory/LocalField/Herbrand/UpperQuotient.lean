@@ -12,6 +12,7 @@ public import TauCeti.FieldTheory.Galois.Basic
 import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.RingTheory.DiscreteValuationRing.Herbrand.IntegralClosure
 import TauCeti.RingTheory.IntegralClosure.Action.Basic
+public import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
 
 /-!
 # The upper numbering in a Galois tower

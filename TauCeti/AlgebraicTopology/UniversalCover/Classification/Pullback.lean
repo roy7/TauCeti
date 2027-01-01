@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.FundamentalGroup.Homeomorph.Basic
 public import TauCeti.AlgebraicTopology.UniversalCover.Classification.NumberedFiber
-public import TauCeti.Topology.Homotopy.Monodromy.Functoriality
+import TauCeti.Topology.Homotopy.Monodromy.Functoriality
 
 /-!
 # Pulling connected covers back along a homeomorphism of the base

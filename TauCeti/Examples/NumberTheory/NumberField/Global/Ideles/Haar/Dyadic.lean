@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Haar
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Units.Haar.Filtration
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Units.Haar.Filtration
 import TauCeti.NumberTheory.NumberField.Ideal.DegreeOne
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Units.UnitFiltration
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The ideles of `ℚ` congruent to one modulo `4` at `2`

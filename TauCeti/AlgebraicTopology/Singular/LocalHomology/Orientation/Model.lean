@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Local
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Section
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Local
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Section
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Homological
 
 /-!
 # Homological orientations from local classes, and change of the model

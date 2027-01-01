@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.MeasurableSpace.Metric
+import TauCeti.MeasureTheory.MeasurableSpace.Metric
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.FiniteSupport
-public import TauCeti.Topology.Compactification.OnePoint.Nhds
+import TauCeti.Topology.Compactification.OnePoint.Nhds
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
+import TauCeti.Topology.Compactness.SigmaCompact
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Best `N`-point quantizers

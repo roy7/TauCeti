@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Sobolev.Homogeneous.H1.Basic
 import TauCeti.Analysis.Sobolev.WeakDeriv.PointwiseNorm
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The diamagnetic inequality on `\dot H^1(E)`

@@ -10,6 +10,14 @@ public import Mathlib.Algebra.Group.Subgroup.ZPowers.Basic
 public import Mathlib.GroupTheory.OrderOfElement
 public import TauCeti.Dynamics.Ergodic.Action.Mixing
 import TauCeti.Dynamics.Ergodic.Action.TimeMap
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.MeasureTheory.Group.Measure
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.ZMod.QuotientGroup
 
 /-!
 # Mixing actions restrict to infinite subgroups

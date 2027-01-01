@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.CalderonZygmund.StrongType
-public import TauCeti.MeasureTheory.Function.Lp.Operator.Extension
+import TauCeti.MeasureTheory.Integral.CalderonZygmund.StrongType
+import TauCeti.MeasureTheory.Function.Lp.Operator.Extension
+public import Mathlib.MeasureTheory.Function.L2Space
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Calderón–Zygmund operators on the full `Lᵖ` space

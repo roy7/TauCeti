@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Congruence
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.ScaledEichler
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Scaled Eichler maps of the split form

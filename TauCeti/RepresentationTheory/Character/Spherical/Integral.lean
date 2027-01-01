@@ -11,6 +11,11 @@ import Mathlib.RingTheory.Polynomial.RationalRoot
 import TauCeti.Algebra.Group.Subgroup.Conjugates
 import TauCeti.GroupTheory.QuotientGroup.Basic
 import TauCeti.LinearAlgebra.Span.GroupAction
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.Invariants
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.LinearAlgebra.Trace.Basic
 
 /-!
 # Integrality of spherical scalars

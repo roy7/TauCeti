@@ -13,6 +13,7 @@ import TauCeti.AlgebraicGeometry.FunctorOfPoints.Perfect.Dimension.Fiber
 import TauCeti.Data.Fin.Basic
 import TauCeti.RingTheory.AffineGrassmannian.Lattice.IwahoriChain.SimpleReflection
 import TauCeti.RingTheory.WittVector.FractionRing
+import TauCeti.CategoryTheory.Subfunctor.Image
 
 /-!
 # The dimension recurrence for affine Deligne–Lusztig loci of `GL_n`

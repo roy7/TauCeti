@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Polynomial.CrossingWord.Basic
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Grading
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Degrees of polynomial crossing words

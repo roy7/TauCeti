@@ -5,17 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Frobenius.Finite
-public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
+import TauCeti.AlgebraicGeometry.Frobenius.Finite
+import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Algebra.Polynomial.Inductions
-import Mathlib.AlgebraicGeometry.Morphisms.Finite
+public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 import Mathlib.RingTheory.AdjoinRoot
 import Mathlib.RingTheory.DualNumber
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.Restrict
 import TauCeti.RingTheory.Spectrum.Prime.Topology
 import TauCeti.AlgebraicGeometry.Scheme.Normal
+public import TauCeti.AlgebraicGeometry.Frobenius.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Checks: modifications

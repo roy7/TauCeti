@@ -10,6 +10,13 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Point
 import TauCeti.FieldTheory.FunctionField.Divisor.AffineModel
 -- Proof-only: a principal divisor has degree zero.
 import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.XYIdealMaximal
+public import TauCeti.FieldTheory.FunctionField.Divisor.Principal
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The divisor of a line on an elliptic curve

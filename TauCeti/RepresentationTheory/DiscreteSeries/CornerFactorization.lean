@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.HeisenbergModel.Fock.Basic
 public import TauCeti.LinearAlgebra.Matrix.LDU
-public import TauCeti.RepresentationTheory.DiscreteSeries.LowerLiePart
+import TauCeti.RepresentationTheory.DiscreteSeries.LowerLiePart
 import TauCeti.Algebra.Ring.Int.Units
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Inverse
 

@@ -8,6 +8,8 @@ module
 public import Mathlib.NumberTheory.Chebyshev
 public import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz
 import TauCeti.NumberTheory.Chebyshev.Mertens.WeightedTail
+import TauCeti.NumberTheory.Chebyshev.WeightedError
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The conductor-one Riesz remainder from the prime number theorem

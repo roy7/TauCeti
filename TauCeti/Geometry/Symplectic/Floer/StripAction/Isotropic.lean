@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Action
+import TauCeti.Geometry.Symplectic.Floer.Action
 public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Prod
+public import TauCeti.Geometry.Symplectic.Area.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Energy
 
 /-!
 # The energy of Floer strips with boundary on isotropic subspaces

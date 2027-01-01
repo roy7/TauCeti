@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.IdentDistrib.Borel
+import TauCeti.Probability.IdentDistrib.Borel
 public import Mathlib.Analysis.Normed.Operator.Prod
+public import TauCeti.Probability.IdentDistrib.Conditional
 
 /-!
 # Predictable operator fields preserve conditional laws

@@ -10,6 +10,7 @@ public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.RankOne
 public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace
 import TauCeti.MeasureTheory.Function.L1Space.RepresentableOperator
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Trace-class localization with integrable masks

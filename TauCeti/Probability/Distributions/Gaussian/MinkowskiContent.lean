@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Dilation
+import TauCeti.Probability.Distributions.Gaussian.Dilation
 import TauCeti.Probability.Distributions.Gaussian.Density
 import TauCeti.Analysis.Convex.Deriv
 import TauCeti.Analysis.Normed.Module.Convex
 import TauCeti.MeasureTheory.Integral.PrekopaLeindler.Thickening
 import TauCeti.Probability.Distributions.Gaussian.PrekopaLeindler
 import TauCeti.Topology.MetricSpace.Thickening
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Existence of outer Gaussian Minkowski content

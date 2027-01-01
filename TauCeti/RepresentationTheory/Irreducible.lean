@@ -8,7 +8,7 @@ module
 public import Mathlib.RepresentationTheory.Irreducible
 public import Mathlib.RepresentationTheory.Semisimple
 public import TauCeti.RepresentationTheory.GFinite
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation
 public import Mathlib.RingTheory.SimpleModule.Rank
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 -- Private: the range of a representation's monoid-algebra action is used only inside proofs.

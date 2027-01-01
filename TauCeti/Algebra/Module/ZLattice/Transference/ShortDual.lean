@@ -10,6 +10,7 @@ import TauCeti.Algebra.Module.ZLattice.Covolume
 import TauCeti.Algebra.Module.ZLattice.Primitive
 import TauCeti.MeasureTheory.Measure.Haar.Cube
 import TauCeti.NumberTheory.GeometryOfNumbers.MinkowskiSecond
+import TauCeti.Algebra.Module.ZLattice.Basic
 
 /-!
 # A short dual vector when a subgroup has no short vector

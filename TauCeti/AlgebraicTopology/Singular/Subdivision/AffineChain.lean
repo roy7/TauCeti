@@ -9,6 +9,7 @@ public import Mathlib.CategoryTheory.Endomorphism
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 public import TauCeti.AlgebraicTopology.Singular.Subdivision.Basic
 import TauCeti.Algebra.BigOperators.AlternatingSum
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
 
 /-!
 # Affine chains in convex spaces

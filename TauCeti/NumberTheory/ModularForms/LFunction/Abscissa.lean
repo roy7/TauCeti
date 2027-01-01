@@ -20,6 +20,7 @@ import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Bounds
 import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Dimension
 import TauCeti.NumberTheory.ModularForms.LFunction.Basic
 import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The sharp non-cuspidal abscissa of convergence

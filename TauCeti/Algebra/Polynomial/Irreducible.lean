@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Polynomial.RingDivision
 import Mathlib.Algebra.Polynomial.SpecificDegree
-public import TauCeti.Algebra.Group.Irreducible.Defs
+import TauCeti.Algebra.Group.Irreducible.Defs
+public import Mathlib.Algebra.Polynomial.Roots
 
 /-!
 # Irreducible polynomials over a nontrivial ring

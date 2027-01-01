@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Scheme.Regular.Locus
+import TauCeti.AlgebraicGeometry.Scheme.Regular.Locus
 public import Mathlib.AlgebraicGeometry.AffineSpace
 import TauCeti.RingTheory.Smooth.SeparablePoint
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Checks for smoothness at closed points over a perfect field

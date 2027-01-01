@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.HomologyCobordism
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Homology concordance of smooth embeddings

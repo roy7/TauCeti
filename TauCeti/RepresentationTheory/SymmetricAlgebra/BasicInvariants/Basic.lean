@@ -9,6 +9,10 @@ public import Mathlib.RingTheory.AlgebraicIndependent.Defs
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
 import TauCeti.Algebra.MvPolynomial.Eval
 import TauCeti.RepresentationTheory.SymmetricAlgebra.Degrees
+import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Basic invariants

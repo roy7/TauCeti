@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Modules.Algebra.Functoriality
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.DirectSum
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # Algebra maps out of a graded algebra: the augmentation and scaling

@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
-public import TauCeti.Examples.CategoryTheory.Exact.DualNumbers
-public import TauCeti.RepresentationTheory.GrothendieckGroup.SplitBasis
+import TauCeti.Examples.CategoryTheory.Exact.DualNumbers
+import TauCeti.RepresentationTheory.GrothendieckGroup.SplitBasis
 import TauCeti.Algebra.Category.FGModuleCat.KrullSchmidt
 import TauCeti.Algebra.Category.FGModuleCat.Residue.Indecomposable
 import TauCeti.Examples.CategoryTheory.Preadditive.Radical.HaradaSai
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
+public import TauCeti.Algebra.Category.FGModuleCat.Residue.Basic
+public import Mathlib.RingTheory.DualNumber
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Split and exact Grothendieck groups of finitely generated `k[ε]`-modules

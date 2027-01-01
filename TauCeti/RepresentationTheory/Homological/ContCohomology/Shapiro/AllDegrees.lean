@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.Canonical
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Transitivity
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.DimensionShifting.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.RestrictScalars
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Transitivity
+import TauCeti.RepresentationTheory.Homological.ContCohomology.DimensionShifting.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.RestrictScalars
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Acyclic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Functor
+import TauCeti.Algebra.Category.ModuleCat.Topology.Iso
+import TauCeti.RepresentationTheory.Continuous.TopRep.EqToHom
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Shapiro's lemma in every degree

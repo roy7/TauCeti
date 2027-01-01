@@ -12,6 +12,9 @@ public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 import TauCeti.Analysis.Matrix.Hermitian.Signature.Continuity
 import TauCeti.LinearAlgebra.BilinearForm.Basic
 import TauCeti.Topology.Algebra.Module.BilinearForm
+public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Signature of a family of real bilinear forms

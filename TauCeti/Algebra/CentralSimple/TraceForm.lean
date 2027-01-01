@@ -11,6 +11,8 @@ public import TauCeti.Algebra.Quaternion.CentralSimple
 public import TauCeti.LinearAlgebra.QuadraticForm.Ordering
 import Mathlib.LinearAlgebra.Matrix.Block
 import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The reduced trace form of a central simple algebra

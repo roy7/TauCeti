@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.ProjectiveRepresentation.SchurMultiplier
 public import TauCeti.GroupTheory.GroupExtension.Character.Basic
+import TauCeti.Algebra.Module.Equiv.Basic
 
 /-!
 # Lifting projective representations over a prescribed extension

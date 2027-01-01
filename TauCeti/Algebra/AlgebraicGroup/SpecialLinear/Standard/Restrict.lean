@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Standard.Comodule
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Basic
 
 /-!
 # Restriction of representations from `GLₙ` to `SLₙ`

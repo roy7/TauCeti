@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.Generators
+import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.Generators
+public import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.Basic
+public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Basic
 
 /-!
 # Diagonal automorphisms and derivations of the type-G₂ cross product

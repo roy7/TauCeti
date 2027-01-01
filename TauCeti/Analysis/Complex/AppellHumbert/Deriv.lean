@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.AppellHumbert.Basic
 import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Derivatives of theta functions

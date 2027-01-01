@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Commutator
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Commutator
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PatchedQuantization
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.LocallyFiniteSum
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocallyFiniteSum
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Symmetric quantization between bundles over a square partition of unity

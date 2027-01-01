@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.LocalFlatDescent
-public import TauCeti.AlgebraicGeometry.Group.Cartier
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Grp.OfCoset
-public import TauCeti.RingTheory.FiniteType.PointSeparation
+import TauCeti.AlgebraicGeometry.Group.Cartier
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Grp.OfCoset
+import TauCeti.RingTheory.FiniteType.PointSeparation
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-!
 # Cartier's theorem for cosets in a group scheme

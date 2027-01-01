@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Basic
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
 import TauCeti.Data.ZMod.Units
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.Recurrence
 public import TauCeti.NumberTheory.ModularForms.Twist.SharpLevel
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import Mathlib.RingTheory.Radical.NatInt
 
 /-!
 # Hecke operators and twists by Dirichlet characters

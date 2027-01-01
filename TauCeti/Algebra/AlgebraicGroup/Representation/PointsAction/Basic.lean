@@ -5,17 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
+import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
 public import TauCeti.Algebra.AlgebraicGroup.PointsFunctor
-public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.PointAction
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.PointAction
 public import TauCeti.Algebra.Coalgebra.Comodule.Weight.Space
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 public import Mathlib.LinearAlgebra.GeneralLinearGroup.Basic
 public import Mathlib.LinearAlgebra.Semisimple
 public import Mathlib.LinearAlgebra.Unimodular
@@ -30,6 +30,8 @@ import TauCeti.LinearAlgebra.TensorProduct.Tower
 import TauCeti.LinearAlgebra.Unimodular
 import TauCeti.RepresentationTheory.Basic
 import TauCeti.RepresentationTheory.Subrepresentation
+public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # The points action of a comodule, by automorphisms

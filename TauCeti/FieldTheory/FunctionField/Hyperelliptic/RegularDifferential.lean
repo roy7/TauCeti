@@ -7,11 +7,14 @@ module
 
 public import TauCeti.FieldTheory.FunctionField.Differential.Comparison
 public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Genus.Basic
-public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.RationalSubfield
+import TauCeti.FieldTheory.FunctionField.Hyperelliptic.RationalSubfield
 -- Proof-only: ramification indices and different exponents of `y ^ 2 = f`.
 import TauCeti.FieldTheory.FunctionField.Different.Radical
 -- Proof-only: the order of `X` at the finite places of `k(x)`.
 import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The regular differentials of a function field with a rational subfield of index two

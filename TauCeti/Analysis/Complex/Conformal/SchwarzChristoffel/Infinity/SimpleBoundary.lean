@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Covering
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Covering
 import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.MultipleEnds.Covering
 import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.ExteriorPoint
 import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Jordan
@@ -13,6 +13,9 @@ import TauCeti.Analysis.Complex.Conformal.Jordan.Unbounded
 import TauCeti.Analysis.Complex.Conformal.SimplyConnected
 import TauCeti.Analysis.Complex.PlaneSeparation.JordanCurve
 import TauCeti.Analysis.Normed.Field.Inversion
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Divergence
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Image
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Boundary
 
 /-!
 # The image bounded by a simple unbounded Schwarz--Christoffel chain

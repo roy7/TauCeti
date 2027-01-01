@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
-public import TauCeti.Topology.JacobsonSpace
+import TauCeti.Topology.JacobsonSpace
 import TauCeti.RingTheory.FiniteType.ULift
 import Mathlib.RingTheory.Jacobson.Ring
 

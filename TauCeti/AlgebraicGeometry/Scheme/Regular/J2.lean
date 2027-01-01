@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Scheme.Regular.Locus
 public import TauCeti.RingTheory.RegularLocalRing.J2
+import Mathlib.AlgebraicGeometry.Morphisms.Etale
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Openness of the regular locus over a J-2 base

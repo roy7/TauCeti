@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.AutomorphySheaf.OddWeight
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.AutomorphySheaf.OddWeight
 public import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.Dimension
 import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Basic
 import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Basic
@@ -14,6 +14,13 @@ import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Duality
 import TauCeti.Analysis.Complex.RiemannSurface.Divisor.DegreeBound
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 import TauCeti.NumberTheory.ModularForms.Parity
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.AutomorphySheaf.Reference.Divisor
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.Tactic.NormNum.Parity
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Dimension formulas for modular forms of odd weight

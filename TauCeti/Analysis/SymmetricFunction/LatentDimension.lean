@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
+import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
 import TauCeti.LinearAlgebra.Dimension.RealRat
 import TauCeti.LinearAlgebra.LinearIndependent.Multiset
 import TauCeti.Order.ConditionallyCompletePartialOrder.Indexed
 import TauCeti.Topology.Order.FiniteFamily
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.Topology.Algebra.MulAction
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # The latent dimension of a sum decomposition of the maximum

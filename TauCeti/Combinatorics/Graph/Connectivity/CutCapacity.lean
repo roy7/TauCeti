@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Connectivity.EdgeCut.Basic
+import TauCeti.Combinatorics.Graph.Connectivity.EdgeCut.Basic
 public import TauCeti.Combinatorics.Graph.Simple
 public import TauCeti.Combinatorics.Network.MinimumCut.Basic
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.PairCutCapacity
 public import Mathlib.Algebra.Notation.Indicator
 public import Mathlib.Data.Set.Card
+public import Mathlib.Combinatorics.Graph.Connected.EdgeCut
 
 /-!
 # Capacities of undirected cuts

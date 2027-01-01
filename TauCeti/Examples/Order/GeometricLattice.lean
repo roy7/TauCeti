@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Matroid.Flat.Geometric
-public import TauCeti.Order.Atoms.Finset
-public import TauCeti.Order.Partition.Atoms
-public import TauCeti.Order.Setoid.Geometric
+import TauCeti.Combinatorics.Matroid.Flat.Geometric
+import TauCeti.Order.Atoms.Finset
+import TauCeti.Order.Partition.Atoms
+import TauCeti.Order.Setoid.Geometric
 
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import TauCeti.Data.Setoid.Finite

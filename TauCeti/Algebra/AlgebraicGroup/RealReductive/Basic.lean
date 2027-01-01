@@ -10,6 +10,10 @@ public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
 public import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteComponents
 public import TauCeti.Topology.Algebra.PointTopology.Group
 public import TauCeti.Topology.Algebra.PointTopology.RealComponents
+import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Real reductive data

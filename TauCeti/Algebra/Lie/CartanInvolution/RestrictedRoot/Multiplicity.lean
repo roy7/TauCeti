@@ -8,13 +8,16 @@ module
 public import Mathlib.Algebra.Lie.Weights.Killing
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import TauCeti.Algebra.Lie.BaseChange.Subalgebra
-public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Decomposition
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Decomposition
 import TauCeti.Algebra.Lie.BaseChange.Cartan
 import TauCeti.Algebra.Lie.Killing.BaseChange
 import TauCeti.Algebra.Lie.Submodule.Finrank
 import TauCeti.LinearAlgebra.Dimension.DirectSum
 import TauCeti.LinearAlgebra.TensorProduct.Basis
 import TauCeti.LinearAlgebra.TensorProduct.Range
+public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Basic
+public import TauCeti.Algebra.Lie.CartanInvolution.Basic
+import TauCeti.Algebra.Lie.Killing.Basic
 
 /-!
 # Restricted root multiplicities from the roots of the complexification

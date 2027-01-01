@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Spectral.SpectralMap
+import TauCeti.Topology.Spectral.SpectralMap
 public import TauCeti.Topology.Stratification.Finite
+public import Mathlib.Topology.Constructible
 
 /-!
 # Finite constructible stratifications with a property on each stratum

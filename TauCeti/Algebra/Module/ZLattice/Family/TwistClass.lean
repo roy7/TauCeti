@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Family.RotatedDisc
+import TauCeti.Algebra.Module.ZLattice.Family.RotatedDisc
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.CyclicAutomorphism
+public import TauCeti.Algebra.Module.ZLattice.Family.Stabilizer
+public import TauCeti.Analysis.Complex.RootsOfUnity.Quotient
 
 /-!
 # The twist class of a cyclic translation over a fixed point

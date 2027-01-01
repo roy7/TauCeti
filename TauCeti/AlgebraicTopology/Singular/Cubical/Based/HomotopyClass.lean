@@ -6,9 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Based.Deformation
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Normalized
-public import TauCeti.Data.Fin.Tuple.Basic
-public import TauCeti.Topology.Homotopy.HomotopyGroup.TransAt
+import TauCeti.AlgebraicTopology.Singular.Cubical.Normalized
+import TauCeti.Data.Fin.Tuple.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.TransAt
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.Bound
+import Mathlib.Analysis.Normed.Order.Lattice
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Homotopy classes of based cubes and the face relation

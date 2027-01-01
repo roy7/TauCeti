@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Cup
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Excision
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Relative cup products of excisive couples with values in local systems

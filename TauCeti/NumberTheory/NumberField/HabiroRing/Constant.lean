@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.HabiroRing
 import TauCeti.Algebra.CharP.Quotient
 import TauCeti.NumberTheory.Chebotarev.Kronecker
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Constant families in the Habiro ring of a number field

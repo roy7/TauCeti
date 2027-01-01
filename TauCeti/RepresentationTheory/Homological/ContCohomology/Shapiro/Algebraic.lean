@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.AllDegrees
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Continuous Shapiro on algebraic coinduction

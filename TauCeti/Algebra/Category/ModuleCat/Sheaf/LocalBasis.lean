@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteLocallyFree
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Over
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteLocallyFree
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Over
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Stalk
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Coherent.Presentation
 import TauCeti.LinearAlgebra.Finsupp.LinearCombination.Ker
 import TauCeti.Topology.Sheaves.Stalks.FiniteFamilies
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteType
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocallyFree
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
+public import Mathlib.LinearAlgebra.FreeModule.Basic
 
 /-!
 # Local bases of sheaves of modules

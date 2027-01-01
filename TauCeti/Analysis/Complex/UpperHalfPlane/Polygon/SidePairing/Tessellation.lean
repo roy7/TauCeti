@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Geometry
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Geometry
 import Mathlib.Topology.Compactness.SigmaCompact
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Sides
 import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 
 /-!
 # Locally finite tessellations by a side-paired polygon

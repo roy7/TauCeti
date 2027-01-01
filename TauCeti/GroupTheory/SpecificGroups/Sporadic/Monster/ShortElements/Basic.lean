@@ -7,11 +7,18 @@ module
 
 public import Mathlib.Algebra.Pointwise.Stabilizer
 public import Mathlib.LinearAlgebra.Dimension.Constructions
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.StandardAut
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.StandardAut
 public import TauCeti.RepresentationTheory.OddSupported
 import TauCeti.Algebra.Module.ZMod.Span.Basic
 import TauCeti.Data.Set.Card
 import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Irreducible
+public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.ParkerLoop
+import TauCeti.InformationTheory.Coding.Binary.Golay.ParkerLoop
+import TauCeti.Data.ZMod.Two
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The short elements of Conway's group `Q_x` and the module `98280_x`

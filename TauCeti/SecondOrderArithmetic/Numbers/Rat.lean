@@ -8,6 +8,7 @@ module
 public import TauCeti.SecondOrderArithmetic.Coding.Pairing
 import TauCeti.ModelTheory.Semantics
 import TauCeti.SecondOrderArithmetic.Subsystems.Induction
+import TauCeti.SecondOrderArithmetic.Subsystems.Arithmetic
 
 /-!
 # Canonical coded rationals in models of `RCA₀`

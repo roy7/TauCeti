@@ -13,6 +13,7 @@ import TauCeti.LinearAlgebra.Eigenspace.Diagonalizable
 import TauCeti.LinearAlgebra.Eigenspace.Split.Complex
 import TauCeti.LinearAlgebra.FixedSubmodule.WeaklySemisimple
 import TauCeti.NumberTheory.Modular.Representation
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finite image, diagonal translation witnesses and intertwiners for representations of `SL₂(ℤ)`

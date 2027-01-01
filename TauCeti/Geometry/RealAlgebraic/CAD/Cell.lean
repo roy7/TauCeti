@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Projection.Delineability
+import TauCeti.Geometry.RealAlgebraic.Projection.Delineability
 public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Basic
-public import TauCeti.Geometry.RealAlgebraic.Stack.Root.Point
+import TauCeti.Geometry.RealAlgebraic.Stack.Root.Point
 import TauCeti.Geometry.RealAlgebraic.Stack.Semialgebraic
+public import TauCeti.Geometry.RealAlgebraic.Projection.Collins
+public import TauCeti.Geometry.RealAlgebraic.SignInvariant
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Collins cells described by root data

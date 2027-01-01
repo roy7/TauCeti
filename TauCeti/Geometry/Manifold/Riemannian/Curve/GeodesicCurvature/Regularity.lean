@@ -11,6 +11,7 @@ import TauCeti.Geometry.Manifold.DifferentialForm.Continuity
 import TauCeti.Geometry.Manifold.Riemannian.ArcLength
 import TauCeti.Geometry.Manifold.Riemannian.Orientation.Preserving
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import TauCeti.Geometry.Manifold.MFDeriv.Curve.Lift
 
 /-!
 # Continuity of the signed geodesic curvature

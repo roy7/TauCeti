@@ -14,6 +14,9 @@ import TauCeti.Analysis.Normed.Ring.Basic
 import TauCeti.Analysis.Normed.Ring.Ultra
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
 import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.WeierstrassModel
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Overlattice
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The discriminant of a CM lattice is a unit at every prime

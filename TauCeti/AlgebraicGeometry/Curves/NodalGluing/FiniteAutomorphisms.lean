@@ -5,11 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.ComponentAut
-public import TauCeti.Analysis.Complex.RiemannSurface.Automorphism
-public import TauCeti.Analysis.Complex.RiemannSurface.ComplexTorus
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Automorphism
+import TauCeti.AlgebraicGeometry.Curves.NodalGluing.ComponentAut
+import TauCeti.Analysis.Complex.RiemannSurface.Automorphism
+import TauCeti.Analysis.Complex.RiemannSurface.ComplexTorus
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Automorphism
 public import Mathlib.GroupTheory.Index
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+public import TauCeti.Geometry.Manifold.Diffeomorph.Sigma
+public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.AuxiliaryMarks
+public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.Basic
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+public import Mathlib.Algebra.Module.ZLattice.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finiteness of nodal automorphisms from the normalization

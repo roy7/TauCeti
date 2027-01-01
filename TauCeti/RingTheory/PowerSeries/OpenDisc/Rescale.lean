@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Normed.Ring.MulUnit
 public import TauCeti.RingTheory.PowerSeries.OpenDisc.Map
 public import TauCeti.RingTheory.PowerSeries.Restricted.Rescale
 import TauCeti.Algebra.Order.GroupWithZero.Basic
+public import TauCeti.RingTheory.PowerSeries.OpenDisc.Eval
+import TauCeti.RingTheory.PowerSeries.Rescale
 
 /-!
 # Rescaling and affine coordinate changes on open discs

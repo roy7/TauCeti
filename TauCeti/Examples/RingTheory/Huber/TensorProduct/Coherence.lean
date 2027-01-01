@@ -7,6 +7,24 @@ module
 
 public import TauCeti.RingTheory.Huber.TensorProduct.Coherence
 public import TauCeti.RingTheory.Huber.Padic.Field
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import TauCeti.RingTheory.Huber.Padic.Basic
+import TauCeti.RingTheory.Huber.TensorProduct.UniversalProperty
+import TauCeti.RingTheory.Huber.Adic
+import TauCeti.RingTheory.AdicCompletion.Topology
+import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Huber.RingOfDefinition
+import TauCeti.Algebra.Ring.Submonoid
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.RingTheory.AdicCompletion.Pow
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.Algebra.Module.Submodule.Pointwise
 
 /-!
 # Checks for integral completed tensor associativity

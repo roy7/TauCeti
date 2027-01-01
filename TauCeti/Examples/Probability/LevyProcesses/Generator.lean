@@ -9,6 +9,8 @@ public import TauCeti.Probability.LevyProcesses.Generator
 import TauCeti.Analysis.Analytic.OfScalars
 import TauCeti.Probability.Distributions.NoncentralChiSquared.Gaussian
 import TauCeti.Probability.LevyProcesses.Poisson.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Examples for the generator of a Lévy process

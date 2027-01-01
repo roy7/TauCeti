@@ -12,6 +12,7 @@ public import TauCeti.LinearAlgebra.Trace.HattoriStallings
 import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.Algebra.MonoidAlgebra.Basis
 import TauCeti.Algebra.MonoidAlgebra.CosetBasis
+import TauCeti.GroupTheory.Coset.Basic
 
 /-!
 # Group-ring Hattori–Stallings traces

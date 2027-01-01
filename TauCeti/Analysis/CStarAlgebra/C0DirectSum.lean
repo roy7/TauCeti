@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.BoundedProduct
-public import TauCeti.Analysis.Normed.Lp.C0Ideal
-public import TauCeti.Analysis.CStarAlgebra.Ideal
-public import TauCeti.Analysis.Normed.Lp.Basic
+import TauCeti.Analysis.Normed.Lp.C0Ideal
+import TauCeti.Analysis.CStarAlgebra.Ideal
+import TauCeti.Analysis.Normed.Lp.Basic
 import Mathlib.Analysis.CStarAlgebra.Spectrum
 import TauCeti.Algebra.Star.Basic
 

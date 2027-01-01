@@ -8,13 +8,14 @@ module
 public import Mathlib.FieldTheory.PurelyInseparable.Basic
 public import Mathlib.FieldTheory.RatFunc.AsPolynomial
 public import Mathlib.RingTheory.PiTensorProduct
-public import TauCeti.FieldTheory.Separable.GeometricallyReduced
-public import TauCeti.RingTheory.TensorProduct.IsDomain
+import TauCeti.FieldTheory.Separable.GeometricallyReduced
+import TauCeti.RingTheory.TensorProduct.IsDomain
 import TauCeti.FieldTheory.AlgebraicClosure
 import TauCeti.FieldTheory.PurelyInseparable.TensorProduct
 import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
 import TauCeti.RingTheory.PiTensorProduct.Equiv
 import TauCeti.RingTheory.TensorProduct.Reduced
+public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
 
 /-!
 # Regular field extensions: characterizations and scalar stability

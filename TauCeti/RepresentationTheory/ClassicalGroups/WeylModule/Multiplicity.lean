@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Basic
 public import TauCeti.RepresentationTheory.QuasiIdempotent
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Idempotent
+import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Idempotent
 -- Private: `Subrepresentation.toSubmodule_bot` is used only inside a proof.
 import TauCeti.RepresentationTheory.Subrepresentation
 

@@ -7,13 +7,14 @@ module
 
 public import Mathlib.RingTheory.LocalRing.ResidueField.Fiber
 public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
-public import TauCeti.AlgebraicGeometry.AdicSpace.ResidueField.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.ResidueField.Basic
 import Mathlib.RingTheory.Artinian.Module
 import Mathlib.RingTheory.LocalRing.ResidueField.Instances
 import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.VerticalGeneralization
 import TauCeti.RingTheory.LocalRing.ResidueField.Ideal
 import TauCeti.RingTheory.Valuation.AlgebraicExtension
 import TauCeti.RingTheory.Valuation.LinearIndependent
+public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.Basic
 
 /-!
 # Fibres of valuation spectra along finite ring maps

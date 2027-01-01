@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.ModularForm
 import TauCeti.RingTheory.Localization.Away.Basic
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Modular forms on the smooth locus

@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Order.Monoid.Submonoid
 public import Mathlib.GroupTheory.Finiteness
 public import Mathlib.LinearAlgebra.FreeModule.Basic
-public import TauCeti.Algebra.Group.Submonoid.GroupCompletion
+import TauCeti.Algebra.Group.Submonoid.GroupCompletion
 public import TauCeti.Algebra.Group.Submonoid.NSMulSaturation
 import Mathlib.Algebra.EuclideanDomain.Int
 import Mathlib.Algebra.Order.Monoid.Prod

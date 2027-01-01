@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.AlgebraicRule
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.AlgebraicRule
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.ArithmeticForm.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.AuxiliaryLevel
 import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.RegularFunction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Weak forms on `Γ₁(N)` are weak arithmetic modular forms

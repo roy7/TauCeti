@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Symmetric.InductionProduct
 public import TauCeti.RepresentationTheory.Symmetric.Stable.FrobeniusCharacteristic
+import TauCeti.RepresentationTheory.Symmetric.PermutationModule.PowerSum
 
 /-!
 # Induction and the stable Frobenius characteristic

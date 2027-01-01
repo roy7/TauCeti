@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Genus.One.LocalModel.Presentation
+import TauCeti.AlgebraicGeometry.Curves.Genus.One.LocalModel.Presentation
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Basic
 import TauCeti.AlgebraicGeometry.Cohomology.Fiber.StructureSheaf
 import TauCeti.AlgebraicGeometry.Cohomology.Proper.GeometricallyConnected
@@ -17,6 +17,13 @@ import TauCeti.AlgebraicGeometry.Limits.Noetherian.Model
 import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.PureRelativeDimension
+public import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.Smooth
+public import Mathlib.AlgebraicGeometry.Geometrically.Connected
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Weierstrass presentation of a genus-one curve with a section

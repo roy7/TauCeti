@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.NilHecke.GradedSimple
-public import TauCeti.Algebra.Module.GradedModule.Basis
+import TauCeti.Algebra.Module.GradedModule.Basis
 public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.GradedDimension
-public import TauCeti.RingTheory.MvPolynomial.Demazure.Staircase
+import TauCeti.RingTheory.MvPolynomial.Demazure.Staircase
 public import TauCeti.QuantumGroups.QuantumInteger.Factorial
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The normalized nilHecke coinvariant module

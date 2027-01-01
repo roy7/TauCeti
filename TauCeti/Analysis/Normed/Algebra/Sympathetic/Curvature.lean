@@ -14,6 +14,11 @@ import Mathlib.RingTheory.Finiteness.Prod
 import TauCeti.Analysis.Normed.Algebra.Sympathetic.Perfectoid.Base
 import TauCeti.CategoryTheory.Filtration.FiniteFlag.Orthogonal
 import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Basic
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import Mathlib.Algebra.Category.ModuleCat.Biproducts
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Curvature of sympathetic Vector Spaces

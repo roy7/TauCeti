@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.GorensteinProjective.Horseshoe
-public import TauCeti.Algebra.Homology.ShortComplex.Splice
-public import TauCeti.Algebra.Homology.TotallyAcyclic.Extension
+import TauCeti.Algebra.Homology.GorensteinProjective.Horseshoe
+import TauCeti.Algebra.Homology.ShortComplex.Splice
+import TauCeti.Algebra.Homology.TotallyAcyclic.Extension
 import TauCeti.CategoryTheory.Exact.Projective
+public import TauCeti.Algebra.Homology.TotallyAcyclic.Basic
+public import TauCeti.CategoryTheory.Exact.ExtensionClosed
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Extensions of Gorenstein-projective modules

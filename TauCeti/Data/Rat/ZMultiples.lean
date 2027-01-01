@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Group.Subgroup.ZPowers.Basic
 public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 public import Mathlib.RingTheory.Finiteness.Defs
-public import TauCeti.Data.Rat.NumDenDvd
+import TauCeti.Data.Rat.NumDenDvd
 
 /-!
 # Rationals as integer multiples of `1 / n`

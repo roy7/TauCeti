@@ -12,6 +12,7 @@ import TauCeti.LinearAlgebra.Dual.Lemmas
 import TauCeti.NumberTheory.Height.NumberField
 import TauCeti.RingTheory.MvPolynomial.Abv.Eval
 import TauCeti.RingTheory.MvPolynomial.Abv.LinearSubst
+import TauCeti.RingTheory.MvPolynomial.Abv.Coeff
 
 /-!
 # The key inequality of the penultimate-minimum theorem

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.PadicIntegers
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Schwarz
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Schwarz
 import Mathlib.Algebra.CharP.Algebra
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import Mathlib.NumberTheory.Padics.MahlerBasis
@@ -15,6 +15,10 @@ import TauCeti.NumberTheory.Padics.Basic
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.RingTheory.PowerSeries.Weierstrass.ApproximateZeros
 import TauCeti.RingTheory.PowerSeries.HasseDeriv.Eval
+public import TauCeti.RingTheory.PowerSeries.EvalAt
+import TauCeti.RingTheory.PowerSeries.HasseDeriv.GaussNorm
+import TauCeti.RingTheory.PowerSeries.GaussNorm
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Interpolation on grids of p-adic integers

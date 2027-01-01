@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FormalScheme.Morphism
+import TauCeti.AlgebraicGeometry.FormalScheme.Morphism
 public import TauCeti.RingTheory.AdicRing.CompletedTensorProduct
+public import TauCeti.AlgebraicGeometry.FormalScheme.Basic
 
 /-!
 # Fibre products of affine formal schemes

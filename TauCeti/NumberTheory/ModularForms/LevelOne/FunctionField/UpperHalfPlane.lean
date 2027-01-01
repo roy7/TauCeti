@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Comap
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Comap
 public import TauCeti.Analysis.Complex.ModularForms.LevelOne.JInputs
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
 import TauCeti.NumberTheory.ModularForms.LevelOne.WeaklyHolomorphic
+public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Meromorphic transforms of the modular invariant on the upper half-plane

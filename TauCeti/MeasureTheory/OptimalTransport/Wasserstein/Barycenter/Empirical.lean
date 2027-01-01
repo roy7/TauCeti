@@ -5,10 +5,15 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Empirical
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.PopulationBarycenter
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Empirical
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.PopulationBarycenter
 import TauCeti.MeasureTheory.Measure.FrechetMean.Stability
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Borel
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Separable
+public import TauCeti.MeasureTheory.Measure.FrechetMean.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
+public import TauCeti.Probability.Process.EmpiricalMeasure
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Strong consistency of empirical Wasserstein barycenters

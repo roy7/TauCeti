@@ -11,6 +11,9 @@ import TauCeti.Analysis.Distribution.Rectifiable.Mass
 import TauCeti.MeasureTheory.Function.Gluing
 import TauCeti.MeasureTheory.Function.SpecialFunctions.FrameSign
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Local
+import TauCeti.Analysis.Distribution.Support
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Summable series of integer-rectifiable currents

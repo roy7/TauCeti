@@ -5,14 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Nash.OfSemialgebraic
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Topology
+import TauCeti.Geometry.RealAlgebraic.Nash.OfSemialgebraic
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Topology
 import TauCeti.Geometry.RealAlgebraic.CAD.Existence
 import TauCeti.Geometry.RealAlgebraic.Stack.Selection
 import TauCeti.Topology.Algebra.MvPolynomial.Nonvanishing
 import TauCeti.Topology.ContinuousOn.ClosedGraph
 import TauCeti.Topology.Constructions.SumProd
+public import TauCeti.Geometry.RealAlgebraic.Nash.Basic
+import TauCeti.Geometry.RealAlgebraic.Projection.Delineability
+import TauCeti.Geometry.RealAlgebraic.Stack.Semialgebraic
+public import TauCeti.Geometry.RealAlgebraic.SignInvariant
+public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Function
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Algebra.Module.PerfectSpace
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The local Nash graph criterion

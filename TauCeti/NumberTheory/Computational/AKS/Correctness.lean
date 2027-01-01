@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Computational.AKS.Accepts
-import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
+public import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
 import Mathlib.Tactic.NormNum.Prime
 import TauCeti.NumberTheory.Computational.AKS.ImageBounds
 import TauCeti.RingTheory.AdjoinRoot.Basic

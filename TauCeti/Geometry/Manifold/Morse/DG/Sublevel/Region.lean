@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.ChainSystem.Restrict
-public import TauCeti.Geometry.Manifold.Morse.DG.CollapseMap
+import TauCeti.Geometry.Manifold.Morse.DG.CollapseMap
 public import TauCeti.Geometry.Manifold.Morse.DG.Sublevel
-public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Parametrized
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Parametrized
 public import TauCeti.Geometry.Manifold.Morse.Stable.SublevelRegion
+import TauCeti.AlgebraicTopology.DGLocalSystem.ContinuationQuasiIso
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # DG Morse complexes of sublevels with coefficients on the sublevel

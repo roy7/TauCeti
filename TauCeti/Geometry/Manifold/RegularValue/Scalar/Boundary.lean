@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Diffeomorph.ChartLinear
+import TauCeti.Geometry.Manifold.Diffeomorph.ChartLinear
 public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Basic
 
 import TauCeti.Geometry.Manifold.Boundary.SmoothMap
 import TauCeti.Geometry.Manifold.RegularValue.Level.Components
 import TauCeti.Topology.ConnectedComponents
+public import TauCeti.Geometry.Manifold.Boundary.Charts
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The boundary of a regular sublevel is the regular level

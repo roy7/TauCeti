@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LaurentSeries.Puiseux.FiniteExtension
-public import TauCeti.RingTheory.Polynomial.Factors
+import TauCeti.RingTheory.LaurentSeries.Puiseux.FiniteExtension
+import TauCeti.RingTheory.Polynomial.Factors
 
 import TauCeti.FieldTheory.GaloisGroups.Stabilizer
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Basic
 import TauCeti.FieldTheory.Perfect
 import TauCeti.FieldTheory.Separable.SimpleRoot
+import TauCeti.RingTheory.LaurentSeries.Puiseux.AlgClosure
+public import TauCeti.RingTheory.LaurentSeries.Level.Kummer
 
 /-!
 # Conjugate roots of polynomials over the Laurent-series field

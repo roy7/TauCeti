@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.CAD.Projection
-public import TauCeti.Geometry.RealAlgebraic.Projection.Delineability
-public import TauCeti.Geometry.RealAlgebraic.Stack.Semialgebraic
+import TauCeti.Geometry.RealAlgebraic.CAD.Projection
+import TauCeti.Geometry.RealAlgebraic.Projection.Delineability
+import TauCeti.Geometry.RealAlgebraic.Stack.Semialgebraic
+public import TauCeti.Geometry.RealAlgebraic.CAD.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Existence of adapted cylindrical algebraic decompositions

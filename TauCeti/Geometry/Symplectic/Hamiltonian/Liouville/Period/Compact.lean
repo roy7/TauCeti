@@ -9,6 +9,11 @@ public import TauCeti.Geometry.Manifold.DifferentialForm.Torus
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LatticeQuotient.Basic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Lattice
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.Algebra.Module.ZLattice.Basic
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # No global action coordinates over a compact base

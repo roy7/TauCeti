@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Orbit.Basic
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Compact
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Orbit.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Compact
 import TauCeti.Topology.Algebra.GroupAction.Transitive
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Orbit
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The compact Spin sphere as a homogeneous quotient

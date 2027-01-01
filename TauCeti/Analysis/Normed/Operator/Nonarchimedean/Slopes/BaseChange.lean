@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.BaseChange
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Slopes
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.BaseChange
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Slopes
+import TauCeti.Analysis.Normed.Operator.RowCompact.BaseChange
+public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.BaseChange
+public import TauCeti.Analysis.Normed.Operator.RowCompact
+public import TauCeti.NumberTheory.NewtonPolygon.Multiplicity
+public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Fredholm slopes and eigenvalues in a complete splitting extension

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.IsUniformGroup.Constructions
-public import TauCeti.RingTheory.AdicCompletion.Frobenius
+import TauCeti.RingTheory.AdicCompletion.Frobenius
 public import TauCeti.RingTheory.Huber.Prod
 public import TauCeti.RingTheory.Ideal.Quotient.Frobenius
-public import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
 import TauCeti.RingTheory.Jacobson.Associated
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Perfectoid Tate rings

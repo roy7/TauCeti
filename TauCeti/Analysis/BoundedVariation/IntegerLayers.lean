@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Coarea
+import TauCeti.Analysis.BoundedVariation.Coarea
 public import TauCeti.MeasureTheory.Measure.IntegerSlabs
+public import TauCeti.Analysis.BoundedVariation.VariationMeasure
+public import TauCeti.Analysis.BoundedVariation.Perimeter
 
 /-!
 # Discrete coarea for signed integer heights

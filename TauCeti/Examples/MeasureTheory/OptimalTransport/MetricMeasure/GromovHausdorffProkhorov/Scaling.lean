@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Scaling
+import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Scaling
 import TauCeti.Topology.UnitInterval.Distance
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Worked examples: scaling and the Gromov–Hausdorff–Prokhorov distance

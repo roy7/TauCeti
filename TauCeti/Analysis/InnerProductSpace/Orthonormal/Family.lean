@@ -9,6 +9,7 @@ public import Mathlib.LinearAlgebra.UnitaryGroup
 public import TauCeti.Analysis.InnerProductSpace.Frame.Basic
 import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 import TauCeti.LinearAlgebra.Matrix.Module
+import Mathlib.Analysis.Calculus.ContDiff.Comp
 
 /-!
 # Coordinate isometries of orthonormal families

@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.QuadraticAlgebra
 public import TauCeti.NumberTheory.NumberField.Global.Orders.Discriminant
 import Mathlib.NumberTheory.NumberField.Discriminant.Basic
 public import Mathlib.NumberTheory.FundamentalDiscriminant
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Nonsquare quadratic orders

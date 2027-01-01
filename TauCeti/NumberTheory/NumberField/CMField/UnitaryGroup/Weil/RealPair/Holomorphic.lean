@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.Holomorphic
+import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.Holomorphic
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.RealPair
 public import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.Staircase
 public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.MatchedPoly
+public import TauCeti.RepresentationTheory.DiscreteSeries.HolomorphicWeight
+import TauCeti.RingTheory.MvPolynomial.DeterminantalIdeal
 
 /-!
 # Fock vectors with holomorphic coefficients under the real Weil action

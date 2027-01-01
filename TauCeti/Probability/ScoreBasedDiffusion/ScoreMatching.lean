@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.DenoisingDiffusion.ScoreMatching
+import TauCeti.Probability.DenoisingDiffusion.ScoreMatching
+import TauCeti.Probability.ScoreBasedDiffusion.Denoiser.Basic
+public import TauCeti.Probability.DenoisingDiffusion.SmoothedDensity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Time-integrated score matching

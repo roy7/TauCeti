@@ -5,9 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.OrientedSurface
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.EulerClass
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle.FirstChernClass
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.OrientedSurface
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.EulerClass
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle.FirstChernClass
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle
+public import TauCeti.Geometry.Symplectic.Manifold.Orientation
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Geometry.Manifold.Morse.CWModel
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The adjunction identity of an embedded pseudoholomorphic curve

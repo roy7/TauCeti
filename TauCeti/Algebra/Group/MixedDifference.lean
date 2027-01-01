@@ -10,12 +10,13 @@ public import Mathlib.Data.Fin.VecNotation
 public import Mathlib.Data.Fintype.Option
 public import Mathlib.Data.Fintype.Powerset
 public import Mathlib.Logic.Function.Basic
-public import TauCeti.Algebra.Group.ForwardDiff.List
+import TauCeti.Algebra.Group.ForwardDiff.List
 import Mathlib.Algebra.BigOperators.Option
 import Mathlib.Algebra.MonoidAlgebra.Module
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Tactic.Ring
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Mixed differences of a function on a commutative monoid

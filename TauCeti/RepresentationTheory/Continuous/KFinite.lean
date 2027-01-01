@@ -8,6 +8,7 @@ module
 public import Mathlib.RepresentationTheory.Continuous.Basic
 public import TauCeti.RepresentationTheory.GFinite
 import TauCeti.RepresentationTheory.Continuous.Intertwining
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # `K`-finite vectors of a continuous representation

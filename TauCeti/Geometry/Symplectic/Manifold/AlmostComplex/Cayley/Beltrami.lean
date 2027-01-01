@@ -7,8 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.Basis.Defs
 public import TauCeti.Analysis.Complex.Wirtinger.Basic
-public import TauCeti.Analysis.Normed.Operator.CayleyEquation
+import TauCeti.Analysis.Normed.Operator.CayleyEquation
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The source-side Beltrami equation

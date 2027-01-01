@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Scheme.Place.Injective
+import TauCeti.AlgebraicGeometry.Scheme.Place.Injective
 public import Mathlib.AlgebraicGeometry.ValuativeCriterion
 import TauCeti.AlgebraicGeometry.Morphisms.Dominant
+public import TauCeti.AlgebraicGeometry.Scheme.Place.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Places have unique centers on proper curves

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
-public import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
+import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
 import Mathlib.RingTheory.Localization.Integral
 import Mathlib.RingTheory.Norm.Basic
+public import Mathlib.RingTheory.DedekindDomain.SInteger
 
 /-!
 # Rings of `S`-integers as localizations

@@ -8,9 +8,9 @@ module
 public import Mathlib.Analysis.Normed.Group.Tannery
 public import Mathlib.Order.Filter.Pointwise
 public import TauCeti.Dynamics.Ergodic.Action.Factor
-public import TauCeti.MeasureTheory.Group.Action
-public import TauCeti.MeasureTheory.Group.Arithmetic
-public import TauCeti.MeasureTheory.Measure.Real
+import TauCeti.MeasureTheory.Group.Action
+import TauCeti.MeasureTheory.Group.Arithmetic
+import TauCeti.MeasureTheory.Measure.Real
 
 /-!
 # Mixing of measure-preserving actions along a filter

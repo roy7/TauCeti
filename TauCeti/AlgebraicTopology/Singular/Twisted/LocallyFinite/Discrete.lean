@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Twisted.LocallyFinite.Basic
-public import TauCeti.AlgebraicTopology.Singular.Twisted.TotallyDisconnected
+import TauCeti.AlgebraicTopology.Singular.Twisted.TotallyDisconnected
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Zeroth Borel–Moore homology of discrete spaces

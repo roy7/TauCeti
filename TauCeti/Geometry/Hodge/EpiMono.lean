@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Hodge.Category
-public import TauCeti.Geometry.Hodge.Projection
-public import TauCeti.Geometry.Hodge.Mixed.Limits
+import TauCeti.Geometry.Hodge.Projection
+import TauCeti.Geometry.Hodge.Mixed.Limits
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.CategoryTheory.Functor.ReflectsIso.Balanced
 

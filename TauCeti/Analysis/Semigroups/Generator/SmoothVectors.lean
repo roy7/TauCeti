@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Generator.IteratedDomain
-public import TauCeti.Analysis.Semigroups.Generator.OrbitDerivative
+import TauCeti.Analysis.Semigroups.Generator.IteratedDomain
+import TauCeti.Analysis.Semigroups.Generator.OrbitDerivative
 public import Mathlib.Analysis.Calculus.ContDiff.Deriv
+public import TauCeti.LinearAlgebra.LinearPMap.DomainPow
+public import TauCeti.Analysis.Semigroups.Generator.Basic
 
 /-!
 # Smooth vectors of a strongly continuous semigroup

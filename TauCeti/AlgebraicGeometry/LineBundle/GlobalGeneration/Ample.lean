@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Ample
-public import TauCeti.AlgebraicGeometry.LineBundle.Twisted.Sections
+import TauCeti.AlgebraicGeometry.LineBundle.Twisted.Sections
 public import TauCeti.AlgebraicGeometry.Modules.Biprod
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Tensor
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.FinitePresentation
 import TauCeti.AlgebraicGeometry.LineBundle.Dual
 import TauCeti.AlgebraicGeometry.Modules.FiniteType
 import TauCeti.CategoryTheory.Monoidal.Epi
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import Mathlib.Algebra.Order.Archimedean.Basic
 
 /-!
 # Serre's global generation theorem for ample line bundles

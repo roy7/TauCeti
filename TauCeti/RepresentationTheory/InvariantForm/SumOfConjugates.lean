@@ -7,7 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.QuadraticForm.Basic
 public import TauCeti.RepresentationTheory.InvariantForm
-public import TauCeti.RepresentationTheory.PermutationForm
+import TauCeti.RepresentationTheory.PermutationForm
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Summing a bilinear form over the conjugates of a representation

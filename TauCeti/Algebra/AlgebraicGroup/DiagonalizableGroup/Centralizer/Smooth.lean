@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Centralizer.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.TwoSidedTranslation
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Centralizer.Basic
+import TauCeti.Algebra.AlgebraicGroup.Hopf.TwoSidedTranslation
 public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.FixedPointIdeal
+public import TauCeti.Algebra.AlgebraicGroup.Centralizer.Basic
 
 
 /-!

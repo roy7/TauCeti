@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.BaseChange.Hom
-public import TauCeti.Algebra.Lie.Quotient
+import TauCeti.Algebra.Lie.Quotient
+public import Mathlib.Algebra.Lie.Quotient
 
 /-!
 # Extension of scalars commutes with quotients of Lie algebras

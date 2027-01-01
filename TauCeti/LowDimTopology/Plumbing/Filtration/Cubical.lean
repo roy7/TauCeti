@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.DirectSum.Module
-public import TauCeti.Algebra.DirectSum.Shift
-public import TauCeti.LinearAlgebra.Finsupp.Supported
-public import TauCeti.LowDimTopology.Plumbing.ChainComplex
+import TauCeti.Algebra.DirectSum.Shift
+import TauCeti.LinearAlgebra.Finsupp.Supported
+import TauCeti.LowDimTopology.Plumbing.ChainComplex
 public import TauCeti.LowDimTopology.Plumbing.Cube.Boundary
-public import TauCeti.LowDimTopology.Plumbing.Cube.Sublevel
+import TauCeti.LowDimTopology.Plumbing.Cube.Sublevel
+public import TauCeti.LowDimTopology.Plumbing.Grading
+import TauCeti.LowDimTopology.Plumbing.Cube.Face.Exponent
+public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The lattice complex as the cubical chains of the sublevel sets

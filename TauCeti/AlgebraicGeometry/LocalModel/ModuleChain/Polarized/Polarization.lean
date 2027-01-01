@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.PeriodicSystem
 public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Polarized.Datum
 public import TauCeti.LinearAlgebra.PerfectPairing.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Polarizations of periodic systems of modules

@@ -7,11 +7,15 @@ module
 
 public import TauCeti.Probability.MarkovChain.AsymptoticVariance
 public import TauCeti.Probability.MarkovChain.Examples.TwoState
-public import TauCeti.Probability.Process.Markov.Chain
+import TauCeti.Probability.Process.Markov.Chain
 import Mathlib.Tactic.NormNum
 import TauCeti.Probability.MarkovChain.Examples.TwoState.AsymptoticVariance
 import TauCeti.Probability.MarkovChain.Examples.TwoState.Autocovariance
 import TauCeti.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Examples: a divergent series of autocovariances

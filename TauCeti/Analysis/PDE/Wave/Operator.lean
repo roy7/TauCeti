@@ -9,6 +9,8 @@ public import Mathlib.Analysis.InnerProductSpace.Laplacian
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import TauCeti.Analysis.Calculus.Taylor.Integral
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Prod
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 
 /-!
 # The time derivative and the wave operator

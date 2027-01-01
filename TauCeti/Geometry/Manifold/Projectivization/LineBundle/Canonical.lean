@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Calculus.FDeriv.Prod
 public import TauCeti.Geometry.Manifold.Projectivization.LineBundle
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Canonical
 import Mathlib.Analysis.Calculus.Deriv.Inv
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The canonical bundle of the projective line is `𝒪(-2)`

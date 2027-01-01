@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.SetTheory.Cardinal.Aleph
-public import TauCeti.ModelTheory.Order
-public import TauCeti.ModelTheory.Scott.Isomorphism
+import TauCeti.ModelTheory.Order
+import TauCeti.ModelTheory.Scott.Isomorphism
+public import TauCeti.ModelTheory.Scott.Sentence
+public import Mathlib.ModelTheory.Order
 
 /-!
 # Well-orders of a fixed order type are `Lω₁ω`-definable but not first-order axiomatizable

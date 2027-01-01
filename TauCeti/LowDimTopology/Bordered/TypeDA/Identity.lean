@@ -7,6 +7,9 @@ module
 
 public import TauCeti.LowDimTopology.Bordered.TypeDA.Basic
 import TauCeti.RingTheory.Idempotents.Corner.Peirce
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The identity type `DA` bimodule

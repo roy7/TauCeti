@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.ConnectedComponents.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Restriction
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Relative-differential cohomology on connected components

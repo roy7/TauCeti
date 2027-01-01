@@ -9,6 +9,9 @@ import Mathlib.Combinatorics.SimpleGraph.Star
 import Mathlib.Tactic.FinCases
 public import TauCeti.Combinatorics.ElectricalNetwork.RootedTreeChain
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.TransferCurrent
+import TauCeti.Probability.Kernel.Invariance
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The rooted-tree chain on triangles

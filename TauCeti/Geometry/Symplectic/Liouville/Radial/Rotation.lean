@@ -12,6 +12,7 @@ public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.MeasureTheory.Integral.CircleIntegral
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Contact velocity under scalar rotation

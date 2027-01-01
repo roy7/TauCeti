@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.Padics.UnitsCharacter
 public import TauCeti.RingTheory.Norm.Units
 import TauCeti.NumberTheory.LocalField.Norm.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The character `N_{K/ℚ_p} |N_{K/ℚ_p}|`

@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.UnitDisc.Basic
-public import TauCeti.Analysis.Complex.Conformal.Biholomorph
-public import TauCeti.Analysis.Complex.Conformal.RiemannMapping.Existence
+import TauCeti.Analysis.Complex.Conformal.Biholomorph
+import TauCeti.Analysis.Complex.Conformal.RiemannMapping.Existence
+public import Mathlib.Analysis.Calculus.Conformal.NormedSpace
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Riemann map as a conformal partial homeomorphism

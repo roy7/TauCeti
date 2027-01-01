@@ -17,6 +17,8 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Lift
 import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Finiteness
+import TauCeti.AlgebraicGeometry.MonoidAlgebra.BaseChange
+import TauCeti.Geometry.Convex.Cone.Face.Basic
 
 /-!
 # Toric schemes of finite fans over an arbitrary commutative ring

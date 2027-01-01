@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.KroneckerWeber
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.KroneckerWeber
 public import TauCeti.NumberTheory.DirichletCharacter.FixedField
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Character.Subfield
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Character.Subfield
 import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.CyclotomicLevel
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.AdmissibleModulus.Basic
+public import TauCeti.NumberTheory.DirichletCharacter.Subgroup
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 
 /-!
 # The finite conductor of a cyclotomic subfield

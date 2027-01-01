@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Stein.IndependentSum
-public import TauCeti.Probability.Distributions.Rademacher.Basic
+import TauCeti.Probability.Distributions.Gaussian.Stein.IndependentSum
+import TauCeti.Probability.Distributions.Rademacher.Basic
 public import Mathlib.Probability.Distributions.Bernoulli
 public import Mathlib.Probability.Distributions.Pareto
 import Mathlib.Analysis.Real.Pi.Bounds
@@ -15,6 +15,8 @@ import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Gaussian.Real
 import TauCeti.Probability.Distributions.PoissonBinomial.NormalApproximation
 import TauCeti.Probability.Distributions.Gaussian.Moments
 import TauCeti.Probability.Distributions.Pareto.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Checks for the `W₁` bound for sums of independent variables

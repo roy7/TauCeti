@@ -5,9 +5,12 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorProduct.Basic
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Abelianization
+import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Abelianization
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Basic
+public import TauCeti.GroupTheory.Abelianization.Transfer
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Restriction and corestriction in Tate degree `-2` on the abelianization

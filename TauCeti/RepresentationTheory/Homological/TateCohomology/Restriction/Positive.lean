@@ -6,8 +6,12 @@ Authors: Prime Agent
 module
 
 public import TauCeti.Algebra.Group.Subgroup.Map
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Basic
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Basic
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Restriction
+public import Mathlib.RepresentationTheory.Homological.TateCohomology.Functoriality
+public import Mathlib.RepresentationTheory.Coinduced
+public import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+public import TauCeti.Algebra.Group.Subgroup.Finite
 
 /-!
 # Restriction in positive Tate degrees

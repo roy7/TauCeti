@@ -24,6 +24,8 @@ import TauCeti.Geometry.Manifold.Instances.Icc.Curve.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Separation
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import Mathlib.Geometry.Manifold.Instances.Real
+import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Diffeomorphisms of a rectangle preserving the horizontal segments

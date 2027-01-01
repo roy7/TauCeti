@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The action of the adelic unitary group on adelic vectors

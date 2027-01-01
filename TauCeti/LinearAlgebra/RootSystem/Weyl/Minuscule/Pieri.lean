@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Demazure.LongestElement
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Minuscule.Basic
+import TauCeti.LinearAlgebra.RootSystem.FundamentalDomain
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The Pieri formula for a minuscule weight of a root datum

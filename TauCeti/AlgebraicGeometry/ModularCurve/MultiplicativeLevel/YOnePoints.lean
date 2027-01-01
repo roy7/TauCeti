@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.ClassifyingPoint
 public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.FieldPoints
 public import TauCeti.AlgebraicGeometry.ModularCurve.YOne.FieldPoints
+public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.PrimitiveRoot
 
 /-!
 # The comparison of `Y_μ(N)` with `Y₁(N)` over a base with a primitive root of unity

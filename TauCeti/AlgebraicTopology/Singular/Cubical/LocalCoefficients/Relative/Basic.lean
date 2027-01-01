@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
-public import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Comparison.Homotopy
+import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Comparison.Homotopy
 public import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Constant
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Functoriality
 import TauCeti.CategoryTheory.ConcreteCategory.Basic
+public import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Comparison.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # Relative cubical chains with local coefficients and their comparison with simplicial chains

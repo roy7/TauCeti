@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.NilHecke.Cyclotomic.Basic
-public import TauCeti.Algebra.NilHecke.Scalars
+import TauCeti.Algebra.NilHecke.Scalars
 public import TauCeti.GroupTheory.SpecificGroups.Braid.Basic
 public import TauCeti.RingTheory.MvPolynomial.Demazure.Chain
 
 import Mathlib.Tactic.NoncommRing
+public import TauCeti.Algebra.NilHecke.Polynomial.Basic
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Vanishing of nilHecke quotients by short monic dot relations

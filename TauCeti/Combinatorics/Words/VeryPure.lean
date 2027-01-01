@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.List.Rotate
-public import TauCeti.InformationTheory.Coding.UniquelyDecodable
+import TauCeti.InformationTheory.Coding.UniquelyDecodable
+public import TauCeti.Computability.Language
+public import Mathlib.InformationTheory.Coding.UniquelyDecodable
 
 /-!
 # Very pure sets of words

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Connected.Basic
-public import TauCeti.Analysis.Normed.Module.Ball.Exterior
+import TauCeti.Topology.Connected.Basic
+import TauCeti.Analysis.Normed.Module.Ball.Exterior
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Topology.MetricSpace.SeparatedBalls
 

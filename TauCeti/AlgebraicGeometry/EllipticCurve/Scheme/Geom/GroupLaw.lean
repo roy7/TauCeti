@@ -8,8 +8,11 @@ module
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.CommGrp_
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Addition
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Neg
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.GroupLaw
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.GroupLaw
 import TauCeti.AlgebraicGeometry.GroupScheme.SectionValues
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Glue
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The group law of an elliptic curve over a scheme

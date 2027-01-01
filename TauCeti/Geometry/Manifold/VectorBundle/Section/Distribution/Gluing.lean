@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Restriction
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Support
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.ExtendByZero.Topology
-public import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+import TauCeti.Geometry.Manifold.VectorBundle.Section.ExtendByZero.Topology
+import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Geometry.Manifold.ContMDiffMap.Support
+import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
 
 /-!
 # Gluing functionals on bundle tests

@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
-public import TauCeti.NumberTheory.KloostermanSum.StationaryPhase
+import TauCeti.NumberTheory.KloostermanSum.StationaryPhase
 import Mathlib.RingTheory.ZMod.LocalRing
 import TauCeti.Data.ZMod.MulCastHom
 import TauCeti.Data.ZMod.ReductionFiber
 import TauCeti.Data.ZMod.Units
 import TauCeti.RingTheory.LocalRing.Basic
+public import TauCeti.NumberTheory.KloostermanSum.Basic
+public import Mathlib.Data.ZMod.Units
 
 /-!
 # Untwisted Kloosterman sums modulo a prime power

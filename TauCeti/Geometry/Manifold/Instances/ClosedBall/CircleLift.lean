@@ -15,6 +15,8 @@ import TauCeti.Analysis.Complex.Coordinates
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Topology.Instances.AddCircle.Lift
 import TauCeti.Topology.Order.IntermediateValue
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Extending a diffeomorphism of the circle over the disc

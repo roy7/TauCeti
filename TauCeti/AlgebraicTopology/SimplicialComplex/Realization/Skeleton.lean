@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Skeleton
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Subcomplex
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Subcomplex
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The skeletal filtration of a weak realization

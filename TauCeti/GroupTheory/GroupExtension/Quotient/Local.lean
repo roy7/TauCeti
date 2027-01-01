@@ -7,6 +7,9 @@ module
 
 public import TauCeti.GroupTheory.Complement.SemidirectProduct
 public import TauCeti.GroupTheory.GroupExtension.Quotient.Basic
+import TauCeti.GroupTheory.GroupExtension.Splitting
+import Mathlib.Tactic.NormNum.Inv
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Local complements and quotient splittings

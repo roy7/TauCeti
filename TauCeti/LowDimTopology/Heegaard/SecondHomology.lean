@@ -11,6 +11,7 @@ import TauCeti.Algebra.Category.ModuleCat.Biproducts
 import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Basic
 import TauCeti.LowDimTopology.Handlebody.HigherHomology
+import TauCeti.LowDimTopology.Heegaard.FundamentalGroup
 
 /-!
 # The second homology of a manifold with a Heegaard splitting

@@ -17,6 +17,7 @@ import TauCeti.NumberTheory.LocalField.QuadraticForm.PadicTwo
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.RingTheory.DedekindDomain.SelmerGroup
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Hilbert symbols of global units at the finite places

@@ -5,18 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Pullback
+import TauCeti.AlgebraicGeometry.IdealSheaf.Pullback
 public import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.AffineChart
 public import TauCeti.AlgebraicGeometry.NormalCone.NormalBundle
 public import TauCeti.AlgebraicGeometry.NormalCone.Regular.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
-public import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Rank
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Rank
 import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
 import TauCeti.AlgebraicGeometry.Modules.SymmetricPower.Affine
 import TauCeti.AlgebraicGeometry.Modules.SymmetricPower.Pullback.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Conormal
 import TauCeti.RingTheory.Ideal.AssociatedGraded.SymmetricPower
+import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Quotient
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
+public import Mathlib.RingTheory.Ideal.Cotangent
 
 /-!
 # The normal cone of a regular immersion is its normal bundle

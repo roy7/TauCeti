@@ -12,6 +12,7 @@ import Mathlib.Analysis.Complex.Convex
 import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Logic.Function.Update
+import TauCeti.Analysis.Normed.Field.AtInfinity
 
 /-!
 # Frontiers of local half-planes and sectors

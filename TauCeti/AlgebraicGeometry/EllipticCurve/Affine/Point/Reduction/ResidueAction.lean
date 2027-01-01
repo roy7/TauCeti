@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.GoodReduction
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.MapAlong
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.GoodReduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.MapAlong
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TorsionReduction
 -- Proof-only: a map acting on residues through ring maps keeps the maximal ideal and the poles.
 import TauCeti.RingTheory.Valuation.ResidueAction
@@ -18,6 +18,8 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Basic
 -- Proof-only: there are at most `N ^ 2` points of order dividing `N`, and `N ^ 2` over a separably
 -- closed field.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.IsSepClosed
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.KernelCard
+import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
 
 /-!
 # Reduction of points intertwines endomorphisms acting on residues

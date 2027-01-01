@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.IntegralLattice.Binary.NormForm
 public import TauCeti.NumberTheory.IntegralLattice.Genus
 import Mathlib.Data.Int.Associated
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Genus invariants of binary lattices

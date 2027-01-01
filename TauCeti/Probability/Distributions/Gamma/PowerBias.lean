@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.MeasureTheory.Measure.PowerBias
-public import TauCeti.Probability.Distributions.Gamma.Basic
-public import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
+import TauCeti.Probability.Distributions.Gamma.Basic
+import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
+public import Mathlib.Probability.Distributions.Gamma
 
 /-!
 # Power biasing of Gamma laws

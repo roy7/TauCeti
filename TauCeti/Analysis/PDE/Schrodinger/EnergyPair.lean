@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Schrodinger.Duhamel
-public import TauCeti.Analysis.PDE.Schrodinger.Strichartz
+import TauCeti.Analysis.PDE.Schrodinger.Strichartz
 import TauCeti.Analysis.PDE.Schrodinger.Endpoint
 import TauCeti.Analysis.PDE.Strichartz.EnergyPair
 

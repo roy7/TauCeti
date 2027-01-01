@@ -7,7 +7,11 @@ module
 
 public import TauCeti.Algebra.Homology.AInfinity.Curved.Algebra
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Cohomology
-public import TauCeti.LinearAlgebra.Multilinear.Flip
+import TauCeti.LinearAlgebra.Multilinear.Flip
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Curved right `A∞` modules

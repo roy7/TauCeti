@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Topology.Grassmannian.Stabilization
 public import TauCeti.LinearAlgebra.Finsupp.CoordinateInclusion
-public import TauCeti.LinearAlgebra.Finsupp.Supported
+import TauCeti.LinearAlgebra.Finsupp.Supported
 public import Mathlib.CategoryTheory.Limits.Types.Filtered
 public import Mathlib.Topology.Category.TopCat.Limits.Basic
 public import Mathlib.Topology.Compactness.Lindelof
@@ -16,6 +16,8 @@ import TauCeti.Topology.Category.TopCat.Lindelof
 import TauCeti.Topology.Category.TopCat.Normal
 import TauCeti.Topology.Compactness.Paracompact
 import TauCeti.Topology.Grassmannian.Map
+import TauCeti.Topology.Grassmannian.Orthonormal
+import TauCeti.Topology.Grassmannian.Plucker
 
 /-!
 # The infinite Grassmannian of a fixed rank

@@ -10,6 +10,56 @@ public import TauCeti.NumberTheory.LocalField.Henselian
 public import TauCeti.NumberTheory.LocalField.Quaternion.Examples
 public import TauCeti.NumberTheory.Quaternion.Order.DivisionAlgebra
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.NumberTheory.Padics.PadicIntegers
+import TauCeti.RingTheory.IntegralOrder.DivisionAlgebra
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Bimultiplicativity
+import TauCeti.Topology.Algebra.ValuationSubring
+import TauCeti.Algebra.Quaternion.Integral
+import TauCeti.RingTheory.IntegralOrder.Overorder
+import TauCeti.RepresentationTheory.GroupAlgebra.Average
+import TauCeti.Algebra.Quaternion.SplittingCriterion
+import TauCeti.Algebra.Quaternion.Split
+import TauCeti.Algebra.Quaternion.SquareSplit
+import TauCeti.Algebra.Quaternion.ReducedCharpoly
+import TauCeti.Algebra.Quaternion.SymbolEquiv
+import TauCeti.Algebra.MonoidAlgebra.Trace
+import TauCeti.NumberTheory.LocalField.NormalizedValuation
+import TauCeti.Data.Int.WithZero
+import TauCeti.RingTheory.Valuation.AbsoluteValue
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.RingTheory.AdicCompletion.Pow
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Prod
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+import TauCeti.LinearAlgebra.Matrix.Alternating.Basic
+import TauCeti.LinearAlgebra.Matrix.IdealEntries
+import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Basic
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Neighborhood
+import TauCeti.Algebra.Group.PowMonoidHom
+import TauCeti.Algebra.MonoidAlgebra.Basis
+import TauCeti.Algebra.MonoidAlgebra.RightInvariant
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.GroupTheory.GroupAction.ConjAct
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Algebra.Group.Subgroup.Ker
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Algebra.Group.Submonoid.Units
+import TauCeti.GroupTheory.GroupAction.FixedPoints
+import TauCeti.Topology.Discrete
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice
+import TauCeti.Algebra.Module.Lattice
+import TauCeti.LinearAlgebra.Matrix.Trace.IsIntegral
+import TauCeti.LinearAlgebra.ExtendByZero
+import TauCeti.Algebra.Group.Prod
+import TauCeti.Algebra.Ring.Invertible
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
 
 /-!
 # Examples of maximal orders in local division algebras

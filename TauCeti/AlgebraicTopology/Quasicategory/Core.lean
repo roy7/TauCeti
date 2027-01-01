@@ -10,10 +10,12 @@ public import Mathlib.AlgebraicTopology.Quasicategory.InnerFibration
 public import Mathlib.AlgebraicTopology.SimplicialSet.Monoidal
 public import Mathlib.AlgebraicTopology.SimplicialSet.Nerve
 public import Mathlib.AlgebraicTopology.SimplicialSet.PiZero
-public import TauCeti.AlgebraicTopology.SimplicialSet.CompStruct
+import TauCeti.AlgebraicTopology.SimplicialSet.CompStruct
 public import TauCeti.AlgebraicTopology.SimplicialSet.Op
-public import TauCeti.CategoryTheory.Core
+import TauCeti.CategoryTheory.Core
 import Mathlib.AlgebraicTopology.SimplicialSet.KanComplex.FundamentalGroupoid
+import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
+public import Mathlib.CategoryTheory.Core
 
 /-!
 # Equivalences and the core of a quasicategory

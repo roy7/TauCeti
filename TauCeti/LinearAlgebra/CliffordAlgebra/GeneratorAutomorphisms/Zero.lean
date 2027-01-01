@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.GeneratorAutomorphisms.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Zero
+import TauCeti.LinearAlgebra.CliffordAlgebra.Zero
 
 /-!
 # Vector-preserving automorphisms on the zero module

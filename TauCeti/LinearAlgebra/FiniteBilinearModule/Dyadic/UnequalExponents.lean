@@ -5,14 +5,19 @@ Authors: Wentao Li
 -/
 module
 
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.Classification
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.Classification
 import TauCeti.Data.ZMod.UnitSquare
-import TauCeti.Data.ZMod.MulCastHom
+public import TauCeti.Data.ZMod.MulCastHom
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
 import Mathlib.Algebra.Ring.Int.Parity
 import Mathlib.LinearAlgebra.QuadraticForm.Prod
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.Cyclic
+import TauCeti.Data.ZMod.Two
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Relations between cyclic dyadic generators of unequal exponents

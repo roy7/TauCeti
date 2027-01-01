@@ -9,10 +9,11 @@ public import TauCeti.RingTheory.DeRham.Presentation
 public import TauCeti.RingTheory.Derivation.LogDeriv
 public import TauCeti.RingTheory.Kaehler.DeRham.Basic
 public import TauCeti.LinearAlgebra.ExteriorPower.Basic
-public import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
 import TauCeti.LinearAlgebra.Alternating.ConsCons
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
+public import Mathlib.LinearAlgebra.ExteriorPower.WedgePairing
 
 /-!
 # The de Rham differential

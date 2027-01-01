@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TotallyReal.Complex
+import TauCeti.LinearAlgebra.TotallyReal.Complex
 public import Mathlib.Analysis.Complex.CauchyIntegral
 import TauCeti.Analysis.Complex.Conformal.Reflection.Principle
+public import TauCeti.LinearAlgebra.TotallyReal.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Schwarz reflection with a totally real linear boundary condition

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.AdjoinRoot
-public import TauCeti.Algebra.Polynomial.Laurent.Basic
+import TauCeti.Algebra.Polynomial.Laurent.Basic
 import Mathlib.RingTheory.Polynomial.UniqueFactorization
 import TauCeti.Algebra.MonoidAlgebra.UniqueFactorization
 import TauCeti.RingTheory.AdjoinRoot.Basic

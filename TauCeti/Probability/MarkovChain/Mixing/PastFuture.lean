@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.MarkovChain.Mixing
-public import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.MarkovChain.MarkovProperty
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.Basic.Real.Sign
 import TauCeti.MeasureTheory.Function.ConditionalExpectation
 import TauCeti.MeasureTheory.Function.Sign
 import TauCeti.MeasureTheory.Measure.TotalVariation.Integral
 import TauCeti.Probability.MarkovChain.Mixing.PathLaw
+import TauCeti.Probability.Process.PathLaw.Shift
+public import TauCeti.Probability.Process.Markov.Chain
+import TauCeti.Probability.Process.PathLaw.Filtration
 
 /-!
 # Conditioning a Markov chain on the past and on the distant future

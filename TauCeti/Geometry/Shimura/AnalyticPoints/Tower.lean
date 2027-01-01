@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Category.TopCat.Basic
-public import TauCeti.Geometry.Shimura.ShimuraData.Level
+import TauCeti.Geometry.Shimura.ShimuraData.Level
 public import TauCeti.Geometry.Shimura.AnalyticPoints.RightTranslation
+public import TauCeti.Topology.Algebra.Group.ContinuousAut.CompactOpenSubgroup
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The tower of analytic points of a Shimura variety

@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.DdbarForm.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.DC
+import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.DC
 public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Real
 import TauCeti.Analysis.Calculus.DifferentialForm.Gradient
+import TauCeti.Analysis.Calculus.DifferentialForm.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # `i∂∂bar u` from the Levi form agrees with `(1/2) d dᶜ u`

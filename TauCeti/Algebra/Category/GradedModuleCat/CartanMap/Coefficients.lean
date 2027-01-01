@@ -6,6 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.SimpleBasis
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Graded Cartan coefficients over nonsplitting fields

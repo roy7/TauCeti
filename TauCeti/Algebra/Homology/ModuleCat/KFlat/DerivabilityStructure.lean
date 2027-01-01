@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.DerivabilityStructure
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Free
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Free
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Closed
 public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 import TauCeti.Algebra.Category.ModuleCat.AB
@@ -14,6 +14,8 @@ import Mathlib.Algebra.Category.ModuleCat.LeftResolution
 import Mathlib.Algebra.Category.ModuleCat.Projective
 import Mathlib.CategoryTheory.Adjunction.FullyFaithful
 import Mathlib.RingTheory.Flat.CategoryTheory
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # The K-flat left derivability structure on complexes of modules

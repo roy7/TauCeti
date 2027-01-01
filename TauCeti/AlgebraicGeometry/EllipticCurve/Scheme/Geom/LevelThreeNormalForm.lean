@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.AffineSection
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Glue
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.LevelThreeNormalForm
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Glue
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.LevelThreeNormalForm
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.BaseChange
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.GroupLaw
+public import TauCeti.AlgebraicGeometry.EllipticCurve.LevelThreeNormalForm
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.VariableChange.Basic
 
 /-!
 # The universal level-three normal form over a scheme

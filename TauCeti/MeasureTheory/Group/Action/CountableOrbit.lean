@@ -8,6 +8,8 @@ module
 public import Mathlib.MeasureTheory.Measure.Haar.Basic
 public import Mathlib.Topology.Algebra.OpenSubgroup
 import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Orbits of connected groups that are countable almost everywhere

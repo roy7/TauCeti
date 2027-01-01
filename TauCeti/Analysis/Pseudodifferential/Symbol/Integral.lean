@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ParametricIntegral.Basic
+import TauCeti.Analysis.Calculus.ParametricIntegral.Basic
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Basic
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Topology
 import TauCeti.Analysis.Calculus.IteratedFDeriv.SpatialJets
 import TauCeti.Analysis.Pseudodifferential.HomogeneousSymbol.Cutoff
+import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Integrals of compact parameter families of symbols

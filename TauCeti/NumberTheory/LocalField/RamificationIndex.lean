@@ -7,15 +7,16 @@ module
 
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic
 public import Mathlib.RingTheory.RamificationInertia.Basic
-public import TauCeti.Algebra.Order.Floor.Div
+import TauCeti.Algebra.Order.Floor.Div
 public import TauCeti.NumberTheory.LocalField.NatCastValuation
-public import TauCeti.NumberTheory.LocalField.NormalizedValuation
+import TauCeti.NumberTheory.LocalField.NormalizedValuation
 public import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Index
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
 import TauCeti.RingTheory.Valuation.Orthogonality
 import Mathlib.Algebra.Polynomial.Derivative
+public import Mathlib.Algebra.Order.Floor.Div
 
 /-!
 # The ramification index of an extension of local fields

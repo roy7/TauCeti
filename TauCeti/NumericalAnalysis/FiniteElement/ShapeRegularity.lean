@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
 public import TauCeti.NumericalAnalysis.FiniteElement.Mesh
-public import TauCeti.NumericalAnalysis.FiniteElement.Neighbor
+import TauCeti.NumericalAnalysis.FiniteElement.Neighbor
 import Mathlib.Data.Set.Card.Arithmetic
 import TauCeti.Analysis.Convex.BoundedOverlap
 import TauCeti.Analysis.Convex.Combination
@@ -16,6 +16,9 @@ import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Combinatorics.SimpleGraph.Walk.Growth
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.MeasureTheory.Measure.OpenPos
+import TauCeti.Geometry.Euclidean.Incenter
+public import Mathlib.Geometry.Euclidean.Volume.Def
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local consequences of shape regularity

@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Orbit.Map
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Naturality
+import TauCeti.Algebra.AlgebraicGroup.Representation.Orbit.Map
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Naturality
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.DominantPoints
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Hom
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Orbit.ClosureOrder
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Orbit comparison under restriction of representations

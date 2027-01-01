@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Canonical.Manifold
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Solution.Bounds
+import TauCeti.Analysis.PDE.SeibergWitten.Canonical.Manifold
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Solution.Bounds
 import TauCeti.Analysis.InnerProductSpace.Complex.Basic
 import TauCeti.Analysis.InnerProductSpace.SkewSymmetric.Basic
 import TauCeti.Analysis.Real.Sqrt
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Pairing
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.UnitSection
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Total
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Taubes's `L²` bound on `∂bar_a α` for solutions of the large-parameter equations

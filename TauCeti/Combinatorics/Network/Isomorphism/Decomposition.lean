@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Network.Decomposition
-public import TauCeti.Combinatorics.Network.Isomorphism.Walk
+import TauCeti.Combinatorics.Network.Isomorphism.Walk
+public import TauCeti.Combinatorics.Network.Isomorphism.Basic
 
 /-!
 # Path–cycle decompositions under network isomorphisms

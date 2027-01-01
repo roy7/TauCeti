@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Orientation.Cover
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The tautological orientation over an orientation cover

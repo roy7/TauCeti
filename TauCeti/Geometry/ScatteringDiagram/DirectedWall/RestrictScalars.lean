@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.ScatteringDiagram.DirectedWall.Map
-public import TauCeti.Geometry.ScatteringDiagram.WallSpace.RestrictScalars
+import TauCeti.Geometry.ScatteringDiagram.WallSpace.RestrictScalars
 
 /-!
 # Restriction of scalars for directed walls

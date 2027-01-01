@@ -9,7 +9,7 @@ public import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
 public import TauCeti.Algebra.Homology.Ext.FiniteLerayHirsch
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.UliftCoeff
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Descent
-public import TauCeti.CategoryTheory.Subfunctor.Annihilator
+import TauCeti.CategoryTheory.Subfunctor.Annihilator
 public import TauCeti.CategoryTheory.Subfunctor.Pullback
 
 import Mathlib.Algebra.Category.Grp.Abelian

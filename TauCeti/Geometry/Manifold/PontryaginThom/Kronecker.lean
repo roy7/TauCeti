@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
+import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
 public import TauCeti.Geometry.Manifold.PontryaginThom.FundamentalClass
 
 /-!

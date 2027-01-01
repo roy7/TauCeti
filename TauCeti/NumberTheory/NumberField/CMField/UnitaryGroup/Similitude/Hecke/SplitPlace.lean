@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.ResidueKernel.Operator
+import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.ResidueKernel.Operator
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Similitude
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Basic
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.PrincipalLevel
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitPlace.Basic
+public import TauCeti.LinearAlgebra.Matrix.Residue.Kernel
+public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Minuscule
+public import TauCeti.RepresentationTheory.HeckeOperator.Basic
 
 /-!
 # Hecke operators of `GL_n(E_w)` on the vectors fixed by a principal level of similitudes

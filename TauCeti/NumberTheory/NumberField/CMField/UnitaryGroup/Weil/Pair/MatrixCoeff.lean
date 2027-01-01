@@ -7,12 +7,16 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Coefficient
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Projection
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Laws
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Projection
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Laws
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.Hom.IntegralOn
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteRestriction
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.WeilRep
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.RealPair
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IntegralOn
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Matrix coefficients and sharp data for unitary dual pairs

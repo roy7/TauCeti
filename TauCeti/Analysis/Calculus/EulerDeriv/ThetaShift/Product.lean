@@ -13,6 +13,7 @@ import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.Analysis.Calculus.EulerDeriv.Stirling
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Products of shifted Euler operators

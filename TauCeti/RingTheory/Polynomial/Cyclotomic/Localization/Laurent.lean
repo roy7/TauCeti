@@ -13,6 +13,7 @@ public import TauCeti.RingTheory.Polynomial.Cyclotomic.Localization.Denominators
 import Mathlib.RingTheory.Localization.Saturation
 import TauCeti.Algebra.Category.ModuleCat.Ext.BassModule
 import TauCeti.RingTheory.Localization.BassModule
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The localization of Laurent polynomials inverting all `1 - q ^ m`

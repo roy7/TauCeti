@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.CupForm
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.CupForm
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Basic
 
 /-!
 # Parity of the rank of a Demushkin group

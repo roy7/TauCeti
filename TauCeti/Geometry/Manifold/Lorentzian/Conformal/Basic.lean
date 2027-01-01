@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Lorentzian.Pullback
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Conformal
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Conformal changes of Lorentzian metrics and transport of time orientations

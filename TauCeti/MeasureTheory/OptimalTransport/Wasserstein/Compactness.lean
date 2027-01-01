@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Tight
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Moment
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Moment
 
 import Mathlib.MeasureTheory.Function.LpSeminorm.ChebyshevMarkov
 import Mathlib.MeasureTheory.Measure.Prokhorov
 import Mathlib.MeasureTheory.Measure.TightNormed
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.LowerSemicontinuous
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.WeakConvergence
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Relatively compact sets of the Wasserstein space

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Proper
+import TauCeti.AlgebraicGeometry.Morphisms.Proper
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
-public import TauCeti.AlgebraicGeometry.Modules.RationalFunctions
+import TauCeti.AlgebraicGeometry.Modules.RationalFunctions
 public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
+public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyClosed
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Functions on a normal scheme universally closed over an affine base

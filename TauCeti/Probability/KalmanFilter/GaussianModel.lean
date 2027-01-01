@@ -11,6 +11,7 @@ public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 public import TauCeti.Probability.KalmanFilter.Orthogonality
 import Mathlib.Probability.Distributions.Gaussian.Fernique
 import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The linear Gaussian state-space model

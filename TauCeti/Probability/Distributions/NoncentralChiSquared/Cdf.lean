@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Probability.Distributions.NoncentralChiSquared.Basic
 import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
+import TauCeti.Probability.Distributions.Dirac
+import TauCeti.Probability.Cdf
 
 /-!
 # Cumulative probabilities of noncentral chi-squared laws

@@ -8,6 +8,8 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.SquareZeroCycle.CyclicShift
 import TauCeti.Data.ZMod.Two
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Square-zero cycles in hyperbolic planes

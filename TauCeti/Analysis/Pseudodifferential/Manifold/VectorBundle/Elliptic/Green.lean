@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FiniteRank
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Inverse
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FiniteRank
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Inverse
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power
 public import TauCeti.LinearAlgebra.End.GroupInverse
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Rellich
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Spectrum
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Green
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Green operator of a self-adjoint elliptic operator is pseudodifferential

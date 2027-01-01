@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Algebra.Quotient
+import TauCeti.Geometry.Manifold.Algebra.Quotient
+import TauCeti.Geometry.Manifold.Instances.Quotient
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
+public import TauCeti.Topology.Algebra.ConstMulAction
+public import TauCeti.Topology.Algebra.Module.Quotient
 
 /-!
 # Quotients of a torus whose orbits are the cosets of a larger lattice

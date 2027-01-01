@@ -5,18 +5,25 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.SeparablePoint
-public import TauCeti.AlgebraicGeometry.Curves.Cohomology.Basic
+import TauCeti.AlgebraicGeometry.Curves.SeparablePoint
+import TauCeti.AlgebraicGeometry.Curves.Cohomology.Basic
 import TauCeti.AlgebraicGeometry.Curves.Smooth.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Trace
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Rank
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Rank
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.BaseTower
-public import TauCeti.AlgebraicGeometry.Scheme.GlobalFunctions
+import TauCeti.AlgebraicGeometry.Scheme.GlobalFunctions
 public import Mathlib.RingTheory.Trace.Basic
 import TauCeti.AlgebraicGeometry.Geometrically.GlobalSections
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
 import TauCeti.AlgebraicGeometry.Scheme.Regular
 import Mathlib.RingTheory.Unramified.Field
+public import TauCeti.AlgebraicGeometry.Curves.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The residue trace over the ground field

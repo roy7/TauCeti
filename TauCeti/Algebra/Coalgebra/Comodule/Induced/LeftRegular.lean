@@ -8,10 +8,10 @@ module
 public import Mathlib.RingTheory.Bialgebra.Convolution
 public import Mathlib.RingTheory.HopfAlgebra.GroupLike
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
-public import TauCeti.Algebra.Bialgebra.GroupLike.Map
+import TauCeti.Algebra.Bialgebra.GroupLike.Map
 public import TauCeti.Algebra.Coalgebra.Comodule.Induced.GroupLike
 public import TauCeti.Algebra.Coalgebra.Comodule.LeftRegular
-public import TauCeti.Algebra.Coalgebra.Comodule.Weight.Space
+import TauCeti.Algebra.Coalgebra.Comodule.Weight.Space
 import TauCeti.Algebra.Bialgebra.Hom.Basic
 import TauCeti.Algebra.Coalgebra.Convolution
 import TauCeti.Algebra.HopfAlgebra.Basic

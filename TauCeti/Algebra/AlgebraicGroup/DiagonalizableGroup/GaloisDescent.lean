@@ -8,14 +8,17 @@ module
 public import Mathlib.FieldTheory.Galois.Basic
 public import Mathlib.RingTheory.Bialgebra.Convolution
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Character.Basic
-public import TauCeti.Algebra.Bialgebra.GroupLike.ScalarAut
-public import TauCeti.Algebra.Bialgebra.MonoidAlgebra.BaseChange
-public import TauCeti.Algebra.Bialgebra.MonoidAlgebra.GroupLike
+import TauCeti.Algebra.Bialgebra.GroupLike.ScalarAut
+import TauCeti.Algebra.Bialgebra.MonoidAlgebra.BaseChange
+import TauCeti.Algebra.Bialgebra.MonoidAlgebra.GroupLike
 import TauCeti.Algebra.Bialgebra.BaseChange
 import TauCeti.Algebra.Coalgebra.Convolution
 import TauCeti.Algebra.Coalgebra.Convolution.BaseChange
 import TauCeti.Algebra.Bialgebra.GroupLike.Descent
 import TauCeti.Algebra.Bialgebra.Tensor.Product
+public import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+public import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # Homomorphisms from a diagonalizable group to a group split by a Galois extension

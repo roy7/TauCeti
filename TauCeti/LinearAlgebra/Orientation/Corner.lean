@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Orientation.Transverse
+import TauCeti.LinearAlgebra.Orientation.Basic
+import TauCeti.LinearAlgebra.Basis.Fin
 
 /-!
 # The two boundary orientations of a codimension-two corner are opposite

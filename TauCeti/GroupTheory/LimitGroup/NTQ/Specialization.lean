@@ -7,6 +7,23 @@ module
 
 public import TauCeti.GroupTheory.GroupAlgGeom.Irreducible.Basic
 public import TauCeti.GroupTheory.LimitGroup.ResiduallyFree
+public import TauCeti.GroupTheory.GroupAlgGeom.Zariski
+public import TauCeti.GroupTheory.GroupAlgGeom.CoordGroup
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.GroupTheory.FreeGroup.Discrimination
+import TauCeti.GroupTheory.FreeGroup.BigPowers
+import TauCeti.GroupTheory.GroupAlgGeom.VarSubgroup
+import TauCeti.GroupTheory.FreeGroup.CSA
+import TauCeti.GroupTheory.FreeGroup.MaximalRoot.Basic
+import TauCeti.GroupTheory.FreeGroup.Centralizer
+import TauCeti.GroupTheory.FreeGroup.CyclicallyReduced
+import TauCeti.GroupTheory.HNNExtension.Basic
+import TauCeti.GroupTheory.ProperPower
+import TauCeti.GroupTheory.FreeGroup.ConjugateBasis
+import TauCeti.Algebra.Group.Hom.Defs
+import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
 
 /-!
 # A system of two commutators whose coordinate group is not fully residually free

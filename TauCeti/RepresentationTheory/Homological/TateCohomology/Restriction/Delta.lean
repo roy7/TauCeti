@@ -6,11 +6,12 @@ Authors: Claude, Codex
 module
 
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.AllDegrees
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Boundary
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Boundary
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Connecting.GroupHomology
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Delta
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Delta
 
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Connecting.GroupCohomology
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Connecting.GroupCohomology
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Restriction commutes with the connecting maps of Tate cohomology

@@ -10,7 +10,7 @@ public import Mathlib.Combinatorics.SimpleGraph.Maps
 public import Mathlib.GroupTheory.GroupAction.SubMulAction
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import TauCeti.Algebra.Module.Lattice
-public import TauCeti.Algebra.Module.Submodule.Pointwise
+import TauCeti.Algebra.Module.Submodule.Pointwise
 import Mathlib.LinearAlgebra.Dimension.Free
 
 /-!

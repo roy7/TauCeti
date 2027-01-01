@@ -11,7 +11,7 @@ public import Mathlib.RingTheory.Grassmannian
 public import Mathlib.Topology.Algebra.ConstMulAction
 public import Mathlib.Topology.ContinuousMap.Basic
 public import Mathlib.Topology.Homeomorph.Quotient
-import TauCeti.LinearAlgebra.Matrix.Module
+public import TauCeti.LinearAlgebra.Matrix.Module
 
 /-!
 # Finite Grassmannians as quotients of frame spaces

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fredholm.Spectral.CommonDomain
-public import TauCeti.Analysis.Fredholm.Spectral.Prod
+import TauCeti.Analysis.Fredholm.Spectral.Prod
 import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain.Spectrum
+public import TauCeti.Analysis.Normed.Lp.ProdLp
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.InnerProductSpace.ProdL2
 
 /-!
 # The spectral flow on a common domain of a direct sum

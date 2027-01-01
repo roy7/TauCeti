@@ -7,8 +7,11 @@ module
 
 public import Mathlib.Algebra.Order.Archimedean.Basic
 public import Mathlib.Data.Rat.Encodable
-public import TauCeti.NumberTheory.Padics.PadicVal.Rat
-public import TauCeti.Order.CountableDenseLinearOrder
+import TauCeti.NumberTheory.Padics.PadicVal.Rat
+import TauCeti.Order.CountableDenseLinearOrder
+public import Mathlib.Data.Nat.Prime.Defs
+public import Mathlib.RingTheory.Multiplicity
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Colouring the rationals by the `p`-adic valuation of the denominator

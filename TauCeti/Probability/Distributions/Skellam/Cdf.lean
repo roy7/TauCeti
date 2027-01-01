@@ -6,7 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.Skellam.Basic
-public import TauCeti.Probability.Cdf
+import TauCeti.Probability.Cdf
+import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
+public import Mathlib.Probability.CDF
 
 /-!
 # Cumulative probabilities of Skellam laws

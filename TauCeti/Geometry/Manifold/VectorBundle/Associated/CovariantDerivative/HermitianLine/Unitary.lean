@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.Determinant
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.HermitianLine
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.HermitianLine
+public import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Curvature
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection
+public import TauCeti.Topology.VectorBundle.Associated.Circle.Character
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Flat unitary bundles have determinant lines of degree zero

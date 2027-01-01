@@ -12,6 +12,10 @@ import TauCeti.Geometry.Manifold.Morse.Exhaustion
 import TauCeti.Logic.Equiv.Sum
 import TauCeti.Topology.CWComplex.Classical.Finite
 import TauCeti.Topology.CWComplex.Classical.SequentialColimit
+public import Mathlib.Topology.CWComplex.Classical.Subcomplex
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Functor.OfSequence
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The CW model of a proper Morse function

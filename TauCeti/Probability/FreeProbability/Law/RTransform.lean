@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.Expansion
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Expansion
 public import TauCeti.Probability.FreeProbability.Law.Cumulant
 public import TauCeti.RingTheory.PowerSeries.EvalAt
 import Mathlib.Analysis.Analytic.Uniqueness
@@ -17,6 +17,7 @@ import TauCeti.MeasureTheory.Measure.Support.Bounded
 import TauCeti.Probability.Distributions.Semicircle.LocationScale
 import TauCeti.Probability.FreeProbability.Cumulant.Exponential
 import TauCeti.Probability.Moments.Bounded
+public import Mathlib.MeasureTheory.Measure.ResolventTransform
 
 /-!
 # The R-transform of a compactly supported measure

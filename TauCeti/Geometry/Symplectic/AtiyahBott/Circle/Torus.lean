@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.HomologyPeriod.Torus
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Torus
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Torus
 public import TauCeti.Geometry.Symplectic.AtiyahBott.Circle.Moduli
 public import TauCeti.Geometry.Symplectic.AtiyahBott.Circle.Reduced
+public import TauCeti.Geometry.Manifold.Orientation.Torus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Algebra.Category.ModuleCat.Projective
 
 /-!
 # Flat circle connections on a torus

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.SphereBundle.LocallyTrivial
+import TauCeti.Topology.Homotopy.SerreFibration.Connected
 
 /-!
 # Fibres of a unit sphere bundle

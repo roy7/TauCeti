@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.IntegralOrder.Ideles.Basic
-public import TauCeti.RingTheory.PicardGroup.BaseChange
+import TauCeti.RingTheory.PicardGroup.BaseChange
 import TauCeti.Algebra.Algebra.Subalgebra.Span
 import TauCeti.Algebra.Module.Lattice
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
 import TauCeti.RingTheory.QuasiFinite.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Gluing
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.FaithfullyFlat
+public import Mathlib.RingTheory.PicardGroup
+import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.Algebra.Module.Submodule.Pointwise
 
 /-!
 # Finite ideles and the Picard group of an order

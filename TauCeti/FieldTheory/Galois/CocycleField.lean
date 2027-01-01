@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.Quotient
+import TauCeti.FieldTheory.Galois.Quotient
 public import TauCeti.FieldTheory.Galois.ZpExtension
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
 import TauCeti.FieldTheory.Galois.Abelian.Compositum
 import TauCeti.FieldTheory.Galois.Basic
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.FieldTheory.Galois.FixedField
 
 /-!
 # The field cut out by a cohomology class trivial over a subextension

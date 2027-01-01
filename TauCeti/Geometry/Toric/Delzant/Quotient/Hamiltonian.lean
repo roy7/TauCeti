@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction
 public import TauCeti.Geometry.Toric.Delzant.Quotient.Symplectic
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Smooth
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Delzant quotient is a Hamiltonian torus manifold

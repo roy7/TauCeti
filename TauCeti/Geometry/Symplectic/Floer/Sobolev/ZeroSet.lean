@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.LevelSet.Manifold
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Regularity
+import TauCeti.Analysis.Fredholm.LevelSet.Manifold
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Regularity
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Section
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+public import TauCeti.Analysis.Fredholm.LevelSet.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The zero set of the Floer section near a regular Floer cylinder

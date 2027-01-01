@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Continuous.TopRep.Coinduced
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Functor
-public import TauCeti.Topology.CompactOpen
+import TauCeti.Topology.CompactOpen
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Locally constant and continuous coinduction agree on compact groups

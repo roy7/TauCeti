@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Symplectic.BottSamelson.Torus
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Convexity
 import TauCeti.LinearAlgebra.Projectivization.AffineChart
 import TauCeti.Topology.Connected.TypeTags
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Combinatorics.Matroid.Basic
 
 /-!
 # Fixed points, connectedness and convexity for the word `121` Bott–Samelson manifold

@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Torus.Basic
-public import TauCeti.LinearAlgebra.End.IntegralExp
+import TauCeti.LinearAlgebra.End.IntegralExp
 public import TauCeti.LinearAlgebra.End.Prod
 public import Mathlib.LinearAlgebra.Basis.Prod
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.TensorProduct.Prod
 
 /-!
 # Direct sums of Kostant-stable lattices

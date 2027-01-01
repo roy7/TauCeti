@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.CharacterMap
+import TauCeti.Algebra.Lie.E6.DoubledMinuscule.CharacterMap
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TwistedE6.Basic
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Datum.Assembly
+public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.CharacterMap
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The character map of the represented ²E₆ Steinberg endomorphism

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.TraceFunctional.Identities
+import TauCeti.RingTheory.TraceFunctional.Identities
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 import TauCeti.LinearAlgebra.Matrix.Trace.Realization
 import TauCeti.RingTheory.TraceFunctional.Newton
 import TauCeti.RingTheory.TraceFunctional.Semisimple
 import Mathlib.RingTheory.SimpleModule.IsAlgClosed
+public import TauCeti.RingTheory.TraceFunctional.Radical
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.IntegralNewton
 
 /-!
 # Realization of tracial linear forms

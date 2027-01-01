@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.Morrey
+import TauCeti.Analysis.Sobolev.Local.Morrey
 public import Mathlib.Topology.UniformSpace.Equicontinuity
 import Mathlib.Topology.MetricSpace.Equicontinuity
 import TauCeti.Data.ENNReal.Inv
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Equicontinuity from bounded planar weak derivatives

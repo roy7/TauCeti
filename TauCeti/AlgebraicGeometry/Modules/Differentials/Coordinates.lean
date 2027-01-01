@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Pullback
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.SectionEvaluation
+import TauCeti.AlgebraicGeometry.Modules.Pullback.SectionEvaluation
 public import TauCeti.AlgebraicGeometry.VectorBundle.Free.Basic
 public import Mathlib.AlgebraicGeometry.AffineSpace
 public import Mathlib.AlgebraicGeometry.Morphisms.Immersion

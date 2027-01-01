@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Topology.VectorBundle.Trivialization
 public import TauCeti.Topology.VectorBundle.Coordinates
 import TauCeti.Algebra.Algebra.Tower
 import TauCeti.Topology.Instances.RealVectorSpace

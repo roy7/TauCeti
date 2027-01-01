@@ -14,6 +14,7 @@ import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.InnerProductSpace.Calculus
 public import Mathlib.Analysis.InnerProductSpace.Dual
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Euler–Lagrange equations and Hamilton's equations

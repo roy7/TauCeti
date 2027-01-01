@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Hodge.Mixed.Basic
+import TauCeti.Geometry.Hodge.Decomposition
 
 /-!
 # The pure Hodge structure on a complex graded piece

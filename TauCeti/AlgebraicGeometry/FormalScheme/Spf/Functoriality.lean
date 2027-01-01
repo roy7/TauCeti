@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Map
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 
 import TauCeti.Topology.Sheaves.Functors
+import TauCeti.AlgebraicGeometry.StructureSheaf
 
 /-!
 # Functoriality of the formal-spectrum sheaf maps

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Duality.CyclicalMonotonicity
+import TauCeti.MeasureTheory.OptimalTransport.Duality.CyclicalMonotonicity
 import TauCeti.MeasureTheory.OptimalTransport.CTransform.Analytic
 import TauCeti.MeasureTheory.OptimalTransport.Existence.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Duality.Certificate
+import TauCeti.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Dual attainment for costs with an integrable split upper bound

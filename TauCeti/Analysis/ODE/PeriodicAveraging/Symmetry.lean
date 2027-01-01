@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.PeriodicAveraging.Primitive
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.Antiperiodic
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.Antiperiodic
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.MeasureTheory.Integral.OddSymmetric
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Half-period symmetry of periodic means and primitives

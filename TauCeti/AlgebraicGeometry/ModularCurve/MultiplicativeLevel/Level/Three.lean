@@ -12,6 +12,10 @@ import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.ClassifyingPoint
 import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Descent
 import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.FieldPoints
 import TauCeti.AlgebraicGeometry.ResidueField
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Multiplicative level structures of level three are not rigid

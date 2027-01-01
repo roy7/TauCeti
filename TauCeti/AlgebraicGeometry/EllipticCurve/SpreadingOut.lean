@@ -8,7 +8,7 @@ module
 public import Mathlib.AlgebraicGeometry.EllipticCurve.Weierstrass
 public import TauCeti.Algebra.Category.CommAlgCat.Localization
 import Mathlib.RingTheory.Localization.Away.AdjoinRoot
-import TauCeti.AlgebraicGeometry.EllipticCurve.Universal
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Universal
 import TauCeti.RingTheory.Localization.FinitePresentation
 
 /-!

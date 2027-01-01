@@ -18,6 +18,7 @@ import TauCeti.MeasureTheory.Integral.Average.Oscillation
 import TauCeti.MeasureTheory.Measure.Doubling.AddHaar
 -- Proof-only: closed and open balls agree up to a null set for an additive Haar measure.
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import TauCeti.MeasureTheory.Integral.Average
 
 /-!
 # Functions of bounded and of vanishing mean oscillation

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.AbsMax
-public import TauCeti.Analysis.Analytic.ExtractZeros
-public import TauCeti.Analysis.Calculus.IteratedDeriv.Leibniz
+import TauCeti.Analysis.Analytic.ExtractZeros
+import TauCeti.Analysis.Calculus.IteratedDeriv.Leibniz
 import Mathlib.Analysis.Complex.Schwarz
 import TauCeti.Analysis.Calculus.Deriv.Parity
+import TauCeti.Analysis.Analytic.Order
+public import Mathlib.Analysis.Analytic.Order
 
 /-!
 # Schwarz's lemma with prescribed zeros

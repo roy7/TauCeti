@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Limits.Finite.Presentation
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
+import TauCeti.AlgebraicGeometry.Limits.Finite.Presentation
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
 import TauCeti.AlgebraicGeometry.Morphisms.QuasiSeparated
+import TauCeti.AlgebraicGeometry.Limits.BaseChange
+import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
+public import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-!
 # Open immersions of finitely presented schemes descend along cofiltered limits

@@ -11,6 +11,7 @@ import Mathlib.Data.Stream.Defs
 import TauCeti.Algebra.Group.Units.UnitOrOne
 import TauCeti.Combinatorics.SimpleGraph.Cohomology.Holonomy
 import TauCeti.Data.Matrix.SupportGraph
+public import Mathlib.Combinatorics.SimpleGraph.Dart
 
 /-!
 # Diagonal equivalence of matrices and closed walks

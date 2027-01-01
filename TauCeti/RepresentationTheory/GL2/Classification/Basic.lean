@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GL2.CompactWeight.WeightSpace.Compatible
+import TauCeti.RepresentationTheory.GL2.CompactWeight.WeightSpace.Compatible
 public import TauCeti.RepresentationTheory.DiscreteSeries.GL2.GKModule
 public import TauCeti.RepresentationTheory.GL2.FiniteDimensional.Basic
 public import TauCeti.RepresentationTheory.PrincipalSeries.GL2.GKModule
@@ -14,6 +14,11 @@ import TauCeti.Data.Fin.Basic
 import TauCeti.LinearAlgebra.Eigenspace.Quadratic
 import TauCeti.RepresentationTheory.DiscreteSeries.GL2.Compatible
 import TauCeti.RepresentationTheory.PrincipalSeries.GL2.Compatible
+public import TauCeti.RepresentationTheory.GL2.CompactWeight.WeightSpace.Basic
+import TauCeti.RepresentationTheory.GKModule.Schur
+public import TauCeti.RepresentationTheory.GKModule.Compatible
+public import TauCeti.RepresentationTheory.GKModule.Hom
+public import TauCeti.Geometry.Lie.Subgroup.Unitary.Orthogonal.Complex
 
 /-!
 # The classification of irreducible admissible `(𝔤𝔩₂(ℂ), O(2))`-modules

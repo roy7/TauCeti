@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiff.Pullback
-public import TauCeti.Geometry.Manifold.Projectivization.Incidence
+import TauCeti.Geometry.Manifold.ContMDiff.Pullback
+import TauCeti.Geometry.Manifold.Projectivization.Incidence
 public import TauCeti.Geometry.Manifold.Projectivization.ZeroLocus
-public import TauCeti.Geometry.Manifold.RegularValue.LocalEquations
+import TauCeti.Geometry.Manifold.RegularValue.LocalEquations
 public import TauCeti.Topology.Algebra.Projectivization.Incidence
 import TauCeti.Geometry.Manifold.Immersion.Differential
 import TauCeti.Topology.PathComponent
+import TauCeti.Geometry.Manifold.Projectivization.Polynomial
+import TauCeti.Geometry.Manifold.Submersion.Basic
+public import Mathlib.Geometry.Manifold.Submersion
+public import TauCeti.Geometry.Manifold.PullbackGroupoid
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Holomorphic families of projective complete intersections

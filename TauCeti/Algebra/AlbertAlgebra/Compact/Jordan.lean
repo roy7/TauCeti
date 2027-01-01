@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlbertAlgebra.Compact.Determinant
+import TauCeti.Algebra.AlbertAlgebra.Compact.Determinant
+public import Mathlib.Algebra.Jordan.Basic
+public import TauCeti.Algebra.AlbertAlgebra.Compact
 
 /-!
 # The Jordan identity of the compact Albert algebra

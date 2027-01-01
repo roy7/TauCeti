@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
-public import TauCeti.LinearAlgebra.BilinearForm.Isometry
+import TauCeti.LinearAlgebra.BilinearForm.Isometry
 import TauCeti.LinearAlgebra.Matrix.ToLin
+public import TauCeti.LinearAlgebra.BilinearForm.Isometry.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Fixed points of maps preserving a two-form

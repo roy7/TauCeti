@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.Indicator
-public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.Reduced
+import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.Indicator
+import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.Reduced
 public import TauCeti.RingTheory.PowerSeries.Binomial.Basic
 import Mathlib.Algebra.BigOperators.Field
+public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.ZetaPolynomial
+public import TauCeti.Combinatorics.Enumerative.BinomialPoset
+import TauCeti.RingTheory.PowerSeries.Substitution
 
 /-!
 # Chain enumeration in binomial posets

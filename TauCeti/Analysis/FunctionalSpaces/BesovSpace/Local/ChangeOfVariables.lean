@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.LocalRegularity
-public import TauCeti.Analysis.Distribution.MicrolocalRegularity
+import TauCeti.Analysis.Distribution.LocalRegularity
+import TauCeti.Analysis.Distribution.MicrolocalRegularity
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Local
 import TauCeti.Analysis.Distribution.ChangeOfVariables.Tempered
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.ChangeOfVariables
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local Besov regularity under smooth changes of variables

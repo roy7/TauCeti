@@ -6,9 +6,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.Einstein
-public import TauCeti.Geometry.RicciFlow.Noncollapsing.Homothetic
+import TauCeti.Geometry.RicciFlow.Noncollapsing.Homothetic
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Ricci
+public import TauCeti.Geometry.RicciFlow.Noncollapsing.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Scaling
 
 /-!
 # Noncollapse for compact Einstein families

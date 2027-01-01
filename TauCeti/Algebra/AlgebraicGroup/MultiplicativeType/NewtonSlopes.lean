@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.TwistedConj
 public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
-public import TauCeti.Algebra.Coalgebra.Comodule.Weight.ScalarAut
+import TauCeti.Algebra.Coalgebra.Comodule.Weight.ScalarAut
 public import TauCeti.RingTheory.Isocrystal.DecentBasis
 import TauCeti.Algebra.Coalgebra.Comodule.Weight.PointsAction
 import TauCeti.GroupTheory.GroupAction.Period
+public import TauCeti.Algebra.Coalgebra.Comodule.Weight.Space
+public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
 
 /-!
 # Slopes of representations and Newton cocharacters

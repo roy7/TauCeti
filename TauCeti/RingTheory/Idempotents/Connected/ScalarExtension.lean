@@ -5,8 +5,8 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RingTheory.Idempotents.Connected.Spectrum
-public import TauCeti.RingTheory.FiniteType.Tensor.PointSeparation
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import TauCeti.RingTheory.FiniteType.Tensor.PointSeparation
 public import Mathlib.RingTheory.TensorProduct.Basic
 public import Mathlib.RingTheory.TotallySplit
 import Mathlib.LinearAlgebra.StdBasis
@@ -16,6 +16,7 @@ import TauCeti.Algebra.Group.Idempotent
 import TauCeti.RingTheory.Ideal.Quotient.Nilpotent
 import TauCeti.RingTheory.TensorProduct.Maps
 import Mathlib.LinearAlgebra.Dual.Lemmas
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 
 /-!
 # Connectedness over an algebraically closed field

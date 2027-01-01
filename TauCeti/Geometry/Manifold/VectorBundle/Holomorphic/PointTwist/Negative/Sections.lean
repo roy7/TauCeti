@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Negative.Order
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Negative.Order
 public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 import Mathlib.Algebra.Order.Group.Multiset
 import TauCeti.Topology.VectorBundle.Trivialization
+public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Negative.Basic
+public import Mathlib.Analysis.Analytic.Order
 
 /-!
 # Images of iterated negative point twists

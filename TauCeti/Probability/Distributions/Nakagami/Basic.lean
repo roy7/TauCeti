@@ -7,8 +7,15 @@ module
 
 public import TauCeti.Probability.Distributions.Chi.Basic
 public import Mathlib.MeasureTheory.Measure.Support
-public import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
+import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
 import Mathlib.Probability.HasLaw
+import TauCeti.Probability.Distributions.Gamma.Sqrt
+import TauCeti.Probability.Distributions.Gamma.Cdf
+import TauCeti.Probability.Distributions.Gamma.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.MeasureTheory.Measure.Real
+import TauCeti.Probability.Cdf
 
 /-!
 # Nakagami distributions

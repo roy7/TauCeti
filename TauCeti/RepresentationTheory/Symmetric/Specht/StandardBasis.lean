@@ -9,12 +9,15 @@ public import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 public import Mathlib.LinearAlgebra.Matrix.Basis
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 public import TauCeti.Combinatorics.Young.RowStandardTableau.Dominance
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Straightening
+import TauCeti.RepresentationTheory.Symmetric.Specht.Straightening
 import TauCeti.Algebra.MonoidAlgebra.Basis
 import TauCeti.Algebra.MonoidAlgebra.ComapDomain
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.LinearAlgebra.Matrix.ToLinearEquiv
 import TauCeti.LinearAlgebra.Matrix.Triangular
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Module
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The standard basis of the Specht module

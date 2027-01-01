@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Projection
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Projection
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Compact
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Schatten gauges of projections and identities

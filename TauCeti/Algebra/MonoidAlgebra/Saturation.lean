@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
-public import TauCeti.Algebra.Group.Submonoid.GroupCompletion
+import TauCeti.Algebra.Group.Submonoid.GroupCompletion
 public import TauCeti.Algebra.Group.Submonoid.NSMulSaturation
-public import TauCeti.Algebra.MonoidAlgebra.IsIntegral
-public import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import TauCeti.Algebra.MonoidAlgebra.IsIntegral
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
 import Mathlib.RingTheory.Localization.FractionRing
 import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Integral monomials and saturation of semigroups

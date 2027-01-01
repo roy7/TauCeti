@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Endpoint
+import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Endpoint
 
 import TauCeti.Analysis.Complex.Fuchsian.DilationPeriods
 import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine.Involution
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic
+public import Mathlib.Topology.Algebra.Group.Matrix
 
 /-!
 # The stabilizer of a hyperbolic ideal endpoint pair

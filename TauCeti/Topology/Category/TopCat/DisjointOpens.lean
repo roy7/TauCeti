@@ -12,6 +12,10 @@ public import Mathlib.Topology.Separation.Regular
 public import TauCeti.Topology.Homotopy.Extension.Basic
 import TauCeti.Topology.Category.TopCat.ClosedEmbedding
 import TauCeti.Topology.Category.TopCat.Pushout
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.Bound
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Extending disjoint open sets along maps of `TopCat`

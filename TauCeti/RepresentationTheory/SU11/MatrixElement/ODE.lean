@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.SU11.BoostMatrixElement.DifferentialEquation
-public import TauCeti.RepresentationTheory.SU11.MatrixElement.Basic
+import TauCeti.Analysis.SpecialFunctions.SU11.BoostMatrixElement.DifferentialEquation
+import TauCeti.RepresentationTheory.SU11.MatrixElement.Basic
+public import TauCeti.RepresentationTheory.SU11.PrincipalSeries
+public import TauCeti.RepresentationTheory.Continuous.MatrixCoefficient.HilbertBasis
 
 /-!
 # The second-order equation of the principal-series matrix elements of `SU(1,1)`

@@ -8,8 +8,13 @@ module
 import Mathlib.Algebra.GroupWithZero.Units.Fintype
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.RealProjectiveSpace
-public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.Einstein.Covering
+import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.Einstein.Covering
 import TauCeti.Geometry.Sphere.Connected
+public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.Basic
+public import TauCeti.Geometry.RicciFlow.Einstein
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Quotient
+import TauCeti.Geometry.Manifold.Instances.Quotient
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Backward reduced volume of spherical quotients

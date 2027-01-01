@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Set.Graph
-public import TauCeti.MeasureTheory.Constructions.Polish.Analytic
-public import TauCeti.MeasureTheory.MeasurableSpace.Graph
+import TauCeti.MeasureTheory.Constructions.Polish.Analytic
+import TauCeti.MeasureTheory.MeasurableSpace.Graph
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 /-!
 # The Borel graph theorem

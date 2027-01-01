@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Flag.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
-public import TauCeti.LinearAlgebra.Span.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
+import TauCeti.LinearAlgebra.Span.Basic
 import TauCeti.LinearAlgebra.Basis.Flag
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Scalar-extended coordinate spans of the represented modular F4 flag

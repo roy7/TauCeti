@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Continuous
+import TauCeti.CategoryTheory.Sites.Continuous
 public import TauCeti.CategoryTheory.Sites.Descent.ChangeBand.Composition
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.RestrictionComparison
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Restrict
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.RestrictionComparison
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Restrict
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Restrict
+import TauCeti.CategoryTheory.Sites.LocallyBijective
 
 /-!
 # Restriction of extended isomorphism torsors

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.Normed
-public import TauCeti.Analysis.Matrix.Polar.Stiefel.Basic
+import TauCeti.Analysis.Matrix.Polar.Stiefel.Basic
 import TauCeti.Analysis.Matrix.Eigenvalues.Gram
 import TauCeti.Analysis.Matrix.Frobenius
 import TauCeti.Analysis.Matrix.Polar.Shampoo
@@ -14,6 +14,8 @@ import TauCeti.Analysis.Matrix.SingularValues
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.LinearAlgebra.Matrix.Trace.Hermitian
 import TauCeti.LinearAlgebra.Matrix.Trace.TransposeMul
+public import TauCeti.Analysis.Matrix.Polar.Rectangular
+import TauCeti.Analysis.Matrix.FunctionalCalculus
 
 /-!
 # Distance from the base point to the Stiefel polar retraction

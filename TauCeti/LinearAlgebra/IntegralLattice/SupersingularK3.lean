@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Dual.Rescaled
+import TauCeti.LinearAlgebra.IntegralLattice.Dual.Rescaled
+import TauCeti.LinearAlgebra.IntegralLattice.Milgram
+public import TauCeti.LinearAlgebra.IntegralLattice.Level
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
 
 /-!
 # Supersingular K3 lattices and the bound on the Artin invariant

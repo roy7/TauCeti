@@ -12,6 +12,7 @@ import Mathlib.MeasureTheory.Measure.Haar.Unique
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.Algebra.Module.Submodule.Pointwise
 import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Dynamics.HardSphere.PositionSpace.Measure
 
 /-!
 # Scaling of lattice tori

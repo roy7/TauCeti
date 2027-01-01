@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DG.AdditiveClosure.Basic
-public import TauCeti.CategoryTheory.DG.QuasiEquivalence
+import TauCeti.CategoryTheory.DG.QuasiEquivalence
+public import Mathlib.Algebra.Homology.QuasiIso
 
 /-!
 # Quasi-isomorphisms of Hom complexes on additive closures

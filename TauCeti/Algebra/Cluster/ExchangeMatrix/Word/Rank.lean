@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.ExchangeMatrix.Factorization
-public import TauCeti.Algebra.Cluster.ExchangeMatrix.Divisibility
+import TauCeti.Algebra.Cluster.ExchangeMatrix.Factorization
+import TauCeti.Algebra.Cluster.ExchangeMatrix.Divisibility
 public import Mathlib.LinearAlgebra.LinearIndependent.Basic
 import TauCeti.LinearAlgebra.LinearIndependent.Smul
+public import TauCeti.Algebra.Cluster.ExchangeMatrix.Word.Basic
+public import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-!
 # Column rank and independence along mutation words

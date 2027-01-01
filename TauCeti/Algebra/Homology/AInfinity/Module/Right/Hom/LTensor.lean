@@ -12,6 +12,9 @@ import TauCeti.Algebra.BigOperators.Group.List
 import TauCeti.Data.Fin.Basic
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.LinearAlgebra.Multilinear.Family
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Extending morphisms and homotopies of `A∞` modules over `A` to `A ⊗ B`

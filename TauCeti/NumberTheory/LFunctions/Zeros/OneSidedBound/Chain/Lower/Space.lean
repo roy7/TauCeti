@@ -7,12 +7,13 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.GluedBasis
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Signature
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.Lower.Frame
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.Lower.Frame
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.Lower.Idele
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Auxiliary.ReductionOrder
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Auxiliary.ReductionOrder
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.LevelPrime.Idele
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GluedFrame
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GluedFrame
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.Lower.Gram
 
 /-!
 # The lower spaces of the theta chain

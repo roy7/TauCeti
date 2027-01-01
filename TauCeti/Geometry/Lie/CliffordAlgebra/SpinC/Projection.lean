@@ -5,13 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Basic
-public import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Determinant
-public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.LocalDiffeomorph
-public import TauCeti.Geometry.Lie.Tangent.Differential
+import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Basic
+import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Determinant
+import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.LocalDiffeomorph
+import TauCeti.Geometry.Lie.Tangent.Differential
 import TauCeti.Geometry.Manifold.Instances.AddCircle.Circle
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
 import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Manifold
+public import TauCeti.Geometry.Lie.FundamentalVectorField.Linear
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Basic
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+public import TauCeti.Geometry.Manifold.Algebra.Quotient
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+public import Mathlib.RingTheory.PicardGroup
+public import Mathlib.RingTheory.Valuation.ValuationRing
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The Lie projection of compact Spinᶜ onto `SO(n) × U(1)`

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Pullback.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Pullback.Metric
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 import TauCeti.Geometry.Manifold.VectorBundle.UnitSection
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Pullback
+public import TauCeti.Geometry.Manifold.VectorBundle.Pullback.Riemannian
+public import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 
 /-!
 # The pullback of a Hermitian line along a smooth map

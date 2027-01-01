@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.MeasureTheory.ApproximateTangentSpace
-public import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Submodule
+import TauCeti.Geometry.MeasureTheory.ApproximateTangentSpace
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Submodule
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import TauCeti.Examples.Geometry.MeasureTheory.ApproximateTangentSpace
 import TauCeti.Analysis.Normed.Module.FiniteDimension.Closedness
 import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+public import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Plane.Basic
+import TauCeti.Geometry.Euclidean.Volume.Measure
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Check: the union of the two coordinate axes

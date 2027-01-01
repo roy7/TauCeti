@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Criterion
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Ext
+import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Criterion
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Ext
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Basic
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Kernel
+import TauCeti.Order.OfLT
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # First extensions between standards for an adapted preorder

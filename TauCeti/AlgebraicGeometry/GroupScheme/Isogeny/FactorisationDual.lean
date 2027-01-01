@@ -10,6 +10,8 @@ public import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp
 import TauCeti.AlgebraicGeometry.GroupScheme.Cokernel
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
 import TauCeti.CategoryTheory.Preadditive.NSMul
+import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The factorisation dual of an isogeny of commutative group schemes

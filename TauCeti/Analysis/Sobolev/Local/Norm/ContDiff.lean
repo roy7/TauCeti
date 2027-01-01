@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Sobolev.Local.Norm
 import TauCeti.Analysis.Calculus.ContDiff.Integrable
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Lp
 import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `W^{k,p}` size of a `Cᵏ` function

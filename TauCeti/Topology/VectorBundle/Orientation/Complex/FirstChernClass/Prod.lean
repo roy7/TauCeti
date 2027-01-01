@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Determinant.Prod
+import TauCeti.Topology.VectorBundle.Determinant.Prod
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FiberwiseEquiv
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern class of a sum with a trivial bundle

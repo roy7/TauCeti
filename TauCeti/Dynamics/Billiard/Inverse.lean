@@ -9,8 +9,9 @@ public import TauCeti.Dynamics.Billiard.NextCollision
 public import Mathlib.Topology.Instances.AddCircle.Defs
 public import TauCeti.Topology.JordanCurve.Basic
 import TauCeti.Algebra.Order.ToIntervalMod
-import TauCeti.Topology.Instances.AddCircle.Coe
+public import TauCeti.Topology.Instances.AddCircle.Coe
 import TauCeti.Topology.JordanCurve.Interval
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Time reversal and the inverse of the billiard map

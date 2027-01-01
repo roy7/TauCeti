@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex
-public import TauCeti.RepresentationTheory.RepresentationRing.Continuous.Restriction
-public import TauCeti.RepresentationTheory.RepresentationRing.Continuous.Trivial
+import TauCeti.RepresentationTheory.RepresentationRing.Continuous.Restriction
+import TauCeti.RepresentationTheory.RepresentationRing.Continuous.Trivial
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Restriction of the equivariant index along continuous homomorphisms

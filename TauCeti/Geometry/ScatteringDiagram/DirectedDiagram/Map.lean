@@ -12,6 +12,7 @@ public import TauCeti.Geometry.ScatteringDiagram.DirectedWall.Map
 -- restriction along the surviving indices has exactly the mapped support family.
 import all TauCeti.Geometry.ScatteringDiagram.DirectedWall.Map
 import TauCeti.Geometry.ScatteringDiagram.Path.Restriction.Consistency
+import TauCeti.Geometry.ScatteringDiagram.Path.Restriction
 
 /-!
 # Changing the coefficients of directed scattering diagrams

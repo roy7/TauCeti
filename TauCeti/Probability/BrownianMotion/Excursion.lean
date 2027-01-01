@@ -21,6 +21,8 @@ import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.Probability.Distributions.Gaussian.Basic
 import TauCeti.Probability.Distributions.Gaussian.PDF
 import TauCeti.Topology.UnitInterval.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.MeasureTheory.Constructions.BorelSpace.ContinuousMap
 
 /-!
 # The normalized Brownian excursion

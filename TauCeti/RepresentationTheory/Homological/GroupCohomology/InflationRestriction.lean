@@ -7,10 +7,15 @@ module
 
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.DimensionShift
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.DimensionShift
 import TauCeti.GroupTheory.Index.Exact
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestriction
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.LowDegree
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Coinduced
+public import Mathlib.RepresentationTheory.Coinduced
+import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+import Mathlib.Tactic.Continuity
 
 /-!
 # The inflation-restriction sequence in every positive degree

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TensorProduct.IsBaseChangeHom
-public import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.RingTheory.TensorProduct.Maps
 import Mathlib.RingTheory.Finiteness.Projective
 import TauCeti.LinearAlgebra.LinearMap.Comp
 import TauCeti.LinearAlgebra.TensorProduct.Tower

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.HuberPair
-public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.FiniteFibre
-public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.LyingOver
+import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.FiniteFibre
+import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.LyingOver
 public import TauCeti.RingTheory.Huber.ModuleTopology.Pair
 public import Mathlib.RingTheory.RingHom.FaithfullyFlat
 import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
@@ -17,6 +17,9 @@ import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Support
 import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
 import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
 import TauCeti.RingTheory.Valuation.Integral.Basic
+import TauCeti.RingTheory.Huber.ModuleTopology.FiniteAlgebra
+import TauCeti.RingTheory.Huber.Henselian.Basic
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
 
 /-!
 # The adic spectrum of a finite algebra over a Tate ring

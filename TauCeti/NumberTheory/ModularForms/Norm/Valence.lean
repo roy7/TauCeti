@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LevelOne.ValenceFormula
+import TauCeti.NumberTheory.ModularForms.LevelOne.ValenceFormula
 public import TauCeti.NumberTheory.ModularForms.Order.SubgroupOrbits
+public import TauCeti.NumberTheory.ModularForms.Order.Orbits
+public import TauCeti.NumberTheory.ModularForms.Order.AtCusp
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The valence formula at general level, transported along the norm map

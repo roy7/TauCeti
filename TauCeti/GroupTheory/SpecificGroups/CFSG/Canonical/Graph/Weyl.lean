@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.GraphAutomorphism
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.GraphAutomorphism
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Canonical.Graph.Points
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Transport
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Fixed Weyl representatives for the canonical Steinberg map

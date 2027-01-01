@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Pairing.Complement
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Rellich
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The kernel projection of an elliptic operator between bundles on `W^{k,p}`

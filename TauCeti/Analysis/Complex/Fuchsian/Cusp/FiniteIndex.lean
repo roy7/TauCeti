@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Basic
 public import Mathlib.GroupTheory.Index
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Cusps and finite-index subgroups

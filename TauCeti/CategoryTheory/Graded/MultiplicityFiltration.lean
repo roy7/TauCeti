@@ -7,7 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Graded.AdditiveEnlargement
 public import TauCeti.LinearAlgebra.LinearMap.Comp
-public import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.LinearAlgebra.TensorProduct.Basis
+public import TauCeti.LinearAlgebra.TensorProduct.Basic
 
 /-!
 # Filtrations of multiplicity modules

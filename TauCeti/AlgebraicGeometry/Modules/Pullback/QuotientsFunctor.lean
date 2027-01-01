@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.AlgebraicGeometry.Sites.Big.BaseChangeHom
-public import TauCeti.CategoryTheory.Subobject.Basic
+import TauCeti.CategoryTheory.Subobject.Basic
 import TauCeti.CategoryTheory.Subobject.Functor
+public import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # The functor of quotients of the pullbacks of a sheaf of modules

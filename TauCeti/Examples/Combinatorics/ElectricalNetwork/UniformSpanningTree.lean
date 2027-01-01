@@ -10,6 +10,9 @@ import TauCeti.Combinatorics.SimpleGraph.CycleGraph
 public import TauCeti.Combinatorics.ElectricalNetwork.UniformSpanningTree
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.Flow
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.TransferCurrent
+import TauCeti.Combinatorics.SimpleGraph.Unicyclic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The weighted uniform spanning tree of small networks

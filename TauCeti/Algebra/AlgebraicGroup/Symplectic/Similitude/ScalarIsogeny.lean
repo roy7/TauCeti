@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude.ScalarIsogeny
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude
 import TauCeti.Data.Rat.Lemmas
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
 
 /-!
 # Rational points of `GSp₂ₘ` that are not scalar multiples of symplectic matrices

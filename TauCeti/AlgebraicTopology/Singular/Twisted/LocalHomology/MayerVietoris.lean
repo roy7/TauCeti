@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Excision
-public import TauCeti.AlgebraicTopology.Singular.Twisted.HomotopyInvariance.Relative
+import TauCeti.AlgebraicTopology.Singular.Twisted.Excision
+import TauCeti.AlgebraicTopology.Singular.Twisted.HomotopyInvariance.Relative
 public import TauCeti.AlgebraicTopology.Singular.Twisted.LivesOver
-public import TauCeti.AlgebraicTopology.Singular.Twisted.MayerVietoris.Pair
-public import TauCeti.Topology.MayerVietoris
+import TauCeti.AlgebraicTopology.Singular.Twisted.MayerVietoris.Pair
+import TauCeti.Topology.MayerVietoris
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Small.Relative
+import TauCeti.Algebra.Category.ModuleCat.Biproducts
 
 /-!
 # Mayer–Vietoris for local homology with local coefficients

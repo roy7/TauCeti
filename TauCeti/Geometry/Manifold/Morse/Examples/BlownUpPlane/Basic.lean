@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.NormSq
+import TauCeti.Analysis.Calculus.Morse.NormSq
 public import Mathlib.Analysis.Complex.Trigonometric
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import TauCeti.Analysis.Calculus.Morse.Index
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The circle-invariant height on the plane blown up at a point, in charts

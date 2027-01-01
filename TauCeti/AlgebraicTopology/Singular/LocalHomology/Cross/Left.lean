@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocallyRepresented
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Prod
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Neighborhood
 
 /-!
 # The local cross product with a fixed class

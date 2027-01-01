@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.Analysis.Complex.SingularityAnalysis.LogFactor
-public import TauCeti.Analysis.Complex.SingularityAnalysis.Transfer
+import TauCeti.Analysis.Complex.SingularityAnalysis.Transfer
 
 /-!
 # Transfer of a singular expansion at one dominant singularity

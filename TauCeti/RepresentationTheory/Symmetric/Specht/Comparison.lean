@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Irreducible
-public import TauCeti.RepresentationTheory.Symmetric.Specht.SubmoduleTheorem
+import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Irreducible
+import TauCeti.RepresentationTheory.Symmetric.Specht.SubmoduleTheorem
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Module
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Comparing the two Specht-module presentations

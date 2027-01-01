@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Continued.Basic
+import TauCeti.NumberTheory.LFunctions.GammaFactor.Order
+import TauCeti.Analysis.Meromorphic.Conj
 
 /-!
 # The functional equation of the continued function

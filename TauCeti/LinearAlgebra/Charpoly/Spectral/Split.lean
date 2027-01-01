@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Analysis.Complex.Norm
 public import Mathlib.Analysis.Complex.Polynomial.Basic
-public import TauCeti.LinearAlgebra.Charpoly.Roots
+import TauCeti.LinearAlgebra.Charpoly.Roots
 import TauCeti.LinearAlgebra.Charpoly.Aeval.Basic
 import TauCeti.LinearAlgebra.End.Aeval
 import TauCeti.RingTheory.Polynomial.ConjugationFactor
+public import Mathlib.LinearAlgebra.Charpoly.Basic
 
 /-!
 # Invariant decompositions from conjugation-invariant spectral cuts

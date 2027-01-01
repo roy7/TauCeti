@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
-public import TauCeti.Analysis.Convex.Polyhedron.SignCell.Interior
+import TauCeti.Analysis.Convex.Polyhedron.SignCell.Interior
 public import TauCeti.Analysis.Convex.SimplicialComplex.Subdivision
 import TauCeti.Analysis.Convex.SimplicialComplex.Carrier
+import TauCeti.Analysis.Convex.Intrinsic
+public import TauCeti.Analysis.Convex.Polyhedron.Basic
 
 /-!
 # Subdividing a triangulation along finitely many affine functionals

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.MaximallyPFinite
+import TauCeti.AlgebraicGeometry.Morphisms.MaximallyPFinite
 public import TauCeti.AlgebraicGeometry.Sites.Nisnevich.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
+public import TauCeti.NumberTheory.PNumber
+import TauCeti.AlgebraicGeometry.ResidueDegree
 
 /-!
 # Étale coverings with residue degree constraints

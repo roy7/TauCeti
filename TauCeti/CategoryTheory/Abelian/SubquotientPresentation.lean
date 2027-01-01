@@ -7,11 +7,12 @@ module
 
 public import Mathlib.CategoryTheory.Category.GaloisConnection
 public import Mathlib.Order.Bounds.Basic
-public import TauCeti.CategoryTheory.Abelian.Subobject
+import TauCeti.CategoryTheory.Abelian.Subobject
 public import TauCeti.CategoryTheory.Subobject.Basic
 public import TauCeti.CategoryTheory.Subobject.Pullback
 import TauCeti.CategoryTheory.Subobject.Image
 import TauCeti.CategoryTheory.Subobject.Limits
+public import Mathlib.Algebra.Homology.ShortComplex.Abelian
 
 /-!
 # Subquotient presentations

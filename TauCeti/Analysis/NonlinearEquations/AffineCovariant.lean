@@ -11,6 +11,9 @@ import Mathlib.Topology.Algebra.Module.TransferInstance
 import TauCeti.Analysis.Calculus.MeanValue.Quadratic
 import TauCeti.Analysis.Normed.Group.RelativeApproximation
 import TauCeti.Analysis.Normed.Operator.ApproximateInverse
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The affine-covariant local Newton theorem

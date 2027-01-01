@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Basic
-public import TauCeti.MeasureTheory.Function.PolynomialMemLp
+import TauCeti.MeasureTheory.Function.PolynomialMemLp
 
 import TauCeti.Probability.Distributions.Gaussian.MeanVariance
 

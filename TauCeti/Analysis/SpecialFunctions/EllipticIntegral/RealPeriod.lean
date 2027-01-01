@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.RealPeriod.OneRealRoot
-public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Cubic
+import TauCeti.AlgebraicGeometry.EllipticCurve.RealPeriod.OneRealRoot
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Cubic
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Gauss
+public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.AGM.Basic
+public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Legendre
+public import TauCeti.AlgebraicGeometry.EllipticCurve.RealPeriod.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The real period of a Weierstrass curve in closed form

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Vertex.Module.Ordinary.Basic
-public import TauCeti.Algebra.Vertex.Conformal.SelfProduct
+import TauCeti.Algebra.Vertex.Conformal.SelfProduct
+import TauCeti.Algebra.Vertex.Module.Identities
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Virasoro relations on weak modules of a vertex operator algebra

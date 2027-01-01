@@ -8,8 +8,9 @@ module
 public import TauCeti.Analysis.CStarAlgebra.Projection.KZero.IndexMap.Basic
 public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Unital
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.ProjectionClass
-public import TauCeti.LinearAlgebra.Matrix.StarProjection.Basic
+import TauCeti.LinearAlgebra.Matrix.StarProjection.Basic
 import TauCeti.Algebra.Algebra.Unitization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The index of a unit in an extension of unital C⋆-algebras

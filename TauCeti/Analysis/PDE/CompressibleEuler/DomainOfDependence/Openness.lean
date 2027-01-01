@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.PDE.CompressibleEuler.CausalPast
 import TauCeti.Analysis.PDE.CompressibleEuler.CausalCurve.CausalPast
 import Mathlib.Topology.MetricSpace.Thickening
+import TauCeti.Analysis.PDE.CompressibleEuler.CausalCurve.Basic
 
 /-!
 # Openness and idempotence of domains of dependence

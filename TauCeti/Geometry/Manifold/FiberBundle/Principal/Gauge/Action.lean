@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pullback
 
 /-!
 # The gauge group as a group acting on forms and on connections

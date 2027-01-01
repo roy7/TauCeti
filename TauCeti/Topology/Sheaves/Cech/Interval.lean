@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Sheaves.Cech.DirectImage
+import TauCeti.Topology.Sheaves.Cech.DirectImage
 public import Mathlib.Topology.Order.Basic
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.Topology.Sheaves.ConnectedFibers
@@ -15,6 +15,10 @@ import TauCeti.Topology.Sheaves.Interval
 import Mathlib.Topology.Order.T5
 import Mathlib.Topology.Order.Compact
 import Mathlib.Topology.Maps.Proper.Basic
+public import TauCeti.Topology.Sheaves.Cech.Functoriality
+public import TauCeti.Topology.Sheaves.Functors
+public import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+import Mathlib.CategoryTheory.Sites.EpiMono
 
 /-!
 # Čech cohomology of a product with an interval

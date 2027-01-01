@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.Pullback
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
 import Mathlib.Algebra.Homology.ShortComplex.Ab
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 import TauCeti.AlgebraicGeometry.Modules.Pullback.ToSheaf
@@ -15,6 +15,8 @@ import TauCeti.CategoryTheory.Abelian.Injective.Resolution.Basic
 import TauCeti.CategoryTheory.Sites.EpiMono
 import TauCeti.CategoryTheory.Sites.ShortExact
 import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution.Pullback
+import TauCeti.Algebra.Homology.Single.Kernel
+import TauCeti.CategoryTheory.Sites.Limits
 
 /-!
 # Detecting degree-one classes by a cover and a pullback

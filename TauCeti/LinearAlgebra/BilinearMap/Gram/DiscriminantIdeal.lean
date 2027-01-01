@@ -12,6 +12,7 @@ import Mathlib.RingTheory.Localization.Submodule
 import TauCeti.Algebra.Module.LocalizedModule.Submodule
 import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice
 import TauCeti.LinearAlgebra.BilinearForm.LinearIndependent
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The discriminant ideal of a lattice for a bilinear form

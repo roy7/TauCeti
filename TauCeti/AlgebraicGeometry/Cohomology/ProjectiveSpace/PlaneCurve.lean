@@ -15,6 +15,8 @@ import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.TwistingSheaf
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.EulerCharacteristic
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.KrullDimension
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.TensorProduct
+import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.HigherCohomology
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Cohomology and arithmetic genus of plane curves

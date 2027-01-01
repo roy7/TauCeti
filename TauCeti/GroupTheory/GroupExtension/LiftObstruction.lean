@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Algebra.GroupAction.Trivial
 public import TauCeti.GroupTheory.GroupExtension.Cohomology
-public import TauCeti.GroupTheory.GroupExtension.Cohomology.Comap
-public import TauCeti.GroupTheory.GroupExtension.Pullback
+import TauCeti.GroupTheory.GroupExtension.Cohomology.Comap
+import TauCeti.GroupTheory.GroupExtension.Pullback
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
+public import TauCeti.RepresentationTheory.Rep.OfMulDistribMulAction
 
 /-!
 # The obstruction to lifting a homomorphism through an extension with abelian kernel

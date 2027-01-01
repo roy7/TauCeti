@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.MapChart.Basic
 import TauCeti.Data.Bundle.PartialEquiv
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Superposition
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smoothness of the transition maps between charts of spaces of Sobolev maps

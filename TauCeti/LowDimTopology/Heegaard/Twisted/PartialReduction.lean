@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SquareZero.Bockstein.Basic
+import TauCeti.Algebra.Homology.SquareZero.Bockstein.Basic
 public import TauCeti.LinearAlgebra.Finsupp.BaseChange
 public import TauCeti.LowDimTopology.Heegaard.Twisted.Basic
 public import Mathlib.Algebra.Field.ZMod

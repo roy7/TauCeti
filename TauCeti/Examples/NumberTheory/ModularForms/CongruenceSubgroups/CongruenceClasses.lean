@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.ZMod.Basic
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.CongruenceClasses.Ihara
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.CongruenceClasses.Principal
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.CongruenceClasses.Principal
 
 /-!
 # Checks for congruence classes: `H¹_cong(Γ(3), 𝔽₅) = 0`

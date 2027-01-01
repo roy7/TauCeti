@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Carrier.Basic
+public import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Flag.Root
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Comodule
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
 
 /-!
 # Point actions of the represented F4 carrier quotient

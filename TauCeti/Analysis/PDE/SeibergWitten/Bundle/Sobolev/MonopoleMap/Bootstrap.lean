@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.CoordinateDeriv
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm.CoulombGauge
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.MonopoleMap.WittenBound
+import TauCeti.Analysis.Calculus.CoordinateDeriv
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm.CoulombGauge
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.MonopoleMap.WittenBound
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.BesselPotential.Smooth
 import TauCeti.Geometry.Manifold.DeRham.Harmonic.HodgeTheorem
 import TauCeti.Geometry.Manifold.DeRham.Harmonic.Sobolev
@@ -19,6 +19,11 @@ import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.Lp
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Elliptic.Semilinear.Limit
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Elliptic.Semilinear.System
 import TauCeti.Topology.VectorBundle.DiscSphere
+public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.MonopoleMap.Basic
+public import TauCeti.Geometry.Manifold.DeRham.Harmonic
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The elliptic bootstrap and limits for the Seiberg–Witten equations

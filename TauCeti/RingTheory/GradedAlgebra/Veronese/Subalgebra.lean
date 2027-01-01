@@ -8,8 +8,9 @@ module
 public import Mathlib.Algebra.DirectSum.Module
 public import Mathlib.RingTheory.GradedAlgebra.Basic
 public import Mathlib.RingTheory.GradedAlgebra.RingHom
-public import TauCeti.Algebra.DirectSum.Internal
-public import TauCeti.RingTheory.GradedAlgebra.Nakayama
+import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.RingTheory.GradedAlgebra.Nakayama
+public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Maps
 
 /-!
 # The Veronese subalgebra of a graded algebra

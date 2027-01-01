@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.AB
-public import TauCeti.AlgebraicTopology.Singular.Additivity
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.AlgebraicTopology.Singular.Additivity
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
 public import Mathlib.Algebra.Category.ModuleCat.Products
 import TauCeti.Algebra.Homology.ComplexShape.Basic
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import TauCeti.CategoryTheory.Limits.Shapes.Products
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # Additivity of relative cubical chains

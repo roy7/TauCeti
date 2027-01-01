@@ -6,10 +6,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.Harnack.Matrix.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.ExteriorSquare.Nonnegative
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.ExteriorSquare.Nonnegative
 import TauCeti.Algebra.BigOperators.Finset.WeightedCauchySchwarz
 import TauCeti.Algebra.Order.BigOperators.Ring.Finset
 import TauCeti.Algebra.QuadraticDiscriminant
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.ExteriorSquare.Basic
 
 /-!
 # Bounds for Hamilton's Harnack quadratic

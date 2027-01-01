@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.DoldKan.Equivalence
-public import TauCeti.AlgebraicTopology.DoldKan.Retract
+import TauCeti.AlgebraicTopology.DoldKan.Retract
 import TauCeti.AlgebraicTopology.DoldKan.Degeneracies
+public import Mathlib.Algebra.Homology.QuasiIso
 
 /-!
 # Chain maps out of the normalized Moore complex

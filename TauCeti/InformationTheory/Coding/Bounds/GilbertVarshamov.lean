@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.Coding.Matrix
+import TauCeti.InformationTheory.Coding.Matrix
 public import TauCeti.InformationTheory.Hamming.Ball
 import Mathlib.Algebra.Field.ZMod
 import TauCeti.InformationTheory.Hamming
 import TauCeti.LinearAlgebra.Matrix.VecMulFiber
+public import TauCeti.InformationTheory.Coding.Basic
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # The Gilbert–Varshamov bounds

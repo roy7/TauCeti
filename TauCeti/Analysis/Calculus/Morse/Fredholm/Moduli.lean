@@ -11,6 +11,7 @@ public import TauCeti.Analysis.Sobolev.GraphStep.ZeroAtInfty
 import TauCeti.Analysis.Calculus.Morse.Energy
 import TauCeti.Analysis.Calculus.Morse.Orbit.SquareIntegrable
 import TauCeti.Analysis.ODE.Regularity
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Sobolev moduli of connecting trajectories and the stable–unstable intersection

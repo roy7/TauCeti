@@ -7,9 +7,16 @@ module
 
 import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Dimension
 import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Tableau
-public import TauCeti.RepresentationTheory.ClassicalGroups.HookContent
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Character
+import TauCeti.RepresentationTheory.ClassicalGroups.HookContent
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Character
 public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rational
+public import TauCeti.Combinatorics.Young.HookLength.Basic
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylDimension.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The Weyl dimension formula for the rational Weyl modules of `GL n`

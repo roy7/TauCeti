@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Cup
-public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Heisenberg
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Cup
+import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Heisenberg
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.DegreeOneForm
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Relation.Rank
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Heisenberg
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Cohomology
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.NormalGeneration
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Naturality
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialFp.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentralSeries
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
+import TauCeti.Topology.Separation.TypeTags
+public import TauCeti.Algebra.GroupAction.Trivial
 
 /-!
 # The relator functional of a minimal presentation and the cup product

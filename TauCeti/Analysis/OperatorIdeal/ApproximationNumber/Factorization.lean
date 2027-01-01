@@ -11,6 +11,7 @@ import Mathlib.Analysis.InnerProductSpace.Completion
 import TauCeti.Analysis.InnerProductSpace.Gram.Factor
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Completion
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax
+import TauCeti.Analysis.Normed.Operator.Completion
 
 /-!
 # Scalar factorization of operators through Euclidean space

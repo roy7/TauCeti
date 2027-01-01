@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
+import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
 public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.AxisRotation
 public import TauCeti.Topology.VectorBundle.Orientation.OrientedFrame
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Reduction.Lift

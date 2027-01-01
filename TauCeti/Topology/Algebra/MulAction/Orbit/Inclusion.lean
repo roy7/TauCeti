@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Topology.Algebra.Group.Connected
 public import Mathlib.Topology.Baire.Lemmas
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+public import Mathlib.Topology.Connected.Basic
+public import Mathlib.Topology.Algebra.Group.Defs
+public import Mathlib.Algebra.Group.Subgroup.Actions
+public import Mathlib.GroupTheory.GroupAction.Defs
 
 /-!
 # Subgroup inclusion from inclusion of orbits

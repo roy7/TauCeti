@@ -10,6 +10,9 @@ public import TauCeti.Combinatorics.SimpleGraph.RootedForest
 import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
 import TauCeti.Combinatorics.Enumerative.RootedForest.Polynomial
 import TauCeti.Combinatorics.SimpleGraph.LapMatrix.CompleteGraph
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The numbers of rooted forests

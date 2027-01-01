@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.RegularValue.ManifoldLevel
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitLevel
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.RegularLevel
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitLevel
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.RegularLevel
+public import TauCeti.Geometry.Symplectic.Lagrangian.Manifold
+public import TauCeti.Algebra.Lie.Coadjoint
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The shifting map of a moment map along a coadjoint orbit

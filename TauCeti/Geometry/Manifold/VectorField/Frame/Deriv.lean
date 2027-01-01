@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorField.Regularity
+import TauCeti.Geometry.Manifold.VectorField.Regularity
 import TauCeti.Geometry.Manifold.MFDeriv.IsInvertible
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
 
 /-!
 # Derivatives along a family of vector fields

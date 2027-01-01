@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.NumberField.ClassNumber
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.LiftBudget
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Level.ClassCount
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Level.ClassCount
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.NegligibleNumbers
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Auxiliary.ReductionOrder
 public import TauCeti.NumberTheory.ThetaLift.Clearing.Bound
@@ -17,6 +17,9 @@ import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.OddClassBudget
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Host
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Row.Budget
 import TauCeti.NumberTheory.ThetaLift.Clearing.Budget
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.JetScale.Admissible
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel
 
 /-!
 # The budget of the clearing bounds for admissible data

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.RootProfile.Candidate
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E8.Coefficient
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.RootProfile.Certificate
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E8.Coefficient
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.RootProfile.Certificate
 -- The finite certificate evaluates the positive coroot table, whose body is not exposed.
 import all TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E8.Basic
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.RootProfile.Bounds
 
 /-!
 # Support bounds and injectivity of the E₈ adjoint root profile

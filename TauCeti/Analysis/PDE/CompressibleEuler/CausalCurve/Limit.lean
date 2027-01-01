@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
-public import TauCeti.Analysis.PDE.CompressibleEuler.CausalCurve.Integral
+import TauCeti.Analysis.PDE.CompressibleEuler.CausalCurve.Integral
 import Mathlib.Topology.MetricSpace.UniformConvergence
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.JointConvergence
 import TauCeti.Topology.ContinuousMap.Ascoli
 import TauCeti.Topology.Order.Interval.Basic
 import TauCeti.Topology.Order.ProjIcc
+import TauCeti.Analysis.PDE.CompressibleEuler.CausalCurve.Basic
+public import TauCeti.Analysis.PDE.CompressibleEuler.DomainOfDependence.Basic
 
 /-!
 # Limits of causal curves

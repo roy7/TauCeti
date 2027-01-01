@@ -7,9 +7,14 @@ module
 
 public import Mathlib.Topology.EMetricSpace.BoundedVariation
 public import Mathlib.Topology.Homotopy.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Broken
-public import TauCeti.Topology.Circle.Loop
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Broken
+import TauCeti.Topology.Circle.Loop
 public import TauCeti.Topology.MappingSpace.FreeLoop.Basic
+public import TauCeti.Topology.MappingSpace.Evaluation
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Radial contraction of short free loops

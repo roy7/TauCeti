@@ -13,6 +13,8 @@ import TauCeti.Analysis.Distribution.Flat.Pushforward
 import TauCeti.Analysis.Distribution.Mass.Compactness
 import TauCeti.MeasureTheory.Integral.Lebesgue.DominatedConvergence
 import TauCeti.Topology.MetricSpace.Lipschitz.Compact
+import TauCeti.Analysis.Distribution.Mass.Support
+import TauCeti.Analysis.Distribution.Support
 
 /-!
 # The homotopy between two Lipschitz pushforwards

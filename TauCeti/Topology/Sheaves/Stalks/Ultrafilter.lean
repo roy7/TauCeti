@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Topology.Sheaves.Functors
 public import Mathlib.Topology.Sheaves.SheafOfFunctions
-public import TauCeti.Topology.Sheaves.Stalks.DependentFunctions
+import TauCeti.Topology.Sheaves.Stalks.DependentFunctions
 public import TauCeti.Order.Filter.Germ
 public import TauCeti.Topology.Compactification.StoneCech
+public import Mathlib.Topology.Sheaves.Stalks
 
 /-!
 # Stalks of a product family on the space of ultrafilters

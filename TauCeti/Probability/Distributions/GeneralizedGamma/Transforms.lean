@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.GeneralizedGamma.Moments
+import TauCeti.Probability.Distributions.GeneralizedGamma.Moments
 import TauCeti.Probability.Moments.IntegrableExpMul
+public import TauCeti.Probability.Distributions.GeneralizedGamma.Basic
+import TauCeti.Probability.Distributions.Gamma.Basic
+public import Mathlib.Probability.Moments.IntegrableExpMul
 
 /-!
 # Exponential integrability of generalized gamma laws

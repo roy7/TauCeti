@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TemperleyLieb.QuantumDimension
+import TauCeti.Algebra.TemperleyLieb.QuantumDimension
 public import TauCeti.Algebra.TemperleyLieb.Trace.Star
-public import TauCeti.QuantumGroups.QuantumInteger.Real
-public import TauCeti.RingTheory.TraceFunctional.Positive
+import TauCeti.QuantumGroups.QuantumInteger.Real
+import TauCeti.RingTheory.TraceFunctional.Positive
 public import Mathlib.Analysis.Complex.Order
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse
 
@@ -17,6 +17,8 @@ import TauCeti.Algebra.TemperleyLieb.SpinPositivity
 import TauCeti.Algebra.TemperleyLieb.TypeA
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Arccos
 import TauCeti.Analysis.StarAlgebra.CauchySchwarz
+public import TauCeti.Analysis.StarAlgebra.GNS.Basic
+public import TauCeti.Basic.Complex.Basic
 
 /-!
 # Jones's positivity theorem and the first bad level

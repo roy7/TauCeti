@@ -6,8 +6,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
-public import TauCeti.Geometry.Manifold.Riemannian.Distance.Diffeomorph
+import TauCeti.Geometry.Manifold.Riemannian.Distance.Diffeomorph
 public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Distance
 
 /-!
 # Intrinsic distance comparison on coordinate domains

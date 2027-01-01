@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Sampling
 public import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.HomDensity
-public import TauCeti.Combinatorics.DenseGraphLimits.Separation.Forward
+import TauCeti.Combinatorics.DenseGraphLimits.Separation.Forward
 public import Mathlib.MeasureTheory.Measure.DiracProba
 public import Mathlib.MeasureTheory.Measure.GiryMonad
 import TauCeti.MeasureTheory.Measure.WellFoundedOrder
+import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Consistency
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # Graphon mixtures of exchangeable graph laws

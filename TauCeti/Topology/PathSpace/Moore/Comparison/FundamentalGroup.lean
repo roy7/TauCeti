@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.PathSpace.Moore.Comparison.Trans
-public import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+import TauCeti.Topology.PathSpace.Moore.Comparison.Trans
+import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
 
 import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+public import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
 
 /-!
 # Moore loop components and the fundamental group

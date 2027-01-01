@@ -12,6 +12,7 @@ public import TauCeti.Analysis.InnerProductSpace.HardMargin
 -- of the same norm is shorter; closed half-spaces are convex.
 import Mathlib.Analysis.InnerProductSpace.Convex
 import TauCeti.Analysis.InnerProductSpace.HalfSpace
+public import TauCeti.Analysis.InnerProductSpace.Margin
 
 /-!
 # The hard-margin support vector machine

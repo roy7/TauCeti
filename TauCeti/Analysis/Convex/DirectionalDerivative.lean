@@ -10,6 +10,8 @@ public import TauCeti.Analysis.Convex.Subdifferential.Basic
 
 import TauCeti.Analysis.Convex.EpigraphOperations
 import TauCeti.Topology.Algebra.Module.AddSMul
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+import TauCeti.Data.EReal.Operations
 
 /-!
 # One-sided directional derivatives of extended-real functions

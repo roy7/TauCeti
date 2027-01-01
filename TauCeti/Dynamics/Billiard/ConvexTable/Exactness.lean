@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Billiard.ConvexTable.ChordLength
-public import TauCeti.Dynamics.Billiard.ConvexTable.Exit
+import TauCeti.Dynamics.Billiard.ConvexTable.Exit
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import TauCeti.Dynamics.Billiard.ConvexTable.Smooth
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exactness of the billiard ball map of a convex table

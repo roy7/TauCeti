@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.Cech.Ordered
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Flat.Basic
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Flat
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Flat.Basic
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Flat
+public import TauCeti.AlgebraicGeometry.Modules.BaseStalk
 
 /-!
 # Flat Čech complexes from flat stalks

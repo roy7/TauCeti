@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.ThricePuncturedSphere.Plumbing.Clamp
-public import TauCeti.Geometry.Symplectic.Floer.Cap.SeamedFourHoledSphere
+import TauCeti.Analysis.Complex.ThricePuncturedSphere.Plumbing.Clamp
+import TauCeti.Geometry.Symplectic.Floer.Cap.SeamedFourHoledSphere
 public import TauCeti.Geometry.Symplectic.Floer.Cap.ThricePuncturedSphere
+public import TauCeti.Geometry.Symplectic.Floer.Cap.FourHoledSphere.Basic
+import TauCeti.Geometry.Symplectic.Floer.Cap.Sewing
+public import TauCeti.Analysis.Complex.ThricePuncturedSphere.End.Clamp
+public import TauCeti.Analysis.Complex.ThricePuncturedSphere.Plumbing
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The seamed four-holed sphere of a map of the plumbed four-punctured sphere

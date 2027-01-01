@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.Nielsen.Theorem
+import TauCeti.GroupTheory.FreeGroup.Nielsen.Theorem
 import TauCeti.GroupTheory.FreeGroup.TwoGenerator
+public import TauCeti.GroupTheory.FreeGroup.Nielsen.Reduction
 
 /-!
 # Examples of elementary Nielsen automorphisms and Nielsen reduction

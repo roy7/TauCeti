@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.AsModule
+import TauCeti.RepresentationTheory.AsModule
 public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.Intertwining.Free
+import TauCeti.RepresentationTheory.Intertwining.Free
 import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Basis
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Intertwiners under scalar extension

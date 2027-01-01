@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Calculus
-public import TauCeti.Analysis.InnerProductSpace.Projection.Normalize
+import TauCeti.Analysis.InnerProductSpace.Calculus
+import TauCeti.Analysis.InnerProductSpace.Projection.Normalize
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+import Mathlib.Analysis.Calculus.FDeriv.Mul
+public import Mathlib.Analysis.Normed.Module.Normalize
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # Arrival time equation for shrinking cylinders

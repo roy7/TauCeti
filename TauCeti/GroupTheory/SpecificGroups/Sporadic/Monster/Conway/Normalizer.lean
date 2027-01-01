@@ -9,6 +9,11 @@ public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Monster.Conway.Aut
 public import TauCeti.InformationTheory.Coding.Binary.CodeLoop.DiagonalExtension.StandardAut
 public import TauCeti.RepresentationTheory.InvariantForm.Normalizer
 import TauCeti.InformationTheory.Coding.Binary.CodeLoop.DiagonalExtension.Twist
+import TauCeti.LinearAlgebra.Matrix.Dual.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The group of shape `2^{1+24}.Co₁` on the module `4096_x`

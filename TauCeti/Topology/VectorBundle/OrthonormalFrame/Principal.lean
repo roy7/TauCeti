@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Dimension.FactFinrank
+import TauCeti.LinearAlgebra.Dimension.FactFinrank
 public import TauCeti.Topology.FiberBundle.Principal.Basic
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Basic
 

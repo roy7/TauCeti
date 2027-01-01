@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Chevalley.Reductive
+import TauCeti.Algebra.Lie.Chevalley.Reductive
 public import Mathlib.Algebra.Lie.Basis.Basic
 public import Mathlib.LinearAlgebra.RootSystem.CartanMatrix
 import Mathlib.RingTheory.Flat.Stability
@@ -15,6 +15,7 @@ import TauCeti.LinearAlgebra.RootSystem.Base.CartanMatrix
 import TauCeti.LinearAlgebra.RootSystem.BaseChange.CorootSpan
 import TauCeti.LinearAlgebra.RootSystem.Positive
 import TauCeti.LinearAlgebra.TensorProduct.ZSMul
+public import TauCeti.Algebra.Lie.Chevalley.Basic
 
 /-!
 # The Lie algebra basis of the derived ideal of a Chevalley Lie algebra

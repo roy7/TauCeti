@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.PowerSeries.EvalAt
-public import TauCeti.RingTheory.PowerSeries.HasseDeriv.GaussNorm
+import TauCeti.RingTheory.PowerSeries.HasseDeriv.GaussNorm
 import TauCeti.Analysis.Normed.Ring.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Values of Hasse derivatives of restricted power series

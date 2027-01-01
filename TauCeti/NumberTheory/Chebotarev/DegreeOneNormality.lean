@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebotarev.Density.Chebotarev
+import TauCeti.NumberTheory.Chebotarev.Density.Chebotarev
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.NumberTheory.NumberField.Frobenius.FixedField.Inertia
 import TauCeti.RingTheory.RamificationInertia.Bijective
+public import Mathlib.RingTheory.RamificationInertia.Inertia
+public import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Detecting Galois extensions by primes of residue degree one

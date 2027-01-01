@@ -8,8 +8,9 @@ module
 public import Mathlib.NumberTheory.JacobiSum.Basic
 public import Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic
 public import Mathlib.NumberTheory.MulChar.Lemmas
-public import TauCeti.NumberTheory.MulChar.Basic
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.Basic
+import TauCeti.NumberTheory.MulChar.Basic
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.Basic
+import TauCeti.RingTheory.RootsOfUnity.Basic
 
 /-!
 # The Jacobi sum of a quartic character

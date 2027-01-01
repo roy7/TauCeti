@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.CStarMatrix
-public import TauCeti.Algebra.Star.PartialIsometry
+import TauCeti.Analysis.CStarAlgebra.CStarMatrix
+import TauCeti.Algebra.Star.PartialIsometry
 import TauCeti.Data.Matrix.Block
 import Mathlib.LinearAlgebra.Matrix.Hermitian
 import Mathlib.Data.Matrix.ColumnRowPartitioned
+public import Mathlib.Analysis.CStarAlgebra.CStarMatrix
 
 /-!
 # Rectangular Murray–von Neumann equivalence

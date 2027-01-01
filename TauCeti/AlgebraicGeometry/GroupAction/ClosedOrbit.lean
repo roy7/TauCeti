@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupAction.LocallyClosed
+import TauCeti.AlgebraicGeometry.GroupAction.LocallyClosed
 import TauCeti.AlgebraicGeometry.RationalPoint.Image
+public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Basic
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Existence of closed orbits

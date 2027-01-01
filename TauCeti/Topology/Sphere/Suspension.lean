@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.UnitInterval
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.UnitInterval
 
 import TauCeti.Analysis.InnerProductSpace.PiL2
 

@@ -13,6 +13,9 @@ import TauCeti.Analysis.SierpinskiGasket.Neighbors
 import TauCeti.Analysis.SierpinskiGasket.Resistance
 import TauCeti.Analysis.SierpinskiGasket.Symmetry.Basic
 import TauCeti.Combinatorics.ElectricalNetwork.CommuteTime
+import TauCeti.Probability.MarkovChain.MeanHittingTime.LinearSystem
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Hitting times of the corners of the Sierpiński gasket

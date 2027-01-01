@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Hodge Laplacian on self-dual forms

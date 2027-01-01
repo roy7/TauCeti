@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.BaseChange
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Norm
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Action
+import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
+import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.BaseChange
+import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Norm
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Action
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.BaseChange
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Map
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Map
 import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Units
+import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
 
 /-!
 # The general spin group

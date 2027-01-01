@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Polynomial.Degree.IsMonicOfDegree
 public import Mathlib.Tactic.LinearCombination
-public import TauCeti.Algebra.Polynomial.Degree.Comp
+import TauCeti.Algebra.Polynomial.Degree.Comp
 
 /-!
 # Normal forms of polynomials over a monic quadratic

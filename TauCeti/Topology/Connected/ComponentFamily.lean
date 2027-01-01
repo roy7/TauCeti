@@ -8,6 +8,8 @@ module
 public import Mathlib.Topology.Connected.Clopen
 public import TauCeti.Topology.ConnectedComponents
 import TauCeti.Topology.Connected.Clopen
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Indexed families of connected components

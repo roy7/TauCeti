@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Finsupp.Weight
-public import TauCeti.Combinatorics.Young.Diagram
+import TauCeti.Combinatorics.Young.Diagram
 public import TauCeti.Combinatorics.Young.Durfee
 import TauCeti.Data.Finsupp.Weight
 

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Covering.Category
-public import TauCeti.Topology.Homotopy.Monodromy.Basic
+import TauCeti.Topology.Homotopy.Monodromy.Basic
 
 /-!
 # Finite covering spaces

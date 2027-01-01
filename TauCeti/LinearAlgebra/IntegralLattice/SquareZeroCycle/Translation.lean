@@ -8,6 +8,8 @@ module
 import TauCeti.Data.ZMod.Torsor
 public import TauCeti.LinearAlgebra.IntegralLattice.SquareZeroCycle.CyclicShift
 public import TauCeti.LinearAlgebra.IntegralLattice.SquareZeroCycle.WeightedPairing
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Realizing translations by isometries rotating a square-zero cycle

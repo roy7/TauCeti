@@ -9,6 +9,7 @@ public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdor
 import TauCeti.Topology.MetricSpace.GromovHausdorff.Diameter
 import TauCeti.Topology.MetricSpace.GromovHausdorff.MetricCoupling.Distance
 import TauCeti.Topology.UnitInterval.Distance
+public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovProkhorov
 
 /-!
 # Lower bounds for the Gromov–Hausdorff–Prokhorov distance

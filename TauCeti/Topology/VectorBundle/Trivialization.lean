@@ -19,6 +19,7 @@ import Mathlib.Topology.VectorBundle.FiniteDimensional
 import TauCeti.Analysis.Normed.Operator.Banach
 import TauCeti.Topology.FiberBundle.Trivialization
 import TauCeti.Topology.VectorBundle.Smul
+public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 
 /-!
 # Trivializations over the whole base

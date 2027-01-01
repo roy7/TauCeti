@@ -7,10 +7,12 @@ module
 
 public import Mathlib.NumberTheory.Padics.MahlerBasis
 public import TauCeti.NumberTheory.Padics.Distribution.AnalyticStage
-public import TauCeti.Topology.MetricSpace.Ultra.ContinuousMaps
+import TauCeti.Topology.MetricSpace.Ultra.ContinuousMaps
 import Mathlib.Algebra.CharZero.Infinite
 import TauCeti.NumberTheory.Padics.Factorial
 import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Amice's polynomials on the discs of level `h`

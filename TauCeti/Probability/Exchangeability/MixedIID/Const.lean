@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.IID
+import TauCeti.Probability.Exchangeability.IID
+public import TauCeti.Probability.Exchangeability.MixedIID.Basic
+public import Mathlib.Probability.Independence.Basic
 
 /-!
 # Constant mixing measures

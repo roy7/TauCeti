@@ -19,6 +19,10 @@ import TauCeti.AlgebraicGeometry.RationalPoint.Basic
 import TauCeti.AlgebraicGeometry.Scheme.Connected.Component
 import TauCeti.FieldTheory.IsSepClosed
 import TauCeti.Topology.JacobsonSpace
+import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Rational points on smooth schemes

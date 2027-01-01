@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Inverse
+import TauCeti.Algebra.Coalgebra.Comodule.Inverse
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Core
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
+import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Quotient
 
 /-!

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.Dihedral
-public import TauCeti.GroupTheory.Coxeter.Length
+import TauCeti.GroupTheory.Coxeter.Dihedral
+import TauCeti.GroupTheory.Coxeter.Length
+public import Mathlib.GroupTheory.Coxeter.Length
 
 /-!
 # The exchange condition characterizes Coxeter systems

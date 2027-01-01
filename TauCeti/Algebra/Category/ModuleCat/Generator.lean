@@ -7,12 +7,13 @@ module
 
 public import Mathlib.CategoryTheory.Generator.Basic
 public import Mathlib.CategoryTheory.Retract
-public import TauCeti.Algebra.Category.ModuleCat.Equivalence
+import TauCeti.Algebra.Category.ModuleCat.Equivalence
 public import TauCeti.Algebra.Module.Generator
 -- Private: `ModuleCat.isSeparator` (the regular module is a separator) and `Shrink.linearEquiv`.
 import Mathlib.Algebra.Category.ModuleCat.AB
 import Mathlib.Algebra.Module.Shrink
 import Mathlib.CategoryTheory.Generator.Preadditive
+public import Mathlib.Algebra.Category.ModuleCat.Basic
 
 /-!
 # Generators and progenerators of module categories

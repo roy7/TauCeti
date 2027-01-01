@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.Regularity
+import TauCeti.Analysis.Complex.Wirtinger.Regularity
 public import TauCeti.Analysis.Normed.Operator.ComplexLinearPart
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Sobolev.Local.Multiplication.Bound.ContDiff
 import TauCeti.Analysis.Sobolev.Local.SmoothCoefficients
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import TauCeti.Analysis.Sobolev.Local.Norm
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Interior estimates and regularity for `∂bar` plus a zeroth-order term

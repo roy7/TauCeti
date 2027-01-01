@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Basic.NNReal.Interval
+import TauCeti.Basic.NNReal.Interval
 public import TauCeti.Probability.Renewal.Equation
 
 /-!

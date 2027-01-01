@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Category.Ring.WittVector
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Module.FiniteProjective
 public import TauCeti.AlgebraicGeometry.Sites.Perfect
 import TauCeti.RingTheory.WittVector.Truncated.BaseChange
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.Module.FpqcStack
 
 /-!
 # Fpqc descent of vector bundles over truncated Witt vectors

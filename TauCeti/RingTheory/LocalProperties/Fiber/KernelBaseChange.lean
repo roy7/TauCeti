@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorProduct.TensorKer
-public import TauCeti.RingTheory.LocalProperties.Fiber.Splitting
+import TauCeti.LinearAlgebra.TensorProduct.TensorKer
+import TauCeti.RingTheory.LocalProperties.Fiber.Splitting
 
 import TauCeti.LinearAlgebra.Exact
+public import Mathlib.RingTheory.Flat.Equalizer
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cohomology and base change from the closed fibres

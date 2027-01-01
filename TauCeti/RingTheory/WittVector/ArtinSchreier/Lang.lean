@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Module.Projective
 public import Mathlib.RingTheory.Finiteness.Defs
 public import Mathlib.RingTheory.Flat.Basic
 public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
-public import TauCeti.RingTheory.WittVector.MapEquiv
+import TauCeti.RingTheory.WittVector.MapEquiv
 public import TauCeti.RingTheory.WittVector.PadicConstants
 public import TauCeti.RingTheory.WittVector.Tensor.Map
 
@@ -21,6 +21,8 @@ import TauCeti.RingTheory.Jacobson.Integral
 import TauCeti.RingTheory.WittVector.ArtinSchreier.Basic
 import TauCeti.RingTheory.WittVector.Complete
 import TauCeti.RingTheory.WittVector.Units
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Lang's equation and unramified periods over Witt vectors

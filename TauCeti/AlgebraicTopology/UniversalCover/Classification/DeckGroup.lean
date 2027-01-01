@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Existence
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Existence
 public import TauCeti.AlgebraicTopology.UniversalCover.Deck.FundamentalGroup.UniversalCover
-public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.Normalizer
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.Normalizer
+public import TauCeti.AlgebraicTopology.UniversalCover.Classification.SubgroupQuotient
+import TauCeti.GroupTheory.QuotientGroup.KerEquiv
 
 /-!
 # The deck group of the cover attached to a subgroup

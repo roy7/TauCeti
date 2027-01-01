@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-public import TauCeti.Algebra.Polynomial.Identities
-public import TauCeti.LinearAlgebra.Matrix.Divisibility
-public import TauCeti.LinearAlgebra.Matrix.Nonsingular.Basic
-public import TauCeti.RingTheory.AdicCompletion.Pi
+import TauCeti.Algebra.Polynomial.Identities
+import TauCeti.LinearAlgebra.Matrix.Divisibility
+import TauCeti.LinearAlgebra.Matrix.Nonsingular.Basic
+import TauCeti.RingTheory.AdicCompletion.Pi
+public import Mathlib.RingTheory.AdicCompletion.Basic
+public import Mathlib.Algebra.Polynomial.Derivative
 
 /-!
 # Newton's method over an adically complete ring

@@ -7,10 +7,12 @@ module
 
 public import Mathlib.MeasureTheory.Group.FundamentalDomain
 public import Mathlib.NumberTheory.NumberField.Discriminant.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.BorelSpace
 import TauCeti.MeasureTheory.Group.FundamentalDomain
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import TauCeti.NumberTheory.NumberField.Countable
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
 
 /-!
 # A fundamental domain for a number field in its adeles

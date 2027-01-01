@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.Seed.Exchange
+import TauCeti.Algebra.Cluster.Seed.Exchange
 public import TauCeti.Algebra.Cluster.BasedChart.Grading
+public import TauCeti.Algebra.Cluster.Seed.Mutation
 
 /-!
 # Homogeneous components under seed mutation

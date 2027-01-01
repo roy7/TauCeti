@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Function.LpSpace.Basic
 public import Mathlib.Probability.Independence.InfinitePi
-public import TauCeti.MeasureTheory.Measure.AtomlessStandardBorel.Transport
+import TauCeti.MeasureTheory.Measure.AtomlessStandardBorel.Transport
 
 /-!
 # Independent families on an atomless standard Borel space

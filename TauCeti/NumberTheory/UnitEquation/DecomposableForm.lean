@@ -20,6 +20,8 @@ import TauCeti.RingTheory.DedekindDomain.SInteger.FiniteSupport
 import TauCeti.RingTheory.DedekindDomain.SInteger.IntegralClosure
 import TauCeti.RingTheory.DedekindDomain.SInteger.Unit.Factor
 import TauCeti.RingTheory.DedekindDomain.SInteger.Unit.FiniteSupport
+import TauCeti.RingTheory.DedekindDomain.SInteger.Power
+import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
 
 /-!
 # Triangularly connected decomposable form equations

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors, Codex
 module
 
 public import Mathlib.Geometry.Convex.Cone.Pointed
-public import TauCeti.Analysis.Convex.Exposed
+import TauCeti.Analysis.Convex.Exposed
 public import TauCeti.Analysis.Convex.Polyhedron.Rational.Basic
 import TauCeti.RingTheory.SimpleModule.Basic
+public import Mathlib.Analysis.Convex.Exposed
+import TauCeti.Analysis.Convex.Intrinsic
+public import Mathlib.Analysis.Convex.Intrinsic
 
 /-!
 # Finite rational-normal polyhedral complexes

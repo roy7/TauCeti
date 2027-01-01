@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Weyl.Basic
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.PointsFunctor
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.Group.Subgroup.Normalizer
 
 /-!
 # Simple Weyl representatives in the F₄ carrier generated over 𝔽₂

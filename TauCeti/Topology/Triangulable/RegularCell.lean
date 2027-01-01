@@ -15,6 +15,7 @@ import Mathlib.Topology.Homeomorph.Lemmas
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.OrderComplex.Basic
 import TauCeti.Topology.Triangulable.Vertices
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Regular cell decompositions are triangulated by their order complex

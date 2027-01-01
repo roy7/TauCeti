@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.McDiarmid.Basic
+import TauCeti.Probability.McDiarmid.Basic
 import TauCeti.MeasureTheory.Measure.Tail
+public import Mathlib.Probability.Moments.SubGaussian
 
 /-!
 # Bounded differences for independent random variables

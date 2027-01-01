@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Chebotarev.FrobeniusPrimeSet
-public import TauCeti.NumberTheory.NumberField.SplitsCompletely.LinearDisjoint
+import TauCeti.NumberTheory.NumberField.SplitsCompletely.LinearDisjoint
 import TauCeti.NumberTheory.Chebotarev.Density.Chebotarev
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Finitely many primes whose Frobenius elements exhaust a Galois group

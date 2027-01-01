@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Diagram.RigidObject.Naturality
+import TauCeti.CategoryTheory.Monoidal.Diagram.RigidObject.Naturality
+public import TauCeti.CategoryTheory.Monoidal.Diagram.RigidObject.Pairing
+import TauCeti.CategoryTheory.Monoidal.EqToHom
 
 /-!
 # Normalization under rigid substitution

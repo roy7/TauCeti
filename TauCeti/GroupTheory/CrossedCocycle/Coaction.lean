@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.PointsFunctor
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Corepresentable
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Corepresentable
 public import TauCeti.GroupTheory.CrossedCocycle.Functor
+public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.NaturalAction
 
 /-!
 # The gauge coaction on the coordinate ring of crossed cocycles

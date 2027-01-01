@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.FittingIdeal.Basic
-public import TauCeti.RingTheory.IsTensorProduct.Pushout
+import TauCeti.RingTheory.IsTensorProduct.Pushout
+import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.Data.Nat.Totient
+public import Mathlib.RingTheory.IsTensorProduct
+public import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-!
 # The content of a submodule of a projective module

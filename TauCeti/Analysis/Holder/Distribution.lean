@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Local
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Local.ChangeOfVariables
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Local.ChangeOfVariables
 public import TauCeti.Analysis.Holder.Zygmund.Basic
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Distribution.ComplexPairing
@@ -18,6 +18,9 @@ import TauCeti.Analysis.Holder.CompLinear
 import TauCeti.Analysis.Holder.Inclusion
 import TauCeti.Analysis.Holder.Localization
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.Distribution.Gluing
+public import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Distributions that are `C^{k,α}` near a point

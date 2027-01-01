@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Projection.KZero.IndexMap.Exact
-public import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Exact
+import TauCeti.Analysis.CStarAlgebra.Projection.KZero.IndexMap.Exact
+import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Exact
+public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Unitization.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Split exactness of the operator `K₀`-group

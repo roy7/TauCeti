@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.AssociationScheme.Krein
-public import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Eigenmatrix
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Eigenmatrix
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Positivity
+public import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Idempotents
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Basic
 
 /-!
 # The Krein conditions for strongly regular graphs

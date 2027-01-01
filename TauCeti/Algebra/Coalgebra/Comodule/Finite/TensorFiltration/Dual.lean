@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.RightRigid
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.RightRigid
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.TensorFiltration.Basic
 
 /-!

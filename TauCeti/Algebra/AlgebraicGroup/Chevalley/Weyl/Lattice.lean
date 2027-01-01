@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.Weyl.Action
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Weyl.Torus
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.Weyl.Action
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Weyl.Torus
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Word
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.TensorProduct.Basis
 
 /-!
 # Integral lattice Weyl representatives

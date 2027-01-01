@@ -11,6 +11,7 @@ import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Tensor
 import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
 import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.Biproduct
 import TauCeti.AlgebraicGeometry.VectorBundle.ProjectionFormula
+import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.ShortExact.LocallyConstantRank
 
 /-!
 # The norm of a pulled-back line bundle along a morphism with free direct image

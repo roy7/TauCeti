@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCocone.Relative
-public import TauCeti.Algebra.Homology.ModuleCat.Biprod
+import TauCeti.Algebra.Homology.ModuleCat.Biprod
 public import TauCeti.Geometry.Hodge.DolbeaultComplex.Deligne.Cone
-public import TauCeti.Geometry.Hodge.DolbeaultComplex.Filtration
+import TauCeti.Geometry.Hodge.DolbeaultComplex.Filtration
 
 /-!
 # The Deligne cone as a mapping cocone

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.WeylAction
-public import TauCeti.Algebra.MonoidAlgebra.Adjoin
+import TauCeti.Algebra.MonoidAlgebra.Adjoin
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The positive reciprocal Laurent subring of `GSp₂g`

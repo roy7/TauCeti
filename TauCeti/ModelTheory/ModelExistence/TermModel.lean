@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.ModelTheory.Quotients
-public import TauCeti.ModelTheory.ModelExistence.ConsistencyProperty
+import TauCeti.ModelTheory.ModelExistence.ConsistencyProperty
+public import TauCeti.ModelTheory.Infinitary.Theory
 
 /-!
 # Henkin-complete sets and their term models

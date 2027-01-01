@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
-public import TauCeti.Topology.Homotopy.Affine
+import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
+import TauCeti.Topology.Homotopy.Affine
 public import TauCeti.Topology.Homotopy.SerreFibration.Exact
 
 /-!

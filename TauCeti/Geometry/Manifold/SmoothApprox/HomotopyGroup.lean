@@ -5,8 +5,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothApprox.Cube
+import TauCeti.Geometry.Manifold.SmoothApprox.Cube
 public import TauCeti.Topology.Homotopy.HomotopyGroup.Map
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Homotopy groups of regular map spaces at constant maps

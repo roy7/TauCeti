@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SobolevH1
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.ExternalTensor
-public import TauCeti.Analysis.InnerProductSpace.TensorProduct.HilbertBasis
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.ExternalTensor
+import TauCeti.Analysis.InnerProductSpace.TensorProduct.HilbertBasis
 public import TauCeti.Geometry.Manifold.Riemannian.Prod.Volume
 public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ExternalTensor
+public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Riemannian
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # `H¹` sections of an external tensor product

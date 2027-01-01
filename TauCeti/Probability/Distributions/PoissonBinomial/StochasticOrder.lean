@@ -9,6 +9,7 @@ public import TauCeti.Probability.Distributions.PoissonBinomial.Basic
 import TauCeti.Probability.Distributions.Binomial.StochasticOrder
 import TauCeti.Probability.Distributions.Uniform.Basic
 import TauCeti.Probability.Distributions.PoissonBinomial.Count
+import TauCeti.Probability.Cdf
 
 /-!
 # Upper-tail comparison for Poisson-binomial laws

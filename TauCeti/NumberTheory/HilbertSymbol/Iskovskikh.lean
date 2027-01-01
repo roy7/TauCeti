@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.PadicTwo
+import TauCeti.NumberTheory.LocalField.QuadraticForm.PadicTwo
 import TauCeti.Analysis.Normed.Field.Basic
 import TauCeti.NumberTheory.LocalField.QuadraticForm.OddResidue.Padic
 import TauCeti.NumberTheory.Multiquadratic.Three.Basic
@@ -13,6 +13,10 @@ import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.NumberTheory.QuadraticForm.Global.ProductFormula
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
+import TauCeti.NumberTheory.HilbertSymbol.Archimedean
+import TauCeti.NumberTheory.HilbertSymbol.Norm.Subgroup
+public import TauCeti.NumberTheory.HilbertSymbol.Basic
+public import Mathlib.NumberTheory.Padics.PadicNumbers
 
 /-!
 # The Hilbert symbol `(-1, 3 - x²)` on Iskovskikh's surface

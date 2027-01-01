@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Expand
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Expand
 public import TauCeti.Analysis.Polynomial.L1Norm
+public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Bounds for cyclotomic trace-dual coefficients

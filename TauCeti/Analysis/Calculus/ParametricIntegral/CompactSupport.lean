@@ -8,8 +8,8 @@ module
 public import Mathlib.Analysis.Calculus.ParametricIntegral
 public import Mathlib.Analysis.InnerProductSpace.Basic
 public import TauCeti.Analysis.Normed.Operator.Basic
-public import TauCeti.MeasureTheory.Function.LocallyIntegrable
-public import TauCeti.Topology.Compactness.Normed
+import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import TauCeti.Topology.Compactness.Normed
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import TauCeti.Analysis.Calculus.FDeriv.Const
 import TauCeti.Analysis.Calculus.FDeriv.Prod

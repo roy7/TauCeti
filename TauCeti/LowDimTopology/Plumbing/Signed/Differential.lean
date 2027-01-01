@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.Polynomial.Basic
 public import Mathlib.LinearAlgebra.Finsupp.LSum
-public import TauCeti.LowDimTopology.Plumbing.Cube.Face.Exponent
-public import TauCeti.LowDimTopology.Plumbing.Cube.Orientation
+import TauCeti.LowDimTopology.Plumbing.Cube.Face.Exponent
+import TauCeti.LowDimTopology.Plumbing.Cube.Orientation
 public import TauCeti.LowDimTopology.Plumbing.Signed.Weighted
 
 /-!

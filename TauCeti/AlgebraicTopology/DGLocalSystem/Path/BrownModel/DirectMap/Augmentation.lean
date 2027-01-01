@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Augmentation
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.DirectMap.Functoriality
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
-public import TauCeti.Algebra.Homology.Linear
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Augmentation
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.DirectMap.Functoriality
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
+import TauCeti.Algebra.Homology.Linear
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.DirectMap
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Map
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.From
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Lifting
 
 /-!
 # Continuation cocycles out of Brown models are detected by augmentations

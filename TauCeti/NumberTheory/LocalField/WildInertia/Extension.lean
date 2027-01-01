@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Extension
+import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Extension
 public import TauCeti.NumberTheory.LocalField.WildInertia.Basic
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
 
 /-!
 # Wild inertia along a finite extension of local fields

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Points
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Points
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Coweight.Basic
 public import TauCeti.RingTheory.AffineGrassmannian.Lattice.Cartan
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Torus
 
 /-!
 # The loops `t^λ` of the diagonal cocharacters of `GL_N`

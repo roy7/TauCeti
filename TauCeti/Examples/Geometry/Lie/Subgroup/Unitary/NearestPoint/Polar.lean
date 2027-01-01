@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Unitary.NearestPoint.Polar
+import TauCeti.Geometry.Lie.Subgroup.Unitary.NearestPoint.Polar
 import TauCeti.Analysis.Matrix.Polar.FinTwo
 import Mathlib.Tactic.FinCases
+public import TauCeti.Geometry.Lie.Subgroup.Unitary.NearestPoint
 
 /-!
 # The nearest unitary matrix to a shear

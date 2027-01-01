@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExponentialPolynomial.RealPath
+import TauCeti.LinearAlgebra.ExponentialPolynomial.RealPath
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.CompactPowers
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+public import TauCeti.LinearAlgebra.ExponentialPolynomial.MatrixFamily
+public import TauCeti.Algebra.ExponentialPolynomial.Characters
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # The elliptic factor

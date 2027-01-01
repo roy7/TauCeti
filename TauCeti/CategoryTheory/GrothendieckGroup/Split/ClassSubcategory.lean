@@ -7,7 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Functor.SummandDense
 public import TauCeti.CategoryTheory.GrothendieckGroup.Split
-public import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
 public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 public import TauCeti.CategoryTheory.ObjectProperty.Small
 

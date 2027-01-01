@@ -7,6 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.HomGroupoid
 public import TauCeti.CategoryTheory.Sites.Descent.IsomTorsor.Action
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Fibre actions of band-preserving transformations

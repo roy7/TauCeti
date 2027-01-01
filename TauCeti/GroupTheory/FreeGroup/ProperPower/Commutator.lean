@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.Commuting
+import TauCeti.GroupTheory.FreeGroup.Commuting
 public import TauCeti.Algebra.Group.ProperPower
 import TauCeti.GroupTheory.FreeGroup.Abelianization.Basic
 import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Basic
+public import Mathlib.GroupTheory.FreeGroup.IsFreeGroup
+public import Mathlib.Algebra.Group.Commutator
 
 /-!
 # Commutators in a free group are not proper powers

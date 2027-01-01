@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.Spectrum
-public import TauCeti.Combinatorics.SimpleGraph.Star
+import TauCeti.Combinatorics.SimpleGraph.Star
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.HoffmanColoring
 import TauCeti.Combinatorics.SimpleGraph.Coloring.Spectral
 import TauCeti.Combinatorics.SimpleGraph.Matching.Numbers
 import TauCeti.Combinatorics.SimpleGraph.Spectrum.CompleteMultipartite
+public import Mathlib.Combinatorics.SimpleGraph.Star
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The spectral bounds on the star `K_(1,4)`

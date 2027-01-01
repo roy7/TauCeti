@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Examples.SphericalCap.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Geodesic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Spherical caps of the circle

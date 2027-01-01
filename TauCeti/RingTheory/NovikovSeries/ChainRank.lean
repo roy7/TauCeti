@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ModuleCat.GradedMatrix
-public import TauCeti.RingTheory.NovikovSeries.Field
+import TauCeti.RingTheory.NovikovSeries.Field
+public import TauCeti.RingTheory.NovikovSeries.Multiplication
 
 /-!
 # The chain-rank inequality over a Novikov field

@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Connectivity.EdgeConnectivity
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Vertex.Connectivity
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Preservation of vertex and edge connectivity

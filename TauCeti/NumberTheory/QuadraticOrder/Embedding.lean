@@ -4,9 +4,15 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Wentao Li
 -/
 module
-public import TauCeti.NumberTheory.QuadraticOrder.Field
+import TauCeti.NumberTheory.QuadraticOrder.Field
 public import TauCeti.Algebra.Ring.Hom
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+public import TauCeti.NumberTheory.NumberField.Global.Orders.Discriminant
+public import TauCeti.NumberTheory.QuadraticOrder.Basic
+public import TauCeti.NumberTheory.NumberField.QuadraticAlgebra
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Canonical orders in a supplied quadratic number field

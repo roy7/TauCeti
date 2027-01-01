@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.Algebra.OpenSubgroup
 public import Mathlib.Topology.LocallyConstant.Algebra
-public import TauCeti.Algebra.Group.AddSubgroup.Support
+import TauCeti.Algebra.Group.AddSubgroup.Support
 
 /-!
 # Finite coset expansions with compact projected support

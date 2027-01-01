@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Blowup.Tower.RegularPoint
 import TauCeti.AlgebraicGeometry.Blowup.UniversalProperty
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.PrincipalIdealRing
 import TauCeti.AlgebraicGeometry.Scheme.Stalk.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Lifting points of discrete valuation rings along regular point towers

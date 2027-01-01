@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Alternating.Conormal.Basic
-public import TauCeti.LinearAlgebra.Alternating.Curry
-public import TauCeti.LinearAlgebra.Alternating.TopDegree
+import TauCeti.LinearAlgebra.Alternating.Curry
+import TauCeti.LinearAlgebra.Alternating.TopDegree
 
 /-!
 # Contraction of conormal orientations

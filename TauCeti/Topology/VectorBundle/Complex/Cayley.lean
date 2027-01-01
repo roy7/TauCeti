@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.Cayley.Smooth
 public import TauCeti.Geometry.Symplectic.SymplecticTransport
 public import TauCeti.Topology.VectorBundle.Complex.Structure
 import TauCeti.Geometry.Symplectic.Cayley.Bundle.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cayley paths of complex structures on symplectic vector bundles

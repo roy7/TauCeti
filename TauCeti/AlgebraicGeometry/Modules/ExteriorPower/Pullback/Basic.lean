@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.ExteriorPower.BaseChange
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExteriorPower.Pullback.Stalk
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExteriorPower.Pullback.Stalk
 public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Affine
 public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExteriorPower.Pullback
 
 /-!
 # Pullback of exterior powers of modules on schemes

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.NormTwoShell.Serre
-public import TauCeti.Algebra.Lie.SpecialLinear.Root.Brackets
+import TauCeti.Algebra.Lie.SpecialLinear.Root.Brackets
 public import TauCeti.LinearAlgebra.Matrix.NormTwoShell.TypeA
 public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classical
+public import TauCeti.Algebra.Lie.SpecialLinear.Root.Basis
 
 /-!
 # The signed shell Lie algebra of type `A` is the special linear Lie algebra

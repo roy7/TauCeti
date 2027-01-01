@@ -10,6 +10,7 @@ public import Mathlib.Analysis.SpecialFunctions.Exponential
 public import TauCeti.RingTheory.Polynomial.Charlier
 import Mathlib.Algebra.CharP.Algebra
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Isometry
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
 
 /-!
 # Orthogonality and completeness of the Charlier polynomials

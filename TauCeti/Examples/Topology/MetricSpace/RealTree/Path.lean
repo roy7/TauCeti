@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.RealTree.Path
+import TauCeti.Topology.MetricSpace.RealTree.Path
 public import Mathlib.Topology.Instances.AddCircle.Real
 import TauCeti.Topology.JordanCurve.Path
 import TauCeti.Topology.MetricSpace.RealTree.FourPoint
 import TauCeti.Topology.Path.Basic
 import TauCeti.Topology.UnitInterval.Half
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Examples of injective paths in real trees

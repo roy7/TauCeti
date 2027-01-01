@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ArithmeticFunction.Misc
-public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Selmer.NumberField
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Selmer.NumberField
 public import TauCeti.NumberTheory.ArithmeticStatistics.ArithmeticFamily.Average
 public import TauCeti.NumberTheory.ArithmeticStatistics.ArithmeticFamily.EllipticCurve
 import TauCeti.Algebra.Module.Torsion.Int
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.NumberTheory.ArithmeticFunction.DivisorBounds
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.EmbeddingIndependence
+public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Selmer.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.KernelCard
+public import TauCeti.NumberTheory.NumberField.Global.Places.Completion
 
 /-!
 # Rank density from Selmer averages

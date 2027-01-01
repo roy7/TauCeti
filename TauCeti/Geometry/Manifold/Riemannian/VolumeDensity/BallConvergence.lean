@@ -5,10 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Comparison
-public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Distance
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Comparison
+import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Distance
 import TauCeti.MeasureTheory.Measure.Ball.Radius
 import TauCeti.Topology.Instances.ENNReal
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
 
 /-!
 # Volume convergence of intrinsic Riemannian balls

@@ -10,7 +10,7 @@ public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic
 public import TauCeti.Analysis.PDE.Incompressible.Solenoidal
 public import TauCeti.Analysis.Sobolev.GraphStep.WholeSpace
 public import TauCeti.Analysis.Sobolev.Ladyzhenskaya.Embedding
-public import TauCeti.Topology.Algebra.Module.ClosedSubmodule
+import TauCeti.Topology.Algebra.Module.ClosedSubmodule
 import Mathlib.MeasureTheory.Measure.SeparableMeasure
 import TauCeti.Analysis.Calculus.BumpFunction.Convolution
 import TauCeti.Analysis.PDE.Incompressible.Convolution
@@ -18,6 +18,7 @@ import TauCeti.Analysis.Sobolev.GraphStep.SobolevEmbedding
 import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.GradientEnergy
 import TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Solenoidal Sobolev spaces and the Gelfand triple of `H¹_σ`

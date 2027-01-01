@@ -12,6 +12,8 @@ public import TauCeti.GroupTheory.GroupAction.SubMulAction
 import Mathlib.Topology.Homeomorph.Lemmas
 import TauCeti.GroupTheory.GroupAction.Hom
 import TauCeti.Topology.ConnectedComponents
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Topology of fixed points

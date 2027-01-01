@@ -13,6 +13,8 @@ import TauCeti.Analysis.SpecialFunctions.Sqrt
 import TauCeti.Geometry.Euclidean.PlaneProjection.Dimension
 import TauCeti.MeasureTheory.Function.Coarea.Eilenberg
 import TauCeti.Topology.MetricSpace.HausdorffDimension
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The dimension of plane sets with segments in many directions

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Transcendental.GelfondSchneider.Gelfond.Auxiliary
+import TauCeti.NumberTheory.Transcendental.GelfondSchneider.Gelfond.Auxiliary
 
 import TauCeti.NumberTheory.Height.House
+import TauCeti.NumberTheory.Transcendental.GelfondSchneider.SchneiderAuxiliary
+public import Mathlib.NumberTheory.NumberField.House
 
 /-!
 # Liouville's lower bound for the value of Gelfond's auxiliary function

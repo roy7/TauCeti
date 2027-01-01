@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Diagonal
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Diagonal
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.Completion
-public import TauCeti.Order.Northcott.Prod
+import TauCeti.Order.Northcott.Prod
 import TauCeti.Order.Northcott.Comparison
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Diagonal
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Cutoff
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
+public import Mathlib.Order.Northcott
 
 /-!
 # Hilbert bases of completed tensor products and tensor sums of operators

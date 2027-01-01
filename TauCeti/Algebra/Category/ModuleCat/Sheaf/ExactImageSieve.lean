@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Exactness
-public import TauCeti.CategoryTheory.Sites.ExactImageSieve
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Exactness
+import TauCeti.CategoryTheory.Sites.ExactImageSieve
 import TauCeti.CategoryTheory.Sites.LocallyBijective
+public import Mathlib.Algebra.Category.ModuleCat.Presheaf.Sheafification
+public import Mathlib.Algebra.Homology.ShortComplex.Exact
 
 /-!
 # Exactness of sheaves of modules and local lifts of kernel sections

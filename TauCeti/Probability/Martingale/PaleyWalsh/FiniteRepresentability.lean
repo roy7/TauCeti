@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Lp
+import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Lp
 public import TauCeti.Probability.Martingale.PaleyWalsh.Basic
 import TauCeti.MeasureTheory.Function.AEStronglyMeasurable
 import TauCeti.MeasureTheory.Function.Lp.Iterated
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 import TauCeti.MeasureTheory.Function.LpSeminorm.Count
+public import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Basic
 
 /-!
 # Transfer of Paley–Walsh bounds under finite representability

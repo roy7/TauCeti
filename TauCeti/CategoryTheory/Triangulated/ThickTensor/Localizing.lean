@@ -11,6 +11,11 @@ public import TauCeti.CategoryTheory.Triangulated.LocalizingClosure
 public import TauCeti.CategoryTheory.Triangulated.ThickTensor.Ideal
 
 import TauCeti.CategoryTheory.ObjectProperty.Orthogonal
+public import TauCeti.CategoryTheory.Monoidal.TensorIdeal
+import TauCeti.CategoryTheory.ObjectProperty.ColimitsOfShape
+import TauCeti.CategoryTheory.Triangulated.VerdierLocalization
+import TauCeti.CategoryTheory.Triangulated.ExtensionClosed
+import TauCeti.CategoryTheory.Monoidal.Subcategory
 
 /-!
 # Localizing tensor ideals

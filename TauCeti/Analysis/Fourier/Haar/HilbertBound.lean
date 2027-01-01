@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convolution.LogarithmicScale
-public import TauCeti.Analysis.Fourier.Haar.PointwiseTruncation
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.PrincipalValue
+import TauCeti.Analysis.Convolution.LogarithmicScale
+import TauCeti.Analysis.Fourier.Haar.PointwiseTruncation
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.PrincipalValue
 public import TauCeti.Analysis.Fourier.Multiplier.Basic
-public import TauCeti.MeasureTheory.Function.Lp.Convolution.LogarithmicAverage
+import TauCeti.MeasureTheory.Function.Lp.Convolution.LogarithmicAverage
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.Average.Tendsto
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Analysis.Real.Pi.Bounds
+public import TauCeti.Analysis.Fourier.Haar.Petermichl
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Annular.Limits
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+import TauCeti.Analysis.Fourier.Continuous
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # From dyadic Petermichl convolution bounds to the Hilbert transform

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Contraction of Hopf ideals along a base change

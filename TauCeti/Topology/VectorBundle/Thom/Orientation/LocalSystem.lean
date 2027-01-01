@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.MayerVietoris.Descent
+import TauCeti.Topology.VectorBundle.MayerVietoris.Descent
 public import TauCeti.Topology.VectorBundle.Orientation.LocalSystem
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Zero
 import TauCeti.Topology.Connected.PathConnected
 import TauCeti.Topology.VectorBundle.Orientation.ThomClass
 import TauCeti.Topology.Homotopy.Monodromy.Basic
+import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
+public import TauCeti.AlgebraicTopology.Singular.ProdThomPair
+public import TauCeti.Topology.VectorBundle.EulerClass
+import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # The rank-degree homology of a Thom pair and the orientation local system

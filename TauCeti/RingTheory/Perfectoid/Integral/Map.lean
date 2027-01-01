@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.Integral.Torsion.Basic
+import TauCeti.RingTheory.Perfectoid.Integral.Torsion.Basic
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
+import TauCeti.RingTheory.Perfectoid.Integral.Tilt
+public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+import Mathlib.RingTheory.AdicCompletion.Topology
+import Mathlib.RingTheory.AdicCompletion.Functoriality
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Maps of integral perfectoid rings and `A_inf`

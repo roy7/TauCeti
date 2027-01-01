@@ -12,6 +12,11 @@ import TauCeti.RingTheory.LambdaRing.Graded.Basic
 import TauCeti.RingTheory.MvPolynomial.Ideal
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
 import TauCeti.RingTheory.MvPolynomial.WeightFiltration
+import TauCeti.Algebra.MonoidAlgebra.Basic
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The line-monomial pre-λ structure on a polynomial ring

@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.GaloisCohomology.Kummer.InverseLimit
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.RestrictScalars
-public import TauCeti.RingTheory.RootsOfUnity.PadicTateTwist.Quotient
+import TauCeti.RepresentationTheory.Homological.ContCohomology.RestrictScalars
+import TauCeti.RingTheory.RootsOfUnity.PadicTateTwist.Quotient
 
 -- These concrete limit constructions compare the underlying carriers and topologies.
 import all TauCeti.FieldTheory.GaloisCohomology.Kummer.InverseLimit
 import all TauCeti.Algebra.Module.Torsion.TateModule
 import all TauCeti.RingTheory.RootsOfUnity.PadicTateTwist
+public import TauCeti.RingTheory.RootsOfUnity.PadicTateTwist
 import all TauCeti.FieldTheory.GaloisCohomology.Coefficients
 import all TauCeti.RepresentationTheory.Continuous.TopRep.RestrictScalars
 

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Rational.Dihedral.Four
-public import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.Induced
-public import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.TotallyOrthogonal
-public import TauCeti.RepresentationTheory.FDRep.FrobeniusSchur
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.Rational.Dihedral.Four
+import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.Induced
+import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.TotallyOrthogonal
+import TauCeti.RepresentationTheory.FDRep.FrobeniusSchur
 public import TauCeti.RepresentationTheory.Induction.Mackey.Dihedral
+public import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.InvolutionCount
+public import TauCeti.Algebra.Category.FGModuleCat.Rigid
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.FrobeniusSchur.Basic
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.Symmetric
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
 
 /-!
 # The Frobenius-Schur indicators of `D₄`

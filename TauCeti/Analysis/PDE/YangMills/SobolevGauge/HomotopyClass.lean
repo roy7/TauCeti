@@ -20,6 +20,8 @@ import TauCeti.MeasureTheory.Constructions.HaarToSphere.Shell
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.MeasureTheory.Function.LpSeminorm.TriangleInequality
 import TauCeti.Topology.MetricSpace.Annulus
+import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.Topology.Algebra.Star.Unitary
 
 /-!
 # The homotopy class of a critical gauge transformation on an annulus

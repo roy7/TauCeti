@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.AdicCompletion.Basic
 public import Mathlib.RingTheory.RegularLocalRing.Defs
-public import TauCeti.RingTheory.MvPowerSeries.Frobenius
+import TauCeti.RingTheory.MvPowerSeries.Frobenius
 public import TauCeti.RingTheory.Splinter.Basic
 
 import Mathlib.Algebra.Algebra.ZMod
@@ -27,6 +27,11 @@ import TauCeti.RingTheory.RegularLocalRing.Kunz
 import TauCeti.RingTheory.RegularLocalRing.MvPowerSeries
 import TauCeti.RingTheory.Splinter.Descent
 import TauCeti.RingTheory.SplitAlgebra.Endomorphism
+public import TauCeti.RingTheory.RingHom.Free
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.MvPowerSeries.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Splinters in characteristic `p` through Frobenius

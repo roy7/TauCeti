@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution
-public import TauCeti.MeasureTheory.Measure.CompactOpensAddContent.Dual
+import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution
+import TauCeti.MeasureTheory.Measure.CompactOpensAddContent.Dual
 public import TauCeti.MeasureTheory.Measure.CompactOpensAddContent.Translation
-public import TauCeti.RepresentationTheory.Dual
+import TauCeti.RepresentationTheory.Dual
+public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Module
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Haar measures are the invariant distributions

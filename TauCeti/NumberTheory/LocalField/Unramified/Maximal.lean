@@ -20,6 +20,9 @@ import TauCeti.GroupTheory.OrderOfElement.Basic
 import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
 import TauCeti.NumberTheory.LocalField.Units.Decomposition
 import TauCeti.NumberTheory.LocalField.Unramified.Factorization
+import TauCeti.NumberTheory.LocalField.Frobenius.Basic
+import TauCeti.NumberTheory.LocalField.Teichmuller
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # The maximal unramified extension

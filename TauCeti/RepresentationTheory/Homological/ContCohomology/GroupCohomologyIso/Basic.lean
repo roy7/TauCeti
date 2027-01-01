@@ -7,10 +7,11 @@ module
 
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
 import TauCeti.Algebra.Group.Submonoid.Operations
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Comparing explicit continuous cohomology with group cohomology

@@ -17,6 +17,9 @@ import TauCeti.Algebra.Coalgebra.Comodule.Transport
 import TauCeti.Algebra.Coalgebra.Comodule.Trivial
 import TauCeti.LinearAlgebra.End.FiniteOrder
 import TauCeti.LinearAlgebra.TensorProduct.Prod
+import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Eigenvalue
+import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # `q`-geometric points and weight patterns of points of affine groups

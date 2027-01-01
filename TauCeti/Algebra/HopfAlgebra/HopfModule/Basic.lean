@@ -8,8 +8,9 @@ module
 public import TauCeti.Algebra.Coalgebra.Comodule.Cofree.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
-public import TauCeti.Algebra.HopfAlgebra.Antipode
+import TauCeti.Algebra.HopfAlgebra.Antipode
 import TauCeti.Algebra.Coalgebra.Comodule.Inverse
+public import Mathlib.RingTheory.HopfAlgebra.Basic
 
 /-!
 # Right Hopf modules and the fundamental theorem

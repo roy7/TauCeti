@@ -17,6 +17,11 @@ import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.BoundedDomain
 import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.Kellogg
 import TauCeti.Analysis.Sobolev.LipschitzDomain.GraphPatch
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.PDE.Ellipticity.BilinearForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Dirichlet problem in `C^{2,α}(Ω)` by the method of continuity

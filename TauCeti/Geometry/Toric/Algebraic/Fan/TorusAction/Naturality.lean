@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Algebraic.Fan.TorusAction.Action
+import TauCeti.Geometry.Toric.Algebraic.Fan.TorusAction.Action
+public import TauCeti.Geometry.Toric.Algebraic.Fan.TorusAction.Basic
 
 /-!
 # Naturality of algebraic toric actions

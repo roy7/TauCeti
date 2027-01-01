@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Homology.Embedding.Extend
 public import TauCeti.Algebra.Homology.CochainComplex.ScaleDifferential
-public import TauCeti.Algebra.Ring.NegOnePow
+import TauCeti.Algebra.Ring.NegOnePow
+public import Mathlib.Algebra.Ring.NegOnePow
 
 /-!
 # Alternating differentials and the cap-product grading

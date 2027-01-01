@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.LineBundle.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.Section.Zeros
+import TauCeti.Analysis.Complex.RiemannSurface.Divisor.LineBundle.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.Section.Zeros
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.PreferredChartReading
+public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Sheaf
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The divisor sheaf of the zeros of a line section

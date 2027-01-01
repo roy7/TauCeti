@@ -5,17 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Basic
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Extension
-public import TauCeti.AlgebraicGeometry.Scheme.Sections.BaseChange
-public import TauCeti.RingTheory.Depth.Flat
+import TauCeti.AlgebraicGeometry.FiniteEtale.Basic
+import TauCeti.AlgebraicGeometry.FiniteEtale.Extension
+import TauCeti.AlgebraicGeometry.Scheme.Sections.BaseChange
+import TauCeti.RingTheory.Depth.Flat
 public import Mathlib.RingTheory.AdicCompletion.AsTensorProduct
 public import Mathlib.RingTheory.AdicCompletion.LocalRing
-public import TauCeti.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.AdicCompletion.Noetherian
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.RingTheory.Etale.FiniteDescent
 import TauCeti.RingTheory.FormalGlueing.Algebras
 import TauCeti.RingTheory.Localization.Module
+public import TauCeti.AlgebraicGeometry.FiniteEtale.PuncturedSpectrum
+import TauCeti.AlgebraicGeometry.PuncturedSpectrum.Sections
 
 /-!
 # Extending finite étale covers after a flat local base change

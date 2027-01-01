@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.CompressibleEuler.Galilean
+import TauCeti.Analysis.PDE.CompressibleEuler.Galilean
 import TauCeti.Analysis.Calculus.FDeriv.Prod
+public import TauCeti.Analysis.PDE.CompressibleEuler.Solution
+public import TauCeti.Analysis.Normed.Affine.Galilean
 
 /-!
 # The barotropic compressible Euler equations

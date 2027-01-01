@@ -16,6 +16,7 @@ import TauCeti.Algebra.Order.Interval.Increment
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.Basic
 import TauCeti.Probability.Process.Predictable.Basic
 import TauCeti.Topology.Order.LeftRightLim
+import TauCeti.Topology.Order.Cadlag
 
 /-!
 # Simple processes and the elementary integral

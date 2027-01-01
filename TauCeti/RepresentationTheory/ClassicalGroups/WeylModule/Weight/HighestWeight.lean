@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
-public import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
+import TauCeti.RepresentationTheory.FDRep.Basic
 public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rational
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Weight.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Weight.Basic
 import TauCeti.RepresentationTheory.ClassicalGroups.Weight.HighestWeight
 import TauCeti.RepresentationTheory.Subrepresentation.PolynomialFamily
+public import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # The highest weight determines a Weyl module

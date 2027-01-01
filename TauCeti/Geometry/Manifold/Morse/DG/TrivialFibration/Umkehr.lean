@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.Umkehr.Representing
-public import TauCeti.Geometry.Manifold.Morse.DG.TrivialFibration.TopColumn
+import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.Umkehr.Representing
+import TauCeti.Geometry.Manifold.Morse.DG.TrivialFibration.TopColumn
+import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.Umkehr
+import TauCeti.Geometry.Manifold.Morse.DG.Continuation.Augmentation
+public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr
+public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+import TauCeti.AlgebraicTopology.DGLocalSystem.Transport
+public import TauCeti.Algebra.Homology.DG.Twisted.Kunneth
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The shriek map of a point on cross products

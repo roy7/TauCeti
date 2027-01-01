@@ -11,6 +11,9 @@ public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Geometry.Manifold.TubularNeighborhood.ThomClass
 import TauCeti.Topology.VectorBundle.Thom.IntegralCoefficients
 import TauCeti.Topology.VectorBundle.Thom.IntersectionPairing
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Poincaré duals of classes supported on a submanifold

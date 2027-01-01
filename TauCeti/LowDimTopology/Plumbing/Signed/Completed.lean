@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerSeries.NoZeroDivisors
-public import TauCeti.Algebra.Homology.SquareZero.Bockstein.Tor
+import TauCeti.Algebra.Homology.SquareZero.Bockstein.Tor
 public import TauCeti.LowDimTopology.Plumbing.Signed.Differential
 public import TauCeti.RingTheory.PowerSeries.Basic
 public import TauCeti.RingTheory.PowerSeries.CompletedLinearCombination
 import Mathlib.RingTheory.ZMod
 import TauCeti.RingTheory.PowerSeries.Ideal
+public import TauCeti.RingTheory.Regular.Tor
 
 /-!
 # The completed oriented lattice complex and its reduction modulo two

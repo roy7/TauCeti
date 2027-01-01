@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Continuous.SemilinearRep.Basic
+import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
 
 /-!
 # Duals of continuous semilinear representations

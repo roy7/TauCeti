@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Small.MayerVietoris
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Small.QuasiIso
+import TauCeti.AlgebraicTopology.Singular.Twisted.Small.MayerVietoris
+import TauCeti.AlgebraicTopology.Singular.Twisted.Small.QuasiIso
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Small.Relative
-public import TauCeti.Algebra.Homology.HomologySequenceBiprod
+import TauCeti.Algebra.Homology.HomologySequenceBiprod
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The Mayer–Vietoris sequence of two pairs with local coefficients

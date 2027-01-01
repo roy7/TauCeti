@@ -16,6 +16,8 @@ import TauCeti.AlgebraicGeometry.Birational.RationalMap.Descent
 import TauCeti.AlgebraicGeometry.Birational.RationalMap.SmoothSection
 import TauCeti.AlgebraicGeometry.Fibers.Density
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Normal
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Weil's theorem on rational maps into group schemes

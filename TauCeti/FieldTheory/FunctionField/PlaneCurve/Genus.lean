@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Different.PlaneCurve
+import TauCeti.FieldTheory.FunctionField.Different.PlaneCurve
 public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
 
 import TauCeti.FieldTheory.FunctionField.Different.Hurwitz
+public import TauCeti.Algebra.MvPolynomial.Fin.Two
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The genus of a smooth plane curve

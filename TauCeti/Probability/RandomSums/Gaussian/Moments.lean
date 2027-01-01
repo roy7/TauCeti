@@ -8,6 +8,8 @@ module
 public import TauCeti.Probability.RandomSums.CoefficientLaw
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 import TauCeti.Probability.RandomSums.ExpSquare
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Moments of a standard Gaussian modulus

@@ -15,6 +15,7 @@ import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
 import TauCeti.Analysis.SpecialFunctions.Pow.PowSign
 import TauCeti.Basic.Real.Sign
 import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Hölder continuity of real powers

@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Algebra.Spectrum.Basic
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 public import TauCeti.Analysis.SpecialFunctions.Mathieu.BasicSolutions
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.ComplexLevelSet
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.ComplexLevelSet
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff

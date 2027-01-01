@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.GramOverPairs
+import TauCeti.NumberTheory.Height.GramOverPairs
 public import TauCeti.NumberTheory.Height.IndexOverPairs
+public import Mathlib.Analysis.InnerProductSpace.GramMatrix
 
 /-!
 # Scaled Gram heights from index bounds

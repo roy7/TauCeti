@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.Character
+import TauCeti.Algebra.Lie.Sl2.Character
 public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.WeightFiltration
+import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Spectrum
 
 /-!
 # The weight filtration determines the restricted `sl₂`-module

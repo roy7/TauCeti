@@ -13,6 +13,8 @@ public import Mathlib.CategoryTheory.Category.Quiv
 public import Mathlib.Order.Interval.Basic
 import TauCeti.Algebra.DirectSum.HomogeneousExtend
 import TauCeti.Algebra.DirectSum.Internal
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Graded pairs in a finite window

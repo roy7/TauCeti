@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.Homotopy.LocallyEquiconnected.Basic
 public import TauCeti.Topology.MappingSpace.FreeLoop.Basic
+import TauCeti.Topology.Compactness.Compact
 
 /-!
 # Mapping spaces into locally equiconnected spaces

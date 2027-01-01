@@ -7,13 +7,16 @@ module
 
 public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Arrival
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.CutSum
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.CutSum
 public import TauCeti.Probability.Distributions.Gumbel.Basic
 import TauCeti.Analysis.SpecificLimits.Log.Threshold
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cdf
 import TauCeti.Probability.Approximation.Poisson.IsolatedCount
 import TauCeti.Probability.Cdf
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Threshold
+public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.LogTime
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
 
 /-!
 # The threshold for connectivity of the binomial random graph

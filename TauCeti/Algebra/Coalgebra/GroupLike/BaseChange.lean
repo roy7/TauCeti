@@ -5,9 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.BaseChange
+import TauCeti.Algebra.Coalgebra.BaseChange
 public import Mathlib.RingTheory.Coalgebra.GroupLike
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+public import Mathlib.RingTheory.Coalgebra.TensorProduct
 
 /-!
 # Descent of group-like elements

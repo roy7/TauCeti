@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Basic
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Differential
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Differential
 import TauCeti.Geometry.Diffeomorphism.NearSection
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Opens
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.TotalSpace
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.RCLike.Lemmas
 
 /-!
 # Sections near the zero section in the weak Whitney topology

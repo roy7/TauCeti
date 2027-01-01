@@ -7,10 +7,11 @@ module
 
 import TauCeti.GroupTheory.PGroup.Basic
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
-public import TauCeti.GroupTheory.PLowerCentralSeries
+import TauCeti.GroupTheory.PLowerCentralSeries
 public import TauCeti.GroupTheory.QuotientGroup.Map
 public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.ElementaryAbelian
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Finite embedding problems with `p`-group kernel

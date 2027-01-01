@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.GradedCochainComplex
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.GradedCochainComplex
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 public import TauCeti.Algebra.Polynomial.Laurent.Tower
 public import TauCeti.LowDimTopology.Plumbing.Signed.Genus.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Némethi's lattice cohomology cochain complex

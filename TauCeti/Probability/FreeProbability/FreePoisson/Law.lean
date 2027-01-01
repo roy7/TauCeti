@@ -12,6 +12,7 @@ public import TauCeti.Probability.FreeProbability.Law.RTransform
 import Mathlib.Analysis.SpecificLimits.Normed
 import TauCeti.Probability.Distributions.FreePoisson.Moments
 import TauCeti.Probability.Distributions.MarchenkoPastur.Moments
+import TauCeti.Combinatorics.NoncrossingPartition.PowerSeries
 
 /-!
 # The free Poisson law in free probability

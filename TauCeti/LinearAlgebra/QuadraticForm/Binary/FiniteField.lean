@@ -11,6 +11,8 @@ import TauCeti.Algebra.CharP.Two
 import TauCeti.LinearAlgebra.QuadraticForm.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.CharTwo
 import TauCeti.RingTheory.Finite.ArtinSchreier
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Anisotropic binary forms over a finite field of characteristic two

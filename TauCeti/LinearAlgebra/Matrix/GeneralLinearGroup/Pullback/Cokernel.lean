@@ -7,11 +7,14 @@ module
 
 public import Mathlib.RingTheory.DualNumber
 public import TauCeti.Algebra.DualNumber.Polynomial
-public import TauCeti.Algebra.DualNumber.Units
-public import TauCeti.Algebra.Ring.Int.Units
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stability.SpecialLinear
+import TauCeti.Algebra.DualNumber.Units
+import TauCeti.Algebra.Ring.Int.Units
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stability.SpecialLinear
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.RingTheory.Polynomial.Truncated.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DeterminantK1
+public import TauCeti.Algebra.DualNumber.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The cokernel of the Mayer–Vietoris map of algebraic `K₁`

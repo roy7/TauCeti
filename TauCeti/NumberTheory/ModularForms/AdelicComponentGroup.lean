@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Topology
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Topology
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.MapGL
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Adelic
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic

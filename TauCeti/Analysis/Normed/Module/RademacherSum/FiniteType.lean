@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Normed.Module.RademacherSum.TypeCotype
 import TauCeti.Analysis.Normed.Module.Basic
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # Finite Rademacher type constants

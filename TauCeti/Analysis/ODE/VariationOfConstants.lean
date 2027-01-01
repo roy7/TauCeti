@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.ODE.Propagator
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Triangle
+import TauCeti.Analysis.ODE.Caratheodory
 
 /-!
 # Variation of constants

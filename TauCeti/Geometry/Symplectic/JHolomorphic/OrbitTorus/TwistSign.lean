@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.TwistSign
-public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Regularization
+import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Regularization
 public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Weight
 import Mathlib.Analysis.Calculus.FDeriv.Equiv
 import Mathlib.Analysis.Normed.Module.Convex
 import Mathlib.Data.ZMod.IntUnitsPower
 import TauCeti.Analysis.Complex.Inner
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
+public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.NormalOperator
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Index
+import TauCeti.Data.ZMod.IntUnitsPower
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # The degenerate twists of the normal operator of an orbit torus

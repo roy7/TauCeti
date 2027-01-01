@@ -7,6 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Fpqc
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Filtration.PointwiseQuotient
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Sheaf
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Fpqc.Subcanonical
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The split graded quotient on the affine fpqc site

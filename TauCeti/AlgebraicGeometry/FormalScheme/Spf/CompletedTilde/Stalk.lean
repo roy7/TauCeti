@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.CompletedTilde.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Stalk
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Stalk
 public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
 
 import Mathlib.RingTheory.AdicCompletion.Noetherian
@@ -15,6 +15,8 @@ import TauCeti.LinearAlgebra.TensorProduct.Torsion
 import TauCeti.RingTheory.Flat.Annihilator
 import TauCeti.RingTheory.FormalGlueing.Torsion
 import TauCeti.RingTheory.Ideal.Quotient.QuotientMap
+public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Modules
+import TauCeti.AlgebraicGeometry.FormalScheme.Spf.CompletedAtPrime.Basic
 
 /-!
 # The stalks of the module `M^Δ` on a formal spectrum

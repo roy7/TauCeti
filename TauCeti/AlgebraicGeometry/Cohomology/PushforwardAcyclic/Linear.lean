@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Basic
 public import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
-public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
+import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 /-!

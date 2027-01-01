@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Category.Grp.FilteredColimits
 public import Mathlib.CategoryTheory.Sites.LeftExact
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.LocalBasis
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.LocalBasis
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.AutomorphySheaf.Basic
 public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Automorphy.Basic
 import TauCeti.Analysis.Complex.Fuchsian.Cusp.Automorphy.Section
@@ -16,6 +16,11 @@ import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Opens
 import TauCeti.NumberTheory.ModularForms.Basic
 import TauCeti.Topology.MetricSpace.ProperlyDiscontinuous
+import TauCeti.Analysis.Complex.UpperHalfPlane.Elliptic
+import TauCeti.Geometry.Manifold.Complex.Chart
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.Basic
+import TauCeti.Algebra.Group.Subgroup.Pointwise
 
 /-!
 # The weight-`k` automorphy sheaf is invertible

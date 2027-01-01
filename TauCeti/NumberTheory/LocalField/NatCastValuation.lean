@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.NormalizedValuation
-public import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
 public import Mathlib.NumberTheory.Padics.PadicVal.Basic
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import TauCeti.Algebra.CharP.LocalRing

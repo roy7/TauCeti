@@ -23,6 +23,7 @@ import TauCeti.CategoryTheory.Limits.Shapes.BinaryProducts
 import TauCeti.CategoryTheory.Sites.IsSheafFor
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.AddCommGrp
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Comparison
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.MayerVietoris
 
 /-!
 # Čech complexes of flasque sheaves, and degree zero Čech cohomology

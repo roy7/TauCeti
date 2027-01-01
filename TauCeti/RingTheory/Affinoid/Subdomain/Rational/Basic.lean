@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Affinoid.PowerBounded
+import TauCeti.RingTheory.Affinoid.PowerBounded
 public import TauCeti.RingTheory.Affinoid.RationalFraction
 public import TauCeti.RingTheory.Affinoid.Subdomain.Basic
 
 import TauCeti.RingTheory.Affinoid.Restricted.PointNorm
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.ClosedIdeal
+public import TauCeti.RingTheory.Affinoid.SupSeminorm
+import TauCeti.Analysis.Normed.Group.Quotient
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Rational domains of affinoid algebras

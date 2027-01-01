@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.RieszTransform.Regularized
-public import TauCeti.Analysis.Fourier.Multiplier.Prod
-public import TauCeti.Analysis.Fourier.Multiplier.AffineChangeOfVariables
-public import TauCeti.Analysis.Fourier.Multiplier.LowerSemicontinuity
-import Mathlib.LinearAlgebra.Transvection.Basic
+import TauCeti.Analysis.Fourier.Multiplier.Prod
+import TauCeti.Analysis.Fourier.Multiplier.AffineChangeOfVariables
+import TauCeti.Analysis.Fourier.Multiplier.LowerSemicontinuity
+public import Mathlib.LinearAlgebra.Transvection.Basic
+public import TauCeti.Analysis.Fourier.Multiplier.Norm
 
 /-!
 # Directional Hilbert bounds from Riesz bounds

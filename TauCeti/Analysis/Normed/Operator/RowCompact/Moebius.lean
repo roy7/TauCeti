@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.RowCompact.WeightedSubst
+import TauCeti.Analysis.Normed.Operator.RowCompact.WeightedSubst
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.DiscSlash
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Moebius.RowBound
+public import TauCeti.Analysis.Normed.Operator.RowCompact.PrModule
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Compact Möbius slash operators on analytic coefficient modules

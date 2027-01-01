@@ -9,6 +9,8 @@ public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Tangent.Standard
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Basic
 
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Equivariance
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation
 
 /-!
 # The symplectic adjoint action in the standard representation

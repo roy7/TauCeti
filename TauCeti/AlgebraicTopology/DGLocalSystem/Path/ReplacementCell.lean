@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Cell
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Cubical.Skeleton
-public import TauCeti.Topology.PathSpace.Moore.CornerPaths
+import TauCeti.AlgebraicTopology.Singular.Fibration.Cubical.Skeleton
+import TauCeti.Topology.PathSpace.Moore.CornerPaths
 public import TauCeti.Topology.PathSpace.Moore.Replacement.Pullback
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.FiberHomotopy.Cube
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Additivity
+public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Support
 
 /-!
 # The relative homology of the Moore-path replacement over a cube and over the cells of a CW complex

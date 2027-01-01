@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Approximation
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Approximation
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.VertexSlide
-public import TauCeti.Topology.Homotopy.Homotopic.PathComponent
-public import TauCeti.Topology.PathComponent
+import TauCeti.Topology.Homotopy.Homotopic.PathComponent
+import TauCeti.Topology.PathComponent
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Approximating the components of the free loop space by broken geodesics

@@ -6,7 +6,7 @@ Authors: Claude
 module
 
 public import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Distance
-public import TauCeti.Combinatorics.DenseGraphLimits.Graphon.Pullback
+import TauCeti.Combinatorics.DenseGraphLimits.Graphon.Pullback
 public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Basic
 public import Mathlib.MeasureTheory.Function.AEEqFun
 import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Monotone

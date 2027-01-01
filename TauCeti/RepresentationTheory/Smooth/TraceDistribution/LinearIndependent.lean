@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.Commensurated
-public import TauCeti.RepresentationTheory.Smooth.Hecke.Corner
-public import TauCeti.RepresentationTheory.Smooth.TraceDistribution.Hecke
-public import TauCeti.RingTheory.Semisimple.Trace.Basic
+import TauCeti.NumberTheory.HeckeRing.Commensurated
+import TauCeti.RepresentationTheory.Smooth.Hecke.Corner
+import TauCeti.RepresentationTheory.Smooth.TraceDistribution.Hecke
+import TauCeti.RingTheory.Semisimple.Trace.Basic
 import TauCeti.RepresentationTheory.Irreducible
+public import TauCeti.RepresentationTheory.Smooth.TraceDistribution
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Linear independence of trace distributions

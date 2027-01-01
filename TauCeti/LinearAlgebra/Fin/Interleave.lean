@@ -7,7 +7,11 @@ module
 
 public import Mathlib.Topology.Homeomorph.Lemmas
 public import TauCeti.Data.Fin.Sum
-public import TauCeti.Topology.Algebra.Module.ExtendByZero
+import TauCeti.Topology.Algebra.Module.ExtendByZero
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
+public import Mathlib.Algebra.Module.Pi
+public import Mathlib.Algebra.Module.Prod
 
 /-!
 # Interleaving finite coordinate spaces

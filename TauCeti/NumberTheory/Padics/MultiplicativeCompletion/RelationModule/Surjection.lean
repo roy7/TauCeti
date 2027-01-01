@@ -10,6 +10,14 @@ import TauCeti.NumberTheory.LocalField.ClassModule.Basic
 import TauCeti.NumberTheory.LocalField.Generation.Presentation
 import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.RelationModule.Cohomology
 import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.RelationModule.ProjectiveKernel
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Map
+public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.Basic
+public import TauCeti.Algebra.MonoidAlgebra.RelationModule.Basic
+import Mathlib.NumberTheory.Padics.LocalField
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
 
 /-!
 # Relation-module surjections for arbitrary finite local Galois layers

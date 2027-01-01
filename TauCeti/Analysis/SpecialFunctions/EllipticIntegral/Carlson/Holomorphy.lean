@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Complex.CauchyIntegral
 public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.RG
-public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.RJ
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.RJ
 import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv

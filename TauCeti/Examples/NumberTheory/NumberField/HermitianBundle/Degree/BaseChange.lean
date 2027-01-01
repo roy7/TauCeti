@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.BaseChange
-public import TauCeti.NumberTheory.NumberField.Quadratic.Model
+import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.BaseChange
+import TauCeti.NumberTheory.NumberField.Quadratic.Model
 
 import Mathlib.RingTheory.PicardGroup
+public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Basic
+public import Mathlib.Algebra.QuadraticAlgebra.Defs
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # Checks for the Arakelov degree under base change

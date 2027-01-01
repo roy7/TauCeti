@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.Fin.VecNotation
 public import TauCeti.GroupTheory.FreeGroup.EqIneqSystem.Basic
-public import TauCeti.GroupTheory.FreeGroup.Substitution
+import TauCeti.GroupTheory.FreeGroup.Substitution
 
 /-!
 # Cut equations over a free group

@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.TitsSystem.Parabolic.Classification
+import TauCeti.GroupTheory.TitsSystem.Parabolic.Classification
 public import TauCeti.GroupTheory.TitsSystem.Coxeter
 public import Mathlib.GroupTheory.IsPerfect
 import Mathlib.Algebra.Group.Subgroup.Pointwise
 import TauCeti.GroupTheory.QuotientGroup.Simple
 import TauCeti.GroupTheory.Solvable.Basic
+public import TauCeti.GroupTheory.TitsSystem.Parabolic.Basic
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Exchange
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Length
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Subword
 
 /-!
 # Normal subgroups of a group with a Tits system, and Tits's simplicity theorem

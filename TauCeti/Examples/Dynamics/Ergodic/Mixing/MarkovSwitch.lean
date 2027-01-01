@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.Factor
+import TauCeti.Dynamics.Ergodic.Factor
 public import TauCeti.Dynamics.Ergodic.MixingOfOrder
 public import TauCeti.Probability.MarkovChain.Examples.Cycle
-public import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.Process.PathLaw.Shift
 import TauCeti.Dynamics.Ergodic.IsomorphicModNull
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Worked example: the Markov chain that always switches state

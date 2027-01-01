@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.ClassicalGroups.BrauerGenerators.Orthogonal.Harmonic
-public import TauCeti.RepresentationTheory.ClassicalGroups.ExtremeShape
+import TauCeti.RepresentationTheory.ClassicalGroups.ExtremeShape
 import Mathlib.Algebra.QuadraticAlgebra.Basic
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Basic
+import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.Algebra.Algebra.Rat
 
 /-!
 # The orthogonal shape spaces `E_λ`

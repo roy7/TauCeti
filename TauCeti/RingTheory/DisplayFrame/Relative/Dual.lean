@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.DisplayFrame.Relative.Window
 import TauCeti.LinearAlgebra.Dual.FiniteProjective
 import TauCeti.LinearAlgebra.Projection
 import TauCeti.RingTheory.Spectrum.Prime.Rank.BaseChange
+import TauCeti.LinearAlgebra.Dual.Annihilator
 
 /-!
 # Dual windows

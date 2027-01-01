@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Comma.Arrow.Hom
-public import TauCeti.CategoryTheory.Monad.Algebra
-public import TauCeti.CategoryTheory.Monad.Transport
+import TauCeti.CategoryTheory.Monad.Algebra
+import TauCeti.CategoryTheory.Monad.Transport
+public import Mathlib.CategoryTheory.Monad.Algebra
 
 /-!
 # Monads on the arrow category that fix the codomain

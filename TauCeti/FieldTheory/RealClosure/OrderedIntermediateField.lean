@@ -5,11 +5,14 @@ Authors: Kim Morrison
 -/
 module
 
-public import TauCeti.Algebra.Order.Ring.Ordering.Extension
+import TauCeti.Algebra.Order.Ring.Ordering.Extension
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 public import Mathlib.Algebra.Order.Field.Basic
 public import Mathlib.Algebra.Order.Algebra
 public import Mathlib.Algebra.Order.Hom.Monoid
+public import Mathlib.Algebra.Order.Ring.Ordering.Basic
+public import Mathlib.Algebra.Order.Group.Cone
+public import Mathlib.Algebra.Ring.Subsemiring.Order
 
 /-! # Ordered intermediate fields of a field extension
 

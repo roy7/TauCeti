@@ -10,6 +10,10 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Tamagawa.Local
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.AlmostEverywhere
 import TauCeti.NumberTheory.LocalField.Henselian
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The finite product of local Tamagawa numbers

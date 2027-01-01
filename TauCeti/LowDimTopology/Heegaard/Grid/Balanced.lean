@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Heegaard.Balanced
-public import TauCeti.LowDimTopology.Heegaard.Grid.Grading
-public import TauCeti.LowDimTopology.Heegaard.StrongAdmissibility
+import TauCeti.LowDimTopology.Heegaard.Grid.Grading
+import TauCeti.LowDimTopology.Heegaard.StrongAdmissibility
 import TauCeti.GroupTheory.Perm.Fin
 import TauCeti.LowDimTopology.Heegaard.Admissibility
+public import TauCeti.LowDimTopology.Heegaard.Grid.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Heegaard diagram of a grid is balanced and admissible

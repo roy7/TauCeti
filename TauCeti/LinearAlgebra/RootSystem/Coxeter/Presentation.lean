@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Coxeter.Bruhat.Basic
-public import TauCeti.GroupTheory.Coxeter.ExchangeCondition
-public import TauCeti.LinearAlgebra.RootSystem.BraidRelation
-public import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+import TauCeti.GroupTheory.Coxeter.ExchangeCondition
+import TauCeti.LinearAlgebra.RootSystem.BraidRelation
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
 import all TauCeti.LinearAlgebra.RootSystem.SimpleReflections
+public import TauCeti.LinearAlgebra.RootSystem.SimpleReflections
+public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Matrix
+import TauCeti.LinearAlgebra.RootSystem.Inversions.StrongExchange
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Exchange
+public import TauCeti.LinearAlgebra.RootSystem.Inversions.Basic
+import TauCeti.GroupTheory.Coxeter.Length
 
 /-!
 # The Coxeter presentation of the Weyl group

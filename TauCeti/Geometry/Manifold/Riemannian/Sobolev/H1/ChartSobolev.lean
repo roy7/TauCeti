@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.H2
 import TauCeti.Analysis.Pseudodifferential.Manifold.Spectrum
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.RCLike
+import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Basic
+import TauCeti.Analysis.RCLike.Basic
 
 /-!
 # `H¹(M)` is the real part of the chart Sobolev space `H¹`

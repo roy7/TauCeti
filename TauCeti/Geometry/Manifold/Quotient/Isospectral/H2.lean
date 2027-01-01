@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Quotient.Isospectral.Spectrum
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Spectrum.H2
+import TauCeti.Geometry.Manifold.Quotient.Isospectral.Spectrum
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Spectrum.H2
+public import TauCeti.Analysis.Pseudodifferential.Manifold.L2
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
+public import TauCeti.GroupTheory.AlmostConjugate
+public import TauCeti.LinearAlgebra.LinearPMap.Shift
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.ConstMulAction
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sunada's theorem for the `H²` realization of the Laplacian

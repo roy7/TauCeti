@@ -9,6 +9,7 @@ public import TauCeti.Probability.Finance.SimpleStrategy.Basic
 public import TauCeti.Probability.Process.StoppingApproximation
 import TauCeti.Probability.Finance.SimpleStrategy.Associativity
 import TauCeti.Probability.Finance.SimpleStrategy.Refinement
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Dyadic stopping of simple trading strategies

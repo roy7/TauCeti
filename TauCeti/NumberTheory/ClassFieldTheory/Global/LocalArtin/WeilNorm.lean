@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Norm
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Norm
 public import TauCeti.NumberTheory.NumberField.Global.Places.Basic
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The Weil norms of the arithmetic local Artin symbols of a global element

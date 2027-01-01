@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Group.Prod
-public import TauCeti.Topology.Algebra.Module.Equiv.Prod
+import TauCeti.Topology.Algebra.Module.Equiv.Prod
 import TauCeti.MeasureTheory.Group.InvariantProbabilityMeasure
 import Mathlib.Tactic.Module
 

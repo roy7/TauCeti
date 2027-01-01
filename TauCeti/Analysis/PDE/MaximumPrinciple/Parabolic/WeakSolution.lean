@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.DirichletProblem
-public import TauCeti.Analysis.Sobolev.EvolutionSpace.MaximumPrinciple
+import TauCeti.Analysis.PDE.Parabolic.DirichletProblem
+import TauCeti.Analysis.Sobolev.EvolutionSpace.MaximumPrinciple
 public import TauCeti.Analysis.Sobolev.W1p.ChainRule
 import TauCeti.Analysis.PDE.EnergyForm.InverseCoercive
 import TauCeti.Analysis.PDE.MaximumPrinciple.Weak
+public import TauCeti.Analysis.InnerProductSpace.GelfandTriple
+public import TauCeti.Analysis.PDE.Ellipticity.InverseCoercive
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import TauCeti.Analysis.Sobolev.W1p.Truncation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The weak maximum principle for parabolic equations in divergence form

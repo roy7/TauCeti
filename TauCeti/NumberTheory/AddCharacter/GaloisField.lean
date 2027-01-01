@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Finite.GaloisField
+import TauCeti.FieldTheory.Finite.GaloisField
 public import TauCeti.NumberTheory.AddCharacter.FiniteField
 
 /-!

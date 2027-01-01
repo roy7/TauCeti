@@ -9,8 +9,8 @@ public import Mathlib.Analysis.Complex.ExponentialBounds
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.NumberTheory.Harmonic.Bounds
 public import Mathlib.NumberTheory.Harmonic.EulerMascheroni
-public import TauCeti.Analysis.SpecialFunctions.Log.OneAddInv
-public import TauCeti.Topology.Algebra.Order.Group
+import TauCeti.Analysis.SpecialFunctions.Log.OneAddInv
+import TauCeti.Topology.Algebra.Order.Group
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 
 /-!

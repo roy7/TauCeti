@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeStacks.ADLV.FullSupport
+import TauCeti.NumberTheory.HeckeStacks.ADLV.FullSupport
 import TauCeti.GroupTheory.Perm.LongestElement
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.DoubleCoset.Demazure
 import TauCeti.NumberTheory.HeckeStacks.ADLV.KottwitzObstruction
@@ -17,6 +17,16 @@ import TauCeti.RingTheory.LocalRing.Frobenius.Lift
 import TauCeti.RingTheory.Valuation.StrictlyHenselian
 import TauCeti.RingTheory.WittVector.Complete
 import TauCeti.RingTheory.WittVector.ResidueField
+public import TauCeti.RingTheory.Isocrystal.TwistedConjClasses.LocalField
+public import TauCeti.NumberTheory.HeckeStacks.ADLV.Basic
+public import TauCeti.RingTheory.WittVector.FractionRing
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.ExtendedAffine
+import TauCeti.GroupTheory.Coxeter.Restriction
+import TauCeti.NumberTheory.LocalField.Unramified.ResidueField
+import Mathlib.Analysis.Normed.Field.Instances
+import TauCeti.GroupTheory.DoubleCoset.Basic
+public import TauCeti.GroupTheory.Perm.Coxeter
+import Mathlib.Analysis.Normed.Module.Completion
 
 /-!
 # Nonemptiness for basic classes in the shrunken Weyl chambers, for `GL_n`

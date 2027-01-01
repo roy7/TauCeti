@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.FrobeniusRiesz.CharacterAverage
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Main terms in the slope comparison for theta chains

@@ -12,6 +12,9 @@ import TauCeti.Analysis.ODE.BoundaryValue
 import TauCeti.Analysis.ODE.Periodic
 import TauCeti.Geometry.Symplectic.CompatibleMetric
 import TauCeti.MeasureTheory.Integral.Rectangle
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import TauCeti.Geometry.Symplectic.Duality
+import TauCeti.Analysis.Calculus.FDeriv.Prod
 
 /-!
 # The `L²` estimates of the stationary cylinder and strip operators

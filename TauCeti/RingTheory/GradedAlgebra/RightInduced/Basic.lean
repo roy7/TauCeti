@@ -8,8 +8,10 @@ module
 public import TauCeti.Algebra.Category.GradedModuleCat.Basic
 public import TauCeti.Algebra.Module.GradedModule.Generated
 public import TauCeti.Algebra.DirectSum.Component
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Unit
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Unit
 public import TauCeti.RingTheory.GradedAlgebra.PieceActions
+public import TauCeti.RingTheory.GradedAlgebra.Internal
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Actions
 
 /-!
 # Graded right modules induced from degree zero

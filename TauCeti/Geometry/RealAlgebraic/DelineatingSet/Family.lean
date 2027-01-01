@@ -7,10 +7,14 @@ module
 
 public import TauCeti.Geometry.RealAlgebraic.DelineatingSet.Basic
 public import TauCeti.Geometry.RealAlgebraic.CAD.Basic
-public import TauCeti.Geometry.RealAlgebraic.OrderInvariant
-public import TauCeti.Geometry.RealAlgebraic.Stack.Sectors
-public import TauCeti.Analysis.Analytic.Submanifold.ZeroDimensional
+import TauCeti.Geometry.RealAlgebraic.OrderInvariant
+import TauCeti.Geometry.RealAlgebraic.Stack.Sectors
+import TauCeti.Analysis.Analytic.Submanifold.ZeroDimensional
 import Mathlib.Topology.Connected.TotallyDisconnected
+public import TauCeti.Analysis.Analytic.Submanifold.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Simultaneous delineating refinement over a point

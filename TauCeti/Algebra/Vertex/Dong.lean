@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Vertex.NthProduct
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Algebra.Module.NilpotentAction
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Dong's lemma for vertex operators

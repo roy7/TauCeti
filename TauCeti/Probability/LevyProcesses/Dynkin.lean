@@ -13,6 +13,7 @@ import TauCeti.MeasureTheory.Integral.IntervalIntegral.NNReal
 import TauCeti.Probability.LevyProcesses.Martingale
 import TauCeti.Probability.Martingale.TimeIntegral
 import TauCeti.Probability.Process.Filtration.Progressive
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Dynkin's martingales of a Lévy process

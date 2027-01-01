@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.CochainComplex.Opcycles
-public import TauCeti.Algebra.Homology.DerivedCategory.ProjectiveResolution
-public import TauCeti.Algebra.Homology.Embedding.CochainComplex
-public import TauCeti.Algebra.Homology.HomologicalComplex.Projective.Cycles
+import TauCeti.Algebra.Homology.CochainComplex.Opcycles
+import TauCeti.Algebra.Homology.DerivedCategory.ProjectiveResolution
+import TauCeti.Algebra.Homology.Embedding.CochainComplex
+import TauCeti.Algebra.Homology.HomologicalComplex.Projective.Cycles
 public import TauCeti.Algebra.Homology.DerivedCategory.Singularity.Basic
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.EnoughProjectives
 public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
-public import TauCeti.CategoryTheory.Triangulated.EventuallyOrthogonal
+import TauCeti.CategoryTheory.Triangulated.EventuallyOrthogonal
+import TauCeti.Algebra.Homology.Ext.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # Perfect objects are bounded complexes of projectives

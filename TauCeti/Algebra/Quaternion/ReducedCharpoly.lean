@@ -7,7 +7,7 @@ module
 
 public import Mathlib.FieldTheory.Minpoly.Basic
 public import TauCeti.Algebra.Quaternion.Map
-public import TauCeti.Algebra.Quaternion.ReducedTrace
+import TauCeti.Algebra.Quaternion.ReducedTrace
 import Mathlib.FieldTheory.Minpoly.Field
 import TauCeti.Algebra.Polynomial.Coeff.Basic
 import TauCeti.Algebra.Quaternion.CentralSimple

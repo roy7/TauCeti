@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Character
-public import TauCeti.GroupTheory.Perm.Partition
+import TauCeti.GroupTheory.Perm.Partition
 public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Sign
 import Mathlib.LinearAlgebra.PiTensorProduct.Finite
 import TauCeti.LinearAlgebra.PiTensorProduct.Trace
+public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Basic
+public import TauCeti.RepresentationTheory.Character.Twist
 
 /-!
 # The character of a permutation of tensor factors

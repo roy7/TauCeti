@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.UnitFiltration
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Unramified
+import TauCeti.NumberTheory.ClassFieldTheory.Local.UnitFiltration
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Unramified
 public import TauCeti.NumberTheory.LocalField.Herbrand.UpperFiltration
 import TauCeti.NumberTheory.ClassFieldTheory.Local.LubinTate
 import TauCeti.NumberTheory.LocalField.Topology
@@ -15,6 +15,8 @@ import TauCeti.Topology.Algebra.ContinuousMulEquiv
 import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Conjugacy
 import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Functoriality
 import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Decomposition
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.ArtinMap
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
 
 /-!
 # Local units in the abelianized absolute Galois group

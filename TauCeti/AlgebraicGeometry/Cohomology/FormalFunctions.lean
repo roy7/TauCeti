@@ -11,6 +11,7 @@ import TauCeti.AlgebraicGeometry.Cohomology.FlatBaseChange
 import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
 import TauCeti.RingTheory.AdicCompletion.Basic
 import TauCeti.RingTheory.AdicCompletion.Noetherian
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
 
 /-!
 # Injectivity of the degree-zero formal functions comparison

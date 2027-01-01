@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.TopCatSphere
+import TauCeti.Geometry.Manifold.Instances.TopCatSphere
 public import TauCeti.Geometry.Manifold.PontryaginThom.FundamentalClass
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # The sign of the Pontryagin–Thom cap formula on the torus

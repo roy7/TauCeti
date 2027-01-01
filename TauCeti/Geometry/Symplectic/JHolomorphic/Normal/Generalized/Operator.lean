@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Basic
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Quotient
 import TauCeti.Geometry.Manifold.VectorBundle.Quotient
 import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.GeneralizedTangent
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The normal Cauchy–Riemann operator of a pseudoholomorphic curve

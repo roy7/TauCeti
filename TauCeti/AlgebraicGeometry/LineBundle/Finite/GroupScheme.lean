@@ -7,8 +7,9 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import TauCeti.AlgebraicGeometry.LineBundle.Ample
-public import TauCeti.AlgebraicGeometry.LineBundle.Pairing.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.Pairing.Basic
 import TauCeti.AlgebraicGeometry.LineBundle.Finite.Pullback
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Finiteness of morphisms to monoid objects from ample pullbacks

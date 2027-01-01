@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.RelCWComplex
+import TauCeti.Geometry.Manifold.Morse.RelCWComplex
 public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Basic
 import TauCeti.Analysis.InnerProductSpace.PiL2.VanishingOn
 import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Face
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+public import TauCeti.Geometry.Manifold.Morse.Cell.Map
+public import TauCeti.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Topology.CWComplex.Classical.Finite
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Latour cell is its lower part with one disc attached

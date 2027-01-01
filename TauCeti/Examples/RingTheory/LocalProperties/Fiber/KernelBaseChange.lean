@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LocalProperties.Fiber.KernelBaseChange
+import TauCeti.RingTheory.LocalProperties.Fiber.KernelBaseChange
 
 import Mathlib.RingTheory.Flat.TorsionFree
 

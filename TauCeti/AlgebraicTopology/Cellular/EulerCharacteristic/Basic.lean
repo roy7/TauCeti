@@ -6,8 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.DirectSum.Finite
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ChainComplex
-public import TauCeti.AlgebraicTopology.Cellular.Projective
+import TauCeti.Algebra.Homology.EulerCharacteristic.ChainComplex
+import TauCeti.AlgebraicTopology.Cellular.Projective
+import TauCeti.AlgebraicTopology.Cellular.Coproduct
+public import TauCeti.AlgebraicTopology.Cellular.Chains
+public import Mathlib.Algebra.Homology.EulerCharacteristic
+import TauCeti.Algebra.Category.ModuleCat.Finrank
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.LinearAlgebra.Dimension.RankNullity
 
 /-!
 # Euler--Poincaré for cellular chains

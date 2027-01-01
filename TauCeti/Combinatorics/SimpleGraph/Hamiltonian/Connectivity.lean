@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Toughness
+import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Toughness
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Vertex.Connectivity
 import Mathlib.SetTheory.Cardinal.NatCard
+public import Mathlib.Combinatorics.SimpleGraph.Hamiltonian
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Vertex connectivity from Hamiltonicity

@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Algebra.Quotient.Flow
-public import TauCeti.Geometry.Symplectic.Annulus.Block
-public import TauCeti.Geometry.Symplectic.Annulus.Block.ExitTime
+import TauCeti.Geometry.Manifold.Algebra.Quotient.Flow
+import TauCeti.Geometry.Symplectic.Annulus.Block
+import TauCeti.Geometry.Symplectic.Annulus.Block.ExitTime
 import TauCeti.Topology.Maps.OpenQuotient
+public import TauCeti.Geometry.Symplectic.Annulus.Gradient
+public import TauCeti.Dynamics.Flow.ExitTime
+public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The cut-off gradient flow on the compact block of the diagonal quotient

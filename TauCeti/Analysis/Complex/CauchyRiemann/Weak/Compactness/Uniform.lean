@@ -20,6 +20,8 @@ import TauCeti.Analysis.Sobolev.Local.Wkp.Norm
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
+import TauCeti.Analysis.Normed.Operator.Basic
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # Uniform estimates and compactness for the nonlinear Cauchy–Riemann equation in the plane

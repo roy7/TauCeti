@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lusin
-public import TauCeti.MeasureTheory.Measure.LowerSemicontinuousLintegral
-public import TauCeti.MeasureTheory.OptimalTransport.Compactness
+import TauCeti.MeasureTheory.Function.Lusin
+import TauCeti.MeasureTheory.Measure.LowerSemicontinuousLintegral
+import TauCeti.MeasureTheory.OptimalTransport.Compactness
 public import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.Basic
 public import Mathlib.MeasureTheory.Measure.FiniteMeasureProd
 

@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Configuration.Basic
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Circle
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Stabilizers of Seiberg–Witten configurations

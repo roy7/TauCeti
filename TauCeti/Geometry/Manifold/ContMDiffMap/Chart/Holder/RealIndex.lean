@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Order.Floor.Semiring
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Holder.Compact
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Holder.ExponentZero
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Holder.Compact
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Holder.ExponentZero
 public import TauCeti.Geometry.Manifold.IsManifold.Floor
 import TauCeti.Algebra.Order.Floor.Semiring
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Holder.Basic
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 
 /-!
 # The spaces `C^r(M)` of real order on a compact manifold

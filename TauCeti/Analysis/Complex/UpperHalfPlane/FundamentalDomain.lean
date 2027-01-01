@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
-public import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
-public import TauCeti.MeasureTheory.Group.FundamentalDomain
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.MeasureTheory.Group.FundamentalDomain
+public import Mathlib.MeasureTheory.Group.FundamentalDomain
 
 /-!
 # Fundamental domains for the two groups acting on `ℍ`

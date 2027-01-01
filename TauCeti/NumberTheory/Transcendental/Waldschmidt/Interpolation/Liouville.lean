@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Data
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.EqOne
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # The Liouville reduction of a short rational coefficient relation

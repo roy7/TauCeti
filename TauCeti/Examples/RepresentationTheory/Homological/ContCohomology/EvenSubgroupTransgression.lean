@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.ZMod.TrivialAction
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Transgression.Character
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Transgression.Cyclic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Transgression.Character
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Transgression.Cyclic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.DiscreteTransgression
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ConjInvariants
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteCyclic
+public import Mathlib.Topology.Instances.ZMod
+public import Mathlib.GroupTheory.Nilpotent
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Check: prescribed restriction to `2ℤ ⊂ ℤ` and the transgression

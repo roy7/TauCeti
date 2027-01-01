@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.DirectSum.Finsupp
 public import Mathlib.RingTheory.TensorProduct.Maps
-public import TauCeti.NumberTheory.HeckeRing.Map.Submonoid.Congr
+import TauCeti.NumberTheory.HeckeRing.Map.Submonoid.Congr
 
 import TauCeti.Algebra.Group.Subgroup.Conjugates
 import TauCeti.GroupTheory.Commensurable
@@ -15,6 +15,7 @@ import TauCeti.GroupTheory.DoubleCoset.Prod
 import TauCeti.GroupTheory.Index.Pi
 import TauCeti.NumberTheory.HeckeRing.Multiplicity.Equiv
 import TauCeti.NumberTheory.HeckeRing.Multiplicity.Product
+public import TauCeti.NumberTheory.HeckeRing.Algebra
 
 /-!
 # The Hecke ring of a product of two Hecke pairs

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Dynamics.Flow.Interval
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Sampling error for flows

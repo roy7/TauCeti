@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Boundary
-public import TauCeti.NumberTheory.ModularForms.Cusps.Squarefree
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Boundary
+import TauCeti.NumberTheory.ModularForms.Cusps.Squarefree
 import TauCeti.NumberTheory.ModularForms.SturmBound
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Independence
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The weight-two cusp–Eisenstein decomposition at squarefree level

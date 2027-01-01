@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Fourier.FourierTransform
 public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
-public import TauCeti.LinearAlgebra.Matrix.PosSemidef
+import TauCeti.LinearAlgebra.Matrix.PosSemidef
 -- The remaining imports are proof-only: the Fejér averaging argument uses dominated convergence,
 -- Fubini, simple-function approximation, the Haar ball formulas and negation invariance, the
 -- Fourier atom kernel with its Fourier-transform bridge, the continuity of `𝓕`/`𝓕⁻`, and the
@@ -23,6 +23,7 @@ import TauCeti.Analysis.Bochner.Fourier.Convention
 import TauCeti.Analysis.Fourier.Continuous
 import TauCeti.Analysis.Fourier.PositiveTransform
 import TauCeti.Analysis.PositiveDefinite.Kernel.Bounds
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Nonnegativity of the Fourier transform of a positive-definite function

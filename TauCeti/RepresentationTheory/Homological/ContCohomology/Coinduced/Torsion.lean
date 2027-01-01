@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Quotient.Basic
-public import TauCeti.Topology.Algebra.Group.Torsion
+import TauCeti.Topology.Algebra.Group.Torsion
+import Mathlib.Data.EReal.Inv
+public import Mathlib.GroupTheory.PGroup
 
 /-!
 # Primary torsion of discrete coinduction

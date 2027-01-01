@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.Analysis.Matrix.UnitaryGroup.Torus
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.PolynomialFunctions.Unitary
+import TauCeti.Analysis.Matrix.UnitaryGroup.Torus
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.PolynomialFunctions.Unitary
 public import TauCeti.RepresentationTheory.ClassicalGroups.Rational
-public import TauCeti.RepresentationTheory.Compact.Semisimple
-public import TauCeti.RepresentationTheory.Semisimple
-public import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.RepresentationTheory.Compact.Semisimple
+import TauCeti.RepresentationTheory.Semisimple
+import TauCeti.Topology.Algebra.UnitaryGroup
 import TauCeti.RepresentationTheory.ClassicalGroups.Rational.Analytic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Star.Unitary
+public import Mathlib.RepresentationTheory.Semisimple
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # Weyl's unitarian trick for the rational representations of `GL n ℂ`

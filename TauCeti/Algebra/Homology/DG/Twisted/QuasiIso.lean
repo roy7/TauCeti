@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.ActionSequence
+import TauCeti.Algebra.Homology.DG.Twisted.ActionSequence
 import Mathlib.Data.Fintype.Lattice
 import TauCeti.Algebra.Homology.HomologySequenceLemmas
+public import TauCeti.Algebra.Homology.DG.Twisted.Equivalence
 
 /-!
 # Continuation maps with homotopy-invertible diagonal are quasi-isomorphisms

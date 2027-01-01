@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Prod
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Haar
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Haar
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.MulVec
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.BorelSpace
+import TauCeti.NumberTheory.NumberField.Countable
+import TauCeti.RingTheory.DedekindDomain.Countable
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Change of variables on pairs of infinite and finite adelic vectors

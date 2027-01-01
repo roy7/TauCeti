@@ -15,6 +15,12 @@ import TauCeti.Topology.Algebra.Group.Profinite.ProP.Homomorphism
 import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Existence
 import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Functoriality
 import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Topology.MetricSpace.Polish
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Pronilpotent groups are products of their maximal pro-p quotients

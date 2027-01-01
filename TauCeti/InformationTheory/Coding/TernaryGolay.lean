@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.Coding.GeneratorParityCheck
-public import TauCeti.InformationTheory.Coding.Weight.Divisibility
+import TauCeti.InformationTheory.Coding.GeneratorParityCheck
+import TauCeti.InformationTheory.Coding.Weight.Divisibility
 public import TauCeti.InformationTheory.Coding.Weight.Enumerator
-public import TauCeti.LinearAlgebra.Matrix.Rank
+import TauCeti.LinearAlgebra.Matrix.Rank
+public import TauCeti.InformationTheory.Coding.EuclideanDual
+public import TauCeti.InformationTheory.Coding.Matrix
+import Mathlib.Topology.MetricSpace.Bounded
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The extended ternary Golay code

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Two
-public import TauCeti.Analysis.Holder.Bilinear
+import TauCeti.Analysis.PDE.Parabolic.Holder.Two
+import TauCeti.Analysis.Holder.Bilinear
 public import TauCeti.Analysis.Holder.CompLinear
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Trace
 

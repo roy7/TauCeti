@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Poincare.PowerSeries
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.DualNumbers
 public import Mathlib.RingTheory.PowerSeries.WellKnown
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # An Ext Poincaré series with infinite cohomological support

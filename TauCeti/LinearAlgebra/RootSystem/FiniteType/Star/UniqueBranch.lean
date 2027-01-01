@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.RootSystem.FiniteType.AffineD
 public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
 import TauCeti.Combinatorics.SimpleGraph.Degree
+import TauCeti.Combinatorics.SimpleGraph.Acyclic
 
 /-!
 # A simply-laced finite-type diagram has at most one branch vertex

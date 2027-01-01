@@ -10,6 +10,10 @@ public import TauCeti.AlgebraicGeometry.IntersectionNumber.Basic
 public import TauCeti.AlgebraicGeometry.LineBundle.Ample
 import TauCeti.AlgebraicGeometry.Curves.Degree.Components
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Dimension
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Over
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Ampleness on effective Cartier divisors

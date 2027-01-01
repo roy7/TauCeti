@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.QuadraticCorrection.Basic
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Isolating
+import TauCeti.Analysis.Normed.Operator.QuadraticCorrection.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Isolating
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Degree
 
 /-!
 # The oriented count of a forced Lyapunov–Schmidt reduction

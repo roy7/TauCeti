@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Galerkin.Basic
+import TauCeti.Analysis.PDE.Parabolic.Galerkin.Basic
 public import TauCeti.Analysis.PDE.Parabolic.Galerkin.Projection
 
 import Mathlib.Analysis.Calculus.Deriv.Shift
@@ -19,6 +19,9 @@ import TauCeti.Analysis.Calculus.FDeriv.Submodule
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.Analysis.ODE.Gronwall.Uniqueness
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.LeftInverse
+public import TauCeti.Analysis.InnerProductSpace.GelfandTriple
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # The spatially semidiscrete parabolic problem

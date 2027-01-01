@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Limits.Replete
-public import TauCeti.CategoryTheory.Sites.Continuous
-public import TauCeti.CategoryTheory.Sites.CoversTop
-public import TauCeti.CategoryTheory.Sites.EpiMono
-public import TauCeti.CategoryTheory.Sites.Limits
+import TauCeti.CategoryTheory.Sites.Continuous
+import TauCeti.CategoryTheory.Sites.CoversTop
+import TauCeti.CategoryTheory.Sites.EpiMono
+import TauCeti.CategoryTheory.Sites.Limits
+public import Mathlib.CategoryTheory.Sites.Over
+public import Mathlib.CategoryTheory.Sites.CoversTop.Basic
 
 /-!
 # Repleteness of sheaf categories and descent along site covers

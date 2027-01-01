@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors, Codex
 -/
 module
 
-public import TauCeti.Probability.RandomMatrix.ColumnDistance.Basic
+import TauCeti.Probability.RandomMatrix.ColumnDistance.Basic
 import TauCeti.Analysis.InnerProductSpace.Projection.SupSpan
 import TauCeti.Probability.Independence.LeastCommonDenominator
 import TauCeti.Probability.Moments.SubGaussian.AntiConcentration
 import TauCeti.Probability.RandomMatrix.RandomSubspace
+import TauCeti.Probability.Moments.SubGaussian.Basic
+public import Mathlib.Probability.Moments.SubGaussian
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Small distances from a column to the span of the others

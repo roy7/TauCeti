@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.SpectralIntegral
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.SpectralIntegral
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
-public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral.Commutant
-public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral.Mul
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral.Commutant
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral.Mul
+public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.AdjointComp
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import TauCeti.LinearAlgebra.LinearPMap.Basic
 
 
 /-!

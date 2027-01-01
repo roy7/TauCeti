@@ -9,6 +9,7 @@ public import Mathlib.Topology.Algebra.NonUnitalStarAlgebra
 public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Defect
 import Mathlib.Topology.MetricSpace.UniformConvergence
 import TauCeti.Analysis.Real.Sqrt
+import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Order
 
 /-!
 # Asymptotic multiplicative domains of nets of c.p.c. maps into matrices

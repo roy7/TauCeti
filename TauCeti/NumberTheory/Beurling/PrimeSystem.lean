@@ -15,7 +15,7 @@ import Mathlib.Order.Filter.AtTopBot.Archimedean
 import Mathlib.Tactic.IntervalCases
 public import Mathlib.Order.Filter.AtTopBot.Basic
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.Data.Nat.Factorization.NthPrime
+import TauCeti.Data.Nat.Factorization.NthPrime
 
 /-!
 # Beurling prime systems

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.IntegerGrading
-public import TauCeti.RingTheory.GradedAlgebra.QuadraticPresentation.Comparison
+import TauCeti.RingTheory.GradedAlgebra.QuadraticPresentation.Comparison
 import TauCeti.Algebra.GradedFunLike
+public import TauCeti.RingTheory.GradedAlgebra.QuadraticPresentation.Components
+public import TauCeti.RingTheory.GradedAlgebra.Coarsen
 
 /-!
 # Recovery of a relative quadratic algebra

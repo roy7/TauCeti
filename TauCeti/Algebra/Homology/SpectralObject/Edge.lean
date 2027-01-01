@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.SpectralObject.Abutment
-public import TauCeti.Algebra.Homology.SpectralObject.PageHomology
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.Algebra.Homology.SpectralObject.PageHomology
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
+public import TauCeti.Algebra.Homology.SpectralSequence.Tower
 
 /-!
 # The edge map of the spectral sequence of a spectral object indexed by `EInt`

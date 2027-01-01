@@ -8,6 +8,9 @@ module
 public import TauCeti.Topology.VectorBundle.GrassmannBundle.Basic
 public import TauCeti.Topology.Grassmannian.ImagePlane
 public import TauCeti.Topology.Grassmannian.StarProjection.Jacobian
+import TauCeti.Topology.VectorBundle.OrthonormalFrame.Hom
+import TauCeti.Analysis.InnerProductSpace.RangeProjection
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Image planes and Jacobians along the planes of a Grassmann bundle

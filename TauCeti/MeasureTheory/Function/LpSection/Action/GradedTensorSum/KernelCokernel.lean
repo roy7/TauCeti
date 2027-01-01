@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.LpSection.Action.GradedTensorSum
-public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.GradedTensorSum.KernelCokernel
+import TauCeti.MeasureTheory.Function.LpSection.Action.GradedTensorSum
+import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.GradedTensorSum.KernelCokernel
+public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.IsometricAction
+public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor.GradedTensorSum
+public import TauCeti.MeasureTheory.Function.LpSection.Action
+public import TauCeti.MeasureTheory.Group.Action
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.RepresentationTheory.Tensor.External
 
 /-!
 # The kernel and cokernel of the external product block on `L²` sections

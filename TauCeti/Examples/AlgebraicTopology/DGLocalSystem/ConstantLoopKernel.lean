@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.ConstantLoop
-public import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.ConstantLoop
+import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
 public import TauCeti.Examples.AlgebraicTopology.Homotopy.MooreSpace
 
 import TauCeti.Geometry.Sphere.Connected
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.DirectMap
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Checks of the kernel of the direct map of the constant loops on spheres and a Moore space

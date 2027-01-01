@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Simple
-public import TauCeti.Algebra.Module.Cotrace.Support
-public import TauCeti.Algebra.Module.Injective.Envelope.CompositionFactor
-public import TauCeti.Algebra.Module.Injective.Envelope.ModuleCat
+import TauCeti.Algebra.Module.Cotrace.Support
+import TauCeti.Algebra.Module.Injective.Envelope.CompositionFactor
+import TauCeti.Algebra.Module.Injective.Envelope.ModuleCat
+public import TauCeti.Algebra.Module.Cotrace.Basic
+public import TauCeti.Algebra.Module.Injective.Envelope.Basic
+public import Mathlib.CategoryTheory.ObjectProperty.Orthogonal
+public import TauCeti.RingTheory.CompositionSeries.Multiplicity
 
 /-!
 # Support detected by injective envelopes

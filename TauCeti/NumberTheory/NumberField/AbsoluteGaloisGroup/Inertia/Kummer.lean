@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Above.Basic
-public import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
+import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
 
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Over
 import TauCeti.RingTheory.Valuation.Center
 import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
 import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Inertia.Subgroup
+public import Mathlib.RingTheory.DedekindDomain.SInteger
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Galois action on Kummer roots of `S`-units

@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Haar.Grid.Steinhaus
-public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Steinhaus
+import TauCeti.Analysis.Fourier.Haar.Grid.Steinhaus
+import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Steinhaus
 import TauCeti.Analysis.Fourier.Haar.Grid.Shift
 import TauCeti.Data.Int.Bounds
 import TauCeti.MeasureTheory.Constructions.UnitInterval.Affine
 import TauCeti.MeasureTheory.Function.AEStronglyMeasurable
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
 import TauCeti.MeasureTheory.Measure.Lebesgue.AffineLine
+public import TauCeti.Analysis.Normed.Module.UMD.Steinhaus.Cube
+public import TauCeti.Analysis.Fourier.Haar.Grid.Average
+import TauCeti.MeasureTheory.Function.Lp.Iterated
 
 /-!
 # One-sided phase estimates for dyadic Haar convolutions

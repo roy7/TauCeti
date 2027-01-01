@@ -6,8 +6,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
-public import TauCeti.Geometry.Manifold.RegularValue.Level.Graph
+import TauCeti.Geometry.Manifold.RegularValue.Level.Graph
 import TauCeti.Geometry.Manifold.SmoothEmbedding.PartialDiffeomorph
+import Mathlib.Geometry.Manifold.Algebra.Monoid
 
 /-!
 # Embedded graphs of transverse levels in cylindrical coordinates

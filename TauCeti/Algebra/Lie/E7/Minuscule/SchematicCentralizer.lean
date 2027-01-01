@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.E7.Minuscule.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Centralizer
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Centralizer
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.Centralizer.Basic
 
 /-!
 # The schematic torus centralizer of the specialized E₇ minuscule carrier

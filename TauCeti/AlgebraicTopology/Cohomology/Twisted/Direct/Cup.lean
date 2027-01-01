@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 public import Mathlib.CategoryTheory.Monoidal.FunctorCategory
 public import TauCeti.Algebra.Homology.ModuleCat.Bilinear
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Basic
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Basic
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Pullback
 public import TauCeti.AlgebraicTopology.CosimplicialObject.Cup
 

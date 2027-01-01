@@ -9,9 +9,9 @@ public import Mathlib.FieldTheory.LinearDisjoint
 public import Mathlib.Algebra.Polynomial.Lifts
 public import Mathlib.FieldTheory.Relrank
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
-public import TauCeti.LinearAlgebra.LinearIndependent.Algebra
-public import TauCeti.RingTheory.AlgebraTower
-public import TauCeti.RingTheory.Algebraic.LinearIndependent
+import TauCeti.LinearAlgebra.LinearIndependent.Algebra
+import TauCeti.RingTheory.AlgebraTower
+import TauCeti.RingTheory.Algebraic.LinearIndependent
 
 import TauCeti.Algebra.Algebra.Subalgebra.Adjoin
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Finrank

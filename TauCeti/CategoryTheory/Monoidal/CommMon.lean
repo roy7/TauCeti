@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Monoidal.CommMon_
 public import Mathlib.CategoryTheory.Limits.Shapes.BinaryProducts.BinaryProducts
-public import TauCeti.CategoryTheory.Monoidal.Mon
+import TauCeti.CategoryTheory.Monoidal.Mon
 
 /-!
 # Commutative monoid objects: isomorphisms and binary coproducts

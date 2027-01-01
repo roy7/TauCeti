@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Unimodular
 import TauCeti.LinearAlgebra.Matrix.Diagonal.Sign
 import TauCeti.MeasureTheory.Group.Measure
@@ -14,6 +14,12 @@ import TauCeti.MeasureTheory.Measure.Haar.Unique
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.DefiniteQuotient
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar.Product
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.BorelSpace
+import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Adelic unitary groups are unimodular

@@ -7,12 +7,12 @@ module
 
 public import Mathlib.Algebra.Algebra.Subalgebra.Lattice
 public import Mathlib.RingTheory.TwoSidedIdeal.Operations
-public import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.DirectSum.Internal
 public import TauCeti.Algebra.Homology.DG.Algebra.Defs
-public import TauCeti.Algebra.Homology.DG.Module.Defs
+import TauCeti.Algebra.Homology.DG.Module.Defs
 public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
 public import TauCeti.RingTheory.GradedAlgebra.Subalgebra
-public import TauCeti.RingTheory.Ideal.Quotient.Operations
+import TauCeti.RingTheory.Ideal.Quotient.Operations
 
 /-!
 # The cohomology algebra of a differential graded algebra

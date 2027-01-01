@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Interval.Finset.Defs
-public import TauCeti.CategoryTheory.Linear.Free
+import TauCeti.CategoryTheory.Linear.Free
 public import TauCeti.CategoryTheory.Preadditive.ModCat.GlobalDimension.Weak
 
 import Mathlib.Data.Set.Finite.Lemmas
 import TauCeti.CategoryTheory.Preadditive.ModCat.GlobalDimension.Hereditary
 import TauCeti.CategoryTheory.Preadditive.ModCat.Grothendieck
 import TauCeti.CategoryTheory.Preadditive.Radical.Free
+public import Mathlib.Algebra.Category.ModuleCat.Adjunctions
+import Mathlib.Algebra.EuclideanDomain.Field
 
 /-!
 # Global dimension of the linearization of a linear order

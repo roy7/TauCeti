@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Complex.Hermitian
-public import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
 public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Hermitian
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Pullback.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smoothness of the Hermitian fibre metric of the complex bundle of a complex structure

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.ChordDiagram
 import TauCeti.GroupTheory.GroupAction.Closure
+import TauCeti.GroupTheory.Perm.OrbitCount.FinRotate
+import TauCeti.GroupTheory.Perm.SwapFactors
 
 /-!
 # Spanning-tree contraction of ribbon graphs

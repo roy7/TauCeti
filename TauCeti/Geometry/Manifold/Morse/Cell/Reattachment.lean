@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Cell.Width
-public import TauCeti.Topology.CWComplex.Abstract.FiberwiseCell.Reattachment.Inv
-public import TauCeti.Topology.Homotopy.Homotopic.Rel
+import TauCeti.Geometry.Manifold.Morse.Cell.Width
+import TauCeti.Topology.CWComplex.Abstract.FiberwiseCell.Reattachment.Inv
+import TauCeti.Topology.Homotopy.Homotopic.Rel
+public import TauCeti.Geometry.Manifold.Morse.Cell.Comparison
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Reattaching Morse cells along a homotopy of characteristic maps

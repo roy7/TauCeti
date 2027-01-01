@@ -7,12 +7,13 @@ module
 
 public import Mathlib.CategoryTheory.Abelian.Subcategory
 public import Mathlib.CategoryTheory.ObjectProperty.Extensions
-public import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 public import TauCeti.Condensed.Light.Solid.Basic
 
 import Mathlib.CategoryTheory.Abelian.DiagramLemmas.Four
 import TauCeti.CategoryTheory.Preadditive.Projective.Internal
 import TauCeti.Condensed.Light.NullSequence.Projective
+import TauCeti.CategoryTheory.Sites.Limits
 
 /-!
 # Light solid modules form an abelian subcategory

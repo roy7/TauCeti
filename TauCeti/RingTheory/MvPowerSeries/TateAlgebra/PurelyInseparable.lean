@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Field.FrobeniusRoot
-public import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
-public import TauCeti.FieldTheory.PurelyInseparable.Exponent
+import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
+import TauCeti.FieldTheory.PurelyInseparable.Exponent
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Expand
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.FractionField
 
@@ -17,6 +17,8 @@ import Mathlib.RingTheory.Localization.Integer
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.FieldTheory.PurelyInseparable.Embedding
 import TauCeti.LinearAlgebra.Basis.Basic
+public import Mathlib.FieldTheory.PurelyInseparable.Exponent
+public import Mathlib.Analysis.Normed.Unbundled.SpectralNorm
 
 /-!
 # Purely inseparable extensions of Tate fraction fields via Frobenius roots

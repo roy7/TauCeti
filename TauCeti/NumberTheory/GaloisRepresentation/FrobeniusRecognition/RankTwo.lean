@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.GaloisRepresentation.FrobeniusRecognition
-public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.RankTwo
+import TauCeti.NumberTheory.GaloisRepresentation.FrobeniusRecognition
+import TauCeti.RepresentationTheory.Continuous.ContinuousRep.RankTwo
 import TauCeti.LinearAlgebra.Charpoly.FinrankTwo
 import TauCeti.RepresentationTheory.BrauerNesbitt
 import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Charpoly
+public import TauCeti.NumberTheory.GaloisRepresentation.GlobalRamification
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Chebotarev
+public import Mathlib.NumberTheory.NumberField.DirichletDensity
+public import TauCeti.RepresentationTheory.Semisimplification
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Rank-two Galois representations: recognition by Frobenius traces and determinants

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Cubical
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.HomotopyInvariance
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Cubical
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.HomotopyInvariance
 public import TauCeti.AlgebraicTopology.Singular.Circle
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Cubical.Sign
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Cubical.Basic
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
 
 /-!
 # The cubical class of the standard loop of the circle

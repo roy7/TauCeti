@@ -6,11 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Divisor
-public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Genus
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Canonical
+import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Genus
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Canonical
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Rank
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
 public import TauCeti.FieldTheory.FunctionField.Differential.Equiv
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.SerreDuality
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PrincipalParts.RepartitionCohomology
+import TauCeti.FieldTheory.FunctionField.Repartition.IndexOfSpecialty
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Equiv
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Sheaf cohomology, Riemann–Roch, Serre duality, and differentials on the two-chart model

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Cutoff
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Cutoff
 public import TauCeti.LinearAlgebra.LinearPMap.PointSpectralSubspace
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Dimension
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
+public import Mathlib.Analysis.InnerProductSpace.l2Space
 
 /-!
 # Counting eigenvalues by the min-max principle

@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Elementary
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Simplicity
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Frobenius
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Elementary
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Simplicity
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Frobenius
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Commutator.Perfect
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Perfect
+public import TauCeti.GroupTheory.SpecificGroups.CFSG.Closure
+public import TauCeti.GroupTheory.DerivedCentralQuotient
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Elementary
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.CharP.Frobenius.Fixed
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # Simplicity of the central quotients of the Chevalley groups of the Lie-type indices

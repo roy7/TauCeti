@@ -7,7 +7,9 @@ module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 public import TauCeti.Topology.VectorBundle.Associated.Bilinear
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Smooth bilinear operations on associated bundles

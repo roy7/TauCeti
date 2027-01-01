@@ -8,8 +8,9 @@ module
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 public import Mathlib.Topology.Algebra.Group.Matrix
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
-public import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Topology.Algebra.PointTopology.Group
 import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup.Connected
+public import TauCeti.Topology.Algebra.PointTopology.Basic
 
 /-!
 # The point topology on `SL_n` is the matrix topology

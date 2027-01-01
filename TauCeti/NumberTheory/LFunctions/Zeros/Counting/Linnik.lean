@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.Counting.Weighted
+import TauCeti.NumberTheory.LFunctions.Zeros.Counting.Weighted
 import TauCeti.NumberTheory.Chebyshev.ExceptionalMainTerm
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.PerronHeight
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Relative bounds for the high-real-part zero contribution in Linnik's range

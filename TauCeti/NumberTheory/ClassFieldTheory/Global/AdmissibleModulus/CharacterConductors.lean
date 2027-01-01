@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.AdmissibleModulus.Basic
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Reciprocity
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Reciprocity
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The conductor as a least common multiple of character conductors

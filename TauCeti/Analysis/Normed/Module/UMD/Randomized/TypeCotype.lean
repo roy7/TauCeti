@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Symmetrization
+import TauCeti.Analysis.Normed.Module.UMD.Randomized.Symmetrization
 public import TauCeti.Analysis.Normed.Module.RademacherSum.TypeCotype
-public import TauCeti.Probability.Martingale.TypeCotype.OnCover
+import TauCeti.Probability.Martingale.TypeCotype.OnCover
 import TauCeti.Probability.Distributions.Rademacher.Moment
+public import TauCeti.Probability.Martingale.TypeCotype
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Basic
+import Mathlib.Probability.Moments.Variance
+import TauCeti.MeasureTheory.Group.Arithmetic
 
 /-!
 # Martingale type and cotype from randomized bounds

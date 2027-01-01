@@ -7,8 +7,9 @@ module
 
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 public import TauCeti.RepresentationTheory.SU11.Basic
-public import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
-public import TauCeti.Topology.Bases
+import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+import TauCeti.Topology.Bases
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The Borel structure of `SU(1,1)`

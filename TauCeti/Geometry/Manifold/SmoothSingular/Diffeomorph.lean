@@ -11,6 +11,7 @@ public import Mathlib.Geometry.Manifold.Diffeomorph
 public import TauCeti.Geometry.Manifold.SmoothSingular.Basic
 
 import TauCeti.Geometry.Manifold.SmoothSingular.Homotopy
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Diffeomorphism invariance of smooth singular chain comparisons

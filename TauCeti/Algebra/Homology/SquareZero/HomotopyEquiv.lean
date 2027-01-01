@@ -7,8 +7,12 @@ module
 
 public import TauCeti.Algebra.Homology.SquareZero
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
-public import TauCeti.LinearAlgebra.Graded.LinearMap
-public import TauCeti.LinearAlgebra.Graded.Shift
+import TauCeti.LinearAlgebra.Graded.LinearMap
+import TauCeti.LinearAlgebra.Graded.Shift
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Chain homotopy equivalences of modules with an endomorphism

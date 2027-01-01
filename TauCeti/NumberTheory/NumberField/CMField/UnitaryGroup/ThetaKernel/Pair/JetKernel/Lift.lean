@@ -6,12 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Dual
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.Petersson
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.Petersson
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Edge
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Lift
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.JetKernel
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Highest.Cyclic
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Definite.Harmonic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.SchurJet
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar.Product
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Rational.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.DefiniteQuotient
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
+public import TauCeti.RepresentationTheory.Compact.Haar
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.RepresentationTheory.Irreducible
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Theta lifts of a definite pair as lifts by the jet kernel

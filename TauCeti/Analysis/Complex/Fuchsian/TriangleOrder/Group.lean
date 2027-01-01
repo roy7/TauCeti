@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Polygon.Poincare
-public import TauCeti.Analysis.Complex.Fuchsian.TriangleOrder.Polygon
-public import TauCeti.Analysis.Complex.Fuchsian.TriangleOrder.Signature
+import TauCeti.Analysis.Complex.Fuchsian.Polygon.Poincare
+import TauCeti.Analysis.Complex.Fuchsian.TriangleOrder.Polygon
+import TauCeti.Analysis.Complex.Fuchsian.TriangleOrder.Signature
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Triangle.Group
 public import TauCeti.GroupTheory.TriangleGroup.Basic
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.GaussBonnet
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.HorodiscChart
+import TauCeti.Analysis.Complex.Fuchsian.FundamentalPolygon
+public import TauCeti.Analysis.Complex.Fuchsian.TriangleOrder.Basic
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.DoubleTriangle
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Tessellation
+public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Finite
+public import TauCeti.Analysis.Complex.Fuchsian.Covolume
 
 /-!
 # Hyperbolic triangle groups from reflections

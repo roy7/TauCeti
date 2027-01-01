@@ -9,7 +9,8 @@ public import Mathlib.AlgebraicGeometry.EllipticCurve.Projective.Basic
 public import Mathlib.RingTheory.FiniteType
 public import Mathlib.RingTheory.MvPolynomial.Ideal
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
-public import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Dehomogenization
+import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Dehomogenization
+public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
 
 /-!
 # The homogeneous coordinate ring of a Weierstrass curve

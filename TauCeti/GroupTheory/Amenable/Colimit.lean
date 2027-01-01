@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.Grp.Colimits
+import TauCeti.Algebra.Category.Grp.Colimits
 public import TauCeti.Algebra.Colimit.DirectLimit
-public import TauCeti.GroupTheory.Amenable.DirectedUnion
+import TauCeti.GroupTheory.Amenable.DirectedUnion
+public import TauCeti.GroupTheory.Amenable.Basic
+public import Mathlib.Algebra.Category.Grp.Basic
+public import Mathlib.CategoryTheory.Filtered.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Filtered colimits of amenable groups

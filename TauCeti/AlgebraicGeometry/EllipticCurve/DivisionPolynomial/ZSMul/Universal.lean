@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Universal
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Universal
 -- Proof-only: `Affine.sub_negY_injective`, which recovers `smulY` from its vertical gap in the
 -- induction step of `zsmul_point_eq_smulX_smulY`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.TwoTorsion
+public import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Omega
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Invariant
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.NormEDS
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Universal
 
 /-!
 # Scalar multiplication on the universal curve through the division polynomials

@@ -8,9 +8,11 @@ module
 public import TauCeti.Algebra.TypeAHeckeAlgebra.GroupAlgebra
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Basic
 public import TauCeti.RepresentationTheory.Symmetric.Symmetrizer
-public import TauCeti.RepresentationTheory.Symmetric.TableauSubgroupConjugacy
+import TauCeti.RepresentationTheory.Symmetric.TableauSubgroupConjugacy
 public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Parabolic
-public import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Young `q`-symmetrizers and `q`-antisymmetrizers in type-`A` Hecke algebras

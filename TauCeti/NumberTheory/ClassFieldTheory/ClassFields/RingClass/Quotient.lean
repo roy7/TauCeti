@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.ClassQuotient
 public import TauCeti.NumberTheory.NumberField.Global.Orders.RayClass
 import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.Conductor
 import TauCeti.NumberTheory.NumberField.Global.RayClass.Integral
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The idelic ring-class quotient of an order

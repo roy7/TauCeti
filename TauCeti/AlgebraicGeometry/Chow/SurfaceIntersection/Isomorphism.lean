@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Boundary
-public import TauCeti.LinearAlgebra.BilinearForm.Isometry.Basic
+import TauCeti.LinearAlgebra.BilinearForm.Isometry.Basic
 import TauCeti.AlgebraicGeometry.LineBundle.BaseChange
+public import Mathlib.LinearAlgebra.BilinearForm.IsometryEquiv
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The surface intersection pairing and the boundary lattice under isomorphisms

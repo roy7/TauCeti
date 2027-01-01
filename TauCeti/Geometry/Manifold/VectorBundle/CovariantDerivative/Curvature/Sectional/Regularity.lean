@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Smoothness
+import TauCeti.Analysis.InnerProductSpace.Gram.Pair
+import Mathlib.Geometry.Manifold.Algebra.Structures
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Regularity of sectional curvature

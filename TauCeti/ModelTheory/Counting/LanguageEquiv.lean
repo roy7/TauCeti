@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.Counting.Classes
-public import TauCeti.ModelTheory.Infinitary.SmallPresentation
+import TauCeti.ModelTheory.Infinitary.SmallPresentation
 public import TauCeti.ModelTheory.RelationalConfiguration.LanguageMap
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Counting countable models along a language equivalence

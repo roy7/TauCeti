@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.GroupAction.CosetRepresentation
 public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Pointed.Equivalence
 import TauCeti.AlgebraicTopology.UniversalCover.Classification.Unpointed
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Connected covers of degree `n` are the conjugacy classes of index-`n` subgroups

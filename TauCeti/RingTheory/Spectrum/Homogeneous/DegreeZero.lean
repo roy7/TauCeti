@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Units
 public import TauCeti.RingTheory.Spectrum.Homogeneous.Spectral
 import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Ideal
 import TauCeti.Topology.Spectral.SpectralMap
+import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Maps
 
 /-!
 # The homogeneous spectrum and the spectrum of the degree-zero part

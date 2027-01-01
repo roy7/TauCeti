@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.DiscreteCocycle
-public import TauCeti.RepresentationTheory.Langlands.LParameter.DenseExtension
+import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.DiscreteCocycle
+import TauCeti.RepresentationTheory.Langlands.LParameter.DenseExtension
 import TauCeti.FieldTheory.Finite.Card
 import TauCeti.Topology.Algebra.Ring.Compact
+public import TauCeti.RepresentationTheory.Langlands.LParameter.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Discretization
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.HopfAlgebra
 
 /-!
 # L-parameters on the discretized Weil group

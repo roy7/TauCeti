@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Young.Schensted.Basic
+import TauCeti.Order.Monotone.Basic
+import TauCeti.Data.List.GetD
 
 /-!
 # Dual row insertion

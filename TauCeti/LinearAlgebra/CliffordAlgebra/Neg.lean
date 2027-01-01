@@ -7,10 +7,13 @@ module
 
 public import Mathlib.LinearAlgebra.CliffordAlgebra.EvenEquiv
 public import Mathlib.LinearAlgebra.CliffordAlgebra.Grading
-public import TauCeti.LinearAlgebra.CliffordAlgebra.BaseChange.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
+import TauCeti.LinearAlgebra.CliffordAlgebra.BaseChange.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
 import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Conjugation
-import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+public import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+public import Mathlib.LinearAlgebra.CliffordAlgebra.BaseChange
+public import TauCeti.LinearAlgebra.QuadraticForm.BaseChange
+public import Mathlib.LinearAlgebra.CliffordAlgebra.Star
 
 /-!
 # The Clifford algebras of `Q` and `-Q` over a ring containing a square root of `-1`

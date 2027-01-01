@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.OfDim
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Stalk
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Stalk
 import TauCeti.RingTheory.Kaehler.MapSemilinear
 import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Rank
+public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Differentials at the stalks of the smooth locus of dimension `d`

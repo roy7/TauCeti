@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMType.Basic
 public import TauCeti.NumberTheory.NumberField.Global.InfinityType.BaseChange
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # Critical algebraic infinity types

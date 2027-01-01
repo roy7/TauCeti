@@ -12,6 +12,17 @@ public import TauCeti.LinearAlgebra.QuadraticForm.Radical
 public import TauCeti.LinearAlgebra.QuadraticForm.Representation
 import TauCeti.LinearAlgebra.QuadraticForm.Binary.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
+public import Mathlib.RingTheory.Finiteness.Prod
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+import TauCeti.LinearAlgebra.Matrix.Alternating.Basic
+import TauCeti.LinearAlgebra.Matrix.IdealEntries
+import TauCeti.LinearAlgebra.ExtendByZero
+import TauCeti.Algebra.Ring.Invertible
+public import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+public import TauCeti.LinearAlgebra.Matrix.Alternating.Basic
+public import TauCeti.LinearAlgebra.Matrix.IdealEntries
+public import TauCeti.LinearAlgebra.ExtendByZero
+public import TauCeti.Algebra.Ring.Invertible
 
 /-!
 # Isometry classes of regular quadratic forms
@@ -838,7 +849,7 @@ theorem _root_.QuadraticForm.formClass_restrict_span_singleton (Q : QuadraticFor
     (hv : Q v ≠ 0) :
     formClass (Q.restrict (K ∙ v)) (nondegenerate_restrict_span_singleton (.of_ne_zero hv)) =
       Quotient.mk (regularFormSetoid K) ⟨1, fun _ => Units.mk0 (Q v) hv⟩ := by
-  refine formClass_mk _ _ _ ⟨IsometryEquiv.symm
+  refine formClass_mk _ _ _ ⟨QuadraticMap.IsometryEquiv.symm
     { toLinearEquiv := (LinearEquiv.funUnique (Fin 1) K K).trans
         (LinearEquiv.toSpanNonzeroSingleton K V v fun h ↦ hv (by rw [h, map_zero]))
       map_app' := fun x ↦ ?_ }⟩

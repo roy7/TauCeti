@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Action
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Invariant.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Invariant.Basic
 public import TauCeti.RingTheory.Huber.Pair.Invariant
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Algebra.GroupAction.Quotient
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The orbit space of the adic spectrum

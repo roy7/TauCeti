@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Degree
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Degree
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Dual
 public import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
 -- Proof-only: `deg (id - π) = #E(𝔽_q)` and the determinants of the Frobenius pencil on torsion.
@@ -16,6 +16,12 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.BaseChange
 import TauCeti.LinearAlgebra.Matrix.Charpoly.FinTwo
 -- Proof-only: the Cayley–Hamilton theorem for `2 × 2` matrices.
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Torsion
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Determinant
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.QuadraticForm.Basic
 
 /-!
 # The characteristic polynomial of Frobenius

@@ -11,7 +11,7 @@ public import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 public import Mathlib.LinearAlgebra.FreeModule.Finite.Quotient
 public import Mathlib.LinearAlgebra.Isomorphisms
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.LinearAlgebra.LinearMap.Range
+import TauCeti.LinearAlgebra.LinearMap.Range
 
 /-!
 # Integral pairings of two lattices and their cokernels

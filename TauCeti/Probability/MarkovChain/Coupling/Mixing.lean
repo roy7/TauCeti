@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.MarkovChain.Coupling.Basic
 public import TauCeti.Probability.MarkovChain.Mixing
 import TauCeti.MeasureTheory.Measure.TotalVariation.Coupling
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Mixing bounds from Markovian couplings

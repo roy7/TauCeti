@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Demazure.Pairing
+import TauCeti.RingTheory.MvPolynomial.Demazure.Pairing
 public import Mathlib.LinearAlgebra.Determinant
 import TauCeti.LinearAlgebra.Matrix.Triangular
+import TauCeti.RingTheory.MvPolynomial.Demazure.Staircase
+import TauCeti.RingTheory.MvPolynomial.Symmetric.ArtinBasis
+public import TauCeti.RingTheory.MvPolynomial.Demazure.Perm
+import TauCeti.GroupTheory.Perm.LongestElement
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Schubert polynomials

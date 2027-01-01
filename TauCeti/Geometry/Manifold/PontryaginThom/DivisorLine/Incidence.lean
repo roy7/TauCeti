@@ -7,8 +7,13 @@ module
 
 public import TauCeti.Geometry.Manifold.PontryaginThom.DivisorLine
 public import TauCeti.Topology.FiberBundle.Pullback
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Incidence.Count
-public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Power
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Incidence.Count
+import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Power
+public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Homological
+public import TauCeti.AlgebraicTopology.Cohomology.Slant
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Local indices of the canonical section of `𝒪(Σ mᵢ Cᵢ)`

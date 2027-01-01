@@ -14,6 +14,7 @@ import TauCeti.Algebra.MvPolynomial.Lift
 import TauCeti.FieldTheory.Perfect
 import TauCeti.RingTheory.Perfect.ValuationRing
 import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.RingTheory.Perfect.IsPRadical.Basic
 
 /-!
 # The perfect affine line and its point at infinity

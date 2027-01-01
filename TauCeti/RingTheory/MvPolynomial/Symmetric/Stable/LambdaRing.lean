@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.GradedAlgebra.DirectSum
+import TauCeti.RingTheory.GradedAlgebra.DirectSum
 public import TauCeti.RingTheory.LambdaRing.Graded.Basic
 public import TauCeti.RingTheory.LambdaRing.MvPolynomial
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Adams.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Generators
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Generators
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Bialgebra
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Homogeneous
+import TauCeti.Algebra.MvPolynomial.Rename
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The λ-operations on the symmetric functions over a pre-λ ring

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Serre.Cycle.Basis
+import TauCeti.Combinatorics.Graph.Serre.Cycle.Basis
 public import TauCeti.Combinatorics.Graph.Serre.Cycle.Coordinates
 public import TauCeti.Combinatorics.Graph.Serre.Cycle.SpanningTree
 

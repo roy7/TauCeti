@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude.QuotientKernel
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Similitude
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Similitude
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Representability
 import TauCeti.Algebra.Group.Submonoid.Units
 import TauCeti.LinearAlgebra.Matrix.Congruence
+import TauCeti.LinearAlgebra.Matrix.IdealEntries
 
 /-!
 # Similitudes of a constant form commuting with constant matrices

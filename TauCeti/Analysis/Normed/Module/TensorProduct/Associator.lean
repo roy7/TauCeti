@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.TensorProduct.Completion
+import TauCeti.Analysis.Normed.Operator.Completion
 
 /-!
 # Symmetry, unit and associativity isometries of tensor norms

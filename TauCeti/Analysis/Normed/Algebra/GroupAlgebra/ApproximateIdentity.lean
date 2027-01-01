@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.Character.ApproximateUnit
+import TauCeti.Analysis.Normed.Algebra.Character.ApproximateUnit
 public import TauCeti.Analysis.Normed.Algebra.GroupAlgebra.Basic
 public import TauCeti.MeasureTheory.Group.Convolution.Kernel
-public import TauCeti.Topology.ApproximateUnit
+import TauCeti.Topology.ApproximateUnit
+import TauCeti.MeasureTheory.Group.ModularCharacter
+public import Mathlib.Topology.ApproximateUnit
+public import Mathlib.Analysis.Normed.Algebra.Spectrum
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Chosen approximate identities and characters of `L¹(G)`

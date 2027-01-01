@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
+import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
 public import Mathlib.FieldTheory.Galois.Basic
 import TauCeti.FieldTheory.Galois.PrimeDegree
 import TauCeti.NumberTheory.LocalField.Solvable
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+public import Mathlib.NumberTheory.LocalField.Basic
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.FieldTheory.PurelyInseparable.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Degree induction for finite Galois extensions of local fields

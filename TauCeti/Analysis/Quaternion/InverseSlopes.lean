@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Quaternion.QuotientDeriv
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Right quotient derivatives of inverse quaternionic functions

@@ -5,10 +5,11 @@ Authors: Jon Crall, Claude Fable 5
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Rank
+import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.LinearAlgebra.Matrix.InnerInverse
 import TauCeti.LinearAlgebra.Matrix.KernelExtension
 import TauCeti.LinearAlgebra.Matrix.Range
+public import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-!
 # Exact-rank factorizations and rank-bounded fixing products

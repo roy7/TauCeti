@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.AreaFormula.Multiplicity
-public import TauCeti.MeasureTheory.Function.MetricDerivative.ConstantSpeed
-public import TauCeti.MeasureTheory.Function.MetricDerivative.Variation
+import TauCeti.MeasureTheory.Function.AreaFormula.Multiplicity
+import TauCeti.MeasureTheory.Function.MetricDerivative.ConstantSpeed
+import TauCeti.MeasureTheory.Function.MetricDerivative.Variation
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
 import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.MeasureTheory.Measure.Subtype
+import TauCeti.Topology.MetricSpace.Arclength.Basic
+public import Mathlib.Analysis.ConstantSpeed
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The area formula for curves

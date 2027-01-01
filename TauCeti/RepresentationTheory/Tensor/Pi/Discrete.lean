@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.LocallyConstant.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Basic
-public import TauCeti.LinearAlgebra.PiTensorProduct.Basic
+import TauCeti.LinearAlgebra.PiTensorProduct.Basic
 public import TauCeti.RepresentationTheory.Tensor.Pi.Basic
 
 /-!

@@ -9,11 +9,12 @@ public import Mathlib.Algebra.BigOperators.Group.List.Basic
 public import Mathlib.Algebra.Order.Monoid.Unbundled.WithTop
 public import Mathlib.Order.Bounds.Basic
 public import TauCeti.Combinatorics.Network.Walk
-public import TauCeti.Combinatorics.Quiver.Path.LoopErasure
+import TauCeti.Combinatorics.Quiver.Path.LoopErasure
 
 import Mathlib.Data.Set.Finite.Lemmas
 import Mathlib.Data.Set.Finite.List
 import TauCeti.Combinatorics.Quiver.Path.Weight
+public import Mathlib.Combinatorics.Quiver.Path.Weight
 
 /-!
 # Weights of walks and weighted distances

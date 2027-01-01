@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.ConditionallyIID.StrongLaw
+import TauCeti.Probability.Exchangeability.ConditionallyIID.StrongLaw
 -- Non-public: the π-system criterion for weak convergence is used only inside proofs.
 import Mathlib.MeasureTheory.Measure.Portmanteau
 import Mathlib.Probability.Independence.InfinitePi
 import TauCeti.Probability.Exchangeability.ConditionallyIID.Const
+public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
+public import TauCeti.Probability.Process.EmpiricalMeasure
 
 /-!
 # The empirical measures of a conditionally i.i.d. process converge weakly

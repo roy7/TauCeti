@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.OrderOfElement
-public import TauCeti.GroupTheory.GraphOfGroups.SpanningTree
+import TauCeti.GroupTheory.GraphOfGroups.SpanningTree
 import TauCeti.GroupTheory.GraphOfGroups.BassSerre.Elliptic
+import TauCeti.GroupTheory.GTree.FixedPoint
+import TauCeti.GroupTheory.GraphOfGroups.NormalForm
+public import TauCeti.GroupTheory.GraphOfGroups.Path
+public import TauCeti.Combinatorics.Graph.Serre.SpanningTree
 
 /-!
 # Finite subgroups of the fundamental group of a graph of groups

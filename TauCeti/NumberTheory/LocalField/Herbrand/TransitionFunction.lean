@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.LocalField.Herbrand.Means
 public import TauCeti.NumberTheory.LocalField.Herbrand.SwanSlope
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.RingTheory.LocalRing.Herbrand.TransitionFunction
+import TauCeti.RingTheory.Valuation.ValuativeRel.Action
 
 /-!
 # The Herbrand function of a separable extension of local fields from its Swan slopes

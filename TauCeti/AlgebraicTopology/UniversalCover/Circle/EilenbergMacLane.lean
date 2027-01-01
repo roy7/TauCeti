@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 public import TauCeti.AlgebraicTopology.EilenbergMacLane.Basic
-public import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
-public import TauCeti.AlgebraicTopology.UniversalCover.Circle.HigherHomotopy
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.HigherHomotopy
 
 import TauCeti.AlgebraicTopology.EilenbergMacLane.HomotopyEquiv
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Circles as Eilenberg--Mac Lane spaces

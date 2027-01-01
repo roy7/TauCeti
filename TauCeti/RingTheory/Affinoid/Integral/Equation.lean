@@ -14,6 +14,7 @@ import TauCeti.RingTheory.Affinoid.MaximumModulus
 import TauCeti.RingTheory.Affinoid.MinimalPolynomial
 import TauCeti.RingTheory.Affinoid.NoetherNormalization
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UniqueFactorization
+import TauCeti.RingTheory.Affinoid.FiniteQuotient
 
 /-!
 # Integral equations attaining the spectral value

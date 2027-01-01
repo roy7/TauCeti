@@ -7,8 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.QuadraticForm.IsometryEquiv
 public import Mathlib.NumberTheory.LegendreSymbol.ZModChar
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.OddResidue.Padic
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.PadicTwo
+import TauCeti.NumberTheory.LocalField.QuadraticForm.OddResidue.Padic
+import TauCeti.NumberTheory.LocalField.QuadraticForm.PadicTwo
 public import TauCeti.NumberTheory.Padics.UnitsCharacter
 import Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic
 import TauCeti.Algebra.Group.Even
@@ -18,6 +18,10 @@ import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Descent
 import TauCeti.NumberTheory.HilbertSymbol.Binary
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.NumberTheory.Padics.Squares
+public import TauCeti.NumberTheory.HilbertSymbol.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The excess and the oddity of a nonzero `p`-adic number

@@ -8,8 +8,8 @@ module
 public import Mathlib.Data.EReal.Operations
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.Topology.Instances.EReal.Lemmas
-public import TauCeti.MeasureTheory.Measure.LowerSemicontinuousLintegral
-public import TauCeti.MeasureTheory.OptimalTransport.Coupling
+import TauCeti.MeasureTheory.Measure.LowerSemicontinuousLintegral
+import TauCeti.MeasureTheory.OptimalTransport.Coupling
 public import TauCeti.MeasureTheory.OptimalTransport.Cost.Basic
 import TauCeti.Data.EReal.Operations
 

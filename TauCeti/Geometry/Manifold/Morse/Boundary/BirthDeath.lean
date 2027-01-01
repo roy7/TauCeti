@@ -9,6 +9,10 @@ public import TauCeti.Geometry.Manifold.Morse.Boundary.Cancellation
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Signed.Refl
 public import TauCeti.Geometry.Manifold.Morse.Cerf.LocalBirth
 import TauCeti.LinearAlgebra.Finsupp.Unitriangular
+import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Endpoints
+import TauCeti.Algebra.Homology.Contraction.Linear.ChainComplex
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The chain change at a birth or a death of two critical points

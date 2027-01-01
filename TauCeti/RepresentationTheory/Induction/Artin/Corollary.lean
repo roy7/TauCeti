@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Artin.Basic
+import TauCeti.RepresentationTheory.Induction.Artin.Basic
 import Mathlib.GroupTheory.SpecificGroups.Cyclic
 import TauCeti.RepresentationTheory.CharacterTable.Determined
 import TauCeti.RepresentationTheory.CharacterTable.Galois
+public import TauCeti.RepresentationTheory.Induction.Restriction
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Artin's fixed-point corollary for rational representations

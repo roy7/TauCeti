@@ -8,6 +8,9 @@ module
 public import TauCeti.Examples.RingTheory.Perfectoid.PrimitiveUntilt.Basic
 public import TauCeti.RingTheory.Perfectoid.PrimitiveUntilt.Map
 public import TauCeti.RingTheory.Huber.Prod
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Checks for the sharp map, functoriality, quotients, and `(p)`-recovery of untilts

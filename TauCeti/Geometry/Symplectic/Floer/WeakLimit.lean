@@ -5,13 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.WeakDeriv.UniformLimit
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Basic
+import TauCeti.Analysis.Sobolev.WeakDeriv.UniformLimit
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Basic
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 import TauCeti.Geometry.Symplectic.Floer.DerivativeConvergence
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
 import TauCeti.MeasureTheory.Integral.Bochner.Convergence
+import TauCeti.Analysis.Calculus.FDeriv.Lipschitz.Limit
+import TauCeti.Analysis.Sobolev.WeakDeriv.Lipschitz
+import TauCeti.Analysis.Calculus.Rademacher
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Limits of Floer solutions solve the Floer equation almost everywhere

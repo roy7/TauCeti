@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Functor.Prelax
-public import TauCeti.CategoryTheory.Bicategory.Functor.Lax
+import TauCeti.CategoryTheory.Bicategory.Functor.Lax
+public import Mathlib.CategoryTheory.Bicategory.Functor.Lax
 
 /-!
 # Lax double functors

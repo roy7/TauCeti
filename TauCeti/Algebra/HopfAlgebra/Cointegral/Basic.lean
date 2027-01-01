@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.HopfAlgebra.FiniteDual.Basic
 public import TauCeti.Algebra.HopfAlgebra.Integral.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 public import Mathlib.LinearAlgebra.Dual.Lemmas
+import TauCeti.Algebra.Coalgebra.MulOpposite
 
 /-!
 # Cointegrals

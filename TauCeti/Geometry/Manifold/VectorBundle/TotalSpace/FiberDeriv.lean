@@ -11,6 +11,7 @@ import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
 import TauCeti.Geometry.Manifold.VectorBundle.TotalSpace.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
 import TauCeti.Topology.VectorBundle.Hom
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The derivative along the fibres of a map out of a vector bundle

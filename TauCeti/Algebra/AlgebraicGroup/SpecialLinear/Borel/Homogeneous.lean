@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Borel.ProjectiveLine
-public import TauCeti.Algebra.AlgebraicGroup.Parabolic.Homogeneous
-public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Iso
+import TauCeti.Algebra.AlgebraicGroup.Parabolic.Homogeneous
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Iso
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Borel.Parabolic
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Orbit
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Stabilizer
+public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Equivariant
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
+public import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
 
 /-!
 # Classification of proper homogeneous `SL₂`-schemes

@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Order.WithTop.Untop0
 public import Mathlib.Topology.Algebra.InfiniteSum.Group
 public import Mathlib.Topology.Algebra.Valued.ValuationTopology
 public import TauCeti.RingTheory.HahnSeries.Valuation
-public import TauCeti.RingTheory.LaurentSeries.Convergence
+import TauCeti.RingTheory.LaurentSeries.Convergence
 public import TauCeti.RingTheory.LaurentSeries.Puiseux.Basic
 public import TauCeti.RingTheory.LaurentSeries.Valuation.Basic
 

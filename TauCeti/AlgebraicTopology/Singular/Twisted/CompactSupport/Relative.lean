@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.CompactSupport.Basic
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Functoriality
+import TauCeti.AlgebraicTopology.Singular.Twisted.CompactSupport.Basic
+import TauCeti.AlgebraicTopology.Singular.Twisted.Functoriality
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Small.Relative
-public import TauCeti.Topology.Category.TopPair
+import TauCeti.Topology.Category.TopPair
+import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Relative singular homology with local coefficients has compact supports

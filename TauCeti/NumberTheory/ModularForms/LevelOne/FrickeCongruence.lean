@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Fricke.LevelOne
-public import TauCeti.NumberTheory.ModularForms.LevelOne.DeligneCongruence
+import TauCeti.NumberTheory.ModularForms.Fricke.LevelOne
+import TauCeti.NumberTheory.ModularForms.LevelOne.DeligneCongruence
 
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 import TauCeti.NumberTheory.Padics.PowerSeries.Expand
+public import TauCeti.NumberTheory.ModularForms.Fricke.Normalized
+public import TauCeti.NumberTheory.ModularForms.Degeneracy
+public import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
+public import Mathlib.NumberTheory.Padics.RingHoms
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # A level-`p` form congruent to `1` whose Fricke image is divisible by `p`

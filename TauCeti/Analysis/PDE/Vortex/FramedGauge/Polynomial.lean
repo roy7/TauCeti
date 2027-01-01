@@ -7,13 +7,16 @@ module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.RingTheory.Polynomial.DegreeLT
-public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Moduli
-public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
-public import TauCeti.RingTheory.Polynomial.SymmetricPower
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.Moduli
+import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
+import TauCeti.RingTheory.Polynomial.SymmetricPower
 import Mathlib.Algebra.Order.Chebyshev
-import TauCeti.Analysis.Polynomial.SymmetricPower
+public import TauCeti.Analysis.Polynomial.SymmetricPower
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.RingTheory.Polynomial.DegreeLT
+public import TauCeti.Analysis.PDE.Vortex.WindingPhase
+public import TauCeti.Analysis.PDE.Vortex.Symmetry
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The end-normalizing gauge of a monic polynomial

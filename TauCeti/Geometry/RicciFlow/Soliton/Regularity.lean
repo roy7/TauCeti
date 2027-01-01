@@ -6,7 +6,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.Soliton.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Hessian.Smoothness
+import TauCeti.Geometry.Manifold.Riemannian.Hessian.Smoothness
 import TauCeti.Geometry.Manifold.Riemannian.ModelSpace
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Parametrization

@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticProbability.Residues
+import TauCeti.NumberTheory.ArithmeticProbability.Residues
+public import TauCeti.Probability.Process.EmpiricalMeasure
+import TauCeti.Data.ZMod.Count
+public import Mathlib.Data.ZMod.QuotientRing
 
 /-!
 # Joint residues of a uniform positive integer modulo coprime moduli

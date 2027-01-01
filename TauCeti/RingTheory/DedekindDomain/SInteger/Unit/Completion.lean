@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Exactness
-public import TauCeti.RingTheory.DedekindDomain.SInteger.Power
+import TauCeti.RingTheory.AdicCompletion.Exactness
+import TauCeti.RingTheory.DedekindDomain.SInteger.Power
+public import Mathlib.RingTheory.DedekindDomain.SInteger
+public import Mathlib.RingTheory.AdicCompletion.Functoriality
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Adic completion of the `S`-units

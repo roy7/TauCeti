@@ -11,6 +11,16 @@ public import TauCeti.NumberTheory.DirichletCharacter.Dyadic.Classification
 public import TauCeti.NumberTheory.DirichletCharacter.Dyadic.Quadratic
 public import TauCeti.NumberTheory.DirichletCharacter.Quadratic.OddPart
 import TauCeti.NumberTheory.DirichletCharacter.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Algebra.Order.Star.Basic
+public import Mathlib.Algebra.Squarefree.Basic
+import TauCeti.NumberTheory.DirichletCharacter.Dyadic.Basic
+import TauCeti.NumberTheory.DirichletCharacter.Quadratic
+import TauCeti.NumberTheory.DirichletCharacter.Conductor
+import TauCeti.NumberTheory.MulChar.Basic
+import TauCeti.Data.ZMod.ChineseRemainder
+import TauCeti.Algebra.Ring.Idempotent.Units
 
 /-!
 # Local conductors of a quadratic Dirichlet character

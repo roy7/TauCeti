@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Orientation.Comap
+import TauCeti.Topology.VectorBundle.Orientation.Comap
 public import TauCeti.Topology.VectorBundle.Orientation.Cover
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The orientation double cover of a fibrewise isomorphism

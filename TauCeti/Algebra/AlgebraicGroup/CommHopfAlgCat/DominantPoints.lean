@@ -5,15 +5,22 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Connected.Translation
-public import TauCeti.AlgebraicGeometry.AugmentationPoint.Dense
-public import TauCeti.RingTheory.FiniteType.FaithfullyFlatPoints
-public import TauCeti.Topology.Constructible.Basic
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Connected.Translation
+import TauCeti.AlgebraicGeometry.AugmentationPoint.Dense
+import TauCeti.RingTheory.FiniteType.FaithfullyFlatPoints
+import TauCeti.Topology.Constructible.Basic
 public import Mathlib.RingTheory.Spectrum.Prime.Chevalley
 import Mathlib.RingTheory.FiniteStability
 import TauCeti.RingTheory.FiniteType.AlgHom
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Dominant affine group morphisms on algebraically closed points

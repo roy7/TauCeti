@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.IntegralMatrix
-public import TauCeti.LinearAlgebra.Matrix.UnipotentCommutator
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.IntegralMatrix
+import TauCeti.LinearAlgebra.Matrix.UnipotentCommutator
+public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Basic
 
 /-!
 # Adjacent-root nested commutators in the full type-D spin carrier

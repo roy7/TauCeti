@@ -9,6 +9,9 @@ import TauCeti.NumberTheory.PrimitivePrimeDivisors.Zsigmondy
 import TauCeti.NumberTheory.PrimitivePrimeDivisors.Estimates
 import TauCeti.NumberTheory.PrimitivePrimeDivisors.SmallExponents
 import Mathlib.Tactic.NormNum.Prime
+import TauCeti.NumberTheory.PrimitivePrimeDivisors.Order
+import TauCeti.Data.Nat.Prime.Basic
+import TauCeti.Data.Nat.Pow
 
 /-!
 # Checks for the Bang–Zsigmondy theorem

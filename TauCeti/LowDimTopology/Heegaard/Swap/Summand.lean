@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Heegaard.Summand
-public import TauCeti.LowDimTopology.Heegaard.Swap.Basic
+import TauCeti.LowDimTopology.Heegaard.Swap.Basic
 
 /-!
 # Exchanging `α` and `β`, curve homology and the `ε`-classes

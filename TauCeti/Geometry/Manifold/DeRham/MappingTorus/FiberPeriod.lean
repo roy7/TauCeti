@@ -14,6 +14,10 @@ import TauCeti.Algebra.Order.Floor.Ring
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.AddCircle
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Cylinder.Reflection
 import TauCeti.Geometry.Manifold.SmoothSingular.Torus
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # The fiber period of a mapping torus and the area transgression of seamed paths

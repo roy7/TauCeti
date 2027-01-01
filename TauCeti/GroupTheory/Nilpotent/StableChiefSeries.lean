@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Nilpotent
+import TauCeti.GroupTheory.Nilpotent
 public import TauCeti.GroupTheory.NormalSubgroup.StableChiefSeries
+import TauCeti.GroupTheory.Commutator.Basic
+public import Mathlib.GroupTheory.Nilpotent
 
 /-!
 # Chief series of nilpotent groups with operators are central

@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.CyclicQuotient
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.GraphOrientation
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Affine.Tree
+import TauCeti.RepresentationTheory.Quiver.Preprojective.CyclicQuotient
+import TauCeti.RepresentationTheory.Quiver.Preprojective.GraphOrientation
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Affine.Tree
 
 import TauCeti.RepresentationTheory.Quiver.Preprojective.Cycle
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Basic
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Grading
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Positive-degree cyclic classes of non-Dynkin preprojective algebras

@@ -8,13 +8,14 @@ module
 public import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 public import Mathlib.LinearAlgebra.Dimension.Constructions
 public import Mathlib.LinearAlgebra.Matrix.ToLin
-public import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
+import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
 import TauCeti.Data.Finsupp.Interval
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.LinearAlgebra.Basis.QuotientSpan
 import TauCeti.LinearAlgebra.Submodule.Quotient
 import TauCeti.RingTheory.MvPolynomial.Basic
 import TauCeti.RingTheory.MvPolynomial.Ideal
+public import Mathlib.Algebra.MvPolynomial.Basic
 
 /-!
 # The monomial basis of a truncated polynomial algebra

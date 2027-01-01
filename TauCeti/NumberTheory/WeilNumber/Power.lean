@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.WeilNumber.Weight.Decomposition
+import TauCeti.NumberTheory.WeilNumber.Weight.Decomposition
 public import TauCeti.NumberTheory.WeilNumber.Weight.IotaDecomposition
 
 import TauCeti.LinearAlgebra.Charpoly.Aeval.Basic
+import TauCeti.LinearAlgebra.Eigenspace.RootsFactor
 
 /-!
 # Weights under a finite extension of the base field

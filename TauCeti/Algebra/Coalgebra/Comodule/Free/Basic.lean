@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Cat
-public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Finite
+import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Finite
 import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
 import Mathlib.LinearAlgebra.TensorProduct.Projective
 import TauCeti.Algebra.HopfAlgebra.FiniteDual.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Basis
+public import Mathlib.RingTheory.Coalgebra.Convolution
 
 /-!
 # Free comodules over a finite projective coalgebra

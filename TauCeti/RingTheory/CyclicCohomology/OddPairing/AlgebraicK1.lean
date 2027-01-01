@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable
-public import TauCeti.RingTheory.CyclicCohomology.OddPairing.Invariance
+import TauCeti.RingTheory.CyclicCohomology.OddPairing.Invariance
+public import TauCeti.RingTheory.CyclicCohomology.OddPairing.Basic
 
 /-!
 # The odd pairing of cyclic cohomology with algebraic `K₁`

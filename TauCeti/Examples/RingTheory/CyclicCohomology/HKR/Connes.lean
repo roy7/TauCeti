@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.AlgebraMap
-public import TauCeti.RingTheory.CyclicCohomology.Normalized.HKR.Connes
+import TauCeti.RingTheory.CyclicCohomology.Normalized.HKR.Connes
+public import TauCeti.RingTheory.CyclicCohomology.Normalized.Antisymmetrization
 
 /-!
 # Connes' operator on `HH_0` of a polynomial ring

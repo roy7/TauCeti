@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Sl2.Exponents
-public import TauCeti.Algebra.Lie.SpecialLinear.Root.Base
+import TauCeti.Algebra.Lie.SpecialLinear.Root.Base
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Number
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Bases
+public import TauCeti.Algebra.Lie.SpecialLinear.Character
+public import TauCeti.Algebra.Lie.GeneralLinear.Radical
+public import Mathlib.Algebra.Lie.CartanCriterion
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The exponents of `sl (Fin (r + 1))`

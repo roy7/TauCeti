@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Smooth
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Smooth
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Weight
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.PoincareDual
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.OrbitTorus.NormalFrame
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.SymplecticOrientation
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.PoincareDual
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.OrbitTorus.NormalFrame
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.SymplecticOrientation
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.FramedTorus
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.EmbeddedTorus
+import TauCeti.Geometry.Symplectic.Manifold.Torus.RiemannSurface
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.PeriodicTorus
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Orientation
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Homological
+public import TauCeti.Geometry.Manifold.Orientation.AddCircle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Orbit tori are square-zero tori for the orientation by `J`

@@ -6,8 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Stallings.Folded
-public import TauCeti.GroupTheory.GraphOfGroups.Rank
+import TauCeti.GroupTheory.GraphOfGroups.Rank
 public import Mathlib.GroupTheory.FreeGroup.IsFreeGroup
+import TauCeti.GroupTheory.FreeGroup.Rank
+public import TauCeti.GroupTheory.GraphOfGroups.Presentation
+public import TauCeti.Combinatorics.Graph.Serre.Path.SpanningTree
+public import Mathlib.GroupTheory.Rank
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Spanning-tree bases of folded labelled graphs

@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.OrthogonalGroup
-public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Operations
-public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Group
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Operations
+import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Group
 public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Reflection
 public import TauCeti.LinearAlgebra.IntegralLattice.Unimodular
 import TauCeti.LinearAlgebra.QuadraticForm.Prod
+public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Quadratic
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The action of the isometry group on the discriminant form

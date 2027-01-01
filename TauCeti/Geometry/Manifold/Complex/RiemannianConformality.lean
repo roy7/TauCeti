@@ -15,6 +15,7 @@ import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Geometry.Manifold.Complex.Chart
 import TauCeti.Geometry.Manifold.Complex.Orientation.Determinant
 import TauCeti.Geometry.Manifold.MFDeriv.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Metric conformality on Riemann surfaces

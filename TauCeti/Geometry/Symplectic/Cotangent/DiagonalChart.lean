@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Ring.CayleyChart
-public import TauCeti.LinearAlgebra.Prod.Diagonal
+import TauCeti.Algebra.Ring.CayleyChart
+import TauCeti.LinearAlgebra.Prod.Diagonal
 public import TauCeti.Geometry.Symplectic.Cotangent.Basic
 public import TauCeti.Geometry.Symplectic.Duality
 public import TauCeti.Geometry.Symplectic.Prod.Basic
-public import TauCeti.Geometry.Symplectic.Rescale
-public import TauCeti.Geometry.Symplectic.SymplecticTransport
+import TauCeti.Geometry.Symplectic.Rescale
+import TauCeti.Geometry.Symplectic.SymplecticTransport
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The linear diagonal chart and the Cayley transform of linear symplectic maps

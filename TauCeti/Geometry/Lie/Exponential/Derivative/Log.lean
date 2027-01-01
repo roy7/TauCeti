@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Exponential.LocalInverse
+import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
 
 /-!
 # Derivatives involving the local Lie logarithm

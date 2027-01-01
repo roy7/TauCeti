@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Exponential
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Exponential
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
 import Mathlib.Topology.Connected.Clopen
 import TauCeti.Topology.FiberBundle.Separation
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Isometries are determined by their first-order data

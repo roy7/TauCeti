@@ -9,6 +9,7 @@ public import TauCeti.MeasureTheory.Integral.Kernel.Duhamel
 public import TauCeti.Probability.StochasticHeatEquation.WickOrdered.Basic
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.MeasureTheory.Measure.Prod
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Wick-ordered mild solutions for a convolution kernel

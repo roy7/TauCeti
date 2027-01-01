@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.GenericPoint
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.GenericPoint
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.TautologicalPoint
 
 /-!
 # Translation moves the tautological point of Frobenius by the translating point

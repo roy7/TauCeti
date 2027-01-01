@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Cell.Annulus
+import TauCeti.Geometry.Manifold.Morse.Cell.Annulus
 public import TauCeti.Geometry.Manifold.Morse.Cell.Comparison
 import Mathlib.Topology.Homotopy.Affine
 import TauCeti.AlgebraicTopology.Disk.Reattachment
 import TauCeti.Topology.Homotopy.Homotopic.Rel
 import TauCeti.Topology.MetricSpace.Pseudo.Lemmas
 import TauCeti.Topology.UnitInterval.Basic
+import TauCeti.Geometry.Manifold.Morse.Cell.Attachment
+import TauCeti.Geometry.Manifold.Morse.Deformation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Changing the width of Morse attaching maps and cell attachments

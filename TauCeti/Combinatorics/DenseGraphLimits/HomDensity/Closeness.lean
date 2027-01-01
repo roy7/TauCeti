@@ -11,6 +11,7 @@ import TauCeti.Probability.UniformSampling
 import TauCeti.Data.Fintype.Card.Embedding
 import Mathlib.Data.Nat.Choose.Basic
 import Mathlib.Tactic.Linarith
+import TauCeti.Combinatorics.SimpleGraph.Counting
 
 /-!
 # Closeness of the two finite homomorphism densities

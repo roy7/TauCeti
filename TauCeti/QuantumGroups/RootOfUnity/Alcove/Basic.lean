@@ -7,10 +7,11 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.DualCoxeterNumber
 public import TauCeti.LinearAlgebra.RootSystem.HighestRoot.Short
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
 import TauCeti.LinearAlgebra.RootSystem.CorootKer
 import TauCeti.LinearAlgebra.RootSystem.Opposition.BasedAut
 import TauCeti.LinearAlgebra.RootSystem.Weyl.DominantIntegral
+import TauCeti.LinearAlgebra.RootSystem.Reduced
 
 /-!
 # The level-`ℓ` alcove of a root system

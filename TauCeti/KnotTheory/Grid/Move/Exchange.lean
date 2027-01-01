@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.CrossingChange.Basic
-public import TauCeti.KnotTheory.Grid.Move.Stabilization
-public import TauCeti.KnotTheory.Grid.Move.Transpose
+import TauCeti.KnotTheory.Grid.Move.Stabilization
+import TauCeti.KnotTheory.Grid.Move.Transpose
 
 import TauCeti.Logic.Equiv.Fin.Rotate
+public import TauCeti.KnotTheory.Grid.Move.Basic
 
 /-!
 # Exchanging adjacent grid segments with a common endpoint

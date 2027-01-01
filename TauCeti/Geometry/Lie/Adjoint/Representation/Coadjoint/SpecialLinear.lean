@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.SpecialLinear.Basic
+import TauCeti.Geometry.Lie.SpecialLinear.Basic
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
 public import TauCeti.RepresentationTheory.Stabilizer
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.LocallyClosed
@@ -13,6 +13,11 @@ import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.NilpotentOrbitFinTwo
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
 import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
 import TauCeti.Topology.Algebra.Module.ModuleTopology
+public import TauCeti.Geometry.Manifold.Instances.SpecialLinearGroup
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Coadjoint orbits of the real special linear group

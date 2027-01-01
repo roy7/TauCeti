@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Partition.Cover
+import TauCeti.Order.Partition.Cover
 public import TauCeti.Order.Partition.Lattice
 
 /-!

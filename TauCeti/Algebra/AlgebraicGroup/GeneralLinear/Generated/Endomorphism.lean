@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Generated.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Functor
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Endomorphisms of a generated subgroup scheme of `GLₙ` on matrix points

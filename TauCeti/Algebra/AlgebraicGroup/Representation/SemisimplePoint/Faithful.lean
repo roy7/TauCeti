@@ -6,7 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Naturality
+import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Naturality
+public import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Detecting semisimple points in a faithful representation

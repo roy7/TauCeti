@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.Conjugation
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.PrimaryClass
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.Conjugation
+import TauCeti.NumberTheory.NumberField.Cyclotomic.PrimaryClass
+public import TauCeti.NumberTheory.NumberField.Cyclotomic.ClassGroupAction
+public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RayClassField
+public import TauCeti.NumberTheory.Padics.TensorPrimaryComponent
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Arithmetic Artin reciprocity on p-adic class tensors

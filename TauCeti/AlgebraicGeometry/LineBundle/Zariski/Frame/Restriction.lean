@@ -5,9 +5,14 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Zariski.Frame.Pullback
-public import TauCeti.AlgebraicGeometry.LineBundle.Zariski.Frame.Pushforward
+import TauCeti.AlgebraicGeometry.LineBundle.Zariski.Frame.Pullback
+import TauCeti.AlgebraicGeometry.LineBundle.Zariski.Frame.Pushforward
 public import TauCeti.AlgebraicGeometry.BaseChangeSection
+public import TauCeti.AlgebraicGeometry.LineBundle.Zariski.Frame.Torsor
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Restrict
+public import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+public import TauCeti.CategoryTheory.Sites.LocallyBijective
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Restriction of frames along a section

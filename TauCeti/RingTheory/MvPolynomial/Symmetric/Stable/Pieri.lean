@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.Interlacing
+import TauCeti.Combinatorics.Young.Interlacing
 public import TauCeti.Combinatorics.Young.VerticalStrip
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.JacobiTrudi
 import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Pieri
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The Pieri rules in the symmetric functions and their `ω`-duality

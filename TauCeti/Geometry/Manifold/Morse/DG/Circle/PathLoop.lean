@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.Circle.LoopChain
+import TauCeti.Geometry.Manifold.Morse.DG.Circle.LoopChain
 import TauCeti.AlgebraicTopology.UniversalCover.Circle.EilenbergMacLane
 import TauCeti.Topology.Homotopy.HomotopyGroup.Homotopy
+public import TauCeti.Geometry.Manifold.Morse.DG.Circle.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The path-loop fibration of the circle in DG Morse homology

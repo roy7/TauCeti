@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.Basic
+import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.Basic
 import TauCeti.Algebra.BigOperators.Fin
+public import TauCeti.Geometry.Manifold.Riemannian.Energy
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Acceleration
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.Prod
 
 /-!
 # First variation of energy for curves with corners

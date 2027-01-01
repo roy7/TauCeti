@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.TestFunction.ChangeOfVariables
-public import TauCeti.Analysis.Distribution.TensorProduct
-public import TauCeti.Analysis.Distribution.Gluing
-public import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
+import TauCeti.Analysis.Distribution.TensorProduct
+import TauCeti.Analysis.Distribution.Gluing
+import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
 public import TauCeti.Analysis.Calculus.Taylor.Polynomial
 import TauCeti.Analysis.Distribution.TestFunction.Integral
 import TauCeti.Analysis.Calculus.FDeriv.Basic
@@ -19,6 +19,7 @@ import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 import TauCeti.Topology.Algebra.Module.Equiv.Prod
 import Mathlib.Analysis.LocallyConvex.HahnBanach
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 
 /-!
 # Integration of test functions over the fibres of a submersion

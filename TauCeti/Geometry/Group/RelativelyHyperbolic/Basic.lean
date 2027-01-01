@@ -12,6 +12,8 @@ public import TauCeti.GroupTheory.GroupAction.Stabilizer.Infinite
 import Mathlib.Algebra.Group.Shrink
 import Mathlib.Algebra.Module.PUnit
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+import TauCeti.Combinatorics.SimpleGraph.Cayley.Basic
+import TauCeti.Algebra.Group.Subgroup.Conjugates
 
 /-!
 # Relatively hyperbolic groups

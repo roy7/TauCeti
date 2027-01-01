@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.MeanValue.DescentDirection
-public import TauCeti.Analysis.Matrix.Nuclear
+import TauCeti.Analysis.Calculus.MeanValue.DescentDirection
+import TauCeti.Analysis.Matrix.Nuclear
+public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.KyFan
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Steepest descent for real matrices under the spectral norm

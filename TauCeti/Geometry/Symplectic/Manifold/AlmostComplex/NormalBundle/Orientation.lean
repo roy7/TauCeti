@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Riemannian
+import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Riemannian
 public import TauCeti.Geometry.Symplectic.Manifold.Orientation
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The complex orientation along an embedded pseudoholomorphic curve

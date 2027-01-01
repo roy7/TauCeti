@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassNumberOne.FourthPowerCubic
+import TauCeti.NumberTheory.ClassNumberOne.FourthPowerCubic
 import Mathlib.Algebra.QuadraticAlgebra.Int
 import Mathlib.RingTheory.Int.Basic
 import Mathlib.RingTheory.Prime
 import TauCeti.Algebra.QuadraticAlgebra.Discriminant
 import TauCeti.NumberTheory.NumberField.Quadratic.ClassNumber
+public import TauCeti.RingTheory.Polynomial.Tschirnhaus
+import Mathlib.Algebra.Ring.IsFormallyReal
 
 /-!
 # The integer points of the Heegner quartic `y² = 2u(u³ + 1)`

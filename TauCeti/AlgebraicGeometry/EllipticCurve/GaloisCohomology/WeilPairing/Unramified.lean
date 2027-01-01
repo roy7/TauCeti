@@ -7,9 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Isogeny.Unramified
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Local
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.Unramified
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.Unramified
 import TauCeti.Algebra.Group.Subgroup.Ker
 import TauCeti.GroupTheory.OrderOfElement.Cauchy
+public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Unramified local Tate duality for elliptic torsion and isogeny kernels

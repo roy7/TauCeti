@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
+public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Adjoint mates for explicit exact pairings

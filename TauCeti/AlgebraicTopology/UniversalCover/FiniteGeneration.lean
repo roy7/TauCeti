@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Finiteness
-public import TauCeti.AlgebraicTopology.UniversalCover.Action
+import TauCeti.AlgebraicTopology.UniversalCover.Action
 import TauCeti.Topology.Covering.FiniteGeneration
+public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
 
 /-!
 # Finite generation of the fundamental group of a compact space

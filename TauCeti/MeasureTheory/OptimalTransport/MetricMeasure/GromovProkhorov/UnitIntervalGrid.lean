@@ -9,6 +9,7 @@ public import TauCeti.MeasureTheory.Constructions.UnitInterval
 public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovProkhorov
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric
 
 /-!
 # Uniform grids converge in Gromov–Prokhorov distance

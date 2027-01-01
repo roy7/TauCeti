@@ -9,6 +9,11 @@ public import TauCeti.AlgebraicTopology.Cohomology.FilteredSpace
 public import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Homotopy
 import TauCeti.Algebra.Homology.Embedding.HomotopyEquiv
+import TauCeti.Algebra.Homology.SpectralSequence.Comparison
+public import Mathlib.Algebra.Homology.Embedding.ExtendHomotopy
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Homotopy invariance of the cohomology spectral sequence of a filtered space

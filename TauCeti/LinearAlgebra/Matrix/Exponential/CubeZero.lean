@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Matrix.Basic
-public import TauCeti.RingTheory.Nilpotent.Exp.CubeZero
+import TauCeti.RingTheory.Nilpotent.Exp.CubeZero
 
 /-!
 # Matrix exponentials with vanishing cube preserving a bilinear form

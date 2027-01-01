@@ -12,7 +12,7 @@ public import Mathlib.GroupTheory.Subgroup.Centralizer
 import Mathlib.GroupTheory.GroupAction.Quotient
 import Mathlib.Tactic.Group
 import TauCeti.Algebra.Group.Subgroup.Ker
-import TauCeti.Algebra.Group.Subgroup.Map
+public import TauCeti.Algebra.Group.Subgroup.Map
 public import TauCeti.Algebra.Group.Subgroup.Normalizer
 import TauCeti.GroupTheory.Coset.Fiber
 import TauCeti.GroupTheory.GroupAction.Quotient.Basic

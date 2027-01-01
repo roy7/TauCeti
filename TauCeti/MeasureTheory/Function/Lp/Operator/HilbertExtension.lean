@@ -21,6 +21,9 @@ import TauCeti.Probability.Distributions.Gaussian.LpSpan
 import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Product
 import TauCeti.Probability.Distributions.Gaussian.Transforms
 import TauCeti.Probability.HasLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hilbert-valued extensions of operators between scalar Lebesgue spaces

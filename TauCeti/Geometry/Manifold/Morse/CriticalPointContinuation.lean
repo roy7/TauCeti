@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Hessian
-public import TauCeti.Geometry.Manifold.Morse.ModelTransport
+import TauCeti.Geometry.Manifold.Morse.Hessian
+import TauCeti.Geometry.Manifold.Morse.ModelTransport
 import TauCeti.Analysis.Calculus.Morse.CriticalPointContinuation
+public import TauCeti.Geometry.Manifold.Morse.Index
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Continuation of nondegenerate critical points on manifolds

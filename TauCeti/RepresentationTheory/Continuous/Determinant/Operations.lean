@@ -7,9 +7,11 @@ module
 
 public import TauCeti.RepresentationTheory.Continuous.Determinant.Basic
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Operations
-public import TauCeti.LinearAlgebra.Determinant.ConstantRank
-public import TauCeti.LinearAlgebra.Determinant.Projective.Operations
-public import TauCeti.LinearAlgebra.Determinant.Projective.TensorProduct
+import TauCeti.LinearAlgebra.Determinant.ConstantRank
+import TauCeti.LinearAlgebra.Determinant.Projective.Operations
+import TauCeti.LinearAlgebra.Determinant.Projective.TensorProduct
+public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Determinant characters of restrictions, sums, twists, duals and tensor products

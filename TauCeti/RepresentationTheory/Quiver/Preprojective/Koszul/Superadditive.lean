@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-public import TauCeti.Algebra.Order.BigOperators.WeightedGrowth
+import TauCeti.Algebra.Order.BigOperators.WeightedGrowth
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.HilbertSeries.Basic
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.Resolution
-public import TauCeti.RepresentationTheory.Quiver.Symmetrify
+import TauCeti.RepresentationTheory.Quiver.Symmetrify
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Koszul.Complex
+import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 /-!
 # Koszulity of preprojective algebras over quivers with superadditive weights

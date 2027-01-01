@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.Unitary
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.Unitary
 public import TauCeti.MeasureTheory.Function.LpSection.WithDensity
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Changing the density of the realization of an operator on a vector bundle

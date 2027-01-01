@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Renewal.Restart.Basic
-public import TauCeti.Probability.Renewal.Excess.Memoryless
-public import TauCeti.Probability.Renewal.UnusedTail
+import TauCeti.Probability.Renewal.Excess.Memoryless
+import TauCeti.Probability.Renewal.UnusedTail
 public import Mathlib.Probability.IdentDistribIndep
 import TauCeti.Probability.Renewal.Exponential.Independence
 import TauCeti.Probability.Independence.Basic
 import TauCeti.Probability.Process.PathLaw.Basic
+import TauCeti.Probability.Renewal.Exponential.Basic
+import TauCeti.Probability.Distributions.Exponential.Basic
+public import Mathlib.Probability.Distributions.Poisson.Basic
+public import Mathlib.Probability.Distributions.Exponential
 
 /-!
 # Restarting exponential renewals

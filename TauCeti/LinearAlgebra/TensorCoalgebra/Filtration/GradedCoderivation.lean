@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Filtration
+import TauCeti.LinearAlgebra.TensorCoalgebra.Filtration
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Brace
-public import TauCeti.LinearAlgebra.TensorCoalgebra.GradedCoderivation
+import TauCeti.LinearAlgebra.TensorCoalgebra.GradedCoderivation
 
 /-!
 # Tensor-length bounds for graded coderivations

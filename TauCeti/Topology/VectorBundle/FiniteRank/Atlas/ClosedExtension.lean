@@ -13,6 +13,7 @@ import Mathlib.Topology.UrysohnsLemma
 import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Chart
 import TauCeti.Topology.VectorBundle.FiniteRank.ClosedExtension
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Extending bundle morphisms and isomorphisms from a closed subspace

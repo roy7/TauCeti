@@ -10,7 +10,7 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stability.Injectiv
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stability.Surjective
 import TauCeti.GroupTheory.Abelianization.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unique
-import TauCeti.Logic.Equiv.Set
+public import TauCeti.Logic.Equiv.Set
 
 /-!
 # General linear stability theorems and finite-rank descriptions of `K₁`

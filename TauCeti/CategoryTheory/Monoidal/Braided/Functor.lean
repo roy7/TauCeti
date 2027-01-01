@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Monoidal.Braided.Basic
 public import Mathlib.CategoryTheory.Monoidal.NaturalTransformation
-public import TauCeti.CategoryTheory.Core
+import TauCeti.CategoryTheory.Core
 
 /-!
 # The category and groupoid of strong braided monoidal functors

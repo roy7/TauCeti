@@ -7,9 +7,10 @@ module
 
 public import Mathlib.FieldTheory.Perfect
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
-public import TauCeti.Algebra.CharP.Frobenius.Basic
+import TauCeti.Algebra.CharP.Frobenius.Basic
 public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.CharacterMap
 import TauCeti.Algebra.Group.End
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Frobenius on the points of a Chevalley datum

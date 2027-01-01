@@ -8,7 +8,11 @@ module
 public import Mathlib.CategoryTheory.Sites.LocalSite
 import Mathlib.CategoryTheory.Monad.Adjunction
 import Mathlib.Topology.Sheaves.SheafCondition.Sites
-public import TauCeti.Topology.Sheaves.Stalks.ConstantSheaf
+import TauCeti.Topology.Sheaves.Stalks.ConstantSheaf
+import TauCeti.CategoryTheory.Sites.ConstantSheaf
+public import Mathlib.Topology.Sheaves.Stalks
+import Mathlib.Tactic.NormNum.Ineq
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Sheaves on an indiscrete space

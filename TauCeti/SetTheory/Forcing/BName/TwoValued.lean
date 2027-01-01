@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.SetTheory.ZFSet
-public import TauCeti.SetTheory.Forcing.BName.Check
+import TauCeti.ModelTheory.SetTheory.ZFSet
+import TauCeti.SetTheory.Forcing.BName.Check
 public import TauCeti.SetTheory.Forcing.BName.FilterQuotient
 public import TauCeti.SetTheory.Forcing.BName.Separated
+import TauCeti.Order.PrimeIdeal
 
 /-!
 # The two-valued universe of names is the universe of sets

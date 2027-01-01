@@ -10,6 +10,8 @@ public import TauCeti.Probability.RandomSums.CoefficientLaw
 public import TauCeti.Analysis.Normed.Module.RademacherSum.Kahane
 import TauCeti.Analysis.Normed.Module.GaussianSum.CentralLimit
 import TauCeti.Probability.RandomSums.MomentBound.Rademacher
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Positive moment multipliers for real random sums

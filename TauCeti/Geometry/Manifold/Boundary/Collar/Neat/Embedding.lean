@@ -12,6 +12,8 @@ import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Neat embeddings of collared manifolds

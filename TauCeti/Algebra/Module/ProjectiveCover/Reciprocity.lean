@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ProjectiveCover.Length
-public import TauCeti.Algebra.Module.Injective.Envelope.Multiplicity
+import TauCeti.Algebra.Module.ProjectiveCover.Length
+import TauCeti.Algebra.Module.Injective.Envelope.Multiplicity
+public import TauCeti.Algebra.Module.Injective.Envelope.Basic
+public import TauCeti.Algebra.Module.ProjectiveCover.Basic
+public import TauCeti.RingTheory.CompositionSeries.Multiplicity
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Weighted Cartan reciprocity

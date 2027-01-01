@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Combinatorics.PermutationTriple.Passport.BranchPoints
 public import TauCeti.Combinatorics.PermutationTriple.Passport.Enumeration
-public import TauCeti.Combinatorics.PermutationTriple.Passport.GeneratingCount
+import TauCeti.Combinatorics.PermutationTriple.Passport.GeneratingCount
 public import TauCeti.Combinatorics.PermutationTriple.Passport.Label
 public import TauCeti.Combinatorics.PermutationTriple.Examples
 import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Cyclic
 -- Kernel computation of cycle partitions needs the unexposed cycle-factor implementation.
 import all Mathlib.GroupTheory.Perm.Cycle.Factors
+public import TauCeti.Combinatorics.PermutationTriple.GeneratingCount
 
 /-!
 # Examples of passports and their enumeration

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.GroupWithZero.NonZeroDivisors
 public import Mathlib.Algebra.MonoidAlgebra.Basic
-public import TauCeti.Algebra.Group.Finsupp
+import TauCeti.Algebra.Group.Finsupp
 
 /-!
 # Additive units of monoid algebras

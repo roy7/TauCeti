@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Triangulable.Vertices
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Complement
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Vertex
+import TauCeti.Topology.Triangulable.Vertices
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Complement
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Vertex
+public import TauCeti.Topology.Triangulable.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Compact
+public import TauCeti.Topology.CWComplex.Classical.FiniteCWType
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Finite punctures of compact triangulable spaces

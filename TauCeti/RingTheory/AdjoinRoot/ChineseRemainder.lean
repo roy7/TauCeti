@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.AdjoinRoot
 import TauCeti.RingTheory.AdjoinRoot.Basic
-import TauCeti.RingTheory.Ideal.Quotient.ChineseRemainder
+public import TauCeti.RingTheory.Ideal.Quotient.ChineseRemainder
 
 /-!
 # Chinese remainder decompositions for polynomial quotients

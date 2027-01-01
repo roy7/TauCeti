@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.HomotopyInvariance
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Gluing
-public import TauCeti.AlgebraicTopology.Singular.Cubical.TotallyDisconnected
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.HomotopyInvariance
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Gluing
+import TauCeti.AlgebraicTopology.Singular.Cubical.TotallyDisconnected
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
+public import Mathlib.Geometry.Manifold.ChartedSpace
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Analysis.Normed.Module.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Cubical homology relative to a totally disconnected subspace

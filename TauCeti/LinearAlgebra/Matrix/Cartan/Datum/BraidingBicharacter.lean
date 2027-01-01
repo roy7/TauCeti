@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.DegreeWeight
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.WeightForm.Basic
 
 import TauCeti.Algebra.Group.AddChar.Finsupp
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Bicharacters for the braiding of finite-dimensional type-1 modules

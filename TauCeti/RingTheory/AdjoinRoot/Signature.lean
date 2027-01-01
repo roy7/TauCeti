@@ -8,9 +8,11 @@ module
 public import Mathlib.FieldTheory.IsRealClosed.Real
 public import Mathlib.RingTheory.AdjoinRoot
 public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Defs
-public import TauCeti.RingTheory.Trace.RealAlgebra
+import TauCeti.RingTheory.Trace.RealAlgebra
 import TauCeti.LinearAlgebra.QuadraticForm.Signature
 import TauCeti.RingTheory.AdjoinRoot.Basic
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+public import Mathlib.RingTheory.Trace.Defs
 
 /-!
 # Signatures of the trace forms of `ℝ[X] ⧸ (p)`

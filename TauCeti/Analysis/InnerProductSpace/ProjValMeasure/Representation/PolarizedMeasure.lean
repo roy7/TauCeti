@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
-public import TauCeti.Analysis.InnerProductSpace.PolarizedMeasure
+import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
+import TauCeti.Analysis.InnerProductSpace.PolarizedMeasure
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Representation.DiagonalMeasure
-public import TauCeti.MeasureTheory.VectorMeasure.Uniqueness
-public import TauCeti.MeasureTheory.VectorMeasure.WithDensity
+import TauCeti.MeasureTheory.VectorMeasure.Uniqueness
+import TauCeti.MeasureTheory.VectorMeasure.WithDensity
+import TauCeti.MeasureTheory.VectorMeasure.Variation.Regular
+import TauCeti.MeasureTheory.VectorMeasure.ScalarIntegral
+public import Mathlib.MeasureTheory.VectorMeasure.Integral
+import TauCeti.MeasureTheory.Measure.Regular
+import TauCeti.MeasureTheory.Integral.ContinuousMap
+public import Mathlib.MeasureTheory.Measure.Complex
+public import Mathlib.MeasureTheory.VectorMeasure.WithDensity
 
 /-!
 # Polarized complex measures of a continuous-function representation

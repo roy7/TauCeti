@@ -10,7 +10,7 @@ public import Mathlib.LinearAlgebra.Matrix.Block
 import TauCeti.LinearAlgebra.Matrix.Triangular
 import TauCeti.LinearAlgebra.Pi
 
-public import TauCeti.Data.Matrix.Basic
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Triangular matrix coordinates

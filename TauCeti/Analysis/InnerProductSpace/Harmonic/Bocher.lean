@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.DivergenceTheorem.Ball
+import TauCeti.MeasureTheory.Integral.DivergenceTheorem.Ball
 public import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Smul
 import TauCeti.Analysis.Calculus.Gradient
@@ -18,6 +18,10 @@ import TauCeti.Analysis.Normed.MulAction
 import TauCeti.Analysis.PDE.Harnack.Basic
 import TauCeti.Analysis.PDE.PoissonIntegral.Ball
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Isometry
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.MeasureTheory.Constructions.HaarToSphere
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Bôcher's theorem on isolated singularities of harmonic functions

@@ -10,10 +10,14 @@ public import Mathlib.LinearAlgebra.Basis.Defs
 public import Mathlib.LinearAlgebra.Matrix.Module
 public import Mathlib.Topology.Instances.Matrix
 public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Contragredient
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.ContinuousLift
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.ContinuousLift
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import Mathlib.LinearAlgebra.FreeModule.Basic
 import Mathlib.RingTheory.Finiteness.Cardinality
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Module
+public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Twisting modules over the completed group algebra by a matrix representation

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Golay.Roots
+import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Golay.Roots
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.HalfLattice
-public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Minimum
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Minimum
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The two even overlattices of index two of Golay Construction B

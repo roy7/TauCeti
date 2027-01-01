@@ -5,8 +5,9 @@ Authors: Bastiaan J Braams
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Bessel.J.Basic
+import TauCeti.Analysis.SpecialFunctions.Bessel.J.Basic
 import TauCeti.Analysis.SpecialFunctions.Struve.AngerWeber.Series
+public import Mathlib.Analysis.SpecialFunctions.Bessel
 
 /-!
 # Bessel's integral for `J_n`

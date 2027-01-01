@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Splitting.ConstantRank
+import TauCeti.Analysis.Normed.Operator.Splitting.ConstantRank
 public import TauCeti.Topology.VectorBundle.Subbundle
-public import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.Hom
+public import Mathlib.Topology.VectorBundle.Hom
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Kernel and image bundles of bundle maps of constant rank

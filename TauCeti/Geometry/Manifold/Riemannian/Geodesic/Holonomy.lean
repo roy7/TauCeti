@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ParallelFrame
-public import TauCeti.Topology.VectorBundle.Orientation.Cover.Character.Basic
-public import TauCeti.Analysis.InnerProductSpace.SpecialOrthogonal
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ParallelFrame
+import TauCeti.Topology.VectorBundle.Orientation.Cover.Character.Basic
+import TauCeti.Analysis.InnerProductSpace.SpecialOrthogonal
 public import TauCeti.Geometry.Manifold.Orientation.Cover.TangentCharacter
 public import Mathlib.LinearAlgebra.Determinant
 import TauCeti.Topology.VectorBundle.Frame.Periodic
@@ -16,6 +16,11 @@ import TauCeti.Topology.VectorBundle.Section.Basic
 import TauCeti.Topology.VectorBundle.FiberCast
 import TauCeti.Analysis.InnerProductSpace.Cast
 import TauCeti.Topology.Path.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.AlongCurve
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Smoothness
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Holonomy of a closed geodesic

@@ -11,6 +11,11 @@ import TauCeti.MeasureTheory.Integral.Bind
 import TauCeti.MeasureTheory.Measure.AEMeasurable
 import TauCeti.MeasureTheory.Measure.GiryMonad
 import TauCeti.Probability.Kernel.Invariance
+import TauCeti.Probability.Process.HittingTime.Orbit
+import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.Probability.Process.PathLaw.Filtration
 
 /-!
 # Positive recurrence, cycle occupation measures, and Kac's theorem

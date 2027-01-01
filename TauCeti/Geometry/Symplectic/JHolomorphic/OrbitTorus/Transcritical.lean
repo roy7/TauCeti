@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Symplectic.JHolomorphic.ConfigurationCount
 public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Weight
 
 import TauCeti.Topology.Algebra.Module.Determinant.LinearMap
+import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Orbit tori at a transcritical resonance

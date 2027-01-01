@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Initial.Weight
 import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Subsemiring
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Weight-initial algebras

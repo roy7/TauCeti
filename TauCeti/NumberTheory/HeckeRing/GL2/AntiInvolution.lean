@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.HeckeRing.Commutativity
-public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.Coset
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.Coset
 import TauCeti.Data.ZMod.Units
+public import TauCeti.NumberTheory.HeckeRing.GL2.Delta0
+public import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Anti-involutions of Hecke pairs over `Δ₀(N)`

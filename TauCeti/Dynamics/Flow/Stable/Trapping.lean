@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Flow.Lyapunov
+import TauCeti.Dynamics.Flow.Lyapunov
 import TauCeti.Topology.Frontier
+public import TauCeti.Dynamics.Flow.Stable
 
 /-!
 # Trapping near the limit of a stable orbit

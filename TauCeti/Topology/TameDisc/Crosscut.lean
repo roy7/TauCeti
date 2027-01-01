@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.TameDisc.Cover
+import TauCeti.Topology.TameDisc.Cover
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Complex.Sphere
 import TauCeti.Analysis.Normed.Module.Ball.OpenEmbedding
 import TauCeti.Topology.Algebra.Module.AddSMul
 import TauCeti.Topology.Frontier
 import TauCeti.Topology.JordanCurve.Separation
+public import TauCeti.Topology.TameDisc.Basic
+public import TauCeti.Geometry.Manifold.LocallyPlanar
+public import TauCeti.Topology.Arc.FiniteCrossing
+import Mathlib.Analysis.Normed.Module.Convex
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Crosscuts of a disc through the boundary of another disc

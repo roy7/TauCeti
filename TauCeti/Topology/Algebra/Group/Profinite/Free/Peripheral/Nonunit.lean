@@ -8,6 +8,7 @@ module
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.Peripheral.Lifting
 import Mathlib.Topology.Instances.ZMod
 import TauCeti.Topology.Algebra.Group.Heisenberg.Basic
+import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # A non-unit obstruction to the peripheral product identity

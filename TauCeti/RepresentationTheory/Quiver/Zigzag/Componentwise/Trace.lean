@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Decomposition
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Multiplication
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Multiplication
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Trace
+public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 
 /-!
 # The trace of the componentwise zigzag algebra

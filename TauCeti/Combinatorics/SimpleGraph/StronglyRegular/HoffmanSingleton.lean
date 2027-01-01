@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Conference
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Conference
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Multiplicity
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Basic
+public import Mathlib.Combinatorics.SimpleGraph.StronglyRegular
 
 /-!
 # The Hoffman–Singleton theorem

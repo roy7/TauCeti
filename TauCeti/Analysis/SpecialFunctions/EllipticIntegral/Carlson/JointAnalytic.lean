@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.Deriv
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.Deriv
 import Mathlib.Analysis.Calculus.Deriv.Pi
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.Analysis.SpecialFunctions.Beta.Basic
 import TauCeti.Analysis.Complex.SlitPlane
+public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.RJ
 
 /-!
 # Joint holomorphy of Carlson's first integral

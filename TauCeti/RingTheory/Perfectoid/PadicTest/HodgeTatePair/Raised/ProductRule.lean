@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.Raised.HodgeTateMap
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.UliftCoeff.Tensor
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Total.Weighted.Product
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Tensor.Cocycle.Leibniz
-public import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.ProductRule
-public import TauCeti.Algebra.Category.Grp.FunctorTensor.ModuleCoeff
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.UliftCoeff.Tensor
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Total.Weighted.Product
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Tensor.Cocycle.Leibniz
+import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.ProductRule
+import TauCeti.Algebra.Category.Grp.FunctorTensor.ModuleCoeff
+public import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.Wedge
+public import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.Flat
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.CrossProduct
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The product rule for the Hodge–Tate map with raised coefficients

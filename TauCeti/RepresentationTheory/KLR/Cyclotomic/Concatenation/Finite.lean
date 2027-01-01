@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Concatenation.Basic
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Finite
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Finite
+import TauCeti.Algebra.Algebra.Tower
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Finite generation under initial-block placement

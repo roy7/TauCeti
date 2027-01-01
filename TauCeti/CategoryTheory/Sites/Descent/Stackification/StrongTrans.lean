@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
-public import TauCeti.CategoryTheory.Category.Cat
+import TauCeti.CategoryTheory.Category.Cat
 public import TauCeti.CategoryTheory.Sites.Descent.Stackification.Unit
+public import TauCeti.CategoryTheory.Sites.Descent.Stackification.Pseudofunctor
 
 /-!
 # The unit of the stackification as a strong transformation

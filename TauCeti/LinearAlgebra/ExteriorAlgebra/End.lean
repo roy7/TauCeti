@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 -- Private: `CliffordAlgebra.contractLeft_prod_map_ι_eq_zero` is used only inside a proof.
 import TauCeti.LinearAlgebra.CliffordAlgebra.Contraction
+public import Mathlib.LinearAlgebra.CliffordAlgebra.Contraction
 
 /-!
 # Exterior creation and contraction generate all endomorphisms

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Endomorphism
+import TauCeti.Analysis.Fredholm.DeterminantLine.Endomorphism
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
-import TauCeti.Analysis.Fredholm.Basic
+public import TauCeti.Analysis.Fredholm.Basic
+public import TauCeti.Analysis.Fredholm.DeterminantLine.Transport
+import TauCeti.Algebra.Module.Equiv.Basic
 
 /-!
 # Checks of determinant lines and their orientation transport

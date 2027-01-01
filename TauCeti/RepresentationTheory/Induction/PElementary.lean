@@ -9,6 +9,7 @@ public import TauCeti.GroupTheory.Elementary
 public import TauCeti.RepresentationTheory.Induction.ClassFunction
 -- Non-public: the fixed-coset criterion is used only inside proofs.
 import TauCeti.GroupTheory.QuotientGroup.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The class function induced from a `p`-elementary subgroup

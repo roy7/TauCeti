@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Convex.PathConnected
 public import Mathlib.Analysis.InnerProductSpace.Convex
-public import TauCeti.Topology.Path.Map
+import TauCeti.Topology.Path.Map
 
 /-!
 # Crosscuts of planar domains

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
+import TauCeti.NumberTheory.Padics.Complex.GaloisAction
 import TauCeti.FieldTheory.Galois.Basic
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.OrbitSum
 import TauCeti.Topology.Algebra.UniformRing
+import TauCeti.NumberTheory.Padics.AlgebraicClosure.Galois
+public import Mathlib.NumberTheory.Padics.Complex
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Normed.Field.Instances
+import TauCeti.Analysis.Normed.Ring.Ultra
+public import Mathlib.FieldTheory.KrullTopology
 
 /-!
 # Integral Galois orbit sums in `ℂ_p`

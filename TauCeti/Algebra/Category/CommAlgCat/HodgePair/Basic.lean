@@ -11,7 +11,7 @@ public import Mathlib.LinearAlgebra.ExteriorAlgebra.Basis
 public import Mathlib.RingTheory.Localization.Defs
 public import TauCeti.Algebra.Category.CommAlgCat.TrivSqZeroExt
 public import TauCeti.Algebra.Category.ModuleCat.Basic
-public import TauCeti.Algebra.TrivSqZeroExt.Semilinear
+import TauCeti.Algebra.TrivSqZeroExt.Semilinear
 public import TauCeti.LinearAlgebra.ExteriorAlgebra.Semilinear.Basic
 import Mathlib.RingTheory.Localization.Basic
 import TauCeti.LinearAlgebra.Basis.Semilinear

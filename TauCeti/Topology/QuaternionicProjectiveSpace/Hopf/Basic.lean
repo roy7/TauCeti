@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.GroupAction.Orbit.Trivialization
-public import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
+import TauCeti.Topology.Algebra.GroupAction.Orbit.Trivialization
+import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
 public import TauCeti.Topology.QuaternionicProjectiveSpace.Charts
 import all TauCeti.Topology.QuaternionicProjectiveSpace.Basic
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
 
 /-!
 # The quaternionic Hopf fibration `S³ → S⁴ⁿ⁺³ → HPⁿ`

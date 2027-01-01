@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Besov
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Besov.BundleDistribution
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Besov
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Besov.BundleDistribution
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
-public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Little.Extension
+import TauCeti.Geometry.Manifold.VectorBundle.Holder.Little.Extension
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Schwartz
 import TauCeti.Analysis.Holder.OpenSet.Comp.Left
@@ -18,6 +18,14 @@ import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Cutoff
 import TauCeti.Geometry.Manifold.VectorBundle.Holder.Inclusion
 import TauCeti.Topology.Algebra.OpenMapping.FSpace
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Distribution
+public import TauCeti.Geometry.Manifold.VectorBundle.Holder.BundleDistribution
+public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Little.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.DensityTranspose
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hölder estimates for pseudodifferential operators between bundles

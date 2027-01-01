@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.FormalCharacter
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.Basic
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.FormalCharacter
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.ClosedImmersion
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Relabel
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normalizer
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Relabel
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normalizer
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Character
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.WeylGroup
 
 /-!
 # The scheme-theoretic Weyl group of the diagonal torus of `GL_N`

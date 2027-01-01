@@ -5,11 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.Action.AlgebraicSupport.RightInvariant
-public import TauCeti.Dynamics.Ergodic.Action.ErgodicIntersection
+import TauCeti.Dynamics.Ergodic.Action.AlgebraicSupport.RightInvariant
+import TauCeti.Dynamics.Ergodic.Action.ErgodicIntersection
 import TauCeti.Topology.Algebra.MvPolynomial.AlgebraicSet
 import TauCeti.Topology.Algebra.Group.Subgroup
 import Mathlib.Topology.Compactness.Lindelof
+import TauCeti.Dynamics.Ergodic.Action.AlgebraicSupport.LeftInvariant
+import TauCeti.MeasureTheory.Constructions.BorelSpace.LocallyClosed
+public import TauCeti.Dynamics.Ergodic.Action.AlgebraicSupport.Basic
+public import TauCeti.MeasureTheory.Measure.Support.Projected
+public import TauCeti.Topology.Algebra.Group.Generation.Flows
+public import Mathlib.Dynamics.Ergodic.Action.Basic
+public import TauCeti.Analysis.Polynomial.Path
+import TauCeti.Topology.Algebra.Group.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Ergodicity relates essential lifts

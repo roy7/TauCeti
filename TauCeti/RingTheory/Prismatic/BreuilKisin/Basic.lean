@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.WittVector.DiscreteValuationRing
-public import TauCeti.RingTheory.DeltaRing.Log.MonoidFrobenius
+import TauCeti.RingTheory.DeltaRing.Log.MonoidFrobenius
 public import TauCeti.RingTheory.DeltaRing.PowerSeries
 public import TauCeti.RingTheory.DeltaRing.WittVector
-public import TauCeti.RingTheory.Polynomial.Eisenstein.DiscreteValuationRing
+import TauCeti.RingTheory.Polynomial.Eisenstein.DiscreteValuationRing
 public import TauCeti.RingTheory.WittVector.KisinMap
-public import TauCeti.RingTheory.WittVector.Units
+import TauCeti.RingTheory.WittVector.Units
+public import TauCeti.RingTheory.DeltaRing.Log.Basic
+public import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Breuil–Kisin `δ`-ring and its distinguished Eisenstein polynomials

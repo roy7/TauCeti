@@ -5,9 +5,12 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Dynamics.Entropy.FullShift
+import TauCeti.Dynamics.Entropy.FullShift
 public import TauCeti.Dynamics.SymbolicDynamics.Language
 import TauCeti.Analysis.Asymptotics.ExpGrowth
+public import Mathlib.Dynamics.TopologicalEntropy.CoverEntropy
+public import TauCeti.Dynamics.SymbolicDynamics.Basic
+import TauCeti.Topology.UniformSpace.DiscreteUniformity
 
 /-!
 # Topological entropy of the one-sided shift on a set of sequences

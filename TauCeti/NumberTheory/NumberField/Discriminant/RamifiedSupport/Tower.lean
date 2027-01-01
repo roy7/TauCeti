@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Discriminant.RamifiedSupport.Basic
+import TauCeti.NumberTheory.NumberField.Discriminant.Relative
 
 /-!
 # Ramified support in towers of number fields

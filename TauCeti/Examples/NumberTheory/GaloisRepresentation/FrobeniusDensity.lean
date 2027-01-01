@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Chebotarev
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Chebotarev
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Negligible
+public import Mathlib.NumberTheory.NumberField.DirichletDensity
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Checks for the density of Frobenius elements

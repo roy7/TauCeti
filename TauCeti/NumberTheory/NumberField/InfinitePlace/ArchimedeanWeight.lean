@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.BigOperators.ProperFace
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
 import TauCeti.Algebra.Order.BigOperators.ProperFace
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # Archimedean weights of a number field

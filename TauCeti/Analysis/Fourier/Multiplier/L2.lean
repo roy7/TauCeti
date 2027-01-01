@@ -16,6 +16,7 @@ import TauCeti.Analysis.Fourier.Multiplier.OperatorNorm
 import TauCeti.MeasureTheory.Function.Lp.Operator.Extension
 import TauCeti.MeasureTheory.Function.Lp.UnitBallBound
 import TauCeti.MeasureTheory.Function.LpSeminorm.TriangleInequality
+import TauCeti.Analysis.Fourier.Multiplier.Extension
 
 /-!
 # Scalar Fourier multipliers on Hilbert-valued `Lᵖ`

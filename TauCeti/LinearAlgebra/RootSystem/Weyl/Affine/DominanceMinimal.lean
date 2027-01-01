@@ -7,9 +7,13 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.Alcove
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Basic
-public import TauCeti.LinearAlgebra.RootSystem.Dominance
+import TauCeti.LinearAlgebra.RootSystem.Dominance
 import TauCeti.Geometry.Convex.Cone.Basic
 import TauCeti.LinearAlgebra.RootSystem.Weyl.CorootForm
+import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
+import TauCeti.LinearAlgebra.RootSystem.Finite.CanonicalBilinear
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+public import Mathlib.Geometry.Convex.Cone.Pointed
 
 /-!
 # Points of the closed alcove are minimal in their affine Weyl orbits

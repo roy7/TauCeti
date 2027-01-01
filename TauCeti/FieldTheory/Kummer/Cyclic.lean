@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.KummerExtension
-public import TauCeti.Algebra.Polynomial.XPow.SubC
-public import TauCeti.FieldTheory.Kummer.Character
+import TauCeti.Algebra.Polynomial.XPow.SubC
+import TauCeti.FieldTheory.Kummer.Character
 import Mathlib.FieldTheory.Galois.Abelian
 import TauCeti.Algebra.Algebra.Equiv
 import TauCeti.Algebra.Group.Subgroup.ZPowers

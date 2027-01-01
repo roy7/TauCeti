@@ -8,9 +8,9 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import TauCeti.Analysis.CStarAlgebra.Generated
 public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Projection
-public import TauCeti.Analysis.InnerProductSpace.Operator.VectorFunctional
+import TauCeti.Analysis.InnerProductSpace.Operator.VectorFunctional
 public import TauCeti.Analysis.Normed.Lp.LeftTranslation
-public import TauCeti.Analysis.Normed.Lp.OperatorScalar
+import TauCeti.Analysis.Normed.Lp.OperatorScalar
 
 /-!
 # The left-regular unitaries of a discrete group

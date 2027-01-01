@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.WeightedDigraph.MatrixTree
-public import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Irreducible
+import TauCeti.Combinatorics.WeightedDigraph.MatrixTree
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Irreducible
+public import TauCeti.Combinatorics.Digraph.Arborescence
+public import Mathlib.LinearAlgebra.Matrix.Irreducible.Defs
+public import Mathlib.LinearAlgebra.Matrix.Stochastic
 
 /-!
 # The Markov chain tree theorem

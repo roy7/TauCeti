@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.Convex.Cone.Basic
 public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Reaction.Basic
-public import TauCeti.Analysis.ODE.ConvexInvariance
+import TauCeti.Analysis.ODE.ConvexInvariance
 import TauCeti.Analysis.ODE.ExistUnique
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # The reaction ODE `R' = Q(R)` on four-tensors

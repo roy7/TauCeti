@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Bessel.HankelTransform.Bound
+import TauCeti.Analysis.SpecialFunctions.Bessel.HankelTransform.Bound
 import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.Analysis.SpecialFunctions.Bessel.J.Basic
+public import TauCeti.Analysis.SpecialFunctions.Bessel.HankelTransform.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Parseval relation for the Hankel transform

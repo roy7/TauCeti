@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.D4.Tripled.TorusCentralizer
-public import TauCeti.Algebra.Lie.D4.Tripled.Triality.Product
+import TauCeti.Algebra.Lie.D4.Tripled.TorusCentralizer
+import TauCeti.Algebra.Lie.D4.Tripled.Triality.Product
+public import TauCeti.Algebra.Lie.D4.Tripled.GroupScheme
+import TauCeti.Algebra.AlgebraicGroup.ConstantMultiplication.Generators
+import TauCeti.Algebra.Group.Subgroup.Centralizer
 
 /-!
 # The tripled type-D₄ weight torus and its maximality on field-valued points

@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.PowerSeries.PowOf
 import TauCeti.Data.Nat.Choose.Dvd
 import TauCeti.RingTheory.PowerSeries.Lagrange.Binomial
 import TauCeti.RingTheory.PowerSeries.Trunc
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Fuss–Catalan numbers and the Fuss–Catalan series

@@ -12,6 +12,8 @@ import TauCeti.Analysis.Distribution.TemperateGrowth
 import TauCeti.Analysis.InnerProductSpace.Euclidean.Complex
 import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Harmonic polynomials times Gaussians

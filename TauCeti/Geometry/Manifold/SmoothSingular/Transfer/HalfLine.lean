@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Instances.HalfLine
 public import TauCeti.Geometry.Manifold.SmoothSingular.Contractible
-public import TauCeti.Geometry.Manifold.SmoothSingular.Transfer.Basic
+import TauCeti.Geometry.Manifold.SmoothSingular.Transfer.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Smooth-chain transfer on the closed half-line `[0, ∞)`

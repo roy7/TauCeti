@@ -7,8 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Image.Basic
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.LocalTriviality
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.MulSection
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.MulSection
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Quasicoherent
+public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
 
 /-!
 # The hyperplane section of a degree-one element

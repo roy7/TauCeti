@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Linearization
+import TauCeti.Geometry.Symplectic.Floer.Plane.Linearization
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Geometry.Symplectic.Floer.InteriorEstimate
 import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+public import TauCeti.Analysis.Complex.RealChart
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The semi-Fredholm estimate of the linearized Floer operator on a PSS plane

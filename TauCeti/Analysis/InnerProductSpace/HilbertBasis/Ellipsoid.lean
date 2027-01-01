@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Ellipsoid
 
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Projection
 import TauCeti.Analysis.Normed.Operator.Compact.Basic
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
 
 /-!
 # Ellipsoids in a Hilbert space

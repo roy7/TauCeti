@@ -5,12 +5,18 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.DirectSum.BaseChange
+import TauCeti.Algebra.DirectSum.BaseChange
 public import Mathlib.Algebra.Lie.Graded
 public import TauCeti.Algebra.PositiveDegrees.BaseChange
 public import TauCeti.Algebra.Lie.Graded.Truncation
-public import TauCeti.Algebra.Lie.BaseChange.Quotient
-public import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import TauCeti.Algebra.Lie.BaseChange.Quotient
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+public import TauCeti.Algebra.Lie.BaseChange.Hom
+public import Mathlib.LinearAlgebra.TensorProduct.Decomposition
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Extension of scalars for graded Lie algebras

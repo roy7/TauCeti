@@ -33,6 +33,7 @@ import TauCeti.MeasureTheory.Constructions.HaarToSphere
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.NormRpow
 import TauCeti.Topology.MetricSpace.Pseudo.Lemmas
+import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # The radial fundamental solution of the divergence

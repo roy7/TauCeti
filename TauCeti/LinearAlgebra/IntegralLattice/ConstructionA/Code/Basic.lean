@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.CoordinateDiscriminant
-public import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Basic
+import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Isotropic
-public import TauCeti.InformationTheory.Coding.Discriminant
+import TauCeti.InformationTheory.Coding.Discriminant
+public import TauCeti.InformationTheory.Coding.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Additive codes in the Construction A discriminant group

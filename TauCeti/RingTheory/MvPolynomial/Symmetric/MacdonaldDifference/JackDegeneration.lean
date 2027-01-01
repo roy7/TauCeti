@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerSeries.Exp
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.JackLaplaceBeltrami.Triangular
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.Triangular
+import TauCeti.RingTheory.MvPolynomial.Symmetric.JackLaplaceBeltrami.Triangular
+import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.Triangular
 import TauCeti.Algebra.Ring.TruncatedBinomial
 import TauCeti.LinearAlgebra.Span.Triangular
 import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.BaseChange
@@ -15,6 +15,14 @@ import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.Eigenpolyno
 import TauCeti.RingTheory.MvPolynomial.Symmetric.JackLaplaceBeltrami.Alternant
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
 import TauCeti.RingTheory.PowerSeries.Exp.Trunc
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.JackLaplaceBeltrami.Basic
+public import TauCeti.Combinatorics.Young.Partitions.JackContentSum
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Discriminant
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.Algebra.Algebra.Rat
 
 /-!
 # Macdonald's first difference operator degenerates to the Laplace–Beltrami operator

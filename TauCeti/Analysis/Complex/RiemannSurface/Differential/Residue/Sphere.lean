@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Basic
 public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Sphere
 import TauCeti.Analysis.Contour.Residue.SimplePole
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Residues of `dz / z` on the Riemann sphere

@@ -15,6 +15,8 @@ public import TauCeti.NumericalAnalysis.FiniteElement.Neighbor
 public import TauCeti.RingTheory.MvPolynomial.PolynomialVectorFields
 import Mathlib.Algebra.MvPolynomial.CommRing
 import TauCeti.Analysis.MvPolynomial.Divergence
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The residual error indicator

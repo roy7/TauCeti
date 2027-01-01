@@ -5,14 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Algebraic.Lattice.Measure.FiniteIndex
-public import TauCeti.Geometry.Toric.Delzant.CornerChop
-public import TauCeti.Geometry.Toric.Delzant.Equiv
+import TauCeti.Geometry.Toric.Algebraic.Lattice.Measure.FiniteIndex
+import TauCeti.Geometry.Toric.Delzant.CornerChop
+import TauCeti.Geometry.Toric.Delzant.Equiv
 public import TauCeti.Geometry.Toric.Delzant.Hirzebruch
-public import TauCeti.Geometry.Toric.Delzant.Interval
+import TauCeti.Geometry.Toric.Delzant.Interval
 public import TauCeti.Geometry.Toric.Delzant.Prod
-public import TauCeti.Geometry.Toric.Delzant.Simplex
-public import TauCeti.Geometry.Toric.Delzant.TangentCone
+import TauCeti.Geometry.Toric.Delzant.Simplex
+import TauCeti.Geometry.Toric.Delzant.TangentCone
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousLinearMap
 import Mathlib.MeasureTheory.Constructions.Pi
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
@@ -20,6 +20,7 @@ import TauCeti.Algebra.Group.Pi.Lemmas
 import TauCeti.Geometry.Toric.Delzant.Interior
 import TauCeti.MeasureTheory.Measure.Lebesgue.RegionBetween
 import TauCeti.MeasureTheory.Measure.Lebesgue.Weighted.Orthant
+public import TauCeti.Geometry.Toric.Algebraic.Lattice.Measure
 
 /-!
 # Volumes of Delzant polytopes

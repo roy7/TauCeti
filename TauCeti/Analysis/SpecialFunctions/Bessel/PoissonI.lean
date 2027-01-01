@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.SpecialFunctions.Bessel.ComplexI
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Series
 import TauCeti.Analysis.SpecialFunctions.Beta.OneSubSq
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Poisson's integral for the modified Bessel function `I_ν`

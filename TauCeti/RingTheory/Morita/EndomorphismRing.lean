@@ -9,7 +9,7 @@ public import Mathlib.RingTheory.Artinian.Defs
 public import Mathlib.RingTheory.Morita.Basic
 public import TauCeti.Algebra.Category.FGModuleCat.Basic
 public import TauCeti.CategoryTheory.Generator.GeneratorCogenerator
-public import TauCeti.CategoryTheory.Preadditive.AdditiveGenerator
+import TauCeti.CategoryTheory.Preadditive.AdditiveGenerator
 
 import Mathlib.Algebra.Category.ModuleCat.Injective
 import TauCeti.Algebra.Category.FGModuleCat.Generator.Endomorphism
@@ -17,6 +17,8 @@ import TauCeti.Algebra.Category.ModuleCat.AdditiveClosure
 import TauCeti.Algebra.Category.ModuleCat.CartanMap.Morita
 import TauCeti.Algebra.Category.ModuleCat.End
 import TauCeti.RingTheory.Morita.Progenerator
+import TauCeti.Algebra.Category.FGModuleCat.Generator.Basic
+import TauCeti.Algebra.Category.ModuleCat.Equivalence
 
 /-!
 # Morita equivalence of endomorphism rings

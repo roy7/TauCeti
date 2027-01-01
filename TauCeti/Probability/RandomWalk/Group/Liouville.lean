@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.MarkovChain.Harmonic
-public import TauCeti.Probability.RandomWalk.Group.FundamentalInequality
-public import TauCeti.Probability.RandomWalk.Group.TailEntropy
+import TauCeti.Probability.RandomWalk.Group.FundamentalInequality
+import TauCeti.Probability.RandomWalk.Group.TailEntropy
 import TauCeti.GroupTheory.Finiteness
 import TauCeti.Probability.RandomWalk.Group.InvariantEvents
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+public import TauCeti.Probability.RandomWalk.Group.AvezEntropy
+public import TauCeti.Probability.RandomWalk.Group.Speed
+public import TauCeti.Probability.MarkovChain.RandomWalk
+import TauCeti.Probability.Process.Tail.ShiftInvariant
+public import TauCeti.Probability.Process.Tail.Basic
+public import Mathlib.Geometry.Group.WordMetric
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The theorem of Kaimanovich, Vershik and Derriennic

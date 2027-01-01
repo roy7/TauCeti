@@ -14,6 +14,8 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Data
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Restriction
 public import TauCeti.RepresentationTheory.DiscreteSeries.BlockRule
 import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Descent pairs

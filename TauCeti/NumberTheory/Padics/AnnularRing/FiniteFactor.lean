@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TensorProduct.MonoidAlgebra
-public import TauCeti.Algebra.MonoidAlgebra.LocalRing
-public import TauCeti.NumberTheory.Padics.AnnularRing.Local
+import TauCeti.Algebra.MonoidAlgebra.LocalRing
+import TauCeti.NumberTheory.Padics.AnnularRing.Local
 public import TauCeti.NumberTheory.Padics.UnitsDecomposition.Logarithm
-public import TauCeti.RepresentationTheory.GroupAlgebra.IdempotentEval
+import TauCeti.RepresentationTheory.GroupAlgebra.IdempotentEval
 import TauCeti.Algebra.MonoidAlgebra.Exactness
 import TauCeti.Data.ZMod.PrincipalUnits
+public import TauCeti.NumberTheory.Padics.AnnularRing.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The finite factor of the annular coefficient ring

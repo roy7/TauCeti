@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.IterativeMethods.Multigrid
-public import TauCeti.Analysis.Matrix.IterativeMethods.TwoGrid.Energy
+import TauCeti.Analysis.Matrix.IterativeMethods.TwoGrid.Energy
+public import TauCeti.Analysis.Matrix.IterativeMethods.Galerkin
+public import TauCeti.Analysis.Matrix.EnergyNorm
 
 /-!
 # Multigrid energy-norm bound from the two-grid bound

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Basic
 public import TauCeti.Examples.Analysis.BoundedVariation.FedererCriterionLine
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # A partition of the line that is not a weighted cluster

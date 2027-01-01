@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Basic
-public import TauCeti.NumberTheory.NumberField.Quadratic.DedekindZeta
+import TauCeti.NumberTheory.NumberField.Quadratic.DedekindZeta
 public import TauCeti.NumberTheory.DirichletCharacter.GeneralizedBernoulli
 public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Realization
 import Mathlib.NumberTheory.LSeries.HurwitzZetaValues
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.NonpositiveIntegers
 import TauCeti.NumberTheory.LSeries.RiemannZeta.Meromorphic
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.Character
+public import Mathlib.NumberTheory.NumberField.QuadraticField.Basic
+public import TauCeti.NumberTheory.NumberField.Discriminant.Basic
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
+import TauCeti.NumberTheory.FundamentalDiscriminant
 
 /-!
 # The quadratic factorization of the continued Dedekind zeta function

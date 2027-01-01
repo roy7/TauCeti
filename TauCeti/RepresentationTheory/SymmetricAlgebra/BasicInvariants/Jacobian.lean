@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.BasicInvariants.Basic
-public import TauCeti.RingTheory.MvPolynomial.Automorphism.WeightedHomogeneous
+import TauCeti.RingTheory.MvPolynomial.Automorphism.WeightedHomogeneous
 import TauCeti.RepresentationTheory.SymmetricAlgebra.Galois
+public import TauCeti.RingTheory.MvPolynomial.Jacobian.Basic
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
 
 /-!
 # Comparing invariant algebras by the Jacobian on basic invariants

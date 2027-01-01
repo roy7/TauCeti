@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.ComponentSize
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.InvSubOne
 import TauCeti.Analysis.SpecialFunctions.Exp.Shift
 import TauCeti.MeasureTheory.Integral.LayerCake.GeometricTail
@@ -16,6 +16,9 @@ import TauCeti.Probability.Combinatorics.BinomialRandomGraph.ComponentSize
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.LargeComponentCount
 import TauCeti.Probability.Moments.Variance
 import TauCeti.Probability.RandomWalk.SubcriticalExploration
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import TauCeti.Probability.ProductMeasure
 
 /-!
 # The second moment method for large components of a binomial random graph

@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.Induction
-public import TauCeti.RingTheory.Morita.Corner.Induction.Exact
+import TauCeti.RingTheory.Morita.Corner.Induction.Exact
+import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Exactness of graded induction into a corner

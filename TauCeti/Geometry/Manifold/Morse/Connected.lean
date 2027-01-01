@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Inequalities
+import TauCeti.Geometry.Manifold.Morse.Inequalities
 import Mathlib.Algebra.Field.ULift
 import Mathlib.AlgebraicTopology.SingularHomology.HomologyZero
 import TauCeti.Geometry.Manifold.Topology
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Morse functions on connected manifolds

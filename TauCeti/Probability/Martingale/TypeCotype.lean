@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Martingale.Difference.Basic
-public import TauCeti.Probability.Martingale.Difference.Hilbert
+import TauCeti.Probability.Martingale.Difference.Hilbert
 public import Mathlib.Analysis.MeanInequalitiesPow
 public import Mathlib.Analysis.Normed.Lp.PiLp
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
@@ -16,6 +16,7 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 import TauCeti.MeasureTheory.Function.LpSeminorm.Count
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 import TauCeti.Probability.Martingale.Basic
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Martingale type and cotype

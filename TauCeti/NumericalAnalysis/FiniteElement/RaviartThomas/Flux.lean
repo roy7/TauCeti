@@ -12,6 +12,9 @@ import Mathlib.Algebra.Order.Chebyshev
 import Mathlib.Geometry.Euclidean.Volume.MeasureSimplex
 import TauCeti.Analysis.Normed.Module.Basic
 import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Basic
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lowest-order Raviart–Thomas fields from facet fluxes

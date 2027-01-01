@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Billiard.ConvexTable.PhaseMeasure
+import TauCeti.Dynamics.Billiard.ConvexTable.PhaseMeasure
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # The invariant measure of the phase cylinder: checks

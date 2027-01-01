@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.Root.Branch
+import TauCeti.Analysis.Complex.Wirtinger.Root.Branch
 public import TauCeti.Analysis.Complex.Wirtinger.Weak
 import TauCeti.Analysis.Complex.Pompeiu.Weak
 import TauCeti.Analysis.Complex.Wirtinger.Root.Multiple
@@ -22,6 +22,8 @@ import TauCeti.Analysis.Complex.RootsOfUnity.Branches
 import TauCeti.Analysis.Complex.RootsOfUnity.Quotient
 import Mathlib.RingTheory.RootsOfUnity.Complex
 import TauCeti.Data.Multiset.Replicate
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 
 /-!
 # Root branches of the Newton coefficient equation through a collision

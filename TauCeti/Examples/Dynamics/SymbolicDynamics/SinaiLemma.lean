@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.SymbolicDynamics.FiniteType.TwoSided.Sinai
+import TauCeti.Dynamics.SymbolicDynamics.FiniteType.TwoSided.Sinai
+public import TauCeti.Dynamics.SymbolicDynamics.FiniteType.TwoSided.Lipschitz
 
 /-!
 # Worked examples: Sinai's lemma

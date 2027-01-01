@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Odd.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.SuccessiveApproximation.Tail
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Odd.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Free.SuccessiveApproximation.Tail
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.DegreeOneForm
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.GradedClass
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicPow
 
 /-!
 # Labute's intermediate form for the dyadic relators of odd rank

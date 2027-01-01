@@ -11,8 +11,8 @@ public import TauCeti.AlgebraicTopology.FundamentalGroup.OfCurve
 public import TauCeti.AlgebraicTopology.UniversalCover.Group
 public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Existence
 public import TauCeti.Geometry.Manifold.Instances.Comap.Basic
-public import TauCeti.Geometry.Manifold.Instances.Comap.MDifferentiable
-public import TauCeti.AlgebraicTopology.UniversalCover.Countable
+import TauCeti.Geometry.Manifold.Instances.Comap.MDifferentiable
+import TauCeti.AlgebraicTopology.UniversalCover.Countable
 public import TauCeti.Geometry.Manifold.Topology
 import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 import Mathlib.Analysis.Convex.Contractible
@@ -22,6 +22,9 @@ import TauCeti.AlgebraicTopology.UniversalCover.Compact
 import TauCeti.Geometry.Manifold.Algebra.LieGroup
 import TauCeti.LinearAlgebra.AffineSpace.AffineMap
 import TauCeti.Topology.Path.Basic
+public import Mathlib.Geometry.Manifold.Algebra.SMul
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Universal covers of Lie groups and subgroup covers of manifolds

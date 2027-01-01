@@ -13,6 +13,11 @@ public import Mathlib.RingTheory.PowerSeries.Inverse
 public import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
 public import TauCeti.RingTheory.DiscreteValuationRing.EigenvalueLifting
 public import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.ResidualCharacter
+import TauCeti.RingTheory.LocalRing.ResidueField.Character
+import TauCeti.RingTheory.Localization.Away.Basic
 
 /-!
 # Checks for the Deligne–Serre eigenvalue lifting lemma

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SampleCovariance.Rank
+import TauCeti.Analysis.Matrix.SampleCovariance.Rank
 public import TauCeti.Probability.Distributions.MarchenkoPastur.Basic
 import Mathlib.MeasureTheory.Measure.Portmanteau
+public import TauCeti.Analysis.Matrix.SampleSecondMoment
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
 
 /-!
 # The zero atom of sample covariance spectra

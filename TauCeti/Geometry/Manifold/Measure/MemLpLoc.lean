@@ -12,6 +12,8 @@ import TauCeti.Geometry.Manifold.ExtChartAt.ExtendCoordChange
 import TauCeti.Geometry.Manifold.ExtChartAt.PartialHomeomorph
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.MeasureTheory.Function.MemLpLoc.ChangeOfVariables
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import TauCeti.Geometry.Manifold.ExtChartAt
 
 /-!
 # Local `Lᵖ` functions on a manifold

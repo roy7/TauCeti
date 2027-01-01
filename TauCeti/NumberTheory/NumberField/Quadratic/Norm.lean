@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
 public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
-public import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
 import Mathlib.NumberTheory.NumberField.Norm
 import Mathlib.NumberTheory.NumberField.Units.Basic
 import TauCeti.FieldTheory.Trace
@@ -16,6 +16,7 @@ import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 import TauCeti.NumberTheory.NumberField.Internal.QuadraticIntegralBasis
 import TauCeti.NumberTheory.NumberField.TotallyPositive
 import TauCeti.RingTheory.Norm.Quadratic
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # Field and principal ideal norms in quadratic number fields

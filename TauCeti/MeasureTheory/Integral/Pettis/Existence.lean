@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.WeaklyUnconditionallyCauchy
+import TauCeti.Analysis.Normed.Module.WeaklyUnconditionallyCauchy
 public import TauCeti.MeasureTheory.Integral.Pettis.Basic
 import Mathlib.Analysis.Normed.Group.Completeness
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.Lp
@@ -13,6 +13,7 @@ import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import TauCeti.MeasureTheory.Function.Lp.ScalarEvaluation
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.AEScalarTests
 import TauCeti.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
 
 /-!
 # Existence of Pettis integrals

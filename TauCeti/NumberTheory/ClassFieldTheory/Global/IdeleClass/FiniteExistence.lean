@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FiniteArtinMap
-public import TauCeti.NumberTheory.ClassFieldTheory.GlobalExistence.Existence
+import TauCeti.NumberTheory.ClassFieldTheory.GlobalExistence.Existence
 import TauCeti.NumberTheory.NumberField.Global.Ideles.FiniteOpenSubgroup
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Characters of the finite ideles with open kernel factor through the Artin map

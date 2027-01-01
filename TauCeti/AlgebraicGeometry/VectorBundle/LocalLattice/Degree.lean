@@ -10,6 +10,17 @@ public import TauCeti.AlgebraicGeometry.VectorBundle.Degree
 import TauCeti.Algebra.Module.Lattice
 import TauCeti.AlgebraicGeometry.VectorBundle.LocalLattice.Gluing
 import TauCeti.AlgebraicGeometry.Cohomology.EulerCharacteristic.FiniteSupport
+import TauCeti.AlgebraicGeometry.VectorBundle.LocalLattice.RegularLocus
+import TauCeti.AlgebraicGeometry.VectorBundle.FreeSubsheaf
+import TauCeti.Algebra.Category.ModuleCat.FullSubcategory
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.AlgebraicGeometry.Modules.FiniteType
+import TauCeti.AlgebraicGeometry.Noetherian
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Cokernels
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Degree change under a rational isomorphism of vector bundles

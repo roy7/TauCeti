@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.Torsion.Basic
-public import TauCeti.Algebra.Polynomial.Module.Basic
+import TauCeti.Algebra.Polynomial.Module.Basic
 public import TauCeti.RingTheory.Filtration.AssociatedGraded
 public import TauCeti.RingTheory.ReesAlgebra.AssociatedGraded
 

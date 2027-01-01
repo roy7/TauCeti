@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.CyclicQuotient
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.NonFormal
+import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.NonFormal
 import TauCeti.Combinatorics.SimpleGraph.Copy
 import TauCeti.Combinatorics.SimpleGraph.Dart.Basic
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.Irreducible
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.Deformation
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.HochschildClass
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.D4.SelfInjective
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Non-formal quartic deformations of zigzag algebras in characteristic two

@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.LipschitzDomain
-public import TauCeti.Analysis.Holder.Normed
+import TauCeti.Analysis.Holder.LipschitzDomain
+import TauCeti.Analysis.Holder.Normed
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
-public import TauCeti.Analysis.Sobolev.W1p.Convex
+import TauCeti.Analysis.Sobolev.W1p.Convex
 public import TauCeti.Analysis.Sobolev.W1p.Zero
 import TauCeti.Analysis.Sobolev.W1p.ContDiff
 import TauCeti.Analysis.Calculus.Gradient
@@ -18,6 +18,9 @@ import TauCeti.Analysis.Sobolev.W1p.Restriction
 import TauCeti.Analysis.Sobolev.WeakDeriv.Classical
 import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.Topology.MetricSpace.Holder
+public import TauCeti.Analysis.Holder.OpenSet.Basic
+import TauCeti.Analysis.Sobolev.W1p.PreciseRepresentative
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
 
 /-!
 # Lipschitz representatives of `W^{1,∞}` functions

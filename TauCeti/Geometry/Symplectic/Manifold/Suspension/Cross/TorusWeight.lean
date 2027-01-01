@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Lefschetz
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.OrbitTorus.Label
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Lefschetz
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.OrbitTorus.Label
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Family
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.EmbeddedCount
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Zeta
+public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.TorusLabel
+public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Taubes's count on a symplectic suspension with the weights of the normal operators

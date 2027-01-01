@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
 public import TauCeti.Algebra.Group.Conj
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Continuous outer automorphisms acting on conjugacy classes

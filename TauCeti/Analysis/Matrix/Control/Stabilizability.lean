@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Analysis.Matrix.PositivelyStable
 public import TauCeti.Analysis.Matrix.SchurStable
-public import TauCeti.LinearAlgebra.Matrix.Control.Stabilizability
+import TauCeti.LinearAlgebra.Matrix.Control.Stabilizability
 import TauCeti.LinearAlgebra.Matrix.Control.Pole.Shifting
+import TauCeti.LinearAlgebra.Matrix.Control.Hautus
+public import TauCeti.LinearAlgebra.Matrix.Control.Observability
 
 /-!
 # Hautus tests for stabilizability and detectability

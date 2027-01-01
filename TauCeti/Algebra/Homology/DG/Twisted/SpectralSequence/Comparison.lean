@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.SecondPageMap
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Comparison
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Comparison
 import Mathlib.Data.Fintype.Order
 
 /-!

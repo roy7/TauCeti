@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Cobar.Contraction
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Cobar.TwistingCochain
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.DG.Cohomology
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Cobar.TwistingCochain
+import TauCeti.Algebra.Homology.AInfinity.Algebra.DG.Cohomology
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Augmented
-public import TauCeti.Algebra.Homology.DG.Coalgebra.Cobar.Augmentation
+import TauCeti.Algebra.Homology.DG.Coalgebra.Cobar.Augmentation
+public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Cohomology
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The enveloping differential graded algebra of an augmented `A∞` algebra

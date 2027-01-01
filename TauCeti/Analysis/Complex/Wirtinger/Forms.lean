@@ -8,9 +8,10 @@ module
 public import TauCeti.Analysis.Complex.Wirtinger.Basic
 import TauCeti.Data.Finset.Basic
 public import TauCeti.Analysis.Normed.Module.Alternating.ConjCoeff
-public import TauCeti.Analysis.Normed.Module.Alternating.Complex
+import TauCeti.Analysis.Normed.Module.Alternating.Complex
 import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 import TauCeti.Data.Finset.Sort
+public import Mathlib.Analysis.Normed.Module.Alternating.Uncurry.Fin
 
 /-!
 # The operator `bar∂` on `(0,q)`-forms in coordinates

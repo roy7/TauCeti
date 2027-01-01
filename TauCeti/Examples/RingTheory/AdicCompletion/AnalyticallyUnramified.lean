@@ -12,6 +12,45 @@ import TauCeti.RingTheory.AdicCompletion.LocalRing
 import TauCeti.RingTheory.Ideal.IntegralClosure.LinearBound
 import TauCeti.RingTheory.ReesAlgebra.IntegralClosure
 import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.RegularLocalRing.Flat
+import TauCeti.RingTheory.KrullDimension.Fiber
+import TauCeti.RingTheory.LocalRing.MaximalIdeal.Flat
+import TauCeti.RingTheory.Ideal.Cotangent.BaseChange
+import TauCeti.RingTheory.RegularLocalRing.Descent
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.Flat.ProjectiveDimension
+import TauCeti.Algebra.Module.PseudoCoherent.TwoOutOfThree
+import TauCeti.CategoryTheory.Abelian.Injective.Dimension.Basic
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import TauCeti.Algebra.Category.ModuleCat.FiniteLength.Basic
+import TauCeti.Algebra.Category.ModuleCat.Quotient
+import TauCeti.RingTheory.Depth.Basic
+import TauCeti.RingTheory.Ideal.AssociatedPrime.Localization
+import TauCeti.RingTheory.Regular.LinearMap
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+import TauCeti.RingTheory.Ideal.AssociatedPrime.Basic
+import TauCeti.RingTheory.Jacobson.Semiprimary
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import TauCeti.RingTheory.Flat.Tower
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.RingTheory.LocalRing.MaximalIdeal.Square
+import TauCeti.RingTheory.LocalRing.Residue
+import TauCeti.RingTheory.Jacobson.MulOpposite
+import TauCeti.RingTheory.KrullDimension.Quotient
+import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.Algebra.Module.SpanRank
+import TauCeti.Algebra.TrivSqZeroExt.Finite
+import TauCeti.Algebra.Module.Projective.Schanuel
+import TauCeti.RingTheory.Ideal.Colon
+import TauCeti.RingTheory.KrullDimension.Regular
+import TauCeti.LinearAlgebra.Span.Basic
+import TauCeti.Algebra.Ring.Units
+import TauCeti.Algebra.Module.Submodule.Map
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Local rings with reduced and with non-reduced completion

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 public import TauCeti.MeasureTheory.Group.Lattice
-public import TauCeti.MeasureTheory.Measure.Lebesgue.Shear
+import TauCeti.MeasureTheory.Measure.Lebesgue.Shear
 public import TauCeti.Topology.Algebra.Group.Heisenberg.Basic
 
 /-!

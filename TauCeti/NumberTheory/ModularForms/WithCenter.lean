@@ -7,8 +7,9 @@ module
 
 public import Mathlib.NumberTheory.ModularForms.ArithmeticSubgroups
 public import TauCeti.GroupTheory.Index.Basic
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
-public import TauCeti.NumberTheory.Modular
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.NumberTheory.Modular
+public import Mathlib.NumberTheory.Modular
 
 /-!
 # Adjoining the centre to a subgroup of `SL(2, ℤ)`

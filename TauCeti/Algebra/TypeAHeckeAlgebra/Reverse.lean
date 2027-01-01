@@ -7,9 +7,13 @@ module
 
 public import Mathlib.Algebra.Algebra.Subalgebra.MulOpposite
 public import Mathlib.LinearAlgebra.SesquilinearForm.Basic
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Infinite
+import TauCeti.Algebra.TypeAHeckeAlgebra.Infinite
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Basis
 public import TauCeti.GroupTheory.Coxeter.Hecke.Reverse
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The reversal anti-automorphisms of the type-A Hecke algebras

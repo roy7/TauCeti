@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.MapAdjunction
 public import TauCeti.Algebra.Homology.Ext.AcyclicResolution
-public import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
 
 /-!
 # Exact functors and classes of cocycles of resolutions

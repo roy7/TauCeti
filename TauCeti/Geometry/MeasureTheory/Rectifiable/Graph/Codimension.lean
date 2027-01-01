@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Plane.Basic
-public import TauCeti.Analysis.Calculus.FDeriv.WithLp
+import TauCeti.Analysis.Calculus.FDeriv.WithLp
 public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 import Mathlib.Analysis.Calculus.Rademacher
 import TauCeti.Geometry.Euclidean.Volume.Density
+public import TauCeti.Analysis.Normed.Lp.GraphDomain
+public import Mathlib.Analysis.InnerProductSpace.ProdL2
 
 /-!
 # Approximate tangent planes of graphs in every codimension

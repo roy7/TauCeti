@@ -5,10 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Moments.Variance
+import TauCeti.Probability.Moments.Variance
 import TauCeti.MeasureTheory.Function.Lp.Iterated
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 import TauCeti.MeasureTheory.Integral.Pi
+public import Mathlib.Probability.Moments.Variance
 
 /-!
 # The Efron–Stein inequality

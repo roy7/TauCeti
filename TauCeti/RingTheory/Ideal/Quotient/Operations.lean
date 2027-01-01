@@ -8,9 +8,10 @@ module
 public import Mathlib.RingTheory.Congruence.Hom
 public import Mathlib.RingTheory.Ideal.Over
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
-public import TauCeti.Algebra.Module.SpanRank
+import TauCeti.Algebra.Module.SpanRank
 
 import TauCeti.RingTheory.Congruence.Ring
+public import Mathlib.Algebra.Module.SpanRank
 
 /-!
 # Operations on ideal quotients

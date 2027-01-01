@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Tensoriality
-public import TauCeti.Geometry.Manifold.Riemannian.FormMetric
+import TauCeti.Geometry.Manifold.Riemannian.FormMetric
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.LinearAlgebra.BilinearMap.Sum
 import TauCeti.Topology.Algebra.Module.BilinearForm
 import TauCeti.Topology.Compactness.Compact
+public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
+public import Mathlib.Topology.VectorBundle.Riemannian
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Operators linear over smooth functions are bounded on compact sets

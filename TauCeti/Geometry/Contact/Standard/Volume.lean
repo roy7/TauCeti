@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Geometry.Contact.Standard
 public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Family
-public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Pow
+import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Pow
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.RingTheory.Finiteness.Prod
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The volume form of the standard contact form

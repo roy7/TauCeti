@@ -11,6 +11,8 @@ public import TauCeti.Analysis.Matrix.MeasurableSpace
 
 import Mathlib.Analysis.Matrix.Order
 import TauCeti.Probability.Distributions.Gaussian.Affine
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Matrix normal laws

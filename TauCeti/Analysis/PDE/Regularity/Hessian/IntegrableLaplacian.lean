@@ -19,6 +19,7 @@ import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.Sobolev.Dilation
 import TauCeti.MeasureTheory.Integral.Dilation
 import TauCeti.MeasureTheory.Integral.NormRpow
+import TauCeti.MeasureTheory.Function.Lp.Dilation
 
 /-!
 # The estimate `‖D²u‖₁ ≤ C ‖Δu‖₁` fails

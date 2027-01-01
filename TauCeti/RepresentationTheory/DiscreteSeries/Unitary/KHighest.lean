@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.GeneralLinear.KHighest
-public import TauCeti.Analysis.HeisenbergModel.Fock.Basic
+import TauCeti.Analysis.HeisenbergModel.Fock.Basic
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.KDominant
 public import TauCeti.RepresentationTheory.DiscreteSeries.MaximalCompact
-public import TauCeti.RepresentationTheory.DiscreteSeries.Unitary.SignatureAdjoint
+import TauCeti.RepresentationTheory.DiscreteSeries.Unitary.SignatureAdjoint
 import TauCeti.RepresentationTheory.DiscreteSeries.CircleMean
 import TauCeti.RepresentationTheory.DiscreteSeries.HighestVectorExtension
+public import TauCeti.RepresentationTheory.DiscreteSeries.Unitary.Representation
 
 /-!
 # `K`-highest vectors in unitary representations of `U(ε)`

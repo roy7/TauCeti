@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.Sequence.Supporting
-public import TauCeti.Logic.Function.Extend
+import TauCeti.Logic.Function.Extend
 
 /-!
 # Integer-indexed height sequences

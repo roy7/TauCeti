@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Approximation.Special
-public import TauCeti.CategoryTheory.ObjectProperty.Resolving.FiniteResolution
+import TauCeti.Algebra.Category.FGModuleCat.Approximation.Special
+import TauCeti.CategoryTheory.ObjectProperty.Resolving.FiniteResolution
+public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
+public import TauCeti.CategoryTheory.ObjectProperty.Resolving.Basic
+public import TauCeti.CategoryTheory.ObjectProperty.Approximation
+public import Mathlib.CategoryTheory.Abelian.Injective.Dimension
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+public import Mathlib.CategoryTheory.ObjectProperty.HasFiniteResolution.Basic
+public import Mathlib.Algebra.Category.FGModuleCat.Abelian
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Bounded coresolutions in resolving subcategories of finite modules

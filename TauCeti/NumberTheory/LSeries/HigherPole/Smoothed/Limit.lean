@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.HigherPole.Smoothed.Integrable
+import TauCeti.NumberTheory.LSeries.HigherPole.Smoothed.Integrable
 import TauCeti.Analysis.Fourier.RiemannLebesgue
+import TauCeti.NumberTheory.LSeries.HigherPole.SmoothedModel
+public import TauCeti.NumberTheory.LSeries.HigherPole.DelangeWeight
+public import TauCeti.NumberTheory.LSeries.HigherPole.PoleBoundary
+public import TauCeti.NumberTheory.LSeries.HigherPole.SquaredSinc
+public import TauCeti.Analysis.LaplaceTransform.Basic
 
 /-!
 # Delange’s smoothed limit

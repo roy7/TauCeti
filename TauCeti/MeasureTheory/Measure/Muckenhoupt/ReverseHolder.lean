@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.Doubling
-public import TauCeti.MeasureTheory.Integral.Average
+import TauCeti.MeasureTheory.Integral.Average
 import TauCeti.Data.Real.Supremum
 import TauCeti.MeasureTheory.Covering.DensityTheorem
 import TauCeti.MeasureTheory.Covering.Vitali
 import TauCeti.MeasureTheory.Integral.Lebesgue.Basic
+public import Mathlib.MeasureTheory.Integral.Average
 
 /-!
 # Stopping-ball estimates for the reverse Hölder inequality

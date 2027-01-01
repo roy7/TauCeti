@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.Seed.ClusterAlgebra
-public import TauCeti.Algebra.Cluster.Seed.UpperBound.Invariance
+import TauCeti.Algebra.Cluster.Seed.UpperBound.Invariance
 
 import Mathlib.Algebra.Ring.Hom.InjSurj
 import TauCeti.Algebra.Cluster.Seed.CentralPrincipalExtension
 import TauCeti.Algebra.Cluster.Seed.Specialization.Basic
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The rank-free common Laurent phenomenon

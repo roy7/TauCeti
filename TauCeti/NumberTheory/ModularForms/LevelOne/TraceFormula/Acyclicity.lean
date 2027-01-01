@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.PermutationModule
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.PermutationModule
 import TauCeti.LinearAlgebra.End.OrderTwoThree
 import TauCeti.NumberTheory.Modular.Acyclicity
+public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.MatrixModule
+public import Mathlib.RepresentationTheory.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Acyclicity of the permutation module of `ℳₙ`

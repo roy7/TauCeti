@@ -10,6 +10,8 @@ public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Pullback
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Section.Basic
 import TauCeti.Logic.Function.Basic
 import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Complement
+import Mathlib.Analysis.Complex.Order
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Sections of a pulled-back variable-rank bundle

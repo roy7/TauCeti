@@ -8,14 +8,15 @@ module
 public import Mathlib.FieldTheory.Galois.Infinite
 public import Mathlib.FieldTheory.Galois.Profinite
 public import Mathlib.NumberTheory.NumberField.Basic
-public import TauCeti.FieldTheory.Galois.Restriction
+import TauCeti.FieldTheory.Galois.Restriction
 public import TauCeti.NumberTheory.Padics.Complex.Basic
-public import TauCeti.RingTheory.Valuation.Ramification.Group
+import TauCeti.RingTheory.Valuation.Ramification.Group
 import TauCeti.FieldTheory.Galois.Profinite
 import TauCeti.FieldTheory.KrullTopology
 import TauCeti.NumberTheory.NumberField.Embeddings
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.Basic
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.Topology
+public import Mathlib.RingTheory.Valuation.RamificationGroup
 
 /-!
 # Decomposition groups of places above `p` as subgroups of `Gal(ℚ_pᵃˡᵍ/ℚ_p)`

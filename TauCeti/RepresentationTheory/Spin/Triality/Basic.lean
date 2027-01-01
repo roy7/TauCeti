@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.Lie.D4.Tripled.VectorBlock
 public import TauCeti.RepresentationTheory.Spin.HalfSpin.D4Tripled
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Concrete intertwiners for type-D4 triality

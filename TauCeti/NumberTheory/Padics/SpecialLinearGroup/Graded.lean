@@ -12,6 +12,11 @@ import Mathlib.Tactic.Group
 import TauCeti.Algebra.Lie.GeneralLinear.Finrank
 import TauCeti.LinearAlgebra.Matrix.Determinant.OneAddSmul
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Lift
+import TauCeti.NumberTheory.Padics.RingHoms
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Successive congruence quotients of the p-adic special linear group

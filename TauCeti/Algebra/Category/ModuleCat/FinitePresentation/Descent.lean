@@ -5,12 +5,14 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.FilteredColimits
+import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.FilteredColimits
 import TauCeti.Algebra.Category.ModuleCat.FiniteGeneration
 import TauCeti.Algebra.Category.ModuleCat.FinitePresentation.Presentable
 import TauCeti.CategoryTheory.Filtered.Under
 import Mathlib.CategoryTheory.Filtered.Final
 import Mathlib.CategoryTheory.Presentable.IsCardinalFiltered
+import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Comp
 
 /-!
 # Descent of module morphisms over filtered ring colimits

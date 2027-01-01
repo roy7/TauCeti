@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.FiniteCohomology
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.FiniteCohomology
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 
 /-!
 # The second cohomology of a Demushkin group with finite coefficients is finite

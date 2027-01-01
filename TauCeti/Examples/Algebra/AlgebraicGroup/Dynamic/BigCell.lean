@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.BigCell
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.BigCell
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.ClosedImmersion.Parabolic
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.Coroot
@@ -13,6 +13,10 @@ import Mathlib.Tactic.FinCases
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Connected
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Bruhat
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Points
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.ClosedImmersion.Basic
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Opposite
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Parabolic
 
 /-!
 # Dynamic big-cell examples

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Limits.Shapes.FunctorToTypes
-public import TauCeti.Algebra.Category.Grp.Adjunctions
+import TauCeti.Algebra.Category.Grp.Adjunctions
 public import TauCeti.Algebra.Category.Grp.FunctorTensor
-public import TauCeti.Algebra.FreeAbelianGroup.TensorProduct
-public import TauCeti.CategoryTheory.Limits.Shapes.FunctorToTypes
+import TauCeti.Algebra.FreeAbelianGroup.TensorProduct
+import TauCeti.CategoryTheory.Limits.Shapes.FunctorToTypes
+public import Mathlib.Algebra.Category.Grp.Adjunctions
 
 /-!
 # The free abelian functor on a product as an objectwise tensor product

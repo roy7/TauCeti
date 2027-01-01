@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.ModularForms.Derivative.Wronskian
 public import TauCeti.NumberTheory.ModularForms.VectorValued.WeakFrame
 import TauCeti.NumberTheory.ModularForms.Derivative.Basic
 import TauCeti.NumberTheory.ModularForms.Derivative.Serre.NormalizedJet
+import TauCeti.NumberTheory.ModularForms.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Weak frames from a single vector-valued modular form

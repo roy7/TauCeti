@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Generated.Positive.BorelCandidate
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Root.Basis
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Adjoint.WeightSpace
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Generated.Positive.BorelCandidate
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Root.Basis
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Adjoint.WeightSpace
 import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
 import TauCeti.Algebra.AlgebraicGroup.Solvable.LieKolchin
-import TauCeti.Algebra.Coalgebra.Comodule.Flag.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.Flag.Basic
 import TauCeti.Algebra.Coalgebra.Subcomodule.Coordinate
 import TauCeti.Algebra.Coalgebra.Subcomodule.Corestrict
 import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Generated.Positive.StandardComodule
+public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Generated.Positive.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.Borel.Basic
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
 
 /-!
 # Solvable overgroups of the positive type-D spin subgroup

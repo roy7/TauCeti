@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.Action
-public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.FirstDifferential
+import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.FirstDifferential
+public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence
 
 /-!
 # The second page of the index spectral sequence

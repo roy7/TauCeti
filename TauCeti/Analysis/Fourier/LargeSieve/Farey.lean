@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.Units
-public import TauCeti.Analysis.Fourier.LargeSieve.Basic
+import TauCeti.Analysis.Fourier.LargeSieve.Basic
 import TauCeti.Analysis.Normed.Group.AddCircle.Basic
+public import Mathlib.Analysis.Complex.Circle
 
 /-!
 # The additive large sieve at reduced fractions

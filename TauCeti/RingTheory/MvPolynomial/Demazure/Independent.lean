@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Demazure.Perm
-public import TauCeti.RingTheory.MvPolynomial.IndependentRenaming
+import TauCeti.RingTheory.MvPolynomial.IndependentRenaming
 
 import TauCeti.Algebra.MvPolynomial.Rename
 import TauCeti.LinearAlgebra.Matrix.Triangular
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
+import TauCeti.RingTheory.MvPolynomial.Prime
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Independence of permutation divided differences

@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
-public import TauCeti.NumberTheory.NumberField.ComplexEmbedding.Extension
+import TauCeti.NumberTheory.NumberField.ComplexEmbedding.Extension
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.BaseChange
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Line
-public import TauCeti.RingTheory.Ideal.Norm.TensorProduct
+import TauCeti.RingTheory.Ideal.Norm.TensorProduct
 
 import TauCeti.RingTheory.PicardGroup.Contraction
 

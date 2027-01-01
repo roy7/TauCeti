@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.BraidOperator.RankTwo
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.BraidOperator.RankTwo
 import TauCeti.GroupTheory.Coxeter.AlternatingWord.Subalgebra
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.BraidOperator.Relation
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.BraidOperator
+public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Coxeter
+import TauCeti.GroupTheory.Coxeter.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Positivity and negativity of generator images under alternating braid words

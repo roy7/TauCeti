@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
-public import TauCeti.Analysis.Calculus.GaussianDecay
-public import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
-public import TauCeti.Analysis.PDE.HeatKernel.Bounds
+import TauCeti.Analysis.Calculus.GaussianDecay
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
+import TauCeti.Analysis.PDE.HeatKernel.Bounds
 import TauCeti.Analysis.Calculus.Deriv.Second
 import TauCeti.Analysis.Calculus.IteratedFDeriv.CompContinuousLinearEquiv
 import TauCeti.MeasureTheory.Integral.OddSymmetric
+public import TauCeti.Analysis.PDE.HeatKernel.Basic
 
 /-!
 # Scale-invariant bounds on the space-time derivatives of the heat kernel

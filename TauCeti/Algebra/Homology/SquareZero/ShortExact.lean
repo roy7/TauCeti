@@ -9,6 +9,10 @@ public import Mathlib.Algebra.Exact.Basic
 public import Mathlib.Algebra.Group.Subgroup.Ker
 public import TauCeti.Algebra.Homology.SquareZero
 import Mathlib.Tactic.Abel
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Short exact sequences of differential groups: exactness on homology and the five lemma

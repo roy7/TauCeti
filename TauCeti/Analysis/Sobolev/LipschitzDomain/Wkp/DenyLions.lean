@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Sobolev.Wkp.Polynomial
 public import Mathlib.Analysis.Normed.Group.Quotient
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Wkp.RellichKondrachov
 import TauCeti.Analysis.Sobolev.Wkp.DenyLions
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Deny–Lions lemma on bounded Lipschitz domains

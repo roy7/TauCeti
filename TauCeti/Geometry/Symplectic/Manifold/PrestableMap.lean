@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.Basic
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 import TauCeti.Geometry.Manifold.Complex.Analytic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Prestable pseudoholomorphic maps on nodal curves

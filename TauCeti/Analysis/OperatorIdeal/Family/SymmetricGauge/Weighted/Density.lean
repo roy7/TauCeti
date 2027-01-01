@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Compact
-public import TauCeti.Analysis.OperatorIdeal.Family.SymmetricGauge.Density
-public import TauCeti.Analysis.OperatorIdeal.Family.SymmetricGauge.Weighted
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Compact
+import TauCeti.Analysis.OperatorIdeal.Family.SymmetricGauge.Density
+import TauCeti.Analysis.OperatorIdeal.Family.SymmetricGauge.Weighted
 import Mathlib.Analysis.Normed.Group.Tannery
 import TauCeti.Analysis.Normed.Operator.Compact.StrongConvergence
+public import TauCeti.Analysis.OperatorIdeal.SymmetricGauge.Weighted
+public import TauCeti.Analysis.OperatorIdeal.Family.SymmetricGauge
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Density of finite-rank operators in weighted operator ideals

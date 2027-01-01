@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Sift.Words
 import TauCeti.GroupTheory.Perm.Fin
 import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Cyclic
 import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.KleinFour
+public import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Basic
 
 /-! # Orders of the low-degree transitive groups and recognition by order
 

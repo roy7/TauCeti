@@ -6,8 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Order.BigOperators.Dominance
-public import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
+import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
 import Mathlib.Tactic.Ring
+public import TauCeti.Combinatorics.Enumerative.Partition.Dominance
+import TauCeti.Combinatorics.Young.Partitions
+public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
+import TauCeti.Combinatorics.Young.Diagram
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Dominance of partitions through row lengths

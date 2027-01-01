@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.CovariantDerivative.Parallel.Flat
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.CovariantDerivative.Parallel.Flat
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex.Framed
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Flat
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
 
 /-!
 # The dimension of the framed deformation space through the holonomy representation

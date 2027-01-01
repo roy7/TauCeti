@@ -10,6 +10,63 @@ public import TauCeti.GroupTheory.Perm.AlternatingCharacter
 public import TauCeti.RepresentationTheory.Induction.Inertia
 public import TauCeti.RepresentationTheory.Induction.LinearCharacter
 public import TauCeti.RepresentationTheory.Induction.Mackey.LinearCharacter
+public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+public import Mathlib.GroupTheory.SpecificGroups.Alternating
+public import TauCeti.RepresentationTheory.LinearCharacter.Basic
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RepresentationTheory.Induction.Mackey.Split
+import TauCeti.RepresentationTheory.Induction.Mackey.Sufficient
+import TauCeti.RepresentationTheory.Induction.Mackey.Endomorphism
+import TauCeti.RepresentationTheory.Induction.Mackey.Intertwining
+import TauCeti.RepresentationTheory.Induction.Mackey.Hom
+import TauCeti.RepresentationTheory.Induction.Mackey.Representative
+import TauCeti.RepresentationTheory.Induction.FrobeniusReciprocity
+import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Adjunction
+import TauCeti.RepresentationTheory.Induction.Character
+import TauCeti.Algebra.Group.ConjFinite
+import TauCeti.Algebra.Group.Conj
+import TauCeti.GroupTheory.FiniteAbelian.Duality
+import TauCeti.RepresentationTheory.Coset
+import TauCeti.GroupTheory.GroupAction.PiTransport
+import TauCeti.GroupTheory.Index.Two
+import TauCeti.Data.ZMod.IntUnitsPower
+import TauCeti.GroupTheory.Index.Indicator
+import TauCeti.GroupTheory.Subgroup.Centralizer
+import TauCeti.GroupTheory.DoubleCoset.Orbits
+import TauCeti.GroupTheory.GroupAction.Burnside
+import TauCeti.GroupTheory.DoubleCoset.Basic
+import TauCeti.GroupTheory.DoubleCoset.Identity
+import TauCeti.CategoryTheory.Action.Restriction
+import TauCeti.GroupTheory.Perm.PermCongr
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.CategoryTheory.Functor.RingEquivEnd
+import TauCeti.CategoryTheory.Endomorphism
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.CategoryTheory.Skeletal
+import TauCeti.RepresentationTheory.Rep.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.AsModule
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import TauCeti.RepresentationTheory.OfMulAction
+import TauCeti.GroupTheory.Index.Map
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.GroupTheory.GroupAction.ConjAct
+import TauCeti.Topology.LocallyConstant.Basic
+import TauCeti.Topology.LocallyConstant.Compact
+import TauCeti.Data.Setoid.Basic
+import TauCeti.LinearAlgebra.Trace.Pi
+import TauCeti.LinearAlgebra.Trace.Basic
+import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.Data.Int.Cast.Basic
+import TauCeti.GroupTheory.GroupAction.Orbit.Basic
+import TauCeti.Algebra.Group.Action.Basic
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
 
 /-!
 # Clifford theory along `A₄ ◁ S₄`: the inertia group of a linear character

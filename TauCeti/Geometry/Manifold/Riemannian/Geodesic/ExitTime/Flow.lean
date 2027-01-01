@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ExitTime.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gluing
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Uniqueness
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gluing
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Uniqueness
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
+public import TauCeti.Geometry.Manifold.MFDeriv.Curve.Lift
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The exit time along a geodesic

@@ -18,6 +18,7 @@ import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Analysis.Convex.StdSimplex
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Unit triangles and the simplicial subdivision of the hive triangle

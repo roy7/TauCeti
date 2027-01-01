@@ -8,9 +8,10 @@ module
 public import Mathlib.CategoryTheory.Groupoid.Grpd.Basic
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
 public import TauCeti.AlgebraicTopology.FundamentalGroupoid.BasepointSet
-public import TauCeti.AlgebraicTopology.FundamentalGroupoid.Glue
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Glue
 
 import TauCeti.CategoryTheory.InducedCategory
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
 
 /-!
 # The two-set Seifert--van Kampen theorem for fundamental groupoids

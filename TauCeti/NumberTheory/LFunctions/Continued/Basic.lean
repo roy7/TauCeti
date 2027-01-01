@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Data.Series
+import TauCeti.NumberTheory.LFunctions.Data.Series
 public import TauCeti.NumberTheory.LFunctions.Data.Comparison
+import TauCeti.NumberTheory.LFunctions.GammaFactor.Order
+public import TauCeti.NumberTheory.LFunctions.GammaFactor.Basic
+public import TauCeti.Analysis.Meromorphic.Continuation
+import TauCeti.Analysis.Meromorphic.Conj
+import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 
 /-!
 # Removing the conductor and gamma factors from a completed L-function

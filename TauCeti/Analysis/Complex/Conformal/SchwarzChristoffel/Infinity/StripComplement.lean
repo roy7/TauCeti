@@ -10,6 +10,9 @@ import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 import TauCeti.Analysis.Complex.HorizontalStrip
 import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.ExteriorPoint
 import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.SimpleBoundary
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Ray
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Image
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The strip-complement end of a quadratic Schwarz--Christoffel image

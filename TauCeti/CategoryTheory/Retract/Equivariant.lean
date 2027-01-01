@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Retract.Basic
+import TauCeti.CategoryTheory.Retract.Basic
+public import Mathlib.CategoryTheory.Retract
 
 /-!
 # Equivariant retracts

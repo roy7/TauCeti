@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Subgroup.Simple
-public import TauCeti.GroupTheory.Automorphism.PrimeOrder
-public import TauCeti.GroupTheory.GroupAction.ConjAct
-public import TauCeti.GroupTheory.GroupAction.Primitive.Basic
+import TauCeti.GroupTheory.Automorphism.PrimeOrder
+import TauCeti.GroupTheory.GroupAction.ConjAct
+import TauCeti.GroupTheory.GroupAction.Primitive.Basic
+public import Mathlib.GroupTheory.GroupAction.Primitive
+public import Mathlib.GroupTheory.OrderOfElement
 
 /-!
 # Simplicity from simple point stabilizers

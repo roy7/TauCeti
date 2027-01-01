@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.GreenFunction.Representation.Ball.Basic
+import TauCeti.Analysis.PDE.GreenFunction.Representation.Ball.Basic
 import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.BallPotential
+public import TauCeti.Analysis.PDE.GreenFunction.Ball
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Newtonian potential and the Green potential of the unit ball of `ℝ³`

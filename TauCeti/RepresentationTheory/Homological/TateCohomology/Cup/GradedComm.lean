@@ -5,8 +5,11 @@ Authors: Codex, Claude
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Associativity
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Delta
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Associativity
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Delta
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Product
+import TauCeti.Algebra.Ring.NegOnePow
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Graded commutativity of the Tate cup product

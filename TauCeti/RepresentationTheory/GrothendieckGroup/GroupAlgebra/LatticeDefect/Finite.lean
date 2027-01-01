@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.GroupAction.QuotientAddGroup
+import TauCeti.Algebra.GroupAction.QuotientAddGroup
 public import TauCeti.Algebra.Module.Torsion.Int
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.LatticeDefect.Basic
-public import TauCeti.RingTheory.QuotSMulTop
+import TauCeti.RingTheory.QuotSMulTop
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.Algebra.Module.Torsion.Basic
 
 /-!
 # Vanishing of the lattice defect for finite modules

@@ -12,6 +12,7 @@ import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Commutat
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.ExtChartAt.ExtendTrans
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 
 /-!
 # The local fixed-point index of a self-map of a manifold

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Twisted
 public import TauCeti.Algebra.Homology.DG.Twisted.DirectLimit.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Direct limits of continuation systems with classical coefficients

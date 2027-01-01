@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicTopology.EilenbergMacLane.Basic
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Spherical
 public import TauCeti.Geometry.Symplectic.Floer.PeriodGroup
 import TauCeti.Algebra.Group.ZMultiples
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Sphere
+public import TauCeti.Topology.Homotopy.HomotopyGroup.BasepointChange
 
 /-!
 # The period group of the spherical classes of a space

@@ -8,7 +8,7 @@ module
 public import Mathlib.NumberTheory.LocalField.Basic
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 public import TauCeti.Algebra.Quaternion.NormForm
-public import TauCeti.Topology.Algebra.Quaternion.ModuleTopology
+import TauCeti.Topology.Algebra.Quaternion.ModuleTopology
 import Mathlib.GroupTheory.Abelianization.Defs
 import Mathlib.Topology.Algebra.Group.OpenMapping
 import Mathlib.Topology.Algebra.Group.Units
@@ -17,6 +17,10 @@ import TauCeti.Algebra.Quaternion.Commutator
 import TauCeti.NumberTheory.LocalField.Quaternion.NormImage
 import TauCeti.NumberTheory.LocalField.Topology
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Descent
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Characters of a quaternion algebra over a local field

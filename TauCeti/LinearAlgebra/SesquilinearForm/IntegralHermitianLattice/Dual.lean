@@ -7,10 +7,14 @@ module
 
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import Mathlib.RingTheory.FiniteLength
-public import TauCeti.LinearAlgebra.SesquilinearForm.Dual.Lattice
+import TauCeti.LinearAlgebra.SesquilinearForm.Dual.Lattice
 public import TauCeti.LinearAlgebra.SesquilinearForm.IntegralHermitianLattice.Basic
 import TauCeti.Algebra.Algebra.Operations
 import TauCeti.Algebra.Module.Lattice.LengthIndex
+public import TauCeti.LinearAlgebra.SesquilinearForm.Dual.Submodule
+import TauCeti.Algebra.Module.Lattice
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # The dual of an integral Hermitian lattice

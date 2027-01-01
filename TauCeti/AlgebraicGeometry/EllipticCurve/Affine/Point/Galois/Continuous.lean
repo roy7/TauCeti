@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Instances.ZMod
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Determinant
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Determinant
 public import TauCeti.FieldTheory.IsAlgClosed.AlgebraicClosure
 public import TauCeti.NumberTheory.GaloisRepresentation.Odd
 import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Galois
 import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Continuity
 import TauCeti.RepresentationTheory.Smooth.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Representation
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import TauCeti.RepresentationTheory.Stabilizer
 
 /-!
 # The mod `n` Galois representation of an elliptic curve as a continuous representation

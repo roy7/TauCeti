@@ -8,6 +8,8 @@ module
 import Mathlib.Data.ZMod.Basic
 import TauCeti.RepresentationTheory.Symmetric.Specht.SingletonSecondRow
 import TauCeti.RepresentationTheory.Symmetric.Specht.StandardBasis
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The standard Specht basis over commutative rings

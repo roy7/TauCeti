@@ -6,12 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.ContDiff.BoundedDerivatives
-public import TauCeti.Analysis.PDE.Regularity.DifferentiatedEquation
-public import TauCeti.Analysis.PDE.Regularity.Interior.Basic
-public import TauCeti.Analysis.PDE.Regularity.Interior.SobolevCoefficients
-public import TauCeti.Analysis.PDE.EnergyForm.Restriction
-public import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
-public import TauCeti.Analysis.Sobolev.Wkp.Restriction
+import TauCeti.Analysis.PDE.Regularity.DifferentiatedEquation
+import TauCeti.Analysis.PDE.Regularity.Interior.Basic
+import TauCeti.Analysis.PDE.Regularity.Interior.SobolevCoefficients
+import TauCeti.Analysis.PDE.EnergyForm.Restriction
+import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
+import TauCeti.Analysis.Sobolev.Wkp.Restriction
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 import TauCeti.Analysis.Normed.Operator.Banach
@@ -20,6 +20,12 @@ import TauCeti.Analysis.PDE.Regularity.Interior.Estimate
 import TauCeti.Analysis.Sobolev.Wkp.BoundedMultiplication
 import TauCeti.Analysis.Sobolev.Wkp.Classical
 import TauCeti.Analysis.Sobolev.Wkp.Leibniz
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import TauCeti.Analysis.PDE.EnergyForm.Measurability
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.InnerProductSpace.Calculus
 
 /-!
 # Interior `Hᵏ` regularity and estimates

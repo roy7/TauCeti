@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.AdicCompletion.AsTensorProduct
-public import TauCeti.Algebra.Module.Torsion.TateModule.Adic
+import TauCeti.Algebra.Module.Torsion.TateModule.Adic
 public import TauCeti.NumberTheory.Padics.PadicInt.AdicCompletion
+public import TauCeti.Algebra.Module.Torsion.TateModule
 
 /-!
 # The Tate module of the cokernel of a short exact sequence

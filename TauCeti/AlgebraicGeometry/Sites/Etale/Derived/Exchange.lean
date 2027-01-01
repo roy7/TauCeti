@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DerivedCategory.Square
-public import TauCeti.Algebra.Homology.DerivedCategory.Grothendieck
+import TauCeti.Algebra.Homology.DerivedCategory.Grothendieck
 public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Adjunction
-public import TauCeti.AlgebraicGeometry.Sites.Etale.ModuleSheaf
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback.Assoc
+import TauCeti.AlgebraicGeometry.Sites.Etale.ModuleSheaf
+import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback.Assoc
 
 import TauCeti.CategoryTheory.Adjunction.Mates
+import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback.Unit
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback
+public import TauCeti.Algebra.Homology.ModelCategory.KInjective.Resolution
+public import TauCeti.Algebra.Category.ModuleCat.ForgetCorepresentable
+import TauCeti.Algebra.Homology.DerivedCategory.Functoriality
+public import TauCeti.CategoryTheory.Sites.Continuous
 
 /-!
 # Derived exchange on small étale sites

@@ -8,6 +8,10 @@ module
 public import TauCeti.LinearAlgebra.IntegralLattice.Enriques.TenCurve
 public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.WeightedDegree
 import Mathlib.GroupTheory.SpecificGroups.KleinFour
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.StandardCoordinates
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Two-section incidences in the Enriques ten-curve lattices

@@ -8,7 +8,7 @@ module
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 public import TauCeti.QuantumGroups.QuantumInteger.Chebyshev
-public import TauCeti.QuantumGroups.QuantumInteger.Laurent.Basic
+import TauCeti.QuantumGroups.QuantumInteger.Laurent.Basic
 
 import TauCeti.Algebra.Ring.Units
 

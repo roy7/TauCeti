@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.ExteriorPower.PairingDual
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.Dual
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.ExteriorPower
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
 
 /-!
 # Exterior powers and determinants of duals of hermitian vector bundles

@@ -7,10 +7,12 @@ module
 
 public import Mathlib.RingTheory.RootsOfUnity.Complex
 public import TauCeti.GroupTheory.Perm.Coxeter
-public import TauCeti.RepresentationTheory.OfMulAction.Charpoly
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Standard
+import TauCeti.RepresentationTheory.OfMulAction.Charpoly
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Standard
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Roots
 import TauCeti.RingTheory.RootsOfUnity.Complex.Exp
+public import TauCeti.RepresentationTheory.Symmetric.Standard
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
 
 /-!
 # Eigenvalues of the Coxeter elements of the symmetric group

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticFunction.PrimeDivisibilitySum
+import TauCeti.NumberTheory.ArithmeticFunction.PrimeDivisibilitySum
 public import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.Simproc.Factors
 

@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Category.CommAlgCat.TensorModule
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Fpqc.Basic
 public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.MapAlgHom
 import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Fpqc.StructureSheaf
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The sheaf of isomorphisms between two periodic systems of modules

@@ -6,8 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.ClassicalGroups.GL2Coefficient
-public import TauCeti.RepresentationTheory.ClassicalGroups.Unitary.Trick
-public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Character
+import TauCeti.RepresentationTheory.ClassicalGroups.Unitary.Trick
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Character
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Dual
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Algebra.GroupWithZero.Units.Basic
+import TauCeti.LinearAlgebra.SymmetricPower.Basis
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The contragredient of `V_(a,b)` is `V_(-b,-a)`

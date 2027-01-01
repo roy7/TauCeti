@@ -7,14 +7,15 @@ module
 
 public import TauCeti.Combinatorics.Hypergraph.Triadic.Basic
 public import TauCeti.Combinatorics.Hypergraph.Colored.Counting
-public import TauCeti.Combinatorics.Hypergraph.PairColor.Density
-public import TauCeti.Combinatorics.Hypergraph.Polyad.Density
-public import TauCeti.Data.Fintype.Card.Embedding
+import TauCeti.Combinatorics.Hypergraph.PairColor.Density
+import TauCeti.Combinatorics.Hypergraph.Polyad.Density
+import TauCeti.Data.Fintype.Card.Embedding
 import TauCeti.Order.Partition.Pi
 import TauCeti.Order.Hom.PowersetCard
 import Mathlib.Data.Rat.BigOperators
 import Mathlib.Data.Rat.Cast.Order
 import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
+public import TauCeti.Data.Fintype.Fiber.Basic
 
 /-!
 # Placements of colored patterns into triadic complexes

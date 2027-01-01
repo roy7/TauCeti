@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
-public import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Analysis.Matrix.L2OpNorm
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Smoothness
 public import TauCeti.NumberTheory.ModularForms.UnitarySlash
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
@@ -16,6 +16,7 @@ import TauCeti.Analysis.Complex.OperatorNorm
 import TauCeti.Analysis.Complex.UpperHalfPlane.UpperLowerHalfPlane
 import TauCeti.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.GLPos.Basic
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # The unitary slash as a function on `GL₂⁺(ℝ)`

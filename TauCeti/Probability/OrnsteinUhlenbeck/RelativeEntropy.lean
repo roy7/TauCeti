@@ -23,6 +23,9 @@ import TauCeti.Probability.Concentration.Poincare.RelativeEntropy
 import TauCeti.Probability.Moments.IntegrableExpMul
 import TauCeti.Probability.OrnsteinUhlenbeck.Commutation
 import TauCeti.Probability.OrnsteinUhlenbeck.DirichletForm
+import TauCeti.Probability.OrnsteinUhlenbeck.BackwardEquation
+import TauCeti.Probability.OrnsteinUhlenbeck.Gradient
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Decay of relative entropy along the Ornstein–Uhlenbeck semigroup

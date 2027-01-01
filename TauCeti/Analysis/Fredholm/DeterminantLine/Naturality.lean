@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Fredholm.DeterminantLine.Transport
 import TauCeti.Analysis.Normed.Module.ContinuousInverse
+public import TauCeti.Analysis.Fredholm.Basic
 
 /-!
 # Naturality of Fredholm determinant lines and of their orientations

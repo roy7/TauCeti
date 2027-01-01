@@ -11,6 +11,9 @@ import TauCeti.NumberTheory.LocalField.AddChar.SelfDualMeasure
 import TauCeti.NumberTheory.LocalField.Haar.Module
 import TauCeti.NumberTheory.LocalField.Topology
 import TauCeti.Topology.Algebra.QuadraticForm.Continuity
+import TauCeti.NumberTheory.LocalField.AddChar.CoordinateSpace
+import TauCeti.Analysis.Fourier.QuadraticCharacter
+import TauCeti.Topology.Algebra.Group.CharacterAnnihilator
 
 /-!
 # The Weil index has absolute value one

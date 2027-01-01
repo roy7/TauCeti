@@ -10,12 +10,13 @@ public import Mathlib.CategoryTheory.Monoidal.Linear
 public import Mathlib.CategoryTheory.Monoidal.Tor
 public import TauCeti.Algebra.Homology.Monoidal.Tensor.Coefficients
 public import TauCeti.CategoryTheory.Abelian.LeftDerived
-public import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
 import Mathlib.CategoryTheory.Abelian.Exact
 import TauCeti.Algebra.Homology.HomologicalComplex.Colimits
 import TauCeti.CategoryTheory.Abelian.LeftDerived.Additive
 import TauCeti.CategoryTheory.Monoidal.Preadditive
 import TauCeti.CategoryTheory.ObjectProperty.KilledBy
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
 /-!
 # `Tor` from a projective presentation of length one

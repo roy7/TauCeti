@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Section
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Section
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.BaseChange
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Smooth.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Smooth.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.ZeroSection
 import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
 import TauCeti.RingTheory.Ideal.Operations
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Sum
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Relative.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
 
 /-!
 # The zero-section divisor of a projective Weierstrass model

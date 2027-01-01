@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.AbsoluteGaloisGroup
-public import TauCeti.FieldTheory.KrullTopology
-public import TauCeti.RingTheory.LaurentSeries.Puiseux.FiniteExtension
+import TauCeti.FieldTheory.KrullTopology
+import TauCeti.RingTheory.LaurentSeries.Puiseux.FiniteExtension
 public import TauCeti.RingTheory.LaurentSeries.Puiseux.Galois.Basic
-public import TauCeti.RingTheory.LaurentSeries.Puiseux.Uniformizer
+import TauCeti.RingTheory.LaurentSeries.Puiseux.Uniformizer
+import TauCeti.RingTheory.LaurentSeries.Puiseux.AlgClosure
+public import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 
 /-!
 # The absolute Galois group of `K⸨X⸩` on any model of the Puiseux field

@@ -10,6 +10,7 @@ import Mathlib.LinearAlgebra.Matrix.BilinearForm
 public import Mathlib.LinearAlgebra.Contraction
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.RepresentationTheory.Intertwining
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Invariant trace pairing on the adjoint square of SLₙ

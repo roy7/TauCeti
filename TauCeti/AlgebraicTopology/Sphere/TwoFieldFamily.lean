@@ -13,6 +13,7 @@ public import TauCeti.Topology.Sphere.Suspension
 public import TauCeti.Topology.VectorBundle.SphereBundle.Orthogonal
 import TauCeti.Topology.Homotopy.GenLoop.Loop
 import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
+import TauCeti.Topology.Homotopy.Cube.Basic
 
 /-!
 # The family of two-spheres of a sphere carrying two orthonormal tangent fields

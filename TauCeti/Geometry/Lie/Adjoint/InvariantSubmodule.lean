@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.InvariantSubmodule
-public import TauCeti.Geometry.Lie.Adjoint.OperatorExponential
-public import TauCeti.Geometry.Lie.Exponential.Unitary
+import TauCeti.Analysis.Normed.Operator.InvariantSubmodule
+import TauCeti.Geometry.Lie.Adjoint.OperatorExponential
+import TauCeti.Geometry.Lie.Exponential.Unitary
+import TauCeti.Geometry.Lie.Exponential.OneParameter
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+public import Mathlib.Analysis.Normed.Operator.Mul
 
 /-!
 # Invariant submodules under exponential conjugation

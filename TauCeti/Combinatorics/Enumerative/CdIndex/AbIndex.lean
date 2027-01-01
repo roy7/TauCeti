@@ -9,11 +9,12 @@ public import Mathlib.Algebra.FreeAlgebra
 public import Mathlib.Data.Finset.Interval
 public import Mathlib.Data.List.Intervals
 public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.MobiusChains
-public import TauCeti.LinearAlgebra.FreeAlgebra
+import TauCeti.LinearAlgebra.FreeAlgebra
 public import TauCeti.RingTheory.GradedAlgebra.Generators
 import TauCeti.Algebra.BigOperators.Ring.List
 import TauCeti.Data.Finset.Basic
 import TauCeti.Data.Finset.Image
+public import Mathlib.LinearAlgebra.FreeAlgebra
 
 /-!
 # The ab-index of a graded poset

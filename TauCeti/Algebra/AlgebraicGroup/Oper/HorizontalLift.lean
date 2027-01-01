@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Oper.Algebroid
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Algebroid.Basic
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The isomonodromy algebroid of an oper modulo the unipotent radical

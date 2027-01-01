@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Isomorphisms
-public import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.GroupTheory.QuotientGroup.Basic
 import TauCeti.LinearAlgebra.End.CyclicNorm
 import TauCeti.LinearAlgebra.Pi.Map
 import TauCeti.LinearAlgebra.ExtendByZero
 import TauCeti.LinearAlgebra.FixedSubmodule
+public import Mathlib.GroupTheory.OrderOfElement
 
 /-!
 # Kernel and cokernel of a shift with linear weights

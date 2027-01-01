@@ -6,11 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Algebraic
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.FiniteDescent
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.IntegralBasis
-public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Conorm
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.FiniteDescent
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.IntegralBasis
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Conorm
 
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Fibre
+public import TauCeti.FieldTheory.FunctionField.Divisor.Conorm
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Basic
+public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basis
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basic
+import TauCeti.FieldTheory.Minpoly.IsIntegrallyClosedIn
+import TauCeti.FieldTheory.IntermediateField.LinearDisjoint
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Riemann–Roch spaces under a constant field extension

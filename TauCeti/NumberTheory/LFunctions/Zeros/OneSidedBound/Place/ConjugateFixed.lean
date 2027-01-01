@@ -14,6 +14,8 @@ import TauCeti.FieldTheory.Finite.Frobenius
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Host.WeilData
 import TauCeti.NumberTheory.NumberField.CMField.Basic
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Separable
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Finite places of the host field fixed by complex conjugation

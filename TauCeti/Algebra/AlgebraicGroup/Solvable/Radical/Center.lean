@@ -6,8 +6,16 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Center.Connected
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Reductive
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Reductive
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
+public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Construction
+public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The radical as the reduced connected center of a reductive group

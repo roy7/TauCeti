@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.CompatibleCouple.Integral
+import TauCeti.Analysis.Normed.Interpolation.CompatibleCouple.Integral
 public import TauCeti.MeasureTheory.Function.Lp.Biorthogonal.Basic
 public import TauCeti.MeasureTheory.Function.Lp.Biorthogonal.Projection
 public import TauCeti.Probability.RandomSums.FirstChaos.Couple
 import Mathlib.Order.Filter.AtTopBot.Finset
 import TauCeti.Analysis.Normed.Operator.Dense.Basic
 import TauCeti.MeasureTheory.Function.Lp.Biorthogonal.Dual
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Truncations of coefficient sums

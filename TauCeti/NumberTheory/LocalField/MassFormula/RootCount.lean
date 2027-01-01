@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Instances.ENNReal.Lemmas
-public import TauCeti.NumberTheory.LocalField.MassFormula.Eisenstein.Basic
+import TauCeti.NumberTheory.LocalField.MassFormula.Eisenstein.Basic
 public import TauCeti.FieldTheory.IntermediateField.RootCount
-public import TauCeti.NumberTheory.LocalField.MassFormula.Eisenstein.Separable
+import TauCeti.NumberTheory.LocalField.MassFormula.Eisenstein.Separable
 import TauCeti.NumberTheory.LocalField.Eisenstein.RootCount
 import TauCeti.NumberTheory.LocalField.RootCount.Measurable
+public import TauCeti.NumberTheory.LocalField.MassFormula.Eisenstein.Region
+public import TauCeti.NumberTheory.LocalField.MassFormula.Basic
+import TauCeti.RingTheory.Polynomial.Eisenstein.LocalRing
 
 /-!
 # Root counts of Eisenstein polynomials in the counted extensions

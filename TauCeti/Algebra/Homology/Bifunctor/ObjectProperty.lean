@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Bifunctor.Basic
-public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import TauCeti.Algebra.Homology.Bifunctor.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 public import TauCeti.Algebra.Homology.HomologicalComplex.ObjectProperty
 public import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Basic
-public import TauCeti.Algebra.Homology.TotalComplex.ObjectProperty
-public import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.Algebra.Homology.TotalComplex.ObjectProperty
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
+public import Mathlib.Algebra.Homology.Bifunctor
 
 /-!
 # Terms and homology of bifunctor totalizations

@@ -8,9 +8,10 @@ module
 public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 public import Mathlib.RingTheory.Flat.CategoryTheory
 public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
-public import TauCeti.Algebra.Homology.Monoidal.Homology.Tensor
+import TauCeti.Algebra.Homology.Monoidal.Homology.Tensor
 import TauCeti.Algebra.Category.ModuleCat.Flat.Homology
 import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
 
 /-!
 # The homology of a complex with coefficients

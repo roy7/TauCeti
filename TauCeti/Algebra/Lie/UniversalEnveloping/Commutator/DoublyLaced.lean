@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Commutator.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
 public import TauCeti.RingTheory.Nilpotent.BaseChangeAction
 import TauCeti.RingTheory.Nilpotent.RootString.Basic
+public import Mathlib.Algebra.Lie.UniversalEnveloping
 
 /-!
 # Doubly-laced Chevalley commutator relations for enveloping-algebra exponentials

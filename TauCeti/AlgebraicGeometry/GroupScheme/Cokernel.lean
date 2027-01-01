@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
 import TauCeti.CategoryTheory.Monoidal.Grp.Cokernel
 import TauCeti.CategoryTheory.EffectiveEpi.Over
 import TauCeti.CategoryTheory.Monoidal.Grp.KernelPair
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.AlgebraicGeometry.Pullback.Over
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Grp.Mono
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.GrpLimits
+public import Mathlib.AlgebraicGeometry.Morphisms.Flat
+public import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic
 
 /-!
 # Faithfully flat homomorphisms as cokernels

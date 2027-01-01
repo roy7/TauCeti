@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Data.Finset.Lattice.Fold
 public import Mathlib.Tactic.Group
-public import TauCeti.GroupTheory.FreeGroup.StartsWith
+import TauCeti.GroupTheory.FreeGroup.StartsWith
 public import TauCeti.GroupTheory.PowersGroup
 import TauCeti.GroupTheory.FreeGroup.Basic
+import TauCeti.GroupTheory.FreeGroup.Reduce
+public import Mathlib.GroupTheory.FreeGroup.Basic
 
 /-!
 # The Powers partition property of free groups

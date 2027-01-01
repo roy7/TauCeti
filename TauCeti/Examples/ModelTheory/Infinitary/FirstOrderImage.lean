@@ -8,6 +8,10 @@ module
 import TauCeti.ModelTheory.Infinitary.FirstOrderImage
 import TauCeti.Examples.ModelTheory.ModelExistence.FragmentType
 import TauCeti.Examples.ModelTheory.RelationalConfiguration.AnalyticPC
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Regression examples: the first-order image fragment

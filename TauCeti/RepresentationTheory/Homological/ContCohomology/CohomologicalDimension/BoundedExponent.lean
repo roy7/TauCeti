@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteCoefficients
+import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteCoefficients
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Testing cohomological dimension on modules of bounded exponent

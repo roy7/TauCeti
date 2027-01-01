@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.LocallyFiniteSum
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.LocallyFiniteSum
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Patching pseudodifferential operators between bundles from chart quantizations

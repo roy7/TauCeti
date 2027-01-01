@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.SetTheory.ZFC.Reflection
+import TauCeti.SetTheory.ZFC.Reflection
+public import Mathlib.SetTheory.ZFC.VonNeumann
+public import TauCeti.ModelTheory.SetTheory.Class
 
 /-!
 # Examples: reflection for cumulative hierarchies

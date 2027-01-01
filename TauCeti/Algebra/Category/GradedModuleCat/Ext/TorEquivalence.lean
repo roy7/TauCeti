@@ -19,6 +19,10 @@ import TauCeti.Algebra.Category.GradedModuleCat.Truncation
 import TauCeti.Algebra.Homology.Ext.EquivFor.Coefficient
 import TauCeti.Algebra.Homology.Ext.LeftDerived
 import TauCeti.CategoryTheory.Preadditive.Projective.Replete
+import TauCeti.Algebra.Category.GradedModuleCat.Shift
+public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+import TauCeti.Algebra.Module.GradedModule.HomogeneousPart
+import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-!
 # Tor-equivalences of graded modules are Ext-equivalences

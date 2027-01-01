@@ -12,6 +12,7 @@ import TauCeti.Analysis.Contour.Curve.Circle.Lift
 import TauCeti.Analysis.Contour.Winding.Number.Circle.Basic
 import TauCeti.Analysis.Contour.Winding.Number.Periodic
 import TauCeti.Analysis.Contour.Winding.Number.Reparam
+import TauCeti.Analysis.Contour.Curve.Circle.Basic
 
 /-!
 # The winding number of a function along a loop in a circle

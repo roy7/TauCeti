@@ -9,6 +9,8 @@ public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 public import Mathlib.Topology.Instances.Matrix
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.CornerBlock
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.LinearAlgebra.Matrix.Defs
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Topology of block-diagonal matrices `diag(c, B)` and unitary corner blocks

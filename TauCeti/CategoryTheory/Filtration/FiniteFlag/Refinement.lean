@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Multiplicity
+import TauCeti.CategoryTheory.Filtration.FiniteFlag.Class
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Changing the family of a filtration

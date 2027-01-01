@@ -9,7 +9,7 @@ public import Mathlib.CategoryTheory.Idempotents.Basic
 public import Mathlib.CategoryTheory.Retract
 public import TauCeti.CategoryTheory.Functor.SummandDense
 public import TauCeti.CategoryTheory.GrothendieckGroup.Relative
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Basic
 
 import TauCeti.CategoryTheory.GrothendieckGroup.Relative.StableIso
 

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Field.ZMod
-public import TauCeti.FieldTheory.Place.HeightOneSpectrum
-public import TauCeti.FieldTheory.Place.Rat
+import TauCeti.FieldTheory.Place.HeightOneSpectrum
+import TauCeti.FieldTheory.Place.Rat
 
 /-!
 # Tests of the places of a field

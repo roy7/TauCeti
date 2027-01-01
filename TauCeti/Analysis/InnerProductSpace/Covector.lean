@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
 import TauCeti.Analysis.InnerProductSpace.Comass
 import Mathlib.Algebra.Module.TransferInstance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Covectors with the Gram norm

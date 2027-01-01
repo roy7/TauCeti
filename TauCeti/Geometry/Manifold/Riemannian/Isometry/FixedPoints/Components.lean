@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints
 import TauCeti.Geometry.Manifold.GroupAction.FixedTangentSubspace
 import TauCeti.Geometry.Manifold.Riemannian.Invariant
 import TauCeti.Topology.Algebra.ConstMulAction
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.LocallyConstant.Basic
 
 /-!
 # Connected components of the fixed set of a group of isometries

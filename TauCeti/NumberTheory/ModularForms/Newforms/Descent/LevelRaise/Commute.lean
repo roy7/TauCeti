@@ -10,6 +10,10 @@ public import TauCeti.NumberTheory.ModularForms.Newforms.Descent.Sum
 import TauCeti.Data.ZMod.OnePoint
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Periodic
 import TauCeti.NumberTheory.ModularForms.Newforms.Descent.LevelCommute
+import TauCeti.NumberTheory.ModularForms.Newforms.Descent.Action
+import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.Data.ZMod.FinEquiv
 
 /-!
 # The descent commutes with the level-raise

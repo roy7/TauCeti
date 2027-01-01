@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.Distribution.IntegralManifold.Basic
 
 import TauCeti.Geometry.Manifold.Distribution.IntegralManifold.LocalUniqueness
+public import TauCeti.Geometry.Manifold.Distribution
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Overlaps of integral parametrizations

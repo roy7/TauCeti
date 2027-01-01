@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.GradientFlow.GeodesicConvex
-public import TauCeti.Analysis.GradientFlow.MoreauYosida.Existence
+import TauCeti.Analysis.GradientFlow.MoreauYosida.Existence
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Topology.MetricSpace.Pseudo.LowerBound
 import TauCeti.Topology.MetricSpace.Pseudo.Cauchy
+public import TauCeti.Analysis.GradientFlow.MoreauYosida.Basic
 
 /-!
 # The discrete variational inequality and resolvent existence for convex energies

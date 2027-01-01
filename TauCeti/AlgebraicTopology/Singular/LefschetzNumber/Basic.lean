@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Zeta
-public import TauCeti.Topology.Homotopy.Contractible
-public import TauCeti.Topology.Homotopy.Homotopic.Iterate
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Zeta
+import TauCeti.Topology.Homotopy.Contractible
+import TauCeti.Topology.Homotopy.Homotopic.Iterate
 import TauCeti.Topology.Homotopy.Homotopic.Translation
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.Algebra.Category.ModuleCat.Finrank
+public import Mathlib.RingTheory.PowerSeries.Exp
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Ring.Star
+public import Mathlib.LinearAlgebra.Charpoly.Basic
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # The Lefschetz number and the Lefschetz zeta function of a continuous map

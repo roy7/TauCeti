@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Morita.Matrix
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Morita
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.Morita
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Defs
 
 /-!

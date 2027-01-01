@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.PDE.DirichletProblem
 import TauCeti.Analysis.InnerProductSpace.Variational.Lifting
+public import TauCeti.Analysis.InnerProductSpace.LaxMilgram
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Dirichlet solution operator with boundary liftings

@@ -6,14 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Discrete
-public import TauCeti.Geometry.Lie.FundamentalVectorField.SpecialOrthogonal
+import TauCeti.Geometry.Lie.FundamentalVectorField.SpecialOrthogonal
 public import TauCeti.Geometry.Lie.Subgroup.Immersed.IrrationalLine
-public import TauCeti.Geometry.Manifold.LieAlgebroid.Orbit.Transformation
+import TauCeti.Geometry.Manifold.LieAlgebroid.Orbit.Transformation
 import TauCeti.Geometry.Manifold.Algebra.SMul.IntUnitsReal
 import TauCeti.GroupTheory.GroupAction.Orbit.IntUnits
 import TauCeti.LinearAlgebra.QuadraticForm.SpecialOrthogonal.WeightedSumSquares
 import TauCeti.Topology.Algebra.OrthogonalGroup
 import TauCeti.Topology.Connected.TypeTags
+public import TauCeti.Geometry.Manifold.LieAlgebroid.Orbit
+public import TauCeti.Geometry.Manifold.LieAlgebroid.Transformation
+import TauCeti.Geometry.Lie.FundamentalVectorField.OrbitMap
+public import TauCeti.Geometry.Manifold.Instances.Unitary.Special
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # Checks: orbits of transformation Lie algebroids

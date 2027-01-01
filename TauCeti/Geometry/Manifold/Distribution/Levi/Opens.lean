@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Distribution.Levi.Bundle
 public import TauCeti.Geometry.Manifold.Distribution.Opens
 public import TauCeti.Geometry.Manifold.Distribution.Quotient.Opens
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 
 /-!
 # The Levi form of the restriction of a distribution to an open subset

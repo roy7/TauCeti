@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution.NormalizedIndicator
-public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.RestrictedProduct
+import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.RestrictedProduct
 public import TauCeti.RingTheory.PiTensorProduct.Restricted
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Algebra.Module.Equiv.Basic
 import TauCeti.Topology.Algebra.RestrictedProduct.Finprod
+public import TauCeti.Topology.LocallyConstant.CompactSupport.RestrictedProduct
+public import TauCeti.MeasureTheory.Measure.Haar.RestrictedProduct.Basic
+public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.RCLike
+import TauCeti.Topology.LocallyConstant.Algebra
+import TauCeti.RingTheory.PiTensorProduct.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Hecke algebra of a restricted product is a restricted tensor product

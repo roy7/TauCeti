@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.ExponentialBounds
-public import TauCeti.Algebra.Order.BigOperators.Fin
-public import TauCeti.Data.Finsupp.Weight
-public import TauCeti.NumberTheory.DiophantineApproximation.Roth.DeterminantIndex
+import TauCeti.Algebra.Order.BigOperators.Fin
+import TauCeti.Data.Finsupp.Weight
+import TauCeti.NumberTheory.DiophantineApproximation.Roth.DeterminantIndex
 public import TauCeti.NumberTheory.Height.MvPolynomial
-public import TauCeti.NumberTheory.Height.Polynomial.RootMultiplicity
-public import TauCeti.RingTheory.MvPolynomial.HasseDeriv.DegreeBound
-public import TauCeti.RingTheory.MvPolynomial.SeparateVariable
+import TauCeti.NumberTheory.Height.Polynomial.RootMultiplicity
+import TauCeti.RingTheory.MvPolynomial.HasseDeriv.DegreeBound
+import TauCeti.RingTheory.MvPolynomial.SeparateVariable
+public import TauCeti.RingTheory.MvPolynomial.WeightedIndex
+import TauCeti.Algebra.Polynomial.Coeff.ToMvPolynomial
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Roth's lemma

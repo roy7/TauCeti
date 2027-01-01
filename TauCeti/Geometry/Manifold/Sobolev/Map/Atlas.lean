@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Sobolev.Map
 public import Mathlib.Geometry.Manifold.IsManifold.Basic
-public import TauCeti.Geometry.Manifold.ExtChartAt
+import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Analysis.Sobolev.Local.FirstOrder.ChangeOfVariables
 import TauCeti.Geometry.Manifold.ExtChartAt.ExtendCoordChange
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred

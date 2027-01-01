@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Coxeter.NilCoxeter.Skew
-public import TauCeti.LinearAlgebra.DirectSum.Basis
+import TauCeti.LinearAlgebra.DirectSum.Basis
 public import TauCeti.Algebra.DirectSum.RestrictScalars
+public import Mathlib.RingTheory.GradedAlgebra.Basic
+import TauCeti.Algebra.DirectSum.Internal
 
 /-!
 # The length grading of a skew nilCoxeter algebra

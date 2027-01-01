@@ -7,8 +7,9 @@ module
 
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
 public import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Basic
-public import TauCeti.NumberTheory.LocalField.Unramified.ZHat
+import TauCeti.NumberTheory.LocalField.Unramified.ZHat
 import Mathlib.FieldTheory.Galois.Infinite
+import TauCeti.Topology.Algebra.Group.ClosedSubgroup
 
 /-!
 # The inertia subgroup of the Galois group of the separable closure

@@ -7,7 +7,9 @@ module
 
 public import Mathlib.MeasureTheory.Function.Holder
 public import Mathlib.MeasureTheory.Function.LpSpace.Basic
-public import TauCeti.Analysis.InnerProductSpace.Trace.OpNorm
+import TauCeti.Analysis.InnerProductSpace.Trace.OpNorm
+public import TauCeti.Topology.Algebra.Module.Trace
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The trace against a bounded coefficient field in `Lᵖ`

@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Category.ModuleCat.AB
 public import TauCeti.Algebra.Category.GradedVectorSpace.LaurentK0
 public import TauCeti.CategoryTheory.GrothendieckGroup.FiniteDimensionalVectorSpace
 import Mathlib.Algebra.Category.ModuleCat.Products
+import TauCeti.Algebra.Category.FGModuleCat.Projective
 
 /-!
 # Forgetting the grading on finite graded vector spaces

@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Coefficient
 import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Torsion
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Ample
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Criteria
+import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Dimension
 
 /-!
 # Equivariantly isogenous actions

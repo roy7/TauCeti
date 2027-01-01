@@ -14,6 +14,7 @@ import TauCeti.RepresentationTheory.BaseChange
 import TauCeti.RepresentationTheory.Intertwining.Unipotent
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Kolchin's common fixed vector theorem

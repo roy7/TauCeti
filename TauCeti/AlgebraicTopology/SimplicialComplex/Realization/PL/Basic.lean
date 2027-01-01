@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
 public import TauCeti.Topology.PL.Map
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.FacePoints
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Piecewise-linear homeomorphisms of weak polyhedra

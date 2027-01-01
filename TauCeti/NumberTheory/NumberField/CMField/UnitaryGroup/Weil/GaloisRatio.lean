@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.FiniteMultiplier
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Galois ratio of the finite multiplier

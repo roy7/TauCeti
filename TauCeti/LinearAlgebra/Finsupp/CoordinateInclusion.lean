@@ -7,7 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.Finsupp.Supported
 public import Mathlib.Order.Interval.Set.Fin
-public import TauCeti.LinearAlgebra.ExtendByZero
+import TauCeti.LinearAlgebra.ExtendByZero
+public import Mathlib.LinearAlgebra.Pi
 
 /-!
 # Inclusion of finite coordinate spaces into finitely supported functions

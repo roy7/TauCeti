@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.CoboundaryExpansion.StarBound
+import TauCeti.Combinatorics.CoboundaryExpansion.StarBound
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.FinCases
+public import TauCeti.Combinatorics.CoboundaryExpansion.Cochain.Basic
+import Mathlib.Algebra.Group.Fin.Basic
 
 /-!
 # Gauge minima on a filled triangle

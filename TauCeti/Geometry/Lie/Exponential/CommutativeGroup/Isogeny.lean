@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Character
 public import Mathlib.GroupTheory.Index
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Period lattices under isogenies and quotient maps

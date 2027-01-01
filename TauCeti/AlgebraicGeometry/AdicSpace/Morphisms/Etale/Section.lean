@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.Etale.Basic
 import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.Finite.Section
 import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.Section
 import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.FiniteEtale
+import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.OpenImmersion
 
 /-!
 # Sections of étale morphisms of adic spaces

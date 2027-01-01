@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Optimization.BasePolytope
-public import TauCeti.Combinatorics.Optimization.CutLovaszExtension
+import TauCeti.Combinatorics.Optimization.CutLovaszExtension
 public import Mathlib.Combinatorics.SimpleGraph.Hasse
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.Order.Group.Indicator
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith
+public import TauCeti.Combinatorics.SimpleGraph.Connectivity.PairCutCapacity
 
 /-!
 # The cut function of a path with two edges

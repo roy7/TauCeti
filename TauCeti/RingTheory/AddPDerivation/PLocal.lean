@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AddPDerivation.Torsion
+import TauCeti.RingTheory.AddPDerivation.Torsion
 import Mathlib.RingTheory.Jacobson.Ideal
+import TauCeti.RingTheory.AddPDerivation.Basic
+public import TauCeti.RingTheory.RationalSubring
+public import TauCeti.RingTheory.DeltaRing.Basic
 
 /-!
 # Additive `p`-derivations on `p`-local rings

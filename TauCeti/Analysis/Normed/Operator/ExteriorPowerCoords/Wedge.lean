@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Normed.Operator.ExteriorPowerCoords
 public import TauCeti.LinearAlgebra.ExteriorPower.Prod.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Wedge products in coordinates

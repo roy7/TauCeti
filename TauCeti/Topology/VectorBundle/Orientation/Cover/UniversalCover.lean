@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Topology.VectorBundle.Orientation.Cover.Character.Basic
 public import TauCeti.Topology.VectorBundle.Orientation.Cover.Quotient
+import TauCeti.Topology.Homotopy.Monodromy.Functoriality
 
 /-!
 # The universal cover lifts equivariantly to the orientation cover

@@ -7,11 +7,15 @@ module
 
 public import TauCeti.Geometry.Manifold.Orientation.Preserving
 public import TauCeti.Geometry.Manifold.SmoothTriangulation.SimplicialMap.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Orientation.Preserving
+import TauCeti.Geometry.Manifold.Riemannian.Orientation.Preserving
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.OpenSimplex.Closure
 import TauCeti.Geometry.Manifold.Orientation.Pullback
 import TauCeti.Geometry.Manifold.SmoothTriangulation.Pure
 import TauCeti.Geometry.Manifold.SmoothTriangulation.TopSimplex
+import TauCeti.Geometry.Manifold.SmoothTriangulation.ClosedSimplex
+public import TauCeti.Analysis.InnerProductSpace.OrientedJacobian
+public import Mathlib.Topology.VectorBundle.Riemannian
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Orientation-preserving simplicial maps between triangulated manifolds

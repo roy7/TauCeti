@@ -9,10 +9,11 @@ public import Mathlib.Algebra.Category.ModuleCat.Projective
 public import Mathlib.CategoryTheory.Generator.Basic
 public import Mathlib.CategoryTheory.Preadditive.Projective.Basic
 public import TauCeti.RingTheory.Idempotented.NondegMod
-public import TauCeti.RingTheory.Idempotents.Hom
-public import TauCeti.RingTheory.Idempotents.Module
+import TauCeti.RingTheory.Idempotents.Hom
+import TauCeti.RingTheory.Idempotents.Module
 public import TauCeti.RingTheory.Idempotents.Primitive.Basic
-public import TauCeti.RingTheory.Idempotents.Projective
+import TauCeti.RingTheory.Idempotents.Projective
+import TauCeti.Algebra.Algebra.Unitization
 
 /-!
 # The principal objects `He` are finitely generated projective generators

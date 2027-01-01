@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Reduced
-public import TauCeti.AlgebraicGeometry.RationalPoint.Dense
+import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Reduced
+import TauCeti.AlgebraicGeometry.RationalPoint.Dense
 public import TauCeti.AlgebraicGeometry.RationalPoint.Over
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
 import TauCeti.AlgebraicGeometry.Geometrically.Reduced
 import TauCeti.AlgebraicGeometry.RationalPoint.Image
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.Mod
 
 /-!
 # Restricting algebraic actions to invariant closed subschemes

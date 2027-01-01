@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Renewal.Nat
+import TauCeti.Probability.Renewal.Nat
 public import Mathlib.Probability.Distributions.Bernoulli
 import TauCeti.MeasureTheory.Measure.Multiples
 import TauCeti.Probability.Distributions.Bernoulli.Basic
+public import TauCeti.Probability.Renewal.Measure
 
 /-!
 # Renewal masses for increments of one or two lattice steps

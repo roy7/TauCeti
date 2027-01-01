@@ -6,7 +6,7 @@ Authors: Ryan Shin, The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Diffeomorph
-public import TauCeti.Topology.OpenPartialHomeomorph.Composition
+import TauCeti.Topology.OpenPartialHomeomorph.Composition
 
 /-!
 # Pulling back charted-space and groupoid structures along a homeomorphism

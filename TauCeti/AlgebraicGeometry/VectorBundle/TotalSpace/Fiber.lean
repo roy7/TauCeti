@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.ResidueField
 public import TauCeti.AlgebraicGeometry.VectorBundle.Affine.TotalSpace
 public import TauCeti.AlgebraicGeometry.VectorBundle.TotalSpace.AffineSpace
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Fibres of the total space of a vector bundle

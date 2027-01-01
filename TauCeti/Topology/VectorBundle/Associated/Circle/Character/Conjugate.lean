@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Ring
 public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
 public import TauCeti.Topology.VectorBundle.Associated.Circle.Character
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Point classes of lines of characters under charge conjugation

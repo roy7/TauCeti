@@ -6,13 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Diffeomorph.Subtype
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints.Submanifold
-public import TauCeti.Geometry.Symplectic.Manifold.Invariants
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints.Submanifold
+import TauCeti.Geometry.Symplectic.Manifold.Invariants
 public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Basic
 public import TauCeti.Geometry.Symplectic.Restrict
-public import TauCeti.Geometry.Symplectic.ExistsCompatible
+import TauCeti.Geometry.Symplectic.ExistsCompatible
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints.Components
 import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
+public import TauCeti.Geometry.Manifold.GroupAction.FixedTangentSubspace
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The fixed locus of a group of symplectic isometries

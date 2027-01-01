@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.LSPath.Reparametrization
-public import TauCeti.RepresentationTheory.LSPath.LinearMap
+import TauCeti.RepresentationTheory.LSPath.LinearMap
 import TauCeti.Algebra.Order.Group.MinMax
 import Mathlib.Tactic.Module
 import Mathlib.Tactic.NormNum
+public import TauCeti.RepresentationTheory.LSPath.RootOperator
 
 /-!
 # Adding a linear path to a timed presentation

@@ -11,6 +11,7 @@ public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.FiniteGraph.Bas
 import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Triangle
 import TauCeti.Combinatorics.DenseGraphLimits.Sampling.PointSampling
 import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Rounding
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # The second sampling lemma

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Wave.Operator
-public import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+public import Mathlib.Analysis.Distribution.TestFunction
 
 /-!
 # The d'Alembertian on test functions

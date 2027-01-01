@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Lp.Diagonal.Basic
+import TauCeti.Analysis.Normed.Lp.Diagonal.Basic
 public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Diagonal
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Compact
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Isometry
+public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic
 
 /-!
 # Approximation numbers of infinite diagonal operators

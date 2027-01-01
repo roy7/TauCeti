@@ -12,6 +12,7 @@ import Mathlib.LinearAlgebra.Eigenspace.Charpoly
 import TauCeti.Algebra.Lie.Subalgebra.Automorphism
 import TauCeti.LinearAlgebra.Charpoly.Quotient
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut
+public import TauCeti.Algebra.Lie.GeneralLinear.Basic
 
 /-!
 # Restricting matrix algebra automorphisms to the special linear Lie algebra

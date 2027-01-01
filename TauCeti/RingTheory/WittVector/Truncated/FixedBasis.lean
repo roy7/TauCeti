@@ -15,6 +15,8 @@ import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.RingTheory.Etale.FrobeniusFixedBasis
 import TauCeti.RingTheory.WittVector.ArtinSchreier.Etale
 import TauCeti.RingTheory.WittVector.Truncated.Truncation
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Lifting Frobenius-fixed bases over truncated Witt vectors

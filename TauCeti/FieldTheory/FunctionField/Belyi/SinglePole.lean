@@ -6,13 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Belyi.Basic
-public import TauCeti.FieldTheory.FunctionField.Consequences.FirstPoleNumber
+import TauCeti.FieldTheory.FunctionField.Consequences.FirstPoleNumber
 public import TauCeti.FieldTheory.RatFunc.Map
 import TauCeti.FieldTheory.FunctionField.Consequences.HighDegree
 import TauCeti.FieldTheory.FunctionField.Place.Degree
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Degree
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
 import TauCeti.FieldTheory.FunctionField.Place.Extension.SinglePole
+public import TauCeti.FieldTheory.FunctionField.Consequences.WeierstrassGaps
+public import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.Basic
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A generator of a Belyi pair with a single pole

@@ -8,6 +8,7 @@ module
 public import TauCeti.Combinatorics.Additive.GowersNorm.BoxNorm
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import TauCeti.Combinatorics.Additive.GowersNorm.CauchySchwarz
+import TauCeti.Combinatorics.Additive.GowersNorm.Integrability
 
 /-!
 # Box norms are seminorms

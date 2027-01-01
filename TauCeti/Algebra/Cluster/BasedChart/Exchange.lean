@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.BilinearForm.Finsupp
 public import TauCeti.Algebra.Cluster.BasedChart.Subalgebra
-public import TauCeti.Algebra.Cluster.OneExchange.Independence
+import TauCeti.Algebra.Cluster.OneExchange.Independence
 
 import TauCeti.Algebra.Group.Units.Basic
 

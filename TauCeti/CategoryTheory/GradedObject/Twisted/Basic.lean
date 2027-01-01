@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.GradedObject.Monoidal
 public import Mathlib.CategoryTheory.Monoidal.Linear
 public import TauCeti.CategoryTheory.GradedObject
-public import TauCeti.CategoryTheory.GradedObject.Bilinear
+import TauCeti.CategoryTheory.GradedObject.Bilinear
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.DegreeThree
 import Mathlib.Tactic.LinearCombination
 

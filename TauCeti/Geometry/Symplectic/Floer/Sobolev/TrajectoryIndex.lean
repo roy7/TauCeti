@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Fredholm
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.PathOfLoops
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.PathOfLoops
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
 import TauCeti.Analysis.Normed.Group.Bounded
 import TauCeti.Analysis.SpecialFunctions.SmoothSegmentPath
@@ -18,6 +18,11 @@ import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
 import TauCeti.Topology.Algebra.Module.ComplexSmulI
 import TauCeti.Topology.Instances.AddCircle.Coe
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+import TauCeti.Analysis.Sobolev.Cylinder.Slice.TrajectoryOperator
+import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.Fredholm
+public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
 
 /-!
 # The index of the linearized Floer operator as the index of a trajectory operator

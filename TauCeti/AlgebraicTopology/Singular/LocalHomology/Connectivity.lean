@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.HomotopyEquiv
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Based.Retraction
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
-public import TauCeti.Geometry.Manifold.ModelTransport.Finrank
-public import TauCeti.Geometry.Manifold.ModelTransport.Interior
+import TauCeti.AlgebraicTopology.EilenbergMacLane.HomotopyEquiv
+import TauCeti.AlgebraicTopology.Singular.Cubical.Based.Retraction
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
+import TauCeti.Geometry.Manifold.ModelTransport.Finrank
+import TauCeti.Geometry.Manifold.ModelTransport.Interior
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import TauCeti.AlgebraicTopology.EilenbergMacLane.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Compact manifolds are not highly connected

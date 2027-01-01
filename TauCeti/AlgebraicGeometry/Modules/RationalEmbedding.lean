@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Germ
+import TauCeti.AlgebraicGeometry.LineBundle.Germ
 public import TauCeti.AlgebraicGeometry.Modules.RationalFunctions
+public import TauCeti.AlgebraicGeometry.LineBundle.Basic
 
 /-!
 # Rational functions represented by generically free rank-one module sections

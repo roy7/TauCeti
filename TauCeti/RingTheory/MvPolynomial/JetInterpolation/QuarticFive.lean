@@ -10,6 +10,8 @@ import Mathlib.Algebra.CharZero.Infinite
 import Mathlib.Tactic.NormNum.Prime
 import TauCeti.RingTheory.MvPolynomial.JetInterpolation.Certificate
 import TauCeti.RingTheory.MvPolynomial.JetInterpolation.MaximalRank
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Double points of quartics in five-space

@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.WeightFiltration
 public import TauCeti.RepresentationTheory.Spin.HalfSpin.Weight
-public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.CartanWeights
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.CartanWeights
 import TauCeti.Algebra.BigOperators.Group.Finset.Piecewise
+public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Representation
 
 /-!
 # Weight filtrations on the even half-spin module of type `D`

@@ -23,6 +23,9 @@ import TauCeti.Analysis.Semigroups.Group.Stone.Basic
 import TauCeti.Analysis.Semigroups.Group.Stone.Unbounded
 import TauCeti.MeasureTheory.Integral.Bochner.Orbit
 import TauCeti.Order.Filter.AtTopBot
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Pairwise `π / 2` bound and solvability for unbounded Sylvester equations

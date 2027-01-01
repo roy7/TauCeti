@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.AntipodalPairs.ModTwo
-public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Minimum
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Minimum
 import TauCeti.LinearAlgebra.IntegralLattice.Isometry.ModTwo
 import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.ModTwo
+public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The coordinate frame of the Leech lattice

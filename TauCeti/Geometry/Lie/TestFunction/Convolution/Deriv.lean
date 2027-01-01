@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Lie.TestFunction.Convolution.Basic
 public import TauCeti.Geometry.Lie.TestFunction.RightDeriv.Basic
 import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Deriv
+import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
 
 /-!
 # Derivatives of a convolution of test functions

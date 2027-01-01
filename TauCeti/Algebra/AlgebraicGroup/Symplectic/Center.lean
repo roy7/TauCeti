@@ -6,10 +6,12 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Center.Basic
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
 public import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Center
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
+public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 
 /-!
 # The scheme-theoretic center of the symplectic group

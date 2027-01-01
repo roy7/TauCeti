@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.RandomSums.Norm.Double
+import TauCeti.Probability.RandomSums.Norm.Endpoints
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Independent entries versus products of independent families

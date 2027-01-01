@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.SimplicialComplex.Weights
+import TauCeti.Analysis.Convex.SimplicialComplex.Weights
 public import TauCeti.Combinatorics.TopologicalCombinatorics.Cells
 import TauCeti.Data.Fintype.Sort
 import TauCeti.Geometry.Convex.AEquivalent
 import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+public import Mathlib.Analysis.Convex.SimplicialComplex.Basic
 
 /-!
 # Ordering the vertices of a refinement along the canonical cells

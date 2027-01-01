@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Integrals.CosinePower
+import TauCeti.Analysis.SpecialFunctions.Integrals.CosinePower
 public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
 import Mathlib.Analysis.MellinTransform
 import TauCeti.Analysis.Bochner.CharFun.Basic
@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Measure.CharacteristicFunction.Moments
 import TauCeti.MeasureTheory.Measure.CharacteristicFunction.TaylorExpansion
 import TauCeti.MeasureTheory.Measure.CharacteristicFunction.Wiener
 import TauCeti.Probability.Independence.Symmetrization
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Fractional absolute moments from characteristic functions

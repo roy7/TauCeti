@@ -15,6 +15,7 @@ import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
 import TauCeti.Analysis.InnerProductSpace.Spectrum
 import TauCeti.Analysis.InnerProductSpace.Symmetric.Signature
 import TauCeti.Analysis.SpecialFunctions.Gaussian.FourierTransform
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Fresnel integrals with a quadratic phase

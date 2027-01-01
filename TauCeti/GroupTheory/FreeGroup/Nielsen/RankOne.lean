@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Automorphism.InfiniteCyclic
+import TauCeti.GroupTheory.Automorphism.InfiniteCyclic
 public import TauCeti.GroupTheory.FreeGroup.Nielsen.Generators
+import TauCeti.GroupTheory.FreeGroup.Basic
 
 /-!
 # Automorphisms of the free group of rank one

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 public import TauCeti.Analysis.Sobolev.W1p.Restriction
-public import TauCeti.Analysis.Sobolev.W1p.Zero
-import Mathlib.MeasureTheory.Measure.Haar.Unique
+import TauCeti.Analysis.Sobolev.W1p.Zero
+public import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Analysis.Sobolev.WeakDeriv.AddHaar
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # `W^{1,p}(Ω)` does not depend on the choice of Haar measure

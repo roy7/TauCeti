@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.BinaryQuadraticForm.NormalizedAction.Integrality
-public import TauCeti.NumberTheory.BinaryQuadraticForm.ProjectiveZeros.Card
+import TauCeti.NumberTheory.BinaryQuadraticForm.NormalizedAction.Integrality
+import TauCeti.NumberTheory.BinaryQuadraticForm.ProjectiveZeros.Card
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.DiagonalConjIndex
 import TauCeti.Data.Set.Card
+public import TauCeti.NumberTheory.BinaryQuadraticForm.NormalizedAction.Basic
+public import TauCeti.NumberTheory.BinaryQuadraticForm.ProjectiveZeros.Basic
+public import TauCeti.NumberTheory.BinaryQuadraticForm.Content
+public import Mathlib.NumberTheory.LegendreSymbol.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The determinant-`p` neighbors of an integral binary quadratic form

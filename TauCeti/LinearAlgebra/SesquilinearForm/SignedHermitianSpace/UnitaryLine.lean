@@ -7,8 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Basic
-public import TauCeti.LinearAlgebra.Dimension.IsQuadraticExtension
+import TauCeti.LinearAlgebra.Dimension.IsQuadraticExtension
 import TauCeti.FieldTheory.Finite.NormOne
+public import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 
 /-!
 # The unitary group of a signed hermitian line

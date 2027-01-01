@@ -5,12 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Continuation.LongNeck.Energy
-public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Concentration
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Sphere
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Continuation.LongNeck.Energy
+import TauCeti.Geometry.Symplectic.Floer.Rescaling.Concentration
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Sphere
 import TauCeti.Geometry.Symplectic.Floer.Chart
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Shift
 import TauCeti.Topology.MetricSpace.SeparatedBalls
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Continuation.LongNeck
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Continuation.Closed
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Continuation
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Manifold
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # A bubble at every bubbling point at the long-neck end of the pair-of-pants continuation family

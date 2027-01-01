@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Descent.Finite.LocallyFree
+import TauCeti.AlgebraicGeometry.Descent.Finite.LocallyFree
+import TauCeti.AlgebraicGeometry.Descent.Fpqc
+import TauCeti.AlgebraicGeometry.Descent.MorphismProperty
+public import TauCeti.AlgebraicGeometry.Morphisms.FpqcCover
+public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.DescentDatum
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Descent of schemes affine over a descended scheme

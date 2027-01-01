@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Corner
+import TauCeti.Probability.Gibbs.Dimer.Lozenge.Corner
+public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Slope.Basic
+import TauCeti.Probability.Gibbs.Dimer.Lozenge.Frozen.Basic
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cylinder
+public import TauCeti.Combinatorics.Tiling.Lozenge.Frozen
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Mixtures of the frozen point masses and extreme points of slope fibres

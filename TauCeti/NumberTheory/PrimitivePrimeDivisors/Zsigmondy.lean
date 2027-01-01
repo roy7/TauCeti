@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.PrimitivePrimeDivisors.Order
+import TauCeti.NumberTheory.PrimitivePrimeDivisors.Order
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Homogeneous
 import TauCeti.NumberTheory.PrimitivePrimeDivisors.Cyclotomic
 import TauCeti.NumberTheory.PrimitivePrimeDivisors.Estimates

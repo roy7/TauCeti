@@ -8,7 +8,8 @@ module
 public import Mathlib.Data.Fin.Tuple.Basic
 public import TauCeti.Combinatorics.Additive.GeneralizedProgression
 public import TauCeti.Probability.LittlewoodOfford.Concentration
-public import TauCeti.Probability.LittlewoodOfford.Dispersion
+import TauCeti.Probability.LittlewoodOfford.Dispersion
+public import TauCeti.Probability.LittlewoodOfford.ControlledSecondMoment
 
 /-!
 # Selecting the generators of a progression from a concentrated weight vector

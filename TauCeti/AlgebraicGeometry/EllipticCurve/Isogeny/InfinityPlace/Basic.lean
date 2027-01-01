@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Unique
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.FunctionField
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Unique
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.FunctionField
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.BaseChange
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MapsInfinity
@@ -19,6 +19,7 @@ import TauCeti.RingTheory.Valuation.IsTrivialOn
 import TauCeti.RingTheory.Valuation.Integral.OfValuationLeOne
 import TauCeti.RingTheory.Valuation.Polynomial.Basic
 import Mathlib.RingTheory.Valuation.Integral
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Basic
 
 /-!
 # Pointedness at the place at infinity

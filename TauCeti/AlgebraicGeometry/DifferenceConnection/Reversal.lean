@@ -8,6 +8,11 @@ module
 public import TauCeti.AlgebraicGeometry.DifferenceConnection.Transport
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Coherence
 import TauCeti.CategoryTheory.Functor.Basic
+import TauCeti.AlgebraicGeometry.VectorBundle.DenseOpen
+import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Reversal of relative difference connections

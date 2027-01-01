@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Projectivization.Chern.WhitneySum
+import TauCeti.Topology.VectorBundle.Projectivization.Chern.WhitneySum
 public import TauCeti.Topology.VectorBundle.Subbundle.Map
 public import TauCeti.Topology.VectorBundle.Subbundle.Orthogonal
+public import TauCeti.Topology.VectorBundle.Projectivization.Chern.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The Chern class of a subbundle

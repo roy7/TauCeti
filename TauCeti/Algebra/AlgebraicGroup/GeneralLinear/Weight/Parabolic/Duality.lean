@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Congr
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Congr
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.InverseTranspose
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.Equivariant
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.InverseTranspose
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.Equivariant
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.BlockWeight
+public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Congr
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
+public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Basic
+public import Mathlib.CategoryTheory.Monoidal.Mod
 
 /-!
 # Duality of partial flag varieties of `GLₙ₊₁`

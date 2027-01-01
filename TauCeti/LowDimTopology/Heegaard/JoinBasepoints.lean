@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Heegaard.HatDifferential
-public import TauCeti.LowDimTopology.Heegaard.MapRegion
-public import TauCeti.LowDimTopology.Heegaard.RelativeGrading
-public import TauCeti.LowDimTopology.Heegaard.SpincAdmissibility
+import TauCeti.LowDimTopology.Heegaard.MapRegion
+import TauCeti.LowDimTopology.Heegaard.RelativeGrading
+import TauCeti.LowDimTopology.Heegaard.SpincAdmissibility
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 

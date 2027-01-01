@@ -5,10 +5,13 @@ Authors: Bastiaan J Braams
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.PiTopology
-public import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
+import TauCeti.RingTheory.PowerSeries.PiTopology
+import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
 import Mathlib.Combinatorics.Enumerative.Partition.GenFun
 import TauCeti.Combinatorics.Young.OfArms
+import TauCeti.Combinatorics.Young.Partitions
+public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
+public import Mathlib.RingTheory.PowerSeries.PiTopology
 
 /-!
 # Self-conjugate partitions

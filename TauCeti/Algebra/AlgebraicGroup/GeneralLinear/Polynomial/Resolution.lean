@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Bounded
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Bounded
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Polynomial.Twist
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.LeftResolution.Dual
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.LeftResolution.Dual
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected
 import TauCeti.LinearAlgebra.TensorProduct.Finiteness
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.LeftResolution.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
+import Mathlib.RingTheory.Smooth.Flat
+import Mathlib.Topology.Sheaves.Presheaf
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Resolutions of representations of `GLₙ` with bounded weights

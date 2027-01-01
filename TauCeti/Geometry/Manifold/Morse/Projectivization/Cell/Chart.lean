@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
-public import TauCeti.Geometry.Manifold.Morse.Cell.Attachment
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
+import TauCeti.Geometry.Manifold.Morse.Cell.Attachment
 public import TauCeti.Geometry.Manifold.Morse.Cell.Map
 public import TauCeti.Geometry.Manifold.Morse.Projectivization
 public import TauCeti.LinearAlgebra.Complex.Orientation
-public import TauCeti.LinearAlgebra.Complex.Realification.Index
+import TauCeti.LinearAlgebra.Complex.Realification.Index
 public import TauCeti.Topology.CWComplex.Classical.ComplexProjective
 import Mathlib.Analysis.InnerProductSpace.Calculus
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Morse chart of the moment function at a coordinate point of `ℂℙⁿ`

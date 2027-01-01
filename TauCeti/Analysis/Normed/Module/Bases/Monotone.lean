@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Bases.Map
+import TauCeti.Analysis.Normed.Module.Bases.Map
 public import Mathlib.Topology.ContinuousMap.Bounded.Normed
+public import Mathlib.Analysis.Normed.Module.Bases
 
 /-!
 # Monotone renorming of a Schauder basis

@@ -8,6 +8,12 @@ module
 public import TauCeti.Algebra.Module.AuslanderReiten.CocyclePairing
 public import TauCeti.Algebra.Module.AuslanderReiten.PresentationNaturality
 public import TauCeti.Algebra.Module.HomCocycle.Presentation
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Naturality of the Auslander–Reiten pairing in presentations

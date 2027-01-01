@@ -8,11 +8,13 @@ module
 public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
 public import TauCeti.Geometry.Manifold.TwoForm.Basic
-public import TauCeti.Geometry.Symplectic.AlmostComplex
+import TauCeti.Geometry.Symplectic.AlmostComplex
 public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Trivialization
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Symplectic.Manifold.FixedPoint
 import TauCeti.Geometry.Symplectic.Manifold.Suspension.AlmostComplex
+import TauCeti.Geometry.Symplectic.Finrank
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Nondegeneracy of the orbit tori of a surface map up to a period cutoff

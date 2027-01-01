@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerSeries.Derivative
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
 import TauCeti.RingTheory.PowerSeries.Derivative
 import TauCeti.RingTheory.PowerSeries.Geometric.Basic
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Newton's identities for the complete homogeneous symmetric polynomials

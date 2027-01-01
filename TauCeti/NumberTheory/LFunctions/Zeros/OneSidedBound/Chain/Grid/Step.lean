@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.Grid
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Weight.Admissible
-public import TauCeti.NumberTheory.ModularForms.ThetaLift.Grid.Parameter.BlockRule
-public import TauCeti.NumberTheory.ModularForms.ThetaLift.Grid.Rank
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Weight.Admissible
+import TauCeti.NumberTheory.ModularForms.ThetaLift.Grid.Parameter.BlockRule
+import TauCeti.NumberTheory.ModularForms.ThetaLift.Grid.Rank
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.AutomorphicOfTame
 
 /-!
 # The steps of the grids of admissible data

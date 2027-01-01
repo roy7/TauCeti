@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Colimits
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Colimits
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.Basic
 public import TauCeti.AlgebraicGeometry.RelativeSpec.Functor
 public import TauCeti.CategoryTheory.GradedObject.Total
-public import TauCeti.CategoryTheory.Limits.Shapes.Products
-public import TauCeti.CategoryTheory.Monoidal.Mon
-public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import TauCeti.CategoryTheory.Limits.Shapes.Products
+import TauCeti.CategoryTheory.Monoidal.Mon
+import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # The direct-sum algebra of a graded quasicoherent algebra

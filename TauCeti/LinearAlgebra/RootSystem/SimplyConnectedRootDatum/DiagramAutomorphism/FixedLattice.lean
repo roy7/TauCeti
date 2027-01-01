@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.FixedSubmodule.Permutation
+import TauCeti.LinearAlgebra.FixedSubmodule.Permutation
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.DiagramAutomorphism
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.FixedSubmodule
+public import Mathlib.LinearAlgebra.FixedSubmodule
 
 /-!
 # The integral fixed lattice of a native diagram automorphism

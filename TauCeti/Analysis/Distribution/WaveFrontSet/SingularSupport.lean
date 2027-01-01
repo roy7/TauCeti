@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.SingularSupport
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
+import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
 import TauCeti.Algebra.Module.ZLattice.Scaling
 import TauCeti.Algebra.Module.ZLattice.Summable
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Normed.Module.Cone
 import TauCeti.Analysis.PositiveDefinite.FourierAtom
+public import TauCeti.Analysis.Distribution.WaveFrontSet.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The projection of the wave front set onto the singular support

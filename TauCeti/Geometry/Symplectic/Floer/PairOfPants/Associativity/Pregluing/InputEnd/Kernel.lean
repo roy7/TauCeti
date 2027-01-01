@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Pregluing.InputEnd.Kernel
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Pregluing.InputEnd.Kernel
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Gluing
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
+public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.Kernel
 
 /-!
 # The index and the kernel along the associativity family pre-glued at an input end

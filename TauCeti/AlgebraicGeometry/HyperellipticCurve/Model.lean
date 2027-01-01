@@ -16,6 +16,7 @@ import Mathlib.RingTheory.Polynomial.RationalRoot
 import Mathlib.RingTheory.Polynomial.UniqueFactorization
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
 import TauCeti.RingTheory.Polynomial.Resultant.RootCoordinates
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
 
 /-!
 # Weierstrass models of hyperelliptic curves and their discriminant

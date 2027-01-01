@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.OfUngraded
-public import TauCeti.Algebra.Homology.AInfinity.Module.Right.OfUngraded
-public import TauCeti.Algebra.Module.GradedModule.Coarsen
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.OfUngraded
+import TauCeti.Algebra.Module.GradedModule.Coarsen
 public import TauCeti.LowDimTopology.Bordered.Grading.TypeA.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Integer lifts of the gradings of type `A` modules, their morphisms and homotopies

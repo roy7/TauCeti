@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.HausdorffDimension
-public import TauCeti.Analysis.InnerProductSpace.OrthogonalLine
+import TauCeti.Analysis.InnerProductSpace.OrthogonalLine
 import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
 
 /-!

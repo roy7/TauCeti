@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.LinearIndependent.Basic
-public import TauCeti.Data.Finsupp.Multiset
-public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Class
+import TauCeti.Data.Finsupp.Multiset
+import TauCeti.CategoryTheory.Filtration.FiniteFlag.Class
+public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Labeling
+public import TauCeti.CategoryTheory.GrothendieckGroup.Exact
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Multiplicities of a filtered object

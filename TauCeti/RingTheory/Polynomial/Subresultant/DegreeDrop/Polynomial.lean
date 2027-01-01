@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Subresultant.DegreeDrop.Basic
+import TauCeti.RingTheory.Polynomial.Subresultant.DegreeDrop.Basic
+public import TauCeti.RingTheory.Polynomial.Subresultant.Polynomial
 
 /-!
 # Degree drops in subresultant polynomials

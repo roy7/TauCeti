@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.CliffordGroup.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Order
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Order
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The group scheme `GSpin(q)`

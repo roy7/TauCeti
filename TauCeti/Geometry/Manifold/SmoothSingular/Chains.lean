@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.SmoothSingular.Integral
 public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 public import TauCeti.AlgebraicTopology.SimplicialSet.Cochains.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Integration over smooth singular chains

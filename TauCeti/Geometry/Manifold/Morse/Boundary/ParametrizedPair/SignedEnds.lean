@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.CrossingTime
+import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.CrossingTime
 public import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.EdgeSign
 import TauCeti.Data.Set.Card
 import TauCeti.Geometry.Manifold.Boundary.EndpointCoordinate
 import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.OrientingCoordinates
 import TauCeti.Topology.Closure
+import TauCeti.Geometry.Manifold.Boundary.LocalModels
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The oriented ends of the one-dimensional parametrized intersections

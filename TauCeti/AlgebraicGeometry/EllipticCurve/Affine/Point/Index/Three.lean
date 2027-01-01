@@ -19,6 +19,10 @@ import TauCeti.Algebra.QuadraticDiscriminant
 -- Proof-only: index three from a covering by three cosets.
 import TauCeti.GroupTheory.Index.Three
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Points with singular reduction: the index three case `IV*`

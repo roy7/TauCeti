@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Algebra.Equiv
-public import TauCeti.RingTheory.RootsOfUnity.IntegrallyClosed
+import TauCeti.RingTheory.RootsOfUnity.IntegrallyClosed
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+public import Mathlib.RingTheory.RootsOfUnity.Basic
 
 /-!
 # The Kummer character of a group of automorphisms

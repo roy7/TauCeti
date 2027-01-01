@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Adjunction
-public import TauCeti.Algebra.Homology.HomotopyCategory.Functor
+import TauCeti.Algebra.Homology.HomotopyCategory.Functor
 public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Basic
 public import Mathlib.CategoryTheory.Functor.Derived.Adjunction
 public import Mathlib.CategoryTheory.Functor.Derived.PointwiseLeftDerived
+import TauCeti.CategoryTheory.Shift.CommShift.Basic
 
 /-!
 # Derived adjunction for an exact left adjoint

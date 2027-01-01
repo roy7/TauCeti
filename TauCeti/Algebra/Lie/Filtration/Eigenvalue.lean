@@ -11,6 +11,7 @@ import TauCeti.Algebra.Lie.Basic
 import TauCeti.Algebra.Lie.Weights.Eigenvector
 import TauCeti.LinearAlgebra.Eigenspace.Smul
 import TauCeti.Order.SupIndep
+import TauCeti.Algebra.Lie.Sl2.Spectrum
 
 /-!
 # The filtration of a Lie algebra by the eigenvalues of `ad h`

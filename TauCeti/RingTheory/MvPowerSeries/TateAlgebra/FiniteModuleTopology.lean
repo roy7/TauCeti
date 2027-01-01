@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Submodule
-public import TauCeti.Topology.Algebra.Module.Finite
-public import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.Topology.Algebra.Module.Finite
+import TauCeti.Topology.Algebra.Module.ModuleTopology
 import Mathlib.Topology.LocalAtTarget
 import TauCeti.Analysis.Normed.Module.StrictGenerators
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Groebner
+import TauCeti.Analysis.Normed.Group.Quotient
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
+public import Mathlib.Topology.Maps.Strict.Basic
 
 /-!
 # Canonical topology, strict maps, and bounded lifts for finite modules over Tate algebras

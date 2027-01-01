@@ -11,6 +11,7 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.OperatorField.Comp
 import TauCeti.MeasureTheory.Function.LpSeminorm.Tendsto
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
 import Mathlib.Topology.UniformSpace.LocallyUniformConvergence
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `W^{1,p}` bound and continuity of composition with `C¹` maps

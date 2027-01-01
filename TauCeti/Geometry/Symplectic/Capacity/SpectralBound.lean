@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Capacity.Relative
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Spectrum
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Upper bounds on Hofer–Zehnder capacities from spectral selections

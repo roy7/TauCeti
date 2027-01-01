@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NahmSeries.FormalSeries.Congruence
+import TauCeti.NumberTheory.NahmSeries.FormalSeries.Congruence
+public import TauCeti.NumberTheory.NahmSeries.FormalSeries.Basic
 
 /-!
 # Congruence series of the formal Nahm series in rank one

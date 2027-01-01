@@ -12,6 +12,8 @@ import TauCeti.Analysis.InnerProductSpace.RegularSimplex
 import TauCeti.Analysis.Matrix.Elliptope
 import TauCeti.Combinatorics.SimpleGraph.LovaszTheta.Sandwich
 import TauCeti.Combinatorics.SimpleGraph.LovaszTheta.ThreeForms
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Vector colourings and the Lovász theta function

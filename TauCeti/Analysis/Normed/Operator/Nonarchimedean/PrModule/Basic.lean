@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Resolvent
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Resolvent
 public import TauCeti.Analysis.Normed.Operator.RowCompact.PrModule
 public import TauCeti.LinearAlgebra.Charpoly.Projective
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Cyclicity
+public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
+public import TauCeti.RingTheory.PowerSeries.Entire.Basic
+import TauCeti.Topology.Algebra.Module.Complement
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Fredholm series of row-compact operators on modules with property (Pr)

@@ -9,6 +9,8 @@ public import TauCeti.RepresentationTheory.Coinduced
 public import TauCeti.RepresentationTheory.EquivariantExtension
 public import TauCeti.RepresentationTheory.Induction.Mackey.Basic
 import Mathlib.Tactic.Group
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Coinduced functions on a double coset

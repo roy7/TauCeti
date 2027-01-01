@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Geometry.Symplectic.Coadjoint.Unitary.Stabilizer
-public import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.CriticalOrbit
+import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.CriticalOrbit
+public import TauCeti.Geometry.Symplectic.Coadjoint.Height.Degenerate
+public import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.EulerCharacteristic
+public import TauCeti.Analysis.Matrix.UnitaryGroup.MaximalTorus
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Checks: the degenerate height of `diag(i, i, 0)` on the full flag manifold of `U(3)`

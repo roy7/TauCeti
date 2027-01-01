@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Basic
 public import Mathlib.LinearAlgebra.FreeModule.Finite.CardQuotient
 import Mathlib.Tactic.FinCases
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The absolute norm of a binary quadratic form ideal

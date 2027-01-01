@@ -7,8 +7,9 @@ module
 
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Extension
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
-public import TauCeti.RingTheory.FractionalIdeal.Extended
-public import TauCeti.RingTheory.ClassGroup.Extension
+import TauCeti.RingTheory.FractionalIdeal.Extended
+import TauCeti.RingTheory.ClassGroup.Extension
+public import Mathlib.RingTheory.ClassGroup.ExtendedHom
 
 /-!
 # Extension of finite ideles and fractional ideals

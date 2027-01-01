@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.GlobalSections
+import TauCeti.CategoryTheory.Sites.GlobalSections
 
 public import Mathlib.CategoryTheory.Sites.Whiskering
+public import Mathlib.CategoryTheory.Sites.GlobalSections
 
 /-!
 # The functor induced on sheaves: global sections and sheaves of types

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Distributions.LogisticNormal.Basic
 public import TauCeti.Probability.Distributions.LogitNormal.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Two-category logistic-normal laws

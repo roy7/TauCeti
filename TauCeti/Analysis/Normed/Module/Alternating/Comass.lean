@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Module.Alternating.Basic
 public import Mathlib.Analysis.Normed.Module.Seminorm.Norm
-public import TauCeti.Topology.Algebra.Module.Alternating.Basic
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
 
 /-!
 # Frame comass of alternating forms

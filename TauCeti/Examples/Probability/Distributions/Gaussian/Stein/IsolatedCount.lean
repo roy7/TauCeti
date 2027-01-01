@@ -6,15 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Gaussian.Real
-public import TauCeti.Combinatorics.SimpleGraph.LeafCount
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+import TauCeti.Combinatorics.SimpleGraph.LeafCount
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
 public import TauCeti.Probability.Distributions.Gaussian.Stein.IsolatedCount
 import TauCeti.Analysis.Real.Sqrt.DecimalBounds
 import TauCeti.Analysis.SpecialFunctions.Gaussian.DecimalBounds
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.IsolatedCount
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.LeafCount
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.NeighborSet
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # Checks for the normal approximation of the number of isolated vertices

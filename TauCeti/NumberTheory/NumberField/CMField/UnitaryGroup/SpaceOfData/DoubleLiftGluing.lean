@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Residue.OverN
+import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Residue.OverN
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.ResidueOverN
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The gluing of a double lift at the places above `N`

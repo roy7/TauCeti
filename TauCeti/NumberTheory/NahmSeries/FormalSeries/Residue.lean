@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.LaurentSeries
-public import TauCeti.NumberTheory.NahmSeries.FormalSeries.ShiftRatio
+import TauCeti.NumberTheory.NahmSeries.FormalSeries.ShiftRatio
 public import TauCeti.NumberTheory.NahmSeries.ResiduePotential
 import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.RingTheory.LaurentSeries.SimplePole
@@ -14,6 +14,8 @@ import TauCeti.RingTheory.MvPowerSeries.Basic
 import TauCeti.RingTheory.MvPowerSeries.Derivative
 import TauCeti.RingTheory.MvPowerSeries.Expand
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Roots
+public import TauCeti.NumberTheory.NahmSeries.FormalSeries.Basic
+public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
 
 /-!
 # The poles of the logarithm of the formal Nahm series at roots of unity

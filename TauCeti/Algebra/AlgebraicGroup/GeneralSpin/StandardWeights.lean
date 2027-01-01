@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralSpin.RootDatum
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.StandardWeights
-public import TauCeti.LinearAlgebra.RootSystem.ClassicalTypeD.StandardWeights
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.StandardWeights
+import TauCeti.LinearAlgebra.RootSystem.ClassicalTypeD.StandardWeights
 import TauCeti.Algebra.Group.Pi.Lemmas
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The standard representations of the dual groups of the general spin groups

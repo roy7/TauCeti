@@ -6,9 +6,10 @@ Authors: Codex
 module
 
 public import Mathlib.Algebra.Module.Submodule.Invariant
-public import TauCeti.LinearAlgebra.TensorProduct.Kernel
+import TauCeti.LinearAlgebra.TensorProduct.Kernel
 public import Mathlib.LinearAlgebra.TensorProduct.Tower
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension.Submodule
+public import Mathlib.LinearAlgebra.Quotient.Defs
 
 /-!
 # Invariant submodules under scalar extension

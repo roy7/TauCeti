@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Stack.Algebraic
-public import TauCeti.AlgebraicGeometry.Stack.Representable.Cancel
+import TauCeti.AlgebraicGeometry.Stack.Representable.Cancel
+import TauCeti.AlgebraicGeometry.Stack.Representable.Property.Comp
+import TauCeti.AlgebraicGeometry.Stack.Representable.Diagonal
+import TauCeti.AlgebraicGeometry.Stack.Representable.Equivalence
+public import TauCeti.AlgebraicGeometry.Stack.TwoFiberProduct
+public import TauCeti.AlgebraicGeometry.AlgebraicSpace.SchemeLocal
 
 /-!
 # Fibre products and equivalences of algebraic stacks

@@ -11,6 +11,8 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSu
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum.RationalVectors
 public import TauCeti.Analysis.HeisenbergModel.ThetaFunctional
 import TauCeti.Analysis.HeisenbergModel.ThetaFunctional.OrthogonalSum
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # Theta functionals on the space of data

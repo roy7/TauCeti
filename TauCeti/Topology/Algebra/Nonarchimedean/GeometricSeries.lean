@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Topology.Algebra.InfiniteSum.Nonarchimedean
 public import Mathlib.Topology.Algebra.InfiniteSum.Ring
-public import TauCeti.Topology.Algebra.InfiniteSum.NeumannSeries
-public import TauCeti.Topology.Algebra.Nonarchimedean.LinearTopology
-public import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.Topology.Algebra.InfiniteSum.NeumannSeries
+import TauCeti.Topology.Algebra.Nonarchimedean.LinearTopology
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+public import Mathlib.Topology.Algebra.TopologicallyNilpotent
 
 /-!
 # The geometric series in a complete nonarchimedean ring, and its operator form

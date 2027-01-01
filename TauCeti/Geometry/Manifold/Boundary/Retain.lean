@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Sets.Closeds
-public import TauCeti.Geometry.Manifold.Boundary.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.Boundary.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.Boundary.Invariance
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Topology.Sets.Clopens
+public import TauCeti.Geometry.Manifold.Boundary.Charts
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Retaining a part of the boundary

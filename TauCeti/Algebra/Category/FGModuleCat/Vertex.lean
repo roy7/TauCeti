@@ -8,8 +8,8 @@ module
 public import TauCeti.Algebra.Category.FGModuleCat.Comma
 public import TauCeti.CategoryTheory.Comma.Adjunction
 public import TauCeti.CategoryTheory.Comma.Zero
-public import TauCeti.RingTheory.LocalRing.Basic
-import TauCeti.Algebra.Category.FGModuleCat.Finrank
+import TauCeti.RingTheory.LocalRing.Basic
+public import TauCeti.Algebra.Category.FGModuleCat.Finrank
 import TauCeti.Algebra.Category.FGModuleCat.Zero
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.CategoryTheory.Preadditive.Indecomposable

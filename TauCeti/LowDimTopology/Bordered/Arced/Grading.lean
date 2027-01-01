@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Bordered.Arced.Domain
-public import TauCeti.LowDimTopology.Bordered.Grading.Generator
+import TauCeti.LowDimTopology.Bordered.Grading.Generator
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Grading.Append
 import TauCeti.Algebra.Group.Subgroup.Ker
+public import TauCeti.LowDimTopology.Bordered.Grading.Domain
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The gradings of domains of arced bordered Heegaard diagrams

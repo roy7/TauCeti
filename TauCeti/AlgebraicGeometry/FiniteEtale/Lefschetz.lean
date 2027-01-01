@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Henselian
+import TauCeti.AlgebraicGeometry.FiniteEtale.Henselian
 public import TauCeti.AlgebraicGeometry.FiniteEtale.PuncturedSpectrum
 public import Mathlib.RingTheory.AdicCompletion.Basic
 import Mathlib.RingTheory.Regular.Flat
@@ -24,6 +24,12 @@ import TauCeti.RingTheory.LocalRing.Quotient
 import TauCeti.RingTheory.Regular.Pair
 import TauCeti.RingTheory.RingHom.Quotient
 import TauCeti.RingTheory.TensorProduct.Quotient
+import TauCeti.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Depth.Flat
+public import Mathlib.RingTheory.Henselian
+import TauCeti.RingTheory.Depth.Basic
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Extending finite étale covers from a henselian section

@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.Prod
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.GapInterpolation
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.GapInterpolation
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import TauCeti.Analysis.Calculus.LineDeriv.Measurable
 import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.MeasureTheory.Measure.Prod
 import TauCeti.Topology.MetricSpace.Lipschitz.Basic
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Integrating a partial derivative over a closed part of a rectangle

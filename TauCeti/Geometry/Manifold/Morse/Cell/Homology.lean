@@ -5,11 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.AttachedToBase
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.MorseInequalities
-public import TauCeti.Geometry.Manifold.Morse.Deformation.Homology
-public import TauCeti.Geometry.Manifold.Morse.RelCWComplex
-public import TauCeti.Analysis.Real.Sqrt
+import TauCeti.AlgebraicTopology.Cellular.AttachedToBase
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.MorseInequalities
+import TauCeti.Geometry.Manifold.Morse.Deformation.Homology
+import TauCeti.Geometry.Manifold.Morse.RelCWComplex
+import TauCeti.Analysis.Real.Sqrt
+import TauCeti.Geometry.Manifold.Morse.Cell.Attachment
+public import TauCeti.Geometry.Manifold.Morse.Cell.Map
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.AlgebraicTopology.Cellular.Comparison
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+public import TauCeti.AlgebraicTopology.Singular.Relative
+public import Mathlib.Topology.CWComplex.Classical.Finite
+import TauCeti.Algebra.Category.ModuleCat.Finrank
+import TauCeti.CategoryTheory.Limits.Shapes.Products
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Relative homology across a critical level of a Morse function

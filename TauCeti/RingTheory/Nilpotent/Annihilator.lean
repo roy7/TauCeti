@@ -11,6 +11,11 @@ public import TauCeti.RingTheory.Jacobson.TNilpotent
 
 import Mathlib.Algebra.Group.Pointwise.Set.ListOfFn
 import TauCeti.Algebra.BigOperators.Group.List
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Nil sets under the ascending chain condition on left annihilators

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
-public import TauCeti.NumberTheory.LocalField.Herbrand.HasseArf.PrimeDegree
-public import TauCeti.NumberTheory.LocalField.Herbrand.UpperQuotient
+import TauCeti.NumberTheory.LocalField.Herbrand.HasseArf.PrimeDegree
+import TauCeti.NumberTheory.LocalField.Herbrand.UpperQuotient
 public import Mathlib.FieldTheory.Galois.Abelian
 import TauCeti.GroupTheory.FiniteAbelian.Quotient
 import Mathlib.GroupTheory.SpecificGroups.Cyclic
+public import TauCeti.NumberTheory.LocalField.Herbrand.Jump
 
 /-!
 # Detecting abelian ramification breaks in cyclic subextensions

@@ -8,7 +8,11 @@ module
 public import Mathlib.Algebra.MvPolynomial.Funext
 public import Mathlib.Algebra.Polynomial.Laurent
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.FundamentalEsymm
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.FundamentalEsymm
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.ExteriorCharacter
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The flip-invariant and Weyl-invariant Laurent polynomials of `GSp₂g` as polynomial rings

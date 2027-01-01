@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Module.Right.Homology
+import TauCeti.Algebra.Homology.DG.Module.Right.Homology
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Homology
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BasepointChange
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Augmentation
-public import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
-public import TauCeti.Topology.PathSpace.Moore.Between.FundamentalGroup
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Augmentation
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
+import TauCeti.Topology.PathSpace.Moore.Between.FundamentalGroup
+public import TauCeti.Topology.PathSpace.Moore.Comparison.Between
+public import Mathlib.Topology.Covering.FundamentalGroupCircle
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Changing the basepoint conjugates the monodromy

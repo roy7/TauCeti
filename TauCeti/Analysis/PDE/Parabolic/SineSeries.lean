@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Semigroup
+import TauCeti.Analysis.PDE.Parabolic.Semigroup
 public import TauCeti.Analysis.PDE.Spectrum.Interval.SineBasis
+public import TauCeti.Analysis.InnerProductSpace.GelfandTriple
+import TauCeti.Analysis.PDE.DirichletProblem.Poincare
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The heat equation on an interval in the sine basis

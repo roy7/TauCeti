@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Opposite short-root multiplication in the seven-dimensional G₂ carrier

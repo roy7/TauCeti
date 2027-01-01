@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyForm.InverseCoercive
-public import TauCeti.Analysis.PDE.Regularity.Harnack
+import TauCeti.Analysis.PDE.EnergyForm.InverseCoercive
+import TauCeti.Analysis.PDE.Regularity.Harnack
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.MeasureTheory.Measure.Restrict.Chain
+public import TauCeti.Analysis.PDE.Ellipticity.InverseCoercive
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Moser's Harnack inequality on compact subsets of a connected domain

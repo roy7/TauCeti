@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CoordTensor.ArchObstruction.Basic
-public import TauCeti.LinearAlgebra.CoordTensor.ForcedValue
+import TauCeti.LinearAlgebra.CoordTensor.ForcedValue
 import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.NumberTheory.NumberField.Global.Places.Determinant
 import TauCeti.NumberTheory.NumberField.Global.Places.Height
+public import TauCeti.LinearAlgebra.CoordTensor.OfMatrix
+public import TauCeti.LinearAlgebra.CoordTensor.LocalPrice
 
 /-!
 # The archimedean obstruction and the height inequality at a matrix

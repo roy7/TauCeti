@@ -9,6 +9,8 @@ public import TauCeti.Dynamics.Billiard.ConvexTable.Exactness
 public import TauCeti.Examples.Dynamics.Billiard.ConvexTable.BilliardMap
 public import TauCeti.Examples.Dynamics.Billiard.ConvexTable.ChordLength
 public import TauCeti.Examples.Dynamics.Billiard.ConvexTable.Smooth
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Exactness of the billiard ball map on the circle: checks

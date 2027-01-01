@@ -11,6 +11,10 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Smoo
 public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ChartGram
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
+import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The curvature endomorphism on real two-forms

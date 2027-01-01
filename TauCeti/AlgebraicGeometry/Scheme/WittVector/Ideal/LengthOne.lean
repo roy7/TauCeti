@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Module
 public import TauCeti.AlgebraicGeometry.Scheme.WittVector.Ideal.Basic
 import TauCeti.CategoryTheory.Sites.EpiMono
+import TauCeti.Topology.Sheaves.Exact
 
 /-!
 # The Witt ideal sheaf of length one

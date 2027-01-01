@@ -9,8 +9,9 @@ public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 public import Mathlib.Analysis.CStarAlgebra.ContinuousMap
 public import Mathlib.Topology.ContinuousMap.ContinuousSqrt
 public import Mathlib.Topology.UnitInterval
-public import TauCeti.Analysis.CStarAlgebra.Unitization
-public import TauCeti.Topology.ContinuousMap.Ideals
+import TauCeti.Analysis.CStarAlgebra.Unitization
+import TauCeti.Topology.ContinuousMap.Ideals
+public import TauCeti.Analysis.Normed.Algebra.Unitization.LeftAction
 
 /-!
 # Concrete examples on maximal ideals of `C([0, 1], ℂ)` and left-action unitizations

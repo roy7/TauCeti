@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.CharacterTable.ClassFunction.Idempotent
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Basic
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Basic
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.IndecomposableModule
 import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.Algebra.MonoidAlgebra.MapDomain
@@ -20,6 +20,10 @@ import TauCeti.RepresentationTheory.Intertwining.Transport
 import TauCeti.RepresentationTheory.Irreducible.Absolute.Independence
 import TauCeti.RepresentationTheory.Irreducible.CentralIdempotent
 import TauCeti.RepresentationTheory.Semisimple
+import Mathlib.RepresentationTheory.Maschke
+import TauCeti.RepresentationTheory.Character.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Algebra.Ring.Hom.InjSurj
 
 /-!
 # The ordinary characters of a block

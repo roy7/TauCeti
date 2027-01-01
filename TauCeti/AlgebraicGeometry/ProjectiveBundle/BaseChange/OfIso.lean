@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Factorization
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Factorization
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.BaseChange.Basic
-public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Map
+import TauCeti.AlgebraicGeometry.ProjectiveBundle.Map
 import TauCeti.AlgebraicGeometry.ProjectiveBundle.QuotientOfMap.Map
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Base change of projective bundles along an identification of the pulled-back module

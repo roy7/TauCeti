@@ -13,6 +13,7 @@ import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Group.AddChar.Star
 import TauCeti.Algebra.Star.Pi
 import TauCeti.LinearAlgebra.Matrix.Trace.Hermitian
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Traces of Siegel transvections

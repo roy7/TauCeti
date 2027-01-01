@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Data.Matrix.Composition
 public import TauCeti.Analysis.Fourier.ZMod.Product
-public import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.Algebra.Group.AddChar.Prod
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Block
 import TauCeti.LinearAlgebra.Matrix.Circulant
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Circular convolution layers and their spectrum

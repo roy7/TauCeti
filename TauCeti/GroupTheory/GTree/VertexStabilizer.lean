@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.GTree.Lifting
 public import Mathlib.GroupTheory.Finiteness
 import TauCeti.GroupTheory.Finiteness
+public import TauCeti.GroupTheory.GTree.Basic
 
 /-!
 # Generators of the vertex stabilizers of a tree with a group action

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Polynomial.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Polynomial.Basic
 import Mathlib.FieldTheory.RatFunc.AsPolynomial
 import Mathlib.RingTheory.Localization.FractionRing
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Convolution
@@ -17,6 +17,7 @@ import TauCeti.LinearAlgebra.Matrix.Adjugate.UpdateCol
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Subalgebra
 import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Adjugate
 import TauCeti.RingTheory.Localization.Defs
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.Polynomial
 
 /-!
 # Polynomial representations of `GLₙ` and nonnegative torus weights

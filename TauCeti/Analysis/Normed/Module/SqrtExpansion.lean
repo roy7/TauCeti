@@ -6,7 +6,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import Mathlib.Analysis.Normed.Operator.Bilinear
-public import TauCeti.Analysis.Real.Sqrt
+import TauCeti.Analysis.Real.Sqrt
 
 /-!
 # Uniform one-sided square-root expansions on real normed spaces

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
 import TauCeti.RingTheory.Polynomial.Resultant.Normalization
 import TauCeti.RingTheory.Polynomial.RootEnumeration
-public import TauCeti.Algebra.Polynomial.Reverse
+import TauCeti.Algebra.Polynomial.Reverse
 import TauCeti.Algebra.BigOperators.Finset.Pairs
 import Mathlib.Algebra.Polynomial.Taylor
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 
 /-!
 # Discriminants under changes of root coordinate

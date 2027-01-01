@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Group.TypeTags.Finite
 public import Mathlib.RingTheory.PowerSeries.WeierstrassPreparation
-public import TauCeti.Algebra.MonoidAlgebra.Cyclic
+import TauCeti.Algebra.MonoidAlgebra.Cyclic
 public import TauCeti.NumberTheory.Padics.QuotientTower
 
 import Mathlib.NumberTheory.Padics.PadicIntegers
@@ -17,6 +17,10 @@ import TauCeti.Data.ZMod.MonoidHomEquiv
 import TauCeti.RingTheory.PowerSeries.Adic.Complete
 import TauCeti.RingTheory.PowerSeries.OneAddXPow
 import TauCeti.RingTheory.PowerSeries.Weierstrass.AlgHom.Basic
+import TauCeti.RingTheory.Polynomial.Distinguished
+import TauCeti.RingTheory.PowerSeries.Evaluation
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # The level coordinates of the Iwasawa algebra `O⟦T⟧`

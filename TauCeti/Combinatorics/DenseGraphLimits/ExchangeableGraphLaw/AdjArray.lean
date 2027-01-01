@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Arrays.Basic
-public import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import TauCeti.Probability.Exchangeability.Arrays.Basic
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+public import TauCeti.Probability.Process.Array
+public import Mathlib.MeasureTheory.Constructions.SimpleGraph
+public import TauCeti.Combinatorics.SimpleGraph.Maps
 
 /-!
 # The adjacency array of a graph and the graph of an array

@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Galois.GaloisSet.Relabelling
-public import TauCeti.RingTheory.Etale.Galois
+import TauCeti.RingTheory.Etale.Galois
 import TauCeti.FieldTheory.KrullTopology
+public import Mathlib.RingTheory.Etale.Basic
+public import TauCeti.Algebra.GroupAction.AlgHom
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The labelled Galois sets of étale algebras

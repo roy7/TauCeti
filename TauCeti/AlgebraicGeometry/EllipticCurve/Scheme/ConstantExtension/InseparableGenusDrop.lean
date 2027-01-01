@@ -5,9 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.ConstantExtension
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.ConstantExtension
 public import TauCeti.FieldTheory.FunctionField.ConstantExtension.InseparableGenusDrop
-public import TauCeti.FieldTheory.FunctionField.Elliptic.Weierstrass.Model
+import TauCeti.FieldTheory.FunctionField.Elliptic.Weierstrass.Model
+import TauCeti.AlgebraicGeometry.Curves.Genus.ConstantExtension
+import TauCeti.FieldTheory.RatFunc.PowerTower
+public import TauCeti.FieldTheory.FunctionField.Elliptic.Weierstrass.Equation
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
+public import Mathlib.AlgebraicGeometry.Geometrically.Integral
+public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A genus-one field without a nonsingular Weierstrass model

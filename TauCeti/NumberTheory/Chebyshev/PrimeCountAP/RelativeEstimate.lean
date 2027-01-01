@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebyshev.PrimeCountAP.Window
-public import TauCeti.NumberTheory.LSeries.Quadratic.Depletion
+import TauCeti.NumberTheory.Chebyshev.PrimeCountAP.Window
+import TauCeti.NumberTheory.LSeries.Quadratic.Depletion
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
 import TauCeti.Analysis.SpecialFunctions.Log.Asymptotics
 import TauCeti.NumberTheory.Chebyshev.ExceptionalMainTerm
 import TauCeti.NumberTheory.PrimeCounting.WindowBudget
+public import TauCeti.NumberTheory.Chebyshev.ResidueClass
+public import TauCeti.Analysis.SpecialFunctions.LogIntegral.Basic
 
 /-!
 # Lower bounds for prime counts in square-root windows

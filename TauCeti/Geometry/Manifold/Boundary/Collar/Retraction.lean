@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Topology.Homotopy.Equiv
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Global
-public import TauCeti.Topology.Homotopy.DeformationRetract
+import TauCeti.Topology.Homotopy.DeformationRetract
 import Mathlib.Topology.UrysohnsLemma
+import TauCeti.Topology.Homeomorph.Extend
 
 /-!
 # Homotopy equivalences of a collar

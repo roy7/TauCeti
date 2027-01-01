@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Analytic.Character.Action
-public import TauCeti.Geometry.Toric.Analytic.Character.Basic
+import TauCeti.Geometry.Toric.Analytic.Character.Basic
 public import TauCeti.Geometry.Toric.Analytic.Cone.Chart
 
 /-!

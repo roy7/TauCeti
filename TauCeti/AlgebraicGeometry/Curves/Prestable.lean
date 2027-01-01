@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.Family
-public import TauCeti.AlgebraicGeometry.Curves.Node.Fiber
+import TauCeti.AlgebraicGeometry.Curves.Node.Fiber
 public import Mathlib.AlgebraicGeometry.Geometrically.Connected
 public import Mathlib.AlgebraicGeometry.Geometrically.Reduced
 import TauCeti.AlgebraicGeometry.Curves.Node.Reduced
+public import TauCeti.AlgebraicGeometry.Curves.Node.Relative
+import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
+public import TauCeti.AlgebraicGeometry.Fibers
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Prestable families of curves

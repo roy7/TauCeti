@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.ChainRank.Monotone.Parity
+import TauCeti.Geometry.Symplectic.Floer.ChainRank.Monotone.Parity
 public import TauCeti.Geometry.Symplectic.Floer.Examples.ComplexProjectiveSpace.FubiniStudy
+public import TauCeti.Geometry.Symplectic.Floer.ChainRank.Monotone
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The PSS comparison on complex projective space

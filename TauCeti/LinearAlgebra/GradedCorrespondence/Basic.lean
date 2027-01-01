@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.DirectSum.HomogeneousExtend
+import TauCeti.Algebra.DirectSum.HomogeneousExtend
 public import Mathlib.LinearAlgebra.Prod
+public import Mathlib.Algebra.DirectSum.Decomposition
 
 /-!
 # Homogeneous lifts and graph correspondences

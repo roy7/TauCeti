@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.Expansion
-public import TauCeti.Probability.Distributions.Semicircle.Moments
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Expansion
+import TauCeti.Probability.Distributions.Semicircle.Moments
 import Mathlib.Analysis.Analytic.Uniqueness
 import Mathlib.Analysis.Calculus.Deriv.Star
 import Mathlib.Analysis.Complex.Convex
@@ -20,6 +20,11 @@ import TauCeti.Analysis.Calculus.Deriv.Quadratic
 import TauCeti.Basic.Complex.OfRealSub
 import TauCeti.Analysis.SpecificLimits.Catalan
 import TauCeti.MeasureTheory.Measure.ResolventTransform.Real
+public import TauCeti.Probability.Distributions.Semicircle.LocationScale
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+public import Mathlib.MeasureTheory.Measure.ResolventTransform
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Combinatorics.Enumerative.Catalan.Basic
 
 /-!
 # The resolvent transform of the semicircle law

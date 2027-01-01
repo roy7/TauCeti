@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
 public import TauCeti.Analysis.Sobolev.Conformal
-public import TauCeti.Analysis.Sobolev.JetOperator.Compact
+import TauCeti.Analysis.Sobolev.JetOperator.Compact
 import TauCeti.Analysis.Fredholm.CompactPerturbation
 
 /-!

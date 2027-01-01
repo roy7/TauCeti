@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.KoszulComplex.Basic
-public import TauCeti.AlgebraicGeometry.VectorBundle.ShortExact
+import TauCeti.AlgebraicGeometry.VectorBundle.ShortExact
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.KoszulComplex.Exact
 import TauCeti.AlgebraicGeometry.VectorBundle.ExteriorPower.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExteriorPower.LocallyFree
+public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
+public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The Koszul complex of a surjection from a vector bundle to the structure sheaf

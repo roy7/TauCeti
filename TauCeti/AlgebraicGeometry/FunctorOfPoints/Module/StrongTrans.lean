@@ -8,11 +8,12 @@ module
 public import Mathlib.CategoryTheory.Bicategory.Functor.LocallyDiscrete
 public import Mathlib.CategoryTheory.Bicategory.Modification.Pseudo
 public import Mathlib.CategoryTheory.Category.ULift
-public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
-public import TauCeti.CategoryTheory.Category.Cat
+import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
+import TauCeti.CategoryTheory.Category.Cat
 public import TauCeti.CategoryTheory.Sites.Descent.Discrete
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Module.Basic
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Module.Family
+public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
 
 /-!
 # Modules over a functor as strong transformations

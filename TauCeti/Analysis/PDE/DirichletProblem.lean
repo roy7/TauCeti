@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LaxMilgram
+import TauCeti.Analysis.InnerProductSpace.LaxMilgram
 public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
-public import TauCeti.Analysis.Sobolev.FiniteMeasure
+import TauCeti.Analysis.Sobolev.FiniteMeasure
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.PDE.EnergyForm.Garding
 import TauCeti.Analysis.PDE.EnergyForm.InverseCoercive
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.L2Space.Pairing
 import TauCeti.MeasureTheory.Function.Lp.Duality
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Dirichlet problem: existence and uniqueness of a weak solution

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Cover.OverBase
-public import TauCeti.AlgebraicGeometry.Sites.Etale.TopologicalInvariance.Sheaves
+import TauCeti.AlgebraicGeometry.Sites.Etale.TopologicalInvariance.Sheaves
 import TauCeti.Algebra.Homology.DerivedCategory.Equivalence
 import TauCeti.Algebra.Homology.Ext.EquivFor.Basic
 import TauCeti.Algebra.Homology.Ext.Map.Adjunction

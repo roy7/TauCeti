@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
-public import TauCeti.RingTheory.WittVector.Ramified.AdicLift
+import TauCeti.RingTheory.WittVector.Ramified.AdicLift
 
 import Mathlib.FieldTheory.Finite.Basic
 import TauCeti.RingTheory.AdicCompletion.AlgHom
@@ -19,6 +19,9 @@ import TauCeti.RingTheory.Ideal.Quotient.Nilpotent
 import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
 import TauCeti.RingTheory.Perfect.Basic
 import TauCeti.RingTheory.WittVector.Ramified.Complete
+public import TauCeti.RingTheory.WittVector.Ramified.Teichmuller
+public import Mathlib.RingTheory.AdicCompletion.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Strict lifts of perfect algebras

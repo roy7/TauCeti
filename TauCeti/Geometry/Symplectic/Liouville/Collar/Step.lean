@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Liouville.Collar.Radial
-public import TauCeti.Geometry.Symplectic.Liouville.RadialFunction
+import TauCeti.Geometry.Symplectic.Liouville.Collar.Radial
+import TauCeti.Geometry.Symplectic.Liouville.RadialFunction
 import TauCeti.Geometry.Manifold.IntegralCurve.Interval
+public import TauCeti.Geometry.Symplectic.Liouville.Domain
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The step Hamiltonian of a Liouville subdomain

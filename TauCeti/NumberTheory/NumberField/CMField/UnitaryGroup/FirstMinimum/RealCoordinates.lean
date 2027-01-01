@@ -8,10 +8,11 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FirstMinimum
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RealCoordinates
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CompletedIdeal
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CompletedIdeal
 -- Non-public: `PiLp.norm_le_mul_of_forall_norm_le_mul` and `PiLp.norm_toLp_comp_equiv` pass from
 -- the coordinates to the Euclidean norms.
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Real coordinates of rational vectors and the first minimum

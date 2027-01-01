@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.JetAlgebra.Derivation
 import Mathlib.RingTheory.AlgebraicIndependent.Basic
 import TauCeti.RingTheory.MvPolynomial.Triangular
 import TauCeti.RingTheory.PowerSeries.Hensel
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The quadratic Casimir element on arcs

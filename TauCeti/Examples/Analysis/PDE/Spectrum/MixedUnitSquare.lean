@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Examples.SquareBoundaryPart
-public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
+import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 import TauCeti.Analysis.Calculus.FDeriv.WithLp
 import TauCeti.Analysis.Fourier.SineCosineSeries
@@ -16,6 +16,7 @@ import TauCeti.Analysis.Sobolev.W1p.Lipschitz.Basic
 import TauCeti.Analysis.Sobolev.W1p.VanishingBoundary
 import TauCeti.MeasureTheory.Integral.DivergenceTheorem.Rectangle
 import TauCeti.MeasureTheory.Integral.Prod.Basic
+import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 
 /-!
 # The mixed spectrum of `-Δ` on the unit square with one Dirichlet side

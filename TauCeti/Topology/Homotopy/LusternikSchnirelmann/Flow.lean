@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Flow.LusternikSchnirelmann
+import TauCeti.Dynamics.Flow.LusternikSchnirelmann
 public import TauCeti.Topology.Homotopy.LusternikSchnirelmann.CupLength
 import TauCeti.Dynamics.Flow.Basic
+public import Mathlib.Dynamics.Flow
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Rest points of flows with a Lyapunov function and the Lusternik–Schnirelmann category

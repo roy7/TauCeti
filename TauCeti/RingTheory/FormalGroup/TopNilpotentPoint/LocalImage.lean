@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.FormalGroup.TopNilpotentPoint.Hom
-public import TauCeti.RingTheory.PowerSeries.InverseFunction
+import TauCeti.RingTheory.PowerSeries.InverseFunction
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # Exact images of small formal neighbourhoods

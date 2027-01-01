@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 public import Mathlib.Topology.MetricSpace.HausdorffDistance
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.Fredholm.CompactPerturbation
 import TauCeti.Analysis.InnerProductSpace.Coercive
@@ -18,6 +18,7 @@ import TauCeti.Analysis.Normed.Operator.Compact.HilbertAdjoint
 import TauCeti.NumericalAnalysis.Galerkin.DiscreteInfSup
 import TauCeti.NumericalAnalysis.Galerkin.QuasiOptimality
 import TauCeti.NumericalAnalysis.Galerkin.WellPosedness
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Galerkin methods under a Gårding inequality

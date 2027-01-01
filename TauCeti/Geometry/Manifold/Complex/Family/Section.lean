@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
-public import TauCeti.Geometry.Manifold.Complex.Family.Block
+import TauCeti.Geometry.Manifold.Complex.Family.Block
+public import TauCeti.Geometry.Manifold.Complex.Family.Nijenhuis
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Pseudoholomorphic sections in a product trivialization

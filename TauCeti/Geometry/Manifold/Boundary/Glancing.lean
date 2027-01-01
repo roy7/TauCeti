@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Boundary.TangentSpace
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 import TauCeti.Topology.VectorBundle.ZeroSection
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Glancing vectors at the boundary

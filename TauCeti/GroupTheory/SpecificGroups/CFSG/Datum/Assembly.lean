@@ -7,6 +7,8 @@ module
 
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Datum.Steinberg
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.HalfFrobenius
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The root-datum Steinberg map of an arbitrary valid Lie-type index

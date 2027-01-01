@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.VectorBundle.GrassmannBundle.LinearEquiv
 public import TauCeti.Topology.VectorBundle.Riemannian.WithFiberMetric
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Grassmann bundle under a change of fibre metric

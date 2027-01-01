@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Cyclic.Coarse.Basic
 import TauCeti.AlgebraicGeometry.RationalPoint.Image
+import TauCeti.AlgebraicGeometry.ResidueField
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Geometric points of the coarse cyclic moduli scheme

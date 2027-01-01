@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Finite
-public import TauCeti.NumberTheory.NumberField.Units.ElementaryTwoQuotient
+import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Finite
+import TauCeti.NumberTheory.NumberField.Units.ElementaryTwoQuotient
 import TauCeti.NumberTheory.NumberField.Global.RayClass.ClassNumber
 import TauCeti.NumberTheory.NumberField.Global.RayClass.Narrow.Basic
+public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Basic
+import TauCeti.NumberTheory.NumberField.Units.Dirichlet
 
 /-!
 # Totally positive units modulo squares and the narrow class group

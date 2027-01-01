@@ -13,8 +13,9 @@ module
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Relative.ArrowDual
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Relative.DegreeTwo
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Quadratic.Dual
-public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Dual.Pi
+import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Dual.Pi
 import Mathlib.Algebra.Module.Bimodule
+public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Dual.Basic
 
 /-!
 # Relative relations and native quadratic orthogonality

@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Extension
+import TauCeti.Analysis.Complex.Fuchsian.Cusp.Extension
 public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Horodisc
 public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Automorphy.Basic
-public import TauCeti.Analysis.Complex.RootsOfUnity.TwistedDescent
-public import TauCeti.Analysis.Complex.UpperHalfPlane.AutomorphyExtension
+import TauCeti.Analysis.Complex.RootsOfUnity.TwistedDescent
+import TauCeti.Analysis.Complex.UpperHalfPlane.AutomorphyExtension
 import TauCeti.Algebra.Group.Subgroup.Pointwise
 import TauCeti.Analysis.Complex.Fuchsian.Cusp.ChangeScaling
 import TauCeti.Analysis.Complex.Fuchsian.Cusp.Conj
@@ -18,6 +18,9 @@ import TauCeti.Analysis.Complex.RootsOfUnity.Quotient
 import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Translation
 import TauCeti.NumberTheory.ModularForms.Basic
+public import Mathlib.NumberTheory.ModularForms.QExpansion
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The weight-`k` automorphy sheaf in the width parameter at a cusp

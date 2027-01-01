@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Holder.Atlas
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Holder.Atlas
 public import TauCeti.Geometry.Manifold.ContMDiff.Holder
 import TauCeti.Geometry.Manifold.ExtChartAt.WrittenInModelSpace
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Holder.Basic
 
 /-!
 # The finite-atlas Hölder space is the space of `C^{k,α}` maps

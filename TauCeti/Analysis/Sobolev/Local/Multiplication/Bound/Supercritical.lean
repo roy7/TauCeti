@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.Multiplication.Supercritical
+import TauCeti.Analysis.Sobolev.Local.Multiplication.Supercritical
 public import TauCeti.Analysis.Sobolev.Local.Norm
 import Mathlib.MeasureTheory.Function.Holder
 import TauCeti.Analysis.Sobolev.Local.Multiplication.Bound.Higher
 import TauCeti.Analysis.Sobolev.Local.SobolevEmbedding
+import TauCeti.Analysis.Sobolev.Local.Multiplication.Bound
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local bounds for products of local Sobolev maps for `kp > 2`

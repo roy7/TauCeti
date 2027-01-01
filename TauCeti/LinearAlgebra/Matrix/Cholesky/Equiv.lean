@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.Cholesky.Basic
 import TauCeti.LinearAlgebra.Matrix.Triangular
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The Cholesky equivalence

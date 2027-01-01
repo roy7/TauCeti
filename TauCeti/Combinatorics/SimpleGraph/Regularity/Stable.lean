@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Regularity.Uniform
 public import Mathlib.Order.Partition.Equipartition
-public import TauCeti.Combinatorics.SimpleGraph.OrderProperty
+import TauCeti.Combinatorics.SimpleGraph.OrderProperty
 public import TauCeti.Combinatorics.SimpleGraph.Regularity.Excellent
 public import TauCeti.Combinatorics.SimpleGraph.SpecialTree
 import Mathlib.Tactic.FieldSimp

@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
 public import TauCeti.RepresentationTheory.OrbitSpace
 import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
 import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.Geometry.Lie.Basic
 
 /-!
 # The coadjoint orbit space

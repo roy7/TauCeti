@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Torsor
-public import TauCeti.CategoryTheory.Monoidal.Grp.Kernel
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Torsor
+import TauCeti.CategoryTheory.Monoidal.Grp.Kernel
+public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Basic
 
 /-!
 # The kernel of the fppf quotient projection

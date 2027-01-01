@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.CompactSupport.FinestTopology
+import TauCeti.Geometry.Manifold.DeRham.CompactSupport.FinestTopology
 public import TauCeti.Geometry.Manifold.DeRham.ExtendByZero
 public import Mathlib.Algebra.Colimit.Module
 import TauCeti.Algebra.Colimit.CommonStage
 import TauCeti.Algebra.Colimit.Module
 import TauCeti.Algebra.Colimit.Module.Range
 import TauCeti.Geometry.Manifold.Orientation.OpenSubset
+public import TauCeti.Geometry.Manifold.DeRham.CompactSupport.Topology
+import TauCeti.Topology.Sets.Compacts
 
 /-!
 # Compactly supported cohomology as an inductive limit over open subsets

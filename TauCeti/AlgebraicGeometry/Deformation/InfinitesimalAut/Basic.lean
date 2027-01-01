@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicGeometry.Pullbacks
 public import TauCeti.Algebra.DualNumber.TensorProduct
-public import TauCeti.AlgebraicGeometry.AugmentationPoint.Basic
+import TauCeti.AlgebraicGeometry.AugmentationPoint.Basic
 public import TauCeti.RingTheory.Derivation.DualNumber
 
 /-!

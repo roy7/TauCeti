@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors, Codex
 module
 
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
-public import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
+import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Analysis.Normed.Operator.Conformal
+public import TauCeti.Analysis.InnerProductSpace.SingularValues
+public import Mathlib.Analysis.InnerProductSpace.NormDet
 
 /-!
 # The least singular value: the minimal stretch of a linear map

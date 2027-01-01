@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Homomorphism
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Galois
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Homomorphism
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Galois
 import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.KernelStratum
 import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.NodalReduction
 import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.NodeStratum
 import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.NonsingularStratum
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Injectivity
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Uniformization
 
 /-!
 # The Tate uniformisation is an isomorphism

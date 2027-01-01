@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalRegularity
 import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalRegularity.BundleMap
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Distribution
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.DensityTranspose
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local regularity of pseudodifferential operators on distributional sections

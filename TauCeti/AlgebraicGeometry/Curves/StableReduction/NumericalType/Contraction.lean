@@ -14,6 +14,7 @@ import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
+public import TauCeti.Logic.Relation
 
 /-!
 # Contracting a `(-1)`-index of a numerical type

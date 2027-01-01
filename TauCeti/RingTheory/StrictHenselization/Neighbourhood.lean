@@ -11,6 +11,8 @@ public import Mathlib.RingTheory.Etale.Basic
 public import Mathlib.RingTheory.Localization.Away.Basic
 import TauCeti.Algebra.MvPolynomial.PDeriv
 import TauCeti.RingTheory.Etale.JacobianOpen
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Pointed étale neighbourhoods

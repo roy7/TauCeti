@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.MeasureTheory.Measure.WithDensity
 public import TauCeti.Probability.Distributions.Uniform.Basic
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Topological support of the interval-uniform distribution

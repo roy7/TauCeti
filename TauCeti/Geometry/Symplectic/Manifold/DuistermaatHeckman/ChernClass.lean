@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient.ChernClass
-public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Transport
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient.ChernClass
+import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Transport
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Character
 import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.PrescribedPeriods
+public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Level.Transport
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient
+public import TauCeti.Geometry.Manifold.GroupAction.Quotient.Descent
+public import TauCeti.Geometry.Manifold.SmoothSingular.Area
+public import TauCeti.Geometry.Lie.FundamentalVectorField.Circle
+public import TauCeti.Topology.VectorBundle.Associated.Circle.Character
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Duistermaat–Heckman variation through the first Chern class

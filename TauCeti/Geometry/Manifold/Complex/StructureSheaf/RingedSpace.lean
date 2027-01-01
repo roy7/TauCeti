@@ -8,7 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LocalRing
 public import Mathlib.Geometry.RingedSpace.LocallyRingedSpace
 public import Mathlib.Geometry.RingedSpace.OpenImmersion
-import TauCeti.Geometry.Manifold.Complex.StructureSheaf.StalkPullback
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.StalkPullback
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 
 /-!
 # The holomorphic locally ringed space of a complex manifold

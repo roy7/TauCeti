@@ -5,11 +5,15 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Comparison.BonnetMyers
-public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
-public import TauCeti.AlgebraicTopology.UniversalCover.Compact
+import TauCeti.Geometry.Manifold.Riemannian.Comparison.BonnetMyers
+import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
+import TauCeti.AlgebraicTopology.UniversalCover.Compact
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
 import TauCeti.Geometry.Manifold.Topology
+import TauCeti.Geometry.Manifold.Riemannian.Covering.Complete
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
+public import TauCeti.AlgebraicTopology.UniversalCover.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Compact universal cover and finite fundamental group under the Bonnet–Myers bound

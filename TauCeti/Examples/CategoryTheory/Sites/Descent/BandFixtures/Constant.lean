@@ -7,7 +7,9 @@ module
 
 public import Mathlib.CategoryTheory.SingleObj
 public import Mathlib.GroupTheory.Perm.Fin
-public import TauCeti.CategoryTheory.Sites.Descent.BandFixtures.Constant
+import TauCeti.CategoryTheory.Sites.Descent.BandFixtures.Constant
+public import TauCeti.CategoryTheory.Sites.Descent.BandCenter.Basic
+public import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete
 
 /-!
 # Checks for the central sections of a constant pseudofunctor

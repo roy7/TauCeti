@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Surface.Revolution.Metric
-public import TauCeti.Geometry.Manifold.Riemannian.Induced
+import TauCeti.Geometry.Manifold.Riemannian.Induced
 public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The induced Riemannian metric on an open revolution parameter domain

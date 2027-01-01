@@ -5,8 +5,11 @@ Authors: Bastiaan Braams, Claude
 -/
 module
 
-public import TauCeti.Analysis.Matrix.QR
+import TauCeti.Analysis.Matrix.QR
 public import TauCeti.LinearAlgebra.Matrix.Eigenvalue.QRIteration
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # The normalized QR iteration and simultaneous iteration

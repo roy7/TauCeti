@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Analysis.Complex.ValueDistribution.Cartan
 public import TauCeti.Analysis.Complex.ValueDistribution.Disc.Counting
-public import TauCeti.Analysis.Complex.ValueDistribution.Proximity.Basic
-public import TauCeti.Analysis.Complex.ValueDistribution.Proximity.IntegralPresentation
+import TauCeti.Analysis.Complex.ValueDistribution.Proximity.Basic
+import TauCeti.Analysis.Complex.ValueDistribution.Proximity.IntegralPresentation
 import TauCeti.Analysis.Meromorphic.Basic
 
 /-!

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Gaussian.Mixture.Basic
-public import TauCeti.Probability.Distributions.Gaussian.Continuity
-public import TauCeti.Probability.Distributions.Mixture.Continuity
+import TauCeti.Probability.Distributions.Gaussian.Continuity
+import TauCeti.Probability.Distributions.Mixture.Continuity
 
 /-!
 # Weak continuity of Gaussian mixtures

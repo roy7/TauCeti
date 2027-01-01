@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Young.StandardTableau.Descent
-public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Algebra
+import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Algebra
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Fundamental
 import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.SkewSchur
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Symmetric
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Gessel's expansion of the Schur functions

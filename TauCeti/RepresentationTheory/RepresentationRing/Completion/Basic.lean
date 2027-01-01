@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 public import TauCeti.RepresentationTheory.RepresentationRing.AugmentationIdeal
-public import TauCeti.RingTheory.AdicCompletion.AlgHom
-public import TauCeti.RingTheory.AdicCompletion.InitialTopology
+import TauCeti.RingTheory.AdicCompletion.AlgHom
+import TauCeti.RingTheory.AdicCompletion.InitialTopology
 import Mathlib.RingTheory.AdicCompletion.Topology
 import TauCeti.RingTheory.Ideal.Quotient.Finite
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.KerProdEquiv
+import TauCeti.RingTheory.AdicCompletion.Algebra
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
+public import Mathlib.RingTheory.AdicCompletion.Algebra
 
 /-!
 # The completed representation ring

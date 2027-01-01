@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Quadratic.Radicand
+import TauCeti.NumberTheory.NumberField.Quadratic.Radicand
 public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
 public import TauCeti.NumberTheory.NumberField.Units.Torsion.Basic
 import TauCeti.Algebra.Squarefree
@@ -17,6 +17,9 @@ import TauCeti.NumberTheory.NumberField.Quadratic.RingOfIntegers
 import TauCeti.RingTheory.RootsOfUnity.FourthAndSixth
 import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Expand
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
 
 /-!
 # Roots of unity and units of quadratic fields

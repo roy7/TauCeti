@@ -5,19 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.MayerVietoris
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.BoundedBelow
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.LongExactSequence
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Ordered
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.QuasiIso
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Shift
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.MayerVietoris
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.BoundedBelow
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.LongExactSequence
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Ordered
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.QuasiIso
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Shift
 public import TauCeti.Topology.Sheaves.KSheaf.Cech.Basic
 public import TauCeti.Topology.Sheaves.KSheaf.Cech.Cone
-public import TauCeti.Topology.Sheaves.KSheaf.Total
+import TauCeti.Topology.Sheaves.KSheaf.Total
 public import Mathlib.Algebra.Homology.HomotopyCategory.ShiftSequence
 public import Mathlib.CategoryTheory.Limits.FunctorCategory.BinaryBiproducts
 import Mathlib.Algebra.Category.ModuleCat.AB
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Ordered.Extend
+import TauCeti.Algebra.Homology.HomotopyCategory.ShortExact
 
 /-!
 # Global sections compute compact-cover Čech hypercohomology

@@ -7,13 +7,13 @@ module
 
 public import Mathlib.RingTheory.Etale.Finite
 public import Mathlib.RingTheory.TotallySplit
-public import TauCeti.RingTheory.Etale.AdjoinRoot
-public import TauCeti.RingTheory.Etale.Idempotent
-public import TauCeti.RingTheory.Idempotents.Connected.Spectrum
-public import TauCeti.RingTheory.Idempotents.Refinement
-public import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
-public import TauCeti.RingTheory.TensorProduct.Quotient
-public import TauCeti.RingTheory.Unramified.Section.Idempotent
+import TauCeti.RingTheory.Etale.AdjoinRoot
+import TauCeti.RingTheory.Etale.Idempotent
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import TauCeti.RingTheory.Idempotents.Refinement
+import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+import TauCeti.RingTheory.TensorProduct.Quotient
+import TauCeti.RingTheory.Unramified.Section.Idempotent
 
 import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
 import Mathlib.RingTheory.Finiteness.Prod

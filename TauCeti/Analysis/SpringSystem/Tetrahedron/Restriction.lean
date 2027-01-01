@@ -8,6 +8,7 @@ module
 public import Mathlib.RepresentationTheory.Invariants
 public import Mathlib.RepresentationTheory.Stabilizer
 public import TauCeti.Analysis.SpringSystem.Tetrahedron.Basic
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The spring tetrahedron restricted to a vertex stabilizer

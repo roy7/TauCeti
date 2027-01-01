@@ -11,6 +11,7 @@ import TauCeti.Geometry.Lie.Adjoint.LieMap
 import TauCeti.Geometry.Lie.AlgebraHom
 import TauCeti.Geometry.Lie.Subgroup.Differential
 import TauCeti.Geometry.Lie.Subgroup.Kernel
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The differential of a homomorphism into the units of an algebra

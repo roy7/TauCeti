@@ -5,9 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Distance
+import TauCeti.Geometry.Manifold.Riemannian.Distance
 import TauCeti.Geometry.Manifold.Riemannian.PathELength
 import TauCeti.Topology.Order.Interval.Basic
+public import Mathlib.Geometry.Manifold.Riemannian.PathELength
+public import Mathlib.Topology.VectorBundle.Riemannian
 
 /-!
 # Distance comparison from a local differential bound

@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.CyclicSubgroup.Quotient.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.CyclicSubgroup.Quotient.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.SubgroupQuotient.EllipticCurve
-public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Cyclic.Isogeny
+import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Cyclic.Isogeny
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Kernel
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.CyclicSubgroup.Quotient.WeierstrassIsogeny
+public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.CyclicSubgroup.Basic
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.Algebra.Polynomial.Bivariate.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The modular equation of a cyclic quotient

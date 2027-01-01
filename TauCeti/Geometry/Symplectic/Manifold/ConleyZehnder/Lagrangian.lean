@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
+import TauCeti.Geometry.Symplectic.Lagrangian.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder
 import TauCeti.Geometry.Symplectic.ConleyZehnder.Lagrangian
 import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
 import TauCeti.Geometry.Symplectic.WittExtension
 import TauCeti.Topology.VectorBundle.Contractible
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Conley–Zehnder index in frames adapted to a Lagrangian distribution

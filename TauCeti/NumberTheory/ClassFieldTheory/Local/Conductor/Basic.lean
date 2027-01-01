@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Galois.Abelian
-public import TauCeti.Analysis.Normed.Algebra.NoSmallSubgroups
-public import TauCeti.NumberTheory.LocalField.Norm.Open
+import TauCeti.Analysis.Normed.Algebra.NoSmallSubgroups
+import TauCeti.NumberTheory.LocalField.Norm.Open
 public import TauCeti.NumberTheory.LocalField.Unramified.Basic
 
 import TauCeti.NumberTheory.ClassFieldTheory.Local.Reciprocity
 import TauCeti.NumberTheory.LocalField.InertiaDegree
 import TauCeti.NumberTheory.LocalField.Norm.Unramified.Basic
+import TauCeti.NumberTheory.LocalField.Norm.Basic
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+public import TauCeti.RingTheory.Norm.Units
 
 /-!
 # Local conductors

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Resultant.AdjoinRoot
-public import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.RingTheory.Polynomial.Resultant.AdjoinRoot
+import TauCeti.RingTheory.AdjoinRoot.Basic
 public import TauCeti.RingTheory.PowerSeries.Entire.Division
-public import TauCeti.RingTheory.PowerSeries.Entire.Eval
+import TauCeti.RingTheory.PowerSeries.Entire.Eval
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Topology.Algebra.Polynomial.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.RingTheory.Norm.Defs
 
 /-!
 # Resultants of monic polynomials and entire power series

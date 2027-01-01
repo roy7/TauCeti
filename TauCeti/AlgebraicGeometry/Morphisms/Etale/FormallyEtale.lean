@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Etale
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.FormallySmooth
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.FormallySmooth
 import TauCeti.AlgebraicGeometry.Morphisms.Etale.UniversalHomeomorphism
 import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.FormallySmooth
 
 /-!
 # Étale and formally étale morphisms of schemes

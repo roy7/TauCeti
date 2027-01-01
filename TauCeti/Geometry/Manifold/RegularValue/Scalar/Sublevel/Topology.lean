@@ -13,6 +13,7 @@ import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Geometry.Manifold.Topology
 import TauCeti.Topology.Connected.Basic
 import TauCeti.Topology.Order.LocalExtr
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The topology of sublevels at a regular value

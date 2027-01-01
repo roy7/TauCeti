@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Algebraic.Defs
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.JackLaplaceBeltrami.Triangular
+import TauCeti.RingTheory.MvPolynomial.Symmetric.JackLaplaceBeltrami.Triangular
 import Mathlib.RingTheory.Algebraic.Basic
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.TriangularEigenvector
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.JackLaplaceBeltrami.Basic
+public import TauCeti.Combinatorics.Young.Partitions.JackContentSum
+public import Mathlib.Algebra.Algebra.Rat
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The Jack polynomials in finitely many variables

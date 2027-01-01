@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.BesselPotential.ComplexMethod.Retract
+import TauCeti.Analysis.Sobolev.BesselPotential.ComplexMethod.Retract
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
 import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Map
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
+public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Complex interpolation of the Sobolev spaces of a vector bundle

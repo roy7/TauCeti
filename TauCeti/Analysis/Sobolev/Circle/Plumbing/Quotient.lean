@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Analysis.Sobolev.Circle.Plumbing.Inverse
 public import TauCeti.Analysis.Sobolev.Circle.Plumbing.Smoothing
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.StalkPullback
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.StalkPullback
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 import TauCeti.Geometry.Manifold.ContMDiff.Analytic
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Germ
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LocalRing
+import TauCeti.Analysis.Analytic.Constructions
 
 /-!
 # Pullback on the local rings of plumbed nodes

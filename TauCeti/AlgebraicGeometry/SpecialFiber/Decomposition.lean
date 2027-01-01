@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Factorial
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Factorial
 public import TauCeti.AlgebraicGeometry.SpecialFiber.Divisor
-public import TauCeti.AlgebraicGeometry.SpecialFiber.Subscheme
+import TauCeti.AlgebraicGeometry.SpecialFiber.Subscheme
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The special fibre of a regular model as a sum of its components

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GroupAlgebra.NormalPSubgroup.SimpleDescent
-public import TauCeti.RepresentationTheory.GroupAlgebra.SimpleLift
+import TauCeti.RepresentationTheory.GroupAlgebra.NormalPSubgroup.SimpleDescent
+import TauCeti.RepresentationTheory.GroupAlgebra.SimpleLift
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Reduction
 import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Simple modules over a group with a finite normal `p`-subgroup of index prime to `p`

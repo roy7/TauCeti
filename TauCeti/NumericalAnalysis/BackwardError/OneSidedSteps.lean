@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.EuclideanLin
-public import TauCeti.Analysis.Matrix.Frobenius
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+public import Mathlib.Analysis.Matrix.Normed
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Backward stability of sequences of one-sided unitary steps

@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.KullbackLeibler.Projection
-public import TauCeti.MeasureTheory.Integral.Lebesgue.Truncation
-public import TauCeti.MeasureTheory.Measure.Decomposition.Prod
-public import TauCeti.MeasureTheory.Measure.LowerSemicontinuousLintegral
-public import TauCeti.MeasureTheory.MeasurableSpace.Metric
-public import TauCeti.MeasureTheory.OptimalTransport.Compactness
+import TauCeti.MeasureTheory.Integral.Lebesgue.Truncation
+import TauCeti.MeasureTheory.Measure.Decomposition.Prod
+import TauCeti.MeasureTheory.Measure.LowerSemicontinuousLintegral
+import TauCeti.MeasureTheory.MeasurableSpace.Metric
+import TauCeti.MeasureTheory.OptimalTransport.Compactness
 public import TauCeti.MeasureTheory.OptimalTransport.Entropic.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
-public import TauCeti.Topology.Instances.ENNReal
+import TauCeti.Topology.Instances.ENNReal
+import TauCeti.Topology.EMetricSpace.Rpow
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The zero-temperature limit of entropic optimal transport

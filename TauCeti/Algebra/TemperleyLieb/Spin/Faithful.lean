@@ -12,6 +12,8 @@ import TauCeti.Data.List.Lex
 import TauCeti.LinearAlgebra.Basis.OfTriangular
 import Mathlib.Data.Set.Finite.List
 import Mathlib.RingTheory.FiniteType
+import TauCeti.Algebra.TemperleyLieb.Dimension
+public import Mathlib.LinearAlgebra.StdBasis
 
 /-!
 # The spin model of the Temperley–Lieb algebras is faithful

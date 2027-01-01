@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Idempotents.Biproducts
 public import Mathlib.FieldTheory.Perfect
-public import TauCeti.CategoryTheory.Linear.Karoubi
+import TauCeti.CategoryTheory.Linear.Karoubi
 public import TauCeti.CategoryTheory.Linear.ScalarExtension
 public import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Semisimple
 public import TauCeti.CategoryTheory.Semisimple.EndRing

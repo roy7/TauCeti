@@ -6,15 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Multilinear.Basic
-public import TauCeti.Algebra.CharP.Two
+import TauCeti.Algebra.CharP.Two
 public import TauCeti.Algebra.Homology.DG.Ungraded
 import TauCeti.Algebra.BigOperators.Finset.Range
-import TauCeti.Algebra.Homology.AInfinity.Module.Right.DGAct
+public import TauCeti.Algebra.Homology.AInfinity.Module.Right.DGAct
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.LinearAlgebra.Multilinear.Comp.Split
 import TauCeti.LinearAlgebra.Multilinear.ContractNth
 import TauCeti.LinearAlgebra.Multilinear.Family
-import TauCeti.LinearAlgebra.Multilinear.Restrict
+public import TauCeti.LinearAlgebra.Multilinear.Restrict
+import Mathlib.Algebra.Order.Archimedean.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Ungraded `A∞` right modules over a differential algebra

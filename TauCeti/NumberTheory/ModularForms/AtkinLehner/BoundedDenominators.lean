@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.AtkinLehner.Gamma1
-public import TauCeti.NumberTheory.ModularForms.Integral.BoundedDenominators
+import TauCeti.NumberTheory.ModularForms.Integral.BoundedDenominators
 
 import TauCeti.NumberTheory.ModularForms.AtkinLehner.LevelRaise
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.GaloisConjugate
@@ -14,6 +14,7 @@ import TauCeti.NumberTheory.ModularForms.CuspComplementDescent
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.Diagonal.QExpansion
 import TauCeti.NumberTheory.ModularForms.QExpansion.Order
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Atkin–Lehner images of forms with algebraic coefficients

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.IntegralOrder.LeftOrder
 import TauCeti.Algebra.Module.Lattice
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The right order of a lattice

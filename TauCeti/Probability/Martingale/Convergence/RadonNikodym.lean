@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Function.UniformIntegrable
 public import Mathlib.Probability.Martingale.Basic
-public import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.DyadicMartingale
+import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.DyadicMartingale
 public import TauCeti.Probability.Martingale.OnCover
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.Trim.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.Const
@@ -24,6 +24,8 @@ import TauCeti.Probability.Martingale.MaximalInequality.Weighted
 import TauCeti.Probability.Martingale.OnCover.UnifTight
 import TauCeti.Probability.Martingale.VectorMeasure
 import TauCeti.Probability.Process.Filtration.Comap
+public import TauCeti.MeasureTheory.Constructions.UnitInterval.Dyadic
+public import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Basic
 
 /-!
 # Martingale convergence under the Radon–Nikodým property

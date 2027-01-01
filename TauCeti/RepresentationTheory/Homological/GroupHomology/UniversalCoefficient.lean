@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
 public import TauCeti.Algebra.Homology.UniversalCoefficient.Chain
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.InhomogeneousChains
+public import TauCeti.Algebra.Homology.HomologicalComplex.Projective.Dimension
 
 /-!
 # The universal coefficient sequence for group homology

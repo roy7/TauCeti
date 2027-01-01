@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.BackwardError.OneSidedSteps
+import TauCeti.NumericalAnalysis.BackwardError.OneSidedSteps
 public import TauCeti.NumericalAnalysis.BackwardError.RankOneUpdate
 import TauCeti.Analysis.InnerProductSpace.Euclidean.Abs
 import TauCeti.Data.List.OfFn
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
 
 /-!
 # Backward stability of Householder QR

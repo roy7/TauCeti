@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.UnitFiltration
-public import TauCeti.NumberTheory.Padics.UnitFiltration
+import TauCeti.NumberTheory.ClassFieldTheory.Local.UnitFiltration
+import TauCeti.NumberTheory.Padics.UnitFiltration
 public import TauCeti.NumberTheory.Cyclotomic.Tower
 import TauCeti.NumberTheory.ClassFieldTheory.Local.ExplicitCyclotomicSymbol.ArtinMap
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Surjectivity
 import TauCeti.NumberTheory.LocalField.Herbrand.Bounds
+public import TauCeti.NumberTheory.LocalField.Herbrand.AbsoluteFiltration
+public import TauCeti.NumberTheory.Padics.PrincipalUnits
+public import Mathlib.NumberTheory.Padics.LocalField
+import TauCeti.FieldTheory.IsSepClosed
 
 /-!
 # Upper ramification in the cyclotomic tower of ℚₚ

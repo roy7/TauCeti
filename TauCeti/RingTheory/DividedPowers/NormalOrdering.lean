@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.DividedPowers.Associative
 import Mathlib.Tactic.FieldSimp
+import TauCeti.Algebra.Ring.Commutator
 
 /-!
 # Normal ordering divided powers with a central commutator

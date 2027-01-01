@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Eulerian
 public import TauCeti.NumberTheory.LSeries.Lerch.Series
-public import TauCeti.RingTheory.Polynomial.Eulerian
+import TauCeti.RingTheory.Polynomial.Eulerian
 
 import Mathlib.Analysis.Calculus.Deriv.Mul
+import TauCeti.Analysis.Complex.SlitPlane
 
 /-!
 # Lerch PDE and nonpositive-integer values for the Lerch series

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
-public import TauCeti.Probability.KalmanFilter.ConditionalLaw
+import TauCeti.Probability.KalmanFilter.ConditionalLaw
 import Mathlib.Probability.ConditionalExpectation
 import Mathlib.Probability.Distributions.Gaussian.Fernique
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.L2
 import TauCeti.Probability.Distributions.Gaussian.Multivariate
+public import TauCeti.Probability.KalmanFilter.GaussianModel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Optimality of the Kalman filter in the linear Gaussian model

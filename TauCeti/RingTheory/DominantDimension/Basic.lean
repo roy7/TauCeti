@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.FinitePresentation
-public import TauCeti.Algebra.Category.ModuleCat.DominantDimension
-public import TauCeti.Algebra.Module.Injective.Int
+import TauCeti.Algebra.Category.ModuleCat.DominantDimension
+import TauCeti.Algebra.Module.Injective.Int
 public import TauCeti.RingTheory.GlobalDimension
 
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
 import TauCeti.LinearAlgebra.Exact
 import TauCeti.RingTheory.Finiteness.Faithful
+public import TauCeti.CategoryTheory.Abelian.DominantDimension
+import Mathlib.Algebra.Category.ModuleCat.Injective
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The dominant dimension of a ring

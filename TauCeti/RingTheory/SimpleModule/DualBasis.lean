@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.RingTheory.SimpleModule.InjectiveProjective
 public import Mathlib.RingTheory.SimpleModule.WedderburnArtin
-public import TauCeti.LinearAlgebra.Dual.FiniteProjective
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
 
 /-!
 # The dual basis lemma over a semisimple subalgebra

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.IdealBoundary
 import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bounded displacement and the ideal boundary

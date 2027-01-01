@@ -13,6 +13,7 @@ import TauCeti.LinearAlgebra.RootSystem.FiniteType.Irreducible
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.SimplyLaced
 import TauCeti.LinearAlgebra.RootSystem.HighestRoot.Raising
 import TauCeti.LinearAlgebra.RootSystem.Positive.Criteria
+import Mathlib.Algebra.Order.Star.Rat
 
 /-!
 # The dominant root of a connected simply laced norm-two shell is the highest root

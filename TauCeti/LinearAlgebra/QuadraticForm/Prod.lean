@@ -13,6 +13,7 @@ public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Reflection
 import TauCeti.LinearAlgebra.Prod
 import TauCeti.LinearAlgebra.Determinant.Prod
 import TauCeti.LinearAlgebra.QuadraticForm.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 
 /-!
 # Structural isometries and special orthogonal groups of quadratic-map products

@@ -12,6 +12,8 @@ public import TauCeti.NumberTheory.HeckeRing.GLn.ValuationSubring
 public import TauCeti.RepresentationTheory.Irreducible
 public import TauCeti.RepresentationTheory.Tensor.Restricted.Flath
 public import TauCeti.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.Topology.Algebra.RestrictedProduct.Basic
+public import Mathlib.Topology.Algebra.Valued.ValuativeRel
 
 /-!
 # Examples for Flath's theorem

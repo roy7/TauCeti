@@ -13,6 +13,10 @@ import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
 import TauCeti.AlgebraicGeometry.SpecialFiber.Normal
 import TauCeti.RingTheory.Node.Reduced
 import TauCeti.RingTheory.RegularLocalRing.Node.Basic
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.RegularLocalRing.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Normality of the smoothings of a node

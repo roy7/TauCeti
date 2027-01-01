@@ -12,6 +12,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Non
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.Geometry.Manifold.VectorField.Pullback
 import TauCeti.LinearAlgebra.BilinearForm.Trace.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Naturality of the curvature of nondegenerate metrics under local isometries

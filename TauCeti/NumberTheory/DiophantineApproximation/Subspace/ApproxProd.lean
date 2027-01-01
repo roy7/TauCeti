@@ -8,10 +8,11 @@ module
 public import Mathlib.LinearAlgebra.Dual.Defs
 public import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
-public import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
+import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
 
 import Mathlib.NumberTheory.Ostrowski
 import TauCeti.NumberTheory.NumberField.PlacesOver.Basic
+import TauCeti.NumberTheory.NumberField.FinitePlace.InfinitePlace
 
 /-!
 # The approximation product of a system of linear forms

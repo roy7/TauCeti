@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.MinSpanningForest.Optimality
+import TauCeti.Combinatorics.SimpleGraph.MinSpanningForest.Optimality
+public import TauCeti.Combinatorics.SimpleGraph.MinSpanningForest.Basic
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.EdgeSide
 
 /-!
 # Minimax paths in minimum spanning forests

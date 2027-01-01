@@ -7,6 +7,10 @@ module
 
 public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.One
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.ParkerLoop
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Conway group `Co₁` lifts to automorphisms of Conway's group `Q_x`

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Biproducts
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Graded
+import TauCeti.Algebra.Category.FiniteHopfModuleCat.Biproducts
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Graded
 import TauCeti.CategoryTheory.Functor.Basic
 import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne
+public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Basic
 
 /-!
 # The category of finite-dimensional type-1 modules

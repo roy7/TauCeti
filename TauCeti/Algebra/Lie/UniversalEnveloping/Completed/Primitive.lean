@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Bialgebra.Rat
-public import TauCeti.Algebra.Lie.UniversalEnveloping.BCH
+import TauCeti.Algebra.Bialgebra.Rat
+import TauCeti.Algebra.Lie.UniversalEnveloping.BCH
 public import TauCeti.RingTheory.FilteredAlgebra.Bialgebra
+public import TauCeti.Algebra.Lie.UniversalEnveloping.GradedComul
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Completed primitive and group-like elements of a graded enveloping algebra

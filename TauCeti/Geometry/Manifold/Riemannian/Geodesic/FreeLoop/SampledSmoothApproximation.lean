@@ -7,11 +7,16 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 public import Mathlib.Topology.ContinuousMap.Compact
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.SmoothPolygon
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.SmoothPolygon
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Segment.Homotopy
 import TauCeti.Geometry.Manifold.Riemannian.PiecewisePath
 import TauCeti.Topology.Circle.AddCircle
 import TauCeti.Topology.Circle.Metric
+import TauCeti.Topology.ContinuousMap.Ascoli
+import TauCeti.Geometry.Manifold.Riemannian.Distance
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.Homotopy.Basic
 
 /-!
 # Smooth approximation of compact families by sampled geodesic polygons

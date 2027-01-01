@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Ellipticity.Basic
+import TauCeti.Analysis.PDE.Ellipticity.Basic
 public import TauCeti.Analysis.PDE.LowerOrder
+public import TauCeti.Analysis.PDE.Ellipticity.BilinearForm
 
 /-!
 # The pointwise integrand of a divergence-form energy bilinear form

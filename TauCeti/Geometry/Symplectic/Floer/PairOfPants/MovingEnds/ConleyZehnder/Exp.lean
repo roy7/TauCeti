@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.ConleyZehnder.EndStructure
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.ConleyZehnder.EndStructure
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.Geometry.Symplectic.Floer.ExponentialDecay.Along
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.End.Orbit
@@ -14,6 +14,13 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Pregluing.InputE
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Pregluing.Kernel
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.NondegenerateOrbit
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Pregluing.InputEnd
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Affine
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index on spheres with moving input ends, for converging ends and any end structures

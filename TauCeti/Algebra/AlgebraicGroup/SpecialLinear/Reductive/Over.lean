@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Over
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Maximal
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Reductive.Basic
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.Maximal
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.UpperTriangular.DiagonalTorus
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Reductive.Basic
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.Maximal
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.UpperTriangular.DiagonalTorus
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Semisimple.Over
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.ClosedImmersion
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.UpperTriangular.Basic
 
 /-!
 # The special linear group over a ring and its split maximal torus

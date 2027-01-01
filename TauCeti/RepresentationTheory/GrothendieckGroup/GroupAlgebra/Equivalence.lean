@@ -7,8 +7,9 @@ module
 
 public import Mathlib.RepresentationTheory.Rep.Iso
 public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
-public import TauCeti.RepresentationTheory.GrothendieckGroup.FDRep
+import TauCeti.RepresentationTheory.GrothendieckGroup.FDRep
 import TauCeti.RepresentationTheory.OfModule
+public import Mathlib.RepresentationTheory.FDRep
 
 /-!
 # Finite-dimensional representations as group-algebra modules

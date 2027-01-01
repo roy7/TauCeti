@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Exact
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
 
 /-!
 # The ray class number formula

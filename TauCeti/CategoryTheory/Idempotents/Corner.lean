@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.CategoryTheory.Linear.Endomorphism
 public import TauCeti.CategoryTheory.Linear.Karoubi
 public import TauCeti.RingTheory.Idempotents.Corner.Basic
-public import TauCeti.RingTheory.TwoSidedIdeal.Span
+import TauCeti.RingTheory.TwoSidedIdeal.Span
+public import Mathlib.RingTheory.TwoSidedIdeal.Operations
 
 /-!
 # Endomorphism rings in the idempotent completion are corners

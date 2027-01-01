@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Compact.Semisimple
-public import TauCeti.RepresentationTheory.RepresentationRing.Continuous
+import TauCeti.RepresentationTheory.Compact.Semisimple
+import TauCeti.RepresentationTheory.RepresentationRing.Continuous
 public import TauCeti.RepresentationTheory.RepresentationRing.Continuous.Restriction
-public import TauCeti.RepresentationTheory.Semisimple
+import TauCeti.RepresentationTheory.Semisimple
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.RepresentationTheory.AsModule
 
 /-!
 # The representation ring of a compact group is detected by characters

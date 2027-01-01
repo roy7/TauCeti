@@ -8,11 +8,12 @@ module
 public import TauCeti.AlgebraicTopology.SimplicialSet.Marked.MappingSpace.Basic
 public import TauCeti.AlgebraicTopology.SimplicialSet.Marked.MarkedAtEquivalences
 public import TauCeti.AlgebraicTopology.Quasicategory.FullSubcategory
-public import TauCeti.AlgebraicTopology.SimplicialSet.InternalHom.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.InternalHom.Basic
 public import TauCeti.AlgebraicTopology.SimplicialSet.WeaklyContractible
 import TauCeti.AlgebraicTopology.Quasicategory.PointwiseEquivalence
 import TauCeti.AlgebraicTopology.Quasicategory.OuterHorn.Basic
 import TauCeti.AlgebraicTopology.Quasicategory.InnerFibration
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Flat and sharp mapping spaces into a quasicategory

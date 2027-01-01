@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Evaluation.Basic
+import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Evaluation.Basic
 public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Fiber.Hom.EndpointBaseChange
-public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Over
+import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Over
 public import TauCeti.CategoryTheory.Sites.Descent.IsomTorsor.Sheaf
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.ULift
 public import Mathlib.CategoryTheory.HomCongr
+public import TauCeti.CategoryTheory.Sites.Descent.Modification
+import TauCeti.CategoryTheory.Sites.Descent.Over
 
 /-!
 # The sheaf of modifications evaluated at a local object

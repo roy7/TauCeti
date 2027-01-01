@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebotarev.GaloisCharacter.Cyclotomic.Nonvanishing
+import TauCeti.NumberTheory.Chebotarev.GaloisCharacter.Cyclotomic.Nonvanishing
 public import TauCeti.NumberTheory.Chebotarev.PrimeCounting.VonMangoldt
 import TauCeti.NumberTheory.Chebotarev.GaloisCharacter.Nonvanishing
 import TauCeti.NumberTheory.Chebotarev.PrimeCounting.CharacterExpansion
 import TauCeti.NumberTheory.Chebotarev.PrimeCounting.Partition
 import TauCeti.NumberTheory.LSeries.WienerIkehara.SharpCutoff
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.NumberTheory.Cyclotomic.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Weighted Chebotarev for cyclotomic extensions

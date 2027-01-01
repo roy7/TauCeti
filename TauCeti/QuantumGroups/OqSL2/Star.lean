@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.HopfAlgebra.Star
-public import TauCeti.Algebra.Star.ConjOpposite
+import TauCeti.Algebra.HopfAlgebra.Star
+import TauCeti.Algebra.Star.ConjOpposite
 public import TauCeti.QuantumGroups.OqSL2.Hopf
 public import Mathlib.Algebra.Star.StarAlgHom
 public import Mathlib.Algebra.Star.Unitary
 public import Mathlib.LinearAlgebra.Matrix.ConjTranspose
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Module
+public import TauCeti.Algebra.Coalgebra.Star
 
 /-!
 # The compact real form `SU_q(2)` of `O_q(SL₂)`

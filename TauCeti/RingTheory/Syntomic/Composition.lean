@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.Syntomic.StandardSyntomic
 import TauCeti.RingTheory.KrullDimension.Fiber
 import TauCeti.RingTheory.Syntomic.Fiber.Dimension
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Composition of standard syntomic algebras

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Sites.Nisnevich.DistinguishedSquare
 public import Mathlib.CategoryTheory.Limits.Types.Pullbacks
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Diagonal
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Diagonal
 import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 
 /-!

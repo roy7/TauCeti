@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NewtonPolygon.Entire
+import TauCeti.NumberTheory.NewtonPolygon.Entire
 public import TauCeti.NumberTheory.NewtonPolygon.Slopes
 import Mathlib.Data.Set.Card.Arithmetic
 import TauCeti.NumberTheory.NewtonPolygon.ActiveFace
 import TauCeti.NumberTheory.NewtonPolygon.Roots
+import TauCeti.NumberTheory.NewtonPolygon.Mul
+import TauCeti.Analysis.Convex.Sequence.Minkowski.Face
+public import TauCeti.RingTheory.PowerSeries.Entire.Basic
+public import Mathlib.RingTheory.PowerSeries.GaussNorm
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Slope multiplicities of Newton polygons of power series

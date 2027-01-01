@@ -8,6 +8,9 @@ module
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Central.Defect
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.ExactSequence
+import TauCeti.Topology.Algebra.Group.Exact
+import TauCeti.GroupTheory.Subgroup.Center
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The obstruction map `H¹(G, C) → H²(G, M)` of a central extension

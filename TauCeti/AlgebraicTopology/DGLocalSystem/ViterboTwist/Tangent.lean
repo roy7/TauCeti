@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Cohomology.Kronecker.ModTwo
 public import TauCeti.AlgebraicTopology.DGLocalSystem.ViterboTwist.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.StiefelWhitney
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The Viterbo twist of a manifold

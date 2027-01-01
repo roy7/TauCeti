@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical.Basic
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Braided
+import TauCeti.CategoryTheory.Monoidal.Rigid.Braided
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Tensor
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.PartialTrace
+import TauCeti.CategoryTheory.Monoidal.Braided.Basic
 
 /-!
 # Pivotal traces and partial traces of double braidings

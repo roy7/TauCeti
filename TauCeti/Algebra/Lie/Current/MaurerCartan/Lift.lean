@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.BaseChange.Hom
+import TauCeti.Algebra.Lie.BaseChange.Hom
 public import TauCeti.Algebra.Lie.Current.Derivation
-public import TauCeti.Algebra.Lie.RestrictScalars
+import TauCeti.Algebra.Lie.RestrictScalars
 
 /-!
 # Lifting loop automorphisms to the residue central extension

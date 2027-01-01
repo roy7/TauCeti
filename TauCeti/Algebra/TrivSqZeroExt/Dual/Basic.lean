@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TrivSqZeroExt.Finite
+import TauCeti.Algebra.TrivSqZeroExt.Finite
 public import TauCeti.LinearAlgebra.Dual.Bimodule.Basic
 public import TauCeti.Algebra.Algebra.Frobenius.Symmetric
+public import Mathlib.Algebra.TrivSqZeroExt.Basic
 
 /-!
 # The trivial extension by the dual bimodule

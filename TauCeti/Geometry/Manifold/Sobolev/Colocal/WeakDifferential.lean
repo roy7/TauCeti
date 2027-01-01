@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Measure.Chart.MeasurableMFDeriv
+import TauCeti.Geometry.Manifold.Measure.Chart.MeasurableMFDeriv
 public import TauCeti.Geometry.Manifold.Sobolev.Colocal.Basic
 public import TauCeti.Geometry.Manifold.Sobolev.Map.WeakDifferential
 import Mathlib.Analysis.Calculus.ContDiff.RCLike

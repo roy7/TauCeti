@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocallyFiniteSum
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Locally finite sums of pseudodifferential operators between bundles

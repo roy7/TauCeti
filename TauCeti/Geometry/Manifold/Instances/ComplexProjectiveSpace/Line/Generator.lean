@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Homotopic
 import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.ComplexProjectiveSpace
 import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Generator
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The class of a line generates `H₂(CPⁿ⁺¹; ℤ)`

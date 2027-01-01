@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.CWComplex.Classical.Basic
-public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Suspension
+import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Suspension
 import TauCeti.AlgebraicTopology.JamesReducedProduct.Connectivity
 import TauCeti.Topology.CWComplex.Classical.DeltaGenerated
 import TauCeti.Topology.Homotopy.Extension.CWComplex
 import TauCeti.Topology.Homotopy.Extension.NDRPair
+public import TauCeti.Topology.Homotopy.HomotopyGroup.Suspension
+public import TauCeti.AlgebraicTopology.JamesReducedProduct.JamesMap
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
 
 /-!
 # The Freudenthal suspension theorem

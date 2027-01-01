@@ -7,11 +7,14 @@ module
 
 public import TauCeti.LinearAlgebra.BilinearForm.CausalCharacter
 public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Basic
-public import TauCeti.LinearAlgebra.BilinearForm.PosSemidef
+import TauCeti.LinearAlgebra.BilinearForm.PosSemidef
 import Mathlib.LinearAlgebra.Matrix.BilinearForm
 import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.TimeCone
 import TauCeti.LinearAlgebra.BilinearForm.Null.Hyperplane
 import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 
 /-!
 # The causal type of a subspace for a Lorentzian form

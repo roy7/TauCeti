@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.EndLinearization
+import TauCeti.Geometry.Symplectic.Floer.EndLinearization
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Basic
-public import TauCeti.Geometry.Symplectic.Floer.Energy
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Density
+import TauCeti.Geometry.Symplectic.Floer.Energy
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Density
 import TauCeti.Geometry.Symplectic.Floer.EndLinearization.Chart
 import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
 import TauCeti.Geometry.Symplectic.Floer.Plane.ExponentialDecay
@@ -21,6 +21,10 @@ import TauCeti.Analysis.SpecialFunctions.Exp.Limits
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import TauCeti.Topology.MetricSpace.Pseudo.Basic
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+public import TauCeti.Analysis.ODE.PeriodicOrbitLimit
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The linearized Floer operator on the end of a PSS plane

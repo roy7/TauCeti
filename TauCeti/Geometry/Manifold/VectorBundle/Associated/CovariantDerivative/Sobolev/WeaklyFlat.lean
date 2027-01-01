@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.CoulombGauge
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.CoulombSlice
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.CoulombSlice
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.Gauge.Invariance.Coulomb
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.Gauge.Invariance.Curvature
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.SobolevCoefficient
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.Coulomb.Slice
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.GaugeExponential
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.InfinitesimalAction
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Metric
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Weakly flat connections of Sobolev class are gauge equivalent to smooth ones

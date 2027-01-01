@@ -24,6 +24,10 @@ import TauCeti.MeasureTheory.Measure.ResolventTransform.WeakConvergence
 import TauCeti.Probability.Distributions.MarchenkoPastur.Silverstein.Basic
 import TauCeti.Probability.RandomMatrix.SampleCovariance.PopulationCovariance.DeterministicEquivalent
 import Mathlib.MeasureTheory.Measure.Portmanteau
+import TauCeti.Analysis.Matrix.Resolvent.RankBound
+import TauCeti.Analysis.Matrix.Resolvent.Basic
+import TauCeti.Analysis.Matrix.L2OpNorm
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The limiting law of sample covariance matrices with a general population covariance

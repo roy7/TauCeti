@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Prod
-public import TauCeti.Analysis.Fredholm.Shift
+import TauCeti.Analysis.Fredholm.Prod
+import TauCeti.Analysis.Fredholm.Shift
 import Mathlib.Analysis.InnerProductSpace.GramSchmidtOrtho
 import TauCeti.Analysis.InnerProductSpace.LinearIsometry
 import TauCeti.LinearAlgebra.LinearIndependent.Sequence
+import TauCeti.Analysis.Fredholm.Basic
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import Mathlib.Analysis.InnerProductSpace.Defs
 
 /-!
 # Range of the Fredholm index

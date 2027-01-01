@@ -10,7 +10,7 @@ public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import TauCeti.Analysis.Fourier.HaagerupZsido.Basic
 public import TauCeti.Analysis.InnerProductSpace.Sylvester.Basic
 public import TauCeti.Analysis.Semigroups.Group.Stone.Basic
-public import TauCeti.Analysis.Semigroups.Group.Unitary
+import TauCeti.Analysis.Semigroups.Group.Unitary
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.Algebra.Ring.Idempotent.Basic
@@ -18,6 +18,10 @@ import TauCeti.Analysis.Fourier.HaagerupZsido.Fourier
 import TauCeti.Analysis.Fourier.HaagerupZsido.Mass
 import TauCeti.Analysis.InnerProductSpace.BorelCalculus.FiniteResolution
 import TauCeti.Analysis.Normed.Algebra.Exponential
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Haagerup–Zsidó integral solution of the bounded Sylvester equation

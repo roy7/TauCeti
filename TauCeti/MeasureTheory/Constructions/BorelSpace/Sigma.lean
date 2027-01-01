@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
-public import TauCeti.MeasureTheory.MeasurableSpace.Sigma
+import TauCeti.MeasureTheory.MeasurableSpace.Sigma
 import Mathlib.Data.Set.Sigma
 
 /-!

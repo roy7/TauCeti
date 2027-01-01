@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Sheaves.LocalCohomology.Derived
+import TauCeti.Topology.Sheaves.LocalCohomology.Derived
 public import TauCeti.Topology.Sheaves.SupportedCohomology.Composition
-public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Plus.Comp.Naturality
+import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Plus.Comp.Naturality
+public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Plus.Comp.Basic
+import TauCeti.Topology.Sheaves.Flasque.Module
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Composing derived sections with nested supports

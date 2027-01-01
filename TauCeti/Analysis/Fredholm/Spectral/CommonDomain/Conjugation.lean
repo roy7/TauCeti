@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fredholm.Spectral.CommonDomain
-public import TauCeti.Analysis.Fredholm.Spectral.Conjugation
+import TauCeti.Analysis.Fredholm.Spectral.Conjugation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Changes of trivialization of a path on a common domain

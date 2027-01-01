@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.MaxTensor.Norm
 import TauCeti.Analysis.CStarAlgebra.SpatialNorm.Map
+import TauCeti.Analysis.CStarAlgebra.SpatialNorm.Independence
+import TauCeti.Analysis.CStarAlgebra.Representation.GNS
+public import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 
 /-!
 # The minimal C*-norm on an algebraic tensor product of abstract C*-algebras

@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Billiard.Configuration.Basic
-public import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Topology.Algebra.ConstMulAction
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 public import Mathlib.Topology.Algebra.ConstMulAction
 public import Mathlib.Topology.Homotopy.Equiv
 import TauCeti.Algebra.AddCircle
 import TauCeti.Geometry.Manifold.Instances.AddCircle
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Configurations modulo shifts and translations

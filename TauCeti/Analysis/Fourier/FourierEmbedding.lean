@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.AddCircle
+import TauCeti.Analysis.Fourier.AddCircle
 public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
 public import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
+public import Mathlib.Analysis.Fourier.AddCircle
 
 /-!
 # The polynomials in `z` of degree `< n` as a copy of `ℂⁿ`

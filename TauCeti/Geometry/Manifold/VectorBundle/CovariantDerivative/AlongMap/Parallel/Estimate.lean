@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Parallel.Basic
-public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.ContDiff
 import TauCeti.Analysis.SpecialFunctions.Pow.ENorm
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Geometry.Manifold.Riemannian.MetricBridge
 import TauCeti.Geometry.Manifold.Riemannian.ShortCurve
+public import Mathlib.Topology.VectorBundle.Riemannian
 
 /-!
 # Parallel sections along short curves

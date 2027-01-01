@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Cartier
+import TauCeti.RingTheory.PowerSeries.Cartier
 public import Mathlib.RingTheory.PowerSeries.PiTopology
 public import Mathlib.Topology.Instances.ZMod
 import Mathlib.Algebra.Polynomial.Eval.Degree
+public import Mathlib.RingTheory.PowerSeries.Expand
 
 /-!
 # Residue averaging on power series

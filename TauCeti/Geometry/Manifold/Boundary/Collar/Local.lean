@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Chart
+import TauCeti.Geometry.Manifold.Boundary.Collar.Chart
 public import TauCeti.Geometry.Manifold.Instances.HalfLine
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
@@ -14,6 +14,10 @@ import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local collars of a manifold with boundary

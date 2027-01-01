@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.UnitaryCancelling
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Cancellation
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Cancellation
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Weight.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Boundary nonvanishing for ray class character L-functions

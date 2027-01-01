@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CommutativeAlgebra.MatrixFactorization.Biproduct
+import TauCeti.CommutativeAlgebra.MatrixFactorization.Biproduct
 public import TauCeti.Algebra.Homology.Curved.DiskFactorization
+public import TauCeti.CommutativeAlgebra.MatrixFactorization.Basic
+public import TauCeti.Algebra.Category.FGModuleCat.Projective
 
 /-!
 # Factoring matrix-factorization homotopies through disks

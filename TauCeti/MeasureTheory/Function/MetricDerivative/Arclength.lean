@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.DerivComp
-public import TauCeti.MeasureTheory.Function.MetricDerivative.ConstantSpeed
-public import TauCeti.MeasureTheory.Function.MetricDerivative.Variation
-public import TauCeti.Topology.MetricSpace.Arclength.Basic
+import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.DerivComp
+import TauCeti.MeasureTheory.Function.MetricDerivative.ConstantSpeed
+import TauCeti.MeasureTheory.Function.MetricDerivative.Variation
+import TauCeti.Topology.MetricSpace.Arclength.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousSubstitution.Basic
+import TauCeti.Topology.EMetricSpace.VariationOnFromTo
+public import Mathlib.Analysis.ConstantSpeed
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Metric speed, the derivative and the arclength factorization

@@ -10,6 +10,7 @@ public import Mathlib.Analysis.Normed.Module.Normalize
 public import TauCeti.Probability.Process.MeanVariation.Basic
 import TauCeti.Algebra.Order.BigOperators.Sum.Filter
 import TauCeti.Probability.Process.Stopping
+public import TauCeti.Probability.Process.SimpleProcess.FiniteGrid
 
 /-!
 # The direction of the conditional increments, and mean variation of good integrators

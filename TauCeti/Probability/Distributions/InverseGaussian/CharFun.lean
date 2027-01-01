@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.InverseGaussian.Transforms
-public import TauCeti.Probability.Moments.ComplexMGF
+import TauCeti.Probability.Distributions.InverseGaussian.Transforms
+import TauCeti.Probability.Moments.ComplexMGF
 public import Mathlib.Analysis.RCLike.Sqrt
 import Mathlib.Analysis.Complex.SqrtDeriv
+public import TauCeti.Probability.Distributions.InverseGaussian.Basic
 
 /-!
 # Characteristic function of the inverse Gaussian distribution

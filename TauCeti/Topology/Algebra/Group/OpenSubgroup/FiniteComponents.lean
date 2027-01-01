@@ -7,8 +7,10 @@ module
 
 public import Mathlib.GroupTheory.Index
 public import Mathlib.Topology.Algebra.OpenSubgroup
-public import TauCeti.Topology.Algebra.Group.Connected
-public import TauCeti.Topology.ConnectedComponents
+import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Topology.ConnectedComponents
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Open subgroups of groups with finitely many connected components

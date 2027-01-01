@@ -17,6 +17,8 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Affine
 import TauCeti.Geometry.Manifold.VectorBundle.Complexification
 import TauCeti.RepresentationTheory.Compact.Haar
 import TauCeti.Topology.VectorBundle.LinearAction.RestrictScalars
+public import TauCeti.Topology.Algebra.Module.ComplexSmulI
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Invariant Hermitian connections by Haar averaging

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.GroupTheory.PGroup
 public import Mathlib.GroupTheory.Solvable
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ZMod.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ZMod.Basic
 import Mathlib.GroupTheory.Nilpotent
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Card
+public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
 
 /-!
 # Congruence kernels of `SL₂(ℤ/p^kℤ) →* SL₂(𝔽_p)`

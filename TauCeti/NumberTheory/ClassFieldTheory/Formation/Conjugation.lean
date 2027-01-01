@@ -7,7 +7,12 @@ module
 
 public import TauCeti.Algebra.Group.Subgroup.Map
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Refinement
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
+public import Mathlib.RepresentationTheory.Homological.TateCohomology.Functoriality
+public import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Conjugation of a finite normal layer

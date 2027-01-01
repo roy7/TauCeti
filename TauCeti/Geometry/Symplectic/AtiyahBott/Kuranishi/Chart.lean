@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.Kuranishi
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.Kuranishi
 public import TauCeti.Geometry.Symplectic.AtiyahBott.PrincipalBundle
 import TauCeti.Geometry.Symplectic.AtiyahBott.CoulombSlice
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.Coulomb.Kuranishi
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Exterior
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Atiyah–Bott form in Kuranishi's chart

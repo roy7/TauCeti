@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Compactification.DenseReplacement.Basic
+import TauCeti.AlgebraicGeometry.Compactification.DenseReplacement.Basic
 public import TauCeti.AlgebraicGeometry.Compactification.Strict
 public import TauCeti.AlgebraicGeometry.Morphisms.Finite.Colimits
 public import TauCeti.AlgebraicGeometry.Scheme.LocallyConstant

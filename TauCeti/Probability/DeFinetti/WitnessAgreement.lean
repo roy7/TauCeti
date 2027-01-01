@@ -17,6 +17,8 @@ import TauCeti.Probability.DeFinetti.JointRectangle
 import TauCeti.Probability.DeFinetti.ViaKoopman.Theorem
 -- Non-public: `conditionallyIID_ae_unique` identifies the two witnesses.
 import TauCeti.Probability.Exchangeability.ConditionallyIID.Unique
+import TauCeti.Probability.Exchangeability.PathSpace.Law.Bridge
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Agreement of the canonical de Finetti witnesses

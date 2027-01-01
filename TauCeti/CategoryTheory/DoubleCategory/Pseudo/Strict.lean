@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
+import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
 public import TauCeti.CategoryTheory.DoubleCategory.Bicategory
-public import TauCeti.CategoryTheory.DoubleCategory.Functor
+import TauCeti.CategoryTheory.DoubleCategory.Functor
 public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Iso
 
 /-!

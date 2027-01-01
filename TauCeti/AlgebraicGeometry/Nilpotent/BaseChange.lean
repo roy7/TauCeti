@@ -7,6 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.Nilpotent.AdjointQuotient
 import Mathlib.RingTheory.TensorProduct.Quotient
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Base change of the nilpotent cone

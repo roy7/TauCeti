@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RepresentationTheory.Irreducible
 public import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Basic
-public import TauCeti.RingTheory.MvPolynomial.PolynomialOperator
+import TauCeti.RingTheory.MvPolynomial.PolynomialOperator
 import TauCeti.Data.Nat.Factorial.NatCast
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
 import TauCeti.LinearAlgebra.PolynomialFamily
@@ -15,6 +15,8 @@ import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Polynomial
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.Subrepresentation
 import TauCeti.RingTheory.MvPolynomial.Finrank
+public import TauCeti.RingTheory.MvPolynomial.BinaryMonomial
+import Mathlib.Algebra.MvPolynomial.Nilpotent
 
 /-!
 # Irreducibility of binary forms from finitely many unitriangular matrices

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.GroupExtension.Basic
-public import TauCeti.GroupTheory.GroupExtension.Of.Surjective
+import TauCeti.GroupTheory.GroupExtension.Of.Surjective
 public import TauCeti.LinearAlgebra.SymplecticGroup.IsotropicParabolic.Basic
 import Mathlib.Algebra.Group.Submonoid.Units
 import TauCeti.Data.Matrix.Block

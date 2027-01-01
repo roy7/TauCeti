@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.TwoSidedIdeal.Heredity.Chain.Quotient
-public import TauCeti.RingTheory.TwoSidedIdeal.RadicalQuotient
+import TauCeti.RingTheory.TwoSidedIdeal.Heredity.Chain.Quotient
+import TauCeti.RingTheory.TwoSidedIdeal.RadicalQuotient
 import TauCeti.RingTheory.TwoSidedIdeal.Idempotent
+public import TauCeti.RingTheory.TwoSidedIdeal.Heredity.Chain.Basic
+public import TauCeti.RingTheory.Jacobson.Semilocal
+public import TauCeti.RingTheory.Semisimple.RegularIsotypicComponent
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Length and construction of heredity chains

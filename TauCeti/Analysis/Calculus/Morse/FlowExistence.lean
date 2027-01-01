@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.GradientFlow
-public import TauCeti.Analysis.Calculus.TangentCone.Basic
+import TauCeti.Analysis.Calculus.TangentCone.Basic
 public import TauCeti.Dynamics.Flow.OfLipschitz
 public import TauCeti.Dynamics.Flow.Stable
 import Mathlib.Analysis.Calculus.FDeriv.WithLp

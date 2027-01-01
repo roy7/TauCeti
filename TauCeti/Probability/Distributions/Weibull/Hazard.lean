@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Weibull.Basic
-public import TauCeti.Probability.Hazard
+import TauCeti.Probability.Hazard
 
 /-!
 # The Weibull hazard

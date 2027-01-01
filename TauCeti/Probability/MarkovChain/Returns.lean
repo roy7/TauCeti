@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.Visits
-public import TauCeti.Probability.Process.Excursion.MarkovChain
+import TauCeti.Probability.MarkovChain.Visits
+import TauCeti.Probability.Process.Excursion.MarkovChain
+public import TauCeti.Probability.Process.Markov.Chain
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Returns of a homogeneous chain to a state

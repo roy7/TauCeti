@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Normed.Affine.Generic
-public import TauCeti.Topology.Algebra.Affine.Germ
+import TauCeti.Analysis.Normed.Affine.Generic
+import TauCeti.Topology.Algebra.Affine.Germ
+public import TauCeti.LinearAlgebra.AffineSpace.Generic
+public import Mathlib.Analysis.Normed.Module.Basic
 
 /-!
 # Generic one-sided affine germs

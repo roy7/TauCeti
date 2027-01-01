@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
-public import TauCeti.Topology.MetricSpace.InjectiveNeighborhood
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
+import TauCeti.Topology.MetricSpace.InjectiveNeighborhood
 public import Mathlib.Geometry.Manifold.VectorBundle.Basic
 import Mathlib.Geometry.Manifold.Metrizable
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Topology.FiberBundle.Countable
 import TauCeti.Topology.FiberBundle.LocallyCompact
 import TauCeti.Topology.FiberBundle.Separation
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # Assembling local diffeomorphisms near a section

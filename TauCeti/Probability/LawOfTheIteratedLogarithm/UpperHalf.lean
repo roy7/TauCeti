@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LawOfTheIteratedLogarithm.TruncationRemainder
-public import TauCeti.Probability.Moments.Bernstein.Maximal
+import TauCeti.Probability.LawOfTheIteratedLogarithm.TruncationRemainder
+import TauCeti.Probability.Moments.Bernstein.Maximal
 public import Mathlib.Topology.Instances.EReal.Lemmas
 import Mathlib.Analysis.PSeries
 import TauCeti.Analysis.SpecialFunctions.Log.LogLog
 import TauCeti.MeasureTheory.OuterMeasure.BorelCantelli
 import TauCeti.Probability.LawOfTheIteratedLogarithm.BoundedParts
+public import Mathlib.Probability.IdentDistrib
 
 /-!
 # The upper half of the Hartman–Wintner law of the iterated logarithm

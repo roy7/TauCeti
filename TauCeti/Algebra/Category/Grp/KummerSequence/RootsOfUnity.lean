@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.Grp.KummerSequence
-public import TauCeti.RingTheory.RootsOfUnity.TateModule.RatChar
+import TauCeti.RingTheory.RootsOfUnity.TateModule.RatChar
+public import TauCeti.RingTheory.RootsOfUnity.TateModule
 
 /-!
 # The Tate module functor of the units is the limit of the roots of unity

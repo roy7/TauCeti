@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
-public import TauCeti.NumberTheory.HeckeRing.GLn.LowerTriCosets
+import TauCeti.NumberTheory.HeckeRing.GLn.LowerTriCosets
 public import TauCeti.RepresentationTheory.HeckeAlgebra.CoinducedCharacter
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Transvection
+public import TauCeti.NumberTheory.HeckeRing.GLn.FractionRing
 
 /-!
 # The `GL₂` Hecke eigenvalue of a representation coinduced from the upper triangular subgroup

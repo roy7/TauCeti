@@ -8,6 +8,11 @@ module
 public import TauCeti.Algebra.MvPolynomial.Laurent.Scale
 public import Mathlib.LinearAlgebra.TensorProduct.Map
 import Mathlib.Tactic.Module
+public import Mathlib.LinearAlgebra.DFinsupp
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Modified `q`-connections on a Laurent torus

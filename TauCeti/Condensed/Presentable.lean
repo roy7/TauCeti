@@ -7,12 +7,13 @@ module
 
 public import Mathlib.CategoryTheory.Presentable.Finite
 public import Mathlib.CategoryTheory.Presentable.LocallyPresentable
-public import TauCeti.Condensed.Free
+import TauCeti.Condensed.Free
 
 import Mathlib.Condensed.AB
 import Mathlib.CategoryTheory.Presentable.StrongGenerator
 import TauCeti.CategoryTheory.Sites.Coherent.Colimits
 import TauCeti.CategoryTheory.Sites.EpiMono
+public import Mathlib.Condensed.Functors
 
 /-!
 # Condensed modules are locally finitely presentable

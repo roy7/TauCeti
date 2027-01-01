@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Sphere.Stiefel.SphereBundle
 public import TauCeti.Topology.VectorBundle.StiefelBundle
+public import TauCeti.Topology.VectorBundle.SphereBundle.Fiber
 
 /-!
 # The vertical two-sphere families of a sphere bundle

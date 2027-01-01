@@ -6,8 +6,8 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Addition
-public import TauCeti.AlgebraicGeometry.Limits.FiberPower
-public import TauCeti.AlgebraicGeometry.Morphisms.Proper
+import TauCeti.AlgebraicGeometry.Limits.FiberPower
+import TauCeti.AlgebraicGeometry.Morphisms.Proper
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.TensorPow
 public import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 public import Mathlib.CategoryTheory.EffectiveEpi.Basic
@@ -16,6 +16,9 @@ import TauCeti.AlgebraicGeometry.RationalPoint.Image
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
 import TauCeti.CategoryTheory.EffectiveEpi.Over
 import Mathlib.Algebra.BigOperators.Fin
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Finite
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Ordered covers of relative effective Cartier divisors

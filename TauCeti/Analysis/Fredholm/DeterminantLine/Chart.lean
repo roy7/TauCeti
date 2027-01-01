@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fredholm.DeterminantLine.Basic
-public import TauCeti.Analysis.Normed.Operator.Splitting.Family
+import TauCeti.Analysis.Normed.Operator.Splitting.Family
 import TauCeti.Analysis.Calculus.ContDiff.Matrix
 import TauCeti.Analysis.Fredholm.Stabilization
 import TauCeti.Analysis.Normed.Operator.Banach
 import TauCeti.LinearAlgebra.Exact
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Separation
+import TauCeti.Analysis.Calculus.ContDiff.ContinuousLinearMap
+public import TauCeti.Analysis.Normed.Operator.Splitting.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.Basis
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Kernel charts of Fredholm determinant lines

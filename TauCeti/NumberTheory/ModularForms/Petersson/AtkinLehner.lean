@@ -8,7 +8,8 @@ module
 public import TauCeti.NumberTheory.ModularForms.AtkinLehner.Gamma1
 public import TauCeti.NumberTheory.ModularForms.AtkinLehner.Normalized
 public import TauCeti.NumberTheory.ModularForms.Fricke.Normalized
-public import TauCeti.NumberTheory.ModularForms.Petersson.Unitary
+import TauCeti.NumberTheory.ModularForms.Petersson.Unitary
+public import TauCeti.NumberTheory.ModularForms.Petersson.Orthogonal
 
 /-!
 # The Fricke and Atkin–Lehner operators are Petersson-unitary

@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.BorelCalculus.Unitary
 public import TauCeti.Analysis.InnerProductSpace.Modulus
-public import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Connected
+import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Connected
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Basic
 
 /-!
 # Norm-path-connectedness of `GL(H)` and invertible Hilbert-space operators

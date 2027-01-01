@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsRealClosed.Real
-public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Signature
-public import TauCeti.NumberTheory.QuadraticForm.Global.Classification
+import TauCeti.LinearAlgebra.QuadraticForm.Witt.Signature
+import TauCeti.NumberTheory.QuadraticForm.Global.Classification
 import TauCeti.NumberTheory.QuadraticForm.Global.WittLocalization
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Classification
+public import TauCeti.NumberTheory.QuadraticForm.Global.FiniteHasse
+public import TauCeti.NumberTheory.QuadraticForm.Global.Signature
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 
 /-!
 # Hyperbolicity of quadratic forms over a number field

@@ -8,6 +8,7 @@ module
 public import Mathlib.Probability.Distributions.Bernoulli
 public import TauCeti.Probability.GaltonWatson.ConditionedTree
 import TauCeti.Topology.UnitInterval.Half
+import TauCeti.Probability.GaltonWatson.VertexCount
 
 /-!
 # Examples: the size of a Bienaymé–Galton–Watson tree

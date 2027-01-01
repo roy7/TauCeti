@@ -11,7 +11,7 @@ public import Mathlib.RingTheory.FiniteType
 public import Mathlib.RingTheory.TensorProduct.Basic
 public import Mathlib.RingTheory.Localization.Away.Basic
 public import TauCeti.RingTheory.AdicCompletion.Algebra
-public import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.RingTheory.Ideal.Maps
 
 import TauCeti.Algebra.Module.Projective.Vanishing
 import TauCeti.RingTheory.AdicCompletion.Multiplicity

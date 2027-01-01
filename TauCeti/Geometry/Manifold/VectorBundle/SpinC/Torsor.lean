@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothGoodCover.CircleBundle.Smoothing
+import TauCeti.Geometry.Manifold.SmoothGoodCover.CircleBundle.Smoothing
 public import TauCeti.Topology.VectorBundle.SpinStructure.IsoClass
 public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Basic
-public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Transitive
+import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Transitive
+public import TauCeti.Geometry.Manifold.SmoothGoodCover.CircleBundle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The `H²(M; ℤ)` torsor of `Spinᶜ` structures

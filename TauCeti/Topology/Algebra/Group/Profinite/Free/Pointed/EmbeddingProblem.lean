@@ -8,6 +8,8 @@ module
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Projective
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.Pointed.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # The free pro-`p` group on a pointed space is projective

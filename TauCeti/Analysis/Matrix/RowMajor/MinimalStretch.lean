@@ -9,6 +9,7 @@ public import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
 public import TauCeti.Analysis.Matrix.RowMajor
 import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.Analysis.Matrix.RowMajor.L2OpNorm
+import TauCeti.Analysis.Matrix.EuclideanLin
 
 /-!
 # The minimal stretch of a reshaped vector

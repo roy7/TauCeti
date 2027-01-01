@@ -5,9 +5,10 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.Analysis.Contour.Curve.Reparam
-public import TauCeti.Analysis.Contour.NullHomologous
+import TauCeti.Analysis.Contour.Curve.Reparam
+import TauCeti.Analysis.Contour.NullHomologous
 import TauCeti.Analysis.Contour.Cauchy.PrincipalValue.Reparam
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
 
 /-!
 # Reparametrization invariance of the generalized winding number

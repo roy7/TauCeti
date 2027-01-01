@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Star.TensorProductLift
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.KZero
+import TauCeti.RingTheory.GrothendieckRing
 
 /-!
 # Tensor products of classes of projections

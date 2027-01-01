@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.SquareRoot.Character
-public import TauCeti.NumberTheory.GaloisRepresentation.GlobalRamification.RestrictedRamification
+import TauCeti.FieldTheory.Galois.SquareRoot.Character
+import TauCeti.NumberTheory.GaloisRepresentation.GlobalRamification.RestrictedRamification
+public import TauCeti.NumberTheory.GaloisRepresentation.GlobalRamification
+public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Restriction
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Quadratic characters unramified outside `S`

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Denominator
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Denominator
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.MulIndicator
 public import Mathlib.Data.Matrix.Mul
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.PiIntegralAdeles
 
 /-!
 # Away-from-level classes of row-scaled adelic lattices

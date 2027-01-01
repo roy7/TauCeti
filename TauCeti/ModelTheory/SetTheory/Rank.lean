@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.SetTheory.Recursion
-public import TauCeti.SetTheory.ZFC.Ordinal
-public import TauCeti.SetTheory.ZFC.Rank
+import TauCeti.ModelTheory.SetTheory.Recursion
+import TauCeti.SetTheory.ZFC.Ordinal
+import TauCeti.SetTheory.ZFC.Rank
 import TauCeti.ModelTheory.SetTheory.Class.Axioms
+public import Mathlib.SetTheory.ZFC.VonNeumann
+import TauCeti.ModelTheory.SetTheory.Definable
+import TauCeti.ModelTheory.Definability.Basic
+public import TauCeti.ModelTheory.SetTheory.ZFSet
 
 /-!
 # Ranks and ordinals of a transitive model of ZF

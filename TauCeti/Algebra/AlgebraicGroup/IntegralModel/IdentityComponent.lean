@@ -6,12 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.FiniteIndex
+import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.FiniteIndex
 public import TauCeti.Algebra.AlgebraicGroup.IntegralModel.GeneralLinear
-public import TauCeti.Algebra.HopfAlgebra.Dilatation.Fiber
+import TauCeti.Algebra.HopfAlgebra.Dilatation.Fiber
 import Mathlib.RingTheory.Smooth.Flat
 import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Kernel
 import TauCeti.RingTheory.TensorProduct.Quotient
+public import TauCeti.Algebra.HopfAlgebra.Dilatation.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Connected.GroupScheme
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.HopkinsLevitzki
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The identity component of a smooth integral model

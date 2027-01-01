@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Peetre.Section
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.CompletelyMetrizable
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.WithSeminorms
+import TauCeti.Geometry.Manifold.DifferentialOperator.Peetre.Section
+import TauCeti.Geometry.Manifold.VectorBundle.Section.CompletelyMetrizable
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WithSeminorms
 import Mathlib.Analysis.LocallyConvex.Barrelled
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Seminorm
 import TauCeti.Geometry.Manifold.VectorBundle.Section.VanishingIdeal
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Geometry.Manifold.DifferentialOperator.Section
+public import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
+public import TauCeti.RingTheory.Derivation.DifferentialOperator
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Local operators between section spaces are continuous

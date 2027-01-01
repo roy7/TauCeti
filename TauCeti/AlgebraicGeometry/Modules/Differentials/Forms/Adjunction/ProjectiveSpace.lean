@@ -8,9 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.Cohomology.Genus
 public import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.Finite
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
-public import TauCeti.AlgebraicGeometry.LineBundle.BaseIdeal.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.BaseIdeal.Basic
 public import TauCeti.AlgebraicGeometry.LineBundle.Degree
-public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
+import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Adjunction
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Smooth
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.LocalTriviality
@@ -18,6 +18,8 @@ import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.ProjectivePlane
 import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.PlaneCurve
 import TauCeti.AlgebraicGeometry.Modules.Differentials.ProjectiveSpace
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.TensorProduct
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The dualizing sheaf of a hypersurface in projective space

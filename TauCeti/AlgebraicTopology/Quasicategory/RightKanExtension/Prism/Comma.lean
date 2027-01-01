@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.RightKanExtension.IdVertex
-public import TauCeti.AlgebraicTopology.Quasicategory.RightKanExtension.Prism.Cone
+import TauCeti.AlgebraicTopology.Quasicategory.RightKanExtension.IdVertex
+import TauCeti.AlgebraicTopology.Quasicategory.RightKanExtension.Prism.Cone
 import TauCeti.AlgebraicTopology.Quasicategory.Limit.ConeExtension
 import TauCeti.AlgebraicTopology.Quasicategory.Limit.Edge
 import TauCeti.AlgebraicTopology.Quasicategory.Product
 import TauCeti.AlgebraicTopology.Quasicategory.RightKanExtension.Strict
 import TauCeti.CategoryTheory.Subfunctor.Pullback
+public import TauCeti.AlgebraicTopology.Quasicategory.RightKanExtension.Comma
 
 /-!
 # Extending families of right Kan extensions over a prism

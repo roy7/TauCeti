@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Real Sobolev spaces do not depend on the chart and frame data

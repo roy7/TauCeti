@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Acyclic
-public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.LongExactSequence
+import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Acyclic
+import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.LongExactSequence
 public import TauCeti.Algebra.Coalgebra.Comodule.EnoughInjectives
 public import TauCeti.Algebra.Coalgebra.Comodule.Hochschild.FixedResolution
-public import TauCeti.CategoryTheory.Abelian.AcyclicResolution
+import TauCeti.CategoryTheory.Abelian.AcyclicResolution
+public import Mathlib.CategoryTheory.Abelian.RightDerived
+public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Basic
 
 /-!
 # Hochschild cohomology computes the derived functors of invariants

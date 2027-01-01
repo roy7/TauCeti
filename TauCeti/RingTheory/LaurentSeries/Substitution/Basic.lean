@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LaurentSeries.Derivative
-public import TauCeti.RingTheory.LaurentSeries.Rescale
+import TauCeti.RingTheory.LaurentSeries.Derivative
+import TauCeti.RingTheory.LaurentSeries.Rescale
 public import TauCeti.RingTheory.LaurentSeries.Substitution.Coordinate
-public import TauCeti.RingTheory.PowerSeries.Coordinate.Basic
-public import TauCeti.RingTheory.PowerSeries.Substitution
+import TauCeti.RingTheory.PowerSeries.Coordinate.Basic
+import TauCeti.RingTheory.PowerSeries.Substitution
 import TauCeti.RingTheory.LaurentSeries.Substitution.Order
 import TauCeti.RingTheory.MvPowerSeries.Substitution
+import TauCeti.RingTheory.LaurentSeries.HasseDeriv
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # Substitution into formal Laurent series

@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Category.HopfModuleCat.Pretorsion.Basic
 public import TauCeti.Algebra.Category.HopfModuleCat.RestrictScalars.FullSubcategory
 public import TauCeti.CategoryTheory.Abelian.RightDerived.TensorIdentity
 public import TauCeti.CategoryTheory.Monoidal.Subcategory.EpiMono
+public import TauCeti.CategoryTheory.ObjectProperty.FiniteLimits
 
 /-!
 # The tensor identity for coinduction between classes of modules over Hopf algebras

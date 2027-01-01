@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Sheaf
 public import TauCeti.Analysis.Meromorphic.OrderFiltration
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Coordinate germs of sections of `Ω_D`

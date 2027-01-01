@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors, Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.Basic
 public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
 public import TauCeti.AlgebraicGeometry.Modules.Sheaf
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
-public import TauCeti.LinearAlgebra.Exact
+import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
+import TauCeti.LinearAlgebra.Exact
 import Mathlib.RingTheory.Noetherian.Basic
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.AlgebraicGeometry.Modules.Sections
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.ExactSequences
+import TauCeti.CategoryTheory.Sites.Limits
 
 /-!
 # The long exact cohomology sequence of a short exact sequence of sheaves of modules

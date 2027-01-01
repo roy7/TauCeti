@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.EssentialBoundary
+import TauCeti.Analysis.BoundedVariation.EssentialBoundary
 import TauCeti.Analysis.BoundedVariation.BlowUp
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # Interfaces between the cells of a partition

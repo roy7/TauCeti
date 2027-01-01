@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
-public import TauCeti.Combinatorics.SimpleGraph.Walk.Chord
+import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
+import TauCeti.Combinatorics.SimpleGraph.Walk.Chord
 public import Mathlib.Combinatorics.SimpleGraph.Clique
 
 import TauCeti.Combinatorics.SimpleGraph.Paths
+public import Mathlib.Combinatorics.SimpleGraph.Bipartite
+public import Mathlib.Combinatorics.SimpleGraph.Walk.Chord
+public import Mathlib.Combinatorics.SimpleGraph.CycleGraph
 
 /-!
 # Induced odd cycles and bipartiteness

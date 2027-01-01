@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.CharPowerSeries.DominantMinor
+import TauCeti.Analysis.Matrix.CharPowerSeries.DominantMinor
 public import TauCeti.Analysis.Normed.Operator.RowCompact
 import TauCeti.Analysis.Normed.Group.Basic
+public import TauCeti.NumberTheory.NewtonPolygon.Multiplicity
+public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
+import TauCeti.Analysis.Matrix.Ultra.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exact Fredholm coefficients of a row-compact operator with dominant minors

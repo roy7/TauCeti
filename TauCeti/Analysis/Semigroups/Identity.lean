@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Semigroups.Generator.Basic
 public import TauCeti.Analysis.Semigroups.GrowthBound
-public import TauCeti.Analysis.Semigroups.Generator.Uniqueness
+import TauCeti.Analysis.Semigroups.Generator.Uniqueness
 
 /-!
 # The identity strongly continuous semigroup

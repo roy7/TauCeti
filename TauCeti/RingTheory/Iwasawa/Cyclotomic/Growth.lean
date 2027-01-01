@@ -7,12 +7,14 @@ module
 
 public import Mathlib.RingTheory.Jacobson.Ideal
 public import Mathlib.RingTheory.Norm.Defs
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.PrimePow
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Charpoly
+import TauCeti.RingTheory.Polynomial.Cyclotomic.PrimePow
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Charpoly
 
 import Mathlib.RingTheory.PowerSeries.Inverse
 import TauCeti.RingTheory.PowerSeries.Evaluation
 import TauCeti.RingTheory.PowerSeries.Jacobson
+public import Mathlib.RingTheory.Polynomial.Eisenstein.Distinguished
+public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
 
 /-!
 # The cyclotomic factors on a quotient of the Iwasawa algebra by a distinguished polynomial

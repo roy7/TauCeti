@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Hardy.Block.Toeplitz
-public import TauCeti.Analysis.Fourier.Hardy.Compact
+import TauCeti.Analysis.Fourier.Hardy.Compact
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Analysis.Normed.Operator.Compact.Pi
+public import TauCeti.Analysis.Fourier.Hardy.Hankel.Basic
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Block Hankel operators, Toeplitz products, and continuous-symbol compactness

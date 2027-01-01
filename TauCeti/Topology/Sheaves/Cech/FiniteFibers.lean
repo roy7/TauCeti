@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Limits.Shapes.Products.Fibers
-public import TauCeti.Topology.Sheaves.Cech.Splitting
-public import TauCeti.Topology.Sheaves.SheafCondition.EqualizerProducts
+import TauCeti.CategoryTheory.Limits.Shapes.Products.Fibers
+import TauCeti.Topology.Sheaves.Cech.Splitting
+import TauCeti.Topology.Sheaves.SheafCondition.EqualizerProducts
 import TauCeti.Topology.Sets.OpenCover
+public import TauCeti.Topology.Sheaves.Cech.Functoriality
 
 /-!
 # Čech cohomology of a direct image along a closed map with finite fibres

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Prod
+import TauCeti.Algebra.Group.Prod
 public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Basic
 
 /-!

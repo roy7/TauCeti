@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Interface.Graph
+import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Interface.Graph
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.InterfaceOperator
+public import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Interface.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The interface quadratic form of a cluster

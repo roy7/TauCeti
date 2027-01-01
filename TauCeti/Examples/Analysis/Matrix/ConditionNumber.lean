@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.ConditionNumber
-public import TauCeti.Analysis.InnerProductSpace.SingularValues.Planar
+import TauCeti.Analysis.Matrix.ConditionNumber
+import TauCeti.Analysis.InnerProductSpace.SingularValues.Planar
 import Mathlib.Tactic.NormNum
+public import TauCeti.Analysis.Normed.Ring.StableSequence
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Checks for the spectral condition number

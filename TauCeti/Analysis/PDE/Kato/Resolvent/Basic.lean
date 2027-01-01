@@ -11,6 +11,10 @@ import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import TauCeti.Analysis.Calculus.Gradient.Lipschitz
 import TauCeti.Analysis.Sobolev.W1p.Complex.Multiplication
 import TauCeti.MeasureTheory.Integral.Exp.LipschitzWeight
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Analysis.Calculus.Gradient.Exp
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Off-diagonal estimates for weak solutions of the resolvent equation of `-div A∇`

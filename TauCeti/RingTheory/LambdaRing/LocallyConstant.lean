@@ -7,6 +7,10 @@ module
 
 public import Mathlib.Topology.LocallyConstant.Algebra
 public import TauCeti.RingTheory.LambdaRing.Adams
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Pointwise pre-λ structures on locally constant functions

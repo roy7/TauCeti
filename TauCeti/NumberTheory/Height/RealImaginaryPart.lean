@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.NumberTheory.Height.NumberField
+import TauCeti.NumberTheory.Height.NumberField
 import Mathlib.Analysis.Complex.IsIntegral
 import TauCeti.Analysis.Complex.AlgebraicReIm
 import TauCeti.NumberTheory.Height.FiniteOrder
+public import Mathlib.NumberTheory.Height.NumberField
 
 /-!
 # Heights of the real and imaginary parts of an algebraic number

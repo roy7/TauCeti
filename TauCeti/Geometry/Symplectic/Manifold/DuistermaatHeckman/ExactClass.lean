@@ -7,10 +7,13 @@ module
 
 public import TauCeti.Geometry.Manifold.DeRham.Basic
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient.Connection
-public import TauCeti.Geometry.Manifold.GroupAction.InvariantForm
-public import TauCeti.Geometry.Manifold.GroupAction.Quotient.Form
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+import TauCeti.Geometry.Manifold.GroupAction.InvariantForm
+import TauCeti.Geometry.Manifold.GroupAction.Quotient.Form
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Coadjoint
+public import TauCeti.Geometry.Manifold.TwoForm.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The reduced classes of an exact Hamiltonian space

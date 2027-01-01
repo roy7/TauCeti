@@ -10,6 +10,9 @@ public import TauCeti.RingTheory.Almost.Finiteness.Basic
 
 import Mathlib.RingTheory.Finiteness.Projective
 import TauCeti.LinearAlgebra.Contraction
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Almost finite projective modules

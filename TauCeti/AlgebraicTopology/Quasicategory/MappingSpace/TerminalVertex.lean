@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.MappingSpace.PostcompositionEquivalence
+import TauCeti.AlgebraicTopology.Quasicategory.MappingSpace.PostcompositionEquivalence
 public import TauCeti.AlgebraicTopology.Quasicategory.ZeroVertex
 import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.KanComplex
 import TauCeti.AlgebraicTopology.Quasicategory.Slice
 import TauCeti.AlgebraicTopology.SimplicialSet.Horn
 import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence
+public import TauCeti.AlgebraicTopology.Quasicategory.RightMappingSpace
 
 /-!
 # Terminal vertices through mapping spaces

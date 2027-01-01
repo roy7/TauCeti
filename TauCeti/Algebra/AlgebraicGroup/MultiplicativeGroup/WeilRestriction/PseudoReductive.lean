@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.WeilRestriction.Basic
-public import TauCeti.Algebra.AlgebraicGroup.PseudoReductive.Separable
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Basic
-public import TauCeti.FieldTheory.PurelyInseparable.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.PseudoReductive.Separable
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Basic
+import TauCeti.FieldTheory.PurelyInseparable.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.WeilRestriction.Connected
 import TauCeti.Algebra.AlgebraicGroup.Reductive.Solvable
 import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.BaseChange
@@ -19,6 +19,13 @@ import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Construction
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Reductive.Basic
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Semisimple
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.Algebra.Polynomial.Laurent.Smooth
+import TauCeti.RingTheory.WeilRestriction.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.PseudoReductive.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
+public import Mathlib.FieldTheory.PurelyInseparable.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Weil restriction of `𝔾ₘ` along a field extension

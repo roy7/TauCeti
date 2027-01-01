@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.LongestElement
-public import TauCeti.GroupTheory.Perm.Parabolic.BlockExchange
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Exchange
+import TauCeti.GroupTheory.Perm.LongestElement
+import TauCeti.GroupTheory.Perm.Parabolic.BlockExchange
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Exchange
 
 /-!
 # Checks: the Siegel block exchange

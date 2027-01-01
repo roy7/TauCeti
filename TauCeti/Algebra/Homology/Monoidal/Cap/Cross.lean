@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Algebra.Homology.Monoidal.Cap.Basic
 public import TauCeti.Algebra.Homology.Monoidal.Homology.Cross
-public import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.Algebra.Homology.Monoidal.Summand
 public import TauCeti.Algebra.Homology.Monoidal.Tensor.Coefficients
+import TauCeti.Algebra.Homology.Monoidal.Homology.Tensor
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # Cap products and cross products of chain complexes

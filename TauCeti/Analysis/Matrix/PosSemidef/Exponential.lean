@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Exponential
-public import TauCeti.Analysis.Matrix.PosSemidef.PowerSeries
+import TauCeti.Analysis.Matrix.PosSemidef.PowerSeries
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.LinearAlgebra.Matrix.PosDef
 
 /-!
 # Entrywise exponentials of positive-semidefinite matrices

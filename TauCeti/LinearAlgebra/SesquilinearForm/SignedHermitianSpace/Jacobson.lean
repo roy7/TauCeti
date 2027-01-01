@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.QuadraticForm.TensorProduct
-public import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.ToQuadraticForm
 import TauCeti.Algebra.Field.Basic
 import TauCeti.FieldTheory.Galois.Trace
@@ -14,6 +14,10 @@ import TauCeti.FieldTheory.Separable.PrimeDegree
 import TauCeti.LinearAlgebra.QuadraticForm.TensorProduct
 import TauCeti.LinearAlgebra.QuadraticForm.Witt.Cancellation
 import TauCeti.RingTheory.Norm.Quadratic
+import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Orthogonal.Basis
+public import TauCeti.LinearAlgebra.Dimension.IsQuadraticExtension
+import TauCeti.FieldTheory.Galois.Basic
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Jacobson's theorem for Hermitian forms

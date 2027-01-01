@@ -10,6 +10,8 @@ public import Mathlib.RingTheory.Ideal.Span
 public import Mathlib.RingTheory.WittVector.Basic
 import TauCeti.RingTheory.Ideal.TensorProduct
 import TauCeti.RingTheory.WittVector.Units
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Tensor products of Witt vectors over a reduced ring with the ideal `(p)`

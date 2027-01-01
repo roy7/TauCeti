@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.ENat.LeastBound
-public import TauCeti.Topology.Algebra.Group.Torsion
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CompactDiscrete
+import TauCeti.Data.ENat.LeastBound
+import TauCeti.Topology.Algebra.Group.Torsion
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CompactDiscrete
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Basic
+import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.GroupTheory.Torsion
 
 /-!
 # Cohomological dimension of a topological group

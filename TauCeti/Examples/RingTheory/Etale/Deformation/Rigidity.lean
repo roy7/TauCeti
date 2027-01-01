@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.MvPolynomial.Ideal
-public import TauCeti.RingTheory.Etale.Deformation.Constructions
-public import TauCeti.RingTheory.Etale.Deformation.Rigidity
-public import TauCeti.RingTheory.Henselian.Ideal
+import TauCeti.RingTheory.Etale.Deformation.Constructions
+import TauCeti.RingTheory.Etale.Deformation.Rigidity
+import TauCeti.RingTheory.Henselian.Ideal
+public import Mathlib.GroupTheory.MonoidLocalization.Away
+public import Mathlib.RingTheory.Nilpotent.Lemmas
 
 /-!
 # Checks for rigidity of marked étale deformations

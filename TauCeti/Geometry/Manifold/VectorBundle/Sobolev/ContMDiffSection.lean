@@ -13,6 +13,7 @@ import TauCeti.Analysis.Sobolev.Local.Norm.ContDiff
 import TauCeti.Analysis.Sobolev.Wkp.Classical
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `Cᵏ` sections are Sobolev sections

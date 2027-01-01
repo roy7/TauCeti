@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.NovikovSeries.LeadingTerm
-public import TauCeti.RingTheory.NovikovSeries.TopologicalRing
+import TauCeti.RingTheory.NovikovSeries.TopologicalRing
 public import Mathlib.NumberTheory.Real.Irrational
+import TauCeti.Topology.Algebra.Nonarchimedean.GeometricSeries
 
 /-!
 # An irrational Novikov completion with an infinite period kernel

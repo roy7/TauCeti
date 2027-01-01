@@ -6,7 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.BetaBinomial.Basic
-public import TauCeti.Probability.Distributions.Binomial.Basic
+import TauCeti.Probability.Distributions.Binomial.Basic
+import TauCeti.Probability.Distributions.Beta.Basic
 
 /-!
 # Moments of the beta-binomial distribution

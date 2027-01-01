@@ -8,6 +8,8 @@ module
 public import TauCeti.Probability.Distributions.Gaussian.IsoperimetricProfile
 import TauCeti.Probability.Distributions.Gaussian.Planar.HalfTail
 import TauCeti.Probability.Distributions.Gaussian.TailRadius
+import TauCeti.Probability.Distributions.Gaussian.Quantile
+import TauCeti.Probability.Distributions.Gaussian.Cdf
 
 /-!
 # Comparing Gaussian strip dilation with half-space enlargement

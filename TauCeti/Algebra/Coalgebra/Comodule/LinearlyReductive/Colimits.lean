@@ -15,6 +15,10 @@ import Mathlib.CategoryTheory.ObjectProperty.FunctorCategory.PreservesLimits
 import TauCeti.Algebra.Coalgebra.Comodule.Cofree.Adjunction
 import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Exact
 import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Fixed
+import TauCeti.Algebra.Coalgebra.Comodule.Abelian
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Invariants of linearly reductive groups preserve colimits

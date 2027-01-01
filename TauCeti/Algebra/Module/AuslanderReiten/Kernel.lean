@@ -8,6 +8,12 @@ module
 public import TauCeti.Algebra.Module.AuslanderReiten.Translate
 public import TauCeti.Algebra.Module.Nakayama.Basic
 import Mathlib.LinearAlgebra.Dual.Lemmas
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Auslander–Reiten translate as a kernel

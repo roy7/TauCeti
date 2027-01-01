@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Haar.Basic
-public import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.LocalField.Padic
+public import Mathlib.NumberTheory.Padics.LocalField
+public import TauCeti.Analysis.Normed.Ring.Ultra
 
 /-!
 # Normalized additive Haar measure and character on `ℚ_[p]`

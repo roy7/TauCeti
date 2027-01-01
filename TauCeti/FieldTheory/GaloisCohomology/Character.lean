@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.ConjugateSubgroups
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.ConjugateSubgroups
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Character
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
 
 /-!
 # The character of a quadratic field extension

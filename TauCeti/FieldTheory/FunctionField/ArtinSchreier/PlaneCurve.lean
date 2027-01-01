@@ -14,6 +14,9 @@ import TauCeti.RingTheory.Polynomial.Primitive
 import TauCeti.Data.Nat.GCD
 import TauCeti.FieldTheory.FunctionField.Place.Extension.ArtinSchreier.Basic
 import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Absolute irreducibility of polynomial and Laurent Artin–Schreier curves

@@ -11,6 +11,7 @@ public import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
 import TauCeti.Analysis.InnerProductSpace.SingularValues.TraceDet
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Analysis.Matrix.SingularValues
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The largest trace over rotations

@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.Embedded
-public import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame
+import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Reduction.Lift
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.SectionAtlas
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.SmoothOfComp
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import TauCeti.Geometry.Manifold.FiberBundle.Principal
+public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.Fiber
+public import TauCeti.Geometry.Manifold.Instances.Unitary
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
 
 /-!
 # Smooth reductions of the orthonormal frame bundle

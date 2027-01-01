@@ -10,6 +10,7 @@ import Mathlib.Algebra.Order.Star.Real
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.ZMatrix
 import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A positive weight criterion for the Tits form

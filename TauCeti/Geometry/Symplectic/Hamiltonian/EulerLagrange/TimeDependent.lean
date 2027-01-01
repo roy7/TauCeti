@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EulerLagrange
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ExtendedPhaseSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Legendre transform of a time-dependent Lagrangian

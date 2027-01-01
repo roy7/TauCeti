@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.FrobeniusRiesz.PrimeSide
 public import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.FrobeniusMainTerm
 import TauCeti.NumberTheory.MulChar.Lemmas
+import TauCeti.RepresentationTheory.LinearCharacter.QuadraticCoset
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The character average of a Frobenius Riesz remainder

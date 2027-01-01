@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Haar.Basic
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
 public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
 import TauCeti.NumberTheory.LocalField.Topology
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The normalized Haar measure `d^×x` on the units of a nonarchimedean local field

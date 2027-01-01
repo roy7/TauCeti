@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Range
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Range
 public import TauCeti.NumberTheory.HilbertSymbol.Norm.Subgroup
 import TauCeti.LinearAlgebra.QuadraticForm.Binary.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Basic
 
 /-!
 # The spinor norm of a binary quadratic space

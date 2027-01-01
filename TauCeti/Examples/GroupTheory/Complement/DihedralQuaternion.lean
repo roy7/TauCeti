@@ -7,7 +7,8 @@ module
 
 public import TauCeti.GroupTheory.SpecificGroups.Dihedral.Cohomology
 public import TauCeti.GroupTheory.SpecificGroups.Quaternion.Cohomology
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.CyclicAutomorphism
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.CyclicAutomorphism
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The dihedral and quaternion extensions of `C₂` by `C₂ₙ`

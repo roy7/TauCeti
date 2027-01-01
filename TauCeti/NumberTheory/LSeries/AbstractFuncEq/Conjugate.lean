@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.AbstractFuncEq
+import TauCeti.NumberTheory.LSeries.AbstractFuncEq
 import TauCeti.Analysis.MellinTransform.Basic
+public import Mathlib.NumberTheory.LSeries.AbstractFuncEq
 
 /-!
 # Conjugating the completed Mellin transform

@@ -8,8 +8,10 @@ module
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic
 public import TauCeti.Algebra.GroupAction.Trivial
 public import TauCeti.GroupTheory.GroupExtension.Of.FactorSet
-public import TauCeti.GroupTheory.GroupExtension.ZModFour
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Nontrivial
+import TauCeti.GroupTheory.GroupExtension.ZModFour
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Nontrivial
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Class
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The Evens graph class for the cyclic group of order four

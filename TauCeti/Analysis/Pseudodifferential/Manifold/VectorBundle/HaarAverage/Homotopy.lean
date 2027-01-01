@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.Equivariant
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.Equivariant
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
-public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
 import TauCeti.Algebra.Order.Floor.UniformMesh
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Homotopy
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.RelativeNorm
@@ -15,6 +15,9 @@ import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.Rel
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Approximation
 import TauCeti.Geometry.Manifold.VectorBundle.Section.IsometricAction
 import TauCeti.MeasureTheory.Measure.Haar.Basic
+public import TauCeti.Topology.VectorBundle.IsometricAction
+public import TauCeti.Geometry.Diffeomorphism.Group
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth homotopies of equivariant elliptic operators

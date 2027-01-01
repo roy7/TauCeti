@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.PadicIntegers
-public import TauCeti.RingTheory.Polynomial.Monic.Separation
+import TauCeti.RingTheory.Polynomial.Monic.Separation
 
 import TauCeti.Algebra.Group.Pow
 

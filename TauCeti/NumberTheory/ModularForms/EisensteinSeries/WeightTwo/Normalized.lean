@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.DirichletCharacter.GeneralizedBernoulli
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.QExpansion
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.QExpansion
 import TauCeti.NumberTheory.DirichletCharacter.LValues
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import TauCeti.NumberTheory.DirichletCharacter.GaussSum
+public import TauCeti.NumberTheory.ArithmeticFunction.TwistedDivisorSum
+public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Character
+public import Mathlib.Analysis.Fourier.ZMod
 
 /-!
 # Normalized weight-two Eisenstein series with character

@@ -8,9 +8,11 @@ module
 public import Mathlib.Algebra.DirectSum.Module
 public import Mathlib.Algebra.Module.PID
 public import Mathlib.LinearAlgebra.Pi
-public import TauCeti.LinearAlgebra.ExteriorPower.Basic
-public import TauCeti.LinearAlgebra.ExteriorPower.Square
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.Square
 import Mathlib.Data.Fintype.Option
+public import Mathlib.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.Alternating.Basic
 
 /-!
 # Bilinear lifts of the wedge product

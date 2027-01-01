@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.SpectralSequence.Basic
 public import Mathlib.Data.Set.Finite.Lattice
-public import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
+import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
 
 /-!
 # Bidegree assignments and bounded spectral sequences

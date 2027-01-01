@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.Comodule
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
 import Mathlib.Algebra.Algebra.Hom.Rat
 import Mathlib.Algebra.DualNumber
 import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.ComplexMultiplication
@@ -17,6 +17,9 @@ import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
 import TauCeti.Geometry.Hodge.WeightOne.EllipticEndomorphisms
 import TauCeti.LinearAlgebra.Complex.MulLeft
 import TauCeti.LinearAlgebra.Matrix.LieSubalgebraFinTwo
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Centralizer.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Mumford–Tate group of an elliptic curve without complex multiplication

@@ -6,12 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Examples.KleinBottle.Gradient
-public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
-public import TauCeti.Dynamics.Flow.LevelCrossing
-public import TauCeti.Dynamics.Flow.Stable
+import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
+import TauCeti.Dynamics.Flow.LevelCrossing
+import TauCeti.Dynamics.Flow.Stable
 import TauCeti.Geometry.Manifold.Flow.Complete
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Trajectory
 import TauCeti.Topology.Homeomorph.SetCongr
+public import TauCeti.Geometry.Manifold.Morse.Bott.Examples.KleinBottle.Trajectory
+public import TauCeti.Dynamics.Flow.ConnectingOrbit
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # The space of trajectories of `cos θ` on the Klein bottle is the connected double cover

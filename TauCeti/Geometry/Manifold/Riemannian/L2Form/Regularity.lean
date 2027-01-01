@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialOperator.BundleTest.Forms
-public import TauCeti.Geometry.Manifold.DifferentialOperator.LocalRegularity
-public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Density
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
+import TauCeti.Geometry.Manifold.DifferentialOperator.LocalRegularity
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Density
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
 import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
 import TauCeti.Analysis.Distribution.OfFun
 import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Local
@@ -22,6 +22,13 @@ import TauCeti.Geometry.Manifold.VectorBundle.Section.CompactSupport.ChartTopolo
 import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet.SingularSupport
 import TauCeti.Topology.FiberBundle.Separation
 import TauCeti.Topology.VectorBundle.Section.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalSobolev
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet
+public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Basic
+import TauCeti.Geometry.Manifold.Measure.Chart.Basic
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import Mathlib.Algebra.Order.Star.Real
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # `L²` forms as distributions, and their smoothness

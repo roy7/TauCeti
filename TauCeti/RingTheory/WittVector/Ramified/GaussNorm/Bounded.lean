@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.WittVector.Ramified.GaussNorm.PowMul
+import TauCeti.RingTheory.WittVector.Ramified.GaussNorm.PowMul
 public import Mathlib.RingTheory.Localization.Away.Basic
 
 import TauCeti.Algebra.Order.Archimedean.Basic
+public import TauCeti.RingTheory.WittVector.Ramified.GaussNorm.Interval
+public import TauCeti.Analysis.Normed.Unbundled.RingSeminorm
+public import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
 
 /-!
 # Bounded ramified Witt vectors

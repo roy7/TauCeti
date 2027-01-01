@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
-public import TauCeti.MeasureTheory.Integral.BoundedContinuousFunction
+import TauCeti.MeasureTheory.Integral.BoundedContinuousFunction
 import TauCeti.Analysis.Calculus.FDeriv.BoundedContinuousFunction
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Topology.ContinuousMap.Bounded.Normed
 
 /-!
 # Smooth integral functionals of superpositions

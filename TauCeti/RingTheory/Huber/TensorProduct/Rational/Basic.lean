@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.AdicHom.Localization
-public import TauCeti.RingTheory.Huber.LocalizationTopology.Restriction
-public import TauCeti.RingTheory.Huber.TensorProduct.Map.Basic
+import TauCeti.RingTheory.Huber.LocalizationTopology.Restriction
+import TauCeti.RingTheory.Huber.TensorProduct.Map.Basic
+public import TauCeti.RingTheory.Huber.TensorProduct.Completion
 
 /-!
 # Completed tensor products of completed localisations

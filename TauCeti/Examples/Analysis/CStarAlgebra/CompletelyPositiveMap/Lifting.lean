@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.BoundedProduct.NoLifting
-public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Lifting.Nuclear
-public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Nuclear.Commutative
-public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Nuclear.FiniteDimensional
-public import TauCeti.Analysis.CStarAlgebra.Quotient
+import TauCeti.Analysis.CStarAlgebra.BoundedProduct.NoLifting
+import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Lifting.Nuclear
+import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Nuclear.Commutative
+import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Nuclear.FiniteDimensional
+import TauCeti.Analysis.CStarAlgebra.Quotient
 public import Mathlib.Topology.UnitInterval
 import Mathlib.Topology.ContinuousMap.SecondCountableSpace
 

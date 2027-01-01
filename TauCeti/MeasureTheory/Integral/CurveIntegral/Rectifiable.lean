@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.CurveIntegral.Basic
-public import TauCeti.MeasureTheory.Function.MetricDerivative.ConstantSpeed
-public import TauCeti.MeasureTheory.Integral.CurveIntegral.Convergence
-public import TauCeti.MeasureTheory.Integral.CurveIntegral.Reparam
-public import TauCeti.Topology.MetricSpace.Arclength.Basic
+import TauCeti.MeasureTheory.Function.MetricDerivative.ConstantSpeed
+import TauCeti.MeasureTheory.Integral.CurveIntegral.Convergence
+import TauCeti.MeasureTheory.Integral.CurveIntegral.Reparam
+import TauCeti.Topology.MetricSpace.Arclength.Basic
 import Mathlib.Analysis.Calculus.Deriv.Inverse
 import Mathlib.Analysis.Calculus.Deriv.Shift
+import TauCeti.Topology.EMetricSpace.VariationOnFromTo
+public import Mathlib.Analysis.ConstantSpeed
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Integrals of 1-forms along rectifiable curves

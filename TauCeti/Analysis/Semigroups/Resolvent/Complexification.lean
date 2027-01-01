@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.RestrictScalars
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.RestrictScalars
 public import TauCeti.Analysis.Semigroups.Complexification
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The resolvent of a complexified strongly continuous semigroup

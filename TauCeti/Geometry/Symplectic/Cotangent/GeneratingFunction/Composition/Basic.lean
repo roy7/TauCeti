@@ -10,6 +10,7 @@ import TauCeti.Analysis.Calculus.ContDiff.Differentiable
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Calculus.SecondDerivative
 import Mathlib.Analysis.Calculus.ImplicitContDiff
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Composition of generating functions

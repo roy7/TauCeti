@@ -7,8 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Moduli.WeilRestriction.Basic
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Subfunctor
-public import TauCeti.CategoryTheory.Subfunctor.Basic
-public import TauCeti.RingTheory.FittingIdeal.TensorProduct
+import TauCeti.CategoryTheory.Subfunctor.Basic
+import TauCeti.RingTheory.FittingIdeal.TensorProduct
 
 /-!
 # Weil restriction of subfunctors

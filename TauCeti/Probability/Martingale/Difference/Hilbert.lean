@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Martingale.Basic
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation.CondexpL2
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.CondexpL2
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.OperatorField
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow

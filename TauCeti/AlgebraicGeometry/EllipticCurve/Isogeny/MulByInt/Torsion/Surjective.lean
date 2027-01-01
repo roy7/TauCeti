@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.KernelCard
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.KernelCard
 -- Proof-only: a homomorphism of finite groups is onto once its kernel is no larger than the
 -- quotient of the two orders.
 import Mathlib.GroupTheory.Index
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # `[n]` carries `E[n ²]` onto `E[n]`

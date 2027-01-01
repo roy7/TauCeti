@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Foam.FoamWithBoundary.Iso
-public import TauCeti.GroupTheory.Perm.SumCongr
+import TauCeti.GroupTheory.Perm.SumCongr
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Disjoint union of prefoams with boundary

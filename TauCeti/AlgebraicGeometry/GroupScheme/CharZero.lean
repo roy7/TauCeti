@@ -13,6 +13,9 @@ import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.FormallyUnramified.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
 import TauCeti.RingTheory.Etale.Reduced
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # Finite group schemes in characteristic zero

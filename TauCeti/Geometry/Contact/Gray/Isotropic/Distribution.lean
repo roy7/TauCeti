@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Gray.Relative
-public import TauCeti.Geometry.Contact.VectorField.PrescribedLinearization
+import TauCeti.Geometry.Contact.Gray.Relative
+import TauCeti.Geometry.Contact.VectorField.PrescribedLinearization
 import TauCeti.Geometry.Contact.Flat
 import TauCeti.Geometry.Contact.Gray.Stationary
 import TauCeti.Geometry.Contact.Levi
@@ -17,6 +17,12 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.PartitionOfUnity.TangentCoordinates
 import TauCeti.Geometry.Symplectic.Manifold.Flat.Apply
+public import TauCeti.Geometry.Contact.Gray.Distribution
+import TauCeti.Geometry.Manifold.Flow.TimeDependent.RestPoint
+public import TauCeti.Geometry.Manifold.Distribution.Horizontal
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Gray's isotopy of contact structures, corrected along an isotropic submanifold

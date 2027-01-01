@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicGeometry.Geometrically.Connected
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Mon
-public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Connected
+import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Connected
 public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Scheme
 public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
 

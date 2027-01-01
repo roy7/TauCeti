@@ -10,7 +10,7 @@ public import TauCeti.Data.ZMod.CappedValuation
 
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.GroupTheory.Index
-import Mathlib.LinearAlgebra.Matrix.ToLin
+public import Mathlib.LinearAlgebra.Matrix.ToLin
 import TauCeti.Algebra.MvPolynomial.Eval
 import TauCeti.Algebra.MvPolynomial.PDeriv
 import TauCeti.Data.Finset.Card

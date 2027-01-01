@@ -12,6 +12,11 @@ import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.NumberTheory.ClassFieldTheory.Local.CohomologicalDimension.Strict
 import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Sylow
+public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.RepresentationTheory.Coinduced
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
+public import TauCeti.FieldTheory.Galois.Restriction
 
 /-!
 # The low-degree cohomology of `A(L)`

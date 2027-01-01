@@ -7,9 +7,9 @@ module
 
 public import TauCeti.Probability.Process.Filtration.Progressive
 public import TauCeti.Probability.Process.Filtration.Ray
-public import TauCeti.Probability.Process.Progressive
-public import TauCeti.Probability.Process.StochasticInterval
-public import TauCeti.Topology.Order.Cadlag
+import TauCeti.Probability.Process.Progressive
+import TauCeti.Probability.Process.StochasticInterval
+import TauCeti.Topology.Order.Cadlag
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Topology.Metrizable.Uniformity
 import TauCeti.MeasureTheory.MeasurableSpace.Prod

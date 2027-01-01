@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Kernel
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Kernel
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Basic
+public import TauCeti.Algebra.Module.ProjectiveCover.LabelledCovers
+public import TauCeti.CategoryTheory.Injective.Envelope
+public import TauCeti.CategoryTheory.Projective.Cover
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Adapted orders and simple quotients of standard kernels

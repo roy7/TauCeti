@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
-public import TauCeti.Geometry.Manifold.VectorBundle.GramSchmidt
+import TauCeti.Geometry.Manifold.VectorBundle.GramSchmidt
 public import TauCeti.Geometry.Manifold.VectorBundle.Subbundle
 public import Mathlib.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
 import Mathlib.Geometry.Manifold.Algebra.Structures
@@ -14,6 +14,10 @@ import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
 import TauCeti.Geometry.Manifold.ContMDiff.FiniteDimension
 import TauCeti.Geometry.Manifold.Riemannian.Section
 import TauCeti.Topology.VectorBundle.Coordinates
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Smooth Gram pairings of alternating forms

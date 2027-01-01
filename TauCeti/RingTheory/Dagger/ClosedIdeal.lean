@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Dagger.FaithfullyFlat
+import TauCeti.RingTheory.Dagger.FaithfullyFlat
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.ClosedIdeal
 
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Groebner
 import TauCeti.Topology.Algebra.Ring.MaximalIdeals
+public import TauCeti.RingTheory.Dagger.GaussNorm
+import TauCeti.Analysis.Normed.Group.Quotient
+import TauCeti.Analysis.Normed.Ring.Ultra
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Strictly closed ideals of Monsky–Washnitzer algebras

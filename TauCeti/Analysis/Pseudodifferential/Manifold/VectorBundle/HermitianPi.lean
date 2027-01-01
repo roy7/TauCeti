@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Pi
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Projections and inclusions of finite orthogonal direct sums of Hermitian bundles

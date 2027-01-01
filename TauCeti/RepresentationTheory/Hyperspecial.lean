@@ -7,9 +7,14 @@ module
 
 public import Mathlib.RepresentationTheory.Stabilizer
 public import TauCeti.Algebra.AlgebraicGroup.IntegralModel.Reductive
-public import TauCeti.Algebra.AlgebraicGroup.IntegralModel.Topology
+import TauCeti.Algebra.AlgebraicGroup.IntegralModel.Topology
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 public import TauCeti.RepresentationTheory.WeightSpace
+public import TauCeti.Topology.Algebra.Group.CompactOpenSubgroup
+public import Mathlib.NumberTheory.LocalField.Basic
+import Mathlib.Topology.Sheaves.Init
+public import TauCeti.Topology.Algebra.PointTopology.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Fixed vectors at hyperspecial level

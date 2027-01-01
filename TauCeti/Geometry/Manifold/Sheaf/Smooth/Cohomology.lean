@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.PartitionOfUnity
-public import TauCeti.Geometry.Manifold.Sheaf.Smooth.Restrict
+import TauCeti.Geometry.Manifold.Sheaf.Smooth.Restrict
 public import TauCeti.Geometry.Manifold.Sheaf.Smooth.ScalarAction
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Fine
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Fine
 import Mathlib.Topology.Sets.OpenCover
 import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+public import TauCeti.Topology.Sheaves.Fine
 
 /-!
 # Fineness and sheaf cohomology of smooth functions on a manifold

@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Geometry.Manifold.Algebra.LieGroup
 public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
-public import TauCeti.Geometry.Manifold.Gluing.Basic
-public import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.Gluing.Basic
+import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Subgroups of Lie groups with an open embedded Lie subgroup

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Jordan.Basic
+import TauCeti.Algebra.Jordan.Basic
 public import Mathlib.Algebra.Group.NatPowAssoc
 public import Mathlib.Algebra.Module.Submodule.Bilinear
+public import Mathlib.Algebra.Jordan.Basic
 
 /-!
 # Power-associativity of commutative Jordan algebras

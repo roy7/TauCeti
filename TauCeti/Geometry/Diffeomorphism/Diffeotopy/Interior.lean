@@ -5,8 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.DiscConfiguration
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.DiscConfiguration
 public import TauCeti.Geometry.Manifold.Boundary.Interior
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Configuration
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Extend
+public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Moving points and discs in the interior of a manifold with boundary

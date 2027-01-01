@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Subobject.NoetherianObject
-public import TauCeti.CategoryTheory.Generator.Abelian
+import TauCeti.CategoryTheory.Generator.Abelian
 public import TauCeti.CategoryTheory.ObjectProperty.Presented
 import TauCeti.CategoryTheory.Subobject.Image
 import TauCeti.CategoryTheory.Subobject.Limits
+public import Mathlib.CategoryTheory.Generator.Basic
 
 /-!
 # Finite presentations over a separator

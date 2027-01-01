@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Algebraic.Fan.ProjectiveSpace.Basic
-public import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.TorusAction
+import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.TorusAction
+import TauCeti.Geometry.Toric.Analytic.Fan.Compact
+public import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Compactness of toric projective space

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Torus
-public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Torus
+import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.BaseChange
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Subsystem.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.CoordinateBaseChange
@@ -14,6 +14,7 @@ import TauCeti.Algebra.AlgebraicGroup.Connected.Generated
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.SmoothConnected
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange.Dedekind
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Internal
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Smooth
 
 /-!
 # Characteristic-zero fibres of a Kostant torus subsystem

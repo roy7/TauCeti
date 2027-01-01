@@ -5,11 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Exchange.Regularity
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Sphere
-public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Concentration
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Exchange.Regularity
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Sphere
+import TauCeti.Geometry.Symplectic.Floer.Rescaling.Concentration
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Exchange.Closed
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Exchange.Limit
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Exchange.Global
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # A bubble at every bubbling point of the input-exchange family

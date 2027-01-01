@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.HomologyLift
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.RecoveredSubgroup
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.RecoveredSubgroup
+public import TauCeti.AlgebraicTopology.UniversalCover.Classification.SubgroupQuotient
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # First homology of connected abelian covers

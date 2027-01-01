@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.FiniteRank.Monoidal
+import TauCeti.Topology.VectorBundle.FiniteRank.Monoidal
 public import TauCeti.Topology.VectorBundle.FiniteRank.Dual
 public import Mathlib.CategoryTheory.Monoidal.Closed.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Hom bundles and closed monoidal structure for finite-rank bundle cores

@@ -8,6 +8,10 @@ module
 public import Mathlib.GroupTheory.Index
 public import Mathlib.RingTheory.SimpleModule.Isotypic
 public import TauCeti.RepresentationTheory.Induction.Clifford.Basic
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The constituents of a restriction to a normal subgroup form one orbit

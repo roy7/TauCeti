@@ -6,8 +6,10 @@ Authors: Codex
 module
 
 public import Mathlib.LinearAlgebra.BilinearForm.IsometryEquiv
-public import TauCeti.Algebra.Lie.Symplectic.Automorphism.Extremal
-import TauCeti.LinearAlgebra.LinearMap.Ker
+import TauCeti.Algebra.Lie.Symplectic.Automorphism.Extremal
+public import TauCeti.LinearAlgebra.LinearMap.Ker
+public import Mathlib.Algebra.Lie.SkewAdjoint
+public import Mathlib.LinearAlgebra.BilinearForm.Properties
 
 /-!
 # Conjugation realizes Lie equivalences of symplectic Lie algebras

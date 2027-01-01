@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Block
 public import Mathlib.Combinatorics.SimpleGraph.Bipartite
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # The block--cut incidence graph

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Euclidean
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Metric
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Euclidean
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Metric
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.VectorSpace
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Euclidean space is flat

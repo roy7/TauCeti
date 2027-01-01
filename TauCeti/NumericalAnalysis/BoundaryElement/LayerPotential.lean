@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Gradient.Basic
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.ParametricIntegral
+import TauCeti.Analysis.InnerProductSpace.Laplacian.ParametricIntegral
 public import TauCeti.Analysis.PDE.FundamentalSolution.InnerProductSpace.Basic
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.Analysis.Calculus.Gradient.ParametricIntegral
@@ -14,6 +14,10 @@ import TauCeti.Analysis.InnerProductSpace.Harmonic.Basic
 import TauCeti.MeasureTheory.Integral.DistRpow
 import TauCeti.MeasureTheory.Integral.Kernel.Potential
 import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+public import TauCeti.Geometry.Euclidean.Volume.Sphere
+import TauCeti.Analysis.InnerProductSpace.NormPow
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Isometry
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The layer potentials of the Laplace equation

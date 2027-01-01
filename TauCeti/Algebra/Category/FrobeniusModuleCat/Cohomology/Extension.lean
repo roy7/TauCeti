@@ -11,6 +11,7 @@ public import Mathlib.CategoryTheory.Abelian.ShortExact
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Abelian
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Cohomology.Hom
 import Mathlib.RingTheory.Finiteness.Prod
+public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Equivalence
 
 /-!
 # Extensions of invertible difference modules and splitting cocycles

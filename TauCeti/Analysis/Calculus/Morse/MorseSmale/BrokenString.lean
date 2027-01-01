@@ -5,7 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.MorseSmale.MetricVariation
+import TauCeti.Analysis.Calculus.Morse.MorseSmale.MetricVariation
+public import TauCeti.Analysis.ODE.TrajectoryOperator.FreeEndpoint
+public import TauCeti.Analysis.Calculus.Morse.Linearization
+public import Mathlib.Analysis.ODE.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Universal surjectivity along a broken string, with endpoint matching

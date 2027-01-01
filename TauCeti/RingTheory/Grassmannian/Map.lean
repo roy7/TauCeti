@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Grassmannian.BaseChange
-public import TauCeti.RingTheory.Grassmannian.Incidence
+import TauCeti.RingTheory.Grassmannian.BaseChange
+import TauCeti.RingTheory.Grassmannian.Incidence
 public import TauCeti.RingTheory.Grassmannian.StableLocus
-public import TauCeti.LinearAlgebra.Quotient.Exact
-public import TauCeti.LinearAlgebra.TensorProduct.Range
+import TauCeti.LinearAlgebra.Quotient.Exact
+import TauCeti.LinearAlgebra.TensorProduct.Range
 
 import TauCeti.Algebra.Module.Projective.Complement
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic

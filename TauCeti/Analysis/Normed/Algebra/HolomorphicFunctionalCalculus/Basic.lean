@@ -8,9 +8,14 @@ module
 public import Mathlib.Analysis.Calculus.Deriv.Polynomial
 public import Mathlib.Topology.ContinuousMap.Compact
 public import TauCeti.Analysis.Complex.HolomorphicFunctions.Germ
-public import TauCeti.Analysis.Contour.Cycle.Grid
-public import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Cycle
+import TauCeti.Analysis.Contour.Cycle.Grid
+import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Cycle
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Prod
+import TauCeti.Analysis.Contour.Cycle.Residue
+public import TauCeti.Analysis.Contour.Cycle.Basic
+import Mathlib.Analysis.Normed.Algebra.Spectrum
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Algebra.Algebra.Resolvent
 
 /-!
 # The holomorphic germ calculus

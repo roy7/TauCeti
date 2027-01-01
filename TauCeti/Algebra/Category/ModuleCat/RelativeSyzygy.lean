@@ -11,7 +11,7 @@ public import Mathlib.Algebra.Homology.DerivedCategory.Ext.ExtClass
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import TauCeti.Algebra.Homology.Ext.Basic
 import TauCeti.LinearAlgebra.LinearMap.BaseChange
-import TauCeti.RingTheory.TensorProduct.IsBaseChange
+public import TauCeti.RingTheory.TensorProduct.IsBaseChange
 
 /-!
 # The functor of relative syzygies

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Coproduct
 public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Homology
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Contractible
+import TauCeti.AlgebraicTopology.Singular.Twisted.Contractible
 
 /-!
 # Naturality of cellular homology with local coefficients in the coefficient system

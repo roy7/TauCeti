@@ -10,6 +10,8 @@ public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Comap
 public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Basic
 public import TauCeti.Analysis.Complex.RiemannSurface.RationalFunction
 import TauCeti.AlgebraicGeometry.WeilDivisor.Degree.Order
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Degree of principal divisors on compact Riemann surfaces

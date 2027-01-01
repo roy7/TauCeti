@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.CircleTimesSphere
-public import TauCeti.LowDimTopology.Heegaard.Triple.Torus
+import TauCeti.LowDimTopology.Heegaard.CircleTimesSphere
+import TauCeti.LowDimTopology.Heegaard.Triple.Torus
 public import TauCeti.LowDimTopology.Heegaard.Triple.TriangleMap
 import Mathlib.GroupTheory.Perm.Cycle.Factors
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.LinearCombination
 import TauCeti.GroupTheory.Perm.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The genus-one triple of a curve and its push-off

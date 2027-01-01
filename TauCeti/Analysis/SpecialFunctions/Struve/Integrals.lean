@@ -15,6 +15,8 @@ import TauCeti.Analysis.SpecialFunctions.Struve.HalfInteger.Basic
 import TauCeti.Analysis.SpecialFunctions.Struve.Poisson
 import TauCeti.Analysis.SpecialFunctions.Struve.Primitives
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.PowerSeries
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Definite integrals of the Struve function `𝐇_ν`

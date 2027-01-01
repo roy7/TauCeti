@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 public import TauCeti.CategoryTheory.Limits.Shapes.ZeroMorphisms
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Quotients by a composite of monomorphisms

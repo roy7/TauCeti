@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.ODE.DiracSystem.Scattering.TransmissionLimit
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Boundary.Function
 import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Boundary.Uniqueness
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Boundary transmission for square-integrable Dirac scattering

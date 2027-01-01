@@ -8,9 +8,12 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Determinant.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.GroupLikeLine
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.MatrixCoefficient
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.MatrixCoefficient
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.LinearlyReductive.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.LinearlyReductive
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Projective.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+public import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
 
 /-!
 # Tensor powers and determinants generate the representations of `GLₙ`

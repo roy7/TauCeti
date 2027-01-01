@@ -6,8 +6,9 @@ Authors: pi
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Finite
-public import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
-public import TauCeti.Data.Finset.Basic
+import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
+import TauCeti.Data.Finset.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Bipartite
 
 /-!
 # Cut-minimal graphs

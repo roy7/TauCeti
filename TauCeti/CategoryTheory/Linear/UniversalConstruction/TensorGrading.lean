@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Linear.UniversalConstruction.Grading
-public import TauCeti.CategoryTheory.Linear.UniversalConstruction.StrongMonoidal
+import TauCeti.CategoryTheory.Linear.UniversalConstruction.StrongMonoidal
+public import TauCeti.CategoryTheory.Linear.UniversalConstruction.Monoidal
 
 /-!
 # Graded tensor comparisons for state spaces

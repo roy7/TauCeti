@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Rigid.Braided
-public import TauCeti.CategoryTheory.Monoidal.Braided.Basic
+import TauCeti.CategoryTheory.Monoidal.Braided.Basic
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Mate
 
 /-!

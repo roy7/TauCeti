@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.MeromorphicGerm
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.DiscreteValuationRing
-public import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.DiscreteValuationRing
+import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
+public import Mathlib.RingTheory.Localization.Away.Basic
 
 /-!
 # Localizing the holomorphic stalk and comparing order filtrations

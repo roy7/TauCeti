@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
 public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.CharacteristicMap
 public import TauCeti.Geometry.Manifold.Morse.Deformation.Homology
-public import TauCeti.Topology.VectorBundle.Thom.FiberwiseEquiv
+import TauCeti.Topology.VectorBundle.Thom.FiberwiseEquiv
 public import TauCeti.Topology.VectorBundle.Thom.Orientation.DiscSpherePair
-public import TauCeti.Topology.VectorBundle.Thom.SegmentHomotopy
+import TauCeti.Topology.VectorBundle.Thom.SegmentHomotopy
+import TauCeti.Geometry.Manifold.Morse.Bott.Adjunction
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Shrinking the negative disc bundle of a Morse–Bott characteristic map

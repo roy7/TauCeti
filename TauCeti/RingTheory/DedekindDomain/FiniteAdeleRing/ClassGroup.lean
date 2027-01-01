@@ -12,6 +12,7 @@ public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
 import TauCeti.Algebra.Group.Submonoid.Units
 import TauCeti.RingTheory.ClassGroup.HeightOneSpectrum
 import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The ideal class group as a quotient of the finite ideles

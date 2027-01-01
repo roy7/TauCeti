@@ -7,8 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.LevelThreeNormalForm
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.MulBy
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Neg
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.VariableChange.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Neg
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.VariableChange.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Coprimality
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.MulBy.ThreeTorsion
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.ZeroSection

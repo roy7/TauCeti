@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.Variables
 public import Mathlib.RingTheory.MvPolynomial.Ideal
-public import TauCeti.RingTheory.FormalGroup.LazardRing.Independence
+import TauCeti.RingTheory.FormalGroup.LazardRing.Independence
 -- Proof-only: maps out of a polynomial ring lift along surjections, and `ker_constantCoeff`.
 import TauCeti.Algebra.MvPolynomial.Lift
 import TauCeti.RingTheory.MvPolynomial.Ideal
@@ -17,6 +17,15 @@ import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Maps
 import TauCeti.RingTheory.GradedAlgebra.Nakayama
 -- Proof-only: `ker_constantCoeff` identifies the augmentation ideal with `idealOfVars`.
 import TauCeti.RingTheory.MvPolynomial.Ideal
+public import TauCeti.RingTheory.FormalGroup.LazardRing.Hurewicz
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import TauCeti.Algebra.GradedFunLike
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Lazard's theorem: the Lazard ring is a polynomial ring

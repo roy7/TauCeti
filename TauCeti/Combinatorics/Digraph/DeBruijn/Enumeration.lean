@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Digraph.DeBruijn.Arrows
-public import TauCeti.Combinatorics.Network.Eulerian.BEST
+import TauCeti.Combinatorics.Network.Eulerian.BEST
 import TauCeti.Combinatorics.WeightedDigraph.DeBruijn
+public import TauCeti.Combinatorics.Network.Eulerian.Basic
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 # Counting Eulerian circuits in de Bruijn graphs

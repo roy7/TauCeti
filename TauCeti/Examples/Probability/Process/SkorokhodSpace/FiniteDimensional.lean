@@ -8,8 +8,8 @@ module
 public import Mathlib.MeasureTheory.Constructions.UnitInterval
 public import Mathlib.MeasureTheory.Measure.DiracProba
 public import Mathlib.Topology.EMetricSpace.BoundedVariation
-public import TauCeti.Probability.Process.SkorokhodSpace.FiniteDimensional
-public import TauCeti.Probability.Process.SkorokhodSpace.FixedJumps
+import TauCeti.Probability.Process.SkorokhodSpace.FiniteDimensional
+import TauCeti.Probability.Process.SkorokhodSpace.FixedJumps
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Dirac
 import TauCeti.Probability.Process.SkorokhodSpace.Concat
 import TauCeti.Probability.Process.SkorokhodSpace.Convergence
@@ -17,6 +17,7 @@ import TauCeti.Probability.Process.SkorokhodSpace.Evaluation
 import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 import TauCeti.Topology.Order.Cadlag
 import TauCeti.Topology.Order.LeftRightLim
+public import TauCeti.Probability.Process.SkorokhodSpace.Topology
 
 /-!
 # Checks: fixed jump times and finite-dimensional laws of càdlàg paths

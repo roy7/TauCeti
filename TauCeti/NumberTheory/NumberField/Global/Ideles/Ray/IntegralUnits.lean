@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Congruence.IntegralUnits
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Congruence.IntegralUnits
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.ClassQuotient
 import TauCeti.NumberTheory.NumberField.Global.RayClass.Residue.Product
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CompletedIdeal
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Ray classes of integral adelic units

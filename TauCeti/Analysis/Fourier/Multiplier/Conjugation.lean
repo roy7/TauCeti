@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Multiplier.Extension
-public import TauCeti.MeasureTheory.Function.Lp.Star
+import TauCeti.Analysis.Fourier.Multiplier.Extension
+import TauCeti.MeasureTheory.Function.Lp.Star
 import TauCeti.Analysis.Fourier.ChangeOfVariables
 import Mathlib.MeasureTheory.Measure.Haar.Unique
+public import Mathlib.Analysis.Fourier.FourierTransform
 
 /-!
 # Fourier multipliers preserving real inputs

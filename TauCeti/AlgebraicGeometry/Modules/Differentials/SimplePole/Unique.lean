@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.Modules.Differentials.Rational
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.SimplePole.Basic
 import TauCeti.RingTheory.Kaehler.SimplePole
 import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.Kaehler.Separable
 
 /-!
 # Uniqueness of the residue at a simple pole

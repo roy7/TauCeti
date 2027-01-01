@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Manifold.DeRham.MappingTorus.FiberPeriod
 public import TauCeti.Geometry.Manifold.DeRham.MappingTorus.FluxTransgression
 public import TauCeti.Geometry.Manifold.DifferentialForm.ParametricIntegral
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Family
+import TauCeti.Geometry.Manifold.DifferentialForm.Squared
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The period character of loops of seamed paths

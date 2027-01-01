@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.GroupAction.CosetRepresentation
+import TauCeti.Algebra.GroupAction.CosetRepresentation
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.GroupTheory.GroupAction.Quotient
 
 /-!
 # The right action of `P ⧸ N` on the cosets `G ⧸ N`

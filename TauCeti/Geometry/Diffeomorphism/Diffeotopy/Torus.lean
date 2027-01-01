@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Basic
-public import TauCeti.Geometry.Manifold.Instances.AddCircle.Torus
-public import TauCeti.Geometry.Manifold.MFDeriv.Pi
+import TauCeti.Geometry.Manifold.Instances.AddCircle.Torus
+import TauCeti.Geometry.Manifold.MFDeriv.Pi
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
 
 /-!
 # Translation and shear diffeotopies of a torus

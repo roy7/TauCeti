@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.PDCode.Alexander.Basic
-public import TauCeti.KnotTheory.PDCode.Alexander.ReidemeisterTwo.Clasp
+import TauCeti.KnotTheory.PDCode.Alexander.ReidemeisterTwo.Clasp
 public import TauCeti.KnotTheory.PDCode.Oriented.ClaspInsertion
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Alexander module under the second Reidemeister move

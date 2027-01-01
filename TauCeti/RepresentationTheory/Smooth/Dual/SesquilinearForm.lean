@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.InvariantForm.Hermitian
 public import TauCeti.RepresentationTheory.Smooth.Basic
 import TauCeti.LinearAlgebra.SesquilinearForm.Separating
+import TauCeti.RepresentationTheory.Stabilizer
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Fixed linear forms as pairings with fixed vectors

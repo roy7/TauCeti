@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SierpinskiGasket.Energy.Form
-public import TauCeti.Analysis.SierpinskiGasket.Measure
+import TauCeti.Analysis.SierpinskiGasket.Measure
 public import TauCeti.Analysis.SierpinskiGasket.NormalDerivative
 import TauCeti.Analysis.SierpinskiGasket.LaplaceEquation
+public import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.SelfSimilarMeasure
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 
 /-!
 # The Gauss–Green formula on the Sierpiński gasket

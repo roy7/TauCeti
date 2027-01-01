@@ -7,6 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.VectorBundle.ModificationChain.Basic
 public import TauCeti.AlgebraicGeometry.VectorBundle.PullbackSection
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Framed chains of modifications of vector bundles

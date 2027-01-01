@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Units
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Units
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.Coefficients
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Basic
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
+public import TauCeti.FieldTheory.IsSepClosed
 
 /-!
 # The idele formation and the idele-class formation of a number field

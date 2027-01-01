@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.SmoothComparison
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.SmoothComparison
 public import Mathlib.RingTheory.Noetherian.Defs
 
 import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Rueckert
 import TauCeti.Geometry.Manifold.Complex.StructureSheaf.StalkPullback
+public import Mathlib.Geometry.Manifold.Sheaf.Smooth
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Basic
 
 /-!
 # Holomorphic stalks are Noetherian

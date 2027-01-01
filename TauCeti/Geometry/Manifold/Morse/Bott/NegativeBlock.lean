@@ -8,8 +8,15 @@ module
 public import Mathlib.Topology.ContinuousMap.Basic
 public import Mathlib.Topology.UnitInterval
 public import TauCeti.Geometry.Manifold.Morse.Bott.DiscBundle
-public import TauCeti.Topology.VectorBundle.Section.Basic
-public import TauCeti.Topology.VectorBundle.Smul
+import TauCeti.Topology.VectorBundle.Section.Basic
+import TauCeti.Topology.VectorBundle.Smul
+import TauCeti.Geometry.Manifold.Morse.Bott.NormalSubbundle
+public import TauCeti.Topology.VectorBundle.Subbundle
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The negative block of a fibrewise linear map and the contraction of its positive component

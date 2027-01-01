@@ -12,6 +12,9 @@ import Mathlib.RingTheory.Smooth.StandardSmoothOfFree
 import TauCeti.RingTheory.Etale.Normal
 import TauCeti.RingTheory.Localization.Normal
 import TauCeti.RingTheory.MvPolynomial.IntegrallyClosed
+import TauCeti.RingTheory.Localization.LocalizationLocalization
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Normality of smooth algebras

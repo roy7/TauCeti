@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Adjoint
-public import TauCeti.Analysis.Pseudodifferential.Manifold.FormalAdjoint
+import TauCeti.Analysis.Pseudodifferential.Manifold.Adjoint
+import TauCeti.Analysis.Pseudodifferential.Manifold.FormalAdjoint
 public import TauCeti.Analysis.Pseudodifferential.Manifold.FullSymbol.Basic
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import TauCeti.Analysis.Pseudodifferential.Adjoint.Weighted
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+import TauCeti.Geometry.Manifold.Measure.Chart.Basic
 
 /-!
 # The full symbol of a formal adjoint in a chart

@@ -8,7 +8,8 @@ module
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 
 public import TauCeti.AlgebraicGeometry.Scheme.Stalk.FunctionField
-public import TauCeti.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
+import TauCeti.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
+public import Mathlib.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
 
 /-!
 # The divisorial valuation of a DVR stalk

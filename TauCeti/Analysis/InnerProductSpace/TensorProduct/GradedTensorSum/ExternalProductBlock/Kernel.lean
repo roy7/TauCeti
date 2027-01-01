@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.ExternalProductBlock
-public import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.Kernel
+import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.Kernel
 import TauCeti.Analysis.InnerProductSpace.Spectral.BlockSum
 import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.Index
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.EvenToOdd
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The kernels of the external product block and of its adjoint

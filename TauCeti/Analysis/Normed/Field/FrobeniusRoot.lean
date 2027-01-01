@@ -8,11 +8,15 @@ module
 public import Mathlib.Algebra.CharP.Frobenius
 public import Mathlib.Analysis.Normed.Field.TransferInstance
 public import Mathlib.Analysis.Normed.Field.WithAbs
-public import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
+import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
 
 import Mathlib.Algebra.CharP.Algebra
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Analysis.Normed.Module.Bases.CountableType
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The Frobenius-root normed algebra of an ultrametric field

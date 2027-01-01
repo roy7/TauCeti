@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Ellipticity.InverseCoercive
-public import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.Bootstrap
+import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.Bootstrap
 import TauCeti.Analysis.Matrix.EuclideanLin.Measurable
 import TauCeti.Analysis.PDE.EnergyForm.Cutoff
+public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
+public import TauCeti.Analysis.Sobolev.W1p.Basic
+public import TauCeti.MeasureTheory.Function.MemLpLoc
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Interior `W^{1,r}` regularity for VMO coefficients under inverse-coercive ellipticity

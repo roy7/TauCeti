@@ -8,6 +8,11 @@ module
 public import Mathlib.Algebra.Category.FGModuleCat.EssentiallySmall
 public import TauCeti.Algebra.Category.LieModuleCat.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Module
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finite Lie modules form an essentially small category

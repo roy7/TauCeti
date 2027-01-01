@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Meromorphic.DifferenceEquation.PureNormalForm.Basic
-public import TauCeti.Analysis.Meromorphic.DifferenceEquation.PositiveSlope
+import TauCeti.Analysis.Meromorphic.DifferenceEquation.PositiveSlope
 public import TauCeti.Analysis.Meromorphic.DifferenceEquation.NegativeSlope
-public import TauCeti.Analysis.Meromorphic.DifferenceEquation.ZeroSlope
+import TauCeti.Analysis.Meromorphic.DifferenceEquation.ZeroSlope
 public import TauCeti.Analysis.Meromorphic.DifferenceEquation.Cohomology
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
 import TauCeti.GroupTheory.OrderOfElement.InfiniteOrder

@@ -12,6 +12,7 @@ import TauCeti.Geometry.Manifold.MFDeriv.Slice
 import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Topology
 import TauCeti.Geometry.Manifold.VectorField.Regularity
 import TauCeti.Topology.Order.IntermediateValue
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Vector fields transverse to a map

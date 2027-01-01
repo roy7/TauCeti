@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.DiscriminantIdeal
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.DiscriminantIdeal
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Reduced
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.WorkedExamples
-public import TauCeti.AlgebraicGeometry.EllipticCurve.WorkedExamples
+import TauCeti.AlgebraicGeometry.EllipticCurve.WorkedExamples
 public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Worked examples: reduced minimal equations of curves over `ℚ`

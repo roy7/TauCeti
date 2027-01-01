@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Pair.StronglyZariskiClosed.OpenMapping
-public import TauCeti.RingTheory.Huber.TensorProduct.Quotient.BaseChange
+import TauCeti.RingTheory.Huber.Pair.StronglyZariskiClosed.OpenMapping
+import TauCeti.RingTheory.Huber.TensorProduct.Quotient.BaseChange
+public import TauCeti.RingTheory.Huber.TensorProduct.Pair
+public import TauCeti.RingTheory.Huber.Pair.StronglyZariskiClosed
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Base change of strongly Zariski closed morphisms

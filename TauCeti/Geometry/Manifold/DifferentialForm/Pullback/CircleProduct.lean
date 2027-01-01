@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Flow.Eulerian
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Product
+import TauCeti.Geometry.Manifold.DifferentialForm.Flow.Eulerian
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Product
 public import TauCeti.Geometry.Manifold.Instances.AddCircle
 import TauCeti.Topology.Algebra.Module.Alternating.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.LieDeriv
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Forms on `S¹ × Y` pulled back from `Y`

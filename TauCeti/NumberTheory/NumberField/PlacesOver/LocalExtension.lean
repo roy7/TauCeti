@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
-public import TauCeti.NumberTheory.NumberField.PlacesOver.FinitePlace
-public import TauCeti.NumberTheory.NumberField.PlacesOver.InfinitePlace.Basic
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
+import TauCeti.NumberTheory.NumberField.PlacesOver.FinitePlace
+import TauCeti.NumberTheory.NumberField.PlacesOver.InfinitePlace.Basic
 public import TauCeti.NumberTheory.NumberField.PlacesOver.Relative
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.Ramification
 
 /-!
 # The local extension formula for absolute values above a place

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Triangulated.Compact.Factorization
-public import TauCeti.CategoryTheory.Triangulated.Orthogonal.Generators
+import TauCeti.CategoryTheory.Triangulated.Compact.Factorization
+import TauCeti.CategoryTheory.Triangulated.Orthogonal.Generators
 
 import Mathlib.CategoryTheory.Functor.OfSequence
 import Mathlib.CategoryTheory.Generator.Basic
@@ -15,6 +15,12 @@ import TauCeti.CategoryTheory.ObjectProperty.Small
 import TauCeti.CategoryTheory.Triangulated.Compact.Telescope
 import TauCeti.CategoryTheory.Triangulated.Orthogonal.Basic
 import TauCeti.CategoryTheory.Triangulated.Orthogonal.Decomposition
+import TauCeti.CategoryTheory.Triangulated.Compact.Basic
+import TauCeti.CategoryTheory.ObjectProperty.Orthogonal
+public import TauCeti.CategoryTheory.Triangulated.LocalizingClosure
+public import TauCeti.CategoryTheory.Preadditive.Compact.Basic
+import Mathlib.Tactic.NormNum.Ineq
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Localization at a set of compact objects

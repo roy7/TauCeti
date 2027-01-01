@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Brenier
-public import TauCeti.Probability.Distributions.Uniform.Ball.Support
+import TauCeti.MeasureTheory.OptimalTransport.Brenier
+import TauCeti.Probability.Distributions.Uniform.Ball.Support
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Convex
+import TauCeti.MeasureTheory.OptimalTransport.Cost.Quadratic
+public import TauCeti.MeasureTheory.OptimalTransport.Monge
+public import TauCeti.Probability.Distributions.Uniform.Ball.Basic
+import TauCeti.Probability.HasLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Brenier maps onto a disconnected target

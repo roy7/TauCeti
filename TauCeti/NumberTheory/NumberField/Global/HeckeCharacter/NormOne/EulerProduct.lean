@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.BoundedCoefficients
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Euler products of norm-one pullbacks under inversion

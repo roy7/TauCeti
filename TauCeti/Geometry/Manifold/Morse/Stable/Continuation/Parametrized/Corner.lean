@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Global
+import TauCeti.Geometry.Manifold.Boundary.Collar.Global
 public import TauCeti.Geometry.Manifold.Corners.CornerBall
 public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
 import TauCeti.Geometry.Manifold.Boundary.Collar.Brown
@@ -15,6 +15,11 @@ import TauCeti.Geometry.Manifold.Corners.CornerChart.UnitInterval
 import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Parametrized.Face
 import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Breaks
 import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.FiberProduct
+import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Corner
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The parametrized spaces are manifolds with corners

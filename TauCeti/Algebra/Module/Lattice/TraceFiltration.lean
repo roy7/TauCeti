@@ -11,6 +11,9 @@ import Mathlib.LinearAlgebra.Dimension.Constructions
 import TauCeti.Algebra.Module.Submodule.Pointwise
 import TauCeti.Data.Multiset.Count.LE
 import TauCeti.LinearAlgebra.Basis.ExtendedIdeal
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The trace filtration of a pair of lattices

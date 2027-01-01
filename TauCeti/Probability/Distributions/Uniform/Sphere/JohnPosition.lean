@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.DvoretzkyRogers
-public import TauCeti.Probability.Distributions.Uniform.Sphere.Norm
+import TauCeti.Analysis.InnerProductSpace.DvoretzkyRogers
+import TauCeti.Probability.Distributions.Uniform.Sphere.Norm
+public import TauCeti.Analysis.InnerProductSpace.JohnEllipsoid.Basic
+public import TauCeti.Probability.Distributions.Uniform.Sphere.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The mean of a norm in John's position on a half-dimensional section

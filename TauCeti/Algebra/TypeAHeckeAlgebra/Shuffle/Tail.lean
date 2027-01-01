@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Tail
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # First-site decomposition and Jucys–Murphy compression on shuffle modules

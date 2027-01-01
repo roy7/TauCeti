@@ -8,6 +8,8 @@ module
 public import Mathlib.RingTheory.PrincipalIdealDomain
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Selmer.Basic
 import TauCeti.RingTheory.PrincipalIdealDomain.Quotient
+import TauCeti.RingTheory.MatlisDuality.PrincipalIdealRing
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Passing to the exponent of a Selmer module

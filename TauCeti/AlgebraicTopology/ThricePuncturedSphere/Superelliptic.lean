@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.Deck
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.PuncturedNeighborhoodComponents
-public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.ActingGroup
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.Deck
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.PuncturedNeighborhoodComponents
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.ActingGroup
 public import TauCeti.Combinatorics.PermutationTriple.Examples
-public import TauCeti.GroupTheory.Perm.OrbitCount.Basic
+import TauCeti.GroupTheory.Perm.OrbitCount.Basic
 
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.RingTheory.RootsOfUnity.Complex
@@ -17,7 +17,10 @@ import TauCeti.Analysis.Normed.Module.Connected
 import TauCeti.Analysis.Polynomial.SimpleRoots.Covering
 import TauCeti.Combinatorics.PermutationTriple.Regular
 import TauCeti.Combinatorics.PermutationTriple.SmallDegrees
-import TauCeti.RingTheory.RootsOfUnity.PowFiber
+public import TauCeti.RingTheory.RootsOfUnity.PowFiber
+public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.PuncturedNeighborhoods
+public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.MonodromyTriple
+public import Mathlib.Topology.Covering.Deck
 
 /-!
 # The superelliptic cover `y ^ 4 = t (t - 1)` of the thrice-punctured sphere

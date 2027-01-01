@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Variational.EigenExpansion
-public import TauCeti.Analysis.PDE.Parabolic.Galerkin.Convergence
+import TauCeti.Analysis.InnerProductSpace.Variational.EigenExpansion
+import TauCeti.Analysis.PDE.Parabolic.Galerkin.Convergence
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Projection
+public import TauCeti.Analysis.InnerProductSpace.GelfandTriple
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The Galerkin method in an eigenbasis

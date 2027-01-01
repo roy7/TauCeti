@@ -7,10 +7,15 @@ module
 
 public import Mathlib.GroupTheory.Sylow
 public import TauCeti.RingTheory.Huber.Pair.Invariant
-public import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Existence
+import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Existence
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.RingTheory.Invariant.Frobenius
+import TauCeti.RingTheory.Huber.Subring
+public import TauCeti.RingTheory.Perfectoid.Basic
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+public import TauCeti.Topology.Algebra.IsUniformGroup.Subring
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Invariants of perfectoid Tate rings under finite groups

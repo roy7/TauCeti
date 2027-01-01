@@ -10,6 +10,9 @@ public import TauCeti.Combinatorics.MultiDigraph.AdjMatrix
 public import TauCeti.Combinatorics.MultiDigraph.Walk
 
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Irreducible
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Strongly connected multidigraphs

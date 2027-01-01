@@ -12,6 +12,9 @@ import Mathlib.Data.Nat.Choose.Dvd
 import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
 import TauCeti.Topology.Algebra.Group.Heisenberg.Basic
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.ContinuousDual
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentralSeries
+import TauCeti.Topology.Separation.TypeTags
+import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # The degree-one form of a free pro-`p` group and changes of basis

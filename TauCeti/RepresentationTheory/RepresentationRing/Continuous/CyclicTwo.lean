@@ -9,7 +9,7 @@ public import Mathlib.RingTheory.AdjoinRoot
 public import Mathlib.Topology.Instances.ZMod
 public import TauCeti.Algebra.MonoidAlgebra.CyclicTwo
 public import TauCeti.RepresentationTheory.RepresentationRing.Continuous.External
-public import TauCeti.RepresentationTheory.RepresentationRing.LinearCharacter
+import TauCeti.RepresentationTheory.RepresentationRing.LinearCharacter
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.AdjoinRoot
 

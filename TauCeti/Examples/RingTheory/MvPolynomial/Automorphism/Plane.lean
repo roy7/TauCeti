@@ -6,6 +6,25 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Automorphism.Amalgam
+public import TauCeti.RingTheory.MvPolynomial.Automorphism.Plane
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Basic.ENNReal.Real
+import TauCeti.Algebra.MvPolynomial.Equiv
+import TauCeti.RingTheory.MvPowerSeries.Derivative
+import TauCeti.RingTheory.MvPolynomial.RegularSequence
+import TauCeti.RepresentationTheory.Intertwining.Conj
+import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RingTheory.MvPolynomial.Ideal
+import TauCeti.RingTheory.Polynomial.Ideal
+import TauCeti.RingTheory.MvPowerSeries.Order
+import TauCeti.RingTheory.MvPowerSeries.Basic
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.Algebra.MvPolynomial.PDeriv
+import TauCeti.Algebra.Polynomial.Coeff.ToMvPolynomial
+import TauCeti.Algebra.Group.Prod
 
 /-!
 # Affine and triangular automorphisms of the plane: small cases

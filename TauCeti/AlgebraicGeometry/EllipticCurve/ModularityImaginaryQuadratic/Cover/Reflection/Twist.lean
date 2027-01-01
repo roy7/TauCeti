@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.ModularityImaginaryQuadratic.Cover.Symmetry
-public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.FunctionField
+import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.FunctionField
 public import TauCeti.FieldTheory.Kummer.ReflectionTwist
 import TauCeti.Algebra.Field.Basic
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.QuadraticTwist
 import TauCeti.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The reflection twist of an elliptic cyclic cover

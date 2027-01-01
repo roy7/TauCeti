@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.TypeCotype.ContinuousMap
+import TauCeti.Analysis.Normed.Module.TypeCotype.ContinuousMap
 public import TauCeti.Analysis.Normed.Order.Lattice.Power.Basic
 import TauCeti.Analysis.Normed.Order.Lattice.Power.ContinuousMap
 import TauCeti.Algebra.Order.Group.Lattice
+public import TauCeti.MeasureTheory.Function.Lorentz.Embedding
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
 
 /-!
 # Concavity of Banach lattices with finite cotype

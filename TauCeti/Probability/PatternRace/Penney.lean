@@ -9,6 +9,7 @@ public import TauCeti.Probability.PatternRace.ConwayReply
 public import TauCeti.Probability.PatternRace.Winner
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.Probability.PatternRace.TwoPatterns
+import TauCeti.Probability.PatternRace.LiSystem
 
 /-!
 # Penney's game

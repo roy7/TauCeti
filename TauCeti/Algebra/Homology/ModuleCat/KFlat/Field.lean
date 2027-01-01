@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.KFlat.Basic
+import TauCeti.Algebra.Homology.ModuleCat.KFlat.Basic
 public import TauCeti.RingTheory.VonNeumannRegular
 public import Mathlib.CategoryTheory.Localization.Monoidal.Basic
 import TauCeti.Algebra.Category.ModuleCat.AB
 import TauCeti.Algebra.Homology.Monoidal.KFlat.Exact
 import TauCeti.RingTheory.GlobalDimension.Weak
 import Mathlib.RingTheory.Flat.CategoryTheory
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Closed
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+public import Mathlib.CategoryTheory.Monoidal.Limits.Preserves
 
 /-!
 # K-flat complexes over a field

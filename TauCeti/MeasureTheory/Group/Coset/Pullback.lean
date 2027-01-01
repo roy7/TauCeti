@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Group.Measure
 public import Mathlib.MeasureTheory.Measure.Prod
-public import TauCeti.GroupTheory.Coset.Pullback
+import TauCeti.GroupTheory.Coset.Pullback
 
 /-!
 # Uniform integral bounds for translated level conditions

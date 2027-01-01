@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.FDRep
-public import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.Intertwining
 public import TauCeti.RepresentationTheory.Irreducible.Absolute
 import TauCeti.RepresentationTheory.FDRep.Endomorphism
 import TauCeti.RepresentationTheory.Simple.Basic

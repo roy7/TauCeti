@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Prod
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Signed.Cohomology
 public import TauCeti.Geometry.Manifold.Morse.Boundary.OneDimensional
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.LinearAlgebra.DirectSum.Finsupp
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The cross product on integral Morse cohomology

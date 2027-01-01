@@ -9,6 +9,11 @@ public import TauCeti.Algebra.TypeAHeckeAlgebra.BalancedProjection.Zero
 import TauCeti.Algebra.MvPolynomial.Supported
 import TauCeti.RingTheory.TraceFunctional.Radical
 import Mathlib.RingTheory.MvPolynomial.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-!
 # The Bernoulli Markov trace at `τ = 0`

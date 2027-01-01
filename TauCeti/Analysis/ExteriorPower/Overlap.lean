@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ExteriorPower.Nonarchimedean
+import TauCeti.Analysis.ExteriorPower.Nonarchimedean
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import Mathlib.Basic.Real.Pointwise
+import TauCeti.Analysis.ExteriorPower.Plucker
+public import TauCeti.LinearAlgebra.ExteriorPower.Plucker
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
 
 /-!
 # Nonarchimedean exterior norms of overlapping families

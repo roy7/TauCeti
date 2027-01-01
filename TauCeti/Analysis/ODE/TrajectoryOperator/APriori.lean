@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Analysis.Normed.Lp.SmoothApprox
 public import TauCeti.Analysis.ODE.TrajectoryOperator
-public import TauCeti.Analysis.Sobolev.GraphStep.Density
+import TauCeti.Analysis.Sobolev.GraphStep.Density
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # A priori estimates and surjectivity of the trajectory operator from smooth paths

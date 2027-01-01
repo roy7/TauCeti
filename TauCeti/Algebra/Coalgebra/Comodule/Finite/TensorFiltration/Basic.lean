@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Abelian
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Abelian
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Monoidal
 public import TauCeti.Algebra.Module.Filtration.Basic
 import TauCeti.Algebra.Category.ModuleCat.Biproducts
 import TauCeti.Algebra.Module.Filtration.Jump
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
 
 /-!
 # Tensor filtrations of finite comodules

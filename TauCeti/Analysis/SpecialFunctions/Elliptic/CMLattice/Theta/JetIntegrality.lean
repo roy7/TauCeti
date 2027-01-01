@@ -5,14 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Isogeny.Integrality
-public import TauCeti.RingTheory.MvPowerSeries.LogDerivJet
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Isogeny.Integrality
+import TauCeti.RingTheory.MvPowerSeries.LogDerivJet
 public import TauCeti.RingTheory.PowerSeries.Log.Basic
 import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.IntegralParameter
 import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Isogeny.Multiplier
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.TranslatedTheta.LogDeriv
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 import TauCeti.Analysis.Complex.Sqrt
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.TranslatedTheta.Basic
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.WeierstrassModel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.RingTheory.MvPolynomial.JetPairing.Basic
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Integrality of the jets of products of CM theta series

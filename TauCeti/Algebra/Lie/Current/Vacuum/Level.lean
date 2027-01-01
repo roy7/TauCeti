@@ -6,7 +6,7 @@ Authors: jcguu95
 module
 
 public import TauCeti.Algebra.Lie.Current.Vacuum.VertexAlgebra
-public import TauCeti.Algebra.Vertex.Subalgebra
+import TauCeti.Algebra.Vertex.Subalgebra
 public import Mathlib.Algebra.Group.Hom.Defs
 
 /-!

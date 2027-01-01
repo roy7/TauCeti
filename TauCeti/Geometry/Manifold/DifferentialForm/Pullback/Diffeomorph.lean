@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Pullback of smooth forms along a diffeomorphism

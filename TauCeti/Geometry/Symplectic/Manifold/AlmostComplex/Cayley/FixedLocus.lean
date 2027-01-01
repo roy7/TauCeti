@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Topology
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Topology
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ContMDiff.FixedLocus
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Chart
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Cayley charts of almost complex structures with prescribed values on a set

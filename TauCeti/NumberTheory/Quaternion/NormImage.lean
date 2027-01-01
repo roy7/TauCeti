@@ -12,6 +12,9 @@ import TauCeti.NumberTheory.LocalField.Quaternion.NormImage
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Basic
 import TauCeti.NumberTheory.QuadraticForm.Global.Isotropy
 import TauCeti.NumberTheory.Quaternion.Localization
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.FieldTheory.IsRealClosed.Real
 
 /-!
 # The image of the reduced norm of a quaternion algebra over a number field

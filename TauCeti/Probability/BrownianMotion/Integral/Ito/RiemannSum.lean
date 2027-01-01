@@ -12,6 +12,7 @@ import TauCeti.Probability.BrownianMotion.Integral.Ito.Energy
 import TauCeti.Probability.BrownianMotion.Integral.Ito.Isometry
 import TauCeti.Probability.BrownianMotion.Integral.Ito.Substitution
 import TauCeti.Probability.Finance.SimpleStrategy.ContinuousApproximation
+import TauCeti.Order.Interval.Set.Subdivision
 
 /-!
 # Left-point Riemann sums of Itô integrals

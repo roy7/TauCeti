@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Gibbs.Dimer.Lozenge.IncompleteBeta
 public import TauCeti.Examples.Combinatorics.Tiling.Lozenge.CharacteristicFunction
 import TauCeti.Examples.Analysis.SpecialFunctions.IncompleteBeta.Neighbours
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Checks for the incomplete beta process

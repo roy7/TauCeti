@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.DeterminantLine.DirectSum
+import TauCeti.Analysis.Fredholm.DeterminantLine.DirectSum
 public import TauCeti.Analysis.Fredholm.DeterminantLine.Transport
-public import TauCeti.LinearAlgebra.Determinant.Complex.Prod
-public import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+import TauCeti.LinearAlgebra.Determinant.Complex.Prod
+import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
 import Mathlib.Analysis.LocallyConvex.HahnBanach
 import TauCeti.Analysis.Normed.Operator.ComplexLinearPart
 import TauCeti.LinearAlgebra.Complex.Finrank
@@ -16,6 +16,12 @@ import TauCeti.LinearAlgebra.Complex.Module
 import TauCeti.Analysis.Normed.Operator.Splitting.Family
 import TauCeti.Analysis.Fredholm.Stabilization
 import TauCeti.LinearAlgebra.Submodule.Quotient
+public import TauCeti.LinearAlgebra.Determinant.Complex.LinearMap
+public import TauCeti.Analysis.Fredholm.Prod
+import TauCeti.Analysis.Fredholm.Basic
+public import Mathlib.Analysis.Normed.Operator.Prod
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Complex orientations of determinant lines of complex-linear Fredholm operators

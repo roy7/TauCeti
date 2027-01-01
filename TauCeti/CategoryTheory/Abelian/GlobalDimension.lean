@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.Injective.Dimension.Basic
+import TauCeti.CategoryTheory.Abelian.Injective.Dimension.Basic
 
 import TauCeti.Algebra.Homology.Ext.Equivalence
+public import Mathlib.CategoryTheory.Abelian.Injective.Dimension
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
 /-!
 # Global dimension of an abelian category

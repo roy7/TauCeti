@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Nilpotent.Exp.Basic
+import TauCeti.RingTheory.Nilpotent.Exp.Basic
+public import Mathlib.RingTheory.Nilpotent.Exp
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Monodromy transport

@@ -5,11 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Comap
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Comap
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Adic
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.StronglyNoetherian
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.StronglyNoetherian
 public import TauCeti.RingTheory.Huber.Padic.Field
-public import TauCeti.RingTheory.Huber.Restricted.Noetherian
+import TauCeti.RingTheory.Huber.Restricted.Noetherian
+public import TauCeti.RingTheory.Huber.Padic.Basic
+public import TauCeti.RingTheory.Huber.Adic
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.GlobalSections
+public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Hom.Basic
+import TauCeti.RingTheory.Huber.OpenIdeal
+import TauCeti.RingTheory.Huber.Normed
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import Mathlib.RingTheory.Henselian
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Morphisms to `Spa(ℚ_p, ℤ_p)` and `Spa(ℤ_p, ℤ_p)`

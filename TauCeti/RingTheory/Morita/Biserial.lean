@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Biserial.Basic
-public import TauCeti.RingTheory.Morita.Opposite
+import TauCeti.RingTheory.Morita.Opposite
 import TauCeti.Algebra.Category.ModuleCat.Equivalence
 import TauCeti.Algebra.Category.ModuleCat.Indecomposable
+public import Mathlib.RingTheory.Morita.Basic
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
 
 /-!
 # Morita invariance of biseriality

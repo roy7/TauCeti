@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PositiveDefinite.Kernel.MaximumMeanDiscrepancy
-public import TauCeti.MeasureTheory.Integral.MeanDistance
+import TauCeti.MeasureTheory.Integral.MeanDistance
 
 import Mathlib.Analysis.InnerProductSpace.Completion
 import TauCeti.Analysis.PositiveDefinite.Kernel.NormRpow.Basic

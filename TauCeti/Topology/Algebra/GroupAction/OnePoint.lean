@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.GroupAction.Convergence.GeometricallyFinite
-public import TauCeti.Topology.Algebra.GroupAction.Parabolic
+import TauCeti.Topology.Algebra.GroupAction.Parabolic
 public import TauCeti.Topology.Compactification.OnePoint.Action
 import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Topology.Algebra.GroupAction.Quotient
 
 /-!
 # Properly discontinuous actions and the point at infinity

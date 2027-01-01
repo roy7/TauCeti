@@ -8,9 +8,12 @@ module
 public import Mathlib.Algebra.DualNumber
 public import Mathlib.LinearAlgebra.TensorProduct.Prod
 public import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Basic
-public import TauCeti.Algebra.Lie.Derivation.BaseChange
+import TauCeti.Algebra.Lie.Derivation.BaseChange
 public import TauCeti.Algebra.Lie.Derivation.FirstOrder
 public import TauCeti.RingTheory.TensorProduct.CentralBaseChange.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # First-order restriction and derivation self-extensions

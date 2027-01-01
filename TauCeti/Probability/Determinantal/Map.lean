@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.PointMeasure.Map
-public import TauCeti.Probability.Determinantal.ChangeOfKernel
+import TauCeti.Probability.Determinantal.ChangeOfKernel
 public import TauCeti.Probability.Determinantal.Ensemble
 public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.MeasureTheory.MeasurableSpace.Embedding
 import TauCeti.MeasureTheory.Measure.WithDensity
+public import TauCeti.Probability.Determinantal.PointProcess
 
 /-!
 # Images, translates and rescalings of determinantal point processes

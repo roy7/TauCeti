@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RegularLocalRing.Polynomial
-public import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.RegularLocalRing.Basic
 import Mathlib.Algebra.MvPolynomial.PDeriv
 import TauCeti.RingTheory.Derivation.Localization
 

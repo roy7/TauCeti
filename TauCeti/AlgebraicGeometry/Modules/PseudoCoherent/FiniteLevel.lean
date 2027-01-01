@@ -8,7 +8,9 @@ module
 public import TauCeti.Algebra.Homology.DerivedCategory.Homology.EpiIsoAbove
 public import TauCeti.AlgebraicGeometry.Modules.Perfect.Basic
 public import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Complex
-public import TauCeti.CategoryTheory.Triangulated.ExtensionClosed
+import TauCeti.CategoryTheory.Triangulated.ExtensionClosed
+import TauCeti.AlgebraicGeometry.Modules.StrictlyPerfect.LocalLifting
+import TauCeti.Algebra.Homology.DerivedCategory.ExactFunctor
 
 /-!
 # `m`-pseudo-coherent objects on a scheme

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.MFDeriv.Graph
+import TauCeti.Geometry.Manifold.MFDeriv.Graph
 public import TauCeti.Geometry.Symplectic.Lagrangian.SymplecticTangent
 public import TauCeti.Geometry.Symplectic.Manifold.Prod
+public import TauCeti.Geometry.Symplectic.Lagrangian.Manifold
+import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Products of isotropic, coisotropic and Lagrangian maps and of symplectic tangent images

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Basic
-public import TauCeti.Topology.VectorBundle.Orientation.Cover
+import TauCeti.Topology.VectorBundle.Orientation.Cover
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.Geometry.Manifold.Instances.MappingTorus.Vertical
 import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Quotient

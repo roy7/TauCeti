@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl.Semisimple
+import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl.Semisimple
 public import TauCeti.CategoryTheory.Linear.Mat
 public import TauCeti.CategoryTheory.Semisimple.SplitSimpleFamily
 import TauCeti.CategoryTheory.Linear.SplitSimpleFamily.Generation
+public import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl.Hom
+public import TauCeti.CategoryTheory.Monoidal.Envelope.Basic
+import TauCeti.CategoryTheory.Monoidal.Envelope.Karoubi.Functor
+public import TauCeti.CategoryTheory.Monoidal.Envelope.Mat.Basic
+public import Mathlib.CategoryTheory.Idempotents.Biproducts
 
 /-!
 # The generic classification of the simple objects of the Temperley–Lieb category

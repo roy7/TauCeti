@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Divisibility.Prod
 public import TauCeti.RingTheory.Huber.Pair
 public import TauCeti.RingTheory.Huber.Uniform
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
 
 /-!
 # Products of Tate rings

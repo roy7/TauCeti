@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Hermitian
-public import TauCeti.LinearAlgebra.Matrix.Valuation.DiscreteValuationRing
+import TauCeti.LinearAlgebra.Matrix.Valuation.DiscreteValuationRing
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 import TauCeti.LinearAlgebra.Matrix.RowCol
 import TauCeti.LinearAlgebra.Matrix.SchurComplement.Basic
 import TauCeti.RingTheory.LocalRing.Basic
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # Diagonalizing hermitian matrices over local rings and discrete valuation rings

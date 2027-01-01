@@ -6,9 +6,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.Basic
-public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Product
+import TauCeti.Geometry.RicciFlow.ReducedGeometry.Product
 import TauCeti.Geometry.Manifold.Riemannian.Prod.Volume
 import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Prod.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Isometry
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Reduced volume on products

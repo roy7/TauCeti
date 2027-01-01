@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.CellSeminorm
+import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.CellSeminorm
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.WeightBound
 import TauCeti.NumericalAnalysis.FiniteElement.ShapeRegularity
 import TauCeti.NumericalAnalysis.FiniteElement.SobolevSeminorm
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Seminorm
+public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Conformity
+import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Moments.Basic
+import Mathlib.Geometry.Euclidean.Volume.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A Lagrange projection by cell moments

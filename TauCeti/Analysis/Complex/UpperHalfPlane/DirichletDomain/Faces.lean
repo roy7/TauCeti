@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.Basic
 public import TauCeti.MeasureTheory.Group.DirichletDomain.Faces
 public import TauCeti.Topology.Algebra.GroupAction.FreeLocus
 import Mathlib.Topology.Order.Compact
 import TauCeti.Analysis.Complex.UpperHalfPlane.Bisector.Intersection
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Bisector.Geometry
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Geodesic faces of hyperbolic Dirichlet domains

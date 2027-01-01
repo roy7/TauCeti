@@ -8,14 +8,17 @@ module
 public import TauCeti.Algebra.Algebra.Equiv
 public import TauCeti.NumberTheory.LocalField.GaloisAction
 public import TauCeti.NumberTheory.LocalField.InertiaDegree
-public import TauCeti.NumberTheory.LocalField.RamificationIndex
-public import TauCeti.NumberTheory.RamificationInertia.Galois
+import TauCeti.NumberTheory.LocalField.RamificationIndex
+import TauCeti.NumberTheory.RamificationInertia.Galois
 public import TauCeti.RingTheory.LocalRing.RamificationGroup.Basic
 import TauCeti.GroupTheory.Index.Basic
 import TauCeti.NumberTheory.LocalField.Henselian
 import TauCeti.RingTheory.Valuation.Henselian
 import TauCeti.RingTheory.Valuation.ValuativeRel.RingEquiv
 import TauCeti.Topology.Algebra.ValuativeRel.ContinuousRingHom
+import TauCeti.RingTheory.Valuation.ValuativeRel.Action
+import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # Lower ramification groups of a local field extension

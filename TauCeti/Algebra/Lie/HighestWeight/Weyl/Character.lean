@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Character
-public import TauCeti.Algebra.Lie.HighestWeight.Separation
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.DominantIntegral
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.FixedPoint
+import TauCeti.Algebra.Lie.HighestWeight.Character
+import TauCeti.Algebra.Lie.HighestWeight.Separation
+import TauCeti.LinearAlgebra.RootSystem.Weyl.DominantIntegral
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.FixedPoint
 import TauCeti.Algebra.Lie.HighestWeight.Freudenthal
 import TauCeti.Data.Finset.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.IntegralDetermination
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Numerator
+public import TauCeti.Algebra.Lie.HighestWeight.Casimir
+import TauCeti.Algebra.Lie.Weights.Positivity
+public import TauCeti.Algebra.Lie.Weights.FormalCharacter
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The Weyl character formula

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.TemperedDistribution.LaplacianResolvent
-public import TauCeti.Analysis.Fourier.Laplacian.Symbol
+import TauCeti.Analysis.Fourier.Laplacian.Symbol
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.MeasureTheory.Function.Lp.Star
+public import TauCeti.Analysis.Fourier.L2Multiplier.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The resolvent `(c - Δ)⁻¹` on `L²`

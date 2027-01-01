@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Complementary
+import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Complementary
 import Mathlib.Analysis.Complex.HasPrimitives
 import Mathlib.Topology.Algebra.Module.Cardinality
 import TauCeti.Analysis.Complex.ParametricIntegralHolomorphy
@@ -13,6 +13,10 @@ import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Recurrences
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.ExpForm
+public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Lower
+import TauCeti.Analysis.SpecialFunctions.Gamma.Order
+public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Upper
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The upper incomplete Gamma function on the logarithmic plane

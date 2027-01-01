@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.Extension
+import TauCeti.Analysis.Sobolev.Wkp.Extension
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The graph norm of extension by zero across an artificial boundary

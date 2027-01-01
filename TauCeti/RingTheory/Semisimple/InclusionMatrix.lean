@@ -9,6 +9,7 @@ public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import TauCeti.RingTheory.CompositionSeries.InclusionMatrix
 import TauCeti.RingTheory.Semisimple.Multiplicity
 import TauCeti.RingTheory.Semisimple.Trace.Basic
+import TauCeti.RingTheory.Semisimple.Schur
 
 /-!
 # Inclusion matrices: uniqueness of trace vectors and spaces of homomorphisms

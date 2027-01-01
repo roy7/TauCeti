@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Kaehler.PBasis
-public import TauCeti.RingTheory.Kaehler.BaseChange
-public import TauCeti.RingTheory.Unramified.LocalRing
+import TauCeti.RingTheory.Kaehler.PBasis
+import TauCeti.RingTheory.Kaehler.BaseChange
+import TauCeti.RingTheory.Unramified.LocalRing
 import TauCeti.FieldTheory.Frobenius.Range
 import TauCeti.LinearAlgebra.LinearMap.Range
 import TauCeti.RingTheory.Derivation.Basic
+public import Mathlib.RingTheory.Unramified.Basic
+public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
+public import Mathlib.FieldTheory.Perfect
 
 /-!
 # Finite differentials and Frobenius degrees

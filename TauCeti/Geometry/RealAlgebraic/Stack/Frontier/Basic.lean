@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Stack.Sectors
+import TauCeti.Geometry.RealAlgebraic.Stack.Sectors
 import TauCeti.Analysis.Analytic.Submanifold.Dimension
 import TauCeti.Order.Fin.Basic
 import TauCeti.Topology.Constructions.Basic
+import TauCeti.Geometry.RealAlgebraic.Stack.Analytic
+public import TauCeti.Analysis.Analytic.Submanifold.Basic
+public import TauCeti.Geometry.RealAlgebraic.Stack.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.Normed.Group.AddTorsor
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Boundary closures and frontier condition for stacks

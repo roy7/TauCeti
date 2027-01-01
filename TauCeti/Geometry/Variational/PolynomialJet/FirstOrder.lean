@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Variational.PolynomialJet.FieldEvaluation
-public import TauCeti.Geometry.Variational.PolynomialJet.NoetherFirst
+import TauCeti.Geometry.Variational.PolynomialJet.NoetherFirst
 import Mathlib.LinearAlgebra.BilinearMap
 import TauCeti.Algebra.MvPolynomial.PDeriv
+public import TauCeti.Geometry.Variational.PolynomialJet.Euler
 
 /-!
 # First-order Lagrangians and the canonical stress tensor

@@ -11,6 +11,8 @@ public import Mathlib.GroupTheory.Index
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic
 public import TauCeti.GroupTheory.Cusp.AutomorphismGroup
 import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.GroupTheory.Subgroup.Centralizer
+import TauCeti.GroupTheory.Commutator.Basic
 
 /-!
 # Chen's obstruction pair `m′_c` and `d′_c`

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.FramedGauge.SmoothDivisor
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.SmoothDivisor
 import TauCeti.Analysis.PDE.Vortex.Divisor.RealCoordinates
+public import TauCeti.Analysis.PDE.Vortex.FramedGauge.SymmetricPower
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.OrbitChart
+public import TauCeti.Analysis.PDE.Vortex.FramedGauge.CoulombGauge
+public import TauCeti.Analysis.PDE.Vortex.Divisor.Normalized
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The field projection onto the moduli space of framed plane vortices

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.Completion
-public import TauCeti.Topology.Algebra.Algebra.Center
-public import TauCeti.Topology.Algebra.LinearTopology
+import TauCeti.Topology.Algebra.Algebra.Center
+import TauCeti.Topology.Algebra.LinearTopology
 
 /-!
 # The center of the completed enveloping algebra at a fixed level

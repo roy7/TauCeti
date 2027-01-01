@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Aut.Basic
+import TauCeti.CategoryTheory.Aut.Basic
 public import TauCeti.CategoryTheory.Sites.Descent.AutomorphismGroup
-public import TauCeti.CategoryTheory.Sites.Descent.PresheafHomMap
+import TauCeti.CategoryTheory.Sites.Descent.PresheafHomMap
 public import TauCeti.CategoryTheory.Sites.Descent.StrongTrans
 
 /-!

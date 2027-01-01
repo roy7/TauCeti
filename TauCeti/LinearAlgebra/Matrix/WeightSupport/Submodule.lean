@@ -9,10 +9,11 @@ public import Mathlib.Algebra.Field.Defs
 public import Mathlib.Algebra.GradedMonoid
 public import Mathlib.Algebra.Module.Submodule.Defs
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-public import TauCeti.LinearAlgebra.Matrix.WeightSupport
+import TauCeti.LinearAlgebra.Matrix.WeightSupport
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.MulVec.Bijective
 import TauCeti.LinearAlgebra.Matrix.Rank.Idempotent
+public import TauCeti.LinearAlgebra.Matrix.RaisesDegree.WeightShift.Basic
 
 /-!
 # The grading of matrices by weights

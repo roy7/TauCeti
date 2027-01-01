@@ -14,6 +14,9 @@ import TauCeti.LinearAlgebra.RootSystem.Weyl.CartanType
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
 import TauCeti.LinearAlgebra.RootSystem.Weyl.ParabolicQuotient
 import TauCeti.LinearAlgebra.RootSystem.Weyl.TypeD.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Algebra.Order.Star.Rat
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The Weyl group of type `E₇` has order `2903040`

@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Topology.Homotopy.Lifting
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Basic
-public import TauCeti.AlgebraicTopology.NotSimplyConnected
+import TauCeti.AlgebraicTopology.NotSimplyConnected
 public import TauCeti.Geometry.Manifold.Instances.KodairaThurston
+import TauCeti.GroupTheory.Abelianization.Basic
 
 /-!
 # The fundamental group and first homology of the Kodaira–Thurston manifold

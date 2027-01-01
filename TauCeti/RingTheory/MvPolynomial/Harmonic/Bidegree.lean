@@ -13,6 +13,7 @@ import TauCeti.Data.Nat.Choose.Basic
 import TauCeti.Data.Finsupp.Weight
 import TauCeti.RingTheory.Binomial
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Harmonic polynomials of bidegree `(p, q)`

@@ -8,6 +8,9 @@ module
 public import TauCeti.LinearAlgebra.BilinearForm.Lagrangian.Basic
 public import TauCeti.LinearAlgebra.QuadraticForm.MaxIsotropic.Basic
 public import TauCeti.LinearAlgebra.QuadraticForm.ScalarExtension
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Quadratic Lagrangians over rings

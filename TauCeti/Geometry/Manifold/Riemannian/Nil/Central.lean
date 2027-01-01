@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Nil.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Nil.Curvature
 import TauCeti.Analysis.Calculus.FDeriv.ConstantDirection
 import Mathlib.Topology.Connected.TotallyDisconnected
+public import TauCeti.Geometry.Manifold.Riemannian.Nil.Basic
 
 /-!
 # Central fibres of isometries of Nil

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Localization.Away.Basic
+import TauCeti.RingTheory.Localization.Away.Basic
+public import Mathlib.RingTheory.Localization.Away.Basic
 
 /-!
 # Localizing away from an element of a common ideal

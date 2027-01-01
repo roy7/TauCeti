@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Bates.Basic
-public import TauCeti.Probability.Distributions.IrwinHall.Support
+import TauCeti.Probability.Distributions.IrwinHall.Support
+import TauCeti.Probability.Distributions.Affine
 
 /-!
 # Support of Bates laws

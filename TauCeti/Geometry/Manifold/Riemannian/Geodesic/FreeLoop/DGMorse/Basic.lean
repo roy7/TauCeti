@@ -8,14 +8,16 @@ module
 public import TauCeti.Geometry.Manifold.IsManifold.Pi
 public import TauCeti.Geometry.Manifold.ModelTransport.Boundaryless
 public import TauCeti.Geometry.Manifold.Morse.DG.Sublevel.Region.Datum
-public import TauCeti.Geometry.Manifold.Morse.Stable.Existence
-public import TauCeti.Geometry.Manifold.RegularValue
+import TauCeti.Geometry.Manifold.Morse.Stable.Existence
+import TauCeti.Geometry.Manifold.RegularValue
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Sublevel
 import TauCeti.Geometry.Manifold.CollapsePoints
 import TauCeti.Geometry.Manifold.Diffeomorph.Pi
 import TauCeti.Geometry.Manifold.ModelTransport.RegularValue
 import TauCeti.Geometry.Manifold.Morse.ModelTransport
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Morse
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Morse data and evaluation maps on the finite approximations of the free loop space

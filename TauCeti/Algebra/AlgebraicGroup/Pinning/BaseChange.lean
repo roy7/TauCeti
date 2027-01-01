@@ -7,7 +7,14 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Pinning.Isomorphism
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent.BaseChange
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Base change of pinnings

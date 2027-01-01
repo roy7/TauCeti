@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Tensor
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Tensor
 public import TauCeti.Topology.VectorBundle.Riemannian.DirectSum
 import TauCeti.Topology.FiberBundle.Prod
 import TauCeti.Topology.VectorBundle.Determinant.Prod
 import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
 import TauCeti.Topology.VectorBundle.RestrictScalars
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Additivity of the first Chern class

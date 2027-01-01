@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.ClosedSubgroup.Criterion
-public import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
+import TauCeti.AlgebraicGeometry.GroupScheme.ClosedSubgroup.Criterion
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.GrpLimits
+import TauCeti.CategoryTheory.Monoidal.Mon
+public import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-!
 # The common kernel of a family of homomorphisms of group schemes

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.RealRoots.Basic
+import TauCeti.Analysis.Polynomial.RealRoots.Basic
 public import Mathlib.Topology.LocallyConstant.Basic
 
 import Mathlib.Data.Finset.Sort
 import TauCeti.Topology.MetricSpace.SeparatedBalls
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Algebra.Polynomial.Roots
 
 /-!
 # Ordered real roots in continuous polynomial families

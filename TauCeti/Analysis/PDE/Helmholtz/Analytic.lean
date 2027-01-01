@@ -12,6 +12,10 @@ public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import TauCeti.Analysis.InnerProductSpace.Harmonic.Analytic
 import TauCeti.Analysis.InnerProductSpace.Laplacian.WithLp
 import TauCeti.Analysis.Normed.Lp.ProdLp
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Real analyticity of Helmholtz solutions

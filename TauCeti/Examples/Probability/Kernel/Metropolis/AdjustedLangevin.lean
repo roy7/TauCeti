@@ -8,6 +8,8 @@ module
 public import TauCeti.Probability.Kernel.Metropolis.AdjustedLangevin
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Examples: the Metropolis-adjusted Langevin algorithm on the line

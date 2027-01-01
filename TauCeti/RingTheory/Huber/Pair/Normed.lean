@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.Pair
-public import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Huber.Normed
 public import Mathlib.RingTheory.Valuation.ValuationSubring
+public import Mathlib.Analysis.Normed.Field.Basic
 
 /-!
 # Rings of integral elements in normed fields

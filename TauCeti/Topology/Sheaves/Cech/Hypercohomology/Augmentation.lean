@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Limits.Constructions.EventuallyConstant
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Augmentation
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Augmentation
 public import TauCeti.Topology.Sheaves.Cech.Hypercohomology
 
 /-!

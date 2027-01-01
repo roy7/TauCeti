@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Eigenvalue
+import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Eigenvalue
 public import TauCeti.NumberTheory.WeilNumber.Prime
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.FieldTheory.IsAlgClosed.Spectrum
 import TauCeti.Algebra.Coalgebra.Comodule.Character
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
+import TauCeti.Algebra.Coalgebra.Comodule.Eigenvalue
+public import Mathlib.LinearAlgebra.Charpoly.Basic
 
 /-!
 # Prime-Weil points of an affine group over `ℚ`

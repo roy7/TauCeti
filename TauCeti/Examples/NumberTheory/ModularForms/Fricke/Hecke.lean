@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Hecke
-public import TauCeti.NumberTheory.ModularForms.Fricke.Hecke
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Hecke
+import TauCeti.NumberTheory.ModularForms.Fricke.Hecke
 public import Mathlib.NumberTheory.MulChar.Lemmas
 import TauCeti.NumberTheory.DirichletCharacter.Basic
 import TauCeti.NumberTheory.DirichletCharacter.Conductor
+public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Normalized
+public import TauCeti.NumberTheory.ModularForms.Fricke.Normalized
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Checks for the Fricke–Hecke commutation law

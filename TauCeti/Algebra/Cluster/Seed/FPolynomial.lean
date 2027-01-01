@@ -15,6 +15,9 @@ import Mathlib.Tactic.Ring
 import TauCeti.Algebra.BigOperators.ZPow
 import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.LinearAlgebra.Matrix.PosPart
+import TauCeti.Algebra.Cluster.Laurent.Specialization
+import TauCeti.Algebra.Cluster.YSeed.Separation
+import TauCeti.Algebra.MonoidAlgebra.Basic
 
 /-!
 # Integral F-polynomials and g-vector factorization

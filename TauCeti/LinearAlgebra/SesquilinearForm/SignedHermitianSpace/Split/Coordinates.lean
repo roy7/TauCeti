@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.PerfectPairing.Basic
-public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Isometry
+import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Isometry
 public import TauCeti.RingTheory.Idempotents.Module.Split
 import TauCeti.LinearAlgebra.Dual.Transpose
+public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Basic
+public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
 
 /-!
 # Dual coordinates on a split Hermitian space

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Basic
-public import TauCeti.RingTheory.GrothendieckRing
+import TauCeti.RingTheory.GrothendieckRing
+import TauCeti.GroupTheory.MonoidLocalization.GrothendieckGroup
+public import Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup
 
 /-!
 # The projection `K₀`-group

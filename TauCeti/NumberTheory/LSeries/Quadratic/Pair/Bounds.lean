@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Bounds
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Bounds
 public import TauCeti.Data.Nat.GCD
 import TauCeti.NumberTheory.LSeries.RiemannZeta.Bounds
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 
 /-!
 # Uniform bounds for the two-character L-function product

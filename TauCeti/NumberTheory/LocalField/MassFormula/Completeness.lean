@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.MassFormula.Main
+import TauCeti.NumberTheory.LocalField.MassFormula.Main
 import TauCeti.NumberTheory.LocalField.MassFormula.Strata
 import TauCeti.RingTheory.Valuation.ValuativeRel.ResidueCard
+public import TauCeti.NumberTheory.LocalField.MassFormula.Representative
+import TauCeti.NumberTheory.LocalField.MassFormula.Orbit
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Certifying completeness by Serre's mass formula

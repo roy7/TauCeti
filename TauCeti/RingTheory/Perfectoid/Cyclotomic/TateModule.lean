@@ -8,8 +8,12 @@ module
 public import Mathlib.LinearAlgebra.Basis.Basic
 public import TauCeti.Algebra.Module.Torsion.TateModule
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.RootSystem
-public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
+import TauCeti.RingTheory.Perfectoid.PreTilt.Map
 import TauCeti.RingTheory.RootsOfUnity.PadicTateTwist
+import TauCeti.RingTheory.Perfectoid.Untilt
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Tate module of the tilt

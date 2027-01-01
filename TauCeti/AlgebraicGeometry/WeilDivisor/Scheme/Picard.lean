@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.CartierDivisor.Picard
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Cartier.Inverse
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.TensorProduct
+import TauCeti.AlgebraicGeometry.CartierDivisor.Picard
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Cartier.Inverse
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.TensorProduct
+import TauCeti.AlgebraicGeometry.LineBundle.RationalTrivialization
+public import TauCeti.AlgebraicGeometry.Modules.RationalEmbedding
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.LineBundle
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.LinearEquivalence
+import TauCeti.AlgebraicGeometry.Scheme.Regular
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Every line bundle on a curve is the sheaf of a Weil divisor

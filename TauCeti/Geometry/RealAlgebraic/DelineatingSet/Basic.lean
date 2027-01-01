@@ -9,6 +9,8 @@ public import Mathlib.Algebra.MvPolynomial.Equiv
 public import Mathlib.Algebra.Polynomial.Roots
 public import TauCeti.Geometry.RealAlgebraic.Stack.Basic
 public import TauCeti.RingTheory.MvPolynomial.OrderAt
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Delineating sets over a point

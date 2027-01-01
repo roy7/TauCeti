@@ -8,9 +8,12 @@ module
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
-public import TauCeti.Combinatorics.ElectricalNetwork.EquilibriumHittingTime
+import TauCeti.Combinatorics.ElectricalNetwork.EquilibriumHittingTime
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.Capacity
 import TauCeti.Examples.Combinatorics.ElectricalNetwork.Thomson
+public import TauCeti.Probability.MarkovChain.MeanHittingTime.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Mean hitting times on a weighted triangle

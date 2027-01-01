@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.ClassicalSolution
-public import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Potential
+import TauCeti.Analysis.PDE.ClassicalSolution
+import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Potential
 import TauCeti.Analysis.PDE.PoissonIntegral.Ball
+public import TauCeti.Analysis.PDE.DirichletProblem
+public import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Convolution
 
 /-!
 # The Dirichlet problem on a ball via the Newtonian potential

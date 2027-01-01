@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.Limit.PullbackEquivalence
+import TauCeti.AlgebraicTopology.Quasicategory.Limit.PullbackEquivalence
 import TauCeti.AlgebraicTopology.Quasicategory.Limit.EquivalenceSquare
 import TauCeti.AlgebraicTopology.Quasicategory.Limit.Pasting
+public import TauCeti.AlgebraicTopology.Quasicategory.Stable
 
 /-!
 # Geometric setups

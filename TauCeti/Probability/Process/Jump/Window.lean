@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.StronglyMeasurable.Basic
-public import TauCeti.Topology.Order.Cadlag.GridSum
+import TauCeti.Topology.Order.Cadlag.GridSum
 import Mathlib.MeasureTheory.Constructions.Polish.StronglyMeasurable
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.ContinuousLimit
 import TauCeti.Topology.Order.Cadlag.Jumps

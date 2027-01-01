@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Subgradient.Image
-public import TauCeti.Analysis.Convex.Differentiability
+import TauCeti.Analysis.Convex.Subgradient.Image
+import TauCeti.Analysis.Convex.Differentiability
 public import Mathlib.Analysis.InnerProductSpace.Positive
 import TauCeti.Algebra.BigOperators.Field
 import TauCeti.Algebra.Order.Archimedean.Basic
@@ -15,6 +15,12 @@ import TauCeti.Analysis.Calculus.SecondOrderExpansion
 import TauCeti.Analysis.InnerProductSpace.LinearApproximation
 import TauCeti.Analysis.Calculus.Sard.EqualDimension
 import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+public import TauCeti.Analysis.Convex.Subdifferential.Basic
+import TauCeti.Analysis.Calculus.Rademacher
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+import TauCeti.Analysis.Convex.Measure
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # Alexandrov's theorem: convex functions are twice differentiable almost everywhere

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.FractionalIdeal.Extended
 public import TauCeti.RingTheory.DedekindDomain.Factorization
-public import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+import TauCeti.RingTheory.DedekindDomain.PrimesAbove
 public import Mathlib.RingTheory.RamificationInertia.Ramification
 
 /-!

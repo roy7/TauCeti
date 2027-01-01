@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.QuotientGroup
-public import TauCeti.Algebra.Homology.BalancedTor.Cyclic
-public import TauCeti.LinearAlgebra.Matrix.UpperTriangular.OffDiagonalIdeal
+import TauCeti.Algebra.Homology.BalancedTor.Cyclic
+import TauCeti.LinearAlgebra.Matrix.UpperTriangular.OffDiagonalIdeal
 
 import Mathlib.Algebra.Group.Subgroup.ZPowers.Lemmas
 import TauCeti.Data.ZMod.Quotient.Group
 import TauCeti.RingTheory.Flat.Balanced.Dimension
 import TauCeti.RingTheory.Ideal.Span.Basic
+public import TauCeti.Algebra.Homology.BalancedTor.Basic
+public import Mathlib.LinearAlgebra.Matrix.Block
 
 /-!
 # First computations of `Tor` over a ring

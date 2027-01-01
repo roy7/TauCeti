@@ -9,10 +9,11 @@ public import Mathlib.Algebra.CharP.Two
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.LinearAlgebra.Matrix.ToLin
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 public import TauCeti.Algebra.Homology.Periodic.Shift
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.Algebra.Homology.Periodic.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Basic
 
 /-!
 # Exactness and shifts of periodic complexes of modules

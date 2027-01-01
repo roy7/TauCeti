@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.SpectralSequence
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.ZeroCell
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.ZeroCell
 public import TauCeti.Geometry.Manifold.Morse.DG.Fibration
+import TauCeti.Topology.CWComplex.Classical.Zero
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The index spectral sequence of the DG Morse complex and the Serre spectral sequence

@@ -8,9 +8,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.Basic
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Module
+import TauCeti.AlgebraicGeometry.IdealSheaf.Module
 public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Basic
-public import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
+import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
 import TauCeti.AlgebraicGeometry.Cohomology.SectionsQuotient.Basic
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.CanonicalSection
 import TauCeti.AlgebraicGeometry.IdealSheaf.ResidueField
@@ -18,6 +18,7 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Sequence
 import TauCeti.AlgebraicGeometry.LineBundle.Affine.Nonvanishing
 import TauCeti.Topology.Sets.Opens
 import TauCeti.Topology.Sheaves.Presheaf
+import Mathlib.AlgebraicGeometry.Morphisms.Finite
 
 /-!
 # Global generation from vanishing first cohomology

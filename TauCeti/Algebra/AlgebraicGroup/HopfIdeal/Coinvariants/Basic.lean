@@ -14,6 +14,7 @@ import Mathlib.RingTheory.Flat.Equalizer
 import TauCeti.Algebra.HopfAlgebra.Antipode
 import TauCeti.LinearAlgebra.TensorProduct.Intersection
 import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.Algebra.Coalgebra.Convolution
 
 /-!
 # Coinvariants of a Hopf ideal

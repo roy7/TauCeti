@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Isoperimetric
-public import TauCeti.MeasureTheory.Integral.Circle.LIntegral
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Isoperimetric
+import TauCeti.MeasureTheory.Integral.Circle.LIntegral
 import Mathlib.MeasureTheory.Integral.Bochner.Set
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Boundary control of finite energy on a punctured disc

@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Billiard.PolygonalTable.FiniteReflections
+import TauCeti.Dynamics.Billiard.PolygonalTable.FiniteReflections
+public import TauCeti.Dynamics.Billiard.PolygonalTable.Trajectory
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Time shift and time reversal of polygonal billiard trajectories

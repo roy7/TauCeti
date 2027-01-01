@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution
-public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Integral
-public import TauCeti.GroupTheory.Coset.Basic
+import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution
+import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Integral
+import TauCeti.GroupTheory.Coset.Basic
 public import TauCeti.RepresentationTheory.HeckeAlgebra.FunctionAlgebra
-public import TauCeti.RepresentationTheory.HeckeAlgebra.GelfandTrick
+import TauCeti.RepresentationTheory.HeckeAlgebra.GelfandTrick
 public import TauCeti.RepresentationTheory.Smooth.Hecke.Action
 import TauCeti.RepresentationTheory.HeckeOperator.Integral
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Convolution and the integrated action at a compact open level

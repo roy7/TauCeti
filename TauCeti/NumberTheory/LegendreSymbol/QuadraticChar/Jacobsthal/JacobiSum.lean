@@ -14,6 +14,7 @@ import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.NumberTheory.JacobiSum.Basic
 import TauCeti.NumberTheory.LegendreSymbol.QuadraticChar.Basic
 import TauCeti.NumberTheory.MulChar.Orthogonality
+import TauCeti.NumberTheory.MulChar.Basic
 
 /-!
 # The Jacobi-sum expansions of the Jacobsthal sums

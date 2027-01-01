@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.AdjoinRoot
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Basic
+import TauCeti.RingTheory.Polynomial.Cyclotomic.AdjoinRoot
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Basic
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Reexpansion
 import TauCeti.RingTheory.AdicCompletion.Algebra
 import TauCeti.RingTheory.Jacobson.Basic
@@ -15,6 +15,9 @@ import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Comaximal
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Naturality
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.MixedAdic
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Separable
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Map
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Taylor expansions of the Habiro ring over a `p`-adically complete ring

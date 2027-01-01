@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Topology.FiberBundle.Principal.Basic
 public import TauCeti.Topology.FiberBundle.Principal.Equiv
-public import TauCeti.Topology.FiberBundle.Trivialization
+import TauCeti.Topology.FiberBundle.Trivialization
 public import TauCeti.Topology.VectorBundle.Trivialization
 public import Mathlib.Topology.ContinuousMap.Algebra
 

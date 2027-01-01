@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Normal.SubgroupWeights
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.BaseChange
+public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
 
 /-!
 # Fixed vectors of a closed subgroup under base change

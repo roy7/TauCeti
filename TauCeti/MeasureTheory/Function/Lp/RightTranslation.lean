@@ -7,8 +7,11 @@ module
 
 public import Mathlib.MeasureTheory.Function.LpSpace.DomAct.Continuous
 public import TauCeti.MeasureTheory.Function.Lp.LeftTranslation
-public import TauCeti.MeasureTheory.Function.StronglyMeasurable.InnerRegular
-public import TauCeti.MeasureTheory.Group.ModularCharacter
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.InnerRegular
+import TauCeti.MeasureTheory.Group.ModularCharacter
+public import Mathlib.MeasureTheory.Group.ModularCharacter
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Right translation on `Lᵖ` of a locally compact group

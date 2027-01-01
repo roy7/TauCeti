@@ -10,6 +10,9 @@ import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 import TauCeti.Analysis.InnerProductSpace.RelativeNormBound
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Sqrt.Basic
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import TauCeti.Analysis.InnerProductSpace.Gram.Factor
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.RealAlgebra
 
 /-!
 # The polar decomposition of a bounded operator

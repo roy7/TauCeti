@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.ResidueDegree
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.Ramification
+import TauCeti.NumberTheory.Multiquadratic.ResidueDegree
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.Ramification
 import Mathlib.RingTheory.Localization.NumDen
 import TauCeti.Algebra.Algebra.Equiv
 import TauCeti.Algebra.CharZero.IntCast
@@ -19,6 +19,12 @@ import TauCeti.NumberTheory.Multiquadratic.SquareClass.Rational
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
 import TauCeti.NumberTheory.NumberField.Inertia
 import TauCeti.NumberTheory.RamificationInertia.Galois
+import TauCeti.NumberTheory.Multiquadratic.Galois.Kummer
+import TauCeti.NumberTheory.Multiquadratic.SquareClass.Basic
+import TauCeti.NumberTheory.NumberField.Frobenius
+public import Mathlib.RingTheory.RamificationInertia.Inertia
+public import Mathlib.NumberTheory.NumberField.Basic
+public import Mathlib.RingTheory.RamificationInertia.Ramification
 
 /-!
 # The decomposition law above `2` in a multiquadratic field

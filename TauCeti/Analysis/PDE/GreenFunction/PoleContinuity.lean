@@ -12,6 +12,9 @@ import TauCeti.Analysis.PDE.FundamentalSolution.Planar.DistributionalLaplacian
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.Lp.Translation
 import TauCeti.Topology.Algebra.Indicator
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Analysis.Normed.Module.Ball
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # Continuity in `L¹` of the Green kernel of a ball in its pole

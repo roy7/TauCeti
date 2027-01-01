@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.SymbolCandidate.Basic
-public import TauCeti.FieldTheory.FunctionField.Divisor.TameReciprocity.Basic
+import TauCeti.FieldTheory.FunctionField.Divisor.TameReciprocity.Basic
 import TauCeti.FieldTheory.FunctionField.Divisor.TameReciprocity.General
+public import TauCeti.FieldTheory.FunctionField.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Reciprocity for symbol candidates, and the last rational place

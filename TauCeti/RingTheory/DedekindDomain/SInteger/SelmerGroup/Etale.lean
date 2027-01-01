@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.SInteger.SelmerGroup.Basic
+import TauCeti.RingTheory.DedekindDomain.SInteger.SelmerGroup.Basic
+import TauCeti.RingTheory.DedekindDomain.SInteger.ClassGroup
+import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
+public import Mathlib.RingTheory.DedekindDomain.SelmerGroup
+public import Mathlib.RingTheory.ClassGroup.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Selmer groups of a finite etale algebra

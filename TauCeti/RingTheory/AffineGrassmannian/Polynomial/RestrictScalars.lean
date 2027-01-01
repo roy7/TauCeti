@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdjoinRoot.Comp
+import TauCeti.RingTheory.AdjoinRoot.Comp
 public import TauCeti.RingTheory.AffineGrassmannian.Polynomial.DiagonalLattice
 import Mathlib.Algebra.Divisibility.Prod
 import Mathlib.LinearAlgebra.Lagrange
 import TauCeti.Logic.Equiv.Fin.Basic
 import TauCeti.Logic.Equiv.Fin.Rotate
 import TauCeti.RingTheory.AdjoinRoot.ChineseRemainder
+import TauCeti.RingTheory.AdjoinRoot.Basic
 
 /-!
 # Restriction of scalars for polynomial windows

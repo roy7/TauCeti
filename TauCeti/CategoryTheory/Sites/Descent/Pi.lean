@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Sites.Descent.IsStack
 public import TauCeti.CategoryTheory.Bicategory.Functor.Pi
 public import TauCeti.CategoryTheory.Pi.Basic
-import TauCeti.CategoryTheory.Functor.Basic
+public import TauCeti.CategoryTheory.Functor.Basic
 
 /-!
 # Products of stacks

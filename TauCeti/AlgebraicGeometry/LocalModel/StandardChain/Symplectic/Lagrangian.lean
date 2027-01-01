@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
-public import TauCeti.AlgebraicGeometry.Grassmannian.Isotropic.Basic
+import TauCeti.AlgebraicGeometry.Grassmannian.Isotropic.Basic
 public import TauCeti.AlgebraicGeometry.LocalModel.StandardChain.Symplectic.Basic
 import TauCeti.AlgebraicGeometry.Grassmannian.Isotropic.Smooth
 import TauCeti.AlgebraicGeometry.Grassmannian.Smooth
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
 import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # The symplectic incidence scheme of a single self-dual lattice

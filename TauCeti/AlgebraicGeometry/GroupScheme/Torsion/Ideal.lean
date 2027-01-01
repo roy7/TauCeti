@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Subobject.Lattice
-public import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Family
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Family
 public import TauCeti.AlgebraicGeometry.GroupScheme.Separated
 public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Basic
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp.Torsion
-public import TauCeti.CategoryTheory.Preadditive.Endomorphism
+import TauCeti.CategoryTheory.Preadditive.Endomorphism
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
 
 /-!
 # Kernels of ideals of a ring acting on a commutative group scheme

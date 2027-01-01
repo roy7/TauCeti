@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Probability.RandomRecursiveTree.Growth
 public import TauCeti.Probability.Distributions.PoissonBinomial.Basic
-public import TauCeti.Probability.GeneratingFunction
+import TauCeti.Probability.GeneratingFunction
 
 /-!
 # The depth of the latest vertex of a random recursive tree

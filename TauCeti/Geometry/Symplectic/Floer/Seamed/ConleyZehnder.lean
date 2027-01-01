@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Action
+import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Symplectic.Floer.Seamed.Action
-public import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder.MappingTorus
+import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder.MappingTorus
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.ChernNumber
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Refl
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Refl
 public import TauCeti.Topology.PathSpace.Seamed.Component
+public import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder.Cylinder
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Conley–Zehnder index on the universal cover of seamed paths

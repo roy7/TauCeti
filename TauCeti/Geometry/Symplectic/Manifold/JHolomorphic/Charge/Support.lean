@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.Disc
+import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.Disc
 public import TauCeti.Geometry.Symplectic.Manifold.LimitZeroCharge
+public import Mathlib.MeasureTheory.Measure.Hausdorff
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The support of a positive cohomology assignment is determined by its charges

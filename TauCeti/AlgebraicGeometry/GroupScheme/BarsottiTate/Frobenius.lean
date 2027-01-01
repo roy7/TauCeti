@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.GroupScheme.BarsottiTate.Hom
 public import TauCeti.AlgebraicGeometry.GroupScheme.FiniteFlat.Frobenius
 import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Frobenius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Relative Frobenius of Barsotti–Tate groups

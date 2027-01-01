@@ -11,6 +11,7 @@ import Mathlib.Combinatorics.SimpleGraph.Coloring.Constructions
 import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
 import TauCeti.Order.Dilworth.Basic
 import TauCeti.Order.KrullDimension
+import TauCeti.Combinatorics.SimpleGraph.Maps
 
 /-!
 # Comparability graphs are perfect

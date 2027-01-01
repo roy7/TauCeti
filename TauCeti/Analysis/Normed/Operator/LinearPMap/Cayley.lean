@@ -9,8 +9,10 @@ public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.Tactic.LinearCombination
 public import Mathlib.Tactic.Module
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Intertwining
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Intertwining
 import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SpectralMapping
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Intertwining
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
 
 /-!
 # The Cayley transform of a partial linear map

@@ -6,12 +6,18 @@ Authors: Codex
 module
 
 public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.HopfBaseChange
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.HopfBaseChange
 import Mathlib.RingTheory.FiniteStability
 import TauCeti.Algebra.AlgebraicGroup.Representation.Coinvariants
 import TauCeti.Algebra.AlgebraicGroup.Representation.Normal.EquivariantHom
 import TauCeti.Algebra.AlgebraicGroup.Representation.Normal.FamilyInvariant
 import TauCeti.Algebra.AlgebraicGroup.Representation.Normal.WeightSumStabilizer
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Quotient
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Exact kernels of normal affine quotient projections

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.ParameterDerivative
+import TauCeti.Analysis.PDE.Vortex.ParameterDerivative
 import TauCeti.Analysis.PDE.Vortex.ParameterDerivative.Adjoint.IteratedDeriv
 import TauCeti.Analysis.PDE.Vortex.ParameterDerivative.Adjoint.Sobolev
 import TauCeti.Analysis.PDE.Vortex.ParameterDerivative.ZeroCentred
@@ -13,6 +13,14 @@ import TauCeti.MeasureTheory.Function.L2Space.ExpWeight
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.Restrict
 import TauCeti.MeasureTheory.Measure.Restrict
+import TauCeti.Analysis.PDE.Vortex.ParameterDerivative.Splitting
+import TauCeti.Analysis.PDE.Vortex.WindowEstimate
+import TauCeti.Analysis.PDE.Vortex.Fredholm
+public import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.SoftMin
+public import TauCeti.Analysis.PDE.Vortex.Sobolev.Realization
+public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
+public import TauCeti.Analysis.Complex.ZeroMultiplicity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weighted Sobolev estimates centred on the zeros for the adjoint vortex right inverses

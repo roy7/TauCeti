@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Geometry.MeasureTheory.Varifold.Circle
-public import TauCeti.Geometry.MeasureTheory.Varifold.ConvexHull
+import TauCeti.Geometry.MeasureTheory.Varifold.ConvexHull
 public import TauCeti.Geometry.MeasureTheory.Varifold.LineVarifold
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import TauCeti.Analysis.Distribution.TestFunction.Divergence
@@ -14,6 +14,8 @@ import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Examples.Geometry.MeasureTheory.Varifold.Weight
 import TauCeti.MeasureTheory.Function.AreaFormula.Circle
 import TauCeti.MeasureTheory.Measure.Support
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # Checks for the convex hull property of stationary varifolds

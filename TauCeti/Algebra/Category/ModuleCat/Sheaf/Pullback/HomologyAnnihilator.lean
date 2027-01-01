@@ -7,9 +7,15 @@ module
 
 public import Mathlib.Algebra.Homology.Embedding.CochainComplex
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Ideal.Annihilator
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Stalk
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Stalk
 import TauCeti.Algebra.Homology.HomologicalComplex.Projective.NullHomotopic
 import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Germ
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+public import Mathlib.Algebra.Module.Projective
 
 /-!
 # Annihilators of homology under pullback

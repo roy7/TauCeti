@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Real.Basic
-public import TauCeti.Geometry.Neuromanifold.Transport
+import TauCeti.Geometry.Neuromanifold.Transport
 
 import Mathlib.Tactic.NormNum
+public import TauCeti.Geometry.Neuromanifold.Basic
 
 /-!
 # Examples: transport of parameter equivalence need not be reflected

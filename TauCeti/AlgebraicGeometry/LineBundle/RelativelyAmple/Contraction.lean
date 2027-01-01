@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple
 import TauCeti.AlgebraicGeometry.Descent.Contraction.Basic
 import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus.Pullback
 import TauCeti.AlgebraicGeometry.Morphisms.Epi
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Contractions and relatively ample classes

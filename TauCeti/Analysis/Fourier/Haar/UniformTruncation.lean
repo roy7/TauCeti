@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Haar.UMDBound
+import TauCeti.Analysis.Fourier.Haar.UMDBound
 import TauCeti.Analysis.Convolution.Young
+import TauCeti.Analysis.Fourier.Haar.HilbertBound
+public import TauCeti.Analysis.Fourier.Haar.Truncation
+import TauCeti.MeasureTheory.Function.Lp.Convolution.LogarithmicAverage
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Basic
+public import TauCeti.MeasureTheory.Function.Lp.Convolution.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Uniform bounds for annular Hilbert integrals

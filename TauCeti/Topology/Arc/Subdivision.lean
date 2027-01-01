@@ -8,6 +8,8 @@ module
 public import Mathlib.Data.Set.Finite.Lattice
 public import TauCeti.Topology.Arc.Basic
 import Mathlib.Data.Set.Card
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Cutting arcs and Jordan curves at finitely many points

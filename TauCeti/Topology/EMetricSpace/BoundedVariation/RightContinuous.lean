@@ -11,6 +11,7 @@ public import Mathlib.Topology.Order.Cadlag
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Order.Interval.Set.Subdivision
 import TauCeti.Topology.EMetricSpace.VariationOnFromTo
+import TauCeti.Topology.EMetricSpace.BoundedVariation
 
 /-!
 # Variation of right-continuous functions

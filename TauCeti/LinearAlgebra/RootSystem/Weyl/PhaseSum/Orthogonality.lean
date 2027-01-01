@@ -10,6 +10,8 @@ import TauCeti.Algebra.Group.AddChar.Order
 import TauCeti.Algebra.Group.AddChar.Quotient
 import TauCeti.Algebra.Group.AddSubgroup.CharacterAnnihilator
 import TauCeti.GroupTheory.Coset.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.RootSystem.InvariantForm.Basic
 
 /-!
 # Orthogonality of the Weyl alternating phase sums

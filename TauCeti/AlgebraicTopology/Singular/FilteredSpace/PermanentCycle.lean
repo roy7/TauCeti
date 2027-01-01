@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.PermanentCycle
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.PermanentCycle
 public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Basic
 
 /-!

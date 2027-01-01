@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.OneJet.Cartan
+import TauCeti.Geometry.Contact.OneJet.Cartan
 public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Cartan.Splitting
 import TauCeti.Geometry.Contact.OneJet.Levi
 import TauCeti.Geometry.Manifold.Distribution.Levi
 import TauCeti.Geometry.Manifold.VectorBundle.ZeroSection
+public import TauCeti.Geometry.Contact.Distribution
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The twisted one-jet model of a connection on a real line bundle

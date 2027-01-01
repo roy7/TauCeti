@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.Free
 public import TauCeti.AlgebraicGeometry.RelativeSpec.Graded
-public import TauCeti.CategoryTheory.Equivalence.Trans
+import TauCeti.CategoryTheory.Equivalence.Trans
+public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 
 /-!
 # Linear schemes over a scheme

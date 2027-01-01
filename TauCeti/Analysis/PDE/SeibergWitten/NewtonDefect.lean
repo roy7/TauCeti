@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DifferentialForm.Newton.Remainder
+import TauCeti.Analysis.Calculus.DifferentialForm.Newton.Remainder
 public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
 import TauCeti.Analysis.Calculus.DifferentialForm.Regularity
 import TauCeti.Analysis.Normed.Module.Alternating.Basic
 import TauCeti.Analysis.Normed.Module.Alternating.Bilinear
+public import TauCeti.RingTheory.Polynomial.PrescribedPowerSums
+public import TauCeti.Analysis.Calculus.DifferentialForm.SliceMoment
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The anti-invariant part of the cutoff current and the Newton defects of its slices

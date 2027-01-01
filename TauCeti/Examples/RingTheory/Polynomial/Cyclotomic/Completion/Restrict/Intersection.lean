@@ -12,6 +12,15 @@ import TauCeti.RingTheory.Localization.Int
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Comaximal
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Image
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
+public import Mathlib.Algebra.Ring.Parity
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Injective
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Expand
+import TauCeti.Algebra.Polynomial.HasseDeriv
+import TauCeti.Algebra.Polynomial.Roots
+import TauCeti.Algebra.Order.Floor.Semifield
+import TauCeti.Algebra.Polynomial.Taylor
+import TauCeti.Algebra.Ring.Semireal
 
 /-!
 # Checks for the intersection of the divisor completions

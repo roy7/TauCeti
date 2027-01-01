@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.CoordinateDeriv
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Complexification
-public import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Basic
+import TauCeti.Analysis.Calculus.CoordinateDeriv
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Complexification
+import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Basic
 public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
 public import TauCeti.MeasureTheory.Function.LpSection.Dense
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2.Real
@@ -15,6 +15,9 @@ import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.WithFiberMet
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.MeasureTheory.Function.LpSection.BundleMap
 import TauCeti.Topology.VectorBundle.Riemannian.WithFiberMetric.Isometry
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Section
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Elliptic regularity in the fibre norms of a Riemannian bundle

@@ -7,9 +7,14 @@ module
 
 public import Mathlib.CategoryTheory.Action.Concrete
 public import Mathlib.CategoryTheory.Whiskering
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Monodromy.Equivalence
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Monodromy.Equivalence
 public import TauCeti.CategoryTheory.Action.Transitive
 public import TauCeti.CategoryTheory.Groupoid.SingleObj
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Reconstruction
+import TauCeti.Topology.Covering.Monodromy.Full
+public import TauCeti.Topology.Covering.Monodromy.Basic
+public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
 
 /-!
 # Covering spaces are classified by fundamental-group sets

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Companion.Basic
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Presentation
+import TauCeti.Algebra.Category.FrobeniusModuleCat.CyclicVector
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Cyclic presentations of companion systems

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Exchange.Pairs
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.CriticalPair.Ratio
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The product `Γ_j` of the L-values of the three exchanges

@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.Module.ZLattice.Family.LogGauge.Regluing
 import Mathlib.Geometry.Manifold.Algebra.Structures
 import TauCeti.Analysis.SpecialFunctions.Complex.Log.Deriv
+public import TauCeti.Algebra.Module.ZLattice.Family.Gauge
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 
 /-!
 # Changing the lattice vector of a logarithmic gauge

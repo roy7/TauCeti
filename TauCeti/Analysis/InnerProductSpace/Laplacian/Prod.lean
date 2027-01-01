@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.Calculus.SecondDerivative
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
 
 /-!
 # The Laplacian in one variable of a function on a product

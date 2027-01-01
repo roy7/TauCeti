@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.TensorProduct.Restricted.Polydisc
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
 public import Mathlib.LinearAlgebra.Matrix.Rank
 public import Mathlib.Topology.Algebra.TopologicallyNilpotent
 

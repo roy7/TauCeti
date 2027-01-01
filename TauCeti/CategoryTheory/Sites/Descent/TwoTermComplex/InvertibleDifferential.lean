@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Bicategory.Functor.Pi
-public import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Picard
+import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Picard
+public import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Stack
 
 /-!
 # The stack `h¹/h⁰` of a two-term complex with invertible differential

@@ -5,11 +5,14 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.LipschitzDomain.OuterNormal
+import TauCeti.Analysis.BoundedVariation.LipschitzDomain.OuterNormal
 public import TauCeti.Analysis.PDE.Stokes.CoordinateFree
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.InnerProductSpace.Positive
 import TauCeti.Topology.Algebra.Module.Trace
+public import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # Boundary work and Lorentz reciprocity on bounded Lipschitz domains

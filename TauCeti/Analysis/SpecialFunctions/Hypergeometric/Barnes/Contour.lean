@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Contour.Residue.Basic
 public import TauCeti.Analysis.SpecialFunctions.Gamma.Order
-public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.MellinBarnes
+import TauCeti.Analysis.SpecialFunctions.Hypergeometric.MellinBarnes
 import Mathlib.Analysis.Meromorphic.Complex
 import TauCeti.Analysis.Contour.ConnectorLimit
 import TauCeti.Analysis.Contour.Residue.ChangeOfVariables
@@ -19,6 +19,8 @@ import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Vertical
 import TauCeti.Analysis.SpecialFunctions.Gamma.Vertical.Affine
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.MeasureTheory.Integral.Exp.Decay
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Barnes's integral over a separating contour

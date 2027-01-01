@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Entropy.Pressure.Flow.LowerGibbs
-public import TauCeti.Examples.Dynamics.Entropy.Flow.Basic
+import TauCeti.Examples.Dynamics.Entropy.Flow.Basic
 public import Mathlib.Analysis.Fourier.AddCircle
 import TauCeti.MeasureTheory.Measure.AddCircle
+public import TauCeti.Topology.Instances.AddCircle.Flow
 
 /-!
 # Worked examples: the lower Gibbs property for flows

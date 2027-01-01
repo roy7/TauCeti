@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Fppf.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
 public import TauCeti.CategoryTheory.Sites.CosetSheaf.Basic
+public import TauCeti.Algebra.Category.CommAlgCat.Fppf
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
 
 /-!
 # Fppf homogeneous quotients

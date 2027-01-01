@@ -10,6 +10,9 @@ public import Mathlib.Topology.Algebra.Group.Units
 public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.MultHaar
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.BorelSpace
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Basic
+import TauCeti.MeasureTheory.Constructions.Polish.Units
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The archimedean factor of the Haar measure on the ideles

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Infinitary.CodedConnectives
+import TauCeti.ModelTheory.Infinitary.CodedConnectives
 public import TauCeti.ModelTheory.Interpolation.PCClass
 public import TauCeti.ModelTheory.RelationalConfiguration.QueryCode
 public import TauCeti.ModelTheory.RelationalConfiguration.Structure
+import TauCeti.ModelTheory.LanguageMap
 
 /-!
 # The PC sentence of a tree

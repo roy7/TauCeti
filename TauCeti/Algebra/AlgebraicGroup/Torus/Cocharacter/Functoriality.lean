@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.Functoriality
+import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.Functoriality
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Cocharacter.Basic
-public import TauCeti.RepresentationTheory.GaloisLattice.Dual
+import TauCeti.RepresentationTheory.GaloisLattice.Dual
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Finite
+public import TauCeti.RepresentationTheory.GaloisLattice.Basic
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Continuous
 
 /-!
 # The cocharacter-lattice functor of tori

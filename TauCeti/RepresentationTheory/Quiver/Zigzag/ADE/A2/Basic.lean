@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Admissible
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Admissible
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.ADE.Basic
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.ArrowIdealPresentation
+import TauCeti.RepresentationTheory.Quiver.Zigzag.ArrowIdealPresentation
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.CartanMatrix
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Radical
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Center
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Dimension
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The zigzag algebra of `A₂`

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.ExteriorPower
-public import TauCeti.Analysis.InnerProductSpace.Positive.SquareRoot
+import TauCeti.Analysis.InnerProductSpace.Positive.SquareRoot
 import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
+public import Mathlib.Analysis.InnerProductSpace.Positive
 
 /-!
 # Adjoints and positivity of exterior powers of linear maps

@@ -7,12 +7,12 @@ module
 
 public import TauCeti.Algebra.Homology.Contraction.Linear.Basic
 public import TauCeti.Algebra.Homology.DG.Coalgebra.Cobar.Augmentation
-public import TauCeti.LinearAlgebra.TensorAlgebra.Projection
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Coassoc
-public import TauCeti.LinearAlgebra.TensorCoalgebra.GradedCoderivation
+import TauCeti.LinearAlgebra.TensorAlgebra.Projection
+import TauCeti.LinearAlgebra.TensorCoalgebra.Coassoc
+import TauCeti.LinearAlgebra.TensorCoalgebra.GradedCoderivation
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Grading
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Primitives
-public import TauCeti.LinearAlgebra.TensorPower.Basic
+import TauCeti.LinearAlgebra.TensorCoalgebra.Primitives
+import TauCeti.LinearAlgebra.TensorPower.Basic
 import TauCeti.LinearAlgebra.TensorAlgebra.Basic
 
 /-!

@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Group.AddChar
 public import Mathlib.Algebra.Group.Equiv.TypeTags
 public import Mathlib.Algebra.Ring.Prod
-public import TauCeti.Algebra.Group.Prod
+import TauCeti.Algebra.Group.Prod
 
 /-!
 # Additive characters of a product

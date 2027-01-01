@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Horizontal.Top
-public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing.Duality
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Horizontal.Top
+import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing.Duality
+public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.TopOrdinal
+public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Negative
+public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing
+public import TauCeti.AlgebraicTopology.SimplexCategory.CutDuality
 
 /-!
 # Negative-to-positive horizontal composition via interval gluing

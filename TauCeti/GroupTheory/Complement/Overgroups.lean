@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Complement
-public import TauCeti.Algebra.Group.Subgroup.ModularLaw
-public import TauCeti.Algebra.Group.Subgroup.Normalizer
+import TauCeti.Algebra.Group.Subgroup.ModularLaw
+import TauCeti.Algebra.Group.Subgroup.Normalizer
 
 /-!
 # Subgroups containing a complement of a normal subgroup

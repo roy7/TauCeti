@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.NondegenerateRankZero.Manifold
-public import TauCeti.Geometry.Symplectic.Hamiltonian.SingularPoint
+import TauCeti.Geometry.Symplectic.Hamiltonian.SingularPoint
 public import TauCeti.Geometry.Symplectic.Hamiltonian.SingularPoint.Williamson
 import TauCeti.Geometry.Manifold.MFDeriv.IsInvertible
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Nondegenerate points of positive rank on symplectic manifolds and their Williamson types

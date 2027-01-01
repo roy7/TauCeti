@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Billiard.PolygonalTable.InteriorAngle
-public import TauCeti.Analysis.Complex.Rectangle
+import TauCeti.Analysis.Complex.Rectangle
 import TauCeti.Analysis.Complex.PlaneSeparation.Convex
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # A polygonal billiard table with a flat vertex

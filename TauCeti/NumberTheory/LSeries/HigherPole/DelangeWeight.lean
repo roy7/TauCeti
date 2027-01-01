@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Basic
+import Mathlib.Analysis.Calculus.ParametricIntervalIntegral
 
 /-!
 # Delange's polynomial weight

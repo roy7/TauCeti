@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.SumFormula
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.SumFormula
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.Hilbert.Invariant
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.InvariantSum
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.RingTheory.Henselian.Basic
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Hilbert reciprocity

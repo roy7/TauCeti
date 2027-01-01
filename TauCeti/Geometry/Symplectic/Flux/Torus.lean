@@ -6,15 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Torus
-public import TauCeti.Geometry.Manifold.DeRham.IntegralLattice.Torus
-public import TauCeti.Geometry.Manifold.DeRham.Torus
-public import TauCeti.Geometry.Symplectic.Flux
-public import TauCeti.Geometry.Symplectic.Flux.Endpoint
+import TauCeti.Geometry.Manifold.DeRham.IntegralLattice.Torus
+import TauCeti.Geometry.Manifold.DeRham.Torus
+import TauCeti.Geometry.Symplectic.Flux
+import TauCeti.Geometry.Symplectic.Flux.Endpoint
 public import TauCeti.Geometry.Symplectic.Flux.Hamiltonian
 import Mathlib.Geometry.Manifold.Algebra.Structures
 import Mathlib.Topology.Covering.AddCircle
 import TauCeti.Geometry.Manifold.Instances.AddCircle.Lift
 import TauCeti.Geometry.Manifold.DeRham.AddCircle
+public import TauCeti.Geometry.Manifold.DeRham.HomologyPeriod.Torus
+public import TauCeti.Geometry.Manifold.DeRham.IntegralLattice
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Pi
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The flux of the translations and shears of a torus, and the flux group of the two-torus

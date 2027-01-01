@@ -6,9 +6,9 @@ Authors: Claude, Codex
 module
 
 public import TauCeti.Probability.Distributions.LKJ.Basic
-public import TauCeti.Analysis.Matrix.PartialCorrelation.Basic
-public import TauCeti.Probability.Distributions.Beta.Symmetric
-public import TauCeti.Probability.Distributions.Beta.Reflection
+import TauCeti.Analysis.Matrix.PartialCorrelation.Basic
+import TauCeti.Probability.Distributions.Beta.Symmetric
+import TauCeti.Probability.Distributions.Beta.Reflection
 public import Mathlib.Probability.Moments.Covariance
 public import Mathlib.Analysis.Matrix.MeasurableSpace
 

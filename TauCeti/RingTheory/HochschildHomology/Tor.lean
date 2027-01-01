@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.BalancedTor.Basic
+import TauCeti.Algebra.Homology.BalancedTor.Basic
 public import TauCeti.RingTheory.Flat.Balanced.Dimension
 public import TauCeti.RingTheory.HochschildHomology.Bar.Tensor
 import TauCeti.LinearAlgebra.PiTensorProduct.Flat
 import TauCeti.RingTheory.Flat.Balanced.BaseChange
 import TauCeti.RingTheory.Flat.Balanced.Closure
 import TauCeti.RingTheory.Flat.Balanced.Resolution
+public import TauCeti.Algebra.TensorProduct.Module
 
 /-!
 # Hochschild homology as `Tor` over the enveloping algebra

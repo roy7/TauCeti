@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Bimodule
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Bimodule
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Support
-public import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.Lift
+import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.Lift
+import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Assoc
+public import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.Functor
 
 /-!
 # Chain bimodule maps induced by balanced maps of spaces

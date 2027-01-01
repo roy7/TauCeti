@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Analysis.Convex.Basic
 public import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
-public import TauCeti.Analysis.InnerProductSpace.Reflection
+import TauCeti.Analysis.InnerProductSpace.Reflection
 public import TauCeti.RepresentationTheory.ReflectingHyperplane
 import Mathlib.Analysis.Normed.Affine.Convex
 import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+public import TauCeti.RepresentationTheory.Pseudoreflection
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Chambers of a finite orthogonal group

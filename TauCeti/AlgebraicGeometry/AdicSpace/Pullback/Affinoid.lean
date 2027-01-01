@@ -14,6 +14,8 @@ import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.GlueMorphisms
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.TensorProduct.Points
 import TauCeti.RingTheory.Huber.TensorProduct.TopologicallyFiniteType
 import TauCeti.Topology.Algebra.Module.Finite
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Complete.Basic
+import TauCeti.Topology.Algebra.Group.FirstCountable
 
 /-!
 # Fibre products of affinoid adic spaces

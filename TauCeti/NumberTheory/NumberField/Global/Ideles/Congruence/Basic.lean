@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Residue
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Lattice
 
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Residue.Level
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The idele congruence subgroup of a modulus

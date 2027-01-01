@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
+import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Splitting.Basic
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.NumberTheory.NumberField.CMField.IntegralAdeleNorm
@@ -15,6 +15,7 @@ import TauCeti.NumberTheory.NumberField.Global.Ideles.CM
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.CM
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Topology
 import TauCeti.Topology.Algebra.Group.CharacterExtension
+import TauCeti.NumberTheory.NumberField.CMField.Basic
 
 /-!
 # Existence of splitting characters

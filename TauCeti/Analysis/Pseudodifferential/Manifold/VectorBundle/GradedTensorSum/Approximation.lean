@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.ExternalProduct.Uncut
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.HermitianSum
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.HermitianSum
 public import TauCeti.Geometry.Manifold.Measure.SmoothDensity.Prod
 public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.ProductChart.BlockApproximation.Elliptic
 import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame
 import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor.ContMDiff
+import TauCeti.Geometry.Manifold.VectorBundle.EuclideanProd
+public import TauCeti.MeasureTheory.Function.LpSection.HermitianSum
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.L2
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Classical approximations of the even-to-odd block of an external product of elliptic operators

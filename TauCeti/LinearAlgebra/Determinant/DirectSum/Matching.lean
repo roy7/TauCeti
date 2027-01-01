@@ -11,6 +11,7 @@ import TauCeti.Algebra.Ring.Parity
 import TauCeti.LinearAlgebra.Determinant.Prod
 import TauCeti.LinearAlgebra.ExteriorPower.Basis
 import TauCeti.LinearAlgebra.Prod.Shear
+import TauCeti.LinearAlgebra.Prod
 
 /-!
 # The matching map of a splitting and its determinant

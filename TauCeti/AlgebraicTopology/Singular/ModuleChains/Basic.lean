@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.AlgebraicTopology.Singular.Basic
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Homology.QuasiIso
 public import Mathlib.GroupTheory.OrderOfElement
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
-public import TauCeti.AlgebraicTopology.TopologicalSimplex
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
+import TauCeti.AlgebraicTopology.TopologicalSimplex
 public import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Singular chains with coefficients in a ring, on elements

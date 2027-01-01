@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Geometry.Manifold.Diffeomorph.Pi
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Basic
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Lift
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Lift
 
 import TauCeti.Geometry.Manifold.MFDeriv.Pi
+public import TauCeti.Geometry.Manifold.Diffeomorph.Cotangent
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Changing the period of action–angle coordinates

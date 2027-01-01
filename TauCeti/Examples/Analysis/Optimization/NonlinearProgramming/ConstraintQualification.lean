@@ -9,6 +9,7 @@ import Mathlib.Analysis.Calculus.FDeriv.Mul
 import Mathlib.Analysis.Calculus.FDeriv.Pow
 import Mathlib.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Optimization.NonlinearProgramming.ConstraintQualification
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Examples of constraint qualifications

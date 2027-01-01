@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.Carleson.Cone
-public import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
 public import TauCeti.MeasureTheory.Measure.Haar.MultHaar.UpperHalfSpace
 import Mathlib.MeasureTheory.Measure.Support
 import TauCeti.MeasureTheory.Integral.Prod.Basic

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Appell.F1.PrincipalBranch
 public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.PrincipalBranch.Basic
+import TauCeti.Analysis.Complex.SlitPlane
 
 /-!
 # Reduction of Appell's `F₁` to the Gauss function

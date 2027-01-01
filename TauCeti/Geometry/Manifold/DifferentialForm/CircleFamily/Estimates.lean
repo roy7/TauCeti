@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ContDiff.Bounds
-public import TauCeti.Analysis.Calculus.IteratedFDeriv.CompLinear
+import TauCeti.Analysis.Calculus.ContDiff.Bounds
+import TauCeti.Analysis.Calculus.IteratedFDeriv.CompLinear
 public import TauCeti.Geometry.Manifold.DifferentialForm.CircleFamily.Torus
-public import TauCeti.Geometry.Manifold.Instances.CircleFamily.Estimates
-public import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
-public import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import TauCeti.Geometry.Manifold.Instances.CircleFamily.Estimates
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Reciprocal
 
 /-!
 # Uniform estimates for the time and angle forms of a family of tori on its real cover

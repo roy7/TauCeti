@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Fibration.TopCell
+import TauCeti.AlgebraicTopology.Singular.Fibration.TopCell
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LivesOver.Relative
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import Mathlib.Topology.CWComplex.Classical.Basic
 
 /-!
 # The skeletal quotient over a single top cell, for a base with boundary

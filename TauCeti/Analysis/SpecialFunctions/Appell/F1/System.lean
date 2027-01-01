@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Appell.F1.Derivative
+import TauCeti.Analysis.SpecialFunctions.Appell.F1.Derivative
 import TauCeti.Analysis.Complex.DoublePowerSeries
 import TauCeti.Analysis.SpecialFunctions.Appell.Convergence
+public import TauCeti.Analysis.SpecialFunctions.Appell.F1.PrincipalBranch
 
 /-!
 # The differential system of the Appell function `F₁`

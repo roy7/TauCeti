@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Discrepancy.RandomColouring
+import TauCeti.Combinatorics.Discrepancy.RandomColouring
 import TauCeti.Algebra.Ring.Int.Units
+public import TauCeti.Combinatorics.Discrepancy.Basic
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Sharpness of the random colouring bound

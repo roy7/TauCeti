@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Filter.ZeroAndBoundedAtFilter
-public import TauCeti.Topology.Algebra.Nonarchimedean.OpenSubgroupBasis
+import TauCeti.Topology.Algebra.Nonarchimedean.OpenSubgroupBasis
+public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
 
 /-!
 # Cofinite convergence in a nonarchimedean group is a finiteness condition

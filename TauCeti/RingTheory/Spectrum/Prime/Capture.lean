@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Localization.Away.Basic
-public import TauCeti.Algebra.Module.Submodule.IInfKer
-public import TauCeti.RingTheory.Spectrum.Prime.Jacobson
+import TauCeti.Algebra.Module.Submodule.IInfKer
+import TauCeti.RingTheory.Spectrum.Prime.Jacobson
+public import Mathlib.RingTheory.Jacobson.Ring
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Zariski density from capturing families of tests

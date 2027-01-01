@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Polynomial
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.SymmetricAlgebra
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.OfEnd
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Antipode
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Differentiating a comodule algebra

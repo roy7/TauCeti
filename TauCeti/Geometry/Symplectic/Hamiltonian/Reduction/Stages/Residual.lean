@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Restrict
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.MomentMap
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.MomentMap
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
 
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Map
 import TauCeti.Geometry.Lie.AutomaticSmoothness
+import TauCeti.Geometry.Manifold.GroupAction.Restrict
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The residual moment map of reduction in stages

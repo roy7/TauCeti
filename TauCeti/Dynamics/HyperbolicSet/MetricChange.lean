@@ -9,6 +9,7 @@ public import TauCeti.Dynamics.HyperbolicSet.Basic
 public import TauCeti.Dynamics.HyperbolicSet.Flow.Basic
 import TauCeti.Dynamics.HyperbolicSet.Conjugacy
 import TauCeti.Topology.VectorBundle.Riemannian.Comparison
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
 
 /-!
 # Hyperbolicity does not depend on the metric

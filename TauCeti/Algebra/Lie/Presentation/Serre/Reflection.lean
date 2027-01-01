@@ -7,7 +7,10 @@ module
 
 public import Mathlib.Algebra.Lie.AdjointAction.Derivation
 public import TauCeti.Algebra.Lie.Derivation.TaylorExp
-public import TauCeti.Algebra.Lie.Presentation.Serre.Integrable
+import TauCeti.Algebra.Lie.Presentation.Serre.Integrable
+public import TauCeti.Algebra.Lie.Presentation.Serre
+import TauCeti.Algebra.Lie.Weights.Eigenvector
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # The simple reflections of a Serre system permute its weight spaces

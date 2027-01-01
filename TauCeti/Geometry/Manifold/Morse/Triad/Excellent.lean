@@ -15,6 +15,8 @@ import TauCeti.Geometry.Manifold.Morse.Generic.Basic
 import TauCeti.Geometry.Manifold.Morse.Interior
 import TauCeti.Geometry.Manifold.Morse.ScalarComposition
 import TauCeti.Topology.Algebra.Ring.InjectiveAffine
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Excellent functions: separating critical values, existence and openness

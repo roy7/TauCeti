@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Primitive.SingleRelation
-public import TauCeti.Topology.Algebra.WeightedProjectiveSpace.Stabilizer
+import TauCeti.Algebra.Module.Primitive.SingleRelation
+import TauCeti.Topology.Algebra.WeightedProjectiveSpace.Stabilizer
+public import TauCeti.Topology.Algebra.WeightedProjectiveSpace
+public import TauCeti.Algebra.Module.Primitive.Basic
+public import Mathlib.Basic.Complex.Basic
 
 /-!
 # The labels and vertex groups of a weighted projective space

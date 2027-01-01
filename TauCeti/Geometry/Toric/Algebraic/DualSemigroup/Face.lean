@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.Cone.Face.Exposed
-public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Basic
+import TauCeti.Geometry.Convex.Cone.Face.Exposed
+import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Basic
 public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Regular
 public import TauCeti.Geometry.Toric.Algebraic.Ray.Face
+import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
 
 /-!
 # Dual semigroups of faces of toric cones

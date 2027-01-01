@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.RelativeIndex
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NonSplitTorus.Normalizer
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.RelativeIndex
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NonSplitTorus.Normalizer
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Centralizer
 import TauCeti.LinearAlgebra.Dimension.IsQuadraticExtension
 import TauCeti.FieldTheory.Galois.Basic
 import TauCeti.Algebra.Field.Subfield.Index
 import TauCeti.GroupTheory.Subgroup.Centralizer
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NonSplitTorus.Basic
+import TauCeti.Algebra.Group.Subgroup.Centralizer
 
 /-!
 # Trace and rigidity for quadratic multiplication groups in GL₂

@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Uniform.Space
-public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.W1p
+import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.W1p
 public import TauCeti.Geometry.Symplectic.Floer.Transversality.Parametric.Conformal
 import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.Fredholm.Stabilization.Compact
 import TauCeti.Analysis.Normed.Operator.Surjective
 import TauCeti.Geometry.Symplectic.Floer.Perturbation.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # One finite family of Hamiltonian variations for a compact set of conformal Floer solutions

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ClosedSubgroup
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.AllDegrees
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ClosedSubgroup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.AllDegrees
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Quotient.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.ShortExact
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Functoriality
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Right exactness of `Hⁿ` on finite discrete `G`-modules killed by `p` kills `Hⁿ⁺¹`

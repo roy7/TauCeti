@@ -15,6 +15,7 @@ import TauCeti.RingTheory.Algebraic.Basic
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.MaximumModulus
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Polynomial
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UniqueFactorization
+import TauCeti.FieldTheory.Minpoly.TorsionFree
 
 /-!
 # The maximum modulus principle for affinoid algebras

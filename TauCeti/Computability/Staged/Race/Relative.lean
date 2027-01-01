@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.RecursiveIn
+import TauCeti.Computability.RecursiveIn
 public import TauCeti.Computability.Staged.Race
+public import Mathlib.Computability.RecursiveIn
 
 /-!
 # Relative computability of finite races

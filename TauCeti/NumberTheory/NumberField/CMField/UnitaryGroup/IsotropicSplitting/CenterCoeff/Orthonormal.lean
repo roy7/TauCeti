@@ -12,6 +12,9 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.
 import TauCeti.LinearAlgebra.Matrix.Diagonal
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Scalar
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Landherr
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Coefficients along the centre of a radical at self-dual lattices

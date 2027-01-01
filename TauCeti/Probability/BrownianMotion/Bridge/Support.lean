@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.BrownianMotion.Bridge.Standard
-public import TauCeti.Probability.Distributions.Gaussian.Support
+import TauCeti.Probability.Distributions.Gaussian.Support
 import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Basic
 import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import Mathlib.Topology.ContinuousMap.SecondCountableSpace
 import TauCeti.MeasureTheory.Measure.Support
 import TauCeti.Probability.Distributions.Gaussian.Integrable
 import TauCeti.Topology.ContinuousMap.Interpolate
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Full support of the standard Brownian bridge

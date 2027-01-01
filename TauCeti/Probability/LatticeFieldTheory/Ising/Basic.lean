@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Probability.Distributions.Gibbs.Basic
 public import TauCeti.Probability.LatticeFieldTheory.GibbsMeasure
-public import TauCeti.Probability.LatticeFieldTheory.SingleSite
+import TauCeti.Probability.LatticeFieldTheory.SingleSite
 
 import TauCeti.MeasureTheory.Group.Arithmetic
 import TauCeti.MeasureTheory.Measure.Tilted
 import TauCeti.Probability.Distributions.Rademacher.Int
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+public import TauCeti.Probability.Distributions.Rademacher.Basic
 
 /-!
 # Finite-volume Ising Gibbs measures

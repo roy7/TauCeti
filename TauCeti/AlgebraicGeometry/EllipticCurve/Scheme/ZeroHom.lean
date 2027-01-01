@@ -9,6 +9,11 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.ProjModel
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.MulBy
 public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.GlobalSections
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Place
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.ZeroSection
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The zero morphism of projective Weierstrass models

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.KFlat.DerivabilityStructure
+import TauCeti.Algebra.Homology.ModuleCat.KFlat.DerivabilityStructure
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Monoidal.Pullback
 public import TauCeti.CategoryTheory.Sites.Monoidal.KFlat
-public import TauCeti.CategoryTheory.Sites.Point.DerivedTensor
+import TauCeti.CategoryTheory.Sites.Point.DerivedTensor
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.Monoidal
+public import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # The derived tensor product of étale sheaves and its inverse images

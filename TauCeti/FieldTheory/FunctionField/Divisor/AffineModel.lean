@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Dedekind.ClassGroup
-public import TauCeti.FieldTheory.FunctionField.AffineModel.Prime
+import TauCeti.FieldTheory.FunctionField.AffineModel.Prime
 public import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
 -- Proof-only: the multiplicity of a prime ideal in a different one is zero.
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+public import TauCeti.FieldTheory.FunctionField.Place.Adic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The affine-model bridge at divisor level

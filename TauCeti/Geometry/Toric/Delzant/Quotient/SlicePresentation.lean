@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Quotient
-public import TauCeti.Geometry.Manifold.Etale.Proper.Slice.InvariantForm
-public import TauCeti.Geometry.Manifold.GroupAction.Slice.Cover
-public import TauCeti.Geometry.Symplectic.Manifold.SliceChart
-public import TauCeti.Geometry.Toric.Delzant.Quotient.Symplectic
-public import TauCeti.Topology.CategoryTheory.ActionGroupoid.Slice
+import TauCeti.Geometry.Lie.Subgroup.Quotient
+import TauCeti.Geometry.Manifold.Etale.Proper.Slice.InvariantForm
+import TauCeti.Geometry.Manifold.GroupAction.Slice.Cover
+import TauCeti.Geometry.Symplectic.Manifold.SliceChart
+import TauCeti.Geometry.Toric.Delzant.Quotient.Symplectic
+import TauCeti.Topology.CategoryTheory.ActionGroupoid.Slice
+public import TauCeti.Geometry.Toric.Delzant.Quotient.Manifold
+public import TauCeti.Geometry.Manifold.Category.InvariantForm
+public import TauCeti.Geometry.Manifold.Etale.Proper.Slice
+public import TauCeti.Geometry.Manifold.GroupAction.TransverseSlice
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+public import TauCeti.Geometry.Manifold.Instances.Sigma
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The symplectic slice presentation of the quotient of a simple polytope

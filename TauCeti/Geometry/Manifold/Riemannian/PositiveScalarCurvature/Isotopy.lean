@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.SmoothPath
-public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Topology
+import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.SmoothPath
+import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Topology
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Interpolation
 import TauCeti.Topology.UnitInterval.SmoothTransition
+public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Concordance
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Isotopic metrics of positive scalar curvature are concordant

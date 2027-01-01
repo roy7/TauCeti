@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.SignTwist
+import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.SignTwist
 public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.StrictChain
 public import TauCeti.Combinatorics.Matroid.KazhdanLusztig.Incidence
 import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.GeometricInverse
@@ -13,6 +13,10 @@ import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.Restriction
 import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.Units
 import TauCeti.Order.Interval.Set.OrderIso
 import Mathlib.Tactic.LinearCombination
+import TauCeti.Combinatorics.Matroid.Flat.Simplification
+import TauCeti.Combinatorics.Matroid.Flat.Interval
+import TauCeti.Combinatorics.Matroid.Flat.Map
+import TauCeti.Algebra.Ring.Parity
 
 /-!
 # The inverse Kazhdan–Lusztig polynomial of a matroid

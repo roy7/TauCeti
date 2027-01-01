@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.ElectricalNetwork.EffectiveResistance
-public import TauCeti.Combinatorics.SimpleGraph.LapMatrix.MatrixTree
+import TauCeti.Combinatorics.SimpleGraph.LapMatrix.MatrixTree
 import TauCeti.Combinatorics.ElectricalNetwork.ResistanceMetric
 import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
+public import TauCeti.Combinatorics.SimpleGraph.RootedForest
+public import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Weighted
 
 /-!
 # Spanning trees and effective resistance

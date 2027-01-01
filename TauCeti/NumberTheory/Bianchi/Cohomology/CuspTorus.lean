@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Complex.Module
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Tame.Unipotent
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Tame.Unipotent
 import TauCeti.LinearAlgebra.Complex.Determinant
+public import TauCeti.GroupTheory.GraphOfGroups.Cyclic
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree
+public import TauCeti.LinearAlgebra.SymmetricPower.Basic
 
 /-!
 # Group cohomology for a Bianchi cusp torus

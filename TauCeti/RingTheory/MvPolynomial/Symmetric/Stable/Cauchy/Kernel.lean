@@ -15,6 +15,9 @@ import TauCeti.RingTheory.MvPolynomial.Symmetric.ProductAlphabet
 import TauCeti.RingTheory.MvPowerSeries.Basic
 import TauCeti.RingTheory.MvPowerSeries.HomogeneousComponentSeries
 import TauCeti.RingTheory.MvPowerSeries.InitialSegment
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The Cauchy kernels in two infinite alphabets

@@ -10,7 +10,11 @@ module
 public import TauCeti.Algebra.Quaternion.ComplexMatrix
 -- `TauCeti.Analysis.Matrix.UnitaryGroup.CircleCover` supplies the cover
 -- `TauCeti.circleProdSpecialUnitary : S¹ × SU(n) →* U(n)`, its surjectivity and its kernel.
-public import TauCeti.Analysis.Matrix.UnitaryGroup.CircleCover
+import TauCeti.Analysis.Matrix.UnitaryGroup.CircleCover
+import TauCeti.Algebra.Quaternion.NormForm
+import TauCeti.Analysis.Complex.Circle.Basic
+public import Mathlib.Analysis.Complex.Circle
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # `U(2)` from unit quaternions and the circle

@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.Basic
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
-public import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Basic
+import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Basic
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
 
 /-!
 # Smooth maps composed with absolutely continuous curves

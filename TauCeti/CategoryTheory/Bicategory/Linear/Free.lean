@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Adjunctions
 public import Mathlib.LinearAlgebra.Basis.Defs
-public import TauCeti.CategoryTheory.Bicategory.Functor.Pseudofunctor
-public import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
+import TauCeti.CategoryTheory.Bicategory.Functor.Pseudofunctor
+import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
 public import TauCeti.CategoryTheory.Bicategory.Linear.Functor
 public import TauCeti.CategoryTheory.Linear.Free
 public import Mathlib.LinearAlgebra.Finsupp.VectorSpace
+public import TauCeti.CategoryTheory.Bicategory.Linear.Basic
 
 /-!
 # The free linear bicategory on a bicategory

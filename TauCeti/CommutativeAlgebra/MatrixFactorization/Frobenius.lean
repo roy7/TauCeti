@@ -7,8 +7,10 @@ module
 
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Exact
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.DiskFactorization
-public import TauCeti.Algebra.Homology.Curved.Frobenius
-public import TauCeti.CategoryTheory.Exact.FullSubcategory
+import TauCeti.Algebra.Homology.Curved.Frobenius
+import TauCeti.CategoryTheory.Exact.FullSubcategory
+public import TauCeti.CategoryTheory.Exact.Stable.Basic
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
 
 /-!
 # Matrix factorizations form a Frobenius exact category

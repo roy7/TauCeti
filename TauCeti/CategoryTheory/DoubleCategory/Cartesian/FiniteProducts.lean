@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Cartesian.Local.Product
-public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.LooseArrow.Isofibration
+import TauCeti.CategoryTheory.DoubleCategory.Pseudo.LooseArrow.Isofibration
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Terminal
+public import TauCeti.CategoryTheory.FiberedCategory.Isofibration
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Finite products in the category of loose arrows

@@ -9,6 +9,9 @@ public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge.Adjoint
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Weight
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Central
 import TauCeti.LinearAlgebra.Submodule.EqOn
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Centrality of the weight from adjoint Hodge types

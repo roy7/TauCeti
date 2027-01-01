@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.HopfAlgebra.GroupLike
 public import TauCeti.Algebra.Bialgebra.GroupLike.BaseChange
 public import TauCeti.Algebra.Bialgebra.GroupLike.ScalarAut
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.AlgEquiv
+public import TauCeti.Algebra.GroupAction.TypeTags
 
 /-!
 # Geometric character groups and their Galois action

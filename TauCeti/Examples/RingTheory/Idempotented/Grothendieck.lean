@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.EnoughInjectives
-public import TauCeti.Data.Finsupp.Pointwise
-public import TauCeti.RingTheory.Idempotented.Grothendieck
+import TauCeti.Data.Finsupp.Pointwise
+import TauCeti.RingTheory.Idempotented.Grothendieck
 
 /-!
 # Checks for the Grothendieck property of nondegenerate modules

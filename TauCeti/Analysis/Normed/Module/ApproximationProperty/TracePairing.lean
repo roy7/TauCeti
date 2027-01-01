@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Normed.Module.ApproximationProperty.Basic
 public import TauCeti.Analysis.Normed.Module.TensorProduct.Approximable
-public import TauCeti.Analysis.Normed.Module.TensorProduct.IntegralBilinearForm
+import TauCeti.Analysis.Normed.Module.TensorProduct.IntegralBilinearForm
 import Mathlib.Analysis.LocallyConvex.Separation
 import TauCeti.Analysis.Normed.Module.ApproximationProperty.TensorProduct
 import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic

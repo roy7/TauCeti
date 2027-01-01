@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Matrix.EckartYoung
 public import TauCeti.LinearAlgebra.Tensor.TensorTrain.Basic
 import TauCeti.LinearAlgebra.Matrix.StarProjection.Basic
+import TauCeti.Analysis.Matrix.Frobenius
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # TT-SVD truncation of tensors

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Module.GradedModule.Internal
 public import TauCeti.LinearAlgebra.PiTensorProduct.Slot.Sum
+import TauCeti.LinearAlgebra.PiTensorProduct.Map
+import TauCeti.Algebra.BigOperators.Finset.OffDiagonal
 
 /-!
 # The signed differential on a finite tensor product

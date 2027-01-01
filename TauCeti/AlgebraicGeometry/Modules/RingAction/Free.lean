@@ -8,10 +8,11 @@ module
 public import Mathlib.RingTheory.AlgebraTower
 public import Mathlib.RingTheory.TensorProduct.Free
 public import TauCeti.AlgebraicGeometry.Modules.RingAction
-public import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
+import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
 import TauCeti.AlgebraicGeometry.Modules.Pullback.BaseChange
 import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
 import TauCeti.LinearAlgebra.Basis.BaseChange.Algebra
+public import TauCeti.AlgebraicGeometry.VectorBundle.Rank
 
 /-!
 # Sheaves that are locally free over `𝒪_S ⊗ R`

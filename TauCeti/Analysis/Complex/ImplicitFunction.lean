@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.JointImplicitFunction
-public import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
+import TauCeti.Analysis.Calculus.JointImplicitFunction
+import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # The holomorphic implicit function theorem

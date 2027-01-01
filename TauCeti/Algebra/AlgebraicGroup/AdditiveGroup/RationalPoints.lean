@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Vanishing
 import Mathlib.FieldTheory.Finite.Basic
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Evaluation
+public import TauCeti.Algebra.HopfAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Rational points of vector groups

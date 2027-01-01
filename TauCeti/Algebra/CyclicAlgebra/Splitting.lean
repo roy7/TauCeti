@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.CyclicAlgebra.Presentation
-public import TauCeti.RingTheory.Etale.Torsor.GaloisMap
+import TauCeti.RingTheory.Etale.Torsor.GaloisMap
+public import TauCeti.RingTheory.Etale.Torsor.Basic
 
 /-!
 # Splitting a cyclic algebra over its coefficients

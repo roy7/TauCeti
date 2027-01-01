@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Density.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.DensityTranspose
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalOperator
 
 /-!

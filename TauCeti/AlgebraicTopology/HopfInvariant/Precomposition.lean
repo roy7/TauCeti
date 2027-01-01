@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.SphereMappingCone.Comp
+import TauCeti.AlgebraicTopology.Cellular.SphereMappingCone.Comp
 public import TauCeti.AlgebraicTopology.HopfInvariant.Basic
 
 /-!

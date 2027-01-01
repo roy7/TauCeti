@@ -9,6 +9,8 @@ public import Mathlib.RingTheory.AlgebraicIndependent.Basic
 public import TauCeti.RingTheory.LocalRing.BlowupPoint
 import Mathlib.Algebra.MvPolynomial.Division
 import Mathlib.RingTheory.Valuation.LocalSubring
+import TauCeti.RingTheory.LocalRing.LocalSubring
+import TauCeti.Algebra.Ring.Subring.Span
 
 /-!
 # Examples: blowup points of the origin of the plane

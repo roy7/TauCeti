@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Geometry.Manifold.Instances.Real
 public import Mathlib.Analysis.Complex.ReImTopology
-public import TauCeti.Geometry.Manifold.Boundary.Basic
+import TauCeti.Geometry.Manifold.Boundary.Basic
 public import TauCeti.Geometry.Manifold.Boundary.Model
 public import TauCeti.Analysis.Convex.Cone.StrictInward
-public import TauCeti.Geometry.Manifold.ModelTransport.Diffeomorph
+import TauCeti.Geometry.Manifold.ModelTransport.Diffeomorph
 import TauCeti.Analysis.Complex.ReImTopology
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The closed upper half-plane as a model with corners

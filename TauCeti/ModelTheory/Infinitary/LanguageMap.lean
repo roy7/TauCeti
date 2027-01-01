@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Infinitary.Semantics
+import TauCeti.ModelTheory.Infinitary.Semantics
 public import Mathlib.ModelTheory.LanguageMap
 public import TauCeti.ModelTheory.Infinitary.Operations
 public import TauCeti.ModelTheory.Infinitary.Reindex
 public import TauCeti.ModelTheory.Infinitary.ToFormula
 import TauCeti.ModelTheory.Term.Substitution
+import TauCeti.ModelTheory.Syntax
 
 /-!
 # Language maps on infinitary formulas

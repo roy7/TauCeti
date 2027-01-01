@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.CartanMap.Matrix
+import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.CartanMap.Matrix
+public import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.CartanMap.Basic
+public import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.SimpleBasis
+public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Projective
 
 /-!
 # Resolution classes of quiver vertex simples under the inverse Cartan map

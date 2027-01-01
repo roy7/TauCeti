@@ -6,7 +6,8 @@ Authors: OpenAI Codex, The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Node.BranchSequence
-public import TauCeti.RingTheory.Pullback
+import TauCeti.RingTheory.Pullback
+public import Mathlib.RingTheory.LocalRing.Pullback
 
 /-!
 # The split nodal algebra as a fibre product

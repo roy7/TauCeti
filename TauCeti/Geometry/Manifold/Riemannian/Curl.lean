@@ -11,6 +11,7 @@ import TauCeti.Geometry.Manifold.DifferentialForm.Squared
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
 import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Green
 import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Pairing
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The curl of an oriented Riemannian three-manifold

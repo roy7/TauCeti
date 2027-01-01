@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Module
-public import TauCeti.Algebra.Coalgebra.Comodule.Inverse
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Intertwiner
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Comap
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Convolution
+import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Module
+import TauCeti.Algebra.Coalgebra.Comodule.Inverse
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Intertwiner
+import TauCeti.Algebra.Coalgebra.Subcomodule.Comap
+import TauCeti.Algebra.Coalgebra.Subcomodule.Convolution
 import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
+import TauCeti.RepresentationTheory.Irreducible
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Basic
+public import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Schur's lemma for comodules

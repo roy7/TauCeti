@@ -5,10 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Comparison
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Comparison
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
 import TauCeti.Analysis.ODE.ScalarComparison
 import TauCeti.Geometry.RicciFlow.Volume.Density
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Basic
 
 /-!
 # Fixed-set volume comparison along Ricci flow

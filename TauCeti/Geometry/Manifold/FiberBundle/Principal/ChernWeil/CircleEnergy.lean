@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.ChernWeil.ChernNumber
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.ChernWeil.ChernNumber
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central.Circle
-public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Measure
+import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Measure
+public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
+public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
+public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The curvature energy of a circle connection on a four-manifold

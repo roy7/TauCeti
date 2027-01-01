@@ -8,7 +8,7 @@ module
 public import Mathlib.Data.Matrix.Basis
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Basic
 
-import Mathlib.RingTheory.LocalRing.ResidueField.Basic
+public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 import TauCeti.RingTheory.SimpleModule.LocalRing
 
 /-!

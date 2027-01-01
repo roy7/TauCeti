@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Basic
+import TauCeti.Topology.Algebra.PointTopology.Prod
 
 /-!
 # The infinite adelic points as a product over the infinite places

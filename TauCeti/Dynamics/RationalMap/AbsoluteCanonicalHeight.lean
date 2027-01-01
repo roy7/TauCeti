@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Dynamics.RationalMap.BaseChange
 public import TauCeti.Dynamics.RationalMap.CanonicalHeight
-public import TauCeti.NumberTheory.Height.Projectivization
+import TauCeti.NumberTheory.Height.Projectivization
 import TauCeti.NumberTheory.Height.GeneralizedGlobalField.Extension.NormalizedHeight
 import TauCeti.NumberTheory.Height.GeneralizedGlobalField.ProjectiveForms
+import TauCeti.Dynamics.RationalMap.Height
+public import TauCeti.NumberTheory.Height.GeneralizedGlobalField.NormalizedHeight
 
 /-!
 # The canonical height of a rational map over an algebraic extension of `ℚ`

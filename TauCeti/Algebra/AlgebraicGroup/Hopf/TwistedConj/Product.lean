@@ -8,6 +8,7 @@ module
 public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.TwistedConj
 public import TauCeti.Algebra.AlgebraicGroup.Product
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Twisted conjugacy on the points of a product of affine groups

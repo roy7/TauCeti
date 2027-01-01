@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.ContMDiff.Constructions
-public import TauCeti.Geometry.Manifold.IsManifold.Prod
+import TauCeti.Geometry.Manifold.IsManifold.Prod
 public import TauCeti.Geometry.Manifold.Morse.Bott.Chart.Basic
 public import TauCeti.Geometry.Manifold.VectorField.Prod
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Products of Morse–Bott charts

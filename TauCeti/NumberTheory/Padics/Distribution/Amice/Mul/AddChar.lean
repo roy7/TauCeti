@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Distribution.Amice.AddChar
+import TauCeti.NumberTheory.Padics.Distribution.Amice.AddChar
 public import TauCeti.NumberTheory.Padics.Distribution.Mul.AddChar
 import TauCeti.NumberTheory.Padics.AddChar.Basic
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Transform
+import TauCeti.NumberTheory.Padics.MahlerBasis.Basic
+public import TauCeti.RingTheory.PowerSeries.EvalAt
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Amice transform of a character twist

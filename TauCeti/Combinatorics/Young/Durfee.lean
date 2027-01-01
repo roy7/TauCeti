@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.Diagram
+import TauCeti.Combinatorics.Young.Diagram
 import Mathlib.Data.Nat.Find
 import TauCeti.Combinatorics.Young.Rect.Basic
+public import Mathlib.Combinatorics.Young.YoungDiagram
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Durfee-square dissection of a Young diagram

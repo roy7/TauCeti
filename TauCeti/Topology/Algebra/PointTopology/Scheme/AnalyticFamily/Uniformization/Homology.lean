@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Contractible
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.DegreeOne
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.DegreeOne
 public import TauCeti.AlgebraicTopology.Singular.Torus.Lattice
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Algebra.GroupAction.Quotient
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Uniformization
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
 import TauCeti.Algebra.Group.AddSubgroup.ToIntSubmodule
 import TauCeti.GroupTheory.GroupAction.Orbit.Ker
 import TauCeti.Topology.Algebra.PointTopology.Scheme.TopologicalGroup
+public import TauCeti.AlgebraicTopology.Cohomology.Kronecker
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # The first homology of a uniformised group scheme

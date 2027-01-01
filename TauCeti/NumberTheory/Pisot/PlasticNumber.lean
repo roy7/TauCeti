@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Minpoly.IsConjRoot
-public import TauCeti.NumberTheory.Height.MahlerMeasure
+import TauCeti.FieldTheory.Minpoly.IsConjRoot
+import TauCeti.NumberTheory.Height.MahlerMeasure
 public import TauCeti.NumberTheory.Pisot.Basic
 
 import Mathlib.RingTheory.Polynomial.Selmer
 import TauCeti.Algebra.QuadraticDiscriminant
 import TauCeti.FieldTheory.Minpoly.Dvd
+public import Mathlib.Analysis.Polynomial.MahlerMeasure
+public import Mathlib.FieldTheory.Minpoly.IsConjRoot
 
 /-!
 # The plastic number

@@ -5,10 +5,13 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Basic
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Segre
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Segre
 import TauCeti.CategoryTheory.MorphismProperty.Limits
 import Mathlib.CategoryTheory.ObjectProperty.FiniteProducts
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-!
 # Finite products of projective embeddings

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Fiber.Relative
+import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Fiber.Relative
 public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Relative
 public import TauCeti.AlgebraicGeometry.Morphisms.Contraction.Basic
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Proper.Basic
@@ -13,6 +13,15 @@ import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple.Contraction
 import TauCeti.AlgebraicGeometry.Normalization.Proper
 import TauCeti.AlgebraicGeometry.ProjectiveBundle.Immersion
 import TauCeti.AlgebraicGeometry.ProjectiveBundle.Projection
+import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple.GlobalGeneration
+public import TauCeti.AlgebraicGeometry.LineBundle.Semiample.Relative
+import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact
+import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
+public import Mathlib.AlgebraicGeometry.Normalization
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The contraction defined by a relatively semiample invertible sheaf

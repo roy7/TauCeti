@@ -8,6 +8,7 @@ module
 public import Mathlib.Data.Nat.Factorization.Basic
 public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Basic
 import TauCeti.Algebra.Group.Subgroup.Pointwise
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The defect of a block

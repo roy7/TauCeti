@@ -20,6 +20,7 @@ import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.Matrix.Order
 import Mathlib.LinearAlgebra.Determinant
 import Mathlib.Order.Prod.Lex.Basic
+import TauCeti.Analysis.Matrix.PosDef
 
 /-!
 # Correlation coordinates and the reference Lebesgue measure for correlation matrices

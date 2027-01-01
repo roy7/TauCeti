@@ -6,10 +6,11 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.CompleteLinearSystem.RelativeDivisor
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Fibre
+import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Fibre
 import TauCeti.AlgebraicGeometry.LineBundle.Fiber.Nonvanishing
 import TauCeti.AlgebraicGeometry.Modules.FittingIdeal.Invertible
 import TauCeti.AlgebraicGeometry.VectorBundle.Dual.LineQuotient
+public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Basic
 
 /-!
 # Complete linear systems and Abel fibres

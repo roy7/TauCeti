@@ -5,15 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.RealProjective.Homology
+import TauCeti.AlgebraicTopology.Cellular.RealProjective.Homology
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Character
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.TopHomology
-public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.FundamentalGroup.Classification
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.TopHomology
+import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.FundamentalGroup.Classification
 public import TauCeti.Geometry.Manifold.Instances.Projectivization
-public import TauCeti.Geometry.Manifold.Orientation.ThomClass
-public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.ThomClass
+import TauCeti.Geometry.Manifold.Orientation.ThomClass
+import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.ThomClass
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
+import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.FundamentalGroup.Basic
+public import TauCeti.Topology.Homotopy.Monodromy.SignCharacter
+public import TauCeti.Topology.VectorBundle.EulerClass
+public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Projectivization
+public import TauCeti.Geometry.Manifold.Orientation.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroup.Homeomorph.Basic
+public import Mathlib.Topology.VectorBundle.Hom
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 
 /-!
 # Orientability of real projective space

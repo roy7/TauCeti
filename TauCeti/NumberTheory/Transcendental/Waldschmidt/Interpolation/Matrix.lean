@@ -11,6 +11,9 @@ import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.Algebra.MvPolynomial.PDeriv
 import TauCeti.RingTheory.MvPolynomial.Line.Derivation
 import TauCeti.RingTheory.MvPolynomial.Finrank
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.Complex.Trigonometric
+public import Mathlib.RingTheory.MvPolynomial.Basic
 
 /-!
 # The interpolation matrix of Waldschmidt's linear forms estimate

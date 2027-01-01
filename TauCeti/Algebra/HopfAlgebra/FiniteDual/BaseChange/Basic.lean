@@ -9,6 +9,7 @@ public import Mathlib.LinearAlgebra.TensorProduct.Projective
 public import TauCeti.Algebra.Bialgebra.BaseChange
 public import TauCeti.Algebra.HopfAlgebra.FiniteDual.Functoriality
 public import TauCeti.Algebra.HopfAlgebra.FiniteDual.BaseChange.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Base change of the finite dual

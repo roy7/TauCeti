@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.ContinuationAtOne
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.ContinuationAtOne
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Basic
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.BaseChange
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.InfinityType
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Radial
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.BoundedCoefficients
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Analytic continuation and nonvanishing for CM norm-one base changes

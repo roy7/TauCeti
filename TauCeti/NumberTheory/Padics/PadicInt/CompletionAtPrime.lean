@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Int
-public import TauCeti.NumberTheory.Padics.PadicInt.AdicCompletion
-public import TauCeti.RingTheory.AdicCompletion.Localization.Basic
+import TauCeti.NumberTheory.Padics.PadicInt.AdicCompletion
+import TauCeti.RingTheory.AdicCompletion.Localization.Basic
 public import TauCeti.RingTheory.AdicCompletion.Regular.Basis
+public import Mathlib.NumberTheory.Padics.RingHoms
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Coordinates on the completion of a module over the integers localized at a prime

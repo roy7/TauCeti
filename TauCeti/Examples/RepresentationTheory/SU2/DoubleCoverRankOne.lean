@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.RepresentationTheory.SU2.RankOne
-public import TauCeti.Geometry.Lie.Subgroup.Unitary.DoubleCover
+import TauCeti.Geometry.Lie.Subgroup.Unitary.DoubleCover
 import TauCeti.Geometry.Lie.AutomaticSmoothness
 import TauCeti.Geometry.Lie.Covering
+public import TauCeti.RepresentationTheory.SU2.RotationTorus
+public import TauCeti.Geometry.Manifold.Instances.Unitary.Special
+import TauCeti.Geometry.Lie.Exponential.Classification
+import TauCeti.Algebra.Lie.InvariantForm.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Checks: the double cover `SU(2) → SO(3)` as a rank-one homomorphism

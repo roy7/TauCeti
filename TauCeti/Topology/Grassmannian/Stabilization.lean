@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Grassmannian.Map
-public import TauCeti.Topology.Grassmannian.Orthonormal
-public import TauCeti.Topology.Grassmannian.Plucker
-public import TauCeti.LinearAlgebra.Submodule.Fin
-public import TauCeti.LinearAlgebra.ExtendByZero
-public import TauCeti.Topology.Algebra.Module.ExtendByZero
+import TauCeti.Topology.Grassmannian.Map
+import TauCeti.Topology.Grassmannian.Orthonormal
+import TauCeti.Topology.Grassmannian.Plucker
+import TauCeti.LinearAlgebra.Submodule.Fin
+import TauCeti.LinearAlgebra.ExtendByZero
+import TauCeti.Topology.Algebra.Module.ExtendByZero
+public import TauCeti.Topology.Grassmannian.Basic
+public import Mathlib.Analysis.Normed.Lp.PiLp
 
 /-!
 # Coordinate stabilization of finite Grassmannians

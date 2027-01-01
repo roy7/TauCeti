@@ -11,6 +11,9 @@ public import TauCeti.NumberTheory.LocalField.FiniteExtension.PadicNorm
 public import TauCeti.NumberTheory.Padics.IwasawaLog
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import TauCeti.NumberTheory.LocalField.MultiplicativeGroup
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Iwasawa decomposition in algebraic extensions of `ℚ_[p]`

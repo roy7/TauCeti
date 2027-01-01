@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Group.Generator
+import TauCeti.Analysis.Semigroups.Group.Generator
 public import TauCeti.Analysis.Semigroups.Generator.ComplexLinear
+public import TauCeti.Analysis.Semigroups.Group.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Time reversal of complex-linear strongly continuous groups

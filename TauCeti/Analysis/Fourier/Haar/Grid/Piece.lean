@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Fourier.Haar.Grid.Average
 public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Basic
 import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Affine
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Single-cell Haar shifts on the line

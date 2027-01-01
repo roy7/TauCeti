@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.ULift
 public import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
-public import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.AlgebraicTopology.Singular.Basic
 public import TauCeti.AlgebraicTopology.Singular.Coefficients.MapCoefficients
 import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 import TauCeti.AlgebraicTopology.Singular.Coefficients.ULift
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Singular chains and homology of homeomorphic spaces in different universes

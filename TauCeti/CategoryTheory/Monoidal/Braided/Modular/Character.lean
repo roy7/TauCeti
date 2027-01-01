@@ -9,7 +9,14 @@ public import Mathlib.LinearAlgebra.TensorProduct.Basis
 public import Mathlib.RingTheory.TensorProduct.Basic
 public import TauCeti.CategoryTheory.Monoidal.Braided.Modular.SMatrix
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Character
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Simple
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Simple
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Braided
+import TauCeti.CategoryTheory.Semisimple.Character
+import TauCeti.CategoryTheory.Semisimple.Rigid
+public import TauCeti.CategoryTheory.Semisimple.GrothendieckRing
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Tensor
+import TauCeti.CategoryTheory.Monoidal.Scalar
+import TauCeti.CategoryTheory.Linear.Endomorphism
 
 /-!
 # Characters of the Grothendieck ring from the S-matrix

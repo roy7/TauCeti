@@ -9,9 +9,14 @@ public import Mathlib.Algebra.Order.Field.Rat
 public import Mathlib.Algebra.Polynomial.Eval.Defs
 public import Mathlib.FieldTheory.IsPerfectClosure
 public import Mathlib.RingTheory.AdicCompletion.Basic
-public import TauCeti.RingTheory.DeltaRing.WittVector
+import TauCeti.RingTheory.DeltaRing.WittVector
 
 import TauCeti.RingTheory.DeltaRing.PerfectComplete
+public import TauCeti.RingTheory.DeltaRing.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Checks for `δ`-rings and Witt vectors

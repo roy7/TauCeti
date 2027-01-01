@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Generation
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Generation
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Scheme
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Generation
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Generation
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Rigidity
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.LinearMap
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Simple root morphisms generate every Chevalley datum

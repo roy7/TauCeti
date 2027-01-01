@@ -10,6 +10,7 @@ import Mathlib.Data.Fintype.Lattice
 import TauCeti.Data.Setoid.Basic
 import TauCeti.Dynamics.Ergodic.InducedMap.NextVisit
 import TauCeti.GroupTheory.Perm.Cycle.Induction
+import TauCeti.Dynamics.Ergodic.InducedMap.PeriodicPts
 
 /-!
 # The vertices, the faces and the genus of the opening of a labelled quadrangulation

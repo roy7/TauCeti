@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Modules.Restriction.Tensor
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Restriction.Monoidal
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Restriction.Pushforward
 import TauCeti.CategoryTheory.Monoidal.Functor
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Restriction.Adjunction
 
 /-!
 # Tensor products under the slice equivalence for an open subscheme

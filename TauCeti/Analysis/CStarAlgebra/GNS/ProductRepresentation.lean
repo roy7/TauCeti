@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Azumaya.Defs
 public import TauCeti.Algebra.Algebra.Bilinear
-public import TauCeti.Algebra.Star.TensorProductLift
+import TauCeti.Algebra.Star.TensorProductLift
 public import TauCeti.Analysis.CStarAlgebra.GNS.RightRepresentation
 import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
 

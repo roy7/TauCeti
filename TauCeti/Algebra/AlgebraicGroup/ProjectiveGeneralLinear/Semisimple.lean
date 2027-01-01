@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.SmoothConnected
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.SmoothConnected
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Basic
 import TauCeti.Algebra.AlgebraicGroup.Semisimple.Isogeny.Basic
 import TauCeti.Algebra.AlgebraicGroup.Semisimple.Reductive
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.CentralIsogeny
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Semisimple.Basic
+public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The projective general linear group is semisimple

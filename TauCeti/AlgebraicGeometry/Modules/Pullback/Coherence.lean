@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
 import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Basic
+import Mathlib.CategoryTheory.ExtremalEpi
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 
 /-!
 # Transport of module morphisms along pullback comparisons

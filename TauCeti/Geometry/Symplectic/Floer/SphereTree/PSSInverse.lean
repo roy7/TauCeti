@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.MultipleCover
+import TauCeti.Geometry.Symplectic.JHolomorphic.MultipleCover
 public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 public import Mathlib.Logic.Relation
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
@@ -13,6 +13,11 @@ import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import TauCeti.Logic.Relation
+public import TauCeti.Geometry.Symplectic.JHolomorphic.VirtualDimension
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Sheaves.Init
+public import Mathlib.Data.Fintype.Basic
 
 /-!
 # Sphere trees at the endpoint of the PSS inverse identity

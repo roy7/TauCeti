@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Preadditive.Projective.Resolution
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Acyclic
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Acyclic
 public import TauCeti.RepresentationTheory.Augmentation.Basic
-public import TauCeti.RepresentationTheory.Rep.OfMulAction
+import TauCeti.RepresentationTheory.Rep.OfMulAction
+public import TauCeti.AlgebraicTopology.SimplicialComplex.ChainComplex
+public import TauCeti.AlgebraicTopology.ClassifyingSpace.CWComplex
 
 /-!
 # The ordered chains of Milnor's countable join as a projective resolution

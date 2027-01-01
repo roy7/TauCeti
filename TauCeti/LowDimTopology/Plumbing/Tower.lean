@@ -8,6 +8,9 @@ module
 public import TauCeti.LowDimTopology.Plumbing.Grading
 public import TauCeti.LowDimTopology.Plumbing.Homology
 public import TauCeti.LowDimTopology.Plumbing.Weight.Sublevel
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The `U`-tower in characteristic-two lattice homology

@@ -9,7 +9,8 @@ import Mathlib.Algebra.Polynomial.Eval.SMul
 public import Mathlib.Analysis.Complex.Basic
 import Mathlib.Tactic.ComputeDegree
 import Mathlib.Tactic.IntervalCases
-public import TauCeti.Analysis.Polynomial.HasseDerivBound
+import TauCeti.Analysis.Polynomial.HasseDerivBound
+public import Mathlib.Algebra.Polynomial.Basic
 
 /-!
 # Examples of bounds on evaluated Hasse derivatives

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.MFDeriv.Coordinates
-public import TauCeti.Analysis.Calculus.QuotientRange
-public import TauCeti.Topology.VectorBundle.Coordinates
+import TauCeti.Geometry.Manifold.MFDeriv.Coordinates
+import TauCeti.Analysis.Calculus.QuotientRange
+import TauCeti.Topology.VectorBundle.Coordinates
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.QuotientRange
+public import Mathlib.Geometry.Manifold.VectorBundle.Tangent
+public import Mathlib.Geometry.Manifold.MFDeriv.Defs
 
 /-!
 # Changes of complementary normal coordinates

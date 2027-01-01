@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DerivedCategory.Contravariant
-public import TauCeti.RepresentationTheory.Smooth.Dual.Biduality
+import TauCeti.Algebra.Homology.DerivedCategory.Contravariant
+import TauCeti.RepresentationTheory.Smooth.Dual.Biduality
 public import TauCeti.RepresentationTheory.Smooth.Dual.Exact
+public import TauCeti.RepresentationTheory.Smooth.Abelian
+public import TauCeti.RepresentationTheory.Smooth.Admissible
+public import TauCeti.Algebra.Homology.CochainComplex.Opposite
+public import Mathlib.Algebra.Homology.DerivedCategory.HomologySequence
+public import TauCeti.Algebra.Homology.Adjunction
+public import Mathlib.CategoryTheory.Limits.Preserves.Opposites
 
 /-!
 # The smooth dual on the derived category

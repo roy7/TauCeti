@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Birational.Graph.Basic
+public import TauCeti.AlgebraicGeometry.Birational.RationalMap.Basic
 
 /-!
 # The graph of a morphism

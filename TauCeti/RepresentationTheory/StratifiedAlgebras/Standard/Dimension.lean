@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Filtration.FiniteFlag.ProjectiveDimension
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Ext
+import TauCeti.CategoryTheory.Filtration.FiniteFlag.ProjectiveDimension
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Ext
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Flag
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
 /-!
 # Projective dimension bounds for standards and their flags

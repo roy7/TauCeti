@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.GradedAlgebra.Lefschetz.TruncatedBivariate
+import TauCeti.RingTheory.GradedAlgebra.Lefschetz.TruncatedBivariate
 public import TauCeti.RingTheory.GradedAlgebra.TensorProduct
 import TauCeti.Algebra.Module.GradedModule.Finite.Rank
 import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basis
 import TauCeti.RingTheory.GradedAlgebra.Lefschetz.Decomposition
 import Mathlib.LinearAlgebra.Basis.VectorSpace
+public import TauCeti.RingTheory.GradedAlgebra.Lefschetz.Basic
+import Mathlib.Algebra.Order.Star.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Hard Lefschetz and Hodge–Riemann relations for tensor products

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Presentation
-public import TauCeti.RingTheory.Idempotents.Splitting
+import TauCeti.RingTheory.Idempotents.Splitting
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The Serre decomposition for `a_ij = -1`

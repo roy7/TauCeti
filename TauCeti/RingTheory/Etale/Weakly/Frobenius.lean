@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsPerfectClosure
-public import TauCeti.RingTheory.Etale.Weakly.Basic
+import TauCeti.RingTheory.Etale.Weakly.Basic
 import Mathlib.RingTheory.TensorProduct.IncludeLeftSubRight
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.RingTheory.Ideal.Pure
@@ -14,6 +14,8 @@ import TauCeti.RingTheory.Perfect.Basic
 import TauCeti.RingTheory.Perfect.IsPRadical.Basic
 import TauCeti.RingTheory.RootsOfUnity.Closeness
 import TauCeti.RingTheory.TensorProduct.Maps
+public import Mathlib.RingTheory.Etale.Weakly
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The relative Frobenius of a weakly étale algebra

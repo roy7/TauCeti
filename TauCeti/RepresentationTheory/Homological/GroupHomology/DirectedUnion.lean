@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
+public import Mathlib.RepresentationTheory.Homological.GroupHomology.Functoriality
+public import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
 
 /-!
 # Group homology of a directed union of subgroups

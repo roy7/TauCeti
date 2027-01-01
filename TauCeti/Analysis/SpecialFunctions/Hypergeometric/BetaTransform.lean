@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Gauss
-public import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Shift
+import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Gauss
+import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Shift
+import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.EulerIntegral
+public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.PrincipalBranch.Basic
 
 /-!
 # The fractional (Beta) integral of the Gauss function on the cut plane

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Restrict.Basic
+import TauCeti.Geometry.Manifold.DifferentialOperator.Restrict.Basic
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Riemannian
 import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
 import TauCeti.Geometry.Manifold.Metrizable
@@ -13,6 +13,7 @@ import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
 import TauCeti.MeasureTheory.Integral.ComapSubtype
 import TauCeti.MeasureTheory.Measure.Subtype
+import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Pow
 
 /-!
 # Formal transposes of restricted differential operators

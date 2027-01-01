@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Vortex.Dilation.Coordinates
-public import TauCeti.Analysis.PDE.Vortex.Dilation.GaugeAdjoint
+import TauCeti.Analysis.PDE.Vortex.Dilation.GaugeAdjoint
 public import TauCeti.Analysis.PDE.Vortex.Gauge.Sobolev
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The coupled gauge-fixing row on the Sobolev scale and its dilation

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Basic
-public import TauCeti.Topology.Order.Sublevel
+import TauCeti.Topology.Order.Sublevel
 
 /-!
 # Lyapunov stability at a strict minimum of the energy

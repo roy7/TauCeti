@@ -11,6 +11,7 @@ import TauCeti.Analysis.Calculus.FDeriv.Measurable
 import TauCeti.Data.EReal.Operations
 import TauCeti.MeasureTheory.Function.Jacobian
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Differential entropy

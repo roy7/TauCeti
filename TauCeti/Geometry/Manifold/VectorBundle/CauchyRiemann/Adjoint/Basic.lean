@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Connection
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.HilbertSchmidt
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.HilbertSchmidt
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.FormalAdjoint
 import TauCeti.Analysis.InnerProductSpace.Dual
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
@@ -15,6 +15,12 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Dual
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
 import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.HilbertSchmidt
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The formal adjoint of a real Cauchy–Riemann operator

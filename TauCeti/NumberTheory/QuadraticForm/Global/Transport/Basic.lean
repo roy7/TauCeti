@@ -6,16 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Completion.InfinitePlace
-public import TauCeti.NumberTheory.HilbertSymbol.Basic
-public import TauCeti.NumberTheory.NumberField.FinitePlace.Transport
+import TauCeti.NumberTheory.HilbertSymbol.Basic
+import TauCeti.NumberTheory.NumberField.FinitePlace.Transport
 public import TauCeti.NumberTheory.NumberField.InfinitePlace.Transport
-public import TauCeti.NumberTheory.NumberField.RingOfIntegers.Transport
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.Transport
 public import TauCeti.NumberTheory.QuadraticForm.Global.FiniteHasse
-public import TauCeti.NumberTheory.QuadraticForm.Global.Localization
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Transport
+import TauCeti.NumberTheory.QuadraticForm.Global.Localization
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Transport
 import TauCeti.Algebra.Ring.Hom
 import TauCeti.Analysis.Normed.Field.WithAbs
 import TauCeti.NumberTheory.QuadraticForm.CompletionTransport
+import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
 
 /-!
 # Transporting local quadratic invariants along field isomorphisms

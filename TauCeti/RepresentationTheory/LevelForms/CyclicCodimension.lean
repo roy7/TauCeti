@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.LevelForms.Action
 import TauCeti.LinearAlgebra.FixedSubmodule.Codimension
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Codimension of cyclic norm conditions on level forms

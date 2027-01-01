@@ -6,7 +6,8 @@ Authors: Riccardo Brasca
 module
 
 public import TauCeti.Topology.Covering.IsFiniteCover
-public import TauCeti.Topology.Covering.Pullback
+import TauCeti.Topology.Covering.Pullback
+import TauCeti.Data.Set.Prod
 
 /-!
 # Pullbacks of finite covers

@@ -7,10 +7,13 @@ module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.Fiber
 public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Over
-import TauCeti.AlgebraicTopology.SimplicialSet.FrontFace
+public import TauCeti.AlgebraicTopology.SimplicialSet.FrontFace
 import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.OfEdge
 import TauCeti.CategoryTheory.Types.Basic
 import Mathlib.CategoryTheory.Limits.Types.Pullbacks
+import TauCeti.AlgebraicTopology.SimplexCategory.Subinterval
+import TauCeti.CategoryTheory.ComposableArrows.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
 
 /-!
 # The weighted nerve of a diagram of simplicial sets

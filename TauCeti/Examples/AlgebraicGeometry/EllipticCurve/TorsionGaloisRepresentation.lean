@@ -13,6 +13,46 @@ import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.Algebra.Module.Torsion.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TwoTorsion
 import TauCeti.FieldTheory.GaloisGroups.Cubic
+import TauCeti.FieldTheory.GaloisGroups.Degree
+import TauCeti.FieldTheory.GaloisGroups.Discriminant.Basic
+import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+import TauCeti.GroupTheory.Perm.SylowFive
+import TauCeti.GroupTheory.Sylow.Basic
+import TauCeti.GroupTheory.GroupAction.FinRotate
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.MapEquiv
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.IsSepClosed
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.IsSepClosed
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Torsion.Rank
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.KernelCard
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.Integral
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MapsInfinity
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.GenericPoint
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.ZSMul
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Universal
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Cusp
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Invariant
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.NormEDS
+import TauCeti.NumberTheory.EllipticDivisibilitySequence.Complement
+import TauCeti.NumberTheory.EllipticDivisibilitySequence.Invariant.NormEDS
+import TauCeti.NumberTheory.EllipticDivisibilitySequence.Universal
+import TauCeti.NumberTheory.EllipticDivisibilitySequence.Six
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.TwoTorsion
+import TauCeti.FieldTheory.GaloisGroups.Orbits
+import TauCeti.RingTheory.Polynomial.Monic.Irreducible
+import TauCeti.GroupTheory.Perm.Recognition
+import TauCeti.RingTheory.AlgebraicIndependent.TranscendenceBasis
+import TauCeti.GroupTheory.GroupAction.Transitive
+import TauCeti.GroupTheory.Perm.PermCongr
+import TauCeti.GroupTheory.Solvable.Basic
+import TauCeti.FieldTheory.IntermediateField.FieldRange
+import TauCeti.FieldTheory.SeparableDegree
+import TauCeti.GroupTheory.Commutator.Basic
+import TauCeti.Algebra.Algebra.Hom
+import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.Data.Int.Cast.Basic
+import TauCeti.Algebra.GroupWithZero.Basic
 
 /-!
 # Examples of the mod `n` Galois representation of an elliptic curve

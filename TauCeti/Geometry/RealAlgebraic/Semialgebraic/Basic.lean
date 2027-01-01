@@ -11,11 +11,12 @@ public import Mathlib.Basic.Sign.Defs
 public import Mathlib.Logic.Equiv.Fin.Basic
 public import Mathlib.MeasureTheory.SetAlgebra
 public import Mathlib.RingTheory.Noetherian.Defs
-public import TauCeti.Algebra.MvPolynomial.Eval
+import TauCeti.Algebra.MvPolynomial.Eval
 public import TauCeti.Data.List.PermanencesMinusVariations
-public import TauCeti.Data.Set.Lattice
-public import TauCeti.MeasureTheory.SetAlgebra
+import TauCeti.Data.Set.Lattice
+import TauCeti.MeasureTheory.SetAlgebra
 import Mathlib.RingTheory.Polynomial.Basic
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Semialgebraic sets

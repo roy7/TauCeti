@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.Visits
-public import TauCeti.Probability.Kernel.Composition.ParallelComp
+import TauCeti.Probability.MarkovChain.Visits
+import TauCeti.Probability.Kernel.Composition.ParallelComp
 public import Mathlib.Analysis.SpecialFunctions.Sqrt
+public import TauCeti.Probability.Process.Markov.Chain
+import TauCeti.Probability.Kernel.Composition.Power
 
 /-!
 # Singleton decay from a transient independent square chain

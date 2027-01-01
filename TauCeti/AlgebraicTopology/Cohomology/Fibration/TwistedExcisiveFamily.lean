@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Family.Relative
-public import TauCeti.AlgebraicTopology.Singular.Fibration.TwistedExcisiveFamily
+import TauCeti.AlgebraicTopology.Singular.Fibration.TwistedExcisiveFamily
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import Mathlib.Topology.CWComplex.Classical.Basic
 
 /-!
 # Relative cochains with local coefficients over a family of subcomplexes

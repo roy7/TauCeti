@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.MixedBasis.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.OrderedCoproduct
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.BaseChange
-public import TauCeti.Algebra.Coalgebra.Subcoalgebra.Structure
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.OrderedCoproduct
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.BaseChange
+import TauCeti.Algebra.Coalgebra.Subcoalgebra.Structure
 public import Mathlib.LinearAlgebra.TensorProduct.Basis
 import TauCeti.Algebra.Lie.Subalgebra.LieSpan
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.HopfAlgebra
 
 /-!
 # The coalgebra of a mixed Kostant lattice

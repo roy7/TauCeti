@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Bochner
-public import TauCeti.Analysis.Normed.Module.UMD.Martingale
+import TauCeti.Analysis.Normed.Module.UMD.Martingale
 import TauCeti.Analysis.Normed.Module.UMD.FiniteRepresentability
 import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Martingale
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 import TauCeti.MeasureTheory.Function.LpSeminorm.PhaseContraction
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
 
 /-!
 # UMD bounds for Banach-valued Haar sums

@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.Lorentzian.Model.Minkowski
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import TauCeti.Analysis.Calculus.Rademacher
 import TauCeti.Topology.EMetricSpace.Lipschitz
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Causal curves in Minkowski space parametrized by time

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Euclidean.Circle
 public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.FinTwo.Angle
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Plane rotations in angular coordinates on the unit circle

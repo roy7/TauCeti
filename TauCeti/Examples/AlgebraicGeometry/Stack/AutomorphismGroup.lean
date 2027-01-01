@@ -8,8 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.Stack.ActionQuotient
 public import TauCeti.AlgebraicGeometry.Stack.Algebraic
 public import TauCeti.AlgebraicGeometry.Stack.AutomorphismGroupSpace.GroupSpace
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Mod
-public import TauCeti.CategoryTheory.Sites.Descent.Action.Quotient.Stabilizer
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Mod
+import TauCeti.CategoryTheory.Sites.Descent.Action.Quotient.Stabilizer
 
 /-!
 # Automorphism groups of objects of stacks

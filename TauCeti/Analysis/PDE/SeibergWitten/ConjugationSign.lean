@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Ring.NegOnePow
-public import TauCeti.LinearAlgebra.Determinant.Complex.Prod
+import TauCeti.LinearAlgebra.Determinant.Complex.Prod
+public import TauCeti.LinearAlgebra.Determinant.Complex.LinearMap
+public import TauCeti.LinearAlgebra.Determinant.DirectSum.LinearMap
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The point-pairing sign of charge conjugation

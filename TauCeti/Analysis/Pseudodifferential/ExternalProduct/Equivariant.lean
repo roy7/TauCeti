@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.ExternalProductBlock.Equivariant
+import TauCeti.Analysis.InnerProductSpace.ExternalProductBlock.Equivariant
 public import TauCeti.Analysis.Pseudodifferential.ExternalProduct
 public import TauCeti.RepresentationTheory.Continuous.Prod
+public import TauCeti.RepresentationTheory.Continuous.TensorProduct
+public import TauCeti.RepresentationTheory.Continuous.WithLpProd
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Equivariance of the external product of homogeneous symbols

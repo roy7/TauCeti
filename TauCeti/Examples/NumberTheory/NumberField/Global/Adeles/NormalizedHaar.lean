@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.NormalizedHaar
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Rat.FundamentalDomain
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # The normalized Haar measure on the adeles of `ℚ`: the unit box

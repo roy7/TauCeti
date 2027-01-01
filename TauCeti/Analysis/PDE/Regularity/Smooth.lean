@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.HigherOrder
-public import TauCeti.Analysis.Sobolev.Wkp.ContDiffRepresentative
+import TauCeti.Analysis.PDE.Regularity.HigherOrder
+import TauCeti.Analysis.Sobolev.Wkp.ContDiffRepresentative
 import TauCeti.MeasureTheory.Function.LocalRepresentative
+import TauCeti.Analysis.PDE.EnergyForm.Restriction
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Smoothness of weak solutions for smooth coefficients

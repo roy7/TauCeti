@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Descent.Stackification.Pseudofunctor
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.Pseudofunctor
+public import TauCeti.CategoryTheory.Sites.Descent.Stackification.Basic
 
 /-!
 # Descent data along a fixed family in the stackification

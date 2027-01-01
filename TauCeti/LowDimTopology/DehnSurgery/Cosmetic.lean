@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Sphere
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.SmoothAmbientIsotopy.Basic
+import TauCeti.AlgebraicTopology.Singular.Sphere
+import TauCeti.Geometry.Manifold.SmoothEmbedding.SmoothAmbientIsotopy.Basic
 public import TauCeti.KnotTheory.TorusKnot
 public import TauCeti.LowDimTopology.DehnSurgery.Orientation
 public import TauCeti.LowDimTopology.DehnSurgery.SeifertFraming
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Cosmetic surgeries

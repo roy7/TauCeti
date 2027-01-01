@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Monoidal.Homology.Connecting
-public import TauCeti.AlgebraicTopology.Singular.Kunneth.Basic
-public import TauCeti.AlgebraicTopology.Singular.Relative
+import TauCeti.Algebra.Homology.Monoidal.Homology.Connecting
+import TauCeti.AlgebraicTopology.Singular.Kunneth.Basic
+import TauCeti.AlgebraicTopology.Singular.Relative
 public import TauCeti.AlgebraicTopology.Singular.Triple
+public import TauCeti.AlgebraicTopology.Singular.CrossProduct
+public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Basic
 
 /-!
 # The relative cross product and the relative Künneth theorem for singular homology

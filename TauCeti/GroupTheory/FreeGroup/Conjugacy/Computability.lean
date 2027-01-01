@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Primrec.List
-public import TauCeti.GroupTheory.FreeGroup.Computability
-public import TauCeti.GroupTheory.FreeGroup.Conjugacy.Basic
+import TauCeti.Computability.Primrec.List
+import TauCeti.GroupTheory.FreeGroup.Computability
+import TauCeti.GroupTheory.FreeGroup.Conjugacy.Basic
+public import Mathlib.Computability.Primrec.List
+public import Mathlib.GroupTheory.FreeGroup.CyclicallyReduced
+public import Mathlib.Algebra.Group.Conj
 
 /-!
 # Primitive-recursive conjugacy of free-group words

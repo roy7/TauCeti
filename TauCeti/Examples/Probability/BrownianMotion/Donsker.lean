@@ -9,6 +9,7 @@ public import TauCeti.Probability.BrownianMotion.Donsker
 public import TauCeti.Probability.Distributions.Rademacher.Basic
 import TauCeti.Examples.Probability.Process.SkorokhodSpace.Unit.RandomWalk
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure.Slutsky
+public import Mathlib.Topology.UnitInterval
 
 /-!
 # Examples: Donsker's theorem for polygonal paths

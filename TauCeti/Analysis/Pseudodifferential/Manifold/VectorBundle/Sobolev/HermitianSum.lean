@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HermitianSum
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HermitianSum
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.L2
-public import TauCeti.MeasureTheory.Function.LpSection.HermitianSum.ContMDiff
+import TauCeti.MeasureTheory.Function.LpSection.HermitianSum.ContMDiff
 import TauCeti.Analysis.Normed.Lp.ProdLp
 import TauCeti.Analysis.Normed.Operator.ContinuousLinearEquiv.Comp
 import TauCeti.Analysis.Normed.Operator.Prod
+public import TauCeti.MeasureTheory.Function.LpSection.HermitianSum
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.DirectSum
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sobolev spaces of an orthogonal direct sum of Hermitian bundles

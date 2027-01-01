@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.Category.CommHopfAlgCat
 public import TauCeti.Algebra.HopfAlgebra.Antipode
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Antipode endomorphism of cocommutative Hopf algebras

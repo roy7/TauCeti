@@ -8,11 +8,15 @@ module
 public import Mathlib.LinearAlgebra.Contraction
 public import Mathlib.RepresentationTheory.Invariants
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Character.Basic
-public import TauCeti.RepresentationTheory.Cyclic.CharacterGroup
+import TauCeti.RepresentationTheory.Cyclic.CharacterGroup
 import TauCeti.Algebra.Coalgebra.GroupLike.Finite
 import TauCeti.GroupTheory.GroupAction.Period
 import TauCeti.LinearAlgebra.Contraction.FractionRing
 import TauCeti.RepresentationTheory.Dual
+public import TauCeti.Algebra.Group.TypeTags.IntDual
+public import TauCeti.RepresentationTheory.Cyclic.ZPowers
+public import TauCeti.Algebra.Bialgebra.GroupLike.ScalarAut
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Galois action on cocharacters and rational cocharacters

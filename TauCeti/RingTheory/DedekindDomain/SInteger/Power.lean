@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
+import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
+import TauCeti.RingTheory.DedekindDomain.ValuationOfNeZero
+public import Mathlib.RingTheory.DedekindDomain.SInteger
+public import Mathlib.RingTheory.RootsOfUnity.Basic
 
 /-!
 # Powers of `S`-units

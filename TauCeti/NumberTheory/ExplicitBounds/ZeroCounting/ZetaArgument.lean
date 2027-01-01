@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.LFunctions.Data.RiemannZeta
 public import TauCeti.NumberTheory.LFunctions.Zeros.Counting.Basic
 public import TauCeti.NumberTheory.LSeries.RiemannZeta.RiemannSiegelTheta.Basic
 import TauCeti.NumberTheory.LSeries.RiemannZeta.RiemannSiegelTheta.Asymptotics
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Recorded bounds for the argument of the Riemann zeta function

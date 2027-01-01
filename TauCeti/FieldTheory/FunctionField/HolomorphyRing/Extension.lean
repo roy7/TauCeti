@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Basic
+import TauCeti.FieldTheory.FunctionField.Place.OfValuationSubring
+import Mathlib.RingTheory.Valuation.LocalSubring
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Holomorphy rings in an extension: `𝒪'_P` is the integral closure of `𝒪_P`

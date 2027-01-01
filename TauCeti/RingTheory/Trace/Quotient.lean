@@ -7,8 +7,8 @@ module
 
 public import Mathlib.RingTheory.Trace.Basic
 public import Mathlib.RingTheory.TensorProduct.Quotient
-public import TauCeti.LinearAlgebra.Trace.Basic
-public import TauCeti.RingTheory.Ideal.Quotient.Operations
+import TauCeti.LinearAlgebra.Trace.Basic
+import TauCeti.RingTheory.Ideal.Quotient.Operations
 public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Defs
 import Mathlib.RingTheory.TensorProduct.Finite
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Finite

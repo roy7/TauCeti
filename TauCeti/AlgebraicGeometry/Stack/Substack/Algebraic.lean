@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Stack.Algebraic
 public import TauCeti.AlgebraicGeometry.Stack.Substack
 import TauCeti.AlgebraicGeometry.Stack.Representable.EssImage
+import TauCeti.AlgebraicGeometry.Stack.Representable.Equivalence
 
 /-!
 # Locally closed substacks of algebraic stacks

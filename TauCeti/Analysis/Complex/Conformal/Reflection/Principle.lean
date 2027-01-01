@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Complex.Hadamard
 public import TauCeti.Analysis.Complex.Conformal.Reflection.Basic
-public import TauCeti.Analysis.Complex.Conformal.Removability.Basic
+import TauCeti.Analysis.Complex.Conformal.Removability.Basic
 
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.Analysis.Complex.CauchyIntegral

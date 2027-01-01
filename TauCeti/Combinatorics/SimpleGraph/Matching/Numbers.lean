@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Star
-public import TauCeti.Combinatorics.SimpleGraph.CycleGraph
+import TauCeti.Combinatorics.SimpleGraph.CycleGraph
 public import TauCeti.Combinatorics.SimpleGraph.Kneser
 public import TauCeti.Combinatorics.SimpleGraph.Matching.EdgeCover.Basic
 
@@ -17,6 +17,7 @@ import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
 import TauCeti.Combinatorics.SimpleGraph.Clique.CliqueCoclique
 import TauCeti.Combinatorics.SimpleGraph.Kneser.ErdosKoRado
 import TauCeti.Combinatorics.SimpleGraph.Matching.Konig
+import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
 
 /-!
 # Matching, edge cover, independence and vertex cover numbers of standard graphs

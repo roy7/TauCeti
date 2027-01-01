@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Fuchsian.TriangleOrder.Basic
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Triangle.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Triangle.Basic
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex
 
 /-!
 # Hyperbolic triangle orders and convex polygons

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Squared
+import TauCeti.Geometry.Manifold.DifferentialForm.Squared
 public import TauCeti.Algebra.Homology.ModuleCat.Basic
 public import TauCeti.Geometry.Manifold.Orientation.Basic
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The de Rham complex and its cohomology

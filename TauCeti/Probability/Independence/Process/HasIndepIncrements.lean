@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.Independence.Process.HasIndepIncrements.Basic
 public import Mathlib.Probability.IdentDistrib
-public import TauCeti.MeasureTheory.Group.Arithmetic
+import TauCeti.MeasureTheory.Group.Arithmetic
 public import TauCeti.Probability.Process.Filtration.Measurable
 import Mathlib.MeasureTheory.Function.Floor
 import Mathlib.Probability.Independence.Process.Basic

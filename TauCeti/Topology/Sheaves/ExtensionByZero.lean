@@ -9,12 +9,13 @@ public import Mathlib.CategoryTheory.Adjunction.Additive
 public import Mathlib.CategoryTheory.Adjunction.FullyFaithful
 public import Mathlib.CategoryTheory.Limits.Preorder
 public import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
-public import TauCeti.CategoryTheory.Comma.Over.KanExtension
-public import TauCeti.CategoryTheory.Sites.CoverLifting
+import TauCeti.CategoryTheory.Comma.Over.KanExtension
+import TauCeti.CategoryTheory.Sites.CoverLifting
 public import TauCeti.CategoryTheory.Sites.ExtensionByZero.Basic
 public import TauCeti.Topology.Sheaves.Over
-public import TauCeti.Topology.Sheaves.Skyscraper
+import TauCeti.Topology.Sheaves.Skyscraper
 import TauCeti.CategoryTheory.Adjunction.EpiMono
+import TauCeti.Topology.Sheaves.Stalks
 
 /-!
 # Extension by zero along an open subset

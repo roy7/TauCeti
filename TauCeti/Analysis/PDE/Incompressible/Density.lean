@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.TestFunction.Divergence
-public import TauCeti.Analysis.Distribution.TestFunction.Lp
+import TauCeti.Analysis.Distribution.TestFunction.Divergence
+import TauCeti.Analysis.Distribution.TestFunction.Lp
 public import TauCeti.Analysis.PDE.Incompressible.Sobolev
 import TauCeti.Analysis.Convolution.Basic
 import TauCeti.Analysis.Convolution.Derivative
@@ -17,6 +17,9 @@ import TauCeti.Analysis.PDE.Incompressible.Convolution
 import TauCeti.Analysis.Sobolev.Mollification.Basic
 import TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic
 import TauCeti.MeasureTheory.Function.Lp.Dual
+import TauCeti.Analysis.Calculus.BumpFunction.Convolution
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Density of solenoidal test fields

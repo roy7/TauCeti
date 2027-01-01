@@ -13,6 +13,8 @@ public import TauCeti.GroupTheory.BranchTuple.BraidOrbitMonoid
 import Mathlib.Tactic.Group
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.Algebra.MonoidAlgebra.Grading
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The component ring of Hurwitz spaces

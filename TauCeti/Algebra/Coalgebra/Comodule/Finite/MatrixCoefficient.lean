@@ -5,17 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Abelian
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Abelian
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Monoidal
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Projective.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Morphism
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Regular
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Tensor.Product
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Trivial
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Projective.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Morphism
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Regular
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Tensor.Product
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Trivial
+import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
 public import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
 
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Finite
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Adjoin
+import TauCeti.Algebra.Coalgebra.Subcomodule.Comap
+public import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
+import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
 
 /-!
 # Coefficient spaces of finite-dimensional comodules

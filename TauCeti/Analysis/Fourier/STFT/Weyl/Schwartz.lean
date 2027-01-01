@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Fourier.STFT.Weyl.Basic
 public import TauCeti.Analysis.Fourier.STFT.Symplectic
 public import TauCeti.Analysis.Distribution.SchwartzSpace.PartialFourier
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Schwartz kernels of Weyl operators

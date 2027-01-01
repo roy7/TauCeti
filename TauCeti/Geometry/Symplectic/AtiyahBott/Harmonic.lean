@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.CoordinateDeriv
+import TauCeti.Analysis.Calculus.CoordinateDeriv
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Harmonic
-public import TauCeti.Geometry.Symplectic.AtiyahBott.CoulombSlice
+import TauCeti.Geometry.Symplectic.AtiyahBott.CoulombSlice
 import TauCeti.Geometry.Lie.Tangent.Bracket
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.AdjointSection
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Exterior.Hodge
+public import TauCeti.Geometry.Symplectic.AtiyahBott.DeformationCohomology
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Atiyah–Bott form on harmonic one-forms

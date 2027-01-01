@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Dimension
+import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Dimension
 -- Non-public: the count of standard Young tableaux of an extreme shape is used inside a proof,
 -- never in the type of an exported declaration.
 import TauCeti.Combinatorics.Young.StandardTableau.Reading
+import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Idempotent
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The Specht ideals of the one-row and the one-column shape

@@ -17,6 +17,7 @@ import TauCeti.Analysis.InnerProductSpace.IsometricSMul
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Zonal
 import TauCeti.Analysis.MvPolynomial.Laplacian
 import TauCeti.Topology.MetricSpace.IsometricSMul
+import Mathlib.Analysis.Analytic.Polynomial
 
 /-!
 # The zonal harmonics of `ℝⁿ`

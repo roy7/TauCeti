@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.Basis
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.Basis
 public import TauCeti.Algebra.Coalgebra.Comodule.ExteriorAlgebra.Power
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.ExteriorPower
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.GroupLike
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.TensorProduct
 import TauCeti.Algebra.Order.BigOperators.Sum.LtSum
 import TauCeti.Order.Hom.PowersetCard
+public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight
 
 /-!
 # Vectors spanning the top weight space of a cocharacter

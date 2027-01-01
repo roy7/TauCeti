@@ -7,6 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Fiber.Hom.Sheaf
 public import TauCeti.CategoryTheory.Sites.Descent.IsGerbe
+public import Mathlib.CategoryTheory.Bicategory.Functor.Pseudofunctor
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Checks for the sheaves of fibre morphisms of band-preserving transformations

@@ -6,14 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
-public import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
-public import TauCeti.Topology.Homotopy.HomotopyGroup.BasepointChange
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
-public import TauCeti.Topology.Homotopy.SerreFibration.Connected
-public import TauCeti.Topology.Homotopy.SerreFibration.Exact
-public import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.BasepointChange
+import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
+import TauCeti.Topology.Homotopy.SerreFibration.Connected
+import TauCeti.Topology.Homotopy.SerreFibration.Exact
+import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
 import TauCeti.AlgebraicTopology.FundamentalGroup.Homeomorph.Basic
 import TauCeti.Topology.Homotopy.SerreFibration.FundamentalGroup
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+public import TauCeti.Topology.FiberBundle.Trivialization
 
 /-!
 # Connectivity of the total space of a Serre fibration, and of a locally trivial map

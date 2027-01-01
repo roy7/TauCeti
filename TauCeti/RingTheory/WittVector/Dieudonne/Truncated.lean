@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.CharP.Frobenius.PowRingHom
+import TauCeti.Algebra.CharP.Frobenius.PowRingHom
 public import TauCeti.Algebra.CharP.Lemmas
 public import TauCeti.RingTheory.WittVector.Dieudonne.Ring
 public import TauCeti.RingTheory.WittVector.Truncated.Verschiebung
+import TauCeti.RingTheory.WittVector.Frobenius.Basic
 
 /-!
 # The action of the Dieudonné ring on truncated Witt vectors

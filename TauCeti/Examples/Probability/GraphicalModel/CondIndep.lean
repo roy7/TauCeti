@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.GraphicalModel.ChainRule
+import TauCeti.Probability.GraphicalModel.ChainRule
 import Mathlib.Tactic.NormNum
+public import TauCeti.Probability.GraphicalModel.CondIndep
 
 /-!
 # Examples: conditional independence of fair bits

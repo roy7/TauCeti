@@ -29,6 +29,7 @@ import TauCeti.RingTheory.RegularLocalRing.Descent
 import TauCeti.RingTheory.RegularLocalRing.Frobenius
 import TauCeti.RingTheory.RegularLocalRing.MvPowerSeries
 import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Kunz's theorem: flat Frobenius characterizes regularity

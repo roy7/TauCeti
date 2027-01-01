@@ -7,11 +7,12 @@ module
 
 public import Mathlib.RingTheory.IntegralClosure.Algebra.Basic
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
-public import TauCeti.RingTheory.PowerSeries.Rescale
-public import TauCeti.RingTheory.PowerSeries.SubringCoeff
-public import TauCeti.RingTheory.PowerSeries.Substitution
+import TauCeti.RingTheory.PowerSeries.Rescale
+import TauCeti.RingTheory.PowerSeries.SubringCoeff
+import TauCeti.RingTheory.PowerSeries.Substitution
 import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.Subst.Inv
+public import Mathlib.RingTheory.PowerSeries.Substitution
 
 /-!
 # Integral coefficient lattices of power series

@@ -8,7 +8,10 @@ module
 public import Mathlib.Algebra.Category.Grp.Kernels
 public import TauCeti.Algebra.Category.Grp.ArrowKernel
 public import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Basic
-public import TauCeti.CategoryTheory.Sites.LocallyBijective
+import TauCeti.CategoryTheory.Sites.LocallyBijective
+import TauCeti.CategoryTheory.Sites.Whiskering
+public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Kernels
+import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 
 /-!
 # The cohomology sheaves of a two-term complex of abelian sheaves

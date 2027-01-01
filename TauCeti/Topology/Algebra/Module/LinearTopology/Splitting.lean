@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.LinearTopology
-public import TauCeti.Topology.Algebra.Module.Complement
+import TauCeti.Topology.Algebra.Module.Complement
 import Mathlib.Topology.DiscreteSubset
 import Mathlib.LinearAlgebra.Basis.VectorSpace
+public import Mathlib.Topology.Algebra.Module.Complement
 
 /-!
 # Splitting strict surjections with discrete kernel

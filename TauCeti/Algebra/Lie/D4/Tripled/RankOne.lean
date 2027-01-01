@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.D4.Tripled.PointsFunctor
-public import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.Containment
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Basic
+import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.Containment
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.RankOne
+public import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.RankOne.Basic
 
 /-!
 # Rank-one maps into the tripled D₄ carrier

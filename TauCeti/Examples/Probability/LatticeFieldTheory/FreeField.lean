@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.LatticeGraph.Green
+import TauCeti.Combinatorics.SimpleGraph.LatticeGraph.Green
+public import TauCeti.Analysis.Fourier.LatticeGreen
 
 /-!
 # The lattice Green function in dimension one

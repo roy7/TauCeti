@@ -8,10 +8,11 @@ module
 public import Mathlib.Analysis.Normed.Ring.Basic
 public import Mathlib.Analysis.Normed.Module.Basic
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
-public import TauCeti.MeasureTheory.Group.Opposite
+import TauCeti.MeasureTheory.Group.Opposite
 import Mathlib.Algebra.Group.Units.Opposite
 import Mathlib.Algebra.Module.Equiv.Opposite
 import TauCeti.Analysis.Normed.Module.CoveringNumber
+public import Mathlib.MeasureTheory.Group.Defs
 
 /-!
 # Polynomial volume bounds for norm balls in groups of units

@@ -9,6 +9,7 @@ public import Mathlib.NumberTheory.ZetaValues
 public import TauCeti.NumberTheory.ArithmeticFunction.Sigma.Average
 import TauCeti.Analysis.SpecialFunctions.Log.MulLog
 import TauCeti.NumberTheory.Harmonic.Basic
+import TauCeti.NumberTheory.Harmonic.Remainder
 
 /-!
 # The fractional-part form of the Dirichlet divisor remainder

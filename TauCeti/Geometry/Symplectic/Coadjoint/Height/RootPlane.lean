@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Coadjoint.Height.TangentModel
-public import TauCeti.Geometry.Symplectic.Coadjoint.Height.InvariantForm
+import TauCeti.Algebra.Lie.Coadjoint.Height.TangentModel
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.InvariantForm
+import TauCeti.Geometry.Symplectic.Coadjoint.Height
+import TauCeti.Geometry.Symplectic.Coadjoint.Orbit
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Orbit
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+public import TauCeti.Algebra.Lie.Coadjoint.Height
+import TauCeti.Algebra.Lie.InvariantForm.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Morse indices of heights on coadjoint orbits at torus points

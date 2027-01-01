@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Embedding
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Genus
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Genus
 import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Orientation
 import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Homotopic
 import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Normal
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Positivity
+public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.SelfIntersection
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Lines of complex projective space as embedded pseudoholomorphic curves

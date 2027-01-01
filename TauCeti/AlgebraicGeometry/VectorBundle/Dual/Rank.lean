@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Pullback
+import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Pullback
 public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
-public import TauCeti.AlgebraicGeometry.VectorBundle.OpenCover
+import TauCeti.AlgebraicGeometry.VectorBundle.OpenCover
 import TauCeti.AlgebraicGeometry.VectorBundle.ShortExact
+public import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Basic
 
 /-!
 # The rank of the dual of a vector bundle

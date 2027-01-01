@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.SetTheory.Rank
+import TauCeti.ModelTheory.SetTheory.Rank
 public import TauCeti.SetTheory.Forcing.CodedPreorder
-public import TauCeti.SetTheory.Forcing.CodedPreorder.Definable
+import TauCeti.SetTheory.Forcing.CodedPreorder.Definable
 public import TauCeti.SetTheory.Forcing.PName
-public import TauCeti.SetTheory.ZFC.Basic
-public import TauCeti.SetTheory.ZFC.Rank
+import TauCeti.SetTheory.ZFC.Basic
+import TauCeti.SetTheory.ZFC.Rank
+import TauCeti.ModelTheory.SetTheory.Recursion
+import TauCeti.ModelTheory.SetTheory.Definable
+import TauCeti.ModelTheory.Definability.Basic
 
 /-!
 # Names coded in a ground model

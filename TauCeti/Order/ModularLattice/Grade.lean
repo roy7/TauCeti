@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Atoms
-public import TauCeti.Order.Grade
+import TauCeti.Order.Grade
 public import TauCeti.Order.Lattice.Submodular
 
 import Mathlib.Data.Nat.Cast.Order.Basic
 import TauCeti.Order.Grade.Covers
 import TauCeti.Order.ModularLattice.Cover
+public import Mathlib.Order.Grade
 
 /-!
 # Rank criteria for semimodular and modular lattices

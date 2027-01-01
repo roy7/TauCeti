@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Gauge.OneForm
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Gauge.OneForm
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Gauge.Transform
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.CoulombSlice
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.CoulombSlice
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.SectionTopology
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.GaugeExponential
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.AdjointSection
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.Lp
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Smooth gauge transformations of the connections of class `H^s`

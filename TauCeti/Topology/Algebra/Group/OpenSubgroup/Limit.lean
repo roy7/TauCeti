@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Nonarchimedean.OpenSubgroupBasis
+import TauCeti.Topology.Algebra.Nonarchimedean.OpenSubgroupBasis
 import TauCeti.Topology.Algebra.Group.Quotient.Limit
 import TauCeti.Topology.Algebra.GroupAction.Orbit.Limit
+public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # A group as the limit of its coset spaces by open subgroups

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Optimization.NonlinearProgramming.KKTMultiplier
-public import TauCeti.Analysis.Optimization.NonlinearProgramming.FritzJohn
+import TauCeti.Analysis.Optimization.NonlinearProgramming.FritzJohn
 import TauCeti.Analysis.Normed.Module.Ball
+public import TauCeti.Analysis.Optimization.NonlinearProgramming.ConstraintQualification
+import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 /-!
 # Gauvin's theorem and uniqueness of the multiplier under LICQ

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Affine.Basic
+import TauCeti.GroupTheory.SpecificGroups.Affine.Basic
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Norm
 public import TauCeti.RepresentationTheory.Langlands.NormDiagonal
 public import TauCeti.Topology.Algebra.Group.Semidirect.Product
-import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
 import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+import TauCeti.GroupTheory.SemidirectProduct
 
 /-!
 # The Weil–Deligne group

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.AuslanderReiten.GroupAlgebra
+import TauCeti.Algebra.Module.AuslanderReiten.GroupAlgebra
 public import TauCeti.NumberTheory.Padics.TorsionDual
 import Mathlib.Algebra.Module.Projective
 import Mathlib.RingTheory.Finiteness.Prod
 import TauCeti.Algebra.Module.AuslanderReiten.StableTranspose
+public import TauCeti.Algebra.MonoidAlgebra.Dual
+public import TauCeti.Algebra.Module.AuslanderReiten.Transpose
+import TauCeti.NumberTheory.Padics.Module
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The transpose of a `ℤ_p[G]`-module of projective dimension one

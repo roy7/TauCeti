@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Simple.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.PeterWeyl
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Simple.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.PeterWeyl
 import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Decomposition
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Frobenius
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.LinearlyReductive.Characteristic
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.DirectSum.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.DirectSum
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.LinearlyReductive.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Isotypic
+public import TauCeti.Algebra.Coalgebra.Comodule.Biregular
+public import TauCeti.Algebra.Coalgebra.Comodule.ExternalTensor
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The algebraic Peter–Weyl theorem for `SL₂`

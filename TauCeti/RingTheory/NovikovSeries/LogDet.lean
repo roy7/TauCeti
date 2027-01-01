@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.NovikovSeries.ExpLog
-public import TauCeti.Topology.Algebra.TopologicallyNilpotent.LogDet
+import TauCeti.RingTheory.NovikovSeries.ExpLog
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.LogDet
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
+public import TauCeti.RingTheory.NovikovSeries.TopologicalRing
+import TauCeti.Topology.Algebra.IsUniformGroup.Subring
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 
 /-!
 # Traces of powers and `det (1 - A)` in Novikov series

@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Haar.Grid.Shift
+import TauCeti.Analysis.Fourier.Haar.Grid.Shift
 import TauCeti.Data.Fin.ValComp
 import TauCeti.Data.Int.Bounds
 import TauCeti.MeasureTheory.Constructions.UnitInterval.Affine
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
 import TauCeti.MeasureTheory.Measure.Lebesgue.AffineLine
 import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
+public import TauCeti.Analysis.Fourier.Haar.Grid.Average
+import TauCeti.Analysis.Normed.Module.UMD.Randomized.OnCover
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Lower randomization bound for Haar shifts on the line

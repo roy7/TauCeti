@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.RelativeSpec.Equivalence
+import TauCeti.AlgebraicGeometry.RelativeSpec.Equivalence
 public import TauCeti.AlgebraicGeometry.VectorBundle.TotalSpace
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 
 /-!
 # The total space of a direct sum of vector bundles

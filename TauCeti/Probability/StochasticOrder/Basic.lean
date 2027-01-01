@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Quantile.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Quantile.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Coupling
+public import Mathlib.Probability.CDF
+public import Mathlib.Probability.HasLaw
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
 
 /-!
 # First-order stochastic comparison of real probability laws

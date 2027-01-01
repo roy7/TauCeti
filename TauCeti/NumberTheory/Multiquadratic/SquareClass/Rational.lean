@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Squarefree.Basic
-public import TauCeti.FieldTheory.IntermediateField.Rescale
-public import TauCeti.NumberTheory.Multiquadratic.Galois.Kummer
-public import TauCeti.NumberTheory.Multiquadratic.Degree
+import TauCeti.FieldTheory.IntermediateField.Rescale
+import TauCeti.NumberTheory.Multiquadratic.Galois.Kummer
+import TauCeti.NumberTheory.Multiquadratic.Degree
 import Mathlib.RingTheory.Localization.NumDen
 import TauCeti.Algebra.Group.Even
 import TauCeti.NumberTheory.Multiquadratic.CoprimeSquarefree
+public import Mathlib.FieldTheory.Galois.Basic
+public import Mathlib.Analysis.Real.Sqrt
 
 /-!
 # Rational radicands reduce to squarefree integer radicands

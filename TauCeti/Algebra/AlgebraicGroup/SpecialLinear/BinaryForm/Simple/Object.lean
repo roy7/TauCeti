@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Simple.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Simple
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Simple.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Simple
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Iso
 import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Module
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Basic
+public import Mathlib.CategoryTheory.Simple
 
 /-!
 # The simple objects of the category of representations of `SL₂`

@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Polynomial.Reverse
 public import Mathlib.Topology.Algebra.Module.Complement
 public import TauCeti.Analysis.Normed.Operator.RingOpNorm.SpectralProjection
-public import TauCeti.Analysis.Normed.Operator.RowCompact.Idempotent
+import TauCeti.Analysis.Normed.Operator.RowCompact.Idempotent
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Diagonal
 import Mathlib.Algebra.Polynomial.Div
 import Mathlib.Algebra.Polynomial.Smeval
@@ -16,6 +16,9 @@ import TauCeti.Algebra.Group.Semiconj
 import TauCeti.Algebra.Polynomial.AlgebraMap
 import TauCeti.Algebra.Polynomial.Reverse
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Intertwining
+public import TauCeti.Analysis.Normed.Operator.RowCompact
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Riesz–Coleman projections and topological polynomial spectral splittings

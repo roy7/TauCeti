@@ -8,6 +8,8 @@ module
 public import Mathlib.RepresentationTheory.Intertwining
 public import TauCeti.NumberTheory.AlgebraicWeight.Sigma0
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.DeterminantTwist
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The algebraic coefficient modules inside the unit Tate algebra

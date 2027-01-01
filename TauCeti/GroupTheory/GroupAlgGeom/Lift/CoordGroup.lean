@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAlgGeom.Automorphism
+import TauCeti.GroupTheory.GroupAlgGeom.Automorphism
 public import TauCeti.GroupTheory.GroupAlgGeom.FreeVariables
 public import TauCeti.GroupTheory.GroupAlgGeom.Lift.Basic
-public import TauCeti.GroupTheory.GroupAlgGeom.Separated
+import TauCeti.GroupTheory.GroupAlgGeom.Separated
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Compatibility and lifts in terms of coordinate groups

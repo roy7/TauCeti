@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.InfWord.Mul
 public import TauCeti.GroupTheory.LyndonLength.Basic
+import TauCeti.Order.SuccPred.Basic
 
 /-!
 # Cyclic decompositions, subgroups of infinite words, and free Lyndon length functions

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.Coproduct
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Additivity.Relative
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Contractible
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Additivity.Relative
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Contractible
+import TauCeti.AlgebraicTopology.Cellular.Coproduct
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Additivity.Relative
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Contractible
+import TauCeti.AlgebraicTopology.Singular.Twisted.Additivity.Relative
+import TauCeti.AlgebraicTopology.Singular.Twisted.Contractible
+public import TauCeti.AlgebraicTopology.Cellular.CharacteristicMap
+import TauCeti.AlgebraicTopology.Singular.Twisted.Equivalence
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Equivalence
 
 /-!
 # Skeletal pairs of a CW complex with local coefficients

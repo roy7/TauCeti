@@ -17,6 +17,9 @@ import TauCeti.NumberTheory.ClassFieldTheory.Global.HasseNorm.Basic
 import TauCeti.NumberTheory.NumberField.QuadraticAlgebra
 import TauCeti.NumberTheory.QuadraticForm.Global.Transport.Basic
 import TauCeti.RingTheory.Norm.Quadratic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.FieldTheory.Galois.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Quadratic norm equations over number fields

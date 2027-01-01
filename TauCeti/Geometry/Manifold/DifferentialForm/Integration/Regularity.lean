@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.CompactSupport
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.CompactSupport
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Pullback
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Pullback
 public import Mathlib.Geometry.Manifold.Instances.Icc
 import TauCeti.Geometry.Manifold.ExtChartAt.Integral
 import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+import TauCeti.Geometry.Manifold.DifferentialForm.Continuity
 
 /-!
 # Integrability of compactly supported continuous top forms

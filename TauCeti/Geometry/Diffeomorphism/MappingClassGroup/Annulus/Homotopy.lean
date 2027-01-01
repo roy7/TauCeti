@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.MappingClassGroup.Annulus
+import TauCeti.Geometry.Diffeomorphism.Evaluation
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Relative homotopy classes of annulus diffeomorphisms

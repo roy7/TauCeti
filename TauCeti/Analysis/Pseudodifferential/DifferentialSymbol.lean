@@ -6,6 +6,7 @@ Authors: Tau Ceti
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Quantization
+import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
 
 /-!
 # Quantization of polynomial differential symbols

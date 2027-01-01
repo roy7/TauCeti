@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.From
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.From
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Support
-public import TauCeti.Topology.CWComplex.Classical.CompactSupport
+import TauCeti.Topology.CWComplex.Classical.CompactSupport
 public import TauCeti.Topology.PathSpace.Moore.Pullback
+public import TauCeti.AlgebraicTopology.DGLocalSystem.LoopAlgebra
+public import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
 
 /-!
 # The skeletal filtration of the chains on the based path space

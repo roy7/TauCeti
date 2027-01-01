@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.AreaFormula.Basic
+import TauCeti.MeasureTheory.Function.AreaFormula.Basic
 import Mathlib.Analysis.Calculus.Rademacher
 import Mathlib.Analysis.InnerProductSpace.ProdL2
 import Mathlib.Analysis.Normed.Lp.MeasurableSpace
@@ -17,6 +17,7 @@ import TauCeti.MeasureTheory.Function.AreaFormula.Integral
 import TauCeti.MeasureTheory.Function.Jacobian.Decomposition
 import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
 import TauCeti.MeasureTheory.Measure.ChangeOfVariables
+public import Mathlib.Analysis.InnerProductSpace.NormDet
 
 /-!
 # Zero Jacobians and the area formula for injective Lipschitz maps

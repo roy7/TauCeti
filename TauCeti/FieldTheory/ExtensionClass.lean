@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-public import TauCeti.FieldTheory.Galois.Restriction
+import TauCeti.FieldTheory.Galois.Restriction
 import Mathlib.GroupTheory.Index
-import TauCeti.Algebra.Algebra.Equiv
+public import TauCeti.Algebra.Algebra.Equiv
 import TauCeti.FieldTheory.Galois.FixedField
 import TauCeti.FieldTheory.IntermediateField.Isomorphic
 import TauCeti.RingTheory.Finiteness.Basic
+public import Mathlib.FieldTheory.Galois.Basic
 
 /-!
 # Isomorphism classes of finite field extensions and transport of structure

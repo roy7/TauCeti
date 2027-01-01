@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.Subgroup
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Every root subgroup is a signed conjugate of a simple one

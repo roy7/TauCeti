@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.Descent.Action.Quotient.Basic
-public import TauCeti.CategoryTheory.Sites.Descent.Discrete
-public import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe
-public import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
+import TauCeti.CategoryTheory.Sites.Descent.Discrete
+import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
 
 /-!
 # The quotient by a trivial monoid

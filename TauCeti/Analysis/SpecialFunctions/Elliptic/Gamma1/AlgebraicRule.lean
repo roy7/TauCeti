@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.ModularForms.WeakForm.PrincipalPart
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.TateNormalForm.WeakForm
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.XOne.FunctionField.Scheme
 import TauCeti.NumberTheory.ModularForms.WeakForm.FunctionField
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.FunctionField
 
 /-!
 # Modular forms for `Γ₁(N)` are algebraic

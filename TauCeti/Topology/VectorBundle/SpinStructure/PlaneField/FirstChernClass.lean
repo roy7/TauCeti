@@ -10,6 +10,7 @@ public import TauCeti.Topology.VectorBundle.SpinStructure.FirstChernClass
 public import TauCeti.Topology.VectorBundle.SpinStructure.PlaneField.Turaev
 import TauCeti.LinearAlgebra.Complex.Realification.Index
 import TauCeti.Topology.VectorBundle.SpinStructure.PlaneField.Determinant
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # The first Chern class of a class of vector fields

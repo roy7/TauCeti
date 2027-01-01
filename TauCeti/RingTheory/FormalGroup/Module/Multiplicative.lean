@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGroup.Module.Height.RestrictScalars
-public import TauCeti.RingTheory.PowerSeries.Binomial.Basic
+import TauCeti.RingTheory.FormalGroup.Module.Height.RestrictScalars
+import TauCeti.RingTheory.PowerSeries.Binomial.Basic
 public import Mathlib.NumberTheory.Padics.MahlerBasis
 import TauCeti.RingTheory.FormalGroup.BaseChange
 import TauCeti.RingTheory.MvPowerSeries.Derivative
 import TauCeti.RingTheory.MvPowerSeries.Substitution
 import TauCeti.RingTheory.PowerSeries.Substitution
+public import TauCeti.RingTheory.FormalGroup.Module.Height.Basic
 
 /-!
 # The multiplicative formal module

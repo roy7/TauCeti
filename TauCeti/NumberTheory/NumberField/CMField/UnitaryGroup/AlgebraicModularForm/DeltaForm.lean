@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm
 public import TauCeti.RepresentationTheory.Coinduced.DeltaForm
+import TauCeti.RepresentationTheory.Coinduced
 
 /-!
 # Algebraic modular forms supported on one class

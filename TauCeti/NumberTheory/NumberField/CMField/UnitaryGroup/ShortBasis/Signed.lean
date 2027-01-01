@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.DedekindDomain.Different
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PointLattice.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ShortBasis
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PointLattice.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ShortBasis
 import TauCeti.Algebra.Module.Lattice
 import TauCeti.NumberTheory.GeometryOfNumbers.Gaussian.LastMinimum
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SuccessiveMinima
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RationalDual
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FirstMinimum
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Covering and short bases for frames of any signs

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.BaseChange
+import TauCeti.AlgebraicGeometry.Blowup.BaseChange
 public import TauCeti.AlgebraicGeometry.Blowup.IdealSheaf
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Basic
 import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.BaseChange
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Conductors of finite blowups with a single chart

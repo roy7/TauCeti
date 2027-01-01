@@ -9,6 +9,7 @@ public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Tensor
 public import TauCeti.Topology.VectorBundle.FiberCast
 public import Mathlib.CategoryTheory.Monoidal.Braided.Basic
 public import Mathlib.CategoryTheory.Monoidal.Preadditive
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The symmetric monoidal category of variable-rank bundle atlases

@@ -25,6 +25,8 @@ import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Topology
 import TauCeti.RingTheory.Valuation.StrictlyHenselian
 import TauCeti.RingTheory.Valuation.ValuationSubring.ValueGroupMap
 import TauCeti.Topology.Algebra.Group.Profinite.Free.CohomologicalDimension
+import TauCeti.RingTheory.Valuation.ValuationSubring
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # The cohomological dimension of inertia

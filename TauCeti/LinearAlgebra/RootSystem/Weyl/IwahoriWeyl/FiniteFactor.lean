@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.Defs
-public import TauCeti.LinearAlgebra.RootSystem.LongestElement
+import TauCeti.LinearAlgebra.RootSystem.LongestElement
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.NormalForm
 import TauCeti.LinearAlgebra.RootSystem.Indivisible
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Sign
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
 
 /-!
 # The finite factor of an element of the Iwahori–Weyl group

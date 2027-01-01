@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Basic
-public import TauCeti.Algebra.Category.GradedModuleCat.Shift
+import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.Shift
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Poincare.Basic
+public import TauCeti.Algebra.Module.GradedModule.Resolution
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # The signed Poincaré polynomial of a linear resolution

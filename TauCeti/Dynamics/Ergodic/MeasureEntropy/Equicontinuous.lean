@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Pinsker
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Goodwyn
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Goodwyn
 import TauCeti.Dynamics.Entropy.Equicontinuous
 import TauCeti.Topology.MetricSpace.Equicontinuity
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Measure entropy of equicontinuous systems

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Spectrum
-public import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Unique
+import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Unique
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Composition for the holomorphic functional calculus

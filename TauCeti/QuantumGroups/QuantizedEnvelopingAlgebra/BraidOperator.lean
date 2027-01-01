@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.BraidOperator.Serre
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Serre.Presentation
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Serre.Presentation
 
 import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.BraidOperator.Inverse
 
 /-!
 # Lusztig's braid automorphisms

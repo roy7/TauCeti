@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Module.Convex
 public import Mathlib.LinearAlgebra.AffineSpace.Centroid
-public import TauCeti.Geometry.Convex.ConvexSpace.Topology
+import TauCeti.Geometry.Convex.ConvexSpace.Topology
 
 /-!
 # Weights of affine simplices in a standard simplex

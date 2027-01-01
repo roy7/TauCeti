@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Meromorphic.Counting.Jensen
-public import TauCeti.NumberTheory.LFunctions.Continued.StripGrowth
+import TauCeti.Analysis.Meromorphic.Counting.Jensen
+import TauCeti.NumberTheory.LFunctions.Continued.StripGrowth
 public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.FiniteOrder
 import TauCeti.Analysis.Polynomial.AtInfinity
+import TauCeti.NumberTheory.LFunctions.Continued.PoleCleared
+public import TauCeti.NumberTheory.LFunctions.Continued.Basic
+import TauCeti.NumberTheory.LFunctions.GammaFactor.Vertical
+public import TauCeti.NumberTheory.LFunctions.Data.AnalyticConductor.Basic
+public import TauCeti.Analysis.Meromorphic.Counting.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Local zero counts of entire completions at large height

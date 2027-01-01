@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.ProductMeasure
 public import TauCeti.Dynamics.Ergodic.MixingOfOrder
-public import TauCeti.Dynamics.SymbolicDynamics.Shift
+import TauCeti.Dynamics.SymbolicDynamics.Shift
 public import TauCeti.Probability.Process.PathLaw.Basic
 import TauCeti.Algebra.Order.BigOperators.Fin
 import TauCeti.Logic.Function.Iterate

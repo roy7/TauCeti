@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.PoissonBinomial.Basic
-public import TauCeti.Probability.Cdf
+import TauCeti.Probability.Cdf
+public import Mathlib.Probability.CDF
 
 /-!
 # Cumulative probabilities of Poisson-binomial laws

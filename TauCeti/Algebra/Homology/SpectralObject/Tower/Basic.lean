@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralObject.PageHomology
+import TauCeti.Algebra.Homology.SpectralObject.PageHomology
 public import TauCeti.Algebra.Homology.SpectralSequence.Tower
-public import TauCeti.CategoryTheory.Abelian.ImageSubobject
+import TauCeti.CategoryTheory.Abelian.ImageSubobject
 import TauCeti.CategoryTheory.Subobject.Image
+public import Mathlib.Algebra.Homology.SpectralObject.SpectralSequence
 
 /-!
 # The cycle and boundary towers of the spectral sequence of a spectral object

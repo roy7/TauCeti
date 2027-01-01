@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.SmoothSingular.Chains
-public import TauCeti.Geometry.Manifold.SmoothSingular.Stokes
-public import TauCeti.Geometry.Manifold.DeRham.Basic
+import TauCeti.Geometry.Manifold.SmoothSingular.Stokes
+import TauCeti.Geometry.Manifold.DeRham.Basic
 public import Mathlib.Topology.Instances.AddCircle.Real
 import TauCeti.Geometry.Manifold.DifferentialForm.Continuity
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Chart
@@ -15,6 +15,7 @@ import TauCeti.Geometry.Manifold.MFDeriv.Chart.Slice
 import TauCeti.MeasureTheory.Integral.FullSimplex
 import TauCeti.MeasureTheory.Integral.ShrinkingAffineImage
 import TauCeti.Topology.Circle.AddCircle
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Forms with integer integrals over all smooth simplices

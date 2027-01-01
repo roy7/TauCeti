@@ -7,12 +7,15 @@ module
 
 public import TauCeti.Geometry.Contact.Contactization
 public import TauCeti.Geometry.Contact.Standard
-public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.ModelSpace
+import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.ModelSpace
 import TauCeti.Analysis.InnerProductSpace.Dual
 import TauCeti.Geometry.Contact.Standard.Legendrian
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Manifold.VectorBundle.Submersion
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Dual
 
 /-!
 # The one-jet space of an inner product space is the standard contact space

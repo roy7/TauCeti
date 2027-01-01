@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Contraction.Linear.ChainComplex
+import TauCeti.Algebra.Homology.Contraction.Linear.ChainComplex
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedChainComplex
+public import TauCeti.Algebra.Homology.Contraction.Linear.GaussianElimination
+public import TauCeti.Algebra.Homology.ModuleCat.FinsuppChainComplex
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Cancelling a pair of critical points joined by a single trajectory

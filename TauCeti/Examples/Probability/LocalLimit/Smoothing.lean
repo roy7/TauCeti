@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LocalLimit.Smoothing
+import TauCeti.Probability.LocalLimit.Smoothing
 import Mathlib.Probability.Independence.InfinitePi
 import TauCeti.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.Analysis.SpecialFunctions.Integrals.SincSq
@@ -18,6 +18,10 @@ import TauCeti.Probability.Distributions.Affine
 import TauCeti.Probability.Distributions.Rademacher.Basic
 import TauCeti.Probability.Distributions.Uniform.Basic
 import TauCeti.Topology.Algebra.Order.Field
+public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
+public import Mathlib.Probability.IdentDistrib
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Examples for the smoothing condition

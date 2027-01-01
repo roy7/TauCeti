@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.QuadraticDual.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.RightDual.Scalar
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The exterior grading on the quadratic dual of the symmetric algebra

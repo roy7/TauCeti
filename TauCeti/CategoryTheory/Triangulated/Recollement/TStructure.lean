@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Triangulated.Recollement.Triangle
-public import TauCeti.CategoryTheory.Triangulated.TStructure.TExact
+import TauCeti.CategoryTheory.Triangulated.Recollement.Triangle
+import TauCeti.CategoryTheory.Triangulated.TStructure.TExact
 import TauCeti.CategoryTheory.Triangulated.TStructure.Comparison
+public import TauCeti.CategoryTheory.Recollement.Basic
+public import Mathlib.CategoryTheory.Triangulated.TStructure.TExact
 
 /-!
 # Gluing t-structures along a recollement

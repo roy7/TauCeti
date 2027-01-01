@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.Conformal.Basic
+import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.Conformal.Basic
 import TauCeti.Geometry.Manifold.Instances.ClosedBall.Boundary
+public import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.Basic
+public import TauCeti.Analysis.InnerProductSpace.SquaredDistance
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Convexity of the unit sphere for the conformal metrics `e^{α|x|²} g`

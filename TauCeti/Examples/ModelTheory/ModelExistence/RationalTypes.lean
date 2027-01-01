@@ -9,6 +9,14 @@ import TauCeti.ModelTheory.ModelExistence.Types
 import TauCeti.ModelTheory.BackAndForth.LinearOrder
 import Mathlib.Data.Set.Card
 import Mathlib.Tactic.FinCases
+import TauCeti.ModelTheory.BackAndForth.ExtensionPair
+import TauCeti.ModelTheory.Order
+import TauCeti.ModelTheory.BackAndForth.Presentation
+import TauCeti.ModelTheory.PartialEquiv
+import TauCeti.ModelTheory.Infinitary.Equiv
+import TauCeti.Order.Compare
+import TauCeti.ModelTheory.Syntax
+import TauCeti.Data.Fin.Tuple.Basic
 
 /-!
 # Regression example: the realized types of `(ℚ, <)`

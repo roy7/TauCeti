@@ -8,11 +8,11 @@ module
 -- `Subgroup.indClassFun` is the object computed here.
 public import TauCeti.RepresentationTheory.Induction.ClassFunction
 -- `FDRep.ofLinearCharacter` and `TauCeti.indFDRep` are the bodies of the constructions below.
-public import TauCeti.RepresentationTheory.Induction.LinearCharacter
+import TauCeti.RepresentationTheory.Induction.LinearCharacter
 -- `TauCeti.GL2NonSplitTorus`, `Matrix.GeneralLinearGroup.diagonal` and `TauCeti.jordanGL` occur in
 -- the statements
 -- below, and the centralizer of an elliptic element is what pins the two contributing cosets.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Centralizer
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Centralizer
 -- Non-public: the conjugacy classification of the non-scalar elements of `GL₂` is used only
 -- inside the proofs.
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugacy.Classes
@@ -21,6 +21,11 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugacy.Classes
 import TauCeti.FieldTheory.Finite.FrobeniusFixed
 -- Non-public: `TauCeti.smul_quotientGroup_mk_eq_self_iff` is used only inside a proof.
 import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.RepresentationTheory.Induction.Character
+public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NonSplitTorus.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ScalarUnipotent
+public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 
 /-!
 # The class function of `GL₂(𝔽_q)` induced from the non-split torus

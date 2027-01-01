@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Sublevel
+import TauCeti.AlgebraicTopology.Singular.Sublevel
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
 import TauCeti.Algebra.BigOperators.Ring.Finset
 import TauCeti.Algebra.Homology.EulerCharacteristic.MorseInequalities
@@ -13,6 +13,15 @@ import TauCeti.Algebra.Polynomial.AlternatingSum
 import TauCeti.Geometry.Manifold.Morse.Cell.Homology
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
 import TauCeti.Geometry.Manifold.Morse.Deformation.Homology
+import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Finrank
+import TauCeti.AlgebraicTopology.Singular.Triple.Finrank
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.MorseInequalities
+public import TauCeti.Topology.Order.Sublevel
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Singular
+public import TauCeti.AlgebraicTopology.Singular.Triple
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
 
 /-!
 # The Morse inequalities

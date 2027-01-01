@@ -25,6 +25,7 @@ import TauCeti.Data.Fin.SuccAbove
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.RingTheory.RingHom.StandardSyntomic
 import TauCeti.RingTheory.Syntomic.Hypersurface
+import TauCeti.Topology.KrullDimension.Basic
 
 /-!
 # Faces, coordinate projections and connection maps of algebraic cubes

@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Positive
 public import TauCeti.Algebra.Lie.SpecialLinear.RestrictedRoot.Basic
 import TauCeti.Algebra.Lie.SpecialLinear.Cartan.Killing
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Decomposition
 
 /-!
 # Eigenspaces of a diagonal matrix on `𝔰𝔩_n(ℝ)`

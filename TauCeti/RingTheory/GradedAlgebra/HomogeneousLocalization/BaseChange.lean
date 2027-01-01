@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Basic
 public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Maps
-public import TauCeti.RingTheory.Localization.TensorProduct
+import TauCeti.RingTheory.Localization.TensorProduct
+public import Mathlib.RingTheory.Localization.BaseChange
 
 /-!
 # Base change of homogeneous affine charts

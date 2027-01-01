@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Analysis.Distribution.TemperateGrowth
 public import Mathlib.LinearAlgebra.Matrix.Adjugate
-public import TauCeti.Analysis.Distribution.TestFunction.Basic
-public import TauCeti.Analysis.Distribution.TestFunction.Divergence
+import TauCeti.Analysis.Distribution.TestFunction.Basic
+import TauCeti.Analysis.Distribution.TestFunction.Divergence
 public import TauCeti.Analysis.Distribution.TestFunction.ExtDeriv
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Calculus.ContDiff.Matrix
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
+import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+import TauCeti.Analysis.Calculus.FDeriv.Smul
 
 /-!
 # Smooth multiplication of test forms and the Leibniz rule for currents

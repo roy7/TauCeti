@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Closure
-public import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Basic
-public import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.DegreeSum
+import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Basic
+import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.DegreeSum
 import TauCeti.Combinatorics.SimpleGraph.Join
+public import Mathlib.Combinatorics.SimpleGraph.Hamiltonian
 
 /-!
 # The Bondy–Chvátal closure and the theorems of Ore and Dirac

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Meromorphic.Order
-public import TauCeti.Analysis.Complex.AppellHumbert.Translation
+import TauCeti.Analysis.Complex.AppellHumbert.Translation
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.ReducedSigma
 import TauCeti.Analysis.Complex.AppellHumbert.Nonvanishing
 import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The translated theta function of a plane lattice

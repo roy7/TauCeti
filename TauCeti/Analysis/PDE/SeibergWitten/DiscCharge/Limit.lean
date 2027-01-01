@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.Continuous
+import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.Continuous
 public import TauCeti.Geometry.Symplectic.Manifold.LimitZeroCharge
-public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Limit
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Limit
 public import Mathlib.MeasureTheory.Measure.Hausdorff
 import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.Disc
 import TauCeti.MeasureTheory.Integral.Bochner.OperatorField
 import TauCeti.Topology.Circle.Normalize
 import TauCeti.Topology.Compactness.Compact
+import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.Basic
+public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
+public import TauCeti.Topology.Sets.KuratowskiLimit
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The limit of the framed charges along a sequence of abelian Higgs pairs

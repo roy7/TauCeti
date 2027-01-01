@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Basic
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Transpose
 import TauCeti.CategoryTheory.Monoidal.Rigid.Functor.Bending
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Base change for the transpose of a pairing on higher direct images

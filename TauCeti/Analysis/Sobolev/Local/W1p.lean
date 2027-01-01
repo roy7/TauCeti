@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.Basic
-public import TauCeti.Analysis.Sobolev.Local.FirstOrder
+import TauCeti.Analysis.Sobolev.Local.Basic
+import TauCeti.Analysis.Sobolev.Local.FirstOrder
 public import TauCeti.Analysis.Sobolev.Local.Norm
 public import TauCeti.Analysis.Sobolev.W1p.Basic
 import TauCeti.Analysis.Sobolev.WeakDeriv.Local
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # Order-one local Sobolev functions and `W1p`

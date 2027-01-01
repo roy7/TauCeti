@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.PDE.HeatKernel.UniformContinuous
 public import TauCeti.Analysis.Semigroups.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The heat semigroup on bounded uniformly continuous functions

@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Height.Twisted.Determinant
-public import TauCeti.NumberTheory.UnitEquation.CenteredWeights
+import TauCeti.NumberTheory.UnitEquation.CenteredWeights
 
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
 import TauCeti.NumberTheory.NumberField.SUnits.Height
 import TauCeti.NumberTheory.UnitEquation.PerturbedConstants
+public import TauCeti.NumberTheory.Height.Twisted.Basic
+public import TauCeti.NumberTheory.Height.ProjectiveTuple
+public import Mathlib.RingTheory.DedekindDomain.SInteger
+import TauCeti.Algebra.BigOperators.Finprod
 
 /-!
 # Twisted heights of large unit-equation solutions

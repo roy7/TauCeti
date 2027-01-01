@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.UpperHalfPlane.ProperAction
-public import TauCeti.Topology.Algebra.ProperAction.Orbit
+import TauCeti.Topology.Algebra.ProperAction.Orbit
 
 /-!
 # The splitting `ℍ × K ≃ₜ SL(2, ℝ)`

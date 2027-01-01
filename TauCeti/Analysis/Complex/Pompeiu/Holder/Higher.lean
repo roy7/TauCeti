@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Pompeiu.Holder.Operator
+import TauCeti.Analysis.Complex.Pompeiu.Holder.Operator
 public import TauCeti.Analysis.Holder.Iterated
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.Complex.Pompeiu.Holder.Gain
+import TauCeti.Analysis.Complex.Pompeiu.Holder.Basic
+public import TauCeti.Analysis.Complex.Pompeiu.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The Cauchy transform on `C^{k,α}` data

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.MinCost.ReducedCost
+import TauCeti.Combinatorics.Network.MinCost.ReducedCost
 
 import Mathlib.Algebra.Order.Ring.Int
+import TauCeti.Combinatorics.Network.MinCost.NegativeCycle
+public import TauCeti.Combinatorics.Network.MinCost.Basic
 
 /-!
 # Minimum-cost flows on two parallel arrows

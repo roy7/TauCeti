@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberProduct.Submersion
+import TauCeti.Geometry.Manifold.FiberProduct.Submersion
 import TauCeti.LinearAlgebra.Submodule.FiberProduct
+public import TauCeti.Geometry.Manifold.FiberProduct.Manifold
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Transversality of associative binary fibre products

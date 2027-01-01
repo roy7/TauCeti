@@ -13,6 +13,9 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.LocalField
 import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Isogeny.Finiteness.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Cardinality
 import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Orthogonality
+import TauCeti.NumberTheory.LocalField.Generation.AbsoluteGaloisGroup
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Exact local annihilation of the Kummer images of an isogeny and its dual

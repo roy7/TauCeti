@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Nebentypus
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.BoundedAtCusp
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.BoundedAtCusp
 public import TauCeti.NumberTheory.ModularForms.ThetaSeries.LevelOne
-public import TauCeti.NumberTheory.ModularForms.DiamondOperators
+import TauCeti.NumberTheory.ModularForms.DiamondOperators
 public import TauCeti.NumberTheory.ModularForms.TrivialNebentypus
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Character
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.PositiveOdd.Slash
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.QExpansion
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Cusp
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Translation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The Hecke–Schoeneberg theorem

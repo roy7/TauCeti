@@ -7,7 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.Witt.FundamentalIdeal
 public import TauCeti.Logic.Equiv.Fin.Basic
-public import TauCeti.RingTheory.Ideal.Operations
+import TauCeti.RingTheory.Ideal.Operations
+public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Discriminant
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
 
 /-!
 # Pfister classes and powers of the fundamental ideal

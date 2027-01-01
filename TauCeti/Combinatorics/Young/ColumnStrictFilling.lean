@@ -9,7 +9,7 @@ public import Mathlib.Order.Hom.PowersetCard
 public import TauCeti.Combinatorics.Young.SemistandardTableau
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import TauCeti.Algebra.BigOperators.Fin
-import TauCeti.Combinatorics.Young.Diagram
+public import TauCeti.Combinatorics.Young.Diagram
 import TauCeti.Data.Finset.Sort
 
 /-!

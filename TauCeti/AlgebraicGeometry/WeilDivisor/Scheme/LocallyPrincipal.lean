@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Sheaf
 import Mathlib.Tactic.Abel
 import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
 
 /-!
 # Locally principal Weil divisors on a scheme

@@ -5,9 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.ZeroOrder
+import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.ZeroOrder
 import TauCeti.Analysis.PDE.Ellipticity.Regularity
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.BoundaryData
+import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.BoundedDomain
+import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.CurvedBoundary
+import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.FlatBoundary
+import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.Basic
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Schauder estimates for divergence-form equations, normalized by `λ`

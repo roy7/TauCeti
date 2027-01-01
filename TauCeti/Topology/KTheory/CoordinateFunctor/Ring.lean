@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.KTheory.CoordinateFunctor
-public import TauCeti.Topology.KTheory.Ring
-public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.CoordinateFunctor.Tensor
+import TauCeti.Topology.KTheory.Ring
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.CoordinateFunctor.Tensor
+public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Monoidal
+public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Basic
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Multiplicative coordinate functors on topological `K⁰`

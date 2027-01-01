@@ -16,6 +16,8 @@ import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.Analysis.Complex.PlaneSeparation.Inside
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Gluing
 import TauCeti.Topology.JordanCurve.Interval
+import TauCeti.Analysis.Normed.Module.FilledHull
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Crosscuts of a disk closed up by circle arcs

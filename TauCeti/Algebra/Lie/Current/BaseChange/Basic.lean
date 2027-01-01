@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.ResidueCocycle
-public import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 public import TauCeti.Algebra.Lie.BaseChange.Cancel
 import TauCeti.Algebra.Lie.BaseChange.Hom
-import TauCeti.Algebra.Lie.RestrictScalars
+public import TauCeti.Algebra.Lie.RestrictScalars
 
 /-!
 # Extension of scalars for formal currents

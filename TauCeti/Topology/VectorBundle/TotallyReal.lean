@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.TotallyReal.Basic
 public import Mathlib.Topology.VectorBundle.Hom
 import TauCeti.Topology.VectorBundle.Coordinates
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Maximal total reality in vector bundle coordinates

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Idempotents.Module
+import TauCeti.RingTheory.Idempotents.Module
 public import TauCeti.RingTheory.Iwasawa.Char.Ideal
 import TauCeti.Algebra.Module.LocalizedModule.Pi
 import TauCeti.RingTheory.Finiteness.Basic
 import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.Iwasawa.Char.Localization
 import TauCeti.RingTheory.Localization.Pi
+public import Mathlib.RingTheory.Idempotents
 
 /-!
 # Characteristic ideals of products

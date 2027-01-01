@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Alternating.Curry
-public import TauCeti.Geometry.Contact.Basic
+import TauCeti.Analysis.Normed.Module.Alternating.Curry
+import TauCeti.Geometry.Contact.Basic
 public import TauCeti.Geometry.Contact.Standard
 public import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
 public import TauCeti.Geometry.Symplectic.Liouville.Linear.Basic
@@ -20,6 +20,10 @@ import TauCeti.Analysis.Normed.Module.Alternating.ContactNormalForm
 import TauCeti.Analysis.ODE.ScalarLinear
 import TauCeti.Dynamics.Flow.RestPoint
 import TauCeti.Geometry.Contact.Symplectization.Linear
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The contact Moser lemma and Darboux's theorem for contact forms

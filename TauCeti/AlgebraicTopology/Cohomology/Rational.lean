@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Category.ModuleCat.Colimits
 import TauCeti.Algebra.Category.ModuleCat.RatAddCircle
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The image of integral cohomology in rational cohomology

@@ -6,13 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Pregluing.Linearization
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.W1p
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Pregluing.Linearization
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.W1p
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
 import TauCeti.Analysis.Sobolev.Conformal.BandChart.W1p.Convergence
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.LpSeminorm.AbsolutelyContinuous
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Linearization
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Coefficient
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Transfer
+public import TauCeti.Analysis.Sobolev.Conformal.BandChart.W1p
+public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Translate
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing
 
 /-!
 # Uniformly bounded right inverses on `W^{1,p}` at the recentred output end

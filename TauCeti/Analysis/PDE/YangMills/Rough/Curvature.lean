@@ -26,6 +26,7 @@ import TauCeti.MeasureTheory.Function.Lp.Translation
 import TauCeti.MeasureTheory.Function.LpSeminorm.OperatorField.Flip
 import TauCeti.MeasureTheory.Function.LpSeminorm.TriangleInequality
 import TauCeti.MeasureTheory.Function.MemLpLoc
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Rough connection potentials and their weak curvature

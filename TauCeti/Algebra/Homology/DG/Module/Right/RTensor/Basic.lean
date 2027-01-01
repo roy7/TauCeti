@@ -9,6 +9,10 @@ public import TauCeti.Algebra.Homology.DG.Module.Right.Hom.Basic
 public import TauCeti.RingTheory.GradedAlgebra.DecomposeTensor
 
 import TauCeti.Algebra.Homology.SquareZero
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Tensoring a DG right module with a module over the ground ring

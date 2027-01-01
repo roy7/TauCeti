@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.DenseGraphLimits.Graphon.OfMatrix
-public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Energy
+import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Energy
 public import TauCeti.MeasureTheory.Constructions.UnitInterval.CellPartition
 import Mathlib.Tactic.Ring
+public import TauCeti.Combinatorics.DenseGraphLimits.Kernel.L2
+public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Average
 
 /-!
 # Step graphons induced by finite vertex partitions

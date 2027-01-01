@@ -9,6 +9,42 @@ import TauCeti.RepresentationTheory.Semisimplification
 import TauCeti.RepresentationTheory.Augmentation.Semisimple
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.RepresentationTheory.Irreducible
+import Mathlib.Data.Rat.Floor
+import TauCeti.RingTheory.CompositionSeries.Semisimplification.Charpoly
+import TauCeti.LinearAlgebra.Charpoly.Lsmul
+import TauCeti.RingTheory.Semisimple.Charpoly
+import TauCeti.Algebra.Polynomial.ProdPow
+import TauCeti.RingTheory.Semisimple.Trace.Basic
+import TauCeti.Data.Fintype.BigOperators
+import TauCeti.RingTheory.Semisimple.Burnside
+import TauCeti.RingTheory.Semisimple.DoubleCentralizer
+import TauCeti.LinearAlgebra.Charpoly.Pi
+import TauCeti.RepresentationTheory.Augmentation.Basic
+import TauCeti.LinearAlgebra.Basis.SumCoords
+import TauCeti.RepresentationTheory.Charpoly
+import TauCeti.LinearAlgebra.Charpoly.Quotient
+import TauCeti.RingTheory.Semisimple.Multiplicity
+import TauCeti.RingTheory.SimpleModule.Isotypic
+import TauCeti.RingTheory.CompositionSeries.Additivity
+import TauCeti.RepresentationTheory.OfModule
+import TauCeti.RepresentationTheory.FreeOfBasis
+import TauCeti.Algebra.MonoidAlgebra.Basis
+import TauCeti.RingTheory.Semisimple.Schur
+import TauCeti.LinearAlgebra.End.Centralizer.Basic
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.Rep.TensorShortExact
+import TauCeti.LinearAlgebra.Charpoly.Trace
+import TauCeti.Algebra.Order.BigOperators.GroupWithZero.Finset
+import TauCeti.Algebra.Module.Submodule.Quotient.Basic
+import TauCeti.RingTheory.SimpleModule.Basic
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.Algebra.Module.Equiv.Basic
+import TauCeti.LinearAlgebra.Trace.Pi
+import TauCeti.Algebra.Module.Submodule.Map
+import TauCeti.LinearAlgebra.End.Basic
 
 /-!
 # Examples: the semisimplification of a representation

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.WordLength
+import TauCeti.Topology.Algebra.Group.WordLength
 import TauCeti.GroupTheory.Schreier.WordLength
 import Mathlib.Topology.Algebra.Group.Subgroup
+public import Mathlib.Topology.Connected.Basic
+public import Mathlib.Topology.Algebra.Group.Defs
+public import Mathlib.Algebra.Group.Pointwise.Set.Basic
+public import Mathlib.Algebra.Group.Subgroup.Defs
 
 /-!
 # Bounding a change of orbit parameter

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Heisenberg.Grading
-public import TauCeti.Geometry.ScatteringDiagram.KS.Reconstruction.Map
+import TauCeti.Geometry.ScatteringDiagram.KS.Reconstruction.Map
+public import TauCeti.Geometry.ScatteringDiagram.KS.Map
+public import TauCeti.Geometry.ScatteringDiagram.KS.Reconstruction.Completion
+import TauCeti.Geometry.ScatteringDiagram.KS.Transport
 
 /-!
 # Heisenberg example for reconstruction under coefficient maps

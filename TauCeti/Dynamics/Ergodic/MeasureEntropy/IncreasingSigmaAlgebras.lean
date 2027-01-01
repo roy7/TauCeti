@@ -10,6 +10,7 @@ import Mathlib.MeasureTheory.Function.FactorsThrough
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.Approximation
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.FinitePartition
 import TauCeti.MeasureTheory.Measure.MonotoneApproximation
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
 
 /-!
 # Approximation of measure entropy by increasing σ-algebras

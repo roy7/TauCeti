@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Action
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Distance
-public import TauCeti.Topology.MetricSpace.Homogeneous
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Distance
+import TauCeti.Topology.MetricSpace.Homogeneous
 
 /-!
 # Completeness of homogeneous Riemannian manifolds

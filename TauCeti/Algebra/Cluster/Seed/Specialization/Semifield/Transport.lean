@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.Seed.Laurent.Classical
-public import TauCeti.Algebra.Cluster.Seed.Normalized
+import TauCeti.Algebra.Cluster.Seed.Normalized
 public import TauCeti.Algebra.Cluster.Seed.Specialization.Classical
+public import TauCeti.Algebra.Cluster.ExchangeData.Normalized
 
 /-!
 # Coefficient transport of coordinates of normalized binomial seeds

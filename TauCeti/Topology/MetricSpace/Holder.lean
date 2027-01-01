@@ -15,6 +15,7 @@ import Mathlib.Topology.Algebra.MetricSpace.Lipschitz
 import Mathlib.Topology.Instances.ENNReal.Lemmas
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Analysis.SpecificLimits.DyadicSum
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Hölder functions: a `dist` criterion, extension from a dense set, sums, and the seminorm

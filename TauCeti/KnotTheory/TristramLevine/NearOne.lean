@@ -7,6 +7,9 @@ module
 
 public import TauCeti.KnotTheory.TristramLevine.Averaged
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+import TauCeti.Analysis.Matrix.Hermitian.Signature.Continuity
+import Mathlib.Analysis.SpecialFunctions.Complex.Circle
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Tristram--Levine signature near one

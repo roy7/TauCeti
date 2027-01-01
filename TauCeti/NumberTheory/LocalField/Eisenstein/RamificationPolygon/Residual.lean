@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Eisenstein.RamificationPolygon.Basic
+import TauCeti.NumberTheory.LocalField.Eisenstein.RamificationPolygon.Basic
 import Mathlib.Algebra.CharP.Algebra
 import Mathlib.Algebra.CharP.Lemmas
 import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 import TauCeti.Analysis.Convex.Sequence.Rationality
+public import TauCeti.NumberTheory.LocalField.Eisenstein.RamificationPolygon.Polynomial
+public import TauCeti.NumberTheory.NewtonPolygon.Basic
+import TauCeti.NumberTheory.LocalField.RealAddValuation
+import TauCeti.Analysis.Convex.Sequence.Vertex
+public import TauCeti.Analysis.Convex.Sequence.Face
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Residual polynomials of segments of the ramification polygon

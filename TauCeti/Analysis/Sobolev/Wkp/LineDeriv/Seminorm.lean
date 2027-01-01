@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Contraction
+import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Contraction
 public import TauCeti.Analysis.Sobolev.Wkp.Seminorm
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Iterated
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sobolev seminorms and iterated directional derivatives

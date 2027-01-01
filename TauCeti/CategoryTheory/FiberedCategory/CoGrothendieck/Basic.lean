@@ -7,6 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.FiberedCategory.Grothendieck
 public import TauCeti.CategoryTheory.FiberedCategory.Pseudofunctor
+import Mathlib.Tactic.SetLike
 
 /-!
 # The Grothendieck construction of the pseudofunctor of a cleavage

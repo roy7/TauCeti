@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Measure.MemLpLoc
 import TauCeti.Geometry.Manifold.Measure.SmoothDensity
 import TauCeti.MeasureTheory.Function.MemLpLoc.NormInv
 import TauCeti.MeasureTheory.Integral.NormRpow
+import Mathlib.Geometry.Manifold.Algebra.Monoid
 
 /-!
 # Examples: null sets, density measures and local `Lᵖ` on the real line

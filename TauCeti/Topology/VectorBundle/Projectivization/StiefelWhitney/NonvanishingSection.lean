@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Projectivization.StiefelWhitney.Total
+import TauCeti.Topology.VectorBundle.Projectivization.StiefelWhitney.Total
 import TauCeti.Topology.VectorBundle.ConstantRank
 public import TauCeti.Topology.VectorBundle.Projectivization.StiefelWhitney.Subbundle
 import TauCeti.Topology.VectorBundle.Smul
-public import TauCeti.Topology.VectorBundle.Subbundle
+import TauCeti.Topology.VectorBundle.Subbundle
+import TauCeti.Topology.VectorBundle.Hom
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Stiefel–Whitney classes and nowhere vanishing sections

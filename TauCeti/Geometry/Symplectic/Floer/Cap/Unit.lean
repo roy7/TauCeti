@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Map
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Product
-public import TauCeti.RingTheory.NovikovModule.Unit
+import TauCeti.Geometry.Symplectic.Floer.Cap.Map
+import TauCeti.Geometry.Symplectic.Floer.Cap.Product
+import TauCeti.RingTheory.NovikovModule.Unit
+public import TauCeti.RingTheory.NovikovModule.Grading
+public import TauCeti.Geometry.Symplectic.Floer.CoefficientComparison
+public import TauCeti.Algebra.Homology.SquareZero.Graded
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The unit of the pair-of-pants product of class-indexed counts

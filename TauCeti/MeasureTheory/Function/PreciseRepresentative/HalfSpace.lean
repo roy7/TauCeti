@@ -12,6 +12,7 @@ public import TauCeti.MeasureTheory.Function.PreciseRepresentative
 import TauCeti.Analysis.InnerProductSpace.HyperplaneReflection
 import TauCeti.MeasureTheory.Measure.Haar.HalfSpace
 import TauCeti.MeasureTheory.Measure.OpenPos
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The precise representative up to the boundary of a half-space

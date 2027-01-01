@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.DeBranges.IsometricChain
+import TauCeti.Analysis.ODE.DiracSystem.DeBranges.IsometricChain
 import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Weight
 import TauCeti.Analysis.ODE.DiracSystem.ZeroFree
 import TauCeti.Examples.Analysis.Complex.DeBrangesChecks
 import TauCeti.Examples.Analysis.ODE.DiracSystem.HermiteBiehler
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Basic
+public import TauCeti.Analysis.Complex.DeBranges.Kernel
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Checks for the isometric chain of de Branges spaces of a Dirac system

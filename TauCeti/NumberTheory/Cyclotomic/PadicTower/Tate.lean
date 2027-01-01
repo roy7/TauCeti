@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.Cyclotomic.PadicTower.UnitNormLimit
 import TauCeti.Data.ZMod.MonoidHomEquiv
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+import TauCeti.Topology.Algebra.Group.Tower
 
 /-!
 # The Tate line in the local cyclotomic unit tower

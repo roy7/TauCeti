@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.ConvexHull.FixedComponent
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.FixedPoints
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.ConvexHull.FixedComponent
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.FixedPoints
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.NormSq.Basic
 
 import TauCeti.Analysis.Convex.QuadraticMinimizer
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The critical values of the norm square of a torus moment map

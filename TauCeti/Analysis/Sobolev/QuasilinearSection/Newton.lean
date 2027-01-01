@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.QuadraticCorrection
+import TauCeti.Analysis.Calculus.QuadraticCorrection
 public import TauCeti.Analysis.Sobolev.QuasilinearSection
 import Mathlib.Topology.MetricSpace.UniformConvergence
 import TauCeti.Analysis.Calculus.MeanValue

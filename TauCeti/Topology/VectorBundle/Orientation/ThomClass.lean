@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Local.Orientation
-public import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
+import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
 public import TauCeti.Topology.VectorBundle.Orientation.Basic
 import TauCeti.Topology.VectorBundle.Orientation.Comap
 import TauCeti.Topology.VectorBundle.ModelFiber
 import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
 import TauCeti.Algebra.Module.Equiv.SpanSingleton
+public import TauCeti.Topology.VectorBundle.Thom.Class
+import TauCeti.AlgebraicTopology.Cohomology.Local.Linear
+import TauCeti.AlgebraicTopology.Cohomology.Local.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Linear
 
 /-!
 # Thom classes of oriented vector bundles

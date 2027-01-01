@@ -5,8 +5,11 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.FiniteMorphism
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Norm.Basic
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.FiniteMorphism
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Norm.Basic
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Norm.Basic
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
 
 /-!
 # Norms of effective Cartier ideals along finite locally free morphisms

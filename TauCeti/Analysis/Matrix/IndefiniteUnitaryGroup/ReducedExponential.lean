@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Algebra.Exponential
-public import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Analysis.Matrix.Frobenius
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.NoncompactPart
 public import TauCeti.LinearAlgebra.Matrix.Minor
 public import TauCeti.LinearAlgebra.Matrix.Triangular.BlockStrictPart
@@ -21,6 +21,8 @@ import TauCeti.LinearAlgebra.Matrix.Diagonal.Sign
 import TauCeti.LinearAlgebra.Matrix.Minor.Compression
 import TauCeti.LinearAlgebra.Matrix.StarProjection.Basic
 import TauCeti.LinearAlgebra.Matrix.Trace.CoordinateProjection
+import TauCeti.Order.OrderDual
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # The reduced exponential for a signed unitary group

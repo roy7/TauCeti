@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Module.Alternating.Uncurry.Fin
 public import TauCeti.Analysis.Normed.Module.Alternating.Curry
 import TauCeti.GroupTheory.Perm.Basic
-public import TauCeti.LinearAlgebra.Alternating.Uncurry.Fin
+import TauCeti.LinearAlgebra.Alternating.Uncurry.Fin
 
 /-!
 # Alternatization and interior products

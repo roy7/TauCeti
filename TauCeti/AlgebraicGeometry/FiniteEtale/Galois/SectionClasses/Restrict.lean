@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.FieldExtension
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.SectionClasses.Map
 import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Category
 import TauCeti.AlgebraicGeometry.Geometrically.Connected
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 /-!
 # Restriction of classes of Galois sections along an extension of the base field

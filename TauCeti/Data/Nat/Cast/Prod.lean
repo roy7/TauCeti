@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
-public import TauCeti.Data.Nat.Cast.IsUnit
+import TauCeti.Data.Nat.Cast.IsUnit
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+public import Mathlib.Algebra.Ring.Defs
 
 /-!
 # Finite products of natural numbers casting to units

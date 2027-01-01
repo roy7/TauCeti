@@ -8,12 +8,13 @@ module
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Representation
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Isotropy
-public import TauCeti.NumberTheory.QuadraticForm.Global.Predicates
+import TauCeti.NumberTheory.QuadraticForm.Global.Predicates
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.RingTheory.DedekindDomain.SelmerGroup
 import TauCeti.RingTheory.Henselian.Basic
 import TauCeti.RingTheory.Henselian.BinaryForm
+public import TauCeti.NumberTheory.QuadraticForm.Global.Localization
 
 /-!
 # Quadratic forms of rank at least three are isotropic at almost every finite place

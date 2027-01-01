@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Index
-public import TauCeti.Analysis.PDE.Vortex.Kernel.Projection
-public import TauCeti.Analysis.PDE.Vortex.RightInverse
+import TauCeti.Analysis.PDE.Vortex.Index
+import TauCeti.Analysis.PDE.Vortex.Kernel.Projection
+import TauCeti.Analysis.PDE.Vortex.RightInverse
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Measure.Restrict
+import TauCeti.Analysis.PDE.Vortex.Fredholm
+import TauCeti.Analysis.PDE.Vortex.DerivativeDecay
+public import TauCeti.Analysis.PDE.Vortex.Sobolev.Realization
+import TauCeti.MeasureTheory.Function.L2Space
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The splitting of the realization at a vortex

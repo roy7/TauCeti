@@ -9,6 +9,12 @@ public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.TableRow.Symmetry.Bas
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Triality
 
 import TauCeti.Data.Fin.Cast
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Glue.Lagrangian
+import TauCeti.LinearAlgebra.QuadraticForm.Prod
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The block rotation and triality glue-word symmetry of the table row `A₅⁴ D₄`

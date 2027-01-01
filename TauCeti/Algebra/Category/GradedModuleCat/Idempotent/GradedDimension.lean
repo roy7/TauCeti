@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+import TauCeti.Algebra.Category.GradedModuleCat.Abelian
 public import TauCeti.Algebra.Homology.EulerCharacteristic.GradedDimension
+public import TauCeti.Algebra.Category.GradedModuleCat.Basic
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+import Mathlib.LinearAlgebra.Dimension.Finite
 
 /-!
 # Idempotent graded dimensions of graded modules

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.Inversion
-public import TauCeti.Algebra.Polynomial.Reverse
+import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.Inversion
+import TauCeti.Algebra.Polynomial.Reverse
+public import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.RPolynomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Uniqueness of Kazhdan–Lusztig polynomials

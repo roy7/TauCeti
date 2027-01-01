@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Calculus.Basic
-public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Companion.Comp
+import TauCeti.CategoryTheory.DoubleCategory.Equipment.Companion.Comp
 
 /-!
 # Tight-composition calculus of restriction and extension

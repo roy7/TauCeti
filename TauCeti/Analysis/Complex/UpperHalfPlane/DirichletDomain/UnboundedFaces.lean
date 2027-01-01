@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.Faces
+import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.Faces
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.ExtSegment
-public import TauCeti.Topology.Order.Interval.Basic
+import TauCeti.Topology.Order.Interval.Basic
+public import TauCeti.MeasureTheory.Group.DirichletDomain.Faces
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Unbounded faces of hyperbolic Dirichlet domains

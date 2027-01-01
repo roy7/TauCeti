@@ -7,10 +7,14 @@ module
 
 public import Mathlib.CategoryTheory.Functor.OfSequence
 public import Mathlib.Topology.UrysohnsLemma
-public import TauCeti.Topology.Category.TopCat.DisjointOpens
-public import TauCeti.Topology.Category.TopCat.OpenEmbedding
+import TauCeti.Topology.Category.TopCat.DisjointOpens
+import TauCeti.Topology.Category.TopCat.OpenEmbedding
 import TauCeti.Topology.Category.TopCat.ClosedEmbedding
 import TauCeti.Topology.TietzeExtension
+import TauCeti.CategoryTheory.Limits.Types.Pushouts
+import TauCeti.Topology.Category.TopCat.Limits.Basic
+public import Mathlib.Topology.Category.TopCat.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
 
 /-!
 # Normality of attaching spaces and of sequential colimits in `TopCat`

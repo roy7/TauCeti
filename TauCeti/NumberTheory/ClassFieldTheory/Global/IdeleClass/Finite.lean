@@ -5,8 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.SIdeles
+import TauCeti.NumberTheory.ClassFieldTheory.Global.SIdeles
 import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.HerbrandQuotient
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.SIdeles
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Periodic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Finiteness of the cohomology of cyclic idele-class modules

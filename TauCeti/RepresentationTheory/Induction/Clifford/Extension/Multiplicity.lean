@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.CrossedProduct
+public import TauCeti.GroupTheory.GroupExtension.Gauge
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Clifford operators on multiplicity spaces

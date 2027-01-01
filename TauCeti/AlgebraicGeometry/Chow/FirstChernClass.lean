@@ -9,11 +9,13 @@ public import TauCeti.AlgebraicGeometry.CartierDivisor.AlgebraicCycle
 public import TauCeti.AlgebraicGeometry.CartierDivisor.ClassGroup
 public import TauCeti.AlgebraicGeometry.Chow.ClosedImmersion
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Noetherian
-public import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
 public import TauCeti.Topology.LocallyFinsupp.Indicator
 import TauCeti.AlgebraicGeometry.Chow.DivisorClass
-import TauCeti.AlgebraicGeometry.Chow.TopDimension
+public import TauCeti.AlgebraicGeometry.Chow.TopDimension
+public import TauCeti.AlgebraicGeometry.AlgebraicCycle.Basic
+import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-!
 # The first Chern class of a line bundle on cycles

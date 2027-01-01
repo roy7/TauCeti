@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.DirectLimit.Basic
-public import TauCeti.Algebra.Homology.DG.Twisted.Invertible
+import TauCeti.Algebra.Homology.DG.Twisted.Invertible
 
 /-!
 # Morphisms of continuation systems and cofinal reindexing

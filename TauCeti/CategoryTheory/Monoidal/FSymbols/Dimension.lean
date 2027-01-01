@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Pivotal
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Trace.Basic
 import TauCeti.CategoryTheory.Monoidal.Pivotal.Biproduct
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Dimensions in terms of F-symbols

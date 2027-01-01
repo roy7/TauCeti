@@ -10,6 +10,7 @@ import TauCeti.Analysis.InnerProductSpace.Harmonic.MeanValue.Basic
 import TauCeti.Analysis.InnerProductSpace.Laplacian.MeanValueInequality
 import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.Topology.Instances.EReal
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 
 /-!
 # Subharmonicity from the sub-mean-value inequality on small balls

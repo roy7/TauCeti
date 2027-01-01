@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Projective.ProjectiveOver
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Immersion
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Polynomial
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Products
+import TauCeti.AlgebraicGeometry.Morphisms.Projective.ProjectiveOver
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Immersion
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Polynomial
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Products
 import TauCeti.AlgebraicGeometry.Morphisms.Proper
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
+public import TauCeti.AlgebraicGeometry.Morphisms.Projective.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Proper
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
+import TauCeti.RingTheory.GradedAlgebra.FiniteType
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-!
 # H-projective and H-quasi-projective morphisms

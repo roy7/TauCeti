@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.LocalizedModule.Idempotent
+import TauCeti.Algebra.Module.LocalizedModule.Idempotent
 public import TauCeti.LowDimTopology.Heegaard.Flavor.Summand
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Tactic.Linarith
 import TauCeti.Algebra.Polynomial.Laurent.Polynomial
+import TauCeti.Algebra.Module.LocalizedModule.Away.Cokernel
 
 /-!
 # The towers of the `ε`-class summands of `HF⁺`

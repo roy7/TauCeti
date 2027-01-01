@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Limits.Forget
-public import TauCeti.AlgebraicGeometry.Sites.Etale.ConstantSheaf
+import TauCeti.Algebra.Category.ModuleCat.Limits.Forget
+import TauCeti.AlgebraicGeometry.Sites.Etale.ConstantSheaf
+public import Mathlib.AlgebraicGeometry.Sites.AffineEtale
+public import Mathlib.Topology.LocallyConstant.Algebra
+import TauCeti.CategoryTheory.Sites.LocallyBijective
 
 /-!
 # The constant étale sheaf of modules is the sheaf of locally constant functions

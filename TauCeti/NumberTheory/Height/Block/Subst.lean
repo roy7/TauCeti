@@ -7,7 +7,8 @@ module
 
 public import TauCeti.NumberTheory.Height.Matrix
 public import TauCeti.NumberTheory.Height.MvPolynomial
-public import TauCeti.RingTheory.MvPolynomial.Abv.LinearSubst
+import TauCeti.RingTheory.MvPolynomial.Abv.LinearSubst
+public import TauCeti.RingTheory.MvPolynomial.Block.Subst
 
 /-!
 # Projective coefficient heights under linear and block-linear substitutions

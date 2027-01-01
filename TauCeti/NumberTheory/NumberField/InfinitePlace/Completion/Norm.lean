@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Extension
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Extension
 public import TauCeti.RingTheory.Norm.Units
 import Mathlib.LinearAlgebra.Trace
 import Mathlib.RingTheory.Complex
 import Mathlib.FieldTheory.IsRealClosed.Real
+public import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Basic
 
 /-!
 # Local norms at the infinite places

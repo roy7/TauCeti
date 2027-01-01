@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Denominator
+import TauCeti.AlgebraicGeometry.EllipticCurve.Denominator
 
 import Mathlib.RingTheory.Polynomial.RationalRoot
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Basic
 
 /-!
 # Integrality of points on a Weierstrass curve over a unique factorization domain

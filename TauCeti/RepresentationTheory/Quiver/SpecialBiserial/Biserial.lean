@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Biserial
-public import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.ArrowIdeal
+import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Biserial
+import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.ArrowIdeal
+public import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.Basic
+import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Radical.Basic
+public import TauCeti.RingTheory.Biserial.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Special biserial presentations give biserial algebras

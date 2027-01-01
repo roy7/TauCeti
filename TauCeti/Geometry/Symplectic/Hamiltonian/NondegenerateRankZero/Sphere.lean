@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.NondegenerateRankZero.Manifold
 public import TauCeti.Geometry.Symplectic.Manifold.Sphere
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The poles of the height function on the two-sphere

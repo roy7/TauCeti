@@ -8,12 +8,13 @@ module
 public import Mathlib.Analysis.Calculus.FDeriv.Prod
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.Analysis.Normed.Operator.Prod
-public import TauCeti.Analysis.Normed.Operator.Holder
-public import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.Normed.Operator.Holder
+import TauCeti.Topology.MetricSpace.Holder
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Normed.Operator.Prod
 import Mathlib.Analysis.Calculus.MeanValue
 import TauCeti.Topology.MetricSpace.Bounded
+public import Mathlib.Topology.MetricSpace.Holder
 
 /-!
 # Superposition operators on Hölder functions

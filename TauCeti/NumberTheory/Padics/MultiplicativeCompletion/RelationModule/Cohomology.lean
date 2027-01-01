@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.RelationModule.Equivariant
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.RelationModule.Cohomology
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.ProjectiveKernel
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.ProjectiveKernel
 import TauCeti.RepresentationTheory.Homological.ContCohomology.GroupCohomologyIso.CoeffMap
 
 /-!

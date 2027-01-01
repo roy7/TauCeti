@@ -6,7 +6,8 @@ Authors: Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Independence.Basic
-public import TauCeti.Probability.LovaszLocalLemma.Basic
+import TauCeti.Probability.LovaszLocalLemma.Basic
+public import Mathlib.Analysis.Complex.Exponential
 
 /-!
 # Dependency digraphs and the general Lovász local lemma

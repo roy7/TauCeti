@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Interval.Finset.Nat
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
 import Mathlib.Algebra.Order.Interval.Finset.SuccPred
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Complete homogeneous polynomials in an interval of variables

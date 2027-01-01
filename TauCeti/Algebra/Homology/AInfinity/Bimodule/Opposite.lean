@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Ungraded
-public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Opposite
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Opposite
 import TauCeti.Data.Fin.Rev
 import TauCeti.LinearAlgebra.Multilinear.Family
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The opposite of an ungraded `A∞` bimodule

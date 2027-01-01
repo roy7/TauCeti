@@ -20,6 +20,7 @@ import TauCeti.NumberTheory.Padics.GroupAlgebra.Projective
 import TauCeti.RingTheory.Jacobson.Semiprimary
 import TauCeti.RingTheory.Noetherian.LinearMap
 import TauCeti.RingTheory.Semisimple.Multiplicity
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Projective `ℤ_p[G]`-modules with isomorphic rationalizations

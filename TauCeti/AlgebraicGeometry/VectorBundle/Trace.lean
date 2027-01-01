@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Retract
 public import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Basic
 public import TauCeti.AlgebraicGeometry.VectorBundle.Pushforward
-public import TauCeti.AlgebraicGeometry.VectorBundle.Rank
+import TauCeti.AlgebraicGeometry.VectorBundle.Rank
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Symmetric
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Trace.MonObj
 import TauCeti.AlgebraicGeometry.Modules.Linear

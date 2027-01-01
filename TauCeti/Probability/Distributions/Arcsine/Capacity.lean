@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Capacity
-public import TauCeti.Probability.Distributions.Arcsine.LogPotential
+import TauCeti.Probability.Distributions.Arcsine.LogPotential
+public import TauCeti.Probability.Distributions.Arcsine.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The logarithmic capacity of an interval

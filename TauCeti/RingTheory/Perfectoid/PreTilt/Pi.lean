@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.AdicCompletion.Pi
-public import TauCeti.RingTheory.Perfection.MapEquiv
-public import TauCeti.RingTheory.Perfection.Pi
+import TauCeti.RingTheory.Perfection.MapEquiv
+import TauCeti.RingTheory.Perfection.Pi
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
-public import TauCeti.RingTheory.WittVector.MapEquiv
-public import TauCeti.RingTheory.WittVector.Pi
+import TauCeti.RingTheory.WittVector.MapEquiv
+import TauCeti.RingTheory.WittVector.Pi
 
 import TauCeti.RingTheory.Ideal.IsPrincipal
+import TauCeti.RingTheory.Perfection
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Tilts and `A_inf` of products

@@ -20,6 +20,7 @@ import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.NumberTheory.ArithmeticFunction.Misc
 import TauCeti.NumberTheory.AbelSummation
 import TauCeti.Topology.Algebra.Order.Floor
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The summatory functions of the Möbius function at a real argument

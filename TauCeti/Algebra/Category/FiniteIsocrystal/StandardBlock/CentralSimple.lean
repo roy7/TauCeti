@@ -13,6 +13,8 @@ import Mathlib.RingTheory.SimpleRing.Congr
 import TauCeti.Algebra.Category.FiniteIsocrystal.StandardBlock.CrossedProduct
 import TauCeti.Algebra.Subalgebra.Center.Basic
 import TauCeti.FieldTheory.Galois.Cyclic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The endomorphism algebra of `D(s, r)` is central simple

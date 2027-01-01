@@ -10,7 +10,7 @@ public import Mathlib.RingTheory.KrullDimension.Zero
 public import Mathlib.RingTheory.LocalProperties.Reduced
 public import Mathlib.RingTheory.Flat.Localization
 public import Mathlib.RingTheory.Localization.Free
-public import TauCeti.LinearAlgebra.FreeModule.Filtration
+import TauCeti.LinearAlgebra.FreeModule.Filtration
 
 import Mathlib.RingTheory.Flat.Rank
 import Mathlib.RingTheory.Flat.TorsionFree

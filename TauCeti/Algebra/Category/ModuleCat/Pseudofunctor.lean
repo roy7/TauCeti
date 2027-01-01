@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
-public import TauCeti.Algebra.Category.CommAlgCat.Basic
+import TauCeti.Algebra.Category.CommAlgCat.Basic
 public import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete
 public import TauCeti.RingTheory.TensorProduct.CoefficientBaseChange
 import TauCeti.LinearAlgebra.TensorProduct.Quotient
+public import Mathlib.Algebra.Category.CommAlgCat.Basic
 
 /-!
 # Module categories over varying coefficient rings

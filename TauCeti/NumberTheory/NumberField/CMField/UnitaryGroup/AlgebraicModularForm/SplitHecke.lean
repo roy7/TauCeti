@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IntegralOn
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Parahoric
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IntegralOn
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Parahoric
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Basic
+import TauCeti.NumberTheory.HeckeRing.GLn.AdicCompletion
+import TauCeti.NumberTheory.HeckeRing.Commensurated
+import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Parahoric
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.TwoBlockLabel
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Triangular
 
 /-!
 # Split Hecke operators on algebraic modular forms at class representatives

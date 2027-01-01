@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.OfRowLens
-public import TauCeti.Combinatorics.Young.Diagram
+import TauCeti.Combinatorics.Young.OfRowLens
+import TauCeti.Combinatorics.Young.Diagram
 public import TauCeti.Combinatorics.Young.Rect.Partitions
 import Mathlib.Data.Fin.Tuple.Sort
 import TauCeti.Algebra.BigOperators.Finset.LayerCake
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # The Young diagram of a family of column lengths

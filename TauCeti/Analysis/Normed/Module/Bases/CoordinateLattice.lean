@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.Normed.Group.Ultra
 public import Mathlib.LinearAlgebra.Determinant
-public import TauCeti.Analysis.Normed.Module.Bases.Auerbach
+import TauCeti.Analysis.Normed.Module.Bases.Auerbach
 public import TauCeti.Analysis.Normed.Ring.CoordinateIntegral
 import TauCeti.Analysis.Matrix.Ultra.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Coordinate lattices and Auerbach bases

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Braided.Modular.SMatrix
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Braided
 
 /-!
 # The Dong–Lin–Ng conventions for categorical modular matrices

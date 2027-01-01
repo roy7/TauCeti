@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Sobolev.W1p.Basic
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Continuously differentiable representatives of Sobolev functions

@@ -7,8 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.Quotient.Basic
 public import Mathlib.RingTheory.Polynomial.Basic
-public import TauCeti.Algebra.Polynomial.DivX
-public import TauCeti.RingTheory.Adjoin.Polynomial.Basic
+import TauCeti.Algebra.Polynomial.DivX
+import TauCeti.RingTheory.Adjoin.Polynomial.Basic
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 
 /-!

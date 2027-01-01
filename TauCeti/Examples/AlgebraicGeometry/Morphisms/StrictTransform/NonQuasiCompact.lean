@@ -9,7 +9,8 @@ public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
 public import Mathlib.Algebra.MvPolynomial.Variables
 public import Mathlib.RingTheory.MvPolynomial.Ideal
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.SupportedKernel.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
 
 /-!
 # A witness outside the quasi-compact regime of strict transforms

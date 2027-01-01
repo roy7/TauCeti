@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Dirichlet.GaussSum
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.GaussSum
+import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Dirichlet.GaussSum
+import TauCeti.NumberTheory.NumberField.Cyclotomic.GaussSum
 import TauCeti.FieldTheory.Galois.FixedField
+public import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Dirichlet.Character
+public import Mathlib.NumberTheory.NumberField.Cyclotomic.Galois
 
 /-!
 # Fixing groups of quadratic cyclotomic subfields

@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.GroupTheory.GroupAction.Jordan
 public import TauCeti.FieldTheory.GaloisGroups.CycleTypes.Basic
-public import TauCeti.NumberTheory.NumberField.Frobenius.CycleType
+import TauCeti.NumberTheory.NumberField.Frobenius.CycleType
 import Mathlib.Algebra.Polynomial.Eval.Irreducible
 import Mathlib.Tactic.ComputeDegree
 import TauCeti.FieldTheory.GaloisGroups.Degree
@@ -17,6 +17,11 @@ import TauCeti.FieldTheory.GaloisGroups.Orbits
 import TauCeti.GroupTheory.Perm.MultipleTransitivity
 import TauCeti.GroupTheory.Perm.Recognition
 import TauCeti.RingTheory.Polynomial.Resultant.Trinomial
+public import TauCeti.RingTheory.Polynomial.FactorDegrees
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Galois groups over `ℚ` from factorizations modulo primes

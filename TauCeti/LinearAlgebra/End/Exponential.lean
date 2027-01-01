@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RingTheory.Nilpotent.Log
 public import TauCeti.LinearAlgebra.End.JordanChain.Partition
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Jordan type under the finite exponential

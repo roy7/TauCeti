@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.CharPowerSeries
-public import TauCeti.RingTheory.PowerSeries.Entire.Eval
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.CharPowerSeries
+import TauCeti.RingTheory.PowerSeries.Entire.Eval
+public import TauCeti.Analysis.Normed.Operator.RowCompact
+public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
+public import TauCeti.RingTheory.PowerSeries.EvalAt
+import TauCeti.Analysis.Normed.Operator.RingOpNorm.Banach
+import TauCeti.RingTheory.PowerSeries.GaussNorm
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Fredholm determinant of a row-compact operator

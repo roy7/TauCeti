@@ -8,6 +8,10 @@ module
 public import TauCeti.RingTheory.Almost.Finiteness.Basic
 
 import Mathlib.RingTheory.Nakayama
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.Jacobson.Radical
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The almost Nakayama lemma

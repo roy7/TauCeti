@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MapsInfinity
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.GenericPoint
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MapsInfinity
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.GenericPoint
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Basic
 -- Proof-only, named in no statement here: the monic witness `Φₙ − C c * ΨSqₙ` with its root
 -- equation.
 import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Integral
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.FunctionField
 
 /-!
 # `[n]` maps infinity to infinity

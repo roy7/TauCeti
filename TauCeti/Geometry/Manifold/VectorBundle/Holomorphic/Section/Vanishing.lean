@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.FiniteDimensional
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.PreferredChartReading
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.FiniteDimensional
+import TauCeti.Geometry.Manifold.VectorBundle.Section.PreferredChartReading
 public import Mathlib.Analysis.Analytic.Order
 import TauCeti.Order.Directed
 import TauCeti.Topology.Connected.Basic
 import Mathlib.RingTheory.Artinian.Module
+public import TauCeti.Geometry.Manifold.VectorBundle.PreferredChartReading
+public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Vanishing of holomorphic sections to prescribed orders

@@ -11,6 +11,7 @@ import Mathlib.RingTheory.Polynomial.Cyclotomic.Roots
 import TauCeti.RingTheory.Localization.Away.FractionRing
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Naturality
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Injective
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Taylor expansions and valuation classes: the domain factors over `ℤ[1/Δ]`

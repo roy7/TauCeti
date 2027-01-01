@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Monoidal.Forget
+import TauCeti.Algebra.Homology.Monoidal.Forget
 public import TauCeti.CategoryTheory.DG.Basic
 
 /-!

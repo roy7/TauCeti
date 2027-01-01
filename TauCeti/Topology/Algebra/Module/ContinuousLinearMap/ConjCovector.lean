@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Topology.Algebra.Module.ComplexSmulI
+import TauCeti.Topology.Algebra.Module.ComplexSmulI
 
 /-!
 # Complex linear and complex antilinear covectors

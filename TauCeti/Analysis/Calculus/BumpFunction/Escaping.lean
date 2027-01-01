@@ -13,6 +13,7 @@ import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Escaping profiles

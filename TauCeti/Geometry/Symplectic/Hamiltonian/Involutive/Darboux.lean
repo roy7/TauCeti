@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import TauCeti.Geometry.Symplectic.Hamiltonian.DarbouxChart
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Involutive
+import TauCeti.Geometry.Symplectic.Hamiltonian.Involutive
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.PartialDiffeomorph
 import TauCeti.Geometry.Manifold.Flow.Straightening
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
@@ -17,6 +17,9 @@ import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Symplectic.Darboux.Momenta
 import TauCeti.Geometry.Symplectic.Hamiltonian.Bracket
 import TauCeti.Geometry.Symplectic.Hamiltonian.Involutive.Extension
+public import TauCeti.Geometry.Manifold.RegularValue
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Darboux charts in which commuting functions are the momenta

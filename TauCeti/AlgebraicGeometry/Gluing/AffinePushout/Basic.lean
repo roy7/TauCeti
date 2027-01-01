@@ -15,6 +15,7 @@ import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
 import TauCeti.RingTheory.FiberProduct.Basic
 import TauCeti.RingTheory.Spectrum.Prime.Topology
 import TauCeti.Topology.Category.TopCat.Pushout
+import TauCeti.RingTheory.Pullback
 
 /-!
 # The affine square for finite pinching

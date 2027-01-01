@@ -8,12 +8,13 @@ module
 public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 public import Mathlib.LinearAlgebra.Matrix.Symmetric
 -- the no-disconnected-cut criterion that discharges the `connected` field of a numerical type
-public import TauCeti.LinearAlgebra.Matrix.Connected
+import TauCeti.LinearAlgebra.Matrix.Connected
 import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import TauCeti.LinearAlgebra.Matrix.Symmetric
+import TauCeti.Logic.Relation
 
 /-!
 # Numerical types and their signed genus

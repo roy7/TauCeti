@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Basic
 import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Naturality of the Wang mapping-cone map

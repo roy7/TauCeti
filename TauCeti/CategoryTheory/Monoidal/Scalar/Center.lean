@@ -10,6 +10,7 @@ public import TauCeti.CategoryTheory.Center.Nilpotent
 public import TauCeti.CategoryTheory.Linear.Conj
 public import TauCeti.CategoryTheory.Monoidal.Scalar
 public import TauCeti.CategoryTheory.Preadditive.Endomorphism
+public import TauCeti.CategoryTheory.Linear.Endomorphism
 
 /-!
 # The central ring of a preadditive monoidal category

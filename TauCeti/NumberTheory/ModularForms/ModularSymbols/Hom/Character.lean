@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Hom.Coefficients
+import TauCeti.NumberTheory.ModularForms.ModularSymbols.Hom.Coefficients
 public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Hom.Involution
 public import TauCeti.RepresentationTheory.LinearCharacter.Eigenspace
+public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Hom.Gamma1
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Modular symbols with character

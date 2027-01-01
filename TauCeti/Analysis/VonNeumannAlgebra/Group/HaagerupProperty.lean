@@ -9,6 +9,8 @@ public import TauCeti.Analysis.VonNeumannAlgebra.Group.Basic
 public import TauCeti.Analysis.VonNeumannAlgebra.HaagerupProperty
 public import TauCeti.GroupTheory.HaagerupProperty.Basic
 import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.PositiveDefinite
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Recovering the Haagerup property of a group from its von Neumann algebra

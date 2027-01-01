@@ -8,9 +8,9 @@ module
 public import Mathlib.RingTheory.GradedAlgebra.AlgHom
 public import Mathlib.Algebra.Algebra.Subalgebra.Lattice
 public import Mathlib.Algebra.Group.AddChar
-public import TauCeti.RingTheory.GradedAlgebra.DirectSum
+import TauCeti.RingTheory.GradedAlgebra.DirectSum
 public import Mathlib.Data.Finsupp.Weight
-public import TauCeti.Data.Finsupp.Multiset
+import TauCeti.Data.Finsupp.Multiset
 public import Mathlib.RingTheory.Finiteness.Basic
 public import Mathlib.Data.ZMod.Basic
 
@@ -19,6 +19,7 @@ import Mathlib.LinearAlgebra.Finsupp.VectorSpace
 import Mathlib.Algebra.Order.BigOperators.Group.List
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 import TauCeti.LinearAlgebra.LinearIndependent.NonnegCombination
+public import TauCeti.Algebra.DirectSum.Internal
 
 
 /-!

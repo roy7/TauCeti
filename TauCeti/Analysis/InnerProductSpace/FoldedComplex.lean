@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Adjoint
+import TauCeti.Analysis.Fredholm.Adjoint
 public import TauCeti.Analysis.InnerProductSpace.HodgeLaplacian
 public import TauCeti.Analysis.InnerProductSpace.Projection.Completeness
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 
 /-!
 # The folded operator of a two-periodic complex

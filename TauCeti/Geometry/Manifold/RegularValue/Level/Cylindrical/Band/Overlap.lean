@@ -5,8 +5,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.RegularValue.Level.Cylindrical.Band.Basic
+import TauCeti.Geometry.Manifold.RegularValue.Level.Cylindrical.Band.Basic
 import TauCeti.Topology.Connected.Level.Band
+public import Mathlib.Geometry.Manifold.Diffeomorph
 
 /-!
 # Coordinate changes between cylindrical bands

@@ -15,6 +15,7 @@ import TauCeti.Analysis.BoundedVariation.RelativeIsoperimetric
 import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.MeasureTheory.Covering.HausdorffDensity
+import TauCeti.Analysis.BoundedVariation.BlowUp
 
 /-!
 # The essential boundary and the reduced boundary

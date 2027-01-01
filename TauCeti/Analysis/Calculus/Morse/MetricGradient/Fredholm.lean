@@ -6,14 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.MetricGradient.Basic
-public import TauCeti.Analysis.Fredholm.LevelSet.Basic
-public import TauCeti.Analysis.ODE.EnergyEstimate.Index
+import TauCeti.Analysis.Fredholm.LevelSet.Basic
+import TauCeti.Analysis.ODE.EnergyEstimate.Index
 public import TauCeti.Analysis.ODE.TrajectoryOperator.Section
 import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
 import TauCeti.Analysis.Fredholm.LevelSet.Smooth
 import TauCeti.Geometry.Manifold.IntegralCurve.Basic
 import TauCeti.Geometry.Manifold.IntegralCurve.Energy
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Analysis.ODE.EnergyEstimate.Lyapunov
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The linearized operator along a trajectory of the gradient of a variable metric

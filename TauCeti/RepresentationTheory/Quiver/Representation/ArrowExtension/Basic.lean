@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Representation.Splitting
+import TauCeti.RepresentationTheory.Quiver.Representation.Splitting
 public import Mathlib.CategoryTheory.PathCategory.MorphismProperty
 public import Mathlib.CategoryTheory.Functor.ReflectsIso.Exact
+public import TauCeti.RepresentationTheory.Quiver.Representation.HomDifferential
 
 /-!
 # Extensions from arrow maps

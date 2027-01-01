@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Computability.BitString.Pairing
-public import TauCeti.Computability.TuringMachine.BitPrinter.Counts
+import TauCeti.Computability.TuringMachine.BitPrinter.Counts
+public import TauCeti.Computability.TuringMachine.BitPrinter.Basic
 
 /-!
 # Printing self-delimiting bit strings

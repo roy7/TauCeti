@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Independence
 -- Proof-only: `deg P' = deg P · f(P' ∣ P)`.
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Degree
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.ResidueField
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Totally ramified places, and the Eisenstein criterion

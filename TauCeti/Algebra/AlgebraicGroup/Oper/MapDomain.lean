@@ -8,6 +8,11 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Oper.Gauge
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Groupoid
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.ClosedImmersion.Parabolic
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Weights
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Opers along a homomorphism with bijective differential

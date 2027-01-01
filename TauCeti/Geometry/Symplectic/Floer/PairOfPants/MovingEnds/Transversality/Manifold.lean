@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.ConleyZehnder.Linearization.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.ConleyZehnder.Linearization.Fredholm
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.W1p
 public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.Manifold
-public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.Manifold.Evaluation
+import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.Manifold.Evaluation
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.MeasureTheory.Function.LpSeminorm.AbsolutelyContinuous
+public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.Manifold.W1p
+public import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hamiltonian variations make the operator of a sphere with moving input ends in a manifold onto

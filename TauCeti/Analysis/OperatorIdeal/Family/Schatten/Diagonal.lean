@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Diagonal
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Diagonal
 public import Mathlib.Analysis.InnerProductSpace.l2Space
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Compact
+public import TauCeti.Analysis.Normed.Lp.Diagonal.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Extended Schatten gauges of diagonal operators

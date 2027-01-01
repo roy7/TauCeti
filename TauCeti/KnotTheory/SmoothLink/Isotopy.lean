@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.SmoothLink.Basic
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.SmoothAmbientIsotopy.Basic
+import TauCeti.Geometry.Manifold.SmoothEmbedding.SmoothAmbientIsotopy.Basic
+public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-! # Smooth ambient isotopy of smooth links
 

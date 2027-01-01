@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.FractionField
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.TensorProduct
-public import TauCeti.FieldTheory.Separable.Regular
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.FractionField
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.TensorProduct
+import TauCeti.FieldTheory.Separable.Regular
 import Mathlib.RingTheory.Ideal.GoingUp
 import Mathlib.RingTheory.KrullDimension.Zero
 import TauCeti.FieldTheory.AlgebraicClosure
@@ -15,6 +15,11 @@ import TauCeti.FieldTheory.IntermediateField.Adjoin.Basic
 import TauCeti.FieldTheory.RatFunc.Transcendental
 import TauCeti.RingTheory.TensorProduct.IsDomain
 import TauCeti.RingTheory.TensorProduct.Reduced
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.LinearDisjoint
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+import TauCeti.FieldTheory.IntermediateField.LinearDisjoint
+public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
 
 /-!
 # Constant field extensions of regular fields

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.LinearHomComplex.Sewing
-public import TauCeti.CategoryTheory.Monoidal.Braided.Basic
+import TauCeti.CategoryTheory.Monoidal.Braided.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Tensor.Basic
 
 /-!
 # Evaluating the dual of a tensor product

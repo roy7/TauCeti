@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Computability.Primrec.List
 public import Mathlib.ModelTheory.Encoding
-public import TauCeti.Logic.Equiv.List
+import TauCeti.Logic.Equiv.List
 
 /-!
 # Natural-number codes of bounded formulas

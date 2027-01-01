@@ -18,6 +18,7 @@ import all TauCeti.Combinatorics.PlanarMatching.Monoidal
 import all TauCeti.Combinatorics.PlanarMatching.Generator
 import all TauCeti.Combinatorics.PlanarMatching.InsertArc
 import all TauCeti.Combinatorics.PlanarMatching.ArcPositions
+import Mathlib.Algebra.Order.AbsoluteValue.Basic
 
 /-!
 # Regression examples: the coefficients of the Jones–Wenzl projections

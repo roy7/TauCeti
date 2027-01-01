@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Pullback
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Rank
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Rank
 public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Pullback.Basic
 public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Sections
 public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.LocallyConstantRank
 public import TauCeti.AlgebraicGeometry.VectorBundle.ExteriorPower.Basic
+import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Quasicoherent
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFree
 
 /-!
 # Sheaves of relative differential forms

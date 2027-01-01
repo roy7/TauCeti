@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.Map
+import TauCeti.CategoryTheory.Triangulated.VerdierLocalization
+import TauCeti.CategoryTheory.ObjectProperty.Retract
 
 /-!
 # The Balmer spectrum of a Verdier quotient

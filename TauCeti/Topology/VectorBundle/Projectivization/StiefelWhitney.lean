@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Projectivization.Map
+import TauCeti.Topology.VectorBundle.Projectivization.Map
 import TauCeti.Algebra.CharP.Two
 import TauCeti.Topology.FiberBundle.Trivial
+public import TauCeti.Topology.VectorBundle.Projectivization.LineClass
+import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.RealProjective
+import TauCeti.AlgebraicTopology.Cohomology.Point
+import Mathlib.Topology.NoetherianSpace
 
 /-!
 # Stiefel–Whitney classes from the projective relation

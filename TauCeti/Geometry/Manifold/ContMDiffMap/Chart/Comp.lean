@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
 public import Mathlib.Analysis.Calculus.ContDiff.FaaDiBruno
 import TauCeti.Analysis.Calculus.ContDiff.FaaDiBruno
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Continuity of composition in the manifold weak Whitney topology

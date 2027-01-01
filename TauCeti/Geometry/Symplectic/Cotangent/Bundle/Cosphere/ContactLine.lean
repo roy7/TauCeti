@@ -7,6 +7,12 @@ module
 
 public import TauCeti.Geometry.Contact.Symplectization.Trivialization
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Cosphere.Symplectization
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ContactType
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The punctured contact line of the unit cosphere bundle and the punctured cotangent bundle

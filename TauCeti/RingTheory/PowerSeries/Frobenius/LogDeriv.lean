@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.Trace.Defs
 public import TauCeti.RingTheory.PowerSeries.Frobenius.Norm
 public import TauCeti.RingTheory.PowerSeries.MahlerDerivation
 import TauCeti.RingTheory.Derivation.Determinant
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Coleman's norm and trace under logarithmic differentiation

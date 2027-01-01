@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SemidirectProduct
-public import TauCeti.Algebra.Group.Subgroup.Ker
+import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.Algebra.Group.Subgroup.Ker
+public import Mathlib.GroupTheory.Subgroup.Centralizer
+public import Mathlib.Order.ConditionallyCompleteLattice.Basic
 
 /-!
 # Gluing homomorphisms on a subgroup and a normalizing subgroup

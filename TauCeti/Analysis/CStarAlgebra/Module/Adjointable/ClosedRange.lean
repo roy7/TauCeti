@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Module.Complemented.Range
+import TauCeti.Analysis.CStarAlgebra.Module.Complemented.Range
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.GeneralizedInverse.Core
 import TauCeti.Analysis.Normed.Operator.GeneralizedInverse.Characterization
+public import TauCeti.Analysis.CStarAlgebra.Module.Complemented.Basic
+public import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Range
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Closed range for adjointable maps of Hilbert C⋆-modules

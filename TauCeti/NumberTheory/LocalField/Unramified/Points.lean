@@ -7,11 +7,16 @@ module
 
 public import TauCeti.GroupTheory.FixedSubgroup
 public import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
-public import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Topology.Algebra.PointTopology.Group
 import TauCeti.GroupTheory.FixedSubgroup.Coset
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Subalgebra
 import TauCeti.NumberTheory.LocalField.Unramified.DiscreteValuation
 import TauCeti.RingTheory.LocalRing.Frobenius.Lift
+import TauCeti.NumberTheory.LocalField.Unramified.ResidueField
+public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
+public import TauCeti.Topology.Algebra.PointTopology.Basic
+public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
+import TauCeti.Algebra.Algebra.Hom
 
 /-!
 # Rational points as Frobenius fixed points over `Breve E`

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Dual.Transfer
-public import TauCeti.RingTheory.DedekindDomain.Different.DualFamily
+import TauCeti.LinearAlgebra.Dual.Transfer
+import TauCeti.RingTheory.DedekindDomain.Different.DualFamily
 import TauCeti.Algebra.Module.Equiv.Basic
+public import Mathlib.RingTheory.DedekindDomain.Different
 
 /-!
 # Homomorphisms into `L` modulo the trace dual

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.HardSphere.Configurations
-public import TauCeti.Dynamics.HardSphere.Configurations.CollisionNull
+import TauCeti.Dynamics.HardSphere.Configurations.CollisionNull
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The hard-core configuration boundary has measure zero

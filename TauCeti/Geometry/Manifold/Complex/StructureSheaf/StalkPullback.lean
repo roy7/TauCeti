@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Germ
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LocalRing
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LocalRing
 public import TauCeti.Order.Filter.Germ
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 

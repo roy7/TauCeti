@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.ExactOrder.Comparison
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.ExactOrder.Comparison
 public import TauCeti.NumberTheory.ModularForms.QExpansion.CuspAlgebra
 import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.ZSMul
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.AffineSection
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.ExactOrder.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Elliptic curves over the functions meromorphic at `i∞`

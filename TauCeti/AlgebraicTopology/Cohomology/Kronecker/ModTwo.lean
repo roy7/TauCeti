@@ -11,6 +11,10 @@ import Mathlib.Algebra.Field.ZMod
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
 import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Algebra.Module.ZMod
 
 /-!
 # Evaluating mod-two cohomology classes on integral homology classes

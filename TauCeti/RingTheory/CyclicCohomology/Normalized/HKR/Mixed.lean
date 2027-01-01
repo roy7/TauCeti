@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.CyclicCohomology.Normalized.HKR.Connes
-public import TauCeti.RingTheory.CyclicCohomology.Normalized.HKR.Naturality
+import TauCeti.RingTheory.CyclicCohomology.Normalized.HKR.Connes
+import TauCeti.RingTheory.CyclicCohomology.Normalized.HKR.Naturality
 import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.Algebra.Homology.ModuleCat.Basic
+public import TauCeti.RingTheory.CyclicCohomology.Normalized.Map
+public import TauCeti.RingTheory.CyclicCohomology.Normalized.HKR.Antisymmetrization
+public import TauCeti.RingTheory.DeRham.Pullback
 
 /-!
 # The scaled HKR projection is a map of mixed complexes

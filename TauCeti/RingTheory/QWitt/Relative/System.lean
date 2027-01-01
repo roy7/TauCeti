@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.QWitt.Initial
+import TauCeti.RingTheory.QWitt.Initial
 public import TauCeti.RingTheory.QWitt.LambdaRing
 
 import TauCeti.Data.PNat.Basic
+import TauCeti.RingTheory.AdjoinRoot.Basic
 
 /-!
 # Relative q-FV-systems

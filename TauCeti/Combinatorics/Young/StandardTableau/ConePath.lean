@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Young.StandardTableau.LatticeWord
 import TauCeti.Data.List.OfFn
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Standard tableaux as lattice paths in a cone

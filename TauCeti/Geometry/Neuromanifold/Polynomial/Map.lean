@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.CharZero.Infinite
 public import Mathlib.Basic.Complex.Basic
 public import TauCeti.Geometry.Neuromanifold.Polynomial.Constructors
+import TauCeti.Algebra.MvPolynomial.Sum
 
 /-!
 # Transporting polynomial models along ring homomorphisms

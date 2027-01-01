@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
-public import TauCeti.Geometry.Manifold.Degree.Global
-public import TauCeti.Geometry.Symplectic.Manifold.Prod.Area
+import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
+import TauCeti.Geometry.Manifold.Degree.Global
+import TauCeti.Geometry.Symplectic.Manifold.Prod.Area
 public import TauCeti.Geometry.Symplectic.Manifold.Torus.Basic
 import TauCeti.Algebra.Order.Ring.Int.Mul
 import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Spherical
 import TauCeti.AlgebraicTopology.UniversalCover.Torus.HigherHomotopy
 import TauCeti.Geometry.Manifold.DeRham.SimplyConnected
+public import TauCeti.Geometry.Symplectic.Manifold.Prod
+public import TauCeti.Geometry.Manifold.Degree.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Spherical areas of a product with a torus

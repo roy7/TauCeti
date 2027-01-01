@@ -5,12 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.RiemannSphere
-public import TauCeti.Geometry.Symplectic.Manifold.PrestableMap.MinimalArea
-public import TauCeti.Geometry.Symplectic.Manifold.Torus.SphericalArea
-public import TauCeti.Geometry.Symplectic.Nonsqueezing.Embedding
+import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.RiemannSphere
+import TauCeti.Geometry.Symplectic.Manifold.PrestableMap.MinimalArea
+import TauCeti.Geometry.Symplectic.Manifold.Torus.SphericalArea
+import TauCeti.Geometry.Symplectic.Nonsqueezing.Embedding
 import TauCeti.Geometry.Symplectic.Nonsqueezing.ProductCurve
+public import TauCeti.Geometry.Symplectic.Manifold.PrestableMap.Class
+public import TauCeti.Geometry.Symplectic.Manifold.Torus.Basic
+import TauCeti.Geometry.Symplectic.Manifold.Energy.Sphere
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere.RiemannSphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.FubiniStudy
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+public import TauCeti.Geometry.Symplectic.Manifold.Prod
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.SimpleSphere
+public import TauCeti.Geometry.Manifold.Degree.Basic
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The class `[S² × pt]` has minimal area in `S²(a) × T`

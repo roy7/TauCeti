@@ -5,8 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.NoncentralChiSquared.Gaussian
+import TauCeti.Probability.Distributions.NoncentralChiSquared.Gaussian
 public import TauCeti.Probability.Distributions.NoncentralChi.Basic
+import TauCeti.Probability.Distributions.Gaussian.Affine
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Gaussian constructions of noncentral chi laws

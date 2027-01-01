@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Computability.PolyTime
-public import TauCeti.Computability.TuringMachine.Emit
+import TauCeti.Computability.TuringMachine.Emit
 import Mathlib.Algebra.Order.BigOperators.Group.List
 import Mathlib.Basic.Finite.Sum
+import TauCeti.Computability.TuringMachine.Scan
+public import TauCeti.Computability.TuringMachine.StructuredProgram
 
 /-!
 # Polynomial-time bit printers

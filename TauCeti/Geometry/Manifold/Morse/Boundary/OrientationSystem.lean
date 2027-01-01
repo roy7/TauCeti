@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.DualOrientation
-public import TauCeti.Geometry.Manifold.Morse.Boundary.ReversedSign
+import TauCeti.Geometry.Manifold.Morse.Boundary.ReversedSign
 public import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient
-public import TauCeti.Geometry.Manifold.Morse.Stable.Orientation.Cover
+import TauCeti.Geometry.Manifold.Morse.Stable.Orientation.Cover
 public import TauCeti.Topology.VectorBundle.Orientation.LocalSystem
 import TauCeti.LinearAlgebra.Orientation.Basic
 import TauCeti.Topology.Path.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Morse boundary of the opposite function with coefficients in the orientation system

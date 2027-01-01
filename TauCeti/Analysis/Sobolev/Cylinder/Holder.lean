@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Sobolev.Cylinder.W1p
 import TauCeti.Analysis.Normed.Operator.Holder
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.Sobolev.Cylinder.Morrey
 
 /-!
 # The Hölder estimate for `W^{1,p}` of the cylinder

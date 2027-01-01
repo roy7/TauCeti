@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Birational.Graph.Inverse
-public import TauCeti.AlgebraicGeometry.Birational.Graph.Morphism
-public import TauCeti.AlgebraicGeometry.Birational.PartialIso
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
+import TauCeti.AlgebraicGeometry.Birational.Graph.Inverse
+import TauCeti.AlgebraicGeometry.Birational.Graph.Morphism
+import TauCeti.AlgebraicGeometry.Birational.PartialIso
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
+public import TauCeti.AlgebraicGeometry.Birational.Graph.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Modification.Composition
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
 
 /-!
 # Proper birational maps

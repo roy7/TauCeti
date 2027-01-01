@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.FiniteAtlas
-public import TauCeti.Geometry.Manifold.Transversality.RelativeTranslate
+import TauCeti.Geometry.Manifold.Transversality.RelativeTranslate
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 import Mathlib.MeasureTheory.Measure.OpenPos
 import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
+public import TauCeti.Geometry.Manifold.Transversality.Basic
+public import TauCeti.Analysis.Calculus.Incidence.RelativeTranslate
 
 /-!
 # Simultaneous relative transverse perturbations

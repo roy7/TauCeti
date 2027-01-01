@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.Iso
-public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.StructureSheaf
+import TauCeti.AlgebraicGeometry.Curves.NodalGluing.StructureSheaf
 public import Mathlib.Geometry.RingedSpace.LocallyRingedSpace
 import TauCeti.Geometry.RingedSpace.PresheafedSpace.Basic
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Quotient
 
 /-!
 # Ringed descent of nodal isomorphisms

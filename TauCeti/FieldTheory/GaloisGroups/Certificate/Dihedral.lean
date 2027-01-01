@@ -13,6 +13,14 @@ import TauCeti.RingTheory.Polynomial.Resultant.Trinomial
 import Mathlib.Tactic.ComputeDegree
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.ReduceModChar
+import TauCeti.FieldTheory.GaloisGroups.Degree
+import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.FieldTheory.GaloisGroups.Orbits
+import Mathlib.GroupTheory.Nilpotent
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # A dihedral quintic certificate

@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Exact.DerivedCategory.Singularity.Stable.Basic
-public import TauCeti.CategoryTheory.Exact.Frobenius
+import TauCeti.CategoryTheory.Exact.Frobenius
 import TauCeti.CategoryTheory.Exact.DerivedCategory.BoundedPlus
 import TauCeti.CategoryTheory.Exact.HomologicalComplex.Injective.Stalk
 import TauCeti.CategoryTheory.Exact.Stable.Autoequivalence
 import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
+import TauCeti.CategoryTheory.Exact.DerivedCategory.Injective
+import TauCeti.CategoryTheory.Exact.HomologicalComplex.Injective.Resolution
+import TauCeti.CategoryTheory.Exact.HomologicalComplex.Truncation
+import TauCeti.CategoryTheory.Triangulated.VerdierLocalization
+import TauCeti.CategoryTheory.Quotient.Basic
 
 /-!
 # The Keller–Vossieck theorem

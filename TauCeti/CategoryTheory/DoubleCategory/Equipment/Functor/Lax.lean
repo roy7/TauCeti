@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Companion.Functor
+import TauCeti.CategoryTheory.DoubleCategory.Equipment.Companion.Functor
 public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Calculus.Comp
+public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Functor.Lax
 
 /-!
 # Lax double functors between equipments

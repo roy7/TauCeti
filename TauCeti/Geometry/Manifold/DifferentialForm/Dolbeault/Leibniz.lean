@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Basic
 public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.AlmostComplexType
-public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
+import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.LinearAlgebra.LinearEquiv.Basic
 
 /-!
 # Graded Leibniz rules for the Dolbeault operators

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.InformationTheory.Coding.Weight.Enumerator
 public import TauCeti.InformationTheory.Coding.Additive.DirectSum
+import TauCeti.InformationTheory.Hamming
 
 /-!
 # Weight enumerators of concatenated codes

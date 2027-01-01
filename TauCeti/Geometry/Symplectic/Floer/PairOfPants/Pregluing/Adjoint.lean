@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Adjoint
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Patching
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Adjoint
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Patching
 import TauCeti.Geometry.Symplectic.Floer.SemiFredholm.Patching
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # The uniform estimate of the formal adjoint along the pre-glued pair of pants

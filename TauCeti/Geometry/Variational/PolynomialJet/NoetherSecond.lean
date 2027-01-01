@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Variational.PolynomialJet.Euler
-public import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous.Derivation
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous.Derivation
 import TauCeti.Geometry.Variational.PolynomialJet.FieldDegree
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
 
 /-!
 # Noether's second theorem for polynomial jets

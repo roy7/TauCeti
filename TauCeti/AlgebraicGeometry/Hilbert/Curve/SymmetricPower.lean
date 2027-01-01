@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Ordered.SymmetricPower
 public import TauCeti.AlgebraicGeometry.Hilbert.Curve.RelativeDivisor
+import TauCeti.AlgebraicGeometry.Hilbert.Curve.Basic
 
 /-!
 # The Hilbert functor of a curve is represented by its symmetric power

@@ -9,6 +9,7 @@ public import Mathlib.CategoryTheory.Category.Pointed
 public import TauCeti.Topology.Category.BasedTopPair
 public import TauCeti.Topology.Homotopy.HomotopyGroup.Map
 import TauCeti.Topology.UnitInterval.PathConnected
+import TauCeti.Topology.Category.TopPair
 
 /-!
 # Relative homotopy sets of based pairs

@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Word
 import TauCeti.Combinatorics.Quiver.Path.Weight
 import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Sum
+import TauCeti.Analysis.Convex.Intrinsic
 
 /-!
 # Crossing words in regular neighbourhoods

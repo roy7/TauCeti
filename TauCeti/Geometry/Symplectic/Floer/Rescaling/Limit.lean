@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.BoundedDensity
-public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Manifold
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Manifold
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Quantization
+import TauCeti.Geometry.Symplectic.Floer.Compactness.BoundedDensity
+import TauCeti.Geometry.Symplectic.Floer.Rescaling.Manifold
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Manifold
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Quantization
 import TauCeti.Geometry.Manifold.ExtChartAt.ClosedBall
 import TauCeti.MeasureTheory.Integral.ShrinkingAffineImage
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.Regularity
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Limit
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The limit of rescaled Floer solutions in a manifold

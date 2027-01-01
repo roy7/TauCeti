@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Algebra.Spectrum
-public import TauCeti.Analysis.RCLike.NormSMul
+import TauCeti.Analysis.RCLike.NormSMul
 
 /-!
 # The logarithmic norm

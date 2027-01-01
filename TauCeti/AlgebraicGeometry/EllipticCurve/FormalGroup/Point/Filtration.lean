@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Torsion.Free
-public import TauCeti.RingTheory.DiscreteValuationRing.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Torsion.Free
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.RingTheory.PowerSeries.InverseFunction
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.AdicPoint
 
 /-!
 # The filtration of the elliptic formal group by powers of the ideal

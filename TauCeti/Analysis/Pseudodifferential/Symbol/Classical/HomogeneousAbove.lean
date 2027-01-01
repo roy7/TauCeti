@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.AsymptoticSum
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Basic
+import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Basic
 
 /-!
 # Symbols homogeneous at large frequencies are classical

@@ -8,6 +8,15 @@ module
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Resolution.Basic
 
 import TauCeti.Algebra.Homology.Curved.Module.Right.Sequential
+public import TauCeti.Algebra.Homology.Curved.Module.Right.Acyclic
+import TauCeti.Algebra.Homology.Curved.Module.Right.Cone.Triangulated
+import TauCeti.Algebra.Homology.Curved.Module.Right.Product
+import TauCeti.Algebra.Homology.Curved.Module.Right.Abelian
+public import TauCeti.Algebra.Category.GradedModuleCat.Products
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Product totalizations of left resolutions of curved right modules

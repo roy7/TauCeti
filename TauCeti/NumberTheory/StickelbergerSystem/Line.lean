@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.MvPolynomial.PolynomialTwist
-public import TauCeti.NumberTheory.StickelbergerSystem.SingletonValuation
+import TauCeti.NumberTheory.StickelbergerSystem.SingletonValuation
 public import TauCeti.NumberTheory.Cyclotomic.Stickelberger.Line
-public import TauCeti.RingTheory.Polynomial.Gauss.Valuation.OneAddXPowCongruence
+import TauCeti.RingTheory.Polynomial.Gauss.Valuation.OneAddXPowCongruence
 public import Mathlib.NumberTheory.LegendreSymbol.AddCharacter
 import Mathlib.Algebra.BigOperators.Fin
 import TauCeti.RingTheory.Valuation.AddValuation
+public import TauCeti.NumberTheory.StickelbergerSystem
 
 /-!
 # Stickelberger systems on a line

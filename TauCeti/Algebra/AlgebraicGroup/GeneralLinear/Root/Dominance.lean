@@ -8,8 +8,9 @@ module
 public import Mathlib.Order.Comparable
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.RationalWeylGroup
 public import TauCeti.Algebra.Order.BigOperators.Dominance
-public import TauCeti.LinearAlgebra.RootSystem.Dominance
+import TauCeti.LinearAlgebra.RootSystem.Dominance
 public import TauCeti.LinearAlgebra.RootSystem.SaturatedSet.Basic
+public import Mathlib.Algebra.Order.Star.Rat
 
 /-!
 # The dominance order on coweights and weights of the general linear group

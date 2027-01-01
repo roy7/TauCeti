@@ -7,12 +7,14 @@ module
 
 public import TauCeti.Algebra.GroupAction.Trivial
 public import TauCeti.Analysis.InnerProductSpace.StrongUnitary.Borel
-public import TauCeti.MeasureTheory.Function.Lp.Linfty.Circle
-public import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
+import TauCeti.MeasureTheory.Function.Lp.Linfty.Circle
+import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
 public import TauCeti.MeasureTheory.GroupExtension.FactorSet
 public import TauCeti.RepresentationTheory.Continuous.LeftRegular.Basic
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.Lp
 import Mathlib.MeasureTheory.Integral.Prod
+public import Mathlib.MeasureTheory.Group.Circle
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Twisted left translation for Borel circle multipliers

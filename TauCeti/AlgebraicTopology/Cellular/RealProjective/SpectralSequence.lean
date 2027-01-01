@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Cellular.RealProjective.Homology
 public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Cellular
+import TauCeti.AlgebraicTopology.Cellular.Comparison
 
 /-!
 # The skeletal spectral sequence of real projective space

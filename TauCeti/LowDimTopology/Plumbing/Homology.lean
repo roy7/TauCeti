@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
+import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
 public import TauCeti.Algebra.Homology.SquareZero
 public import TauCeti.LowDimTopology.Plumbing.Differential
 import Mathlib.Algebra.Module.ULift
 import Mathlib.LinearAlgebra.Finsupp.Pi
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Lattice homology over `𝔽₂[U]`

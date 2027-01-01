@@ -7,9 +7,10 @@ module
 
 public import Mathlib.CategoryTheory.Limits.Shapes.KernelPair
 public import Mathlib.CategoryTheory.Limits.Shapes.Kernels
-public import TauCeti.CategoryTheory.Monoidal.Grp.Basic
+import TauCeti.CategoryTheory.Monoidal.Grp.Basic
 public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
 import TauCeti.CategoryTheory.Monoidal.Grp.KernelPair
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Kernels from torsor squares of group objects

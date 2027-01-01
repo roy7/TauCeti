@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.FiberedCategory.Fibered
-public import TauCeti.CategoryTheory.FiberedCategory.Fiber
+import TauCeti.CategoryTheory.FiberedCategory.Fiber
+public import Mathlib.CategoryTheory.FiberedCategory.Fiber
+public import Mathlib.CategoryTheory.Types.Basic
 
 /-!
 # Cleavages and pullback functors between fibres

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.Plane.Fredholm
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Analysis.Fredholm.ContinuousFamily
 import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
 import TauCeti.MeasureTheory.Function.LpSeminorm.Tendsto
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev
 
 /-!
 # The PSS plane operator along a family of Hamiltonians

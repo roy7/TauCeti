@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.Basic
+import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.Basic
 public import Mathlib.RingTheory.DedekindDomain.Different
 import TauCeti.NumberTheory.NumberField.Global.Orders.Lattice
+public import TauCeti.NumberTheory.NumberField.Global.Orders.ProperIdeal
 
 /-!
 # Gorenstein orders and the trace dual

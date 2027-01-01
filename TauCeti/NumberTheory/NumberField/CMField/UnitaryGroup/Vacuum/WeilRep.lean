@@ -11,6 +11,10 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Proje
 import TauCeti.MeasureTheory.Group.OpenSubgroup.FiniteQuotient
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.FinImageApprox
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Haar.PiIntegralAdeles
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.GroupTheory.QuotientGroup.Basic
 
 /-!
 # The adelic Weil representation on the vacuum projections and the finite part

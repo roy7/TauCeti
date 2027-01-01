@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.L2OpNorm
-public import TauCeti.Analysis.Matrix.Resolvent.RankOne
+import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Analysis.Matrix.Resolvent.RankOne
 public import TauCeti.Analysis.Matrix.SampleSecondMoment
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
 import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Analysis.Matrix.Resolvent.Basic
 
 /-!
 # The resolvent identity of a sample covariance matrix

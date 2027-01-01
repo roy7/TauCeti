@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.RootSystem.DualAction.FundamentalGroup
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import TauCeti.RepresentationTheory.Coinvariants.Permutation
+import TauCeti.RepresentationTheory.Coinvariants
 
 /-!
 # The kernel of a Levi subgroup on coinvariants of the fundamental group

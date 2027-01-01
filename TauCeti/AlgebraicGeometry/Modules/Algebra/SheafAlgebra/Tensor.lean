@@ -10,6 +10,7 @@ public import TauCeti.CategoryTheory.Monoidal.Mon.Opposite
 public import Mathlib.CategoryTheory.Monoidal.Subcategory
 import TauCeti.CategoryTheory.Monoidal.EqToHom
 import TauCeti.CategoryTheory.Monoidal.Mon.MapMon
+import TauCeti.Algebra.Category.AlgCat.MonoidObject
 
 /-!
 # Tensor products and opposites of sheaves of algebras

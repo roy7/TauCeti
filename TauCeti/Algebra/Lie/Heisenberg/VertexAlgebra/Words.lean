@@ -8,6 +8,8 @@ module
 
 public import TauCeti.Algebra.Lie.Heisenberg.Fock.Words
 public import TauCeti.Algebra.Lie.Heisenberg.VertexAlgebra.Basic
+import TauCeti.Algebra.Vertex.Dong
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-! # Complete fields of ordered Heisenberg creation words
 

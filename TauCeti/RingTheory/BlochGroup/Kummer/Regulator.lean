@@ -6,13 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.FreeModule.ModN
-public import TauCeti.FieldTheory.Kummer.Eigenclass
-public import TauCeti.RingTheory.BlochGroup.Kummer.Descent
+import TauCeti.FieldTheory.Kummer.Eigenclass
+import TauCeti.RingTheory.BlochGroup.Kummer.Descent
 import Mathlib.NumberTheory.Cyclotomic.CyclotomicCharacter
 import TauCeti.FieldTheory.Kummer.Embedding
 import TauCeti.LinearAlgebra.FreeModule.ModN
 import TauCeti.NumberTheory.Cyclotomic.ModularCharacter
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+public import TauCeti.RingTheory.BlochGroup.ModifiedBloch.BoundaryDvd
+public import TauCeti.RingTheory.BlochGroup.Kummer.Hom
+public import TauCeti.FieldTheory.GaloisCohomology.EquivariantKummer
+public import TauCeti.FieldTheory.Kummer.Degree
+public import TauCeti.RepresentationTheory.LinearCharacter.Eigenspace
+public import Mathlib.Data.ZMod.Units
 
 /-!
 # The finite regulator

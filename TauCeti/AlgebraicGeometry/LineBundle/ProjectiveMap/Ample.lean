@@ -6,15 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Ample
-public import TauCeti.AlgebraicGeometry.LineBundle.Power
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Finite
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.TwistingSheaf
+import TauCeti.AlgebraicGeometry.LineBundle.Power
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Finite
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.TwistingSheaf
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Embedding
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Basic
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Proper
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Ample
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Coordinate.Section
+public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Basic
+import TauCeti.RingTheory.GradedAlgebra.FiniteType
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 
 /-!
 # Ample line bundles and projective maps

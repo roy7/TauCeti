@@ -9,11 +9,13 @@ public import Mathlib.Algebra.MonoidAlgebra.Defs
 public import Mathlib.Algebra.Group.Pi.Units
 public import Mathlib.RingTheory.Ideal.MinimalPrime.Basic
 public import Mathlib.RingTheory.Localization.FractionRing
-public import TauCeti.RingTheory.NovikovSeries.Field
-public import TauCeti.RingTheory.NovikovSeries.Functoriality
+import TauCeti.RingTheory.NovikovSeries.Field
+import TauCeti.RingTheory.NovikovSeries.Functoriality
 import TauCeti.Algebra.Group.Prod
 import TauCeti.RingTheory.Ideal.MinimalPrime.Basic
 import TauCeti.RingTheory.Ideal.MinimalPrime.Finite
+public import TauCeti.RingTheory.NovikovSeries.Topology
+public import TauCeti.RingTheory.NovikovSeries.Multiplication
 
 /-!
 # Novikov series over a period kernel and their field components

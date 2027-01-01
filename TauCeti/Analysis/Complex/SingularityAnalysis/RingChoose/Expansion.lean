@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Asymptotics.Expansion.Basic
-public import TauCeti.Analysis.Complex.SingularityAnalysis.RingChoose.Basic
+import TauCeti.Analysis.Complex.SingularityAnalysis.RingChoose.Basic
 public import TauCeti.Analysis.Complex.SingularityAnalysis.StandardScaleCoeff
 import TauCeti.Algebra.BigOperators.NatAntidiagonal
 import TauCeti.Analysis.Analytic.Binomial
@@ -14,6 +14,7 @@ import TauCeti.Analysis.Asymptotics.Sum.Telescoping
 import TauCeti.Analysis.Asymptotics.TruncatedPowerSeries
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.RingTheory.PowerSeries.Trunc
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The full expansion of the coefficients of a complex power

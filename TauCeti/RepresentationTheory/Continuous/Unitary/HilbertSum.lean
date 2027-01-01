@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
 public import Mathlib.Analysis.InnerProductSpace.l2Space
-public import TauCeti.Analysis.Normed.Lp.MapCLM
+import TauCeti.Analysis.Normed.Lp.MapCLM
 public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
 public import TauCeti.RepresentationTheory.Continuous.WithLpProd
+import TauCeti.Analysis.Normed.Lp.Basic
 
 /-!
 # Hilbert direct sums of unitary representations

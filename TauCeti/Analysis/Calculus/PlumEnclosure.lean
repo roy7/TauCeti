@@ -18,6 +18,7 @@ import TauCeti.Analysis.Fredholm.CompactPerturbation
 import TauCeti.Analysis.NonlinearEquations.RadiiPolynomial
 import TauCeti.Analysis.Normed.Operator.Banach
 import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Plum's existence and enclosure theorem

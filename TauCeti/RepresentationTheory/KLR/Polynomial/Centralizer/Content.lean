@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Content.Basic
-public import TauCeti.RepresentationTheory.KLR.Polynomial.Centralizer.Basic
+import TauCeti.RepresentationTheory.KLR.Polynomial.Centralizer.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The commutant on fixed-content polynomial families

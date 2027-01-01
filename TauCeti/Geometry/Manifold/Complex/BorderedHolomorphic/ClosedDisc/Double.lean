@@ -7,8 +7,15 @@ module
 
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.ClosedDisc
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.SchottkyDouble.Basic
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Moebius
-public import TauCeti.Topology.Constructions.DoubleAlong.EulerCharacteristic
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Moebius
+import TauCeti.Topology.Constructions.DoubleAlong.EulerCharacteristic
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.ClosedBall
+import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+import TauCeti.Topology.CWComplex.Classical.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+public import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # The Schottky double of the closed disc is the Riemann sphere

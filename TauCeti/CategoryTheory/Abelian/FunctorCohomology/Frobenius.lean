@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.Ring.Frobenius
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Elements
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Elements
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.TestRing
 
 /-!

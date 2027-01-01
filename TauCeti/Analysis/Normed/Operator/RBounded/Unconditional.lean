@@ -12,6 +12,7 @@ import TauCeti.Analysis.Normed.Operator.RBounded.Algebra
 import TauCeti.Analysis.Normed.Operator.RBounded.Diagonal
 import TauCeti.MeasureTheory.Integral.OddSymmetric
 import TauCeti.Probability.RandomSums.Norm.Diagonal
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Operator families from unconditional decompositions

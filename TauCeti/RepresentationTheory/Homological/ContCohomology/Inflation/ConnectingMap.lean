@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Comparison
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Comparison
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Invariants
+public import TauCeti.Topology.Algebra.GroupAction.FixedPoints
 
 /-!
 # Inflation and the connecting maps of continuous cohomology

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.ApproximateUnit
-public import TauCeti.Analysis.Normed.Algebra.Derivation.Basic
-public import TauCeti.Analysis.Normed.Module.Essential
+import TauCeti.Analysis.Normed.Algebra.Derivation.Basic
+import TauCeti.Analysis.Normed.Module.Essential
 import TauCeti.Topology.ApproximateUnit
+public import TauCeti.Analysis.Normed.Module.Dual.Bimodule
+public import TauCeti.Topology.Algebra.Module.Essential
 
 /-!
 # Essential-module reductions for bounded derivations

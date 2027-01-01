@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ShortExact
-public import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
+import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The dévissage induction principle for finite discrete modules

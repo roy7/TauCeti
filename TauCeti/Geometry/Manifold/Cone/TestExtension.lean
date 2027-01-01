@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Cone
-public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Analysis.Normed.Group.CompactSupport
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Extension.Basic
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Ambient realization of product tests on a cone

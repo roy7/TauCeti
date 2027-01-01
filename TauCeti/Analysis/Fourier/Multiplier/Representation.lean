@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Multiplier.ScalarL1
-public import TauCeti.Analysis.Fourier.ComplexMeasure.Uniqueness
+import TauCeti.Analysis.Fourier.Multiplier.ScalarL1
+import TauCeti.Analysis.Fourier.ComplexMeasure.Uniqueness
 import TauCeti.Analysis.Fourier.Multiplier.Measure
 import TauCeti.Analysis.Fourier.Multiplier.Translation
 import TauCeti.Analysis.Fourier.IntegrableUniqueness
 import TauCeti.Analysis.Distribution.SchwartzSpace.Gaussian
 import TauCeti.MeasureTheory.Function.Lp.Convolution.Representation
 import TauCeti.Analysis.Fourier.Multiplier.OperatorNorm
+public import TauCeti.Analysis.Fourier.ComplexMeasure.Basic
+public import TauCeti.Analysis.Fourier.Multiplier.Basic
+import TauCeti.Analysis.Fourier.Multiplier.Extension
+import TauCeti.Analysis.Fourier.Continuous
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Representing scalar L¹ Fourier multipliers by complex measures

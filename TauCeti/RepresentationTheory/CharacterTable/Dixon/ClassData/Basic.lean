@@ -9,6 +9,9 @@ public import TauCeti.GroupTheory.ClassEquation
 public import TauCeti.GroupTheory.Subgroup.Centralizer
 public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.MultiplicationMatrix
 import Mathlib.Data.List.GetD
+public import TauCeti.Algebra.Group.Conj
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.GroupTheory.OrderOfElement.Basic
 
 /-!
 # Executable conjugacy-class data

@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.UMD.Basic
-public import TauCeti.Probability.Martingale.PaleyWalsh.Steinhaus
-public import TauCeti.Probability.Martingale.PaleyWalsh.FiniteModel
+import TauCeti.Probability.Martingale.PaleyWalsh.Steinhaus
+import TauCeti.Probability.Martingale.PaleyWalsh.FiniteModel
 import TauCeti.MeasureTheory.Function.AEStronglyMeasurable
 import TauCeti.MeasureTheory.Function.Lp.Iterated
+public import TauCeti.Probability.Martingale.BinaryModel
+import TauCeti.Probability.Martingale.PaleyWalsh.Cube
+public import TauCeti.Analysis.Normed.Module.SteinhausSum.Basic
 
 /-!
 # Upper Steinhaus estimates on Paley–Walsh cubes

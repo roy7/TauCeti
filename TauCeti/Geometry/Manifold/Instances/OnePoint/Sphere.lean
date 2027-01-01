@@ -15,6 +15,9 @@ import TauCeti.Analysis.InnerProductSpace.Sphere.Stereographic
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.RiemannSphere
 import TauCeti.Geometry.Manifold.Orientation.Pullback
 import TauCeti.Geometry.Manifold.Riemannian.Sphere.Stereographic
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Riemann sphere is the round sphere

@@ -9,6 +9,7 @@ public import TauCeti.Analysis.CStarAlgebra.Extension.Ext.Basic
 public import TauCeti.Analysis.CStarAlgebra.Toeplitz.Basic
 import TauCeti.Analysis.CStarAlgebra.Extension.Ext.KTheory
 import TauCeti.Analysis.CStarAlgebra.Toeplitz.KTheory
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The class of the Toeplitz extension in the Ext monoid

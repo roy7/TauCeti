@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
-public import TauCeti.Probability.RandomSums.Duality
+import TauCeti.Probability.RandomSums.Duality
 public import TauCeti.Probability.Distributions.Rademacher.Basic
 import TauCeti.Analysis.Normed.Lp.Dual.Family
 import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Optimal dual cotype bounds

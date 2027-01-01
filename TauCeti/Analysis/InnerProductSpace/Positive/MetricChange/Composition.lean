@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Basic
+import TauCeti.Analysis.InnerProductSpace.Dual
 
 /-!
 # Composition of metric-change transports

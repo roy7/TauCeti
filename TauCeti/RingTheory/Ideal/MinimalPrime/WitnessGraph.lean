@@ -13,6 +13,7 @@ import TauCeti.Logic.Relation
 import TauCeti.RingTheory.Ideal.MinimalPrime.Basic
 import TauCeti.RingTheory.KrullDimension.Quotient
 import TauCeti.RingTheory.Spectrum.Prime.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Connecting minimal primes through prescribed points

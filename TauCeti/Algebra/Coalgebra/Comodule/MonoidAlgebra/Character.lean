@@ -6,15 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Basis
-public import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
+import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
 public import TauCeti.Algebra.Coalgebra.Comodule.GroupLike
-public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Dual
+import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Dual
 public import TauCeti.Algebra.Coalgebra.Comodule.Product
-public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
+import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
+import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Quotient
 import TauCeti.LinearAlgebra.Exact
+public import TauCeti.Algebra.Coalgebra.Comodule.Dual
+public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 
 /-!
 # Formal characters of comodules over a monoid algebra

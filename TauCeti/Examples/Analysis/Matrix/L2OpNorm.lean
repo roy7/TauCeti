@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.Matrix.EuclideanLin
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
+public import Mathlib.Analysis.CStarAlgebra.Matrix
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # An exact five-dimensional Euclidean operator norm

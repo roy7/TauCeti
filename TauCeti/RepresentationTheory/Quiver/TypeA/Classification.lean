@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.TypeA.Interval
-public import TauCeti.RepresentationTheory.Quiver.Reflection.Uniqueness
-public import TauCeti.RepresentationTheory.Quiver.TypeA.EulerForm
+import TauCeti.RepresentationTheory.Quiver.Reflection.Uniqueness
+import TauCeti.RepresentationTheory.Quiver.TypeA.EulerForm
+import TauCeti.RepresentationTheory.Quiver.Reflection.Root
+public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
 
 /-!
 # The indecomposable representations of a linearly oriented type-A quiver

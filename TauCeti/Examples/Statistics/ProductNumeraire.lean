@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Bernoulli
-public import TauCeti.Statistics.EValue.Product
+import TauCeti.Statistics.EValue.Product
 public import TauCeti.Topology.UnitInterval.Quarter
 import TauCeti.Probability.Distributions.Bernoulli.Basic
 import TauCeti.Topology.UnitInterval.Half

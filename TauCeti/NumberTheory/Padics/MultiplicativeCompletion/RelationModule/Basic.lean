@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Reciprocity
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.RelationModule.Topology
+import TauCeti.Topology.Algebra.Group.Profinite.Free.RelationModule.Topology
+import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Topology
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.RelationModule.Basic
 
 /-!
 # Relation-module maps on arithmetic extension kernels

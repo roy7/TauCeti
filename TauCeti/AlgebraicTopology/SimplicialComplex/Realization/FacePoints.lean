@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Subcomplex
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Realizing precomplexes inside the full simplex

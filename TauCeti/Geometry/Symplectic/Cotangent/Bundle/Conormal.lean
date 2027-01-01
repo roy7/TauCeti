@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Conormal.Subbundl
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
 public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Basic
 public import TauCeti.Geometry.Symplectic.Lagrangian.Exact
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Liouville form on conormal covectors and the conormal Lagrangian subbundle

@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Coordinates
 import TauCeti.AlgebraicGeometry.LineBundle.HomogeneousCoordinates.Dense
 import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Theta evaluation of sections

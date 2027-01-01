@@ -8,7 +8,8 @@ module
 public import Mathlib.RepresentationTheory.Invariants
 public import TauCeti.MeasureTheory.Measure.CompactOpensAddContent.Pushforward
 public import TauCeti.RepresentationTheory.Smooth.CompactSupport
-public import TauCeti.Topology.Algebra.Group.CompactOpens
+import TauCeti.Topology.Algebra.Group.CompactOpens
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Translation of distributions and invariant distributions

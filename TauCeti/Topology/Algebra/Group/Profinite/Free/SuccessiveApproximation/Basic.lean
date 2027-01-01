@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.BasisModification.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Comparison
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Comparison
 import TauCeti.Algebra.Group.Subgroup.Congruence
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentralSeries
+import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Basic
 
 /-!
 # Successive approximation of a relator by basis modifications

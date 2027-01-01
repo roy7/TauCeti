@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Euclidean.Angle.Oriented.Rotation
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LinearLift
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Lift
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LinearLift
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Lift
+public import TauCeti.Geometry.Symplectic.Cotangent.InnerProduct
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
+public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.ModelSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples: cotangent lifts of a dilation of the line and of a rotation of the plane

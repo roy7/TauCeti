@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Airy.Scorer.Basic
+import TauCeti.Analysis.SpecialFunctions.Airy.Scorer.Basic
 import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.Analysis.Normed.Ring.Basic
@@ -13,6 +13,7 @@ import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Values
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.MeasureTheory.Integral.Exp.Decay
 import TauCeti.MeasureTheory.Integral.Exp.PowerDecay
+public import TauCeti.Analysis.SpecialFunctions.Airy.Basic
 
 /-!
 # Bleistein's identity for the Airy-type ray integral

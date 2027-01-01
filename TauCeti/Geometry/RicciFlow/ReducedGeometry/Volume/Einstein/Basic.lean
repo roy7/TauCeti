@@ -6,10 +6,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Einstein
-public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.Rescale
+import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.Rescale
 import Mathlib.Analysis.SpecialFunctions.Log.ENNRealLogExp
 import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
 import Mathlib.Topology.Connected.Clopen
+public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.Basic
 
 /-!
 # Reduced volume of shrinking Einstein flows

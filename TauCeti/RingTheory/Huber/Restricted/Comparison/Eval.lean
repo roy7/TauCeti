@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
 public import TauCeti.RingTheory.Huber.WeightedEval.Completion
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.BoundedEval
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Norm-bounded evaluation under the unit-radius Gauss comparison

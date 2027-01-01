@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.LittlewoodPaley.HomogeneousSobolev
-public import TauCeti.Analysis.PDE.Wave.TimeExponentTwo
+import TauCeti.Analysis.Fourier.LittlewoodPaley.HomogeneousSobolev
+import TauCeti.Analysis.PDE.Wave.TimeExponentTwo
 import TauCeti.Analysis.Fourier.LittlewoodPaley
 import TauCeti.Analysis.PDE.Wave.Sobolev.Strichartz
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm
+import TauCeti.Analysis.PDE.Wave.Endpoint
+public import TauCeti.Analysis.PDE.Wave.Energy
+public import TauCeti.Analysis.Sobolev.Homogeneous.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Strichartz estimates for the wave equation with the homogeneous Sobolev seminorm

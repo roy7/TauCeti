@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Divisible.Basic
-public import TauCeti.GroupTheory.Complement.Retraction
+import TauCeti.GroupTheory.Complement.Retraction
 
 import Mathlib.Algebra.Category.Grp.Injective
 import TauCeti.Algebra.Group.Prod

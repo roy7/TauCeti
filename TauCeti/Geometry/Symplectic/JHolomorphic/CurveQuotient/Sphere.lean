@@ -5,16 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.GenusZero
-public import TauCeti.Analysis.Complex.RiemannSurface.Genus
-public import TauCeti.Geometry.Symplectic.JHolomorphic.CurveQuotient.Normalization
+import TauCeti.Analysis.Complex.RiemannSurface.Divisor.GenusZero
+import TauCeti.Analysis.Complex.RiemannSurface.Genus
+import TauCeti.Geometry.Symplectic.JHolomorphic.CurveQuotient.Normalization
 public import TauCeti.Geometry.Symplectic.JHolomorphic.CurveQuotient.RiemannSurface
-public import TauCeti.Geometry.Symplectic.JHolomorphic.SomewhereInjective
+import TauCeti.Geometry.Symplectic.JHolomorphic.SomewhereInjective
 public import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.Regularity
 import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Duality
 import TauCeti.Analysis.Complex.RiemannSurface.Ramification
 import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
 import TauCeti.Geometry.Symplectic.JHolomorphic.CurveQuotient.Pseudoholomorphic
+import TauCeti.Analysis.Complex.RiemannSurface.SomewhereInjective
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.SimpleSphere
+public import TauCeti.Geometry.Manifold.MFDeriv.InjectivePoint
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Simple spheres and the degree of the coincident-branch quotient

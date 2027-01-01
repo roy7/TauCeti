@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.UqSl2.LocallyFinite
+import TauCeti.QuantumGroups.UqSl2.LocallyFinite
+import TauCeti.QuantumGroups.UqSl2.CompleteReducibility
+public import TauCeti.QuantumGroups.UqSl2.LadderModule.Basic
+public import TauCeti.RingTheory.Finiteness.LocallyFinite
+import TauCeti.RingTheory.Semisimple.IsotypicTensor
 
 
 /-!

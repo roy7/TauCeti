@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Sites.Limits
-public import TauCeti.CategoryTheory.Limits.Preserves.Shapes.SingleObj
+import TauCeti.CategoryTheory.Limits.Preserves.Shapes.SingleObj
 public import TauCeti.Topology.Sheaves.Cech.Supports
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Linear
+public import Mathlib.CategoryTheory.SingleObj
 
 /-!
 # Čech cohomology commutes with invariants of a finite group of invertible order

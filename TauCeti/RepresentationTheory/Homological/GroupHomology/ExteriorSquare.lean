@@ -18,6 +18,7 @@ import TauCeti.GroupTheory.LocallyFinite
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.BilinearLift
 import TauCeti.RepresentationTheory.Homological.GroupHomology.DirectedUnion
+import TauCeti.LinearAlgebra.ExteriorPower.Square
 
 /-!
 # The exterior square and the Schur multiplier of a commutative group

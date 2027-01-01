@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Harmonic
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.LocalModel
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.LocalModel
 import TauCeti.Analysis.Calculus.InverseFunctionTheorem.Submanifold
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Exponential.CentralPart
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.CenterProjection
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.Lp
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.Cohomology
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Action
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.BesselPotential.Smooth
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The local model of connections, with the central part as a coordinate

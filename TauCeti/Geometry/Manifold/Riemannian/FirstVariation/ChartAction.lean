@@ -8,7 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.MovingMetric
 public import TauCeti.Analysis.Calculus.Variational.QuadraticAction.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
 
 /-!

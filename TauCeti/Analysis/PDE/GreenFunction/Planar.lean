@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Basic
-public import TauCeti.Analysis.Complex.Conformal.PseudoHyperbolic
+import TauCeti.Analysis.Complex.Conformal.PseudoHyperbolic
 import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Gradient
+import TauCeti.Analysis.Complex.Basic
 
 /-!
 # The Green kernel of the planar unit disk

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.StoppedValue.Basic
+import TauCeti.Probability.Process.StoppedValue.Basic
 import TauCeti.Probability.Process.StoppingApproximation
 import TauCeti.MeasureTheory.Integral.Indicator
+public import Mathlib.Probability.Process.Stopping
 
 /-!
 # Passing a fixed conditional law to a stopping time

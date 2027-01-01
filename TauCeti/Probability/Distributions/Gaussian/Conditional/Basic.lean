@@ -5,11 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Affine
-public import TauCeti.Analysis.Matrix.SchurComplement
+import TauCeti.Probability.Distributions.Gaussian.Affine
+import TauCeti.Analysis.Matrix.SchurComplement
 public import Mathlib.Probability.Kernel.CondDistrib
 
 import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Independence
+public import TauCeti.Analysis.Matrix.CovariancePseudoInverse
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.Matrix.Block
+import Mathlib.LinearAlgebra.Matrix.SchurComplement
 
 /-!
 # Conditional multivariate Gaussian distributions

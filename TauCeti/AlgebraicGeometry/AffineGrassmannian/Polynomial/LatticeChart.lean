@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ProjectiveLattice.Bounded
-public import TauCeti.AlgebraicGeometry.Grassmannian.StableLocus.Projective
+import TauCeti.Algebra.Module.ProjectiveLattice.Bounded
+import TauCeti.AlgebraicGeometry.Grassmannian.StableLocus.Projective
 public import TauCeti.RingTheory.AffineGrassmannian.Polynomial.Window
 import TauCeti.RingTheory.Polynomial.TensorProduct
+public import TauCeti.AlgebraicGeometry.Grassmannian.StableLocus.VaryingRank
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
+import Mathlib.LinearAlgebra.ExteriorPower.Basis
 
 /-!
 # Charts for lattices with poles bounded by a monic polynomial

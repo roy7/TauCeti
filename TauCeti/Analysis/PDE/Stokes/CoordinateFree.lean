@@ -13,6 +13,7 @@ import Mathlib.Analysis.Calculus.FDeriv.Mul
 import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.InnerProductSpace.Trace.FDeriv
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The coordinate-free Stokes stress

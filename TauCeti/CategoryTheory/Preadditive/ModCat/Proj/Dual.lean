@@ -12,6 +12,9 @@ import Mathlib.CategoryTheory.Limits.Shapes.Opposites.Products
 import Mathlib.CategoryTheory.MorphismProperty.Retract
 import TauCeti.CategoryTheory.Limits.Preserves.NatTrans
 import TauCeti.CategoryTheory.Preadditive.Opposite
+import TauCeti.CategoryTheory.Preadditive.Mat.Karoubi
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 
 /-!
 # Duality of finitely generated projective modules

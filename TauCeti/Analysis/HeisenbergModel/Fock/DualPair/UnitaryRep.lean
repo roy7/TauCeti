@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.Highest
+import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.Highest
 public import TauCeti.RepresentationTheory.DiscreteSeries.Unitary.HilbertCompletion
+public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.Basic
+public import TauCeti.Analysis.HeisenbergModel.Fock.PolynomialVector
+public import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.DualPair
+import TauCeti.Algebra.Lie.GeneralLinear.Basic
 
 /-!
 # The two factors of the pair action as unitary representations

@@ -19,6 +19,7 @@ import TauCeti.InformationTheory.LabelEntropy.WeakConvergence
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.MeasureTheory.Measure.SmallPartition
 import TauCeti.Topology.MetricSpace.Bounded
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
 
 /-!
 # Invariant measures bound topological pressure from above

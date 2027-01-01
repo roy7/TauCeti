@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.Holder
-public import TauCeti.Analysis.Sobolev.VectorD1p.Embedding
-public import TauCeti.Analysis.Sobolev.WeakDeriv.PointwiseNorm
+import TauCeti.Analysis.Sobolev.VectorD1p.Embedding
+import TauCeti.Analysis.Sobolev.WeakDeriv.PointwiseNorm
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Measure.Restrict
+public import TauCeti.Analysis.Sobolev.VectorD1p.Basic
+public import Mathlib.Analysis.FunctionalSpaces.SobolevInequality
 
 /-!
 # The covariant derivative on the homogeneous Sobolev space

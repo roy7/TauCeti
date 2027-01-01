@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.FunctionalSpaces.SobolevInequality
-public import TauCeti.Analysis.Sobolev.Embedding
+import TauCeti.Analysis.Sobolev.Embedding
 public import TauCeti.Analysis.Sobolev.GraphStep.Basic
 import TauCeti.Analysis.Sobolev.GraphStep.Density
 import TauCeti.MeasureTheory.Function.LpSeminorm.Restrict
 import TauCeti.MeasureTheory.Measure.Restrict
+import TauCeti.Data.ENNReal.Holder
 
 /-!
 # The Sobolev embedding of vector-valued `W^{1,p}`

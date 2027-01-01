@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Wirtinger.Basic
-public import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
+import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 
 /-!
 # Planar Wirtinger derivatives on Schwartz space

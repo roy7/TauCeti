@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.HolomorphicGauge
+import TauCeti.Analysis.Complex.CauchyRiemann.HolomorphicGauge
+import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Kernel sections in an integrating frame

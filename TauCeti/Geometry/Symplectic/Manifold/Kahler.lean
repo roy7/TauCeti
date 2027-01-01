@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
-public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pullback
-public import TauCeti.Geometry.Symplectic.Manifold.Nijenhuis.Pullback
-public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import TauCeti.Geometry.Symplectic.Manifold.Nijenhuis.Pullback
+import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 public import TauCeti.Geometry.Symplectic.Standard.Compatible
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Kähler condition on the real carrier

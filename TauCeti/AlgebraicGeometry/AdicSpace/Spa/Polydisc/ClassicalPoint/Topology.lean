@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.Eval
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.Eval
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basic
 public import Mathlib.Topology.Baire.CompleteMetrizable
 
 import Mathlib.Topology.Homeomorph.Lemmas
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.Basic
+import TauCeti.RingTheory.Huber.Normed
+import TauCeti.Topology.Algebra.IsUniformGroup.Subring
 
 /-!
 # The subspace topology on the rational points of a closed polydisc

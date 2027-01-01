@@ -6,7 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents
-public import TauCeti.NumberTheory.Real.GoldenRatio
+import TauCeti.NumberTheory.Real.GoldenRatio
+public import Mathlib.NumberTheory.Real.GoldenRatio
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Hurwitz's theorem for three consecutive convergents

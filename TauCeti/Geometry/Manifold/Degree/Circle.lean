@@ -18,6 +18,8 @@ import TauCeti.Geometry.Manifold.Algebra.LieGroup
 import TauCeti.Geometry.Manifold.Degree.Global
 import TauCeti.Geometry.Sphere.Connected
 import TauCeti.Topology.Homotopy.Homotopic.With
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import TauCeti.Analysis.Complex.Circle.Basic
 
 /-!
 # The mapping degree on the circle and reconciliation with `Circle.degree`

@@ -5,14 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.EulerCharacteristic.FiniteSupport
-public import TauCeti.AlgebraicGeometry.Modules.InternalHom.FinitePresentation
-public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
+import TauCeti.AlgebraicGeometry.Cohomology.EulerCharacteristic.FiniteSupport
+import TauCeti.AlgebraicGeometry.Modules.InternalHom.FinitePresentation
+import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
 public import TauCeti.AlgebraicGeometry.VectorBundle.Rank
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Cokernels
 import TauCeti.AlgebraicGeometry.Modules.Stalk.Exact
 import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
 import TauCeti.RingTheory.FittingIdeal.Length
+import TauCeti.AlgebraicGeometry.Modules.InternalHom.Quasicoherent
+public import TauCeti.AlgebraicGeometry.Cohomology.EulerCharacteristic
+import TauCeti.RingTheory.FittingIdeal.Determinant
+import TauCeti.AlgebraicGeometry.Modules.FiniteType
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+public import TauCeti.AlgebraicGeometry.Modules.Stalk
+public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Cokernel lengths and duals of vector bundles

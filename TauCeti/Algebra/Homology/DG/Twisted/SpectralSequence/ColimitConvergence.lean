@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.Convergence
-public import TauCeti.Algebra.Homology.DG.Twisted.FirstPage
-public import TauCeti.Algebra.Homology.SpectralObject.PageHomology
+import TauCeti.Algebra.Homology.DG.Twisted.FirstPage
+import TauCeti.Algebra.Homology.SpectralObject.PageHomology
 public import TauCeti.CategoryTheory.Limits.ColimitOfEpi
 import Mathlib.Data.Fintype.Order
 import TauCeti.Algebra.Homology.DG.Twisted.DirectLimit.Vanishing
+public import TauCeti.Algebra.Homology.SpectralSequence.NextPage
+import TauCeti.Algebra.Homology.ShortComplex.FunctorCategory
 
 /-!
 # Convergence of the colimit index spectral sequence under condition (B)

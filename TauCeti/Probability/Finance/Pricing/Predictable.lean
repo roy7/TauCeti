@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.Predictable.Basic
+import TauCeti.Probability.Process.Predictable.Basic
 public import Mathlib.Analysis.Calculus.Deriv.Basic
+public import Mathlib.Probability.Process.Predictable
 
 /-!
 # Predictable representatives of classical delta hedges

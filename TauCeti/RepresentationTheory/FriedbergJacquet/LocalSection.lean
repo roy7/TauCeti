@@ -9,10 +9,13 @@ public import Mathlib.Analysis.Analytic.Linear
 public import Mathlib.Analysis.Calculus.FDeriv.Defs
 public import Mathlib.Analysis.Normed.Ring.Units
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Continuous
-public import TauCeti.RepresentationTheory.FriedbergJacquet.ContractionTorsor
+import TauCeti.RepresentationTheory.FriedbergJacquet.ContractionTorsor
 import Mathlib.Analysis.Calculus.FDeriv.Bilinear
 import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
 import TauCeti.Analysis.Analytic.Inverse
+public import TauCeti.RepresentationTheory.FriedbergJacquet.SymmetricRepresentation
+public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Twist
+import Mathlib.Analysis.Analytic.Constructions
 
 /-!
 # Local analytic sections of the contraction torsor

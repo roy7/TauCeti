@@ -6,11 +6,12 @@ Authors: √2, Codex
 module
 
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.AllDegrees
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Connecting.LowDegree
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Connecting.LowDegree
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Connecting.GroupHomology
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.LongExactSequence
+import TauCeti.RepresentationTheory.Homological.GroupHomology.LongExactSequence
 
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Connecting.GroupCohomology
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Corestriction and connecting maps in every Tate degree

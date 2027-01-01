@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.WhiteNoise.Walsh.Basic
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 import TauCeti.Probability.WhiteNoise.Walsh.Existence
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Walsh integral of a deterministic integrand

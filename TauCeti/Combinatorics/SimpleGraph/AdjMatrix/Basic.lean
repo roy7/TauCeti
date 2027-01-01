@@ -16,7 +16,8 @@ import TauCeti.Combinatorics.SimpleGraph.Finite
 
 import TauCeti.Combinatorics.SimpleGraph.Counting
 import TauCeti.Combinatorics.SimpleGraph.Degree
-public import TauCeti.Combinatorics.SimpleGraph.Sum
+import TauCeti.Combinatorics.SimpleGraph.Sum
+public import Mathlib.Combinatorics.SimpleGraph.Sum
 
 /-!
 # The adjacency, degree and Laplacian matrices

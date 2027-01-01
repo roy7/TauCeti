@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.DirectSum.Complement
-public import TauCeti.RepresentationTheory.Invariants
+import TauCeti.LinearAlgebra.DirectSum.Complement
+import TauCeti.RepresentationTheory.Invariants
+public import Mathlib.RepresentationTheory.Basic
+public import Mathlib.Algebra.DirectSum.Decomposition
 
 /-!
 # Homogeneous invariant complements

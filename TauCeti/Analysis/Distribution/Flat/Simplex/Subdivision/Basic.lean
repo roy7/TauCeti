@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Distribution.Flat.Simplex.Subdivision.AffineChain
 import TauCeti.Analysis.Distribution.TestFunction.Cone
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Subdivision preserves the oriented simplex current

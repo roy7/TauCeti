@@ -7,8 +7,8 @@ module
 
 public import Mathlib.RingTheory.Filtration
 public import Mathlib.RingTheory.Ideal.Pointwise
-public import TauCeti.Algebra.Group.Subgroup.FiniteFiltration
-public import TauCeti.Algebra.Ring.Action.End
+import TauCeti.Algebra.Group.Subgroup.FiniteFiltration
+import TauCeti.Algebra.Ring.Action.End
 
 /-!
 # The ramification groups of an ideal

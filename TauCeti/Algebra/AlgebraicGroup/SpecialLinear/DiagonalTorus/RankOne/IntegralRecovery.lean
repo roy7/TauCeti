@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.RankOne.Recognition
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.RankOne.Recognition
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.IntegralRecovery
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Standard.TensorPower.Basic
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.Coroot
 
 /-!
 # Integral models of `SL₂` recognized on their special fibre

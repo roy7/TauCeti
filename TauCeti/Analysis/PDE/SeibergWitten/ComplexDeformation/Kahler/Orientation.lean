@@ -9,6 +9,10 @@ public import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.HomologyOrie
 public import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.Kahler.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.Cons
 import TauCeti.LinearAlgebra.TensorProduct.Separation
+import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.Orientation
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.HodgeTheorem
+public import TauCeti.Geometry.Manifold.DeRham.DegreeZero
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The canonical homology orientation of a closed Kähler surface

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.ChainMap
-public import TauCeti.KnotTheory.Grid.Commutation.Disjoint.Sum
-public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Disjoint
+import TauCeti.KnotTheory.Grid.Commutation.ChainMap
+import TauCeti.KnotTheory.Grid.Commutation.Disjoint.Sum
+import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Disjoint
+public import TauCeti.KnotTheory.Grid.Commutation.Disjoint.Basic
+public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Decomposition
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Reducing the commutation chain-map equation to overlapping domains

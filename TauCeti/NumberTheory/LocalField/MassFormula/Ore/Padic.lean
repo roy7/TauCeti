@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.MassFormula.Ore.Basic
-public import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.LocalField.MassFormula.Ore.Basic
+import TauCeti.NumberTheory.LocalField.Padic
 import TauCeti.Data.Nat.Interval
 import TauCeti.NumberTheory.Padics.PadicVal.Basic
+public import TauCeti.RingTheory.Polynomial.Eisenstein.Ore
+public import Mathlib.NumberTheory.Padics.LocalField
+public import TauCeti.RingTheory.Valuation.ValuativeRel.ValueGroup
 
 /-!
 # Ore admissibility and coefficient depths over `ℚ_[p]`

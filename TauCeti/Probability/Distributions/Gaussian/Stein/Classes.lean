@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 public import Mathlib.Probability.CDF
 public import TauCeti.Probability.Cdf.KolmogorovDist
-public import TauCeti.Probability.Distributions.Gaussian.Stein.Solution
+import TauCeti.Probability.Distributions.Gaussian.Stein.Solution
 
 import Mathlib.MeasureTheory.Measure.Regular
 import Mathlib.Probability.ConditionalProbability
@@ -21,6 +21,8 @@ import TauCeti.Probability.Cdf
 import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Distributions.Gaussian.Cdf
 import TauCeti.Probability.Distributions.Gaussian.Stein.Bounds
+public import Mathlib.Probability.Distributions.Gaussian.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Stein classes for the total variation and Kolmogorov distances to a normal law

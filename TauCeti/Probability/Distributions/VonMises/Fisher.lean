@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Uniform.Sphere.Circle
+import TauCeti.Probability.Distributions.Uniform.Sphere.Circle
 public import TauCeti.Probability.Distributions.VonMises.Basic
 public import TauCeti.Probability.Distributions.VonMisesFisher.Basic
 
 import TauCeti.MeasureTheory.Measure.Tilted
+public import TauCeti.Geometry.Euclidean.Circle
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Von Mises laws as planar von Mises–Fisher laws

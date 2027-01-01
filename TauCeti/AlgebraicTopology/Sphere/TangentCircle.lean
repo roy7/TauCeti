@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Sphere
-public import TauCeti.AlgebraicTopology.Sphere.Equator
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Sphere
+import TauCeti.AlgebraicTopology.Sphere.Equator
 public import TauCeti.Geometry.Sphere.TangentCircle
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.UnitInterval
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
 
 /-!
 # Sweeping a sphere by circles tangent to a direction

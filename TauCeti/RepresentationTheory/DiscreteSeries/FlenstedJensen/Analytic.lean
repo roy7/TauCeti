@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.DiscreteSeries.FlenstedJensen
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.CompactPart
 import TauCeti.Analysis.Matrix.Normed
 import TauCeti.RepresentationTheory.DiscreteSeries.FlenstedJensen.Splitting
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
 
 /-!
 # Flensted-Jensen's function is analytic along analytic families in the unitary group

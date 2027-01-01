@@ -16,6 +16,11 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.SubschemeMap
 import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
 import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.Smooth
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+public import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
+import TauCeti.Topology.KrullDimension.Basic
 
 /-!
 # Quasi-finite subschemes of smooth relative curves

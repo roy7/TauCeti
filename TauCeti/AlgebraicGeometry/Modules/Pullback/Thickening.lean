@@ -12,6 +12,7 @@ import TauCeti.Algebra.Module.Projective.Lift
 import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
 import TauCeti.AlgebraicGeometry.Modules.Stalk.Iso
 import TauCeti.AlgebraicGeometry.Morphisms.Thickening
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Pullback of modules to a nilpotent closed subscheme

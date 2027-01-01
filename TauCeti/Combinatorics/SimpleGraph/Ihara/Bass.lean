@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
-public import TauCeti.Combinatorics.SimpleGraph.Dart.Matrix
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
+import TauCeti.Combinatorics.SimpleGraph.Dart.Matrix
 public import TauCeti.Combinatorics.SimpleGraph.Hashimoto
 import Mathlib.Combinatorics.SimpleGraph.DegreeSum
 import TauCeti.Algebra.Polynomial.XPow.Regular

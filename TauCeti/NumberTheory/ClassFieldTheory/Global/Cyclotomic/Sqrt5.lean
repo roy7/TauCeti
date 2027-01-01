@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Cyclotomic.Prime
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Cyclotomic.Prime
 import TauCeti.FieldTheory.Galois.SquareRoot.Basic
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 import TauCeti.GroupTheory.Abelianization.Basic
@@ -15,6 +15,8 @@ import TauCeti.NumberTheory.NumberField.Cyclotomic.Subfields
 import TauCeti.NumberTheory.NumberField.Frobenius
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Frobenius
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Global Artin symbols in `ℚ(√5)` and in the fifth cyclotomic field

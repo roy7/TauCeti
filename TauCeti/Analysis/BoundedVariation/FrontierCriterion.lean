@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.DeGiorgi
+import TauCeti.Analysis.BoundedVariation.DeGiorgi
 import TauCeti.Analysis.BoundedVariation.Ball
 import TauCeti.Analysis.BoundedVariation.Submodularity
 import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.MeasureTheory.Measure.Haar.Hausdorff.Frontier
 import TauCeti.MeasureTheory.Measure.Hausdorff.BallCover
+public import TauCeti.Analysis.BoundedVariation.Perimeter
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # Finite perimeter from a frontier of finite Hausdorff measure

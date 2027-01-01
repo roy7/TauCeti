@@ -12,6 +12,10 @@ import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.CondensedFamily
 import TauCeti.Topology.Algebra.Group.DenseRange
 import TauCeti.Topology.Algebra.Group.LocallyConstant
 import TauCeti.Topology.Algebra.Ring.Compact
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Extending L-parameters from a dense subgroup

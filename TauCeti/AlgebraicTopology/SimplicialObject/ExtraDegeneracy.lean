@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Algebra.Homology.SingleHomology
 public import Mathlib.AlgebraicTopology.ExtraDegeneracy
-public import TauCeti.Algebra.Homology.ModuleCat.QuasiIso
-public import TauCeti.AlgebraicTopology.DoldKan.ModuleCat
+import TauCeti.Algebra.Homology.ModuleCat.QuasiIso
+import TauCeti.AlgebraicTopology.DoldKan.ModuleCat
+public import Mathlib.Algebra.Homology.QuasiIso
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Augmented simplicial modules with an extra degeneracy on underlying sets

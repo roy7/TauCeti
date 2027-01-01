@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.Basic
-public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Congruence.Basic
-public import TauCeti.Algebra.AlgebraicGroup.SpecialOrthogonal.Smooth
+import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Congruence.Basic
+import TauCeti.Algebra.AlgebraicGroup.SpecialOrthogonal.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.Basic
+public import TauCeti.Algebra.AlgebraicGroup.SpecialOrthogonal.Basic
+public import Mathlib.RingTheory.Smooth.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # `SO_l^J` and the special orthogonal group of the identity form

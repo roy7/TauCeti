@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.End.MonodromyFiltration.Basic
+import TauCeti.LinearAlgebra.End.MonodromyFiltration.Basic
 public import TauCeti.NumberTheory.GaloisRepresentation.LocalMonodromyDatum
 public import TauCeti.NumberTheory.WeilNumber.GradedPure
 public import TauCeti.RepresentationTheory.Exp.Monodromy
 public import TauCeti.RingTheory.Nilpotent.Log
-public import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
+import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
+import Mathlib.RingTheory.PiTensorProduct
 
 /-!
 # Weight–monodromy purity relative to a local monodromy datum

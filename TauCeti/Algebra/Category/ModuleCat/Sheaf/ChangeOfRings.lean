@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 public import Mathlib.CategoryTheory.Sites.Adjunction
-public import TauCeti.CategoryTheory.Sites.Limits
-public import TauCeti.CategoryTheory.Sites.Preadditive
-public import TauCeti.CategoryTheory.Sites.Whiskering
+import TauCeti.CategoryTheory.Sites.Limits
+import TauCeti.CategoryTheory.Sites.Preadditive
+import TauCeti.CategoryTheory.Sites.Whiskering
 
 /-!
 # Restriction of scalars for sheaves of modules

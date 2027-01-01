@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Internal
+import TauCeti.Algebra.Module.GradedModule.Internal
 public import TauCeti.Algebra.Ring.NegOnePow
-public import TauCeti.LinearAlgebra.Graded.ExtendByZero
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Grading
-public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
-public import TauCeti.RingTheory.TwoSidedIdeal.Homogeneous
+import TauCeti.LinearAlgebra.Graded.ExtendByZero
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Grading
+import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
+import TauCeti.RingTheory.TwoSidedIdeal.Homogeneous
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Basis
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Isomorphism
+public import TauCeti.RingTheory.GradedAlgebra.Quotient
+public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 
 /-!
 # The zigzag relations are homogeneous and the induced grading

@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 public import TauCeti.LinearAlgebra.Matrix.NonBacktracking
-public import TauCeti.Probability.RandomMatrix.SampleCovariance.Trace.Word
+import TauCeti.Probability.RandomMatrix.SampleCovariance.Trace.Word
 import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
@@ -16,6 +16,10 @@ import TauCeti.Combinatorics.TraceWord.Bipartite.NonBacktracking
 import TauCeti.Data.Matrix.Block
 import TauCeti.LinearAlgebra.Matrix.Block
 import TauCeti.Probability.RandomMatrix.SpectralMoment.Extremes
+import Mathlib.Probability.Moments.Variance
+public import Mathlib.Probability.Independence.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Expected non-backtracking bipartite trace words

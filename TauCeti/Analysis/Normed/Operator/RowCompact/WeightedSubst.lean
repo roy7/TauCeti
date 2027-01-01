@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.RowCompact.PrModule
-public import TauCeti.Analysis.Normed.Operator.RowCompact.RestrictedRadius
+import TauCeti.Analysis.Normed.Operator.RowCompact.RestrictedRadius
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.WeightedSubst
 import Mathlib.Topology.WithTopology
 import TauCeti.Analysis.SpecificLimits.MonomialWeight
 import TauCeti.RingTheory.MvPowerSeries.NormCoeff
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Radius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Row compactness of weighted substitution operators

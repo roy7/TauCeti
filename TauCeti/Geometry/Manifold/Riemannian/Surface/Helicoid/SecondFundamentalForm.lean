@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Riemannian.Surface.Helicoid.Basic
 public import TauCeti.Analysis.InnerProductSpace.SecondFundamentalForm
 import Mathlib.Analysis.Calculus.FDeriv.WithLp
 import TauCeti.Analysis.InnerProductSpace.RangeProjection
+import TauCeti.Analysis.Calculus.SecondDerivative
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 
 /-!
 # The second fundamental form of a helicoid

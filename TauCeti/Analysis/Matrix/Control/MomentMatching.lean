@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.LinearAlgebra.Matrix.Control.MomentMatching
+import TauCeti.LinearAlgebra.Matrix.Control.MomentMatching
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Tactic.Module
 import TauCeti.Analysis.Calculus.Deriv.Matrix
 import TauCeti.Topology.Algebra.Module.Matrix
 import TauCeti.Topology.Instances.Matrix
+public import TauCeti.LinearAlgebra.Matrix.Krylov
+public import TauCeti.LinearAlgebra.Matrix.Control.TransferFunction
 
 /-!
 # Matching transfer-function moments by Krylov projection

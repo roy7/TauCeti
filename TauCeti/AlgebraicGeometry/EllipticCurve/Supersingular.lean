@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.VariableChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.VariableChange
 -- Proof-only: torsion is transported along an additive equivalence.
 import TauCeti.Algebra.Module.Torsion.Basic
 -- Proof-only: an extension of an algebraically closed field adds no torsion.
@@ -17,6 +17,7 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.AlgClo
 import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.Roots
 -- Proof-only: an elliptic curve over an algebraically closed field has a rational affine point.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.IsAlgClosed
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
 
 /-!
 # Supersingular and ordinary Weierstrass curves

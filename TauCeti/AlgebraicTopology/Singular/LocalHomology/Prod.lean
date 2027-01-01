@@ -5,14 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Kunneth.Excisive
-public import TauCeti.AlgebraicTopology.Singular.Kunneth.Basic
+import TauCeti.AlgebraicTopology.Singular.Kunneth.Basic
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.RelativeFundamentalClass
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Sphere
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.TopHomology
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Sphere
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.TopHomology
 import TauCeti.Algebra.Category.ModuleCat.End
 import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
 import TauCeti.Algebra.Homology.PrincipalIdealRing
@@ -20,6 +20,7 @@ import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cross.Basic
 import TauCeti.CategoryTheory.GradedObject.Monoidal
 import TauCeti.Geometry.Manifold.Instances.TopCatSphere
 import Mathlib.RingTheory.PicardGroup
+import TauCeti.Algebra.Module.Equiv.SpanSingleton
 
 /-!
 # The fundamental class of a product of manifolds

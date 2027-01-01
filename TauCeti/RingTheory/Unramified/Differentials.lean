@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Unramified.Locus
 public import Mathlib.RingTheory.Kaehler.Basic
-public import TauCeti.RingTheory.Finiteness.Nakayama.Basic
+import TauCeti.RingTheory.Finiteness.Nakayama.Basic
 
 /-!
 # Differential criteria for unramifiedness

@@ -5,12 +5,15 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.LinearAlgebra.AffineSpace.Transverse
-public import TauCeti.Geometry.ScatteringDiagram.Path.Generic
+import TauCeti.LinearAlgebra.AffineSpace.Transverse
+import TauCeti.Geometry.ScatteringDiagram.Path.Generic
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.Basic
 public import Mathlib.Analysis.Convex.PathConnected
-public import TauCeti.Combinatorics.Quiver.Prefunctor
+import TauCeti.Combinatorics.Quiver.Prefunctor
 public import Mathlib.Topology.LocallyConstant.Basic
+public import TauCeti.Geometry.ScatteringDiagram.SingularSupport
+import TauCeti.Analysis.Convex.Intrinsic
+public import Mathlib.Combinatorics.Quiver.Path.Vertices
 
 /-!
 # Admissible polygonal paths through wall families

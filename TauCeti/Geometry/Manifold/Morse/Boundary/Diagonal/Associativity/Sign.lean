@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Transverse
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Integral
-public import TauCeti.Geometry.Manifold.Morse.Stable.Frame
-public import TauCeti.LinearAlgebra.Orientation.LinearMapSign
-public import TauCeti.LinearAlgebra.Orientation.Prod
+import TauCeti.Geometry.Manifold.Morse.Stable.Frame
+import TauCeti.LinearAlgebra.Orientation.LinearMapSign
+import TauCeti.LinearAlgebra.Orientation.Prod
 import TauCeti.Data.Set.Card
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Signs of rigid metric flow trees

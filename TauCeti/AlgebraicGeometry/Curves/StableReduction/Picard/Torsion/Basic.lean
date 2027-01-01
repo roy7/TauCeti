@@ -8,9 +8,10 @@ module
 public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.FieldTheory.Finiteness
 public import Mathlib.GroupTheory.FiniteAbelian.Basic
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Picard.Rank
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.Picard.Rank
 import TauCeti.Algebra.Module.Submodule.Finite
 import TauCeti.Algebra.Module.Torsion.ZMod
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Picard.Basic
 
 /-!
 # Prime torsion for a numerical type

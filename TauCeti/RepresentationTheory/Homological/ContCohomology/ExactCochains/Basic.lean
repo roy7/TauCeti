@@ -8,10 +8,12 @@ module
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ShortExact
 import TauCeti.RepresentationTheory.Continuous.TopRep.KernelCokernel
 import TauCeti.Topology.Algebra.Group.Profinite.Section
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Short exact sequences of canonical continuous cochains

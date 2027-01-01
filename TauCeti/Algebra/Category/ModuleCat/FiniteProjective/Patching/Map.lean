@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Patching
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Preadditive
 public import TauCeti.RingTheory.Pullback
+public import TauCeti.Algebra.Ring.Opposite
 
 /-!
 # Milnor patching and maps of squares

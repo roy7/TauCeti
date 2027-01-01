@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.AddCircle
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Cross
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.AddCircle
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Cross
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Homological
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
-public import TauCeti.Geometry.Manifold.Orientation.Prod
+import TauCeti.Geometry.Manifold.Orientation.Prod
 
 import TauCeti.Topology.Algebra.Module.Equiv.Prod
+public import TauCeti.Geometry.Manifold.Orientation.AddCircle
+public import TauCeti.AlgebraicTopology.Singular.AddCircle
+import TauCeti.LinearAlgebra.Orientation.Basic
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Homological orientations of products of smooth oriented manifolds

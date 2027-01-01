@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.Hom
-public import TauCeti.Geometry.Symplectic.Cayley.Bundle.Basic
+import TauCeti.Geometry.Symplectic.Cayley.Bundle.Basic
+public import TauCeti.Geometry.Symplectic.Cayley.Smooth
 
 /-!
 # Smoothness of the Cayley path expression on endomorphism bundles

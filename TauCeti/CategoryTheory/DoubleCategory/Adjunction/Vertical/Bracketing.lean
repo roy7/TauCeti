@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Boundary
-public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Vertical.Bicategory
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Boundary
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Vertical.Bicategory
 public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Vertical.Right
 public import TauCeti.CategoryTheory.Bicategory.Path.Bracketing
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Vertical.Pasting
 
 /-!
 # Rebracketing vertical boundaries of adjunction squares

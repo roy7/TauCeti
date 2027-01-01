@@ -11,6 +11,8 @@ public import TauCeti.Analysis.Contour.Residue.Basic
 import TauCeti.Analysis.Contour.Cauchy.Rectangle
 import TauCeti.Analysis.Contour.Residue.Theorem
 import TauCeti.Topology.MetricSpace.SeparatedBalls
+import TauCeti.Analysis.Complex.Rectangle
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The residue theorem on a rectangle and U-shaped contour shifts

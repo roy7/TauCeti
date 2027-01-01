@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.ContinuityOfRoots.Basic
+import TauCeti.Analysis.Polynomial.ContinuityOfRoots.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Data.Multiset.Rel
 import TauCeti.Topology.MetricSpace.SeparatedBalls
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.Analysis.Normed.Field.Basic
+public import Mathlib.Topology.MetricSpace.ProperSpace
 
 /-!
 # Constant number of roots in a set along a connected family

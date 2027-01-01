@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.LocalExtr.Basic
-public import TauCeti.LinearAlgebra.Matrix.Rank.Pencil
+import TauCeti.LinearAlgebra.Matrix.Rank.Pencil
 import Mathlib.Analysis.Calculus.LocalExtr.LineDeriv
 import TauCeti.Analysis.Calculus.FDeriv.Norm
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # The Lefschetz–Whitehead rank estimate

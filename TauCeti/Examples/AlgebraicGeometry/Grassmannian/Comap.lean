@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Grassmannian.Comap
 
 import TauCeti.Algebra.DualNumber.Basic
+public import Mathlib.Basic.FunLike.Basic
 
 /-!
 # Checks for quotient incidence embeddings

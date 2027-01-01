@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Fiber
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Limits
-public import TauCeti.CategoryTheory.Extensive
+import TauCeti.AlgebraicGeometry.FiniteEtale.Limits
+import TauCeti.CategoryTheory.Extensive
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Exactness of base change and of geometric fibre functors

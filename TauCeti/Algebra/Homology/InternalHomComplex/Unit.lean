@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Linear.Yoneda
 public import TauCeti.Algebra.Homology.CochainComplex.TensorUnit
 public import TauCeti.Algebra.Homology.InternalHomComplex.Basic
-public import TauCeti.Algebra.Homology.LinearHomComplex.Basic
+import TauCeti.Algebra.Homology.LinearHomComplex.Basic
 
 /-!
 # The internal Hom complex represents the Hom complex

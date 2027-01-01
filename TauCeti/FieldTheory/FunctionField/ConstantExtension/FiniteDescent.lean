@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Algebraic
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Algebraic
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
 
 /-!
 # Finite descent in an algebraic constant extension

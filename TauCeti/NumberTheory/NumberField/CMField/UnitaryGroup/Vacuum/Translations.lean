@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Fin.Sum
+import TauCeti.Data.Fin.Sum
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Combination
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralAfter
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.SchwartzBruhat.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 
 /-!

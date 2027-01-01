@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.HopfAlgebra.Integral.WoronowiczCharacter
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Constructions
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Product
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Convolution
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Constructions
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Product
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Convolution
 import TauCeti.Algebra.Coalgebra.Comodule.Unitary.Basic
 import TauCeti.Algebra.HopfAlgebra.Integral.CompactType
 import TauCeti.LinearAlgebra.Matrix.Kronecker.Basic
 import Mathlib.Analysis.Complex.Order
 import Mathlib.LinearAlgebra.Matrix.PosDef
+public import TauCeti.Algebra.Coalgebra.Comodule.Product
+public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
 
 /-!
 # Woronowicz matrices of finite corepresentations

@@ -11,6 +11,7 @@ public import TauCeti.Analysis.Matrix.Normed
 public import TauCeti.Geometry.Manifold.RegularValue
 import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Jacobi's formula on a manifold

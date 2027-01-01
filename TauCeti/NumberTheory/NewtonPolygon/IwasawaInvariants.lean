@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Sequence.Face
-public import TauCeti.Data.ENat.Map
+import TauCeti.Analysis.Convex.Sequence.Face
+import TauCeti.Data.ENat.Map
 public import TauCeti.NumberTheory.NewtonPolygon.Basic
 public import TauCeti.RingTheory.PowerSeries.Weierstrass.DiscreteValuationRing
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The μ- and λ-invariants as Newton polygon data

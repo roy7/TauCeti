@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Frobenius
-public import TauCeti.LinearAlgebra.RootSystem.Isogeny.Special
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Frobenius
+import TauCeti.LinearAlgebra.RootSystem.Isogeny.Special
+public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.LinearMap
 
 /-!
 # Special root-datum isogenies on split tori

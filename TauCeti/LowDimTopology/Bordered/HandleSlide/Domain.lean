@@ -10,6 +10,7 @@ public import TauCeti.LowDimTopology.Bordered.HandleSlide
 import TauCeti.GroupTheory.Perm.Cycle.Invariant
 import TauCeti.GroupTheory.Perm.PermCongr
 import TauCeti.Logic.Equiv.Sum
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Domains, periodic domains and admissibility after a bordered handle slide

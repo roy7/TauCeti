@@ -9,6 +9,9 @@ public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive
 public import TauCeti.Algebra.AlgebraicGroup.Representation.GeometricSemisimplePoint
 import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive.FiniteSubgroup
 import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.BaseChange
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.FiniteStability
 
 /-!
 # Geometric points of linearly reductive groups in positive characteristic are semisimple

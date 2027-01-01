@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.ConstantCoefficient.CauchyProblem
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Freezing
+import TauCeti.Analysis.PDE.Parabolic.Holder.ConstantCoefficient.CauchyProblem
+import TauCeti.Analysis.PDE.Parabolic.Holder.Freezing
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Operator
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Trace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The parabolic Schauder estimate for maps of small support

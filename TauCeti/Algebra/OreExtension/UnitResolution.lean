@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
-public import TauCeti.Algebra.Homology.Ext.Presentation
+import TauCeti.Algebra.Homology.Ext.Presentation
 public import TauCeti.Algebra.OreExtension.SkewModule
 import Mathlib.Algebra.Category.ModuleCat.Projective
 import Mathlib.Algebra.Ring.GeomSum

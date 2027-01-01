@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.Convex.Combination
 public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
-public import TauCeti.Geometry.Manifold.Riemannian.Basic
-public import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Topology.Algebra.Module.BilinearForm
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 
 /-!
 # Finite means of smooth bundle metrics

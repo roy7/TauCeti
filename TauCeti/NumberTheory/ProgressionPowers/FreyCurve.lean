@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.FreyCurve.Basic
 public import TauCeti.NumberTheory.ProgressionPowers.Basic
 import TauCeti.Data.Nat.Prime.Basic
 import TauCeti.NumberTheory.Padics.PadicVal.Rat
+import TauCeti.NumberTheory.Padics.PadicVal.Int
 
 /-!
 # The Frey curve of a progression triple

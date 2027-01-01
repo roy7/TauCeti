@@ -15,6 +15,10 @@ import Mathlib.Topology.Algebra.ClopenNhdofOne
 import TauCeti.GroupTheory.Index.Basic
 import TauCeti.GroupTheory.Index.Coatom
 import TauCeti.GroupTheory.PGroup.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Maximal open subgroups of pro-`p` groups

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.BlockWeight
-public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Equivariant
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Equivariant
 import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Borel
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Borel
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Normalizer
+public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Basic
+public import Mathlib.CategoryTheory.Monoidal.Mod
 
 /-!
 # Equivariant morphisms between partial flag varieties of `GLₙ₊₁`

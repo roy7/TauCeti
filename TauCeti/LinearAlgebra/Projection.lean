@@ -9,7 +9,7 @@ public import Mathlib.Algebra.DirectSum.Module
 public import Mathlib.Algebra.Exact.Basic
 public import Mathlib.LinearAlgebra.FixedSubmodule
 public import Mathlib.LinearAlgebra.Projection
-public import TauCeti.Order.SupIndep
+import TauCeti.Order.SupIndep
 import TauCeti.LinearAlgebra.LinearMap.Comp
 
 /-!

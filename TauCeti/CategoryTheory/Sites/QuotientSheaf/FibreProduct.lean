@@ -8,9 +8,10 @@ module
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Section
 import TauCeti.CategoryTheory.MorphismProperty.Limits
 import TauCeti.CategoryTheory.Sites.Canonical
-public import TauCeti.CategoryTheory.Sites.EpiMono
+import TauCeti.CategoryTheory.Sites.EpiMono
 public import TauCeti.CategoryTheory.Sites.QuotientSheaf.Map
-public import TauCeti.CategoryTheory.Sites.QuotientSheaf.Represented
+import TauCeti.CategoryTheory.Sites.QuotientSheaf.Represented
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Fibre products of quotient sheaves from compatible presentations

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.MayerVietoris
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.MayerVietoris
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
 
 /-!
 # Local homology of finite unions of convex sets in a chart

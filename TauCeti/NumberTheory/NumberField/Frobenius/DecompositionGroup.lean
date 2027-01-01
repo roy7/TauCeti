@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Finite.Basic
-public import TauCeti.NumberTheory.NumberField.Frobenius
-public import TauCeti.NumberTheory.RamificationInertia.Galois
+import TauCeti.NumberTheory.NumberField.Frobenius
+import TauCeti.NumberTheory.RamificationInertia.Galois
 public import TauCeti.RingTheory.Ideal.RamificationGroup
+public import TauCeti.RingTheory.Frobenius
+public import Mathlib.RingTheory.RamificationInertia.Inertia
+public import Mathlib.NumberTheory.NumberField.Basic
+public import Mathlib.RingTheory.RamificationInertia.Ramification
+public import Mathlib.Algebra.CharZero.Infinite
 
 /-!
 # The Frobenius, the inertia subgroup, and the decomposition group

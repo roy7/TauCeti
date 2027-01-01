@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Parabolic
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.MatrixCoefficient
+public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight
+public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The dynamic parabolic and Levi as stabilizers

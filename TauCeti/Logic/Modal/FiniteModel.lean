@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Logic.Modal.Completeness
-public import TauCeti.Logic.Modal.FrameFiltration
+import TauCeti.Logic.Modal.Completeness
+import TauCeti.Logic.Modal.FrameFiltration
+import TauCeti.Logic.Modal.Soundness
+public import TauCeti.Logic.Modal.Derivability
+public import TauCeti.Logic.Modal.Semantics
+public import TauCeti.Logic.Modal.System
+public import Mathlib.Algebra.Group.Nat.Defs
 
 /-!
 # The finite model property of the six normal modal systems

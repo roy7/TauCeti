@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.LocalPrimitive.Basic
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 public import Mathlib.Topology.Sets.OpenCover
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Local primitives on an open cover

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.HilbertComplex.Laplacian
 public import TauCeti.LinearAlgebra.LinearPMap.PointSpectralSubspace
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint
+import TauCeti.LinearAlgebra.LinearPMap.Basic
 
 /-!
 # The spectral subcomplexes of a Hilbert complex

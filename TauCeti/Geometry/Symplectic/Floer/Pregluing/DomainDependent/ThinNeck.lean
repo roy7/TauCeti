@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.ThinNeck
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.ThinNeck
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.APriori
+public import TauCeti.Geometry.Symplectic.Floer.Action
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Thin necks of cylinders with domain-dependent data converging to a broken configuration

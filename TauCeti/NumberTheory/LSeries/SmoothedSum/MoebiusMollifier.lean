@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.DirichletCharacter.LFunction.MoebiusMollifier
-public import TauCeti.NumberTheory.LSeries.SmoothedSum.Basic
+import TauCeti.NumberTheory.LSeries.SmoothedSum.Basic
 import TauCeti.NumberTheory.LSeries.Twist
+import TauCeti.Analysis.MellinInversion
 
 /-!
 # The smoothed Dirichlet series of a Möbius-mollified L-function

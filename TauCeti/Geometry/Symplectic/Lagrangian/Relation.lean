@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
+import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
 public import TauCeti.LinearAlgebra.Submodule.Relation.FiberProduct
+public import TauCeti.Geometry.Symplectic.Prod.Basic
 
 /-!
 # Composition of linear Lagrangian relations

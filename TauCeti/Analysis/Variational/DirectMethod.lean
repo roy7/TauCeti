@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Filter.Extr
+import TauCeti.Order.Filter.Extr
 public import TauCeti.Analysis.Variational.BoundedSublevels
-public import TauCeti.Analysis.Normed.Module.DoubleDual
-public import TauCeti.Analysis.LocallyConvex.WeakSpace.Basic
+import TauCeti.Analysis.Normed.Module.DoubleDual
+import TauCeti.Analysis.LocallyConvex.WeakSpace.Basic
 public import Mathlib.Topology.Semicontinuity.Basic
+public import Mathlib.Analysis.Normed.Module.DoubleDual
+public import Mathlib.Analysis.Convex.Quasiconvex
 
 /-!
 # The direct method in the weak topology

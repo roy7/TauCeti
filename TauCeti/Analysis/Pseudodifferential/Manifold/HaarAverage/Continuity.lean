@@ -11,6 +11,7 @@ public import TauCeti.Geometry.Diffeomorphism.Group
 import TauCeti.Analysis.LocallyConvex.WithSeminorms
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.JointContinuity
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.TrivialLineBundle
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pushforwards of pseudodifferential operators by a compact group are jointly continuous

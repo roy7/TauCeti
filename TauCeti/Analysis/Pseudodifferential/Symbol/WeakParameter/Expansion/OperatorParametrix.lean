@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Expansion.Parametrix
-public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.OperatorParametrix
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.OperatorParametrix
+public import TauCeti.Analysis.Pseudodifferential.Sobolev
 
 /-!
 # The right parametrix of an expansion as an operator, in the weakly parametric calculus

@@ -6,12 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
-public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Invariant
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Automorphism
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Cyclic
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Quaternion
-public import TauCeti.Examples.RepresentationTheory.CharacterTable.Automorphism
-public import TauCeti.GroupTheory.GroupAction.FixedPoints
+import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Invariant
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Automorphism
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Cyclic
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Quaternion
+import TauCeti.Examples.RepresentationTheory.CharacterTable.Automorphism
+import TauCeti.GroupTheory.GroupAction.FixedPoints
 
 /-!
 # Checks for invariant irreducible characters

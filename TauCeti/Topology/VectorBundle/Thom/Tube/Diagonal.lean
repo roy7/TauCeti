@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Cap.DiagonalClass
+import TauCeti.AlgebraicTopology.Cohomology.Cap.DiagonalClass
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Homological
-public import TauCeti.Topology.VectorBundle.Thom.IntersectionPairing
+import TauCeti.Topology.VectorBundle.Thom.IntersectionPairing
+public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntersectionForm
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Topology.VectorBundle.Thom.Tube.Basic
 
 /-!
 # The Thom class of a tube around the diagonal

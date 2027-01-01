@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Shimura.ShimuraData.Cocharacter
 public import TauCeti.Geometry.Shimura.ShimuraData.Torus
 public import TauCeti.NumberTheory.NumberField.CMType.DeligneTorus.Cocharacter
 public import TauCeti.RingTheory.Etale.Reduced
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Shimura datum of a CM type

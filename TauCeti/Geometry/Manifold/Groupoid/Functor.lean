@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Groupoid.Examples
 public import TauCeti.Geometry.Manifold.Groupoid.Prod
 public import TauCeti.Topology.CategoryTheory.Functor.Continuous
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Smooth functors and smooth natural transformations of Lie groupoids

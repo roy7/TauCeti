@@ -6,10 +6,13 @@ Authors: Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Basic
-public import TauCeti.NumberTheory.LSeries.Summatory.CompensatedMellin
+import TauCeti.NumberTheory.LSeries.Summatory.CompensatedMellin
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import Mathlib.NumberTheory.AbelSummation
 import TauCeti.Algebra.BigOperators.Intervals
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The normalized first Riesz sum and the summatory error

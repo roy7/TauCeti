@@ -5,9 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.FiniteLength
+import TauCeti.Algebra.Category.GradedModuleCat.FiniteLength
 public import TauCeti.Algebra.Category.GradedModuleCat.SimpleFamily
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Shift
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Shift
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Basic
 
 /-!
 # Graded Euler-admissibility from simple modules

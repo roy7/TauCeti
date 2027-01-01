@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.Kaehler.DeRham.InverseCartier
 public import TauCeti.RingTheory.Kaehler.DualDerivation
 import TauCeti.Data.Multiset.Sort
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Coordinates
+public import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 
 /-!
 # The de Rham complex in coordinates

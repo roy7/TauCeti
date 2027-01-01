@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Current.DegreeZero
 public import TauCeti.Geometry.Manifold.Current.Mass
 import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
+import TauCeti.Geometry.Manifold.DifferentialForm.Continuity
+import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 
 /-!
 # Mass of the point current

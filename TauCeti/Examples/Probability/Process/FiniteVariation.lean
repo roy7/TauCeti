@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Process.IntegrableVariation
 import TauCeti.Probability.Process.Filtration.TruncTop
+import TauCeti.Probability.Process.Stopping
 
 /-!
 # Examples: finite, locally integrable and integrable variation are different

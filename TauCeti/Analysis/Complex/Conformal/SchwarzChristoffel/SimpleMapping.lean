@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.MultipleEnds.BoundarySheet
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.SimpleBoundary
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.MultipleEnds.BoundarySheet
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.SimpleBoundary
 import TauCeti.Order.Interval.Finite
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Compactification
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Schwarz--Christoffel map of a simple polygon

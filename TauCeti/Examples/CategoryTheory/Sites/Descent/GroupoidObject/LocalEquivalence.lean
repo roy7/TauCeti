@@ -6,6 +6,28 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient.Classifying
+import TauCeti.CategoryTheory.Sites.GroupoidObject.ActionHom
+public import TauCeti.CategoryTheory.Sites.GroupoidObject.Restriction
+import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient.LocalEquivalence
+import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.FullyFaithful
+import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe.Composition
+import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.TwoFiberProduct
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.Equivalence
+import TauCeti.CategoryTheory.Sites.Descent.Gerbe.LocalCovers
+import TauCeti.CategoryTheory.Sites.Descent.Over
+import TauCeti.CategoryTheory.Comma.Over.IteratedSlice
+import TauCeti.CategoryTheory.Sites.CoverPreserving
+import TauCeti.CategoryTheory.Sites.Descent.LocalImage
+import TauCeti.CategoryTheory.Sites.Descent.TwoFiberProduct
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Equivalence
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Groupoid
+import TauCeti.CategoryTheory.Sites.Precoverage
+import TauCeti.CategoryTheory.Aut.Conjugation
+import TauCeti.CategoryTheory.Center.Basic
+import TauCeti.CategoryTheory.Sites.Sieves.Basic
+import TauCeti.CategoryTheory.Endomorphism
+import TauCeti.CategoryTheory.Sites.LocallyBijective
 
 /-!
 # The quotient stack of a quotient group

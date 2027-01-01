@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Height
+import TauCeti.Order.Height
 public import Mathlib.Data.Finset.Card
 public import Mathlib.Order.Interval.Set.Defs
 import Mathlib.Order.Preorder.Finite
+public import Mathlib.Order.Height
 
 /-!
 # Marked points in a partially ordered family

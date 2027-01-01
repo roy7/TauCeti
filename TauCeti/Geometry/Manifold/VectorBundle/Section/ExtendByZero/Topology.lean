@@ -8,8 +8,12 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.ExtendByZero
 public import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.SmulLeft
-public import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
+import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Restriction
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
+public import TauCeti.Topology.FiberBundle.Pullback.Atlas
 
 /-!
 # Open extension of native bundle tests

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.Limit.Basic
-public import TauCeti.AlgebraicTopology.Quasicategory.Slice
-public import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Join
-public import TauCeti.AlgebraicTopology.SimplicialSet.Join.IteratedSlice
-public import TauCeti.AlgebraicTopology.SimplicialSet.Join.Pushout
+import TauCeti.AlgebraicTopology.Quasicategory.Slice
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Join
+import TauCeti.AlgebraicTopology.SimplicialSet.Join.IteratedSlice
+import TauCeti.AlgebraicTopology.SimplicialSet.Join.Pushout
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Lift
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Slice
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Cylinder
 
 /-!
 # Colimits across a pushout of shapes

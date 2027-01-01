@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.AtiyahBott.Kuranishi
+import TauCeti.Geometry.Symplectic.AtiyahBott.Kuranishi
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.LocalModel
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.SliceQuotient
+public import TauCeti.Geometry.Symplectic.AtiyahBott.StabilizerMoment
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.Kuranishi
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.Coulomb.Kuranishi
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Exterior
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Action
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The zero-level stabilizer quotient and the local gauge quotient

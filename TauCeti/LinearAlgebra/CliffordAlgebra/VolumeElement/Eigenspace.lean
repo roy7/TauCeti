@@ -21,6 +21,7 @@ import TauCeti.LinearAlgebra.Eigenspace.Anticommute
 import TauCeti.LinearAlgebra.Eigenspace.Separation
 import TauCeti.LinearAlgebra.Eigenspace.Transport
 import TauCeti.RingTheory.Morita.Eigenspace
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The chirality decomposition of a complex Clifford module

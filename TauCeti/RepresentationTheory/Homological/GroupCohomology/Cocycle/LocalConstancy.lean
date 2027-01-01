@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.R
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Selmer.Cohomology
 
 import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.LocallyConstant
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Local constancy of Ribet cocycles

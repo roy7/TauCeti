@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologySequenceLemmas
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
 public import TauCeti.Algebra.Homology.TotalComplex.AcyclicAssembly
-public import TauCeti.CategoryTheory.GradedObject.Monoidal
+import TauCeti.CategoryTheory.GradedObject.Monoidal
 import TauCeti.Algebra.Homology.TotalComplex.Basic
+import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
+public import Mathlib.Algebra.Homology.HomotopyCategory.ShiftSequence
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
 
 /-!
 # Short exact sequences of total complexes under exact coproducts

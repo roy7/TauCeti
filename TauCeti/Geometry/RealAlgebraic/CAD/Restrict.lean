@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.CAD.Partition
-public import TauCeti.Geometry.RealAlgebraic.Stack.Map
+import TauCeti.Geometry.RealAlgebraic.CAD.Partition
+import TauCeti.Geometry.RealAlgebraic.Stack.Map
+public import TauCeti.Geometry.RealAlgebraic.CAD.Basic
 
 /-!
 # Restricting a cylindrical algebraic decomposition over a finer base

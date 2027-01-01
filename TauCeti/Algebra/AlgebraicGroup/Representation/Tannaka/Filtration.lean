@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Stabilizer
+import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Stabilizer
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.SubgroupFunctor
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Filtered and graded tensor automorphisms of scalar extension

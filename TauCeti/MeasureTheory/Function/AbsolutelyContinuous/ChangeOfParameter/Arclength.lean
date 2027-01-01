@@ -7,11 +7,16 @@ module
 
 public import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.ChangeOfParameter
 public import TauCeti.MeasureTheory.Function.MetricDerivative.Basic
-public import TauCeti.Topology.MetricSpace.Arclength.Basic
+import TauCeti.Topology.MetricSpace.Arclength.Basic
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import TauCeti.Analysis.Convex.Measure
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Basic
 import TauCeti.MeasureTheory.Function.MetricDerivative.ConstantSpeed
+import TauCeti.MeasureTheory.Function.MetricDerivative.Variation
+public import Mathlib.Analysis.ConstantSpeed
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Arc-length normalization of absolutely continuous curves

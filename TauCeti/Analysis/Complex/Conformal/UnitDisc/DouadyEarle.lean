@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Complex.Conformal.UnitDisc.ConformalBarycenter
 public import TauCeti.Analysis.Complex.Poisson.HarmonicMeasure
 import TauCeti.Analysis.Complex.Conformal.UnitDisc.Automorphism.HarmonicMeasure
 import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The interior Douady–Earle extension

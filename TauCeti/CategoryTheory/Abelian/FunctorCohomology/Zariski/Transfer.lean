@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Dense.Transfer
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Dense.Transfer
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Descent
 import TauCeti.Algebra.Homology.Ext.Transfer
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Transfer
 
 /-!
 # Zariski descent for the transfer quotient and injectivity of pullback

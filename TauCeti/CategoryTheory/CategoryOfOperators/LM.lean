@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.CategoryOfOperators.Assoc
+import TauCeti.CategoryTheory.FiberedCategory.HomLift
 
 /-!
 # The category of operators of the left module operad

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.ScatteringDiagram.KS.Basic
-public import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Word
+import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Word
 import TauCeti.Geometry.ScatteringDiagram.Path.PolyhedralComplex
 public import TauCeti.Geometry.ScatteringDiagram.FiniteWallDiagram.Basic
 

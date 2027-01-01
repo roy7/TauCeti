@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.AdmissibleData
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Host.FrameUnit
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Host.FrameUnit
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.Target.Gap
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SignedSpace
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SignedSpace
 import TauCeti.NumberTheory.NumberField.CMField.IntegralAdeleNorm
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
 
 /-!
 # Signed Hermitian spaces for descent in a theta-lift chain

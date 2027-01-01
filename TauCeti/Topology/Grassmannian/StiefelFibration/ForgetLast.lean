@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
-public import TauCeti.Topology.Algebra.GroupAction.Orbit.Trivialization
-public import TauCeti.Topology.FiberBundle.Empty
+import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
+import TauCeti.Topology.Algebra.GroupAction.Orbit.Trivialization
+import TauCeti.Topology.FiberBundle.Empty
 public import TauCeti.Topology.Grassmannian.ForgetLast
-public import TauCeti.Topology.Grassmannian.StiefelFibration.Unitary
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
-public import TauCeti.Topology.Homotopy.SerreFibration.TotalSpace
+import TauCeti.Topology.Grassmannian.StiefelFibration.Unitary
+import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
+import TauCeti.Topology.Homotopy.SerreFibration.TotalSpace
+import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Topology.Algebra.Star.Unitary
 
 /-!
 # The sphere bundles `V_(r+1)(𝕜^N) → V_r(𝕜^N)` and connectivity of Stiefel manifolds

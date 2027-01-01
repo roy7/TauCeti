@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Compactification.OnePoint.MultipleTransitivity
+import TauCeti.Topology.Compactification.OnePoint.MultipleTransitivity
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SpecialLinear
+public import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
 
 /-!
 # The cross ratio of four points of the projective line

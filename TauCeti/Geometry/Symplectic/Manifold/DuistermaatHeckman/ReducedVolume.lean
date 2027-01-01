@@ -6,13 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.MvPolynomial
-public import TauCeti.Geometry.Manifold.DeRham.Integration.WedgePow
-public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.ReducedSpace
-public import TauCeti.Geometry.Symplectic.Manifold.LiouvilleMeasure.Integral
-public import TauCeti.Geometry.Symplectic.Manifold.Volume.Polynomial
+import TauCeti.Geometry.Manifold.DeRham.Integration.WedgePow
+import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.ReducedSpace
+import TauCeti.Geometry.Symplectic.Manifold.LiouvilleMeasure.Integral
+import TauCeti.Geometry.Symplectic.Manifold.Volume.Polynomial
 
 import TauCeti.Topology.Connected.Basic
 import TauCeti.Topology.Maps.Proper.DualBasis
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Level.Flow
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient.Connection
+public import TauCeti.Geometry.Manifold.GroupAction.Quotient.Descent
+public import TauCeti.Geometry.Symplectic.Manifold.LiouvilleMeasure
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Manifold.DeRham.Map
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Reduced volumes are polynomial over a star-shaped set of regular values

@@ -21,6 +21,7 @@ import TauCeti.Geometry.Manifold.VectorField.Regularity
 import TauCeti.Topology.Algebra.Module.ComplexSmulI
 import TauCeti.Topology.Algebra.Module.Determinant
 import TauCeti.Topology.OpenPartialHomeomorph.Composition
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The almost complex structure of a complex manifold

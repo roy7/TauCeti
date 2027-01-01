@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Slicing.Basic
+import TauCeti.Analysis.BoundedVariation.Slicing.Basic
 import TauCeti.Analysis.BoundedVariation.Real
+import TauCeti.MeasureTheory.Measure.Lebesgue.OrthogonalSlices
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Null-measurability of noninterval sections

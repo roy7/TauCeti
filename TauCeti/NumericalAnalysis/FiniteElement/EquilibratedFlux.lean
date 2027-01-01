@@ -12,6 +12,12 @@ import TauCeti.Analysis.Convex.Measure
 import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.PayneWeinberger
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Guaranteed error bounds from fluxes equilibrated in cell means

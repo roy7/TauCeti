@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.Tower.AddCommGroup
 public import TauCeti.RepresentationTheory.RepresentationRing.Completion.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Towers of completed representation rings

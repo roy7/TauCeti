@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RealChart
+import TauCeti.Analysis.Complex.RealChart
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Cutoff
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping
 public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Analysis.Complex.Basic
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Chart
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The capped surface and its ends

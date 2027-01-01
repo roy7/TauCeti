@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Geometrically.Connected
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Exactness
+import TauCeti.AlgebraicGeometry.FiniteEtale.Exactness
 import Mathlib.CategoryTheory.Functor.ReflectsIso.Balanced
 import TauCeti.AlgebraicGeometry.FiniteEtale.MorphismProperty
 import TauCeti.AlgebraicGeometry.Pullback.Carrier
 import TauCeti.CategoryTheory.Functor.FullOfGraph
 import TauCeti.Topology.Connected.Clopen
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Fiber
+import TauCeti.AlgebraicGeometry.FiniteEtale.Limits
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Base change of finite étale schemes along geometrically connected morphisms

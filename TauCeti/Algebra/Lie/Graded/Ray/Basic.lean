@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Graded.Truncation
 public import TauCeti.Algebra.PositiveDegrees.Ray.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Lie subalgebras on supported rays

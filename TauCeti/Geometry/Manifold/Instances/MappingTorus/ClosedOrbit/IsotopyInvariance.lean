@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FixedPointIndex.Basic
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Perturbation
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Zeta
+import TauCeti.Geometry.Manifold.FixedPointIndex.Basic
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Perturbation
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Zeta
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.LoopClass
 import TauCeti.Dynamics.PeriodicPts.Finite
@@ -20,6 +20,16 @@ import TauCeti.RingTheory.NovikovSeries.OrbitZeta.Univariate
 import TauCeti.Topology.Homotopy.Homotopic.Iterate
 import TauCeti.Topology.Homotopy.LabelOpens
 import TauCeti.Topology.Homotopy.LocallyContractible
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Isotopy
+public import TauCeti.Geometry.Manifold.DeRham.MappingTorus
+public import TauCeti.RingTheory.NovikovSeries.OrbitZeta.Basic
+import TauCeti.RingTheory.NovikovSeries.ExpLog
+public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+import TauCeti.Topology.Instances.AddCircle.Loops
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Signed counts of closed orbits in each class of `H₁(Y_φ; ℤ)` do not depend on the perturbation

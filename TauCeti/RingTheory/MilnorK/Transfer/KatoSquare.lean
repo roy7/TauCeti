@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.PrimeToClosure
+import TauCeti.FieldTheory.PrimeToClosure
 public import TauCeti.RingTheory.MilnorK.Transfer.Tower
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.RatFunc
 import TauCeti.FieldTheory.IntermediateField.Adjoin.BaseChange
@@ -16,6 +16,12 @@ import TauCeti.RingTheory.AdjoinRoot.Minpoly
 import TauCeti.RingTheory.MilnorK.BassTate
 import TauCeti.RingTheory.MilnorK.Transfer.Residue.ConstantExtension
 import TauCeti.RingTheory.Polynomial.QuotientSpan
+public import TauCeti.FieldTheory.PExtension.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Kato's commuting square, and transfers over fields with extensions of `p`-power degree

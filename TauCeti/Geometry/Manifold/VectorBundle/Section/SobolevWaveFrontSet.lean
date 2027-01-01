@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.ChangeOfVariables
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.ChangeOfVariables
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet
 import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Localization
+public import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Sobolev wave front set of a functional on bundle tests

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.CappedOrbit
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Exchange.Limit
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Exchange.Limit
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Pullback
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Exchange
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Recentring
 
 /-!
 # The energy of the input-exchange family at its capped asymptotic orbits

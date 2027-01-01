@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.SingularValues
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.SpanProjection
 import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
 
 /-!
 # Projections onto spans of right singular vectors

@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Convex.ConvexSpace.CompactSpaceStdSimplex
-public import TauCeti.Analysis.Convex.StdSimplex.Faces
+import TauCeti.Analysis.Convex.StdSimplex.Faces
 import Mathlib.Algebra.Order.Group.Indicator
 import Mathlib.Geometry.Convex.ConvexSpace.Barycenter
 import Mathlib.Topology.Algebra.Ring.Real
 import Mathlib.Topology.Order.Compact
 import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
+public import TauCeti.Algebra.BigOperators.Finset.NormalizeWeights
+public import Mathlib.Analysis.Convex.Basic
 
 /-!
 # The probability simplex

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.WeylGroup
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.WeylGroup
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Numerator
 public import Mathlib.Algebra.BigOperators.Field
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.Basic
 
 /-!
 # The fixed-point sum of a Weyl numerator

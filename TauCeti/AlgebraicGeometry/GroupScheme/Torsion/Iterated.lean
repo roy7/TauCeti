@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Iterated torsion of commutative group schemes

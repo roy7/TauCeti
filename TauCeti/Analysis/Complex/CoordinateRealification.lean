@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Euclidean.Matrix
-public import TauCeti.Analysis.Normed.Module.Complexification
+import TauCeti.Analysis.Complex.Euclidean.Matrix
+import TauCeti.Analysis.Normed.Module.Complexification
 public import TauCeti.LinearAlgebra.Complex.Realification
 public import TauCeti.Topology.Algebra.Module.Equiv.Fin
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.Normed.Operator.NormedSpace
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Topology.Algebra.Module.Equiv.Pi
+public import TauCeti.Analysis.Complex.Euclidean.Space
+public import TauCeti.LinearAlgebra.Matrix.Realify
+public import TauCeti.LinearAlgebra.Pi
 
 /-!
 # Realification and complexification of complex and real coordinate operators

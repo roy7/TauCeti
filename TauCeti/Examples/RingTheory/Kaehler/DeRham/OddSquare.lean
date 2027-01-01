@@ -6,7 +6,7 @@ Authors: Fei Ren
 module
 
 public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
-public import TauCeti.Algebra.Homology.DG.Algebra.Defs
+import TauCeti.Algebra.Homology.DG.Algebra.Defs
 public import TauCeti.RingTheory.Kaehler.DeRham.Basic
 import Mathlib.Algebra.CharP.Two
 import TauCeti.Algebra.Ring.NegOnePow

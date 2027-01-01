@@ -9,6 +9,7 @@ public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Basic
 import Mathlib.Geometry.Manifold.Notation
 import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroOne.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The real Cauchy–Riemann operator of a connection

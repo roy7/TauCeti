@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Conj.OddOrder
-public import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
+import TauCeti.Algebra.Group.Conj.OddOrder
+import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
 import TauCeti.SetTheory.Cardinal.Finite
+public import TauCeti.RepresentationTheory.CharacterTable.Table
 
 /-!
 # Real conjugacy classes and inversion-invariant rows of the character table

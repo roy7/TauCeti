@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Basic
+import TauCeti.NumberTheory.NumberField.CMType.Reflex.Basic
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar
+public import TauCeti.NumberTheory.NumberField.CMType.Basic
+public import TauCeti.Algebra.Algebra.Hom.Rat
 
 /-!
 # The standard additive character in CM-type coordinates

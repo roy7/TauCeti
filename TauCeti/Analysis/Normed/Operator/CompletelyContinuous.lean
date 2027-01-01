@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Module.LinearMap.FiniteRank
 public import TauCeti.Analysis.Normed.Operator.RingOpNorm
 import TauCeti.Analysis.Normed.Operator.Surjective
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Completely continuous operators over a coefficient ring

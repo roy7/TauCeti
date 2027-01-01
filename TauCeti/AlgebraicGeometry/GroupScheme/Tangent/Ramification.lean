@@ -11,6 +11,7 @@ public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import TauCeti.AlgebraicGeometry.GroupScheme.Infinitesimal.Derivation
 import TauCeti.AlgebraicGeometry.TangentSpace.SplitSquareZero
 import TauCeti.AlgebraicGeometry.TangentSpace.NontrivialLift
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # Ramification of power maps on smooth group schemes

@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.ModelTransport.HalfSpace
-public import TauCeti.Geometry.Symplectic.Liouville.LinearAtInfinity
+import TauCeti.Geometry.Symplectic.Liouville.LinearAtInfinity
 public import TauCeti.Geometry.Symplectic.Liouville.Sector.Basic
 import TauCeti.Geometry.Symplectic.Liouville.CylindricalEnd
+public import TauCeti.Geometry.Symplectic.Liouville.Completion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Liouville sectors inside completed Liouville domains

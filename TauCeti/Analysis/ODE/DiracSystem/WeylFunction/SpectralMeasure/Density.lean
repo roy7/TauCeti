@@ -9,6 +9,8 @@ public import TauCeti.Analysis.ODE.DiracSystem.WeylFunction.SpectralMeasure
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Limit
 import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Fatou.Measure
 import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The densities of the spectral measures of a Dirac system

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.Additive
 public import Mathlib.Algebra.Homology.HomotopyCategory
-public import TauCeti.Algebra.Homology.HomotopyCategory.HomComplex.Tensor
+import TauCeti.Algebra.Homology.HomotopyCategory.HomComplex.Tensor
 public import TauCeti.Algebra.Homology.InternalHomComplex.Basic
 
 /-!

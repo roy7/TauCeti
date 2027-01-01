@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Winding.LocallyConstant
-public import TauCeti.Analysis.Contour.Winding.Vanishing
+import TauCeti.Analysis.Contour.Winding.LocallyConstant
+import TauCeti.Analysis.Contour.Winding.Vanishing
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
 
 /-!
 # The winding number on the unbounded component

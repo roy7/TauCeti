@@ -7,11 +7,15 @@ module
 
 public import TauCeti.Analysis.Matrix.Cartan.Closed.FiniteModel
 public import TauCeti.Analysis.Matrix.Polar.GLSymplectic
-public import TauCeti.Analysis.Matrix.SymplecticGroup.Connected
+import TauCeti.Analysis.Matrix.SymplecticGroup.Connected
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Adjoint.Matrix
-public import TauCeti.Topology.Algebra.SymplecticGroup
+import TauCeti.Topology.Algebra.SymplecticGroup
 import Mathlib.Topology.Maps.Proper.CompactlyGenerated
 import TauCeti.LinearAlgebra.Matrix.Trace.TransposeMul
+import TauCeti.Algebra.Lie.Symplectic.Killing
+import Mathlib.Topology.Covering.Quotient
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The adjoint model of the real symplectic group

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Neighborhood
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Neighborhood
 public import TauCeti.Topology.EuclideanNeighborhoodRetract
 public import TauCeti.Topology.Triangulable.Basic
 import Mathlib.Analysis.InnerProductSpace.PiL2
@@ -17,6 +17,9 @@ import TauCeti.Analysis.Convex.StdSimplex.Boundary
 import TauCeti.Geometry.Convex.ConvexSpace.Topology
 import TauCeti.Probability.Distributions.LogisticNormal.Chart
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.FacePoints
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Subcomplex
+import TauCeti.Topology.Algebra.NormalizeWeights
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Finite polyhedra and Euclidean neighbourhood retracts

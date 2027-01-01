@@ -11,6 +11,11 @@ import TauCeti.Geometry.Manifold.DeRham.Harmonic.PrescribedSelfDualPart
 import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Pairing
 import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Measure
 import TauCeti.Topology.Algebra.Affine.Span
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.SelfDual.Basic
+public import TauCeti.Geometry.Manifold.DeRham.Harmonic.Projection
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The self-dual harmonic projection and the wall of a class

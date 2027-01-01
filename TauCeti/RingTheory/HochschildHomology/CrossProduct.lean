@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialObject.HomologyCross
+import TauCeti.AlgebraicTopology.SimplicialObject.HomologyCross
 public import TauCeti.RingTheory.HochschildHomology.Shuffle
+public import TauCeti.Algebra.Homology.Monoidal.Homology.Cross
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The external product on Hochschild homology

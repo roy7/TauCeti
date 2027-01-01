@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.Quiver.Representation.Space
 public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import TauCeti.LinearAlgebra.LinearMap.FlagCompatible
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 
 /-!
 # Representations stabilizing a flag of graded subspaces

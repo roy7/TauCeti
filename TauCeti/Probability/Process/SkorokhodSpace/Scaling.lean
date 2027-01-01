@@ -10,6 +10,7 @@ public import TauCeti.Probability.Process.SkorokhodSpace.Lifetime
 
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
 import TauCeti.Topology.Order.Cadlag
+import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 
 /-!
 # Self-similar scaling of real càdlàg paths

@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.LinearPMap
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.HermitianSum
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.HermitianSum
+public import TauCeti.MeasureTheory.Function.LpSection.HermitianSum
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.DirectSum
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.L2
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Partial operators with Sobolev domains between orthogonal direct sums of bundles

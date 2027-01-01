@@ -8,7 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicAction
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RealCoordinates
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Multiplier
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Haar
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Haar
 import TauCeti.LinearAlgebra.Matrix.Diagonal
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
@@ -16,6 +16,8 @@ import TauCeti.MeasureTheory.Measure.Haar.DistribChar.FiniteProduct
 import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 import TauCeti.NumberTheory.NumberField.Countable
 import TauCeti.NumberTheory.NumberField.Global.Adeles.NormalizedHaar
+import TauCeti.MeasureTheory.Measure.Haar.DistribChar
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The adelic unitary group preserves Haar measure

@@ -7,11 +7,15 @@ module
 
 public import Mathlib.Topology.Homotopy.Contractible
 public import TauCeti.Geometry.Symplectic.Cayley.Contractible
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Topology
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Topology
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Polar
 public import TauCeti.Topology.UnitInterval
 import TauCeti.Topology.Homotopy.DeformationRetract
 import TauCeti.Topology.Homotopy.Homotopic.Rel
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Chart
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ContMDiff.Topology
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The spaces of tame and compatible almost complex structures are contractible

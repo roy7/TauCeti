@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Restriction
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Restriction
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.EulerCharacteristic
+public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Basic
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.Basic
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Over
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Twisting the surface intersection pairing by a Cartier curve

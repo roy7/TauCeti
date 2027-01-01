@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.FiberBundle.Pullback
+import TauCeti.Topology.FiberBundle.Pullback
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Reduction.Lift
 
 /-!

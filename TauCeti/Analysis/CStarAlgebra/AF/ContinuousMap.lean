@@ -10,6 +10,7 @@ public import Mathlib.Topology.ContinuousMap.StoneWeierstrass
 public import Mathlib.Analysis.CStarAlgebra.ContinuousMap
 public import Mathlib.Topology.PreorderRestrict
 import TauCeti.Topology.ContinuousMap.Finite
+import TauCeti.Algebra.Star.NonUnitalSubalgebra.Finite
 
 /-!
 # Continuous functions on a product of finite discrete spaces form an AF algebra

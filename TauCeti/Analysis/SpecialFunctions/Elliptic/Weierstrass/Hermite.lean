@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Liouville
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Liouville
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Zeta
 import TauCeti.Analysis.Contour.Residue.ChangeOfVariables
 import TauCeti.Analysis.Meromorphic.Order
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Order
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Function
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Parallelogram.Basic
+public import TauCeti.Analysis.Contour.Residue.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hermite's decomposition of elliptic functions

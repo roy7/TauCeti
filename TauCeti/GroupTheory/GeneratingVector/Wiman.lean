@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GeneratingVector.Cyclic
-public import TauCeti.GroupTheory.GeneratingVector.Hurwitz
-public import TauCeti.GroupTheory.GeneratingVector.Triangle
+import TauCeti.GroupTheory.GeneratingVector.Cyclic
+import TauCeti.GroupTheory.GeneratingVector.Hurwitz
+import TauCeti.GroupTheory.GeneratingVector.Triangle
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum.GCD
 import TauCeti.Data.Nat.GCD
 import TauCeti.GroupTheory.OrderOfElement.Basic
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
+public import TauCeti.GroupTheory.GeneratingVector.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Wiman bound

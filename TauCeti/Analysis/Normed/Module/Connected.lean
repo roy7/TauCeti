@@ -14,6 +14,7 @@ import Mathlib.Analysis.Normed.Module.Convex
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.LinearAlgebra.AffineSpace.Span
 import TauCeti.Topology.ConnectedComponents
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Connectedness of punctured balls, annuli and thickenings

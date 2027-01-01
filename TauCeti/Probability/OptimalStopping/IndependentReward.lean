@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Independence.Basic
-public import TauCeti.Probability.OptimalStopping.Optimality
+import TauCeti.Probability.OptimalStopping.Optimality
 import Mathlib.Probability.ConditionalExpectation
 import TauCeti.Probability.Process.StoppedValue.Basic
+public import TauCeti.Probability.OptimalStopping.SnellEnvelope
 
 /-!
 # Optimal stopping of independent rewards

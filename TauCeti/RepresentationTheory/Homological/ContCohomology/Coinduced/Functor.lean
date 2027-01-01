@@ -5,13 +5,14 @@ Authors: Claude, Codex
 -/
 module
 
-public import TauCeti.RepresentationTheory.Coinduced
+import TauCeti.RepresentationTheory.Coinduced
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Discrete
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Basic
 
 import all TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Discrete
 import TauCeti.RepresentationTheory.Continuous.TopRep.EqToHom
 import TauCeti.Topology.Algebra.GroupAction.Discrete
+public import Mathlib.RepresentationTheory.Coinduced
 
 /-!
 # Coinduction as a functor of smooth discrete representations

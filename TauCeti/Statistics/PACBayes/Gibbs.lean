@@ -6,9 +6,12 @@ Authors: Claude
 module
 
 public import Mathlib.MeasureTheory.Measure.Tilted
-public import TauCeti.Statistics.PACBayes.Catoni
+import TauCeti.Statistics.PACBayes.Catoni
 import TauCeti.InformationTheory.KullbackLeibler.Tilted
 import TauCeti.InformationTheory.KullbackLeibler.Variational
+import TauCeti.Statistics.PACBayes.Hoeffding
+public import TauCeti.Statistics.PACBayes.Risk
+public import Mathlib.InformationTheory.KullbackLeibler.Basic
 
 /-!
 # The Gibbs posterior

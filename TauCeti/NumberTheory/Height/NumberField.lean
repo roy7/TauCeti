@@ -7,8 +7,8 @@ module
 
 public import Mathlib.NumberTheory.Height.NumberField
 public import Mathlib.RingTheory.FractionalIdeal.Norm
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
-public import TauCeti.NumberTheory.NumberField.RingOfIntegers.Basic
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.Basic
 import Mathlib.RingTheory.Ideal.Norm.RelNorm
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.NumberTheory.NumberField.AdjoinPair

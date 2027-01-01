@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.IteratedTensorProduct.Factor
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.InvariantDerivation
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Map
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Map
 public import TauCeti.Algebra.Lie.Pi.Basic
 import TauCeti.RingTheory.Derivation.LocallyNilpotent
 

@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Presheaf.OfCommRing
 public import Mathlib.CategoryTheory.Sites.LocallySurjective
-public import TauCeti.AlgebraicGeometry.Modules.Localization
-public import TauCeti.Algebra.Category.ModuleCat.Presheaf.Restriction
+import TauCeti.AlgebraicGeometry.Modules.Localization
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.Restriction
 import TauCeti.CategoryTheory.Sites.LocallyBijective
 import TauCeti.Algebra.Module.LocalizedModule.Away.Basic
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
+public import Mathlib.AlgebraicGeometry.Modules.Sheaf
+public import Mathlib.AlgebraicGeometry.AffineScheme
 
 /-!
 # Locally bijective maps from presheaves of modules with localized sections

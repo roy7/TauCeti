@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Topology.FiberBundle.StructureGroup
 public import Mathlib.Topology.UnitInterval
+import TauCeti.Topology.FiberBundle.Trivialization
+public import Mathlib.Topology.FiberBundle.Basic
 
 /-!
 # Fibre bundles over the unit interval are trivial

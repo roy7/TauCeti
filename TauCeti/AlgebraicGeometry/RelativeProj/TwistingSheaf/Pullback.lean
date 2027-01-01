@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.LocalBasis
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Pullback
+import TauCeti.AlgebraicGeometry.LineBundle.LocalBasis
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Pullback
 public import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.Map
 public import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.Pushforward
-public import TauCeti.AlgebraicGeometry.RelativeProj.ClosedImmersion
+import TauCeti.AlgebraicGeometry.RelativeProj.ClosedImmersion
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Sections
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.LocalTriviality
 
 /-!
 # Pulling back the twisting sheaves of a relative `Proj`

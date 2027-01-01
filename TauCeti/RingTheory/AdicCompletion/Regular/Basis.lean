@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Regular.Free
-public import TauCeti.LinearAlgebra.Basis.QuotSMulTop
-public import TauCeti.RingTheory.AdicCompletion.Regular.Reduction
+import TauCeti.LinearAlgebra.Basis.QuotSMulTop
+import TauCeti.RingTheory.AdicCompletion.Regular.Reduction
 import TauCeti.LinearAlgebra.Basis.ExtendedIdeal
 import TauCeti.LinearAlgebra.Submodule.Quotient
 import TauCeti.RingTheory.AdicCompletion.Basic
 import TauCeti.RingTheory.AdicCompletion.Finite
+import TauCeti.RingTheory.AdicCompletion.Pi
+public import Mathlib.RingTheory.AdicCompletion.Functoriality
 
 /-!
 # Lifting a basis modulo a regular element

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.DirichletProblem.Interval
-public import TauCeti.Analysis.PDE.Quasilinear.Interval
+import TauCeti.Analysis.PDE.Quasilinear.Interval
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # An example: the quasilinear coefficient `1 + u² / (1 + u²)` on an interval

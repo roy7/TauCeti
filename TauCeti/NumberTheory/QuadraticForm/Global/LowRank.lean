@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.QuadraticForm.Global.Predicates
 import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.LowRank
 import TauCeti.NumberTheory.QuadraticForm.Global.Discriminant
 import TauCeti.NumberTheory.QuadraticForm.Global.Squares
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 
 /-!
 # Local-to-global isotropy for quadratic forms of dimension at most two

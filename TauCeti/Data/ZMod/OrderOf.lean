@@ -8,7 +8,7 @@ module
 public import Mathlib.FieldTheory.Finite.Basic
 public import Mathlib.Order.Filter.AtTopBot.Basic
 public import Mathlib.RingTheory.ZMod.UnitsCyclic
-public import TauCeti.GroupTheory.OrderOfElement.NegOne
+import TauCeti.GroupTheory.OrderOfElement.NegOne
 import TauCeti.NumberTheory.Multiplicity
 
 /-!

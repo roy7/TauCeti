@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SpectralSparsification.Network
-public import TauCeti.Combinatorics.ElectricalNetwork.ResistanceMetric
+import TauCeti.Combinatorics.ElectricalNetwork.ResistanceMetric
 
 /-!
 # Spectral approximation preserves effective resistances

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LSeries.RiemannZeta
-public import TauCeti.NumberTheory.LSeries.RiemannZeta.Meromorphic
+import TauCeti.NumberTheory.LSeries.RiemannZeta.Meromorphic
 import TauCeti.NumberTheory.LSeries.RiemannZeta.FunctionalEquation
+public import TauCeti.Analysis.Meromorphic.ZeroFree
 
 /-!
 # The Riemann hypothesis as a zero-free half-plane

@@ -7,10 +7,11 @@ module
 
 public import Mathlib.GroupTheory.FreeGroup.IsFreeGroup
 public import Mathlib.LinearAlgebra.FreeModule.Basic
-public import TauCeti.Algebra.FreeAbelianGroup.Basic
+import TauCeti.Algebra.FreeAbelianGroup.Basic
 import TauCeti.GroupTheory.FreeGroup.GeneratorEquiv
 
 import TauCeti.GroupTheory.Commutator.Basic
+public import Mathlib.Algebra.FreeAbelianGroup.Finsupp
 
 /-!
 # The abelianization of a free group

@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.Adjunction.Triangle
+import TauCeti.AlgebraicTopology.Quasicategory.Adjunction.Triangle
 public import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory.Pseudofunctor
 public import TauCeti.AlgebraicTopology.Quasicategory.Limit.DiagramTransport
 import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Op
+import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory.Homotopy
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Adjunctions and cone spaces

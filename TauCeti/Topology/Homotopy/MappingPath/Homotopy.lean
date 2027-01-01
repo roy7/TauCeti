@@ -10,6 +10,7 @@ public import TauCeti.Topology.Homotopy.FiberHomotopyEquiv.Basic
 public import TauCeti.Topology.Homotopy.Homotopic.Square
 public import TauCeti.Topology.Homotopy.MappingPath.Functoriality
 import TauCeti.Topology.Homotopy.MappingPath.Lift
+import TauCeti.Topology.PathSpace.Prepend
 
 /-!
 # Homotopy invariance of mapping-path fibres

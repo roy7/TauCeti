@@ -7,7 +7,9 @@ module
 
 import Mathlib.Algebra.BigOperators.Fin
 public import Mathlib.Combinatorics.SimpleGraph.Prod
-public import TauCeti.Combinatorics.SimpleGraph.PathGraph.Basic
+import TauCeti.Combinatorics.SimpleGraph.PathGraph.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Hasse
+public import Mathlib.Data.Nat.Dist
 
 /-!
 # Distances in Cartesian powers of graphs

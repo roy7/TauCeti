@@ -7,6 +7,10 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Grossencharacter.Inverse
 import TauCeti.Analysis.Meromorphic.Continuation.Conjugate
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Regroup
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Conjugation of presented Grössencharacter L-functions

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.OrderQuotient.Arc
-public import TauCeti.Algebra.Lie.Current.Sugawara.Vacuum.Center
-public import TauCeti.Algebra.Lie.Sl2.Killing
+import TauCeti.Algebra.Lie.Current.Sugawara.Vacuum.Center
+import TauCeti.Algebra.Lie.Sl2.Killing
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symbol
 public import TauCeti.RingTheory.DifferentialPolynomial.Basic
 import TauCeti.Algebra.Lie.Current.OrderQuotient.Symbol
@@ -17,6 +17,21 @@ import TauCeti.Algebra.Lie.Current.Vacuum.GradedVertexAlgebra
 import TauCeti.Algebra.Lie.Killing.ArcCasimir
 import TauCeti.Algebra.Lie.SpecialLinear.ArcInvariants
 import TauCeti.RingTheory.Derivation.TwistedLeibniz
+import TauCeti.Algebra.Lie.Current.Sugawara.Vacuum.Field
+import TauCeti.Algebra.Lie.Current.Vacuum.Center
+public import TauCeti.Algebra.Lie.Current.Vacuum.VertexAlgebra
+public import TauCeti.Algebra.Vertex.Center
+public import TauCeti.Algebra.Lie.Current.Vacuum.Grading
+public import TauCeti.Algebra.Lie.Current.Sugawara.Vacuum.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Induced.Symbol
+public import TauCeti.Algebra.Lie.Killing.SymmetricAlgebra
+public import TauCeti.Algebra.Lie.GeneralLinear.Radical
+import Mathlib.Algebra.Order.Star.Int
+public import Mathlib.Algebra.Lie.CartanCriterion
+public import TauCeti.Algebra.Lie.Killing.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import TauCeti.Algebra.Lie.GeneralLinear.Finrank
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # The center of the affine vertex algebra at the critical level

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.Parabolic.BackwardEuler
+import TauCeti.NumericalAnalysis.Parabolic.BackwardEuler
 public import TauCeti.NumericalAnalysis.Parabolic.RitzError
-public import TauCeti.NumericalAnalysis.Parabolic.Semidiscrete.Error
+import TauCeti.NumericalAnalysis.Parabolic.Semidiscrete.Error
+public import TauCeti.NumericalAnalysis.Parabolic.ThetaScheme
+public import TauCeti.Analysis.PDE.Parabolic.Galerkin.Semidiscrete
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Error estimates for Galerkin methods for the heat equation with smooth solutions

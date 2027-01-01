@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Polynomial.Sturm.Infinity
-public import TauCeti.Data.Finset.Jumps
+import TauCeti.Data.Finset.Jumps
+import TauCeti.Algebra.Polynomial.RealClosed.Sign
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.NormNum.GCD
 
 /-! # Sign variations of a polynomial list change only at zeros
 

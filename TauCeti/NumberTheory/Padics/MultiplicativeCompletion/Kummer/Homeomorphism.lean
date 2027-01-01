@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Kummer.Cohomology
-public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Kummer.Topology
+import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Kummer.Topology
 
 /-!
 # The topology of compact Tate Kummer cohomology

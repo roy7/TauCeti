@@ -9,7 +9,7 @@ public import Mathlib.Probability.Distributions.Gaussian.Real
 public import Mathlib.Probability.Distributions.Bernoulli
 public import TauCeti.Combinatorics.SimpleGraph.Clique.Triangle.Count
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
 import Mathlib.Analysis.Real.Pi.Bounds
 import TauCeti.Analysis.Real.Sqrt.DecimalBounds
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
@@ -17,6 +17,7 @@ import TauCeti.Combinatorics.SetFamily.ConstantWeight
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.TriangleCount
 import TauCeti.Probability.Distributions.Bernoulli.Basic
 import TauCeti.Probability.Distributions.Gaussian.Stein.TriangleCount
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
 
 /-!
 # Checks for the normal approximation of the triangle count

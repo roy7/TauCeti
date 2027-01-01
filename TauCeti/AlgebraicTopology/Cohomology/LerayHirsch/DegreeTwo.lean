@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Ring
 public import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.Defs
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Leray–Hirsch basis of the powers of a class of degree two

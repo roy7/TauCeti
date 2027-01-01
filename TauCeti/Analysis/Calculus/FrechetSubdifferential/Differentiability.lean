@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Calculus.FrechetSubdifferential
 import Mathlib.Analysis.Calculus.FDeriv.Add
 import Mathlib.Analysis.InnerProductSpace.Dual
 import TauCeti.Analysis.Convex.Subgradient.Image
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
 
 /-!
 # Differentiability of convex functions through Fréchet differentials

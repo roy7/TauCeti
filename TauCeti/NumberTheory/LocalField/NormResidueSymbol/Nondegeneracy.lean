@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Kummer.Degree
-public import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Steinberg
-public import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
+import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Steinberg
+import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
 import Mathlib.GroupTheory.FiniteAbelian.Duality
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Defs
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
@@ -16,6 +16,7 @@ import TauCeti.NumberTheory.LocalField.PowerSubgroup.Open
 import TauCeti.NumberTheory.LocalField.RootsOfUnity.Torsion
 import TauCeti.RingTheory.RootsOfUnity.Basic
 import TauCeti.RingTheory.RootsOfUnity.Torsion
+public import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Basic
 
 /-!
 # Nondegeneracy and Kummer norm duality of the norm-residue symbol

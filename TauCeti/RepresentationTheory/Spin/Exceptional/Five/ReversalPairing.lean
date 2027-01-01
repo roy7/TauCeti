@@ -7,8 +7,11 @@ module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Kernel
 public import TauCeti.RepresentationTheory.ClassicalGroups.Symplectic
-public import TauCeti.RepresentationTheory.Spin.ReversalPairing
+import TauCeti.RepresentationTheory.Spin.ReversalPairing
 import TauCeti.RepresentationTheory.Spin.Exceptional.Five.Group
+public import TauCeti.LinearAlgebra.ExteriorAlgebra.ReversalPairing
+public import TauCeti.RepresentationTheory.Spin.Representation
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The reversal pairing of `Spin₅` and the standard symplectic form

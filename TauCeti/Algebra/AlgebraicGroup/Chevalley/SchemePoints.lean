@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Coordinate
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
 public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
 import Mathlib.AlgebraicGeometry.Limits
 import TauCeti.AlgebraicGeometry.Scheme.SpecOver.Sections
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Scheme-valued points of a Chevalley group scheme

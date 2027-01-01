@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
 public import Mathlib.LinearAlgebra.Span.Basic
 import TauCeti.Topology.Algebra.ValuativeRel.Integer
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Open subgroups of units span a finite extension of `ℚ_[p]`

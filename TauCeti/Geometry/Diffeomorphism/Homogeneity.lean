@@ -11,6 +11,7 @@ public import TauCeti.Topology.ConnectedComponents
 import TauCeti.Geometry.Manifold.Diffeomorph.ClopenSwap
 import TauCeti.Geometry.Manifold.Diffeomorph.OpenSubset
 import TauCeti.Geometry.Manifold.Diffeomorph.PointMotion
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Orbits of the diffeomorphism group

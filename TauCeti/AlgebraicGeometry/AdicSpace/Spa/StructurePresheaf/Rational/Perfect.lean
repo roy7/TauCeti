@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Rational.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Rational.Basic
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.SheafyRing
-public import TauCeti.RingTheory.Perfectoid.RationalLocalization.CharP
+import TauCeti.RingTheory.Perfectoid.RationalLocalization.CharP
 
 import TauCeti.AlgebraicGeometry.PerfectoidSpace.RationalLocalization
 import TauCeti.RingTheory.Perfect.Basic
 import TauCeti.RingTheory.Perfectoid.PerfectRing
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The structure sheaf of a perfect Tate ring

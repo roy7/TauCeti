@@ -16,6 +16,8 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.FixingSubgroup
 import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.AlmostEverywhere
 -- Proof-only: the canonical scalar towers between completions of number fields.
 import TauCeti.NumberTheory.NumberField.LocalGlobal.Completion
+import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Finiteness of Selmer groups of elliptic curves

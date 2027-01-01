@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.Analysis.SpecialFunctions.Integrals.Basic
@@ -19,6 +19,7 @@ import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.FunProp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
+public import Mathlib.MeasureTheory.Measure.ResolventTransform
 
 /-!
 # Stieltjes inversion for the resolvent transform

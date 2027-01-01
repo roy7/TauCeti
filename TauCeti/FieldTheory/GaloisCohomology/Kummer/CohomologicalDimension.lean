@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisCohomology.Coefficients
+import TauCeti.FieldTheory.GaloisCohomology.Coefficients
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
 import TauCeti.FieldTheory.GaloisCohomology.EquivariantKummer
 import TauCeti.FieldTheory.GaloisCohomology.Kummer.CoeffProP
@@ -13,6 +13,9 @@ import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDime
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomologicalDimension
 import TauCeti.Topology.Algebra.Group.Profinite.Sylow.CohomologicalDimension
 import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Existence
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.TrivialFp
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Divisible multiplicative groups and cohomological dimension zero

@@ -11,6 +11,10 @@ import Mathlib.RingTheory.Polynomial.GaussNorm
 import TauCeti.Analysis.Normed.Ring.MulUnit
 import TauCeti.RingTheory.PowerSeries.CoeffProd
 import TauCeti.RingTheory.PowerSeries.GaussNorm.Estimates
+import TauCeti.RingTheory.PowerSeries.Restricted
+import Mathlib.Analysis.Normed.Unbundled.RingSeminorm
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Multiplicatively distinguished power series

@@ -8,8 +8,11 @@ module
 public import TauCeti.AlgebraicGeometry.VectorBundle.ModificationChain.Coarsen
 public import TauCeti.AlgebraicGeometry.VectorBundle.ModificationChain.Framed
 public import TauCeti.AlgebraicGeometry.VectorBundle.ModificationChain.LineBundleAction
-public import TauCeti.AlgebraicGeometry.VectorBundle.PoleBound
+import TauCeti.AlgebraicGeometry.VectorBundle.PoleBound
 import TauCeti.Order.Fin.Induction
+public import TauCeti.AlgebraicGeometry.Modules.PoleBound
+public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Chains of modifications with bounded poles

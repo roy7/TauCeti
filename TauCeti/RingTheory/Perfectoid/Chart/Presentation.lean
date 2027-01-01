@@ -11,6 +11,12 @@ import Mathlib.RingTheory.WittVector.DiscreteValuationRing
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.RingTheory.PowerSeries.Weierstrass.Eisenstein
 import TauCeti.RingTheory.WittVector.Complete
+public import TauCeti.RingTheory.Perfectoid.Chart
+import TauCeti.RingTheory.WittVector.Units
+public import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Eisenstein polynomial of a chart

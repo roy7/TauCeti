@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Basic
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.TopHomology
+import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.TopHomology
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Homological
 
 /-!
 # Orientability of complex projective space

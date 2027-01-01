@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
 public import TauCeti.Algebra.AlgebraicGroup.Representation.NeatPoint.CyclicClosure
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The diagonalizable subgroup attached to a point

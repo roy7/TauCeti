@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.Piecewise
-public import TauCeti.Geometry.Manifold.Riemannian.SecondVariation.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Piecewise
+import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.Piecewise
+import TauCeti.Geometry.Manifold.Riemannian.SecondVariation.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Piecewise
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Analysis.Calculus.Deriv.Second
 import TauCeti.Analysis.Calculus.DerivativeTest
 import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.Exponential
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FirstVariation
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Acceleration
+public import TauCeti.Geometry.Manifold.Riemannian.IndexForm.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.Variation
+public import TauCeti.Geometry.Manifold.Riemannian.Energy
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Second variation of energy for piecewise smooth variations

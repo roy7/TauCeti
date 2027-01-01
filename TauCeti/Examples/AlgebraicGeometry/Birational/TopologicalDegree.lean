@@ -12,6 +12,45 @@ public import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Birationali
 public import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Expand
 import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Finiteness
+public import TauCeti.AlgebraicGeometry.AffineSpace.Expand
+public import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Basic
+import Mathlib.RingTheory.KrullDimension.Field
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Flat.Degree
+import TauCeti.AlgebraicGeometry.Morphisms.Affine.Degree
+import TauCeti.AlgebraicGeometry.Birational.FunctionField.Determination
+import TauCeti.AlgebraicGeometry.Birational.PartialIso
+import TauCeti.AlgebraicGeometry.Birational.InversePartialIso
+import TauCeti.AlgebraicGeometry.Morphisms.Modification.FunctionField
+import TauCeti.RingTheory.MvPolynomial.Expand
+import TauCeti.RingTheory.RingHom.Basis
+import TauCeti.AlgebraicGeometry.Scheme.FunctionField
+import TauCeti.RingTheory.AlgebraicIndependent.TranscendenceBasis
+import TauCeti.FieldTheory.IntermediateField.FieldRange
+import TauCeti.FieldTheory.SeparableDegree
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import TauCeti.RingTheory.KrullDimension.Equidimensional
+import TauCeti.RingTheory.Ideal.MinimalPrime.TensorProduct
+import TauCeti.RingTheory.Ideal.GoingDown
+import TauCeti.RingTheory.TensorProduct.IsDomain
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+import TauCeti.Topology.NoetherianSpace.ClosedPoints
+import TauCeti.CategoryTheory.Comma.Over
+import TauCeti.CategoryTheory.Limits.Lattice
+import TauCeti.Topology.Sheaves.DisjointGluing
+import TauCeti.RingTheory.FiniteType.PointSeparation
+import TauCeti.RingTheory.KrullDimension.FiniteType
+import TauCeti.RingTheory.KrullDimension.Integral
+import TauCeti.RingTheory.IntegralClosure.GoingDown
+import TauCeti.RingTheory.KrullDimension.Quotient
+import TauCeti.Topology.KrullDimension.ClosedCover
+import TauCeti.Topology.KrullDimension.Irreducible
+import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.Order.KrullDimension
+import TauCeti.Data.Finsupp.DivMod
 
 /-!
 # Regression examples: the topological degree on affine space

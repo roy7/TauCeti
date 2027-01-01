@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SpecialOrthogonal
+import TauCeti.Analysis.Matrix.SpecialOrthogonal
 public import TauCeti.MeasureTheory.Group.Convolution.GelfandPair
 import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Center
+import TauCeti.Topology.Algebra.UnitaryGroup
 
 /-!
 # The Gel'fand pair `(SO(n), K_η)`

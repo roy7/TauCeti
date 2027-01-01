@@ -8,9 +8,12 @@ module
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Symplectic
 public import TauCeti.Topology.ComplexProjectiveSpace.Homogeneous
-public import TauCeti.Geometry.Manifold.Instances.Unitary.Sphere.Action
+import TauCeti.Geometry.Manifold.Instances.Unitary.Sphere.Action
 import TauCeti.Geometry.Diffeomorphism.Sphere
 import TauCeti.Geometry.Manifold.Submersion.Basic
+public import TauCeti.Geometry.Manifold.Instances.Unitary
+public import TauCeti.Analysis.Matrix.L2OpNorm
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Unitary symmetries of the Fubini–Study form

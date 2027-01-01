@@ -9,6 +9,7 @@ public import Mathlib.MeasureTheory.Function.L1Space.Integrable
 public import TauCeti.Analysis.Matrix.RowMajor
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Integrability of finite maxima of bilinear forms on reshaped matrices

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.MulChar.Basic
-public import TauCeti.RingTheory.Polynomial.PowerReduction
+import TauCeti.RingTheory.Polynomial.PowerReduction
+public import Mathlib.RingTheory.Polynomial.UniqueFactorization
+public import Mathlib.RingTheory.Radical.Basic
+public import Mathlib.RingTheory.SimpleModule.Basic
 
 /-!
 # Reducing a polynomial inside a multiplicative character

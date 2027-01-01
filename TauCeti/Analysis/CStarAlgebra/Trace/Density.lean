@@ -9,6 +9,8 @@ public import TauCeti.Analysis.CStarAlgebra.Trace.Domain
 import Mathlib.Analysis.Normed.Operator.Mul
 import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.LeftIdeal
 import TauCeti.Analysis.Normed.Operator.Dense.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Density of the domain of a trace and semifiniteness

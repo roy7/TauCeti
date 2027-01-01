@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.ModularForms.UnboundedDenominators.LambdaFiel
 public import TauCeti.NumberTheory.ModularForms.WeakForm.Basic
 import TauCeti.NumberTheory.ModularForms.ModularLambda.WeakForm
 import TauCeti.RingTheory.LaurentSeries.Multiplication
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The bounded-denominator span `R₂N`

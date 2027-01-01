@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Lp.ProdLp.QiuProjection.Norm
+import TauCeti.Analysis.Normed.Lp.ProdLp.QiuProjection.Norm
 import TauCeti.Analysis.Normed.Lp.ProdLp.Exponent
 import TauCeti.Analysis.Normed.Lp.ProdLp
 import TauCeti.Data.ENNReal.Inv
+public import TauCeti.Analysis.Normed.Lp.ProdLp.QiuProjection.Basic
 
 /-!
 # Upper bounds for Qiu's coordinate projection

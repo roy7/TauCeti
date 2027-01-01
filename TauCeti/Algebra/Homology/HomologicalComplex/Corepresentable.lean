@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Category.Grp.Abelian
 public import Mathlib.Algebra.Homology.Additive
 public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
-public import TauCeti.CategoryTheory.Preadditive.Yoneda
+import TauCeti.CategoryTheory.Preadditive.Yoneda
 
 /-!
 # Cycles of a complex under a corepresented additive functor

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.SuccessiveMinima.Basic
+import TauCeti.NumberTheory.DiophantineApproximation.Subspace.SuccessiveMinima.Basic
 public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Volume
 import TauCeti.LinearAlgebra.Dual.AbsoluteValue
 import TauCeti.NumberTheory.Height.FundamentalInequality
+public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.SuccessiveMinima
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.MeasurePi
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 
 /-!
 # Successive minima of an approximation domain

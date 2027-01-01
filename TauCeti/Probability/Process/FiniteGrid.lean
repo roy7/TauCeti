@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.FactorsThrough
-public import TauCeti.MeasureTheory.MeasurableSpace.EventuallyMeasurable
+import TauCeti.MeasureTheory.MeasurableSpace.EventuallyMeasurable
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
 
 /-!

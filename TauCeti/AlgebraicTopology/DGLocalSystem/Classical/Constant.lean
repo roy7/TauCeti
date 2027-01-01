@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The loops act on a constant local system through the augmentation

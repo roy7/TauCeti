@@ -11,6 +11,7 @@ import Mathlib.Analysis.Calculus.Deriv.Slope
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex.ProductTaylor
 import TauCeti.Analysis.Normed.Field.AtInfinity
+import TauCeti.Analysis.Complex.UpperHalfPlane.Cpow
 
 /-!
 # Complex asymptotics of the Schwarz--Christoffel integrand at infinity

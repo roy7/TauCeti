@@ -17,6 +17,8 @@ import TauCeti.Analysis.Normed.Operator.Compact.CollectivelyCompact
 import TauCeti.Analysis.Normed.Operator.Compact.Spectrum
 import TauCeti.Analysis.Normed.Operator.ProjectionMethod
 import TauCeti.Order.Interval.Set.Subdivision
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Piecewise linear interpolation and collocation with linear splines

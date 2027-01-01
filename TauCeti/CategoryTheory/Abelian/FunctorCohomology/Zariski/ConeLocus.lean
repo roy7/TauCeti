@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.CommAlgCat.ProjectiveSpace.ConeLocus
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Transfer
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Transfer
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Descent
 
 /-!
 # Pull-back to the cone locus of a Noether normalization is injective

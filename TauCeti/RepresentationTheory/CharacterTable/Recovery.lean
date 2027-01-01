@@ -7,8 +7,11 @@ module
 
 public import Mathlib.GroupTheory.ClassEquation
 public import TauCeti.Algebra.Group.Conj
-public import TauCeti.RepresentationTheory.CharacterTable.Degree.Basic
+import TauCeti.RepresentationTheory.CharacterTable.Degree.Basic
 public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Eigenrow
+public import TauCeti.RepresentationTheory.CharacterTable.CentralCharacter
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Recovering the character of an irreducible representation from its central character

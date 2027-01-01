@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Tangent
 public import TauCeti.Algebra.Lie.E7.Minuscule.Generated.Serre
+import TauCeti.Algebra.Lie.E7.Minuscule.Root.Coroot
+import TauCeti.Algebra.Lie.E7.Minuscule.Root.Coordinates
+import TauCeti.Algebra.Lie.E7.Minuscule.ClosedGenerators
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Simple-coroot differentials in the generated E₇ group

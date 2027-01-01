@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Polynomial.Sturm.CauchyIndex.Basic
+import TauCeti.Algebra.Polynomial.RealClosed.Sign
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-! # Inversion and Euclidean recurrence for Cauchy indices
 

@@ -7,9 +7,14 @@ module
 
 public import Mathlib.FieldTheory.Finite.GaloisField
 public import Mathlib.NumberTheory.Padics.RingHoms
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Criterion
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Lift
-public import TauCeti.RepresentationTheory.GroupAlgebra.RelativeTrace
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Criterion
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Lift
+import TauCeti.RepresentationTheory.GroupAlgebra.RelativeTrace
+public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Basic
+public import TauCeti.Algebra.MonoidAlgebra.Center
+import TauCeti.Algebra.MonoidAlgebra.Eigenvector
+import TauCeti.Algebra.MonoidAlgebra.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Examples of block idempotents of group algebras

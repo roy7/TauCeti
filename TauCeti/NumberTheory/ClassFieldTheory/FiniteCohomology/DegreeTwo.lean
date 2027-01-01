@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.FiniteCohomology.Basic
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Invariant
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Torsion
+import TauCeti.NumberTheory.ClassFieldTheory.FiniteCohomology.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Invariant
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Torsion
+public import TauCeti.NumberTheory.ClassFieldTheory.MuNRep
+public import Mathlib.NumberTheory.LocalField.Basic
 
 /-!
 # Finiteness of local Galois cohomology through degree two

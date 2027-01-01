@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntersectionForm
-public import TauCeti.AlgebraicTopology.Cohomology.LocalEvaluation
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntersectionForm
+import TauCeti.AlgebraicTopology.Cohomology.LocalEvaluation
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Normal.ThomClass
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Coincidence
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Positivity
 import TauCeti.Topology.VectorBundle.Thom.IntersectionPairing
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Intersection multiplicities with an embedded pseudoholomorphic curve

@@ -10,9 +10,12 @@ import TauCeti.FieldTheory.GaloisGroups.Blocks
 import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Even
 import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Primitive
 
-public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Label
-public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quartic.Discriminant
-public import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+import TauCeti.FieldTheory.GaloisGroups.Resolvent.Label
+import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quartic.Discriminant
+import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quartic.Basic
+public import TauCeti.FieldTheory.GaloisGroups.Label
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The Galois group of a quartic

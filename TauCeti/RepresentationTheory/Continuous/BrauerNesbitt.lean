@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.BrauerNesbitt
-public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
+import TauCeti.RepresentationTheory.BrauerNesbitt
+import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
 public import TauCeti.RepresentationTheory.Continuous.Semisimplification
 
 /-!

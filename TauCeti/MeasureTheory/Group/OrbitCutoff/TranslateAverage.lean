@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.Stages
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Stages
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.CosetMeasure
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
+import TauCeti.MeasureTheory.Measure.Count.Topology
 
 /-!
 # Bounds on quotient integrals from translate averages

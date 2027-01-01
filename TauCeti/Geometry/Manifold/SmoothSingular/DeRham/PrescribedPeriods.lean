@@ -7,12 +7,14 @@ module
 
 public import TauCeti.Geometry.Manifold.DeRham.Wedge
 public import TauCeti.Geometry.Manifold.SmoothSingular.Area
-public import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Equiv
-public import TauCeti.Geometry.Manifold.SmoothSingular.Period
+import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Equiv
+import TauCeti.Geometry.Manifold.SmoothSingular.Period
 import Mathlib.Algebra.Category.Grp.Injective
 import TauCeti.Algebra.Homology.ModuleCat.Basic
 import TauCeti.Algebra.Module.Equiv.IntLinear
 import TauCeti.AlgebraicTopology.SimplicialSet.Cochains.IntegralComparison
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Closed forms with prescribed periods

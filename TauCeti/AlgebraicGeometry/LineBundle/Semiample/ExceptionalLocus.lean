@@ -13,6 +13,10 @@ import TauCeti.AlgebraicGeometry.LineBundle.Semiample.Union
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Defs
 import TauCeti.Topology.Sober
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Keel's criterion for semiampleness

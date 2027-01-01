@@ -7,8 +7,8 @@ module
 
 public import Mathlib.AlgebraicGeometry.FunctionField
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
-public import TauCeti.RingTheory.Ideal.MinimalPrime.Finite
-public import TauCeti.RingTheory.Spectrum.Prime.Topology
+import TauCeti.RingTheory.Ideal.MinimalPrime.Finite
+import TauCeti.RingTheory.Spectrum.Prime.Topology
 
 import Mathlib.GroupTheory.MonoidLocalization.UniqueFactorization
 import TauCeti.RingTheory.Localization.NumDen

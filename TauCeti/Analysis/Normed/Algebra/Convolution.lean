@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.Finite.Dual
-public import TauCeti.Analysis.Normed.Module.TensorProduct.Ultra
+import TauCeti.Analysis.Normed.Module.TensorProduct.Ultra
 public import TauCeti.Algebra.Coalgebra.Convolution.Scalar
 public import Mathlib.Analysis.Normed.Unbundled.RingSeminorm
+import TauCeti.Analysis.Normed.Field.Ultra
 
 /-!
 # Sup norms on convolution algebras

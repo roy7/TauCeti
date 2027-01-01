@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Renewal.Countdown.Convergence
-public import TauCeti.Probability.Renewal.Lattice.Mass
-public import TauCeti.Probability.Renewal.Lattice.Renewal
-public import TauCeti.Probability.Renewal.GapMean
+import TauCeti.Probability.Renewal.Countdown.Convergence
+import TauCeti.Probability.Renewal.Lattice.Mass
+import TauCeti.Probability.Renewal.Lattice.Renewal
+import TauCeti.Probability.Renewal.GapMean
+import TauCeti.Probability.Renewal.Lattice.Gap
+public import TauCeti.Probability.Renewal.Lattice.Basic
+public import TauCeti.Probability.Renewal.Measure
+import TauCeti.Probability.ConditionalProbability
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The lattice Blackwell renewal theorem

@@ -21,6 +21,10 @@ import TauCeti.Topology.Sheaves.Cohomology.Restriction
 import TauCeti.Topology.Sheaves.DisjointGluing
 import TauCeti.Topology.Sheaves.Exact
 import TauCeti.Topology.Sheaves.LocallyConstant.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Split open covers and exactness of global sections

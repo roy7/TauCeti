@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.ExteriorPower
-public import TauCeti.Analysis.InnerProductSpace.SingularValues
+import TauCeti.Analysis.InnerProductSpace.SingularValues
 
 import TauCeti.Data.Finset.Sort
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # The norm of an exterior power of a linear map

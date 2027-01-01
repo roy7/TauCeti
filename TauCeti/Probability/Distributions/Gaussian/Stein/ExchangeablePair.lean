@@ -7,13 +7,16 @@ module
 
 public import Mathlib.Probability.IdentDistrib
 public import Mathlib.Probability.Moments.Variance
-public import TauCeti.Probability.Distributions.Gaussian.Stein.Wasserstein
+import TauCeti.Probability.Distributions.Gaussian.Stein.Wasserstein
 import TauCeti.Analysis.SpecialFunctions.Pow.TwoDivPi
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.MeasureTheory.Function.ConditionalExpectation
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.Probability.IdentDistrib.Increment
 import TauCeti.Probability.Moments.Variance
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
+import Mathlib.MeasureTheory.Function.ConditionalExpectation.Real
 
 /-!
 # Normal approximation by exchangeable pairs

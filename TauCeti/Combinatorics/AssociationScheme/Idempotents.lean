@@ -16,6 +16,7 @@ import TauCeti.RingTheory.Idempotents.LinearIndependent
 import TauCeti.RingTheory.Idempotents.Primitive.Central
 import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
 import TauCeti.RingTheory.Idempotents.Primitive.Matrix
+import TauCeti.LinearAlgebra.Trace.Idempotent
 
 /-!
 # Primitive idempotents of the Bose–Mesner algebra

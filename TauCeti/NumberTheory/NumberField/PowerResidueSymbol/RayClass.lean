@@ -17,6 +17,10 @@ import TauCeti.NumberTheory.NumberField.Kummer.Ramification
 import TauCeti.NumberTheory.NumberField.Global.RayClass.Product
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
 import TauCeti.Data.ZMod.Pow
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.RootsOfUnity.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Fixed-numerator power residue characters

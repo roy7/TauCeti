@@ -12,6 +12,7 @@ public import TauCeti.Combinatorics.SimpleGraph.Connectivity.ComponentSize
 import TauCeti.MeasureTheory.Integral.Bochner.Finset
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.AtMostOneNontrivialComponent
 import TauCeti.Probability.Moments.Covariance.Basic
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # Fluctuations of component sizes are controlled by the small components

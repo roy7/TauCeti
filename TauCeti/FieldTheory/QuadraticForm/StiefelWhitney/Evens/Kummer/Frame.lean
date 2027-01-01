@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Evens.Kummer.Representation
+import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Evens.Kummer.Representation
+public import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Evens.TracePlane
+public import TauCeti.LinearAlgebra.Matrix.PinPlusPlane.Basic
+public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.EvensNorm
+import TauCeti.FieldTheory.Galois.SquareRoot.Basic
 
 /-!
 # The frame of an orthogonal basis of the transferred plane

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Polar.Deformation
-public import TauCeti.Analysis.Matrix.Polar.Symplectic
+import TauCeti.Analysis.Matrix.Polar.Symplectic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Levi
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Sum
+import TauCeti.Analysis.Matrix.Polar
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The polar factors of an invertible real symplectic matrix

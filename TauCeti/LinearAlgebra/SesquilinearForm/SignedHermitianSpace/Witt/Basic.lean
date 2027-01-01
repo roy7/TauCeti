@@ -8,8 +8,9 @@ module
 public import Mathlib.LinearAlgebra.Basis.VectorSpace
 public import Mathlib.LinearAlgebra.Transvection.Basic
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Isometry
-public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Orthogonal.Basis
+import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Orthogonal.Basis
 import Mathlib.Tactic.LinearCombination
+import TauCeti.Algebra.Ring.Int.Units
 
 /-!
 # Witt's extension and cancellation theorems for signed hermitian spaces

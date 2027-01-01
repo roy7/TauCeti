@@ -15,6 +15,7 @@ public import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.GroupTheory.QuotientGroup.Basic
 -- Non-public: `QuotientGroup.quotientEquivQuotientMapOfLE` reindexes a coset sum inside a proof.
 import TauCeti.GroupTheory.QuotientGroup.ThirdIso
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The induced class function

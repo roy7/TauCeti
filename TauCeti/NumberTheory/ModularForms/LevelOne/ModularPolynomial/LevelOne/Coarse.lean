@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.JLine
-public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.LevelOne.Points
+import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.JLine
+import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.LevelOne.Points
+public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.LevelOne.Families
+public import TauCeti.AlgebraicGeometry.ModularCurve.Ell
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import TauCeti.AlgebraicGeometry.Morphisms.Separated
 
 /-!
 # Universal property of the normalized level-one modular equation

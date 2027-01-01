@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Modular
-public import TauCeti.Analysis.Contour.Residue.Assembly
+import TauCeti.Analysis.Contour.Residue.Assembly
 public import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Basic
 
 import TauCeti.Analysis.Contour.NullHomologous
 import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Immersion
 import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Interior
 import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Winding.Basic
+import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Containment
+public import TauCeti.Analysis.Contour.PolarPart.Decomposition
+public import TauCeti.Analysis.Contour.Cauchy.PrincipalValue.On
 
 /-!
 # The residue sum along the boundary contour

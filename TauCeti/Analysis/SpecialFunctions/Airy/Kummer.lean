@@ -10,6 +10,7 @@ import TauCeti.Analysis.SpecialFunctions.Airy.Equation
 import TauCeti.Analysis.SpecialFunctions.Airy.Zeta
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.SecondTransformation
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # `Bi` and `Bi′` through Kummer's function

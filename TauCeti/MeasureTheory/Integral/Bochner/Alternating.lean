@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
-public import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import TauCeti.MeasureTheory.Measure.Haar.OfBasis
 public import TauCeti.LinearAlgebra.Orientation.Basis
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.Topology.Algebra.Module.Alternating.Basic
 
 /-!
 # Basis independence of alternating-form integrals

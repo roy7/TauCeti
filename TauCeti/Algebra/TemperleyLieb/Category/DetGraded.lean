@@ -8,6 +8,7 @@ module
 public import Mathlib.CategoryTheory.Monoidal.Subcategory
 public import TauCeti.Algebra.TemperleyLieb.Category.Monoidal
 public import TauCeti.CategoryTheory.Monoidal.HomogeneousObject
+import TauCeti.CategoryTheory.Linear.Endomorphism
 
 /-!
 # The determinant-graded Temperley–Lieb category

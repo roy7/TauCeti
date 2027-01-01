@@ -11,6 +11,19 @@ public import TauCeti.Dynamics.Rotation.ThreeGap.ContFract
 public import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.BestApproximation
 public import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.SqrtTwo
 import TauCeti.Analysis.Real.Sqrt.DecimalBounds
+public import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents
+public import TauCeti.Dynamics.Rotation.ThreeGap.Basic
+public import Mathlib.Topology.Algebra.Group.Quotient
+import TauCeti.Algebra.Order.Group.List
+import TauCeti.NumberTheory.Real.Irrational
+import TauCeti.Algebra.Order.Floor.Ring
+import TauCeti.Analysis.Real.Sqrt
+import TauCeti.Data.Finset.Sort
+import TauCeti.Data.List.Sort
+import TauCeti.Data.List.GetD
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Data.List.Zip
+import TauCeti.Algebra.AddCircle
 
 /-!
 # Worked example: the rotation of the circle by `√2`

@@ -11,6 +11,7 @@ import Mathlib.Analysis.Convex.Mul
 import TauCeti.Analysis.Convex.EpigraphOperations
 import TauCeti.Analysis.Convex.GammaConvergence
 import TauCeti.Topology.Instances.EReal
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
 
 /-!
 # Proximal maps under epi-convergence

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Homotopy
+import TauCeti.Analysis.Fredholm.DeterminantLine.Homotopy
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Sphere
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Geometry.Symplectic.Floer.Continuation.Path
+import TauCeti.Geometry.Symplectic.Duality
+public import TauCeti.Analysis.Fredholm.DeterminantLine.Transport
 
 /-!
 # Orientation transport for the linearized operator on the sphere along paths of data and maps

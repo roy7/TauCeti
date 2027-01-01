@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.CutoffPushforward
-public import TauCeti.Analysis.Distribution.Restriction
+import TauCeti.Analysis.Distribution.Restriction
 public import TauCeti.Analysis.Distribution.TensorProduct
 import TauCeti.Topology.Compactness.Compact
+public import TauCeti.Analysis.Distribution.Support
 
 /-!
 # Pushforward of distributions along maps proper on their support

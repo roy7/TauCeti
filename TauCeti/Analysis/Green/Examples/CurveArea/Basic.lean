@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.AbsolutelyContinuous
+import TauCeti.Analysis.Green.AbsolutelyContinuous
 public import TauCeti.Analysis.Green.WindingWeight.Basic
-public import TauCeti.Analysis.Contour.Winding.Number.Circle.Basic
-public import TauCeti.Analysis.Contour.Curve.Circle.Basic
+import TauCeti.Analysis.Contour.Winding.Number.Circle.Basic
+import TauCeti.Analysis.Contour.Curve.Circle.Basic
 public import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 import Mathlib.Analysis.Calculus.FDeriv.Mul
+public import TauCeti.Analysis.Green.Basic
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Circular area examples

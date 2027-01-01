@@ -9,6 +9,52 @@ public import TauCeti.AlgebraicTopology.FundamentalGroup.WedgeSum
 public import TauCeti.Topology.Homotopy.HomotopyGroup.HSpace
 import Mathlib.GroupTheory.FreeGroup.Reduce
 import TauCeti.AlgebraicTopology.UniversalCover.Circle.EilenbergMacLane
+public import TauCeti.Topology.Homotopy.HomotopyGroup.AbelianSpace
+public import Mathlib.Topology.Homotopy.HSpaces
+public import TauCeti.Topology.WedgeSum
+public import Mathlib.Analysis.Complex.Circle
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.HigherHomotopy
+import TauCeti.Topology.Homotopy.HomotopyGroup.TopologicalVectorSpace
+import TauCeti.Geometry.Sphere.Circle
+import TauCeti.AlgebraicTopology.FundamentalGroup.VanKampen.Basic
+import TauCeti.Topology.Circle.Punctured
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
+import TauCeti.Algebra.Group.ZMultiples
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.FundamentalGroup.Basic
+import TauCeti.Algebra.Group.MulOpposite
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.Covering
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Fiber.Transport
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.ActingGroup
+import TauCeti.Topology.Homotopy.HomotopyGroup.Covering
+import TauCeti.Topology.Homotopy.GenLoop.Covering
+import TauCeti.AlgebraicTopology.FundamentalGroup.Product
+import TauCeti.Topology.Homotopy.HomotopyGroup.Product
+import TauCeti.Topology.Covering.Quotient
+import TauCeti.Topology.Covering.Comp
+import TauCeti.Topology.Maps.FiniteSheets
+import TauCeti.Topology.Covering.Homeomorph
+import TauCeti.Topology.Homotopy.Homotopic.Rel
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+import TauCeti.Topology.Homotopy.Cube.OpenBox
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.Homotopy
+import TauCeti.Topology.Homotopy.GenLoop.Homotopic
+import TauCeti.Topology.Homotopy.Homotopic.With
+import TauCeti.Topology.Homotopy.Extension.Ball
+import TauCeti.Geometry.Sphere.LinearIsometry
+import TauCeti.Analysis.InnerProductSpace.Reflection
+import TauCeti.Analysis.Normed.Module.Ball.Action
+import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import TauCeti.GroupTheory.CoprodI
+import TauCeti.Analysis.Normed.Module.Normalize
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
+import TauCeti.Logic.Function.Fiber
+import TauCeti.Topology.Algebra.ProperAction.Basic
+import TauCeti.Topology.Maps.Proper.Basic
 
 /-!
 # Checks of abelian spaces

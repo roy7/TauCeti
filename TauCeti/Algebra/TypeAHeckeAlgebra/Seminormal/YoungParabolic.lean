@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
 public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Parabolic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Young parabolic generators on the row-reading seminormal vector

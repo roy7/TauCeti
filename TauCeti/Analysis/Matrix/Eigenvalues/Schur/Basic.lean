@@ -12,6 +12,7 @@ import TauCeti.LinearAlgebra.Matrix.Charpoly.Block
 import TauCeti.LinearAlgebra.Matrix.Triangular.Intertwining
 import TauCeti.RingTheory.Polynomial.RootEnumeration
 import TauCeti.RingTheory.Polynomial.Vieta
+import TauCeti.Analysis.Complex.Circle.Basic
 
 /-!
 # Unitary Schur triangularization

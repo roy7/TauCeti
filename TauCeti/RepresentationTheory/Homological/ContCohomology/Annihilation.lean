@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
+import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
-public import TauCeti.Topology.Algebra.Group.Quotient.Section
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Section
 
 import TauCeti.GroupTheory.Coset.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Classes killed by restriction to an open subgroup are killed by its index

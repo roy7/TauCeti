@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Polar.Bounded
-public import TauCeti.Analysis.VonNeumannAlgebra.Unitary
+import TauCeti.Analysis.VonNeumannAlgebra.Unitary
+public import TauCeti.Analysis.VonNeumannAlgebra.Adjoin
 
 /-!
 # Polar decomposition in von Neumann algebras

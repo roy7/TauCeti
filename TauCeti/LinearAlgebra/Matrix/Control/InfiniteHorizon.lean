@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Control.Regulator.Basic
-public import TauCeti.LinearAlgebra.Matrix.Control.ValueIteration
+import TauCeti.LinearAlgebra.Matrix.Control.ValueIteration
 public import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
 public import Mathlib.Analysis.Normed.Group.Constructions
 public import Mathlib.Analysis.Normed.Group.Real
@@ -18,6 +18,7 @@ import TauCeti.Analysis.Normed.Algebra.GelfandRadius
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
 import TauCeti.Topology.Algebra.Matrix.Symmetric
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # The infinite-horizon linear-quadratic regulator

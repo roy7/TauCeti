@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.TypeTwo.Computable
+import TauCeti.Computability.TypeTwo.Computable
 import TauCeti.Computability.SingleOracle.Combinators
 import TauCeti.Computability.SingleOracle.Substitution.Basic
+public import TauCeti.Computability.TypeTwo.Basic
+public import TauCeti.Computability.SingleOracle.Code
 
 /-!
 # Program-level parity joins and reassociations

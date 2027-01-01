@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.Isotopy.PunctureRealization
-public import TauCeti.Topology.Homotopy.Isotopy.Extend
-public import TauCeti.Geometry.Manifold.Boundary.Interior
+import TauCeti.Topology.Homotopy.Isotopy.PunctureRealization
+import TauCeti.Topology.Homotopy.Isotopy.Extend
+import TauCeti.Geometry.Manifold.Boundary.Interior
+public import TauCeti.Topology.Homotopy.Isotopy.Basic
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Realizing permutations of interior points of a manifold with corners

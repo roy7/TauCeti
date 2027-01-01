@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.CriticalValuePreimage
+import TauCeti.Geometry.Symplectic.JHolomorphic.CriticalValuePreimage
 import Mathlib.Tactic.ComputeDegree
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.RestrictScalars
+public import TauCeti.Geometry.Symplectic.JHolomorphic.RiemannSurface
+import TauCeti.Analysis.Complex.RiemannSurface.Polynomial
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Algebra.Polynomial.Derivative
 
 /-!
 # Example: the critical values of `z ↦ z² (z - 1)` have noncritical preimages

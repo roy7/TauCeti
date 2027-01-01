@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Complementary
+import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Complementary
 import TauCeti.Analysis.SpecialFunctions.Gamma.Reciprocal.Reflection
 import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Loop
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Hankel's loop integral for `1/Γ` at a fixed radius

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Basic
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Basic
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.C.Model
 import TauCeti.Algebra.Group.Submonoid.Telescoping
 import TauCeti.LinearAlgebra.Matrix.Cartan.Classical
+import TauCeti.LinearAlgebra.Matrix.Dual.Basic
+public import TauCeti.LinearAlgebra.RootSystem.DynkinType
+import TauCeti.Data.Fin.Basic
+public import Mathlib.Order.SuccPred.Fin
 
 /-!
 # The simply connected root datum of type `Cₙ`

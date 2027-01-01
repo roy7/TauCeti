@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Model
-public import TauCeti.Analysis.HeisenbergModel.OrthogonalSum
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteVacuum.Haar
+import TauCeti.Analysis.HeisenbergModel.Model
+import TauCeti.Analysis.HeisenbergModel.OrthogonalSum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteVacuum.Haar
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RealCoordinates
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteVacuum
+public import TauCeti.NumberTheory.NumberField.Countable
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+public import TauCeti.RingTheory.DedekindDomain.Countable
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Banach space of data of a hermitian space

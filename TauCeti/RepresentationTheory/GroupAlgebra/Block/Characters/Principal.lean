@@ -8,9 +8,12 @@ module
 public import Mathlib.RingTheory.Henselian
 public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Characters
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Principal
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Principal
 import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.RepresentationTheory.GroupAlgebra.Block.Lift
+import TauCeti.RepresentationTheory.FDRep.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Algebra.Ring.Hom.InjSurj
 
 /-!
 # The trivial character and the principal block

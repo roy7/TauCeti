@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CartanInvolution.Matrix
-public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Basic
-public import TauCeti.Algebra.Lie.Symplectic.QuaternionicUnitary.Cartan
+import TauCeti.Algebra.Lie.CartanInvolution.Matrix
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Basic
+import TauCeti.Algebra.Lie.Symplectic.QuaternionicUnitary.Cartan
 public import TauCeti.Algebra.Lie.Symplectic.QuaternionicUnitary.Split
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Data.Matrix.Basis

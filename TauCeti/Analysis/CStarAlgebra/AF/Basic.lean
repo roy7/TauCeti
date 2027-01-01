@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.Classes
 public import Mathlib.Analysis.CStarAlgebra.Unitization
-public import TauCeti.Algebra.Star.NonUnitalSubalgebra.Finite
+import TauCeti.Algebra.Star.NonUnitalSubalgebra.Finite
 import Mathlib.Analysis.CStarAlgebra.Spectrum
 import Mathlib.Analysis.RCLike.Lemmas
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Algebra.Algebra.Unitization
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # AF algebras

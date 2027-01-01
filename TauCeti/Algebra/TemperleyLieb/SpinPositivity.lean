@@ -10,6 +10,7 @@ public import TauCeti.Algebra.TemperleyLieb.Star
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.LinearAlgebra.Matrix.PosDef
 public import Mathlib.Tactic.LinearCombination
+public import TauCeti.Basic.Complex.Basic
 
 /-!
 # Positivity of the Markov trace for loop values at least two

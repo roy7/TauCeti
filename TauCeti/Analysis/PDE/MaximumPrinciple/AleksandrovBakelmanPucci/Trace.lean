@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Sobolev
-public import TauCeti.Analysis.Sobolev.Wkp.LinearIsometry
-public import TauCeti.Analysis.Sobolev.Wkp.Restriction
+import TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Sobolev
+import TauCeti.Analysis.Sobolev.Wkp.LinearIsometry
+import TauCeti.Analysis.Sobolev.Wkp.Restriction
 import TauCeti.Analysis.InnerProductSpace.Positive.Definite
 import TauCeti.Analysis.InnerProductSpace.Trace.Free
 import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
 import TauCeti.MeasureTheory.Function.EssSup.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 import TauCeti.Topology.Frontier
+import TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import Mathlib.Analysis.InnerProductSpace.Positive
 
 /-!
 # The weak maximum principle for strong subsolutions in trace form

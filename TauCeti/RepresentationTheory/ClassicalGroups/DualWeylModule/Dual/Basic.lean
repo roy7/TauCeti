@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Matrix.PEquiv
-public import TauCeti.LinearAlgebra.Matrix.Kronecker.Pi
-public import TauCeti.Order.Hom.PowersetCard
+import TauCeti.LinearAlgebra.Matrix.Kronecker.Pi
+import TauCeti.Order.Hom.PowersetCard
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Product.Basic
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-import Mathlib.LinearAlgebra.Matrix.Permutation
+public import Mathlib.LinearAlgebra.Matrix.Permutation
 import TauCeti.Algebra.Ring.Int.Units
 import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
 import TauCeti.LinearAlgebra.Matrix.Compound

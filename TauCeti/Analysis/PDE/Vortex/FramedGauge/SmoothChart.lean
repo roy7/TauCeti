@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.FramedGauge.OrbitChart
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.OrbitChart
 import TauCeti.Analysis.Fredholm.LevelSet.Smooth
 import TauCeti.Analysis.PDE.Vortex.FramedGauge.SmoothAction
+public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Quotient
+public import TauCeti.Analysis.PDE.Vortex.FramedGauge.SliceChart
+import Mathlib.Analysis.LocallyConvex.HahnBanach
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smoothly compatible charts of the moduli space of framed plane vortices

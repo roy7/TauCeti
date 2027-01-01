@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.Spectrum
+import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.Spectrum
 import TauCeti.LinearAlgebra.Trace.Idempotent
+public import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.IntersectionMatrix
+public import TauCeti.Combinatorics.SimpleGraph.Spectrum
 
 /-!
 # Biggs's multiplicity formula

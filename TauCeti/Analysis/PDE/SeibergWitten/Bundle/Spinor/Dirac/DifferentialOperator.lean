@@ -7,10 +7,16 @@ module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Basic
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Elliptic
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.HalfSpinor
-import TauCeti.Geometry.Manifold.Riemannian.OneForm.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.HalfSpinor
+public import TauCeti.Geometry.Manifold.Riemannian.OneForm.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Smooth
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SpinCConnection
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.DifferentialOperator
+import TauCeti.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # The `Spinᶜ` Dirac operator as a differential operator

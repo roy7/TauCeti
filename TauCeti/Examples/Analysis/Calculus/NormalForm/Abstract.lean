@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Calculus.NormalForm.Abstract
 import Mathlib.Analysis.Calculus.Deriv.Pow
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks of abstract normal forms

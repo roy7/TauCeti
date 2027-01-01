@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Function
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.QuantifierElimination
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.QuantifierElimination
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Images and composition of semialgebraic functions

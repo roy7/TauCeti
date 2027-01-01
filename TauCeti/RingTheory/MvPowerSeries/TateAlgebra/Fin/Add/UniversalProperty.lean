@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UniversalProperty
 
-import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Fin.Add.Basic
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Fin.Add.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Universal property formulas for finite-add splitting

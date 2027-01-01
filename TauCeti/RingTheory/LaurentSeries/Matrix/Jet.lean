@@ -7,11 +7,12 @@ module
 
 public import Mathlib.RingTheory.LaurentSeries
 public import TauCeti.RingTheory.HahnSeries.Map
-public import TauCeti.RingTheory.PowerSeries.Matrix.Jet
+import TauCeti.RingTheory.PowerSeries.Matrix.Jet
 import TauCeti.Data.Matrix.Basic
 import TauCeti.RingTheory.LaurentSeries.Basic
 import TauCeti.RingTheory.LaurentSeries.Lattice
 import TauCeti.RingTheory.LaurentSeries.Multiplication
+public import TauCeti.RingTheory.PowerSeries.Jet.Basic
 
 /-!
 # Detecting poles of right inverses on finite jets

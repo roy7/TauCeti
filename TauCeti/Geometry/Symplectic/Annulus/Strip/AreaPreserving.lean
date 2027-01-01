@@ -13,6 +13,7 @@ import TauCeti.Geometry.Symplectic.Annulus.FixedPoints
 import TauCeti.Geometry.Symplectic.Annulus.Strip.Extension
 import TauCeti.Topology.Algebra.Module.Determinant
 import TauCeti.Topology.Instances.AddCircle.Annulus
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Area-preserving isotopies of the strip

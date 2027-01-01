@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Fibration.CupPairing
 public import TauCeti.AlgebraicTopology.Cohomology.Fibration.Dress.SpectralSequence
-public import TauCeti.AlgebraicTopology.Cohomology.SimplicialSpace.Cup
+import TauCeti.AlgebraicTopology.Cohomology.SimplicialSpace.Cup
+import TauCeti.Algebra.Homology.TotalComplex.ModuleCat
 
 /-!
 # Cup products on Dress's double complex

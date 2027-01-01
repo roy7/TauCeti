@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.Commensurated
+import TauCeti.NumberTheory.HeckeRing.Commensurated
 public import TauCeti.NumberTheory.HeckeRing.Commutativity
 public import TauCeti.NumberTheory.HeckeRing.GLn.ValuationSubring
-import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transpose
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transpose
+public import TauCeti.NumberTheory.HeckeRing.Associativity
 
 /-!
 # Double-coset Hecke rings over valuation subrings

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Divisor.Sheaf
 import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import TauCeti.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # Global sections of the sheaf of an invariant divisor

@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Dimension
-public import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Finite
+import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Dimension
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Finite
+public import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Basic
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.GrpLimits
 
 /-!
 # Isogeny criteria over a field

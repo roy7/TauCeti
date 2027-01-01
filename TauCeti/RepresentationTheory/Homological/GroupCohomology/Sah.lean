@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree
-public import TauCeti.Algebra.Group.Action.ScalarAction
+import TauCeti.Algebra.Group.Action.ScalarAction
 
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.Group

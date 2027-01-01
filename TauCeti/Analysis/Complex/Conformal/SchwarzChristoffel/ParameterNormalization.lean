@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.AffineCovariance
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.JordanPolygon
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.AffineCovariance
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.JordanPolygon
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Vertex
+public import TauCeti.Topology.JordanCurve.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Normalized Schwarz--Christoffel parameters

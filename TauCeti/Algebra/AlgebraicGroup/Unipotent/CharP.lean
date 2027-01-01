@@ -13,6 +13,8 @@ import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.CharP
 import TauCeti.Algebra.WithConv
 import TauCeti.GroupTheory.PGroup.Basic
 import TauCeti.RingTheory.FiniteType.AlgHom
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Unipotent groups in characteristic `p`: the points form a `p`-group

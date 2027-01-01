@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Unitary.Special
-public import TauCeti.Geometry.Lie.Adjoint.Conjugation
+import TauCeti.Geometry.Lie.Adjoint.Conjugation
 public import TauCeti.Geometry.Manifold.Instances.Unitary.Special
 import Mathlib.Analysis.Calculus.FDeriv.Star
 import TauCeti.Geometry.Lie.Exponential.Matrix.SpecialUnitary
@@ -14,6 +14,7 @@ import TauCeti.Geometry.Lie.Exponential.OneParameter
 import TauCeti.Geometry.Lie.Subgroup.Unitary.TangentSpace
 import TauCeti.Geometry.Manifold.TangentCone.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialUnitaryGroup.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The tangent spaces of the special unitary group

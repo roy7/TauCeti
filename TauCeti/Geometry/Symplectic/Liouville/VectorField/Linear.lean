@@ -16,6 +16,10 @@ import TauCeti.Geometry.Manifold.VectorField.Regularity
 import TauCeti.Geometry.Symplectic.Duality
 import TauCeti.Geometry.Symplectic.Liouville.Scaling
 import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Linear Liouville fields

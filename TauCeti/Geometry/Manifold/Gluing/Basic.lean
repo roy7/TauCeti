@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 public import Mathlib.Geometry.Manifold.Immersion
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 

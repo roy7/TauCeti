@@ -5,7 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Equiv
+import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Equiv
+public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.DeformationRetract
+public import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Chains
+import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coproduct
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The small-chain theorem on affinely stable subcomplexes

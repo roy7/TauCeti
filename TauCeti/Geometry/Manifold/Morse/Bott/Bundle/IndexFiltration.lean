@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Bundle.Basic
 public import TauCeti.Geometry.Manifold.Morse.Bott.IndexFiltration
+import TauCeti.Data.Int.Interval
 
 /-!
 # The index first page of the Bott complex of a pulled-back Morse function

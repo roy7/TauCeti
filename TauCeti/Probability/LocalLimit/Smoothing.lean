@@ -10,6 +10,8 @@ public import Mathlib.Probability.Independence.CharacteristicFunction
 import TauCeti.Analysis.Bochner.CharFun.Basic
 import TauCeti.Analysis.Bochner.CharFun.Inversion
 import TauCeti.MeasureTheory.Measure.CharacteristicFunction.WithDensity
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The smoothing condition

@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Factorial.Taylor
+import TauCeti.Algebra.Polynomial.Module.Regular
+import TauCeti.RingTheory.Polynomial.Cyclotomic.AdjoinRoot
+import TauCeti.Algebra.Polynomial.Module.Basic
 
 /-!
 # Factorial polynomials at `q = z_m (1 - u)`: reference values

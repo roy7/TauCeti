@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Derived.PointClosure
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.CharacterKernel
+import TauCeti.Algebra.AlgebraicGroup.Derived.PointClosure
+import TauCeti.Algebra.AlgebraicGroup.Solvable.CharacterKernel
 import TauCeti.Algebra.AlgebraicGroup.CharacterValue
+public import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Basic
+public import Mathlib.GroupTheory.Solvable
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Commutators of points of a connected solvable group are unipotent

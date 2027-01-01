@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Basis.Basic
-public import TauCeti.LinearAlgebra.Finsupp.LinearCombination
-public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Weight
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import TauCeti.CategoryTheory.Filtration.FiniteFlag.Weight
+public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Multiplicity
+public import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Coordinates in exact Grothendieck groups from finite flags

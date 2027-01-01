@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.LinearPMap
-public import TauCeti.LinearAlgebra.LinearPMap.Basic
+import TauCeti.LinearAlgebra.LinearPMap.Basic
 
 /-!
 # Basic topological lemmas on partial linear maps

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Semicircle.InverseMoment
+import TauCeti.Probability.Distributions.Semicircle.InverseMoment
 public import Mathlib.Probability.Moments.Variance
 import Mathlib.MeasureTheory.Measure.GiryMonad
 import TauCeti.MeasureTheory.Measure.Dirac
+public import TauCeti.Probability.Distributions.Semicircle.LocationScale
+import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.MeasureTheory.Measure.Support
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Marchenko–Pastur law

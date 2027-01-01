@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Perturbation.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Rellich
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Real Cauchy–Riemann operators with zeroth-order terms of class `W^{1,p}`

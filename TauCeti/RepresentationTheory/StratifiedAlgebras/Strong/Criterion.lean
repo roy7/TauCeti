@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Decomposition
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Adapted
+import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Decomposition
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Adapted
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Strong.Basic
 import TauCeti.CategoryTheory.Preadditive.Projective.Basic
 import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperStandard.Comparison
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Biproducts
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Recognition of left strong stratifications

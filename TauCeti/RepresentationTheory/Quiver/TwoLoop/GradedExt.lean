@@ -7,10 +7,17 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.TwoLoop.Basic
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.GradedSimple
-public import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
-public import TauCeti.Algebra.Homology.Ext.Presentation
+import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
+import TauCeti.Algebra.Homology.Ext.Presentation
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.ForgetGrading.Basic
 public import Mathlib.LinearAlgebra.Dimension.ErdosKaplansky
+import TauCeti.Algebra.Category.GradedModuleCat.Projective
+import TauCeti.Algebra.Category.GradedModuleCat.Shift
+import TauCeti.RingTheory.Idempotents.Projective
+import TauCeti.Algebra.Homology.Ext.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.HopkinsLevitzki
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Graded and ungraded Ext differ over the two-loop quiver

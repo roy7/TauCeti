@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.FiniteOrder
+import TauCeti.NumberTheory.Height.FiniteOrder
 public import TauCeti.NumberTheory.Height.ProjectiveTuple
-public import TauCeti.NumberTheory.Height.SInteger
-public import TauCeti.NumberTheory.NumberField.Global.Places.Height
+import TauCeti.NumberTheory.Height.SInteger
+import TauCeti.NumberTheory.NumberField.Global.Places.Height
 public import TauCeti.NumberTheory.NumberField.SUnits.LogEmbedding
 import TauCeti.Analysis.AbsoluteValue.FiniteOrder
 

@@ -10,6 +10,7 @@ public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.LocalConvergence.
 public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 import TauCeti.Probability.Gibbs.Potential.MarginalBounds
 import TauCeti.Dynamics.SymbolicDynamics.Subshift.LocalConvergence
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Relative compactness of Gibbs measures

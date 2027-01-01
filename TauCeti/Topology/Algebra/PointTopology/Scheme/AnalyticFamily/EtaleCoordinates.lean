@@ -9,6 +9,9 @@ public import TauCeti.AlgebraicGeometry.GroupScheme.LieChart
 public import TauCeti.LinearAlgebra.Matrix.SignatureCondition
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Uniformization
 import Mathlib.Algebra.TrivSqZeroExt.Ideal
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import Mathlib.RingTheory.PicardGroup
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Analytic families in étale coordinates

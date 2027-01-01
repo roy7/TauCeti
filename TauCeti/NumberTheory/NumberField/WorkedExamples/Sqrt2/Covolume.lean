@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.LatticeOverPairs.StandardLine.Hermitian
+import TauCeti.NumberTheory.Height.LatticeOverPairs.StandardLine.Hermitian
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Line
 import TauCeti.Algebra.Polynomial.XPow.SubC
 import TauCeti.NumberTheory.NumberField.Minpoly
 import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt2.Units
+public import TauCeti.NumberTheory.Height.LatticeOverPairs.StandardLine.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The covolume of the unit `1 + √2`

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Basic
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
 
 /-!
 # Integral Hilbert 90 for quadratic conjugation

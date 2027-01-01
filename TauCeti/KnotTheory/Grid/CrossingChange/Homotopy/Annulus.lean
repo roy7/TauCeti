@@ -10,6 +10,9 @@ public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Basic
 import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Annulus
 import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Pentagon.Pair
 import TauCeti.KnotTheory.Grid.CyclicInterval.Rotate
+import TauCeti.KnotTheory.Grid.Rectangle.Annulus.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Returning domains of the crossing change homotopy equation

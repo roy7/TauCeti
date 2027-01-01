@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
 public import Mathlib.Topology.Connected.LocallyConnected
 public import TauCeti.Topology.ConnectedComponents
+public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Connected components as open subschemes

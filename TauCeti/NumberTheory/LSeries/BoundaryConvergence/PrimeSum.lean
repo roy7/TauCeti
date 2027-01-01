@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.BoundaryConvergence.HigherPrimePowers
-public import TauCeti.NumberTheory.LSeries.BoundaryConvergence.OrderedEulerProduct
+import TauCeti.NumberTheory.LSeries.BoundaryConvergence.HigherPrimePowers
+import TauCeti.NumberTheory.LSeries.BoundaryConvergence.OrderedEulerProduct
 import TauCeti.Analysis.SpecialFunctions.Complex.Log.Bounds
+public import Mathlib.NumberTheory.PrimeCounting
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Analysis.Complex.Exponential
 
 /-!
 # Ordered prime sums at the boundary

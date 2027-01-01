@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.DivergenceForm
+import TauCeti.Analysis.PDE.Regularity.Hessian.DivergenceForm
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import Mathlib.Analysis.Normed.Operator.Prod
 import TauCeti.Analysis.Normed.Group.Bounded
@@ -19,6 +19,11 @@ import TauCeti.MeasureTheory.Function.StronglyMeasurable.Caratheodory
 import TauCeti.Topology.Instances.Matrix
 import TauCeti.Topology.MetricSpace.Holder
 import TauCeti.Topology.MetricSpace.Bounded
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import TauCeti.Analysis.Sobolev.W1p.PreciseRepresentative
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Interior `C^{2,α}` regularity for quasilinear divergence-form equations

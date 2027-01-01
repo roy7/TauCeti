@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.Matrix.EuclideanLin
 public import TauCeti.Geometry.Manifold.Instances.Stiefel
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Complex
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The frame of columns of a unitary matrix

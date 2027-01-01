@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.Modification.StrictTransform.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.SupportedKernel.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
 
 /-!
 # Strict transforms of modules along modifications

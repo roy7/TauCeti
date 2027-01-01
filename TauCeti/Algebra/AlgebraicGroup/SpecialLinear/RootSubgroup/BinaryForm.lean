@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Basic
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.RootSubgroup.Invariants
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.RootSubgroup.Invariants
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.RootSubgroup.ClosedImmersion
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Basic
 
 /-!
 # Binary forms as functions on `SL₂ / N⁺`

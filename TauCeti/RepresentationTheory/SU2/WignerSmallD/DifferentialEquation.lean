@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SU2.MatrixElement.Infinitesimal
-public import TauCeti.RepresentationTheory.SU2.WignerSmallD.ODE
+import TauCeti.RepresentationTheory.SU2.MatrixElement.Infinitesimal
+import TauCeti.RepresentationTheory.SU2.WignerSmallD.ODE
 import TauCeti.Analysis.Calculus.Deriv.Matrix
+public import TauCeti.RepresentationTheory.SU2.WignerSmallD.Basic
 
 /-!
 # The recurrences and the differential equation of Wigner's small `d`-functions

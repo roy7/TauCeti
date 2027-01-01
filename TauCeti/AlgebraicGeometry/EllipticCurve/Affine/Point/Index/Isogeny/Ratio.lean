@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Isogeny.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Isogeny.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.KummerRatio
 public import TauCeti.NumberTheory.NumberField.Global.Places.Completion
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.LocalField
@@ -16,6 +16,12 @@ import Mathlib.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
 import Mathlib.Algebra.BigOperators.Finprod
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Transport
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Cokernel
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Basic
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
+import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+import Mathlib.Tactic.ArithMult.Init
 
 /-!
 # The product of local Kummer ratios

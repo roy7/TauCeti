@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Finsupp.LexSegment
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Strongly stable sets of monomials and Bigatti's formula

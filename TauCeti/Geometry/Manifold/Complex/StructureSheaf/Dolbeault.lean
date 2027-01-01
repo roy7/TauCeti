@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
-public import TauCeti.Analysis.Complex.Wirtinger.DolbeaultLemma
-public import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.Analysis.Complex.Wirtinger.DolbeaultLemma
+import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Basic
-public import TauCeti.Geometry.Manifold.ContMDiff.Subtype
-public import TauCeti.Geometry.Manifold.Sheaf.Smooth.Cech
-public import TauCeti.Topology.Sheaves.Cech.OneVanishing
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import TauCeti.Geometry.Manifold.Sheaf.Smooth.Cech
+import TauCeti.Topology.Sheaves.Cech.OneVanishing
+public import TauCeti.Geometry.Manifold.Sheaf.Smooth.Basic
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
+public import TauCeti.Topology.Sheaves.Cech.Colimit
 
 /-!
 # The Dolbeault sequence and `H¹(U, 𝒪) = 0` on open subsets of the plane

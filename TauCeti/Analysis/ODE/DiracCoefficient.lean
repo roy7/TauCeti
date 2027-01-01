@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import Mathlib.LinearAlgebra.Matrix.Notation
-public import TauCeti.Analysis.ODE.Propagator.Holomorphic.Basic
+import TauCeti.Analysis.ODE.Propagator.Holomorphic.Basic
+public import TauCeti.Analysis.ODE.Propagator
 
 /-!
 # The Dirac coefficient

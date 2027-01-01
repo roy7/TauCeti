@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Group.ModularCharacter
 public import TauCeti.Geometry.Lie.Adjoint.Basic
-public import TauCeti.Geometry.Lie.Haar.Ultrametric
+import TauCeti.Geometry.Lie.Haar.Ultrametric
 public import TauCeti.NumberTheory.LocalField.NormalizedValuation
 import Mathlib.Topology.MetricSpace.Ultra.Pi
 import TauCeti.Geometry.Lie.Adjoint.ContinuousAut
@@ -16,6 +16,9 @@ import TauCeti.MeasureTheory.Group.ModularCharacter
 import TauCeti.MeasureTheory.Measure.Haar.InnerAutomorphism
 import TauCeti.NumberTheory.LocalField.Haar.Module
 import TauCeti.Topology.Algebra.ValuativeRel.Norm
+public import Mathlib.MeasureTheory.Measure.Haar.MulEquivHaarChar
+public import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Haar measure of a Lie group over a nonarchimedean local field

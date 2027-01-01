@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.ValuationRing
+import TauCeti.LinearAlgebra.BilinearForm.ValuationRing
 public import TauCeti.NumberTheory.IntegralLattice.Localization.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Diagonalization
 import TauCeti.LinearAlgebra.Matrix.BilinearForm
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Diagonalizing an integral lattice at an odd prime

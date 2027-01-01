@@ -5,13 +5,15 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Scheme.Sections.BaseChange
-public import TauCeti.Algebra.DualNumber.Units
+import TauCeti.AlgebraicGeometry.Scheme.Sections.BaseChange
+import TauCeti.Algebra.DualNumber.Units
 public import TauCeti.AlgebraicGeometry.BaseChangeSection
 import Mathlib.Algebra.DualNumber
-import TauCeti.Algebra.DualNumber.Basic
+public import TauCeti.Algebra.DualNumber.Basic
 import TauCeti.Algebra.DualNumber.TensorProduct
 import TauCeti.AlgebraicGeometry.Scheme.Opens
+public import TauCeti.Algebra.DualNumber.Map
+public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
 
 /-!
 # Sections on a trivial first-order thickening

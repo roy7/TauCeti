@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basis
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basis
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Basic
 import TauCeti.NumberTheory.Padics.InverseLimit
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Frattini.Basic
+import TauCeti.NumberTheory.Padics.RingHoms
+import Mathlib.Topology.Separation.Connected
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The prescription property as prescribed values of crossed homomorphisms

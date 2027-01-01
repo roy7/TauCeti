@@ -8,6 +8,7 @@ module
 public import Mathlib.GroupTheory.Perm.Centralizer
 public import TauCeti.RepresentationTheory.Symmetric.Partitions
 import TauCeti.Data.Nat.Cast.IsUnit
+import TauCeti.Combinatorics.Enumerative.Partition.Basic
 
 /-!
 # Conjugacy class sizes in the symmetric group

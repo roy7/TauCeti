@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Localization.NormTrace
 public import Mathlib.RingTheory.Norm.Transitivity
-public import TauCeti.RingTheory.Localization.FiniteFree
+import TauCeti.RingTheory.Localization.FiniteFree
 public import TauCeti.RingTheory.Norm.NonZeroDivisors
 
 /-!

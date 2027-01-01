@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.Diagonalizable
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Scaling
-public import TauCeti.GroupTheory.Finiteness
+import TauCeti.GroupTheory.Finiteness
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Scheme.Points
 public import TauCeti.Algebra.Polynomial.Laurent.MonoidAlgebra
 

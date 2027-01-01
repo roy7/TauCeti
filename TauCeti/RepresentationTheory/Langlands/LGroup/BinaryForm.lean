@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Coordinate
+import TauCeti.Algebra.AlgebraicGroup.Representation.Coordinate
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Basic
 public import TauCeti.RepresentationTheory.Langlands.LGroup.Algebraic
 import TauCeti.Algebra.AlgebraicGroup.Representation.Coordinate.Points

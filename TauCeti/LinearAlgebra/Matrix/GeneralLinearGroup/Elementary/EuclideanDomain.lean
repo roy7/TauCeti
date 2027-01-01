@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
-public import TauCeti.LinearAlgebra.Unimodular
+import TauCeti.LinearAlgebra.Unimodular
+public import Mathlib.LinearAlgebra.Unimodular
 
 /-!
 # Elementary generation over a Euclidean domain

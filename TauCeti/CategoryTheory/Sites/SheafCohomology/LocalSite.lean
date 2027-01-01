@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.EnoughProjectives
 public import Mathlib.CategoryTheory.Sites.LocalSite
 public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
-public import TauCeti.Algebra.Category.Grp.Projective
+import TauCeti.Algebra.Category.Grp.Projective
 
 /-!
 # Positive-degree cohomology on local sites

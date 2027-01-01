@@ -17,6 +17,7 @@ import TauCeti.Algebra.Quaternion.Map
 import TauCeti.Algebra.Quaternion.SquareSplit
 import TauCeti.Algebra.Quaternion.SymbolEquiv
 import TauCeti.LinearAlgebra.QuadraticForm.Real
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 
 /-!
 # Quaternion algebras at real embeddings

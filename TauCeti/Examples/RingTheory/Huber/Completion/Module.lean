@@ -8,6 +8,31 @@ module
 public import TauCeti.RingTheory.Huber.ModuleTopology.CompletedScalars
 public import TauCeti.RingTheory.Huber.Adic
 public import Mathlib.Data.ZMod.Basic
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Data.Nat.Totient
+import TauCeti.RingTheory.Huber.ModuleTopology.Completion
+import TauCeti.RingTheory.Huber.ModuleTopology.Complete
+import TauCeti.RingTheory.Huber.ModuleTopology.Basic
+import TauCeti.RingTheory.Huber.Completion.Noetherian
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
+import TauCeti.Topology.UniformSpace.DiscreteUniformity
+import TauCeti.Order.Filter.ZeroAndBoundedAtFilter
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+import TauCeti.RingTheory.IntegralClosure.PowRelation
+import TauCeti.Algebra.Ring.Submonoid
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.Basic
+import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.Algebra.Module.Submodule.Pointwise
 
 /-!
 # Checks for completed scalars on finite modules

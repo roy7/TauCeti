@@ -8,6 +8,12 @@ module
 public import TauCeti.KnotTheory.Foam.CircleAlgebra.Grading
 public import TauCeti.KnotTheory.Foam.CircleAlgebra.Specialization
 public import TauCeti.Algebra.Category.GradedModuleCat.ExtendScalars.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Graded specialization of circle algebras

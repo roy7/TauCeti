@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.Multiplier
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # Continuous central multiplier cocycles of C⋆-actions

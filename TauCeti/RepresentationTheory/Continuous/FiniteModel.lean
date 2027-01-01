@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Continuous.BaireDescent
+import TauCeti.RepresentationTheory.Continuous.BaireDescent
 import Mathlib.Topology.Algebra.Group.Matrix
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Descend
+public import Mathlib.NumberTheory.Padics.Complex
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Finite coefficient models of matrix representations

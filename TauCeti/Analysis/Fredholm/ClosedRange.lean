@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Banach
 public import Mathlib.Analysis.LocallyConvex.HahnBanach
-public import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Analysis.Fredholm.Basic
 import TauCeti.Analysis.Fredholm.Parametric
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
 
 /-!
 # Closed range from a finite-dimensional cokernel

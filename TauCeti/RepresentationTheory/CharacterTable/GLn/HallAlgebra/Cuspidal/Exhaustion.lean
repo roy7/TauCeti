@@ -24,6 +24,10 @@ import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.HarishChandra
 import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Irreducible
 import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.VirtualCharacter
 import TauCeti.RingTheory.Norm.Charpoly.Embeddings
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Torus.Basic
+import Mathlib.NumberTheory.MulChar.Duality
+import Mathlib.Analysis.CStarAlgebra.Classes
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The irreducible cuspidal characters of `GL_n(𝔽_q)`

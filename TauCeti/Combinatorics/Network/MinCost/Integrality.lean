@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.MinCost.NegativeCycle
+import TauCeti.Combinatorics.Network.MinCost.NegativeCycle
 import TauCeti.Combinatorics.Network.Hoffman
 import Mathlib.Data.Fintype.Lattice
 import Mathlib.Order.Preorder.Finite
+public import TauCeti.Combinatorics.Network.MinCost.Basic
 
 /-!
 # Existence and integrality of minimum-cost flows

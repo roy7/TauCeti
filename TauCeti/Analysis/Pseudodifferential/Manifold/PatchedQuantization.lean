@@ -7,8 +7,8 @@ module
 
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Splitting
-public import TauCeti.Analysis.Pseudodifferential.Manifold.ChartQuantization
-public import TauCeti.Analysis.Pseudodifferential.Manifold.PrincipalSymbol
+import TauCeti.Analysis.Pseudodifferential.Manifold.ChartQuantization
+import TauCeti.Analysis.Pseudodifferential.Manifold.PrincipalSymbol
 public import TauCeti.Analysis.Pseudodifferential.Manifold.Smoothing
 
 /-!

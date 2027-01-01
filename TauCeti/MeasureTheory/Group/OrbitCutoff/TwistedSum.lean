@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.OrbitSum
+import TauCeti.MeasureTheory.Group.OrbitCutoff.OrbitSum
 import TauCeti.MeasureTheory.Group.OrbitCutoff.Stages
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
 
 /-!
 # Sums over orbits that vanish by a twist

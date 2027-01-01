@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Sequence.Face
+import TauCeti.Analysis.Convex.Sequence.Face
 public import Mathlib.Analysis.Convex.Continuous
 public import Mathlib.Topology.Order.Lattice
 public import Mathlib.Topology.Algebra.Ring.Real
 import TauCeti.Analysis.Convex.Sequence.Int.Regularity
+public import TauCeti.Analysis.Convex.Sequence.Supporting
 
 /-!
 # Regularity of supporting values

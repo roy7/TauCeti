@@ -6,7 +6,8 @@ Authors: Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Gamma1
-public import TauCeti.NumberTheory.HeckeRing.Associativity
+import TauCeti.NumberTheory.HeckeRing.Associativity
+public import TauCeti.NumberTheory.HeckeRing.One
 
 /-!
 # The Hecke ring acting on cusp forms

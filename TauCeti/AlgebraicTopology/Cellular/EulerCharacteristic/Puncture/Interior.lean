@@ -11,6 +11,8 @@ public import TauCeti.Topology.Triangulable.Puncture
 import Mathlib.Tactic.TypeStar
 import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Puncture
 import TauCeti.Geometry.Manifold.Boundary.Interior
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+import TauCeti.Geometry.Manifold.Boundary.Invariance
 
 /-!
 # Euler characteristic after puncturing the interior of a manifold with corners

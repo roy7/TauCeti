@@ -14,6 +14,14 @@ import Mathlib.FieldTheory.IsPerfectClosure
 import Mathlib.RingTheory.TensorProduct.IsBaseChangeFree
 import TauCeti.FieldTheory.Frobenius.Range
 import TauCeti.FieldTheory.RatFunc.Kaehler
+public import TauCeti.FieldTheory.Frobenius.PBasis
+public import Mathlib.RingTheory.Kaehler.Basic
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import TauCeti.RingTheory.Kaehler.Frobenius
+import TauCeti.RingTheory.Derivation.Frobenius.Basic
+import TauCeti.RingTheory.Kaehler.FormallyEtale
+import TauCeti.RingTheory.Kaehler.Polynomial
+import TauCeti.RingTheory.Derivation.IntermediateField
 
 /-!
 # Examples of `p`-bases and Kähler differentials in prime characteristic

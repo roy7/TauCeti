@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.BorelCalculus.Basic
 public import TauCeti.Analysis.InnerProductSpace.Modular.Basic
-public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.ExpGroup
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.ExpGroup
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Borel phase of a regularized unitary group

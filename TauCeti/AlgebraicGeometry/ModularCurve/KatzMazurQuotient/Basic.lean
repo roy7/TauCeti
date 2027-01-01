@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Rep
 public import TauCeti.CategoryTheory.Aut.CategoricalQuotient
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Katz–Mazur quotients of moduli problems by finite groups

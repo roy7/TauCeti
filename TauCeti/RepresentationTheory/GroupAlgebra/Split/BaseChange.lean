@@ -11,6 +11,7 @@ import TauCeti.RepresentationTheory.BaseChange.Descent
 import TauCeti.RepresentationTheory.BaseChange.Endomorphism
 import TauCeti.RepresentationTheory.GroupAlgebra.Split
 import TauCeti.RepresentationTheory.Simple.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Extensions of splitting fields

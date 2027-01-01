@@ -9,7 +9,7 @@ public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 public import Mathlib.LinearAlgebra.Matrix.Hermitian
 public import Mathlib.LinearAlgebra.Transvection.Basic
 public import Mathlib.LinearAlgebra.UnitaryGroup
-public import TauCeti.LinearAlgebra.Matrix.OneSubVecMulVec
+import TauCeti.LinearAlgebra.Matrix.OneSubVecMulVec
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Group.Hom.Defs
 import TauCeti.Algebra.Star.Pi

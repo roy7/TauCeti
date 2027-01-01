@@ -10,6 +10,8 @@ import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Torus.Duality
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Torus.Lacunary
 import TauCeti.Analysis.InnerProductSpace.Euclidean.IntegerPoints
 import TauCeti.Topology.MetricSpace.Nonseparable
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Separability of the periodic Besov spaces

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.Kernel
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Gluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Gluing
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Transfer
 
 /-!
 # The kernels of a cylinder operator glued into an end of a pair-of-pants operator

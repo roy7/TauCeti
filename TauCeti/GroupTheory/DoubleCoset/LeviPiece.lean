@@ -10,6 +10,9 @@ public import TauCeti.Algebra.Group.Subgroup.Normalizer
 public import TauCeti.Algebra.GroupAction.CosetRepresentation
 public import TauCeti.GroupTheory.GroupAction.BisetProduct
 import Mathlib.Tactic.Group
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The pieces of the double coset space of two Levi decompositions

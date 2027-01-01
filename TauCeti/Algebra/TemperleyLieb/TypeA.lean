@@ -7,9 +7,13 @@ module
 
 public import TauCeti.Algebra.TemperleyLieb.PathModel
 public import TauCeti.Combinatorics.SimpleGraph.Hasse
-public import TauCeti.QuantumGroups.QuantumInteger.Real
+import TauCeti.QuantumGroups.QuantumInteger.Real
 
 import TauCeti.Combinatorics.SimpleGraph.PathGraph.Basic
+import TauCeti.QuantumGroups.QuantumInteger.Order
+public import TauCeti.QuantumGroups.QuantumInteger.Chebyshev
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Type-`A` quantum-integer eigenvectors for Temperley–Lieb path models

@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Dual
 public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
-public import TauCeti.RepresentationTheory.RelativeNorm
+import TauCeti.RepresentationTheory.RelativeNorm
 import Mathlib.Analysis.Normed.Module.FiniteDimension
+import TauCeti.RepresentationTheory.Coset
+public import Mathlib.RepresentationTheory.Invariants
 
 /-!
 # Poincaré maps from periods

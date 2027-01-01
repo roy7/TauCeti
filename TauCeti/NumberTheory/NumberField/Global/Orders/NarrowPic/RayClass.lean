@@ -11,6 +11,7 @@ import TauCeti.NumberTheory.NumberField.Global.Approximation.Weak
 import TauCeti.NumberTheory.NumberField.Global.RayClass.Exact
 import TauCeti.NumberTheory.NumberField.Global.RayClass.Integral
 import TauCeti.NumberTheory.NumberField.Global.RayClass.Residue.Basic
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
 
 /-!
 # The narrow Picard group of an order as a quotient of a ray class group

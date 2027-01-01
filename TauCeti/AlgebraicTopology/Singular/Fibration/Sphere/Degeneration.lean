@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Fibration.Sphere.SpectralSequence
 import TauCeti.AlgebraicTopology.Singular.FilteredSpace.PermanentCycle
+import TauCeti.Topology.Category.TopCat.Subspace
 
 /-!
 # Degeneration of the Serre spectral sequence over a sphere

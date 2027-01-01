@@ -12,6 +12,10 @@ public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SectionRing
 
 import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Functor
 import TauCeti.AlgebraicGeometry.Morphisms.Dominant.AffineChart
+import Mathlib.AlgebraicGeometry.Morphisms.Immersion
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Automorphisms act on the pole-divisor embedding by projective transformations

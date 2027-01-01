@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
-public import TauCeti.Probability.RandomSums.Symmetry
-public import TauCeti.Probability.RandomSums.Norm.Symmetric
+import TauCeti.Probability.RandomSums.Symmetry
+import TauCeti.Probability.RandomSums.Norm.Symmetric
 import TauCeti.MeasureTheory.Function.Lp.PiLp
 import TauCeti.Probability.RandomSums.UnitRandomization
+public import TauCeti.Probability.RandomSums.CoefficientLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Type and cotype constants of field-symmetric coefficient laws

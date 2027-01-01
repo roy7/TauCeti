@@ -15,6 +15,8 @@ import TauCeti.Probability.Concentration.SubgaussianTail
 import TauCeti.Probability.Distributions.Chi.Moments
 import TauCeti.Probability.Distributions.Gaussian.Concentration
 import TauCeti.Probability.Distributions.Uniform.Sphere.Norm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Concentration of Lipschitz functions on the sphere

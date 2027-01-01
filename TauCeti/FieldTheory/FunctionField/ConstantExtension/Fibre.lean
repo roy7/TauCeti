@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Algebraic
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Degree
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.ResidueField
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Unramified
-public import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
-public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Degree
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.ResidueField
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Unramified
+import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
 
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basis
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.FiniteDescent
@@ -19,6 +19,10 @@ import TauCeti.FieldTheory.FunctionField.Place.Degree
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Tower
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The places over a place in an algebraic constant field extension

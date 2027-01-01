@@ -7,6 +7,7 @@ module
 
 import TauCeti.Analysis.Complex.CauchyRiemann.Similarity.Scalar
 import TauCeti.Analysis.Complex.Wirtinger.Similarity.Examples
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The scalar comparison for the simple zero of `z e^{-conj z}`

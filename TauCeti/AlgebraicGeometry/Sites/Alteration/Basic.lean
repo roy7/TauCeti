@@ -11,6 +11,7 @@ public import Mathlib.CategoryTheory.Limits.Shapes.Terminal
 public import Mathlib.CategoryTheory.Comma.Over.Basic
 public import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 public import TauCeti.AlgebraicGeometry.Morphisms.Thickening
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The category of alterations over a scheme

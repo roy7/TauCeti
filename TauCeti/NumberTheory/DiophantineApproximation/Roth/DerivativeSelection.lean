@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 public import TauCeti.RingTheory.MvPolynomial.WeightedIndex
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Choosing a Hasse derivative of Roth's auxiliary polynomial

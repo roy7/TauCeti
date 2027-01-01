@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Finiteness.Projective
 public import Mathlib.RingTheory.LocalRing.Pullback
-public import TauCeti.Algebra.Ring.Opposite
+import TauCeti.Algebra.Ring.Opposite
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Extension
 
 /-!

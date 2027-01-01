@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
-public import TauCeti.Probability.MarkovChain.Stationary
+import TauCeti.Probability.MarkovChain.Stationary
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.Generator
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.Shift
 import TauCeti.InformationTheory.PartitionEntropy.CompProd
+import TauCeti.Probability.Process.PathLaw.Shift
+public import TauCeti.Probability.Process.Markov.Chain
+public import Mathlib.Probability.Kernel.Invariance
 
 /-!
 # Entropy of a stationary Markov shift

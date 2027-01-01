@@ -23,6 +23,8 @@ import TauCeti.Algebra.Lie.Killing.Perfect
 import TauCeti.Algebra.Lie.Submodule.Decomposition
 import TauCeti.Algebra.Lie.Submodule.Atom
 import TauCeti.Algebra.Lie.Quotient
+import TauCeti.Algebra.Lie.Killing.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weyl's complete reducibility theorem

@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Delzant.TangentCone
-public import TauCeti.Analysis.Convex.Polyhedron.Boundary
-public import TauCeti.Analysis.Convex.Polyhedron.Direction
+import TauCeti.Analysis.Convex.Polyhedron.Boundary
+import TauCeti.Analysis.Convex.Polyhedron.Direction
 import TauCeti.Analysis.Normed.Module.FiniteDimension
 import TauCeti.LinearAlgebra.AffineSpace.Span
+import TauCeti.Analysis.Convex.Polyhedron.Face
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Analysis.Convex.Intrinsic
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
 
 /-!
 # Faces of Delzant polytopes

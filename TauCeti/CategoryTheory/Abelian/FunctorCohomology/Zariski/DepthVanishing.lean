@@ -7,9 +7,11 @@ module
 
 public import Mathlib.RingTheory.Flat.Basic
 public import Mathlib.RingTheory.Regular.RegularSequence
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.LocalizationVanishing
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.LocalizationVanishing
 import TauCeti.Algebra.Module.LocalizedModule.Away.Basic
 import TauCeti.RingTheory.Regular.Localization.Quotient
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Tensor.Push
+public import Mathlib.Algebra.Module.LocalizedModule.Basic
 
 /-!
 # Vanishing of functor cohomology below the depth

@@ -5,8 +5,9 @@ Authors: Tau Ceti Project
 -/
 module
 
-public import TauCeti.Analysis.Holder.CompLinear
+import TauCeti.Analysis.Holder.CompLinear
 import TauCeti.Analysis.Holder.Translation
+public import TauCeti.Analysis.Holder.Iterated
 
 /-!
 # Fixed-time slices of bounded Hölder functions

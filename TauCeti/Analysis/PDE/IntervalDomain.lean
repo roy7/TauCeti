@@ -8,7 +8,7 @@ module
 public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
 public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
 import TauCeti.Analysis.Calculus.Gradient
-import TauCeti.Analysis.Distribution.TestFunction.LinearEquiv
+public import TauCeti.Analysis.Distribution.TestFunction.LinearEquiv
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Analysis.Normed.Affine.Isometry.Basic
 import TauCeti.Analysis.PDE.DirichletProblem
@@ -18,6 +18,9 @@ import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
 import TauCeti.Data.ENNReal.Inv
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
 import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Topology.MetricSpace.Holder
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The interval domain

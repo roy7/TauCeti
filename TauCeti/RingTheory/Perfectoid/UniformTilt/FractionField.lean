@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.Perfectoid.PreTilt.ValuationRing
 public import TauCeti.RingTheory.Perfectoid.Tilt
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.Integer
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Mathlib's tilt of a field as compatible sequences

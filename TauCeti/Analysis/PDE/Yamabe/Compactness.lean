@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Yamabe.AlmostSharpSobolev
-public import TauCeti.Analysis.PDE.Yamabe.Subcritical
+import TauCeti.Analysis.PDE.Yamabe.AlmostSharpSobolev
+import TauCeti.Analysis.PDE.Yamabe.Subcritical
 import TauCeti.Analysis.Convex.Uniform.Basic
 import TauCeti.Analysis.Normed.Module.DoubleDual
 import TauCeti.Analysis.Normed.Module.WeakSpace.SeqCompact
@@ -17,6 +17,8 @@ import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Rellich
 import TauCeti.MeasureTheory.Integral.BrezisLieb
 import TauCeti.Order.Filter.Extr
 import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
+public import TauCeti.Analysis.PDE.Yamabe.Sobolev
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Compactness of Yamabe minimizing sequences below the sphere threshold

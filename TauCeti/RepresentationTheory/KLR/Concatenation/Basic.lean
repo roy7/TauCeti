@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.OneStrand
+import TauCeti.RepresentationTheory.KLR.OneStrand
 public import TauCeti.RepresentationTheory.KLR.Symmetries.Basic
 public import Mathlib.Logic.Equiv.Fin.Basic
 public import Mathlib.RingTheory.TensorProduct.Maps
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Concatenation of quiver Hecke algebras

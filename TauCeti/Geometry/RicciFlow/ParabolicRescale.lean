@@ -6,10 +6,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Scaling
-public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Distance
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Rescale
+import TauCeti.Geometry.Manifold.Riemannian.Scaling
+import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Distance
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Rescale
 public import TauCeti.Geometry.RicciFlow.Equation
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
 
 /-!
 # Parabolic rescaling of a metric family

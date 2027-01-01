@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Stack.Immersion
-public import TauCeti.AlgebraicGeometry.Stack.Representable.Equivalence
+import TauCeti.AlgebraicGeometry.Stack.Representable.Equivalence
 public import TauCeti.CategoryTheory.Sites.Descent.ObjectProperty
 
 /-!

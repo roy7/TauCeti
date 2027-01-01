@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.CrossSection
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.CrossSection
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.TorusAction
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Basic
+public import TauCeti.RepresentationTheory.ReflectingHyperplane.FundamentalDomain
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The symplectic cross-section `{x ∈ U | μ x ∈ 𝔪°}` over the open Weyl chamber

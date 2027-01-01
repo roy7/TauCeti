@@ -8,10 +8,11 @@ module
 public import Mathlib.MeasureTheory.Function.LpSpace.Complete
 public import TauCeti.MeasureTheory.Function.Lp.ContinuousLinearEquiv
 public import TauCeti.MeasureTheory.Function.Lp.ExtendByZero
-public import TauCeti.MeasureTheory.Function.StronglyMeasurable.FiniteLimit
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.FiniteLimit
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.FiniteSupport
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 import Mathlib.MeasureTheory.Function.LpSpace.CompleteOfCompleteLp
+import TauCeti.MeasureTheory.Function.Lp.Basic
 
 /-!
 # The support-restricted Bochner space at infinity

@@ -8,6 +8,57 @@ module
 public import TauCeti.RingTheory.Affinoid.Polyradius
 public import Mathlib.NumberTheory.Padics.PadicNumbers
 public import Mathlib.NumberTheory.Transcendental.Liouville.LiouvilleNumber
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.RingTheory.Affinoid.SpectralRadius
+import TauCeti.RingTheory.Affinoid.Integral.Basic
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Expand
+import TauCeti.RingTheory.Affinoid.ValueGroup
+import TauCeti.RingTheory.Affinoid.PowerBounded
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Jacobson
+import TauCeti.Analysis.Normed.Unbundled.RootBound
+import TauCeti.RingTheory.Affinoid.Continuity
+import TauCeti.RingTheory.Affinoid.FiniteQuotient
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Nullstellensatz
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Distinguished
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Subst
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Coefficients
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Coefficients
+import TauCeti.RingTheory.MvPolynomial.NormCoeff
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Units
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Quotient
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Basis
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+import TauCeti.RingTheory.PowerSeries.GaussNorm.NearOne
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Division
+import TauCeti.RingTheory.PowerSeries.GaussNorm.Estimates
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Radius
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Sum
+import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
+import TauCeti.RingTheory.Huber.WeightedEval.Mul
+import TauCeti.Order.Filter.ZeroAndBoundedAtFilter
+import TauCeti.Analysis.Normed.Group.NullFamily
+import TauCeti.Topology.Order.OrderClosed
+import TauCeti.Topology.ContinuousMap.Bounded.FiniteSupport
+import TauCeti.Algebra.Ring.Submonoid
+import TauCeti.RingTheory.MvPowerSeries.Rescale
+import TauCeti.Analysis.Normed.Ring.MulUnit
+import TauCeti.RingTheory.MvPowerSeries.NormCoeff
+import TauCeti.RingTheory.Jacobson.Ring
+import TauCeti.Analysis.Asymptotics.Lemmas
+import TauCeti.RingTheory.Ideal.Quotient.Radical
+import TauCeti.Algebra.Polynomial.Eval.Nonarchimedean
+import TauCeti.Algebra.Order.Ring.IsPowMul
+import TauCeti.Algebra.Module.Torsion.Finite
+import TauCeti.Algebra.Group.Submonoid.Defs
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.RingTheory.MvPowerSeries.Substitution
+import TauCeti.RingTheory.MvPowerSeries.Basic
+import TauCeti.Data.Nat.ModEq
+import TauCeti.Data.Finsupp.Weight
+import TauCeti.Data.Finsupp.Order
+import TauCeti.Data.Finsupp.MapDomain
+import TauCeti.RingTheory.Ideal.Maps
 
 /-!
 # Strict and non-strict radii over the p-adic numbers

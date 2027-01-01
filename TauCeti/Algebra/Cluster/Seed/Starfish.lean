@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.Seed.UpperBound.Basic
-public import TauCeti.AlgebraicGeometry.Modules.CoherentHartogs.Intersection
+import TauCeti.AlgebraicGeometry.Modules.CoherentHartogs.Intersection
 import TauCeti.RingTheory.Localization.Away.AdjoinInv
 import TauCeti.RingTheory.Localization.Normal
 import TauCeti.RingTheory.SerreCondition.Normal
 import Mathlib.Algebra.MvPolynomial.Division
+public import TauCeti.RingTheory.SerreCondition.Basic
 
 /-!
 # The Starfish lemma

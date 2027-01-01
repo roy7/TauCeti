@@ -13,11 +13,11 @@ module
 public import Mathlib.LinearAlgebra.Matrix.Trace
 public import Mathlib.LinearAlgebra.Trace
 public import Mathlib.RingTheory.SimpleRing.Matrix
-public import TauCeti.Algebra.CentralSimple.BaseChange
+import TauCeti.Algebra.CentralSimple.BaseChange
 public import TauCeti.Algebra.CentralSimple.ReducedCharpoly
 -- The quaternion reduced trace occurs in the statement of
 -- `TauCeti.Algebra.reducedTrace_quaternionAlgebra`.
-public import TauCeti.Algebra.Quaternion.ReducedTrace
+import TauCeti.Algebra.Quaternion.ReducedTrace
 -- Used only in proofs: the coefficients of the characteristic polynomial, the trace of left
 -- multiplication on matrices, the conjugation of left multiplication by a splitting, and the
 -- identifications `S ⊗ Mₙ(A) ≃ Mₙ(S ⊗ A)` and `Mₙ(M_d(S)) ≃ M_{n × d}(S)`.

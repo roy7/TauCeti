@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Harmonic
+import TauCeti.Geometry.Manifold.DeRham.Harmonic
 import TauCeti.Geometry.Manifold.DeRham.Harmonic.DegreeOne
 import TauCeti.Geometry.Manifold.DeRham.OrientationCover
 import TauCeti.Geometry.Manifold.Orientation.Cover.Smooth
@@ -15,6 +15,9 @@ import TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple
 import TauCeti.Geometry.Manifold.Riemannian.OneForm.Basic
 import TauCeti.Geometry.Manifold.Riemannian.OneForm.Harmonic
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Pullback
+public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Bochner vanishing in degree one

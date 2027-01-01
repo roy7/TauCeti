@@ -8,6 +8,8 @@ module
 public import Mathlib.Analysis.CStarAlgebra.ContinuousMap
 public import Mathlib.Topology.ContinuousMap.ContinuousSqrt
 public import TauCeti.Analysis.CStarAlgebra.Trace.LowerSemicontinuous
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Checks: a lower semicontinuous trace that is not semifinite

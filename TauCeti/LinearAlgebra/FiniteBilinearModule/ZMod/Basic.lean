@@ -10,6 +10,10 @@ public import Mathlib.Algebra.Module.ZMod
 public import Mathlib.LinearAlgebra.BilinearForm.Properties
 public import Mathlib.LinearAlgebra.BilinearForm.IsometryEquiv
 public import TauCeti.Algebra.AddCircle
+import TauCeti.Algebra.Module.CharacterModule
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Residue-ring forms of finite bilinear modules

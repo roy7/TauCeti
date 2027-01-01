@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Coadjoint.ComplexProjectiveSpace
+import TauCeti.Geometry.Symplectic.Coadjoint.ComplexProjectiveSpace
 public import TauCeti.Geometry.Symplectic.Coadjoint.Grassmannian
-public import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.Stabilizer
+import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.Stabilizer
+import TauCeti.Geometry.Symplectic.Coadjoint.Homogeneous
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.ComplexProjectiveSpace
+public import TauCeti.Geometry.Lie.Subgroup.Unitary.UnitaryGroup
+public import TauCeti.Geometry.Symplectic.Coadjoint.Orbit
+public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Unitary
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hyperplanes of `ℂⁿ⁺¹` as a coadjoint orbit of `U(n + 1)`

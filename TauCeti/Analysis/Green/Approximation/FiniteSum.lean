@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.Approximation
+import TauCeti.Analysis.Green.Approximation
 import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Proximity
+import TauCeti.Analysis.Green.WindingWeight.Convergence
+public import TauCeti.Analysis.Green.WindingWeight.Basic
+import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.PolygonalApproximation
+public import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Gluing
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Simultaneous polygonal approximation of finite curve families

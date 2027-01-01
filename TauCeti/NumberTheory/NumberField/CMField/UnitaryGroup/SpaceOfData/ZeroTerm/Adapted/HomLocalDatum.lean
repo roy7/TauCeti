@@ -7,11 +7,14 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.IntegralFrame
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.ReadsAt
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.BaseAdapted
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.BaseAdapted
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.Hom.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.Hom.Target.Adapted
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.Hom.Target.Adapted
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.LocalDatum
 public import TauCeti.NumberTheory.ThetaLift.StandardData.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.Hom.Target
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.LinearAlgebra.Matrix.SubalgebraEntries
 
 /-!
 # Slices of local data standard in an integral frame

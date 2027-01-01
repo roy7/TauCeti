@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Weak mixed eigenvalues from a complete family of eigenfunctions

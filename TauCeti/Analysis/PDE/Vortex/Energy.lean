@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Decay
+import TauCeti.Analysis.PDE.Vortex.Decay
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Integral
+import TauCeti.Analysis.PDE.Vortex.ScalarEquation
+public import TauCeti.Analysis.PDE.Vortex.Deformation
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 
 /-!
 # Finite energy of plane vortex solutions

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Completion
-public import TauCeti.Probability.Martingale.CountableStopping
-public import TauCeti.Probability.Martingale.Local.Dominated
-public import TauCeti.Probability.Process.CountableLevelLocalizer
+import TauCeti.Probability.Martingale.Completion
+import TauCeti.Probability.Martingale.CountableStopping
+import TauCeti.Probability.Martingale.Local.Dominated
+import TauCeti.Probability.Process.CountableLevelLocalizer
 import TauCeti.Probability.Process.LocalProperty
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.Completion
+public import Mathlib.Probability.Process.LocalProperty
+import TauCeti.Probability.Martingale.Basic
+import TauCeti.Probability.Process.Stopping
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Descent of continuous local martingales to smaller filtrations

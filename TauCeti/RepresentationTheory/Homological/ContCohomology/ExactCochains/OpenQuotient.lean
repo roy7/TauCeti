@@ -8,6 +8,9 @@ module
 public import TauCeti.RepresentationTheory.Continuous.TopRep.QuotSMulTop
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExactCochains.Basic
 import TauCeti.RepresentationTheory.Continuous.TopRep.KernelCokernel
+import Mathlib.Topology.Algebra.Group.ClosedSubgroup
+import Mathlib.Data.EReal.Inv
+public import Mathlib.RingTheory.QuotSMulTop
 
 /-!
 # The short exact sequence of an open subrepresentation

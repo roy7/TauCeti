@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
+import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
 public import TauCeti.Algebra.Coalgebra.Comodule.SymmetricAlgebra.Polynomial
 import Mathlib.RingTheory.MvPolynomial.Tower
 import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Points acting by scalars on homogeneous polynomial functions

@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.OddWeight
+import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.OddWeight
 import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.Genus
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Cusp.Gamma
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Elliptic.Gamma.Basic
+public import Mathlib.NumberTheory.ModularForms.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Tactic.NormNum.Parity
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks for the dimension formulas in odd weight

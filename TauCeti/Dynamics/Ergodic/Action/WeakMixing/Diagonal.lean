@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.Action.Eigenfunction
+import TauCeti.Dynamics.Ergodic.Action.Eigenfunction
 public import TauCeti.Dynamics.Ergodic.Action.Mixing
 public import TauCeti.Dynamics.Ergodic.Action.WeakMixing.Basic
-public import TauCeti.MeasureTheory.Group.Action
+import TauCeti.MeasureTheory.Group.Action
 import TauCeti.Analysis.Semigroups.Group.MeanErgodic
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import TauCeti.Dynamics.Ergodic.Action.Mixing.Eigenfunction
@@ -18,6 +18,11 @@ import TauCeti.Dynamics.Ergodic.Action.WeakMixing.Product
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.Lp.Const
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
+public import TauCeti.Dynamics.Ergodic.Action.Koopman
+public import TauCeti.Analysis.Semigroups.Group.Eigenspace
+import TauCeti.MeasureTheory.Group.Arithmetic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weak mixing of real flows: the diagonal action, Cesàro means and time maps

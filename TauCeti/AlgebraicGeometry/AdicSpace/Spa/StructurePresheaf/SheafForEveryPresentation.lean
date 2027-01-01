@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Completion.Homeomorph
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.SheafCriterion
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Completion.Homeomorph
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.SheafCriterion
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Basic
-public import TauCeti.RingTheory.Huber.Pair
+import TauCeti.RingTheory.Huber.Pair
 
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Transport
 import TauCeti.RingTheory.Huber.RingOfDefinition
+public import Mathlib.CategoryTheory.Sites.Spaces
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Sheafhood across compatible presentations

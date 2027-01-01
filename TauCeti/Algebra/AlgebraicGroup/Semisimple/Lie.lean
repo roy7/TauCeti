@@ -5,10 +5,23 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Semisimple
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Semisimple
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.LieContainment
 import Mathlib.Algebra.Lie.CartanCriterion
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Lie
+import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
+public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Basic
+import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Dimension
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Basic
+public import Mathlib.Algebra.Lie.Killing
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Recognizing semisimple affine groups by their Lie algebras

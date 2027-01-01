@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.FenchelMoreau
+import TauCeti.Analysis.Convex.FenchelMoreau
 public import TauCeti.Analysis.Convex.InfimalConvolution
+import TauCeti.Data.EReal.Operations
 
 /-!
 # The Legendre transform in the Newton polygon convention

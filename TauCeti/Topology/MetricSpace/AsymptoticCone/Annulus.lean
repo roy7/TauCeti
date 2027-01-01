@@ -5,10 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.AsymptoticCone.UniformDistance
+import TauCeti.Topology.MetricSpace.AsymptoticCone.UniformDistance
 public import TauCeti.Topology.MetricSpace.Annulus
 public import TauCeti.Topology.MetricSpace.GromovHausdorff.Correspondence
 import TauCeti.Topology.MetricSpace.Pseudo.Lemmas
+public import TauCeti.Topology.MetricSpace.AsymptoticCone.Basic
 
 /-!
 # Rescaled annuli and radial annuli in the asymptotic cone

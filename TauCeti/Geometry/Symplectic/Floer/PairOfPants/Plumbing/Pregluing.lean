@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Basic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Basic
 import TauCeti.Geometry.Symplectic.JHolomorphic.RealChart
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Pre-gluing two Floer pairs of pants broken at an orbit

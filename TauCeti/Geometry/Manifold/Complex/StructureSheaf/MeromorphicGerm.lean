@@ -9,7 +9,7 @@ public import Mathlib.RingTheory.Localization.FractionRing
 public import TauCeti.Analysis.Meromorphic.OrderFiltration
 public import TauCeti.Analysis.Meromorphic.PrincipalPart
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Coordinate
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Domain
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Domain
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Germ
 
 /-!

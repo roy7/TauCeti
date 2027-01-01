@@ -7,10 +7,12 @@ module
 
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Basic
 public import TauCeti.Analysis.SpecialFunctions.Complex.UnitCircleLoop
-import TauCeti.Analysis.Complex.Circle.Basic
+public import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
 import TauCeti.AlgebraicTopology.Singular.AddCircle
 import TauCeti.Topology.Homotopy.Punctured.StarConvex
+import TauCeti.Topology.Instances.AddCircle.Loops
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 
 /-!
 # The first homology of the punctured plane

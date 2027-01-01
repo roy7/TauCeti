@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Torus
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Torus
+public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Basic
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Model
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Complex.Circle
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Checks: the local model of the circle acting on the sphere

@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.DoubleCoset.Identity
-public import TauCeti.RepresentationTheory.Induction.FrobeniusReciprocity
-public import TauCeti.RepresentationTheory.Induction.Mackey.Hom
+import TauCeti.GroupTheory.DoubleCoset.Identity
+import TauCeti.RepresentationTheory.Induction.FrobeniusReciprocity
+import TauCeti.RepresentationTheory.Induction.Mackey.Hom
 import TauCeti.RepresentationTheory.Induction.Mackey.IdentityComponent
 
-public import TauCeti.RepresentationTheory.Induction.Mackey.Representative
+import TauCeti.RepresentationTheory.Induction.Mackey.Representative
+public import TauCeti.RepresentationTheory.Induction.Mackey.Basic
+import TauCeti.RepresentationTheory.Induction.Character
+public import TauCeti.RepresentationTheory.CharacterTable.Pairing
+import TauCeti.CategoryTheory.Action.Restriction
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The intertwining-number formula

@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.Aspherical
-public import TauCeti.Geometry.Manifold.Morse.DG.Prod
+import TauCeti.Geometry.Manifold.Morse.DG.Aspherical
+import TauCeti.Geometry.Manifold.Morse.DG.Prod
 import TauCeti.Algebra.Homology.DG.Twisted.TrivialAction
 import TauCeti.Topology.Homotopy.HomotopyGroup.Product
+public import TauCeti.Geometry.Manifold.Morse.DG.Fibration
+import TauCeti.Geometry.Manifold.Morse.DG.DegreeZero
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Prod.Integral
+public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Slice
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The fibration comparison of the DG Morse complex over an aspherical product

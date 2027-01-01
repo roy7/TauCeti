@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Convex.Function
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
-public import TauCeti.MeasureTheory.Function.SchwarzRearrangement.CriticalValues
+import TauCeti.MeasureTheory.Function.SchwarzRearrangement.CriticalValues
 import Mathlib.Analysis.Calculus.Rademacher
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Analysis.BoundedVariation.LevelSurface
@@ -22,6 +22,13 @@ import TauCeti.Analysis.Normed.Group.Lipschitz
 import TauCeti.MeasureTheory.Function.Coarea.Critical
 import TauCeti.MeasureTheory.Function.Monotone
 import TauCeti.MeasureTheory.Integral.ReciprocalWeight
+import TauCeti.MeasureTheory.Function.SchwarzRearrangement.Lipschitz
+import TauCeti.MeasureTheory.Function.Coarea.DistributionFunction
+import TauCeti.MeasureTheory.Function.Coarea.Integral
+public import TauCeti.MeasureTheory.Function.SchwarzRearrangement
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # The Pólya–Szegő inequality for Lipschitz functions

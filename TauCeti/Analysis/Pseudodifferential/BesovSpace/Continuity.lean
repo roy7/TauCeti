@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Besov
 public import TauCeti.Analysis.Pseudodifferential.BesovSpace
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Topology
+import TauCeti.Analysis.Pseudodifferential.Symbol.Topology
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Postcomp
 import TauCeti.Analysis.LocallyConvex.WithSeminorms
 import TauCeti.Analysis.Pseudodifferential.TemperedDistribution.Continuity

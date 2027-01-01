@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Pinning.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Pinning.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Tangent.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.BaseChange
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Base change of the standard symplectic pinning

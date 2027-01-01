@@ -7,11 +7,14 @@ module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.QuadraticTwoForm
 public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
-public import TauCeti.Analysis.PDE.SeibergWitten.UnitaryLift
+import TauCeti.Analysis.PDE.SeibergWitten.UnitaryLift
 public import TauCeti.Topology.VectorBundle.SpinStructure.AlmostComplex.Anticanonical
 public import TauCeti.Topology.VectorBundle.SpinStructure.HalfSpinorSplitting
 import TauCeti.Topology.FiberBundle.Prod
 import TauCeti.Topology.VectorBundle.Hom
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The canonical spinor of the canonical `Spinᶜ` structure

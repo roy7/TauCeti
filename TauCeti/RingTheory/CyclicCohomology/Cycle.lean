@@ -7,8 +7,9 @@ module
 
 public import TauCeti.RingTheory.CyclicCohomology.Cohomology
 public import TauCeti.RingTheory.CyclicCohomology.ConnesOperator
-public import TauCeti.Algebra.Homology.DG.Algebra.Cohomology
+import TauCeti.Algebra.Homology.DG.Algebra.Cohomology
 import TauCeti.Data.Fin.Tuple.Basic
+public import TauCeti.Algebra.Homology.DG.Algebra.Defs
 
 /-!
 # The character of a cycle

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.VonNeumannAlgebra.Projection.Equivalence
 import TauCeti.Algebra.Star.Projection.Conjugate
 import TauCeti.Analysis.VonNeumannAlgebra.Projection.StrongConvergence
+import Mathlib.Algebra.Order.Star.Projection
 
 /-!
 # The Schröder–Bernstein theorem for projections

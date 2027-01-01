@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Species.AdjointReflection
+import TauCeti.RepresentationTheory.Species.AdjointReflection
 import Mathlib.Algebra.Order.Monoid.Prod
+public import TauCeti.RepresentationTheory.Species.BranchReflection
+import TauCeti.Algebra.Category.FGModuleCat.Vertex
+public import TauCeti.Algebra.Category.FGModuleCat.Comma
+public import TauCeti.CategoryTheory.Skeletal
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Reconstructing representations by successive reflections

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.FinitelyGenerated
+import TauCeti.RepresentationTheory.FinitelyGenerated
 public import TauCeti.RepresentationTheory.Smooth.CompactInduction.Frobenius
 import TauCeti.RepresentationTheory.Subrepresentation.Quotient
 

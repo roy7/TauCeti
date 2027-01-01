@@ -9,6 +9,8 @@ public import Mathlib.MeasureTheory.Measure.MeasureSpaceDef
 public import TauCeti.Topology.Order.Cadlag.Modulus
 import TauCeti.Algebra.Order.Monoid.GapCount
 import TauCeti.MeasureTheory.Integral.Lebesgue.Encard
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # The càdlàg modulus of random paths

@@ -16,6 +16,7 @@ import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Topology.Algebra.Algebra
 import TauCeti.Analysis.Normed.Field.Basic
 import TauCeti.Analysis.Normed.Group.NullFamily
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Annulus evaluations over complete normed fields and joint injectivity

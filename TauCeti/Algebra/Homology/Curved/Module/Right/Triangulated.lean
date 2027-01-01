@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Suspension
 public import TauCeti.CategoryTheory.Exact.Stable.Triangulated
 public import Mathlib.CategoryTheory.Triangulated.Subcategory
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The homotopy category of curved right modules is triangulated

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Cusp.Coordinate
+import TauCeti.Analysis.Complex.UpperHalfPlane.Cusp.Coordinate
 
 import TauCeti.Analysis.Analytic.OfScalars
+public import Mathlib.Analysis.Complex.Periodic
+public import Mathlib.Analysis.Complex.UpperHalfPlane.FunctionsBoundedAtInfty
 
 /-!
 # Coefficient uniqueness from a common cusp-tail sum

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Polynomial.SquarefreeBasis
-public import TauCeti.RingTheory.MvPolynomial.Lazard.Map
+import TauCeti.RingTheory.MvPolynomial.Lazard.Map
 import TauCeti.RingTheory.MvPolynomial.GCDMonoid
+public import TauCeti.RingTheory.MvPolynomial.Lazard.Evaluation
+import TauCeti.Algebra.MvPolynomial.Equiv
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Lazard content and multiplicity reconstruction from squarefree bases

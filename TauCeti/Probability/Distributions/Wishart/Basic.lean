@@ -9,7 +9,7 @@ public import Mathlib.Analysis.InnerProductSpace.GramMatrix
 public import Mathlib.Probability.HasLaw
 public import TauCeti.Analysis.Matrix.Hermitian.Gram
 public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Congruence
-public import TauCeti.Probability.Distributions.Gaussian.Affine
+import TauCeti.Probability.Distributions.Gaussian.Affine
 
 import Mathlib.MeasureTheory.Group.Convolution
 import Mathlib.Probability.ProductMeasure
@@ -18,6 +18,10 @@ import TauCeti.Analysis.Matrix.GramFactorization
 import TauCeti.Analysis.Matrix.Sqrt
 import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Determinant
 import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Rank
+import TauCeti.Analysis.Matrix.MeasurableSpace
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Instances.Matrix
 
 /-!
 # The Gaussian-Gram Wishart family

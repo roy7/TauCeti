@@ -14,6 +14,7 @@ public import TauCeti.RepresentationTheory.Smooth.Admissible
 public import TauCeti.RepresentationTheory.Smooth.Hecke.Spherical.Basic
 public import TauCeti.RepresentationTheory.Smooth.Hecke.Spherical.GeneralLinear
 public import TauCeti.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.Topology.Algebra.Valued.ValuativeRel
 
 /-!
 # Examples for the spherical line of `GL_n`

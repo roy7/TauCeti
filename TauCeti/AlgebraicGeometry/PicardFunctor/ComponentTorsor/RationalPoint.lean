@@ -7,8 +7,11 @@ module
 
 public import TauCeti.AlgebraicGeometry.Geometrically.Integral
 public import TauCeti.AlgebraicGeometry.PicardFunctor.ComponentTorsor.Basic
-public import TauCeti.AlgebraicGeometry.PicardFunctor.SheafPoints
+import TauCeti.AlgebraicGeometry.PicardFunctor.SheafPoints
 public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Points of the Picard components over a field with a rational point

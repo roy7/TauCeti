@@ -7,6 +7,13 @@ module
 
 public import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.RPolynomial
 import TauCeti.Algebra.Polynomial.Laurent.Injective
+import TauCeti.GroupTheory.Coxeter.StrongExchange
+import TauCeti.GroupTheory.Coxeter.Length
+public import Mathlib.Algebra.Polynomial.Degree.IsMonicOfDegree
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The positive normalization of R-polynomials

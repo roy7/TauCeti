@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Diffeomorph
-public import TauCeti.Geometry.Manifold.Complex.Analytic
+import TauCeti.Geometry.Manifold.Complex.Analytic
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Analytic diffeomorphisms of complex manifolds

@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.Chebotarev.Crossing.TaggedCount
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.NumberTheory.PrimesCongruentOne
+public import Mathlib.Algebra.Algebra.Equiv
 
 /-!
 # The crossing constant of an auxiliary cyclic group

@@ -23,6 +23,7 @@ import TauCeti.Analysis.Calculus.ContDiff.Matrix
 import TauCeti.Analysis.Complex.Annulus.Basic
 import TauCeti.Analysis.Fredholm.CompactPerturbation
 import TauCeti.Analysis.Complex.Laurent.WeightedConvolution
+import TauCeti.Analysis.Complex.Laurent.Expansion
 
 /-!
 # Weak left factorization of holomorphic matrices on an annulus

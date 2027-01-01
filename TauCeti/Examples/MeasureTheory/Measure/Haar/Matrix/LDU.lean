@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.MeasureTheory.Measure.Haar.Matrix.LDU
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Examples of integration in complex LDU coordinates

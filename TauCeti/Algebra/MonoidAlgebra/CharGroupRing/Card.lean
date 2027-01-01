@@ -5,16 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Presentation.Card
-public import TauCeti.Algebra.MonoidAlgebra.CharGroupRing.Lattice
-public import TauCeti.RingTheory.Ideal.Quotient.Pi
-public import TauCeti.RingTheory.Subring.FiniteIndex
+import TauCeti.Algebra.Module.Presentation.Card
+import TauCeti.Algebra.MonoidAlgebra.CharGroupRing.Lattice
+import TauCeti.RingTheory.Ideal.Quotient.Pi
+import TauCeti.RingTheory.Subring.FiniteIndex
 public import Mathlib.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
 import TauCeti.RingTheory.Ideal.Quotient.Regular
 import TauCeti.SetTheory.Cardinal.Finite
 import Mathlib.Algebra.GroupWithZero.Units.Fintype
 import Mathlib.Algebra.Regular.Pi
 import Mathlib.Data.ZMod.QuotientRing
+public import TauCeti.Algebra.MonoidAlgebra.CharGroupRing.Basic
+public import TauCeti.Algebra.Module.Presentation.Quadratic
 
 /-!
 # The order of principal quotients and quadratically presented modules over character group rings

@@ -5,14 +5,19 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Order.BigOperators.Sum.Filter
+import TauCeti.Algebra.Order.BigOperators.Sum.Filter
 public import TauCeti.Probability.Distributions.DirichletMultinomial.Basic
-public import TauCeti.Probability.Distributions.Dirichlet.Aggregation
-public import TauCeti.Probability.Distributions.Dirichlet.Marginal
-public import TauCeti.Probability.Distributions.Multinomial.Aggregation
-public import TauCeti.Probability.Distributions.Multinomial.Marginal
+import TauCeti.Probability.Distributions.Dirichlet.Aggregation
+import TauCeti.Probability.Distributions.Dirichlet.Marginal
+import TauCeti.Probability.Distributions.Multinomial.Aggregation
+import TauCeti.Probability.Distributions.Multinomial.Marginal
 public import TauCeti.Probability.Distributions.BetaBinomial.Basic
 import TauCeti.Geometry.Convex.ConvexSpace.Defs
+import TauCeti.Probability.Distributions.Binomial.Measurability
+import TauCeti.Probability.Distributions.Dirichlet.Measurability
+import TauCeti.Probability.Distributions.Multinomial.Measurability
+import TauCeti.MeasureTheory.Constructions.BorelSpace.StdSimplex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Aggregation and marginals of Dirichlet-multinomial laws

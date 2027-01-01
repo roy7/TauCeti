@@ -8,6 +8,7 @@ module
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.HasPullback
 public import TauCeti.CategoryTheory.FiberedCategory.DiscretePullbackFibration
 public import TauCeti.CategoryTheory.Monad.OverCodomain.Basic
+import TauCeti.CategoryTheory.Monad.Algebra
 
 /-!
 # Pulling back algebras of a monad over the codomain

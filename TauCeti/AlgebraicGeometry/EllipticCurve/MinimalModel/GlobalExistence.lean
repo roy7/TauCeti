@@ -10,6 +10,7 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel
 import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Basic
 import TauCeti.RingTheory.DedekindDomain.Factorization
+public import TauCeti.RingTheory.ClassGroup.Basic
 
 /-!
 # Existence of globally minimal and sharp semi-global Weierstrass equations

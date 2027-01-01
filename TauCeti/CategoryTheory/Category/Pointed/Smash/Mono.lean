@@ -7,7 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Category.Pointed.Smash.Basic
 public import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
-public import TauCeti.CategoryTheory.Monoidal.Mono
+import TauCeti.CategoryTheory.Monoidal.Mono
 
 /-!
 # Monomorphisms and the smash product of pointed types

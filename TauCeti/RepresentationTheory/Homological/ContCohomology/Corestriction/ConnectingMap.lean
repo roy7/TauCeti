@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.AllDegrees
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Corestriction and the connecting maps of continuous cohomology

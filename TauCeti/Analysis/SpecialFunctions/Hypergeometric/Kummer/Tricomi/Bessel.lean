@@ -5,13 +5,14 @@ Authors: Bastiaan J Braams
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Bessel.K.Basic
+import TauCeti.Analysis.SpecialFunctions.Bessel.K.Basic
 public import TauCeti.Analysis.SpecialFunctions.Bessel.Spherical.Hankel
 public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Tricomi.Basic
 
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Cotangent
 import TauCeti.Analysis.Complex.IntegerCompl
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.BesselI
+import TauCeti.Analysis.SpecialFunctions.Gamma.Reciprocal.Reflection
 
 /-!
 # The modified Bessel function `K_ν` as a confluent hypergeometric function

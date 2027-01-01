@@ -13,6 +13,7 @@ import Mathlib.Algebra.Algebra.Tower
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import Mathlib.LinearAlgebra.LinearIndependent.Basic
 import Mathlib.LinearAlgebra.Span.Basic
+import Mathlib.Algebra.Algebra.Pi
 
 /-!
 # Spans of matrix-framed families

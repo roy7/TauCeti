@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.HalfSpace
+import TauCeti.Analysis.BoundedVariation.Weighted.HalfSpace
 public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
+import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
+public import TauCeti.Probability.Distributions.Gaussian.IsoperimetricProfile
+import TauCeti.Probability.Distributions.Gaussian.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Checks: the Gaussian perimeter of half-spaces

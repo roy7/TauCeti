@@ -7,9 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.CellResolution
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Sphere.Basic
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
-public import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Relative.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Relative.Basic
 
 /-!
 # The semi-free resolution of the ground ring over the chains on the loops of a sphere

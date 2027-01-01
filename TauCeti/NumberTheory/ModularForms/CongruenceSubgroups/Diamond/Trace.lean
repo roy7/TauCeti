@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
 
 /-!
 # Diamond labels at prescribed trace

@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Calculus.Gradient.Basic
 public import Mathlib.Analysis.Convex.Intrinsic
 public import TauCeti.Analysis.Convex.Legendre.EssentiallySmooth
-public import TauCeti.Analysis.Convex.Subdifferential.Basic
+import TauCeti.Analysis.Convex.Subdifferential.Basic
 public import TauCeti.Probability.LargeDeviations.GartnerEllis.Lower
 import TauCeti.Analysis.Convex.Differentiability
 import TauCeti.Analysis.Convex.EffectiveDomain.Basic
@@ -16,6 +16,8 @@ import TauCeti.Analysis.Convex.EffectiveDomain.Infimum
 import TauCeti.Analysis.Convex.FenchelMoreau
 import TauCeti.Analysis.Convex.Subdifferential.Intrinsic
 import TauCeti.Probability.LargeDeviations.GartnerEllis.Basic
+import TauCeti.Data.EReal.Operations
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Steepness, Rockafellar's lemma and the Gärtner–Ellis theorem

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Hodge.Mixed.Conjugation
+import TauCeti.Geometry.Hodge.Mixed.Conjugation
 import TauCeti.LinearAlgebra.Submodule.Compl
 import TauCeti.LinearAlgebra.Submodule.Prod.Basic
 import TauCeti.Order.CompactlyGenerated
+public import TauCeti.Geometry.Hodge.Mixed.DeligneSplitting
 
 /-!
 # Mixed Hodge structures from a bigrading

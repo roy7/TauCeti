@@ -5,16 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Determinant.Pencil
-public import TauCeti.Algebra.Star.Unitary.Infinitude
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Cayley
+import TauCeti.LinearAlgebra.Matrix.Determinant.Pencil
+import TauCeti.Algebra.Star.Unitary.Infinitude
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Cayley
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
-public import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
-public import TauCeti.Topology.Algebra.Ring.CayleyChart
-public import TauCeti.Topology.Instances.Matrix
+import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Algebra.Ring.CayleyChart
+import TauCeti.Topology.Instances.Matrix
 public import Mathlib.Topology.Algebra.Group.Matrix
 import Mathlib.Topology.Algebra.Group.Subgroup
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
+public import Mathlib.Topology.Algebra.IsOpenUnits
 
 /-!
 # Approximation in unitary groups by Cayley coordinates

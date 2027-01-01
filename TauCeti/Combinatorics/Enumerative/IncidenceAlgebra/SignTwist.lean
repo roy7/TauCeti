@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.Enumerative.IncidenceAlgebra
-public import TauCeti.Algebra.Ring.Parity
+import TauCeti.Algebra.Ring.Parity
 
 /-!
 # Sign twisting in an incidence algebra

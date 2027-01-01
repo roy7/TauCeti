@@ -13,6 +13,8 @@ import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.MeasureTheory.Measure.TotalVariation.Countable
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.RoundUp
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.TotallyBounded
+import Mathlib.Probability.Moments.Variance
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
 
 /-!
 # The Gromov–Hausdorff–Prokhorov space is separable

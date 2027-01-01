@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.HasLaw
-public import TauCeti.Analysis.Matrix.SampleCovariance.Eigenvalues
-public import TauCeti.Analysis.Matrix.SampleCovariance.NonBacktracking
+import TauCeti.Analysis.Matrix.SampleCovariance.Eigenvalues
+import TauCeti.Analysis.Matrix.SampleCovariance.NonBacktracking
 public import TauCeti.Probability.Moments.CenteredTruncation
 import TauCeti.Analysis.Matrix.SpectralMeasure.Standardization
 import TauCeti.MeasureTheory.Measure.Support
@@ -18,6 +18,16 @@ import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Probability.RandomMatrix.SampleCovariance.MarchenkoPastur
 import TauCeti.Probability.RandomMatrix.SampleCovariance.Trace.NonBacktracking
 import TauCeti.Probability.RandomMatrix.SampleCovariance.Truncation
+import TauCeti.Analysis.Matrix.SpectralMeasure.ExtremeEigenvalues
+import TauCeti.Analysis.Matrix.SampleCovariance.Rank
+public import TauCeti.Analysis.Matrix.SampleSecondMoment
+public import TauCeti.LinearAlgebra.Matrix.NonBacktracking
+import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+public import Mathlib.Analysis.Matrix.Spectrum
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Basic
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # The lower edge of a sample covariance matrix

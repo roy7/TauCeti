@@ -8,6 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.FunctionField
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PrincipalParts.Naturality
 public import TauCeti.FieldTheory.FunctionField.Repartition.Basic
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Place
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Repartitions and scheme-theoretic principal parts

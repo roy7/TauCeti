@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.ConditionalLabelEntropy.Countable
+import TauCeti.InformationTheory.ConditionalLabelEntropy.Countable
 import TauCeti.Data.ENNReal.NatCastDiv
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
 import TauCeti.InformationTheory.ConditionalLabelEntropy.AtomComparison
+public import TauCeti.InformationTheory.ConditionalLabelEntropy
+public import TauCeti.InformationTheory.PartitionEntropy
 
 /-!
 # Finite entropy of a variable-length observation

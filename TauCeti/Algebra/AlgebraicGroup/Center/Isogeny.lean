@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Center.RepresentableQuotient
 public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
 import TauCeti.Algebra.AlgebraicGroup.Isogeny.FiniteCenter
+import TauCeti.Algebra.AlgebraicGroup.Center.Functoriality
 
 /-!
 # Isogenies identify center quotients

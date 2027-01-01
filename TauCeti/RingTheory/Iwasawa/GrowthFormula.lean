@@ -10,7 +10,7 @@ public import Mathlib.Order.Filter.AtTopBot.Defs
 public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
 public import Mathlib.RingTheory.QuotSMulTop
 public import TauCeti.RingTheory.Iwasawa.LambdaInvariant
-public import TauCeti.RingTheory.Iwasawa.MuInvariant
+import TauCeti.RingTheory.Iwasawa.MuInvariant
 
 import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 import TauCeti.NumberTheory.Padics.RingHoms
@@ -22,6 +22,9 @@ import TauCeti.RingTheory.Polynomial.Cyclotomic.PrimePow
 import TauCeti.RingTheory.Polynomial.Distinguished
 import TauCeti.RingTheory.PowerSeries.Weierstrass.Norm
 import TauCeti.RingTheory.RegularLocalRing.PowerSeries
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Charpoly
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Iwasawa's growth formula

@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.CommAlgCat.Perfect
-public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Perfect
+import TauCeti.Algebra.Category.CommAlgCat.Perfect
+import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Perfect
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.RelativePosition.Basic
-public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.RelativePosition.Locus
+import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.RelativePosition.Locus
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Translate
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.Basic
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.RingTheory.WittVector.FractionRing
 import TauCeti.RingTheory.WittVector.Frobenius.Basic
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Perfect.Points
 
 /-!
 # Bounded and exact spherical loci of `GL_n` over Witt vectors

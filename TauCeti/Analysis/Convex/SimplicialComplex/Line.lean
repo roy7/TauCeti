@@ -14,6 +14,7 @@ import TauCeti.Analysis.Convex.OpenSimplex
 import TauCeti.Analysis.Convex.SimplicialComplex.Map
 import TauCeti.Analysis.Convex.SimplicialComplex.Restrict
 import TauCeti.Analysis.Convex.SimplicialComplex.Subdivision
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Triangulations of the line with prescribed vertices

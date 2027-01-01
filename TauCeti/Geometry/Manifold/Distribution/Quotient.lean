@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Distribution.Diffeomorph
-public import TauCeti.Geometry.Manifold.Distribution.VectorBundle
-public import TauCeti.Geometry.Manifold.VectorBundle.Quotient
+import TauCeti.Geometry.Manifold.Distribution.VectorBundle
+import TauCeti.Geometry.Manifold.VectorBundle.Quotient
+public import TauCeti.Topology.VectorBundle.Quotient
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 
 /-!
 # The quotient of the tangent bundle by a distribution

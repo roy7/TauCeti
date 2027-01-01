@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.FiniteFaces
+import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.FiniteFaces
 import Mathlib.Order.Minimal
+public import TauCeti.MeasureTheory.Group.DirichletDomain.Faces
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Bisector.Geometry
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Irredundant finite Dirichlet descriptions

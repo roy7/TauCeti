@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.CrossingDegree
+import TauCeti.RepresentationTheory.KLR.CrossingDegree
 public import TauCeti.RepresentationTheory.KLR.Presentation
 public import TauCeti.RingTheory.GradedAlgebra.Generators
 
 import TauCeti.Algebra.DirectSum.Supported
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import TauCeti.RingTheory.GradedAlgebra.DirectSum
 
 /-!
 # The integer grading of the quiver Hecke algebra

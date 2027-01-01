@@ -10,6 +10,9 @@ public import Mathlib.CategoryTheory.Triangulated.Orthogonal
 public import TauCeti.CategoryTheory.Triangulated.ThickTensor.Localizing
 
 import TauCeti.CategoryTheory.ObjectProperty.Orthogonal
+import TauCeti.CategoryTheory.ObjectProperty.ColimitsOfShape
+import TauCeti.CategoryTheory.Triangulated.ExtensionClosed
+import TauCeti.CategoryTheory.Monoidal.Subcategory
 
 /-!
 # Colocalizing coideals

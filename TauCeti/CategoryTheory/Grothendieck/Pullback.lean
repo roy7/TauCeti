@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.CategoryTheory.Limits.Reindex
+import TauCeti.CategoryTheory.Limits.Reindex
 public import TauCeti.CategoryTheory.Grothendieck.Section
+public import Mathlib.CategoryTheory.Limits.Final
 
 /-!
 # Pulling back sections of a Grothendieck construction

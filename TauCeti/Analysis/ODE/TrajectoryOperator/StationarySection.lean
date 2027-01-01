@@ -6,12 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.ODE.Basic
-public import TauCeti.Analysis.ODE.EnergyEstimate.Index
+import TauCeti.Analysis.ODE.EnergyEstimate.Index
 public import TauCeti.Analysis.Sobolev.GraphStep.LineSuperposition
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Calculus.ParametricFDeriv
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
 import TauCeti.MeasureTheory.Measure.Restrict
+import TauCeti.Analysis.ODE.EnergyEstimate.Lyapunov
+public import TauCeti.Analysis.InnerProductSpace.LyapunovForm.Basic
+public import TauCeti.Analysis.ODE.TrajectoryOperator
+public import TauCeti.Analysis.ODE.Linear
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.Analysis.Calculus.ContDiff.RCLike
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The trajectory section of a field stationary near `±∞`

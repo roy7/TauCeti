@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.DiscreteSeries.Irreducible
+import TauCeti.Analysis.Complex.UpperHalfPlane.DiscreteSeries.Irreducible
 public import TauCeti.Analysis.Complex.UpperHalfPlane.DiscreteSeries.SquareIntegrable
 public import TauCeti.RepresentationTheory.Continuous.Unitary.FormalDegree
 import TauCeti.Analysis.Complex.UpperHalfPlane.Bergman.LowestWeight
@@ -13,6 +13,7 @@ import TauCeti.Analysis.Complex.UpperHalfPlane.Bergman.Nonzero
 import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
 import TauCeti.MeasureTheory.Group.Lattice.SpecialLinearTwo.Basic
 import TauCeti.RepresentationTheory.Continuous.Unitary.SquareIntegrable
+public import TauCeti.Analysis.Complex.UpperHalfPlane.DiscreteSeries.Continuous
 
 /-!
 # The kernel vector of `i` and the formal degree of the holomorphic discrete series

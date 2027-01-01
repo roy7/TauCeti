@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Gauge.Finite
+import TauCeti.Analysis.Convex.Gauge.Finite
 public import TauCeti.Analysis.Convex.Polyhedron.Basic
 import Mathlib.Tactic.TypeStar
+public import Mathlib.Topology.Bornology.Absorbs
 
 /-!
 # Half-space normalization for convex polyhedra

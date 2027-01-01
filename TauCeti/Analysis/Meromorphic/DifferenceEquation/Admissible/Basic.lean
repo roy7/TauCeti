@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.MultiplicativeTheta
-public import TauCeti.LinearAlgebra.Matrix.Resonance
+import TauCeti.LinearAlgebra.Matrix.Resonance
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Block.Basic
 import Mathlib.LinearAlgebra.Eigenspace.Minpoly
 import TauCeti.GroupTheory.QuotientGroup.PowMonoidHom
 import TauCeti.Topology.Separation.Hausdorff
+public import TauCeti.LinearAlgebra.Matrix.SylvesterMap.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Admissible directions and admissible domains for q-difference summation

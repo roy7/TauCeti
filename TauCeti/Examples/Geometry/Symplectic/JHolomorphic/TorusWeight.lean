@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.MatrixFinTwo.Nondegenerate
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.MatrixFinTwo.Nondegenerate
 public import TauCeti.Geometry.Symplectic.JHolomorphic.ConfigurationCount
-public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Weight
+import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Weight
+public import TauCeti.Analysis.SpecialFunctions.Trigonometric.MatrixFinTwo.Basic
+import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
 
 /-!
 # Examples: four-twist weights of square-zero tori and the labels of orbit tori

@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Algebra.Group.TypeTags.Hom
 public import Mathlib.Data.Rat.Defs
-public import TauCeti.GroupTheory.Divisible.FactorialRoots
+import TauCeti.GroupTheory.Divisible.FactorialRoots
 
 import Mathlib.Data.Nat.Cast.Field
 import Mathlib.Data.Rat.Cast.Defs
 import Mathlib.Tactic.FieldSimp
 import TauCeti.Data.Rat.NumDenDvd
+public import Mathlib.GroupTheory.Divisible
 
 /-!
 # Homomorphisms from `ℚ` and compatible systems of roots

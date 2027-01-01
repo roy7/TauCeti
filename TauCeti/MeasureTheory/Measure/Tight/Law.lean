@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Tight.Basic
+import TauCeti.MeasureTheory.Measure.Tight.Basic
 public import Mathlib.MeasureTheory.Function.AlmostCompactRange
+public import Mathlib.MeasureTheory.Measure.Tight
 
 /-!
 # Tight laws without separability of the ambient space

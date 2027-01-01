@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.GrothendieckGroup.Split
-public import TauCeti.CategoryTheory.Triangulated.Biproduct
+import TauCeti.CategoryTheory.Triangulated.Biproduct
 public import Mathlib.CategoryTheory.Triangulated.Subcategory
 
 /-!

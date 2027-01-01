@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Continuity
-public import TauCeti.Probability.Distributions.Gaussian.LowDimension
+import TauCeti.Probability.Distributions.Gaussian.Continuity
+import TauCeti.Probability.Distributions.Gaussian.LowDimension
+public import TauCeti.Probability.Distributions.Gaussian.Conditional.Basic
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian conditioning across a covariance rank change

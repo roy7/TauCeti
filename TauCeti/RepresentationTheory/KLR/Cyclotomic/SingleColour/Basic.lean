@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Restrict.Basic
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Restrict.Basic
 public import TauCeti.RepresentationTheory.KLR.SingleColour.Basic
 public import TauCeti.Algebra.NilHecke.Cyclotomic.Basic
 import TauCeti.Logic.Embedding.Basic
+public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Single-colour cyclotomic quiver Hecke algebras

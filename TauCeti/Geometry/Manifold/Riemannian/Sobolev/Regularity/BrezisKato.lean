@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Embedding
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Embedding
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import TauCeti.Basic.Real.ConjExponents
 import TauCeti.Geometry.Manifold.Riemannian.Sobolev.ChainRule
 import TauCeti.MeasureTheory.Function.LpSeminorm.Truncation
 import TauCeti.MeasureTheory.Integral.OddSymmetric
+public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.H1
 
 /-!
 # The integrability improvement of Brezis and Kato on a closed manifold

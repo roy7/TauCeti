@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EllipticSystem.EnergyForm
+import TauCeti.Analysis.PDE.EllipticSystem.EnergyForm
 public import TauCeti.Analysis.Sobolev.W1p.Divergence.Basic
 import TauCeti.Analysis.Sobolev.W1p.Symmetry
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Divergence bound for zero-boundary Sobolev fields

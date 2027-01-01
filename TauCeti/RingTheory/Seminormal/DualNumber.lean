@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Seminormal.Cusp
+import TauCeti.RingTheory.Seminormal.Cusp
+public import TauCeti.RingTheory.Seminormal.Basic
+import TauCeti.RingTheory.Polynomial.Cusp
+public import Mathlib.Algebra.DualNumber
 
 /-!
 # An equalizer with nonreduced codomain

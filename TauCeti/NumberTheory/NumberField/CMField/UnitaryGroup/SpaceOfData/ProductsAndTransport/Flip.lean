@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ProductsAndTransport.WeilRep
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ProductsAndTransport.WeilRep
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Multiplier.Flip
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteVacuum.Haar
-public import TauCeti.NumberTheory.NumberField.CMField.IntegralAdeleNorm
-public import TauCeti.LinearAlgebra.Matrix.Diagonal
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Multiplier.Flip
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteVacuum.Haar
+import TauCeti.NumberTheory.NumberField.CMField.IntegralAdeleNorm
+import TauCeti.LinearAlgebra.Matrix.Diagonal
 public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.Flip
 public import TauCeti.Analysis.HeisenbergModel.Fock.Moment
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ProductsAndTransport
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 
 /-!
 # Flipping a dual pair

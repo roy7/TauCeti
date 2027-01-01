@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Valuation.Ideal.ProductDvd
+import TauCeti.RingTheory.Valuation.Ideal.ProductDvd
 
 import Mathlib.Algebra.BigOperators.Group.Finset.Indicator
 import Mathlib.Algebra.Divisibility.Prod
 import Mathlib.Algebra.Group.Pi.Units
 import Mathlib.Data.Multiset.Fintype
 import TauCeti.RingTheory.Spectrum.Prime.Basic
+public import Mathlib.RingTheory.Valuation.ValuationRing
+public import Mathlib.RingTheory.Spectrum.Prime.Defs
 
 /-!
 # Local ideal-product divisibility in products of valuation rings

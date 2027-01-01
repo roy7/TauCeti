@@ -5,9 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.LogarithmicSeries.Cdf
-public import TauCeti.Probability.Quantile.Discrete
+import TauCeti.Probability.Distributions.LogarithmicSeries.Cdf
+import TauCeti.Probability.Quantile.Discrete
 public import Mathlib.Topology.Instances.EReal.Lemmas
+public import TauCeti.Probability.Distributions.LogarithmicSeries.Basic
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of logarithmic-series laws

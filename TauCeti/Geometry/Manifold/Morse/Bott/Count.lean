@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.Morse.Bott.Family
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
 import TauCeti.Geometry.Manifold.Morse.Bott.Index.Basic
 import TauCeti.Geometry.Manifold.Morse.Polynomial
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The indices of the pieces of a Morse–Bott function and the Morse–Bott count

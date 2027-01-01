@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.HeatKernel.DuhamelPotential.Holder
+import TauCeti.Analysis.PDE.HeatKernel.DuhamelPotential.Holder
 import Mathlib.Analysis.Calculus.ParametricIntervalIntegral
+public import TauCeti.Analysis.PDE.HeatKernel.DuhamelPotential.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Duhamel heat potential commutes with spatial derivatives of the forcing

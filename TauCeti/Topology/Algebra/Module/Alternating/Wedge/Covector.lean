@@ -15,6 +15,8 @@ import TauCeti.LinearAlgebra.LinearIndependent.Cons
 import TauCeti.Topology.Algebra.Module.Alternating.ExteriorPowerDual
 import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Assoc
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # Wedges with a covector

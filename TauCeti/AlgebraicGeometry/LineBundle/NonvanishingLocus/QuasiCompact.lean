@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Quasi-compactness of the nonvanishing open immersion

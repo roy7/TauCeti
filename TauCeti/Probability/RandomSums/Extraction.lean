@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomSums.Coordinates
-public import TauCeti.Probability.RandomSums.Expansion
-public import TauCeti.Analysis.Normed.Lp.Basic
-public import TauCeti.MeasureTheory.Function.Lp.Unconditional
+import TauCeti.Probability.RandomSums.Coordinates
+import TauCeti.Probability.RandomSums.Expansion
+import TauCeti.Analysis.Normed.Lp.Basic
+import TauCeti.MeasureTheory.Function.Lp.Unconditional
+import TauCeti.MeasureTheory.Function.Lp.Basic
+public import Mathlib.Analysis.Normed.Lp.lpSpace
+public import Mathlib.Probability.Independence.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Bounded coefficient extraction for independent random sums

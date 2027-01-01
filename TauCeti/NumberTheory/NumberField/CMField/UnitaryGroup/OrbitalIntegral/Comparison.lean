@@ -6,13 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.FrameClass
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrbitalIntegral.Splitting
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrbitalIntegral.Splitting
 import TauCeti.MeasureTheory.Group.OrbitCutoff.Conj
 import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.FrameClass.Centralizer
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.OrbitCutoff
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrbitalIntegral
+import TauCeti.MeasureTheory.Measure.Count.Topology
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Comparison of orbital integrals for spaces with different signs

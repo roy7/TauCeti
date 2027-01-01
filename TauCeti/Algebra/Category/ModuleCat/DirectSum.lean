@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Colimits
+import TauCeti.Algebra.Category.ModuleCat.Colimits
 public import Mathlib.LinearAlgebra.FreeModule.Basic
 public import Mathlib.RingTheory.Flat.Basic
 import TauCeti.Algebra.DirectSum.Module
+import Mathlib.LinearAlgebra.DirectSum.Basis
+public import Mathlib.Algebra.Category.ModuleCat.Basic
 
 /-!
 # Coproducts of modules are direct sums, in all universes

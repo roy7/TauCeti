@@ -5,12 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose.LocalRegularity
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Besov
-public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Zygmund
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose.LocalRegularity
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Besov
+import TauCeti.Geometry.Manifold.VectorBundle.Holder.Zygmund
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.WaveFrontSet.BundleDistribution
 import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
 import TauCeti.Topology.Algebra.OpenMapping.FSpace
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Microlocality
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Distribution
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.LittleBesov
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.DensityTranspose
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Parametrix
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalHolder
+public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Basic
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Local.ChangeOfVariables
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Besov and Schauder regularity of pseudodifferential operators on distributional sections

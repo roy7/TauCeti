@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Linfty.Partition
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.Linfty.Partition
 public import TauCeti.MeasureTheory.Function.Lp.Linfty.Algebra
+public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Linfty.Basic
+public import TauCeti.MeasureTheory.MeasurableSpace.Discrete
+public import TauCeti.Algebra.BigOperators.Finset.Fiber.Average
 
 /-!
 # The conditional expectation on `L∞` for partitions of four points

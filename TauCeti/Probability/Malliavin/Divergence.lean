@@ -10,6 +10,7 @@ public import TauCeti.Probability.Malliavin.Derivative.Basic
 import Mathlib.Analysis.InnerProductSpace.LinearPMap
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.Lp.Integral.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The divergence operator

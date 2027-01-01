@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Octonion.Simple
 import TauCeti.Algebra.Lie.Presentation.Serre.Injective
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The derivation algebra of the split octonions is the split Lie algebra of type `G₂`

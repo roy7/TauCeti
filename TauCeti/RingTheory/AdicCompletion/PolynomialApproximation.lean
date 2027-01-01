@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.AlgebraMap
-public import TauCeti.RingTheory.AdicCompletion.RingHom
+import TauCeti.RingTheory.AdicCompletion.RingHom
 import TauCeti.RingTheory.AdicCompletion.Surjective
 import TauCeti.RingTheory.Ideal.Quotient.Operations
+public import Mathlib.RingTheory.AdicCompletion.Basic
 
 /-!
 # Polynomial approximation along a principal ideal

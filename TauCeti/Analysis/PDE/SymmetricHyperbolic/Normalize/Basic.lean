@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Basic
-public import TauCeti.Analysis.Matrix.Sqrt.ContDiff
+import TauCeti.Analysis.Matrix.Sqrt.ContDiff
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Matrix.ContDiff
 import TauCeti.Analysis.Matrix.Sqrt
+public import Mathlib.Analysis.Matrix.Order
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Normalization of the time coefficient

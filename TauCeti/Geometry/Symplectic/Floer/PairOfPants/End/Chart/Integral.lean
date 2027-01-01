@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Density
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Density
 import TauCeti.Analysis.Complex.ThricePuncturedSphere.MovingEnds
 import TauCeti.MeasureTheory.Function.Jacobian.Plane
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
 import TauCeti.Geometry.Symplectic.Floer.SemiFredholm.Patching
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Integrals along cylindrical end charts

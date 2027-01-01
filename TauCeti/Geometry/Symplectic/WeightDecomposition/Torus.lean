@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.WeightDecomposition
+import TauCeti.Geometry.Symplectic.WeightDecomposition
 public import Mathlib.Geometry.Manifold.Algebra.LieGroup
 public import Mathlib.RepresentationTheory.Continuous.Basic
 import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Character
 import TauCeti.LinearAlgebra.Basis.Rotation
+public import TauCeti.Geometry.Symplectic.Darboux.Basis
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Complex.Circle
 
 /-!
 # Symplectic representations of complexity zero

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Reflection
-public import TauCeti.LinearAlgebra.RootSystem.Opposition.Basic
+import TauCeti.Algebra.Lie.HighestWeight.Reflection
+import TauCeti.LinearAlgebra.RootSystem.Opposition.Basic
+public import TauCeti.LinearAlgebra.RootSystem.LongestElement
+public import TauCeti.Algebra.Lie.HighestWeight.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The lowest weight of an irreducible highest weight module

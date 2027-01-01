@@ -11,7 +11,7 @@ public import Mathlib.LinearAlgebra.CrossProduct
 public import Mathlib.LinearAlgebra.Matrix.Dual
 public import TauCeti.Algebra.Lie.BracketNorm
 public import TauCeti.Algebra.Lie.Coadjoint
-public import TauCeti.LinearAlgebra.CrossProduct
+import TauCeti.LinearAlgebra.CrossProduct
 public import TauCeti.LinearAlgebra.Matrix.CrossProduct
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import Mathlib.Tactic.FinCases

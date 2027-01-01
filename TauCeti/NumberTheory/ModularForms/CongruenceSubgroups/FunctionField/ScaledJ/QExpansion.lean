@@ -7,9 +7,13 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.ScaledJ.Basic
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Fuchsian
-public import TauCeti.RingTheory.LaurentSeries.Ramified
+import TauCeti.RingTheory.LaurentSeries.Ramified
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Cusp.Width
 import TauCeti.NumberTheory.ModularForms.QExpansion.Scale
+import TauCeti.NumberTheory.ModularForms.LevelOne.FunctionField
+public import TauCeti.NumberTheory.ModularForms.QExpansion.FunctionField
+import TauCeti.RingTheory.LaurentSeries.CoeffSubfield
+import Mathlib.RingTheory.Radical.NatInt
 
 /-!
 # The Laurent expansion of the second modular invariant at infinity

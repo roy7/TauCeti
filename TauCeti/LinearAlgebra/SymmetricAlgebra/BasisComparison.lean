@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
 public import Mathlib.Data.Sym.NatCard
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Semilinear
-public import TauCeti.RingTheory.MvPolynomial.Finrank
+import TauCeti.RingTheory.MvPolynomial.Finrank
 public import TauCeti.RingTheory.MvPolynomial.LinearSubst
 import Mathlib.Algebra.MvPolynomial.Monad
 import Mathlib.Data.Sym.Card

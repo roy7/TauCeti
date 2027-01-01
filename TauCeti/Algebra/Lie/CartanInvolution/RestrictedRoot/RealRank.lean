@@ -15,6 +15,9 @@ import TauCeti.Algebra.Lie.CompactRealForm.Commute
 import TauCeti.Algebra.Lie.Killing.Basic
 import TauCeti.Algebra.Lie.Submodule.Decomposition
 import TauCeti.LinearAlgebra.Dimension.DirectSum
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The real rank does not depend on choices

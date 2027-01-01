@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.HNNExtension.Double
-public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Discrimination
+import TauCeti.GroupTheory.HNNExtension.Double
+import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Discrimination
 public import TauCeti.GroupTheory.SurfaceGroup.Basic
 import TauCeti.GroupTheory.FreeGroup.MaximalRoot.Basic
+public import TauCeti.GroupTheory.LimitGroup.ResiduallyFree
+public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Basic
+import TauCeti.GroupTheory.FreeGroup.ProperPower.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Residual freeness of the closed surface groups `S⁺(2, 0)` and `S⁻(3, 0)`

@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Exact.Basic
 public import Mathlib.RingTheory.Noetherian.Basic
 public import TauCeti.Algebra.Module.ProjectiveCover.Basic
+import TauCeti.Algebra.Module.Submodule.Superfluous
 
 /-!
 # Minimal projective presentations

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Multiplier.ChangeOfVariables
-public import TauCeti.Analysis.Fourier.Multiplier.LowerSemicontinuity
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Basic
+import TauCeti.Analysis.Fourier.Multiplier.ChangeOfVariables
+import TauCeti.Analysis.Fourier.Multiplier.LowerSemicontinuity
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Basic
 import TauCeti.Topology.Order.Interval.Exhaustion
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+public import TauCeti.Analysis.Fourier.Multiplier.Norm
+import TauCeti.Analysis.Fourier.Continuous
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Interval projections and the Hilbert transform

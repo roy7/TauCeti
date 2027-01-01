@@ -12,6 +12,7 @@ import TauCeti.Data.Int.Interval
 import TauCeti.MeasureTheory.Measure.Domination
 import TauCeti.Probability.Gibbs.Potential.Quasilocal
 import TauCeti.Probability.Gibbs.Tail
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Uniqueness under bounded boundary interaction

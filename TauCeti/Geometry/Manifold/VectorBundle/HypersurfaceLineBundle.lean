@@ -12,6 +12,8 @@ import Mathlib.Geometry.Manifold.Algebra.LieGroup
 import Mathlib.Geometry.Manifold.Algebra.Structures
 import TauCeti.Geometry.Manifold.ContMDiff.Division
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The line bundle of a hypersurface

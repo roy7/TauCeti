@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Frobenius
-public import TauCeti.Algebra.Homology.TotallyAcyclic.Abelian.Frobenius.Abelian
-public import TauCeti.Algebra.Homology.TotallyAcyclic.FGModuleCat
+import TauCeti.Algebra.Category.FGModuleCat.Frobenius
+import TauCeti.Algebra.Homology.TotallyAcyclic.Abelian.Frobenius.Abelian
+import TauCeti.Algebra.Homology.TotallyAcyclic.FGModuleCat
+public import TauCeti.Algebra.Homology.TotallyAcyclic.Basic
+import Mathlib.RingTheory.SimpleModule.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Gorenstein-projective modules over self-injective algebras

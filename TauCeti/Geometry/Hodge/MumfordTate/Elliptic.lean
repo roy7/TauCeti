@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.Comodule
-public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Tautological
+import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Tautological
 public import TauCeti.Analysis.Complex.SiegelUpperHalfSpace.Polarization
 public import TauCeti.Geometry.Hodge.MumfordTate.HodgeGeneric
-public import TauCeti.Geometry.Hodge.WeightOne.RiemannForm.Cohomological
+import TauCeti.Geometry.Hodge.WeightOne.RiemannForm.Cohomological
 import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.NoComplexMultiplication
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
+import TauCeti.Geometry.Hodge.MumfordTate.ComplexPoints
+public import TauCeti.Geometry.Hodge.WeightOne.Cohomological
+import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.ComplexPoints
+public import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Hodge-generic elliptic curves

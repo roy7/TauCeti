@@ -6,14 +6,26 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.EulerCharacteristic
-public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Restriction
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Restriction
 public import TauCeti.AlgebraicGeometry.Cohomology.Genus
 public import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.Finite
-public import TauCeti.AlgebraicGeometry.Curves.Differentials
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Adjunction
+import TauCeti.AlgebraicGeometry.Curves.Differentials
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Adjunction
 import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Bilinear
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.EulerCharacteristic
 import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Basic
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
+public import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The adjunction formula on a surface without the canonical class

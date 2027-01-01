@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Unitary.DoubleCover
-public import TauCeti.Geometry.Lie.UniversalCover.Semisimple
-public import TauCeti.Geometry.Manifold.Topology
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SimplyConnected
+import TauCeti.Geometry.Lie.Subgroup.Unitary.DoubleCover
+import TauCeti.Geometry.Lie.UniversalCover.Semisimple
+import TauCeti.Geometry.Manifold.Topology
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SimplyConnected
+public import TauCeti.Geometry.Lie.UniversalCover.HomotopyGroup
+public import TauCeti.RepresentationTheory.SU2.Adjoint
+public import TauCeti.Geometry.Manifold.Instances.Unitary.Special
+public import TauCeti.Topology.Bases
+public import TauCeti.Topology.Algebra.UnitaryGroup
 
 /-!
 # The finite cover of `SO(3)` is the double cover `SU(2) → SO(3)`

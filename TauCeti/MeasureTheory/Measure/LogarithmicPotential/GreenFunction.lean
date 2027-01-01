@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Equilibrium
-public import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Exterior
+import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Exterior
 import TauCeti.Analysis.SpecialFunctions.Log.ENNRealLog.Basic
+import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Comparison
+public import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Potential
+public import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Basic
+public import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The logarithmic Green function with pole at infinity

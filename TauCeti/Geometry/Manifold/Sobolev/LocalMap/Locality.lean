@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Sobolev.LocalMap
 import TauCeti.Analysis.Sobolev.Local.Locality
 import TauCeti.Topology.ContinuousOn.NhdsWithin
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Locality of local Sobolev maps from a surface

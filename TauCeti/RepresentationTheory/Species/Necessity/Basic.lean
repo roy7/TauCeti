@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Species.BranchReflection
-public import TauCeti.RepresentationTheory.Species.Necessity.Index
+import TauCeti.RepresentationTheory.Species.BranchReflection
+import TauCeti.RepresentationTheory.Species.Necessity.Index
+import TauCeti.RepresentationTheory.Species.Necessity.Reflection
+public import TauCeti.RepresentationTheory.Species.Necessity.Vectors
+public import TauCeti.RepresentationTheory.Species.Reconstruction
 
 /-!
 # Necessity of a dimension sequence in finite type

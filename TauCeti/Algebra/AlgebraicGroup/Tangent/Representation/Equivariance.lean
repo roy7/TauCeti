@@ -8,9 +8,14 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Adjoint.Points
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Basic
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation
 import TauCeti.LinearAlgebra.Eigenspace.Transport
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The differentiated action is equivariant for the adjoint representation

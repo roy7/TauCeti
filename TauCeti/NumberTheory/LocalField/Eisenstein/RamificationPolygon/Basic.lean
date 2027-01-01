@@ -20,6 +20,8 @@ import TauCeti.NumberTheory.LocalField.TotallyRamified
 import TauCeti.NumberTheory.NewtonPolygon.Roots
 import TauCeti.RingTheory.Polynomial.Eisenstein.LocalRing
 import TauCeti.RingTheory.Polynomial.Eisenstein.Minpoly
+import TauCeti.NumberTheory.LocalField.RealAddValuation
+import TauCeti.Analysis.Convex.Sequence.Vertex
 
 /-!
 # The ramification polygon of an Eisenstein extension

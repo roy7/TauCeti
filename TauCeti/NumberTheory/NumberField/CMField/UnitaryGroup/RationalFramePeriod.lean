@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.OrbitSum
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+import TauCeti.MeasureTheory.Group.OrbitCutoff.OrbitSum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.QuasiReflection
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdeleMatrix
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.BorelSpace
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.Topology.Instances.Matrix
 
 /-!
 # Rational frame periods

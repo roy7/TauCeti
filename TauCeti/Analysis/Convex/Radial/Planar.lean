@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 public import Mathlib.LinearAlgebra.Dimension.Finrank
-public import TauCeti.Analysis.Convex.Radial.Projection
+import TauCeti.Analysis.Convex.Radial.Projection
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Analysis.Contour.Curve.Circle.Basic
+public import Mathlib.Analysis.Convex.Basic
 
 /-!
 # The boundary of a planar convex body

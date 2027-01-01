@@ -10,6 +10,10 @@ public import TauCeti.Geometry.Manifold.Groupoid.Isotropy.Basic
 public import TauCeti.Geometry.Manifold.GroupAction.Quotient
 import TauCeti.Geometry.Lie.FundamentalVectorField.OrbitMap
 import TauCeti.Geometry.Manifold.GroupAction.Quotient.Descent
+public import TauCeti.CategoryTheory.Groupoid.Action.Equivariant
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.IsManifold.Basic
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 
 /-!
 # The isotropy quotient of a regular fibre is a smooth manifold

@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGlueing.Finiteness
+import TauCeti.RingTheory.FormalGlueing.Finiteness
 public import Mathlib.LinearAlgebra.TensorProduct.Projective
 public import Mathlib.RingTheory.Flat.EquationalCriterion
 public import Mathlib.RingTheory.Flat.Stability
 import TauCeti.Algebra.Module.LocalizedModule.BaseChange
 import TauCeti.RingTheory.Flat.TensorProduct
+import TauCeti.RingTheory.FormalGlueing.Detection
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Flatness and projectivity on the pieces of formal glueing

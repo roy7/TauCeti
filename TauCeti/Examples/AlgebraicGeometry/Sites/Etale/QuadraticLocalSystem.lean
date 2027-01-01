@@ -8,9 +8,15 @@ module
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.FieldTheory.IsSepClosed
 public import Mathlib.FieldTheory.KrullTopology
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.ModuleSheaf.Stalk
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.ModuleSheaf.Stalk
 public import TauCeti.FieldTheory.Galois.Basic
-public import TauCeti.FieldTheory.Galois.Complex
+import TauCeti.FieldTheory.Galois.Complex
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Galois.Stalk
+public import TauCeti.AlgebraicGeometry.Sites.Etale.ModuleSheaf
+import TauCeti.RingTheory.QuasiFinite.Basic
+public import Mathlib.RepresentationTheory.Invariants
+public import Mathlib.GroupTheory.Nilpotent
+import Mathlib.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
 
 /-!
 # A nonconstant finite lisse `ℤ/3` sheaf on `Spec ℝ`

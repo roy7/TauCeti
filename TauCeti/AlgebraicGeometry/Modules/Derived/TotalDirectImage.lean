@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Homology
+import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Homology
 public import TauCeti.Algebra.Homology.ModelCategory.KInjective.Resolution
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Basic
 import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Shift
+public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Basic
 
 /-!
 # The total direct image of complexes of module sheaves

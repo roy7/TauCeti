@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Parameter
 import TauCeti.Analysis.Normed.Group.Ultra
 import TauCeti.Analysis.Normed.Ring.Ultra
+import TauCeti.Algebra.Field.Basic
 
 /-!
 # Norms of the Tate coordinates and the reduction strata

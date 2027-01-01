@@ -8,6 +8,8 @@ module
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Metric
 public import TauCeti.MeasureTheory.Covering.DyadicCubes.TreeOrder
 public import TauCeti.MeasureTheory.Measure.Doubling
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Boundary layers of the cubes of a net tree

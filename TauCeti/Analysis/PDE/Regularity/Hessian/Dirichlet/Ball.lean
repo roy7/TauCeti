@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Dirichlet.Existence
+import TauCeti.Analysis.PDE.Regularity.Hessian.Dirichlet.Existence
 public import TauCeti.Analysis.PDE.Ellipticity.BilinearForm
 import TauCeti.Analysis.Calculus.IteratedGradient.Trace
 import TauCeti.Analysis.InnerProductSpace.LinearIsometry
@@ -15,6 +15,15 @@ import TauCeti.Analysis.PDE.Ellipticity.Basic
 import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Bounds
 import TauCeti.Analysis.Sobolev.Wkp.LinearIsometry
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Ball.Basic
+import TauCeti.Analysis.PDE.Regularity.Hessian.Dirichlet.Basic
+import TauCeti.Analysis.Sobolev.LipschitzDomain.ContDiff
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+import TauCeti.Analysis.Matrix.EuclideanLin
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
 
 /-!
 # The `W^{2,p}` Dirichlet problem for constant coefficients on balls

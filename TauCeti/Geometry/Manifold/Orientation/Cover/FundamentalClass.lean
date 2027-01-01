@@ -5,17 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Degree
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Degree
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
-public import TauCeti.AlgebraicTopology.Singular.Transfer.Sign
+import TauCeti.AlgebraicTopology.Singular.Transfer.Sign
 public import TauCeti.Geometry.Manifold.Orientation.Cover.Smooth
 public import TauCeti.Topology.VectorBundle.Orientation.LocalSystem
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.TopHomology
 import TauCeti.Geometry.Manifold.Degree.Homological
+public import TauCeti.AlgebraicTopology.LocalCoefficient.Sign.Permutation
+public import TauCeti.AlgebraicTopology.Singular.Transfer.PermutationLocalSystem
+import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Compact
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The fundamental class of a closed manifold with orientation-twisted coefficients

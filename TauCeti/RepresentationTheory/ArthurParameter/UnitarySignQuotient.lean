@@ -10,6 +10,10 @@ public import Mathlib.FieldTheory.Finiteness
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import Mathlib.LinearAlgebra.Matrix.Dual
 public import TauCeti.RepresentationTheory.ArthurParameter.DeterminantSignKernel
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Central signs for unitary Arthur parameters

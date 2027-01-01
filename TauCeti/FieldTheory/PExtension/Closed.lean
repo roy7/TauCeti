@@ -9,6 +9,7 @@ public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 public import Mathlib.FieldTheory.PurelyInseparable.PerfectClosure
 public import TauCeti.FieldTheory.PExtension.Basic
 import Mathlib.FieldTheory.PurelyInseparable.Tower
+import TauCeti.FieldTheory.IntermediateField.ScalarTower
 
 /-!
 # `P`-closed and separably `P`-closed fields

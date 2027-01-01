@@ -8,8 +8,8 @@ module
 public import Mathlib.Analysis.Complex.CauchyIntegral
 public import Mathlib.Analysis.Analytic.Order
 public import Mathlib.Analysis.Complex.Polynomial.Basic
-public import TauCeti.Analysis.Analytic.Multiset
-public import TauCeti.Analysis.Polynomial.SymmetricPower
+import TauCeti.Analysis.Analytic.Multiset
+import TauCeti.Analysis.Polynomial.SymmetricPower
 import Mathlib.Analysis.Analytic.Constructions
 import Mathlib.Analysis.Analytic.Linear
 import Mathlib.Topology.ContinuousMap.Compact
@@ -18,6 +18,8 @@ import Mathlib.Topology.ContinuousMap.Units
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
 import TauCeti.RingTheory.Polynomial.Roots
 import TauCeti.Topology.MetricSpace.SeparatedBalls
+public import TauCeti.RingTheory.Polynomial.SymmetricPower
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Holomorphic functions summed over the roots of a polynomial

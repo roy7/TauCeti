@@ -9,6 +9,7 @@ public import Mathlib.RepresentationTheory.Homological.GroupHomology.LongExactSe
 public import TauCeti.RepresentationTheory.Induction.DimensionShift
 import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 import TauCeti.RepresentationTheory.Homological.GroupHomology.Induced.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Dimension shifting in group homology

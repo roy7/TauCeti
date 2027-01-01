@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.AdicCompletion.LocalRing
-public import TauCeti.RingTheory.AdicCompletion.Topology
-public import TauCeti.RingTheory.Huber.Adic
+import TauCeti.RingTheory.AdicCompletion.Topology
+import TauCeti.RingTheory.Huber.Adic
+public import TauCeti.RingTheory.Huber.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 
 /-!
 # Complete adic rings of finite ideal type

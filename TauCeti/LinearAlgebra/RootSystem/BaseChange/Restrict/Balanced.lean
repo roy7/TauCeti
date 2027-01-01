@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Balanced.Basic
-public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Chamber
+import TauCeti.LinearAlgebra.RootSystem.BaseChange.Balanced.Basic
+import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Chamber
 public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Hom
 import TauCeti.LinearAlgebra.RootSystem.BaseChange.Balanced.Chamber
 import TauCeti.LinearAlgebra.RootSystem.BaseChange.Balanced.Hom
+public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Base.Basic
+import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Chamber
 
 /-!
 # Root-span projection compatibility with scalar restriction

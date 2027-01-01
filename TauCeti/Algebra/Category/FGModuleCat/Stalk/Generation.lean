@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Projective
-public import TauCeti.CategoryTheory.Triangulated.Resolution
+import TauCeti.Algebra.Category.FGModuleCat.Projective
+import TauCeti.CategoryTheory.Triangulated.Resolution
 import Mathlib.Algebra.Homology.DerivedCategory.SingleTriangle
 import Mathlib.CategoryTheory.ObjectProperty.HasFiniteResolution.Projective
 import TauCeti.Algebra.Category.FGModuleCat.Generator.Basic
+public import Mathlib.CategoryTheory.Triangulated.Generators
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+public import Mathlib.Algebra.Category.FGModuleCat.Abelian
 
 /-!
 # Generation of stalks by the regular module

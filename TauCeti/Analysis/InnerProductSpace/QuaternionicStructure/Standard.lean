@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import TauCeti.Algebra.Quaternion.ComplexMatrix
-public import TauCeti.LinearAlgebra.UnitaryGroup
+import TauCeti.LinearAlgebra.UnitaryGroup
 
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The standard quaternionic structure of `ℂ²`

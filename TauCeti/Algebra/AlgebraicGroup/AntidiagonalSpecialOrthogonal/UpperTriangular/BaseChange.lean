@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.UpperTriangular.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Borel
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Borel
 
 /-!
 # Base change of the upper triangular subgroup of `SO_l^J`

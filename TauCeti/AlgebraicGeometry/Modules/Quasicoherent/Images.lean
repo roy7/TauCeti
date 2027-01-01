@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Kernels
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Cokernels
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Kernels
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Cokernels
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Abelian
 public import Mathlib.CategoryTheory.Abelian.Images
 import TauCeti.AlgebraicGeometry.Modules.Restriction.FiniteType
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FinitePresentation
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Restriction
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+public import Mathlib.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Images of quasicoherent sheaves

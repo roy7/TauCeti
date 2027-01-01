@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.Etale.Basic
-public import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.FiniteEtale
+import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.FiniteEtale
+import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.WeaklyFiniteType
+import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.OpenImmersion
 
 /-!
 # Base change of étale morphisms of adic spaces

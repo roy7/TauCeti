@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Contractible
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Comparison
-public import TauCeti.Topology.Homotopy.MappingPath.PathFibration
-public import TauCeti.Topology.Homotopy.Path
-public import TauCeti.Topology.PathComponent
-public import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
+import TauCeti.AlgebraicTopology.Singular.Contractible
+import TauCeti.AlgebraicTopology.Singular.Fibration.Comparison
+import TauCeti.Topology.Homotopy.MappingPath.PathFibration
+import TauCeti.Topology.Homotopy.Path
+import TauCeti.Topology.PathComponent
+import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
+public import TauCeti.Topology.PathSpace.Moore
+import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Spaces whose loop space has the homology of a point

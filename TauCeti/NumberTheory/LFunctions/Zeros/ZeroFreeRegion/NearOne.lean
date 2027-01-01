@@ -16,6 +16,7 @@ import TauCeti.NumberTheory.DirichletCharacter.LFunction.GrowthNearOne
 import TauCeti.NumberTheory.LFunctions.Zeros.ZeroFreeRegion.Dirichlet
 import TauCeti.NumberTheory.LFunctions.Zeros.ZeroFreeRegion.RiemannZeta
 import TauCeti.NumberTheory.LSeries.Quadratic.Siegel
+import TauCeti.NumberTheory.DirichletCharacter.Basic
 
 /-!
 # Uniform bounds for logarithmic derivatives near one

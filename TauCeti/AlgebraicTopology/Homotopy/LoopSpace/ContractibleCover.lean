@@ -12,6 +12,7 @@ import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
 import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Reduced
 import TauCeti.Topology.Homotopy.SerreFibration.MooreReplacement
+import TauCeti.AlgebraicTopology.Singular.Contractible
 
 /-!
 # The homology of the loop space from a cover by two contractible open sets

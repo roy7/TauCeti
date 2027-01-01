@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.MatrixCoefficient
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.MatrixCoefficient
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.TensorFiltration.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Finite
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Adjoin
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Testing a tensor filtration on generators

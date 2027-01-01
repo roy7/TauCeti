@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Finsupp.SymmetrizeInv
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.FiniteSum
-public import TauCeti.NumberTheory.LFunctions.Hecke.RieszMellin
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.FiniteSum
+import TauCeti.NumberTheory.LFunctions.Hecke.RieszMellin
+import TauCeti.NumberTheory.LFunctions.Hecke.Conjugate
+public import TauCeti.NumberTheory.LFunctions.Hecke.Basic
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.RemainderMellin
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Pole data for the Riesz Mellin expression of a Hecke family

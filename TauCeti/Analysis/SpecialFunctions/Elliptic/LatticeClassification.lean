@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Homothety
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.AdditionTheorem
+import TauCeti.Analysis.SpecialFunctions.Elliptic.AdditionTheorem
 import Mathlib.AlgebraicGeometry.EllipticCurve.IsomOfJ
 import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Sphere
 import TauCeti.Analysis.Complex.UpperHalfPlane.Rho
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Uniformization
+import TauCeti.AlgebraicGeometry.EllipticCurve.NormalForms
+import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-!
 # The lattice of a complex elliptic curve

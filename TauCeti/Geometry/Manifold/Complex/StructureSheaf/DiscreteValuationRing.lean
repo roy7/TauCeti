@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Domain
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LocalRing
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Order
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LocalRing
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Order
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Coordinate
 
 /-!
 # Holomorphic stalks are discrete valuation rings

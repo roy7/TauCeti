@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
-public import TauCeti.Geometry.Manifold.ContMDiffMap.WeakWhitney.Complete
+import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
+import TauCeti.Geometry.Manifold.ContMDiffMap.WeakWhitney.Complete
 public import TauCeti.Geometry.Manifold.ExtChartAt
 public import Mathlib.Topology.Metrizable.Uniformity
+import TauCeti.Analysis.Calculus.ContDiff.FTaylorSeries
 
 /-!
 # Weak Whitney jets on open subsets of normed spaces

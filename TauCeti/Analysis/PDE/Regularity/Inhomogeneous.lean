@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.DirichletProblem
-public import TauCeti.Analysis.PDE.MaximumPrinciple.GlobalBoundedness.Basic
-public import TauCeti.Analysis.PDE.Regularity.NearSolution
+import TauCeti.Analysis.PDE.DirichletProblem
+import TauCeti.Analysis.PDE.MaximumPrinciple.GlobalBoundedness.Basic
+import TauCeti.Analysis.PDE.Regularity.NearSolution
 import TauCeti.Analysis.PDE.MaximumPrinciple.GlobalBoundedness.DirichletBall
 import TauCeti.Algebra.Order.Ring.MaxOneMul
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
@@ -17,6 +17,12 @@ import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.MeasureTheory.Measure.OpenPos
+import TauCeti.Analysis.PDE.EnergyForm.Restriction
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import TauCeti.Analysis.Sobolev.W1p.PreciseRepresentative
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 
 /-!
 # Hölder continuity of weak solutions with a right-hand side

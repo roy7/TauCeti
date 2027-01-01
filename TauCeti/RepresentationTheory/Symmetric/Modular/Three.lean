@@ -7,8 +7,12 @@ module
 
 public import TauCeti.RepresentationTheory.Symmetric.Standard
 public import TauCeti.RepresentationTheory.Symmetric.SignCharacter
-public import TauCeti.RepresentationTheory.LinearCharacter.Basic
+import TauCeti.RepresentationTheory.LinearCharacter.Basic
 import TauCeti.GroupTheory.Perm.FinThree.Character
+import TauCeti.GroupTheory.Perm.FinThree.Basic
+import TauCeti.Algebra.MonoidAlgebra.Basis
+import TauCeti.RepresentationTheory.Rep.TensorShortExact
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The standard representation of S₃ in characteristic three

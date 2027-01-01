@@ -9,6 +9,7 @@ public import TauCeti.GroupTheory.SurfaceGroup.PureMappingClass
 import Mathlib.Tactic.Group
 import TauCeti.Algebra.Group.End
 import TauCeti.Data.List.ProdOfFn
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Twists in the algebraic pure mapping class group

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Determinant.PadicUnit
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Determinant.PadicUnit
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IntegralOn
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.NumberTheory.Padics.PadicNumbers
 
 /-!
 # Characters of a pair at finite points integral above `p`

@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.CompatibleMetric
 import TauCeti.Geometry.Symplectic.Manifold.Taming
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Positive currents on an almost complex manifold

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Rank.Closed
+import TauCeti.LinearAlgebra.Matrix.Rank.Closed
 public import Mathlib.Topology.LocallyConstant.Basic
+import TauCeti.LinearAlgebra.Matrix.Rank
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Rank invariance for continuous families of idempotents

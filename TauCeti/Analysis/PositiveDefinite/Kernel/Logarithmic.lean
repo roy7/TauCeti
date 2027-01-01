@@ -19,6 +19,7 @@ import TauCeti.MeasureTheory.Group.Convolution.LIntegral
 import TauCeti.MeasureTheory.Group.Convolution.NullSingletonClass
 import TauCeti.MeasureTheory.Measure.Prod.Diagonal
 import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The logarithmic kernel is conditionally strictly positive definite

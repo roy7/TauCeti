@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Cohomology
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Cohomology
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Basic
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Levi.DiagonalTorus
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Parabolic.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.Trivial
 
 /-!
 # Cohomology of the upper triangular subgroup of `GLₙ`

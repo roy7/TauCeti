@@ -6,9 +6,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Acceleration
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Prod
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Prod
 import Mathlib.Analysis.Calculus.Deriv.Prod
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Pullback
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Covariant differentiation along product curves

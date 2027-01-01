@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.BoundarylessStokes
-public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Orientation
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.BoundarylessStokes
+import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Orientation
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Basic
+public import TauCeti.Geometry.Manifold.Orientation.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Harmonic functions on compact almost complex surfaces are constant

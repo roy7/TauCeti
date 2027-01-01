@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 -- The only import whose contents reach an exported signature.
-public import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.NagellLutz
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.NagellLutz
 -- Proof-only. None of these is reachable transitively: `NagellLutz` imports the first two
 -- non-publicly, `Torsion/Basic.lean` likewise imports TauCeti's `Discriminant` non-publicly, and
 -- TauCeti's `DivisionPolynomial.Basic` is a different module from the Mathlib one of that name
@@ -15,6 +15,8 @@ import TauCeti.Algebra.Squarefree
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Discriminant
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Descent
+public import Mathlib.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Basic
 
 /-!
 # The discriminant companion of Nagell–Lutz

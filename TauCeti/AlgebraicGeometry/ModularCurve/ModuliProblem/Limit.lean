@@ -10,6 +10,8 @@ public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Limit
 import TauCeti.AlgebraicGeometry.Limits.Finite.Presentation
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Spreading out level structures along cofiltered limits

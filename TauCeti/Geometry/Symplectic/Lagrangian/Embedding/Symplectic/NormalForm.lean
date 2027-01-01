@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Neighborhood
-public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Normal.Connection
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Neighborhood
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Normal.Connection
 public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Normal.Action
 public import TauCeti.Geometry.Symplectic.MinimalCoupling.Bundle
 import TauCeti.Geometry.Manifold.GroupAction.Restrict
-import TauCeti.Geometry.Manifold.SmoothEmbedding.LeftInverse
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.LeftInverse
 import TauCeti.Geometry.Manifold.SmoothEmbedding.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Quotient
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Connector
@@ -22,6 +22,14 @@ import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 import TauCeti.Geometry.Symplectic.MinimalCoupling.Bundle.Invariant
 import TauCeti.Topology.FiberBundle.Countable
 import TauCeti.Topology.FiberBundle.Separation
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # The minimal coupling normal form near a symplectic submanifold

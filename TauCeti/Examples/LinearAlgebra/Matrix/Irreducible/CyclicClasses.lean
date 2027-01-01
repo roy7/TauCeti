@@ -10,7 +10,7 @@ public import Mathlib.LinearAlgebra.Matrix.Notation
 public import Mathlib.LinearAlgebra.Matrix.Permutation
 public import TauCeti.Examples.LinearAlgebra.Matrix.Irreducible.CycleLengths
 public import TauCeti.Examples.LinearAlgebra.Matrix.Irreducible.Period
-public import TauCeti.LinearAlgebra.Matrix.Irreducible.CyclicClasses
+import TauCeti.LinearAlgebra.Matrix.Irreducible.CyclicClasses
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.LinearCombination
 import TauCeti.LinearAlgebra.Matrix.Irreducible.PositiveEntries

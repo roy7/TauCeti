@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Chebotarev.RamifiedPrimes
-public import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+import TauCeti.RingTheory.DedekindDomain.PrimesAbove
 import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The primes of a number field above those ramifying in another

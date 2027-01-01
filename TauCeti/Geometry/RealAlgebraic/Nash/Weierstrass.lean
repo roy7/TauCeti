@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Analytic.Order
 public import TauCeti.Geometry.RealAlgebraic.Nash.Basic
-public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
+import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Analysis.Analytic.Complexification.Weierstrass
 import TauCeti.Analysis.Analytic.Constructions
@@ -24,6 +24,12 @@ import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Complex
 import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Derivative
 import TauCeti.RingTheory.Polynomial.Monic.Roots
 import TauCeti.Topology.Algebra.Module.Equiv.Pi
+import TauCeti.Geometry.RealAlgebraic.Nash.Graph
+import TauCeti.Analysis.Analytic.Complexification.Basic
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Topology
+import TauCeti.Geometry.RealAlgebraic.CAD.Existence
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Nash Weierstrass preparation and division theorems

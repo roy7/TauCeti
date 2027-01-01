@@ -8,9 +8,11 @@ module
 public import Mathlib.AlgebraicGeometry.Modules.Tilde
 public import Mathlib.RingTheory.Spectrum.Prime.Noetherian
 public import Mathlib.Topology.Sheaves.Flasque
-public import TauCeti.Algebra.Module.Injective.Noetherian
-public import TauCeti.Algebra.Module.LocalizedModule.Away.Basic
+import TauCeti.Algebra.Module.Injective.Noetherian
+import TauCeti.Algebra.Module.LocalizedModule.Away.Basic
 import TauCeti.Topology.Sheaves.Flasque.Basic
+import TauCeti.Algebra.Module.Torsion.PrimaryComponent
+public import Mathlib.Algebra.Module.Injective
 
 /-!
 # The sheaf of an injective module over a Noetherian ring is flasque

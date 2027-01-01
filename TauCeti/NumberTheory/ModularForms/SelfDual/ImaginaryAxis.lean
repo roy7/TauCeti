@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.SelfDual
-public import TauCeti.NumberTheory.ModularForms.ResToImagAxis
+import TauCeti.NumberTheory.ModularForms.ResToImagAxis
+public import TauCeti.Analysis.Complex.UpperHalfPlane.ResToImagAxis
 
 /-!
 # Self-duality on the imaginary axis

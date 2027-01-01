@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Bilinear
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Bilinear
 public import TauCeti.AlgebraicGeometry.LineBundle.Ample
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
 import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.Ample
@@ -13,6 +13,14 @@ import TauCeti.AlgebraicGeometry.Chow.DivisorClass
 import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Restriction
 import TauCeti.AlgebraicGeometry.Chow.TopDimension
 import TauCeti.AlgebraicGeometry.IntersectionNumber.Ample
+public import TauCeti.AlgebraicGeometry.CartierDivisor.Excision
+import TauCeti.AlgebraicGeometry.CartierDivisor.Effectivity
+public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Basic
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.Topology.KrullDimension.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Ample classes meet curves positively on surfaces

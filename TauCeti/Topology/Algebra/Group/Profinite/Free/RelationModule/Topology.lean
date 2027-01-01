@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.RelationModule.Basic
-public import TauCeti.Topology.Algebra.Module.AutomaticContinuity
+import TauCeti.Topology.Algebra.Module.AutomaticContinuity
 import Mathlib.NumberTheory.Padics.ProperSpace
 
 /-!

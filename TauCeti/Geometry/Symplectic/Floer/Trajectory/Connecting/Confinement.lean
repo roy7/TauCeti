@@ -14,6 +14,9 @@ import TauCeti.Geometry.Symplectic.Liouville.Radial.Basic
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ContMDiff
 import TauCeti.Geometry.Symplectic.Manifold.FloerMaximumPrinciple
 import TauCeti.Geometry.Symplectic.TameMetric
+import TauCeti.Geometry.Symplectic.CompatibleMetric
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.InnerProductSpace.Calculus
 
 /-!
 # The a priori bound for Floer trajectories of Hamiltonians quadratic at infinity

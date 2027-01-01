@@ -14,6 +14,7 @@ import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Icc.Basic
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
 import TauCeti.Geometry.Manifold.Instances.Icc
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Diffeomorphisms of an interval that are the identity near its ends

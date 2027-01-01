@@ -10,6 +10,7 @@ public import TauCeti.SecondOrderArithmetic.OmegaModels.Tree
 import Mathlib.Data.List.GetD
 import TauCeti.Computability.Hierarchy.Closure
 import TauCeti.Computability.Hierarchy.One
+import TauCeti.Computability.RecursiveIn
 
 /-!
 # Weak König's lemma and König's lemma as problems

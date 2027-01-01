@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.DoubleCoset.Inv
-public import TauCeti.NumberTheory.HeckeRing.Associativity
+import TauCeti.GroupTheory.DoubleCoset.Inv
+import TauCeti.NumberTheory.HeckeRing.Associativity
+public import TauCeti.NumberTheory.HeckeRing.Multiplicity.Basic
 
 /-!
 # Right-coset collisions and the handedness of Shimura's multiplicity

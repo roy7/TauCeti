@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SplittingTorsor.FinitelyGenerated
 public import Mathlib.Topology.Instances.ZMod
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # A unipotent extension of `𝔽₂` by `𝔽₂` with nonzero discrete splitting class

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.E7.Minuscule.Carrier
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Opposite-root Gauss factorization in the E₇ minuscule carrier

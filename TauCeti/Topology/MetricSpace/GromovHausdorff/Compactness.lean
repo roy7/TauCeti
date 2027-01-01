@@ -8,6 +8,7 @@ module
 public import Mathlib.Topology.MetricSpace.GromovHausdorff
 import TauCeti.Topology.MetricSpace.Bounded
 import TauCeti.Topology.MetricSpace.GromovHausdorff.Diameter
+import TauCeti.Topology.MetricSpace.GromovHausdorff.Basic
 
 /-!
 # Gromov–Hausdorff compactness of a family with finite covers

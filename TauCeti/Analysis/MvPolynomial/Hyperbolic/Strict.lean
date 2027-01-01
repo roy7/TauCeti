@@ -11,6 +11,7 @@ import TauCeti.Algebra.MvPolynomial.Degrees
 import TauCeti.Analysis.MvPolynomial.L1Norm
 import TauCeti.Analysis.Polynomial.RealRoots.OffAxis
 import TauCeti.RingTheory.MvPolynomial.Line.Restriction
+import TauCeti.Analysis.MvPolynomial.Complexification.Basic
 
 /-!
 # Strictly hyperbolic polynomials

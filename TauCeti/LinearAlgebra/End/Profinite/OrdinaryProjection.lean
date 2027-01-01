@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.End.OrdinaryProjection.Basic
 public import TauCeti.LinearAlgebra.End.QuotientSystem
 import TauCeti.LinearAlgebra.LinearMap.Ker
 import TauCeti.LinearAlgebra.LinearMap.Range
+import TauCeti.LinearAlgebra.End.Idempotent
 
 /-!
 # Hida's ordinary projector on a profinite module

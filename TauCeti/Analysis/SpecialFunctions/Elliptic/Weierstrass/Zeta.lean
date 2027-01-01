@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Elliptic.Weierstrass
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
 import Mathlib.Analysis.Calculus.UniformLimitsDeriv
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 import Mathlib.Analysis.Complex.LocallyUniformLimit
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Weierstrass `ζ` function

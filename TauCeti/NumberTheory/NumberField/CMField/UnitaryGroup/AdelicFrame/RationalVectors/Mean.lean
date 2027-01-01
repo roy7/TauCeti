@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Haar.Quotient
+import TauCeti.MeasureTheory.Measure.Haar.Quotient
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.CompactQuotient.Matrix
 import TauCeti.LinearAlgebra.Matrix.Bilinear
@@ -14,6 +14,12 @@ import TauCeti.MeasureTheory.Group.FundamentalDomain.Compact
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors.FundamentalDomain
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
 import Mathlib.MeasureTheory.Integral.Prod
+import TauCeti.Topology.Algebra.Group.Quotient.Periodic
+import TauCeti.NumberTheory.NumberField.Countable
+import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+import TauCeti.RingTheory.DedekindDomain.Countable
+import Mathlib.Topology.Algebra.ProperAction.Basic
+import TauCeti.GroupTheory.Coset.Basic
 
 /-!
 # Means over the quotients by the standard rational vectors

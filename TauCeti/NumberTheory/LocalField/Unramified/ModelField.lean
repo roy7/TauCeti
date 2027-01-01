@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Unramified.ResidueField
+import TauCeti.NumberTheory.LocalField.Unramified.ResidueField
 public import TauCeti.RingTheory.Valuation.ValuativeRel.ModelField
+public import TauCeti.NumberTheory.LocalField.Unramified.Completion
 
 /-!
 # `Breve E` is a model field

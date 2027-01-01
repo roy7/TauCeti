@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RingTheory.FormalGroup.Rescale.Basic
 import TauCeti.RingTheory.MvPowerSeries.Equiv
+import TauCeti.RingTheory.FormalGroup.BaseChange
+import TauCeti.RingTheory.MvPowerSeries.Rescale
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Rescaling homomorphisms of formal group laws

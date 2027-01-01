@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Category.Dimension
 public import TauCeti.Analysis.InnerProductSpace.Category.Monoidal
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
+import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
 import TauCeti.Analysis.InnerProductSpace.TensorProduct.Coevaluation
+import TauCeti.Analysis.CStarAlgebra.Category.Standard
+import TauCeti.Analysis.CStarAlgebra.Category.Functor
 
 /-!
 # Hilbert dimension and solutions of the conjugate equations

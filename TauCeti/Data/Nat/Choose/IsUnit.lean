@@ -11,6 +11,7 @@ import Mathlib.Data.Nat.Factorial.BigOperators
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.Data.Nat.Cast.Prod
 import TauCeti.Data.Nat.Choose.Digits
+import TauCeti.Data.Nat.Cast.IsUnit
 
 /-!
 # Binomial coefficients that cast to units

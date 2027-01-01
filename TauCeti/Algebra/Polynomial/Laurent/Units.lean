@@ -9,9 +9,12 @@ public import Mathlib.Algebra.Polynomial.Degree.Units
 public import Mathlib.Algebra.Polynomial.Laurent
 public import Mathlib.Algebra.Polynomial.RingDivision
 public import Mathlib.RingTheory.RootsOfUnity.Basic
-public import TauCeti.Algebra.MonoidAlgebra.Grading
+import TauCeti.Algebra.MonoidAlgebra.Grading
 public import TauCeti.Algebra.Polynomial.Laurent.Basic
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Units
+public import Mathlib.Algebra.MonoidAlgebra.Grading
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Units of Laurent polynomials

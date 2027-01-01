@@ -16,6 +16,7 @@ import TauCeti.RingTheory.KrullDimension.FiniteType
 import TauCeti.RingTheory.KrullDimension.Quotient
 import TauCeti.RingTheory.LocalRing.Quotient
 import TauCeti.RingTheory.LocalRing.ResidueField.Fiber.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Krull dimension and the fibres of a ring homomorphism

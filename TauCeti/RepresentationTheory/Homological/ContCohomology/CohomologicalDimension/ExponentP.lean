@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.SingleDegree
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.SingleDegree
 import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
 import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
 import TauCeti.LinearAlgebra.Exact
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Testing cohomological dimension on finite modules killed by p

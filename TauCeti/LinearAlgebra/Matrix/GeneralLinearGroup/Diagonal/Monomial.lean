@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Perm.WreathProduct.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normalizer
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normalizer
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
 import TauCeti.Data.Fin.Basic
 import TauCeti.GroupTheory.SemidirectProduct
 import TauCeti.LinearAlgebra.Matrix.Diagonal
+import TauCeti.Algebra.Group.Action.End
 
 /-!
 # The monomial subgroup of `GLₙ`

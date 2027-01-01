@@ -6,14 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.LocalToGlobal
-public import TauCeti.Geometry.Lie.Exponential.Basic
+import TauCeti.Geometry.Lie.Exponential.Basic
 public import TauCeti.Geometry.Lie.FundamentalVectorField
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
-public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Slice
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Slice
 import TauCeti.Analysis.Convex.LocalToGlobal.Operations
 import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.PresymplecticSlice
 import TauCeti.Topology.Algebra.GroupAction.SliceChart
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Orbit
+public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Basic
+import TauCeti.Geometry.Manifold.GroupAction.TransverseSlice
+public import TauCeti.Geometry.Lie.Interior
+public import Mathlib.Analysis.Complex.Circle
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Convexity charts on the orbit space of the null directions of a two-form

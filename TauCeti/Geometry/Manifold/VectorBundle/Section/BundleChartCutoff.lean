@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.CoordinateDeriv
-public import TauCeti.Analysis.Distribution.TemperedDistribution.Cutoff
-public import TauCeti.Analysis.Distribution.TestFunction.Schwartz
+import TauCeti.Analysis.Distribution.TemperedDistribution.Cutoff
+import TauCeti.Analysis.Distribution.TestFunction.Schwartz
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.ChartComponent
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.ChartCutoffs
 import TauCeti.Analysis.Distribution.ComplexPairing

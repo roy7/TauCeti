@@ -7,6 +7,32 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
 public import TauCeti.Analysis.InnerProductSpace.SingularValues.Planar
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Basic.Real.Basic
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Basic
+import TauCeti.Analysis.InnerProductSpace.Trace.Free
+import TauCeti.Analysis.InnerProductSpace.Trace.Projection
+import TauCeti.Algebra.Order.BigOperators.Majorization.AddSingle
+import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
+import TauCeti.Analysis.InnerProductSpace.RangeProjection
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Data.Finsupp.Antitone
+import TauCeti.Data.Finsupp.Card
+import TauCeti.LinearAlgebra.Eigenspace.Comp
+import TauCeti.Analysis.InnerProductSpace.Spectrum
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
+import TauCeti.Data.Fin.Tuple.Sort
+import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
+import TauCeti.LinearAlgebra.Complex.Realification.Index
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import TauCeti.Analysis.InnerProductSpace.Positive.Basic
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import TauCeti.LinearAlgebra.Dimension.Submodule
+import TauCeti.LinearAlgebra.Eigenspace.Anticommute
+import TauCeti.LinearAlgebra.Trace.Basic
 
 /-!
 # Checks for the minimal stretch

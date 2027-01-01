@@ -7,6 +7,7 @@ module
 
 import TauCeti.Analysis.InnerProductSpace.Polar.Frobenius
 import TauCeti.Analysis.InnerProductSpace.Polar.Isometry
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Checks: scaling, singular values and isometries of the canonical polar factor

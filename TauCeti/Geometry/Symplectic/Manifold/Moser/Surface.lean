@@ -8,9 +8,13 @@ module
 public import TauCeti.Geometry.Symplectic.Manifold.Moser.Path
 public import TauCeti.Geometry.Symplectic.Manifold.Volume
 public import TauCeti.Geometry.Manifold.DeRham.Harmonic.TopDegree
-public import TauCeti.Geometry.Manifold.DeRham.Integration.Bijective
+import TauCeti.Geometry.Manifold.DeRham.Integration.Bijective
 import TauCeti.Geometry.Symplectic.Manifold.LiouvilleMeasure.Integral
 import TauCeti.Geometry.Symplectic.Manifold.Surface
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Moser's theorem for area forms on closed surfaces

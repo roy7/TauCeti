@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Foliation.Holonomy.Basic
+import TauCeti.Geometry.Manifold.Foliation.Holonomy.Basic
 public import TauCeti.Geometry.Manifold.Foliation.LeafwiseHomotopy
-public import TauCeti.Geometry.Manifold.Foliation.Sliding.Existence
+import TauCeti.Geometry.Manifold.Foliation.Sliding.Existence
 import Mathlib.Topology.LocallyConstant.Basic
+public import TauCeti.Geometry.Manifold.Foliation.Sliding.Basic
+public import TauCeti.Geometry.Manifold.Foliation.Transversal
 
 /-!
 # Leafwise homotopy invariance of holonomy germs

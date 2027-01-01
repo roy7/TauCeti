@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.BundlePullback.Complex
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.BundlePullback.Complex
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.Bundle.Complex.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.Bundle.Pullback
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of the pullback of distributional sections of complex bundles

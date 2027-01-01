@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.IntUnitsPower
-public import TauCeti.GroupTheory.Perm.Fin
+import TauCeti.GroupTheory.Perm.Fin
 public import TauCeti.GroupTheory.Perm.Inversion
 import TauCeti.Algebra.BigOperators.Finset.Pairs
 

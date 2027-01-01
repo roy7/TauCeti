@@ -13,7 +13,7 @@ public import Mathlib.Topology.Algebra.OpenSubgroup
 public import TauCeti.GroupTheory.QuotientGroup.KerEquiv
 public import TauCeti.GroupTheory.QuotientGroup.Map
 public import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
-public import TauCeti.Topology.Discrete
+import TauCeti.Topology.Discrete
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.Topology.Algebra.Group.OpenQuotient
 import TauCeti.Topology.Algebra.Group.Quotient.RightRel

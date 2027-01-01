@@ -19,6 +19,8 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModelKernel
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Quadratic
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Exhaustion
 import TauCeti.Geometry.Symplectic.Hamiltonian.NormSq.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The mod-two pair-of-pants product of quadratic Hamiltonians

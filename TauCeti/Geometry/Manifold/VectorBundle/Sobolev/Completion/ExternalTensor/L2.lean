@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.ExternalTensor.Norm
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.ExternalTensor.Norm
 public import TauCeti.Geometry.Manifold.VectorBundle.EuclideanProd
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.L2
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.L2
 import TauCeti.Analysis.InnerProductSpace.TensorProduct.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.CutoffFrame
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+public import TauCeti.MeasureTheory.Function.LpSection.Dense
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `H¹` norm on a product against the partial Sobolev spaces with `L²` factors

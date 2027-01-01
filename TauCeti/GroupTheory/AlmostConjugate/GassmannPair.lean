@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.SpecificGroups.Quaternion
-public import TauCeti.GroupTheory.AlmostConjugate.Regular
+import TauCeti.GroupTheory.AlmostConjugate.Regular
+public import TauCeti.GroupTheory.AlmostConjugate
 
 /-!
 # A Gassmann pair in `S₁₆`

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.SemidirectProduct
-public import TauCeti.Analysis.Matrix.EuclideanLin
-public import TauCeti.Analysis.Normed.Operator.LinearIsometryEquiv.Group
+import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.Normed.Operator.LinearIsometryEquiv.Group
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Euclidean motion group

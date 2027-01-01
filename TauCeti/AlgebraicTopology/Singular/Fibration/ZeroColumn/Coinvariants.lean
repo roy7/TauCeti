@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.EulerCharacteristic
-public import TauCeti.AlgebraicTopology.Singular.Fibration.FiberComponents
-public import TauCeti.AlgebraicTopology.Singular.Fibration.ZeroColumn.LocalCoefficients
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Coinvariants
+import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.EulerCharacteristic
+import TauCeti.AlgebraicTopology.Singular.Fibration.FiberComponents
+import TauCeti.AlgebraicTopology.Singular.Fibration.ZeroColumn.LocalCoefficients
+import TauCeti.AlgebraicTopology.Singular.Twisted.Coinvariants
+public import TauCeti.AlgebraicTopology.Singular.Fibration.ZeroColumn.Basic
+public import Mathlib.RepresentationTheory.Coinvariants
 
 /-!
 # The column `p = 0` of the Serre spectral sequence as monodromy coinvariants

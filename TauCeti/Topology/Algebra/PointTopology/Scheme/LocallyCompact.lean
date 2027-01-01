@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
-public import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
+import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
+public import Mathlib.Topology.Algebra.IsOpenUnits
 
 /-!
 # Local compactness of scheme-valued points

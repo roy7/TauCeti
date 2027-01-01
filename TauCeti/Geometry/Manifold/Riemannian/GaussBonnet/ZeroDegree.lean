@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.VectorBundle.Riemannian
 public import TauCeti.Geometry.Manifold.Orientation.Euclidean.Basic
-public import TauCeti.Geometry.Manifold.Orientation.Preserving
+import TauCeti.Geometry.Manifold.Orientation.Preserving
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm
 public import TauCeti.Geometry.Manifold.VectorField.Zero.Index
 public import TauCeti.Topology.Circle.Degree
@@ -17,6 +17,7 @@ import Mathlib.Geometry.Manifold.MFDeriv.Tangent
 import TauCeti.Analysis.InnerProductSpace.TwoDim
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization.Inner
 import TauCeti.Geometry.Manifold.VectorField.Chart.Linearization
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The degree of a vector field around a nondegenerate zero of a surface

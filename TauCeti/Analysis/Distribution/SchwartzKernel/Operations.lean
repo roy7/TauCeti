@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.LinearEquiv
-public import TauCeti.Analysis.Distribution.Restriction
+import TauCeti.Analysis.Distribution.LinearEquiv
+import TauCeti.Analysis.Distribution.Restriction
 public import TauCeti.Analysis.Distribution.SchwartzKernel.Basic
-public import TauCeti.Analysis.Distribution.Support
+import TauCeti.Analysis.Distribution.Support
 import TauCeti.Analysis.Distribution.TestFunction.Basic
 import TauCeti.Analysis.Distribution.TestFunction.TensorDensity
 

@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.HomologicalComplex.Biprod
-public import TauCeti.Algebra.Homology.HomotopyCategory.Coproduct
-public import TauCeti.Algebra.Homology.HomotopyCofiber
-public import TauCeti.CategoryTheory.Exact.HomologicalComplex.Frobenius
+import TauCeti.Algebra.Homology.HomotopyCategory.Coproduct
+import TauCeti.Algebra.Homology.HomotopyCofiber
+import TauCeti.CategoryTheory.Exact.HomologicalComplex.Frobenius
 public import Mathlib.Algebra.Homology.HomotopyCategory
 public import Mathlib.Data.ZMod.Basic
+public import TauCeti.CategoryTheory.Exact.HomologicalComplex
+public import TauCeti.CategoryTheory.Exact.Injective
+import TauCeti.Algebra.Homology.Homotopy
 
 /-!
 # Disks and contractible periodic complexes

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.SurfaceMeasure.Basic
+import TauCeti.Analysis.Sobolev.LipschitzDomain.SurfaceMeasure.Basic
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Basic
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Local Sobolev traces and surface measure

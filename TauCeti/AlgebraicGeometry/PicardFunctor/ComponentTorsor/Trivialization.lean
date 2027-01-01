@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Translation
+import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Translation
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Period
 import TauCeti.CategoryTheory.Yoneda
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Trivialising the components of the Picard scheme

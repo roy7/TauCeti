@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.IntegralLattice.Localization.ProperIndex
+import TauCeti.NumberTheory.IntegralLattice.Localization.ProperIndex
 public import TauCeti.NumberTheory.IntegralLattice.ProperClassNumber
 public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.DoubleCoset.Basic
+public import TauCeti.NumberTheory.IntegralLattice.Localization.Stabilizer
+import TauCeti.NumberTheory.Padics.RatCast
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.IntegralLattice.OrthogonalGroup
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Finite adelic translates of a lattice and the double-coset description of its genus

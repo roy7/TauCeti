@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.NonlinearEquations.AffineCovariant
+import TauCeti.Analysis.NonlinearEquations.AffineCovariant
 import TauCeti.Algebra.Order.Ring.Basic
 import TauCeti.Analysis.Calculus.MeanValue.Quadratic
 import TauCeti.Analysis.Normed.Operator.ApproximateInverse
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.Analysis.Real.Sqrt
+public import TauCeti.Analysis.Calculus.Newton
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The Newton–Kantorovich theorem

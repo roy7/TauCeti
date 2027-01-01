@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.RicciFlow.Equation
 public import TauCeti.Geometry.RicciFlow.ShrinkingCylinder.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
+import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The round shrinking cylinder as a smooth Ricci flow

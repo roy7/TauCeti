@@ -7,13 +7,17 @@ module
 
 public import TauCeti.LowDimTopology.Heegaard.CobordismDegree
 public import TauCeti.LowDimTopology.Heegaard.Triple.TriangleMap
-public import TauCeti.LowDimTopology.Heegaard.Triple.Torus
+import TauCeti.LowDimTopology.Heegaard.Triple.Torus
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.GroupTheory.Perm.Fin
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Algebra.Group.AffineSequence
 import TauCeti.Data.Int.MulPred
+import TauCeti.GroupTheory.Perm.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The genus-one triple of a two-handle

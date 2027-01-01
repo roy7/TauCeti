@@ -16,7 +16,8 @@ public import Mathlib.Topology.Homeomorph.Lemmas
 public import Mathlib.Topology.Separation.Hausdorff
 public import Mathlib.Topology.Sets.Opens
 public import TauCeti.Topology.Separation.Sigma
-public import TauCeti.Topology.Constructions.FiniteGluing
+import TauCeti.Topology.Constructions.FiniteGluing
+import TauCeti.Topology.Constructions.Basic
 
 /-!
 # The gluing quotient of a nodal curve at its flag pairs

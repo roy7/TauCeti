@@ -8,8 +8,9 @@ module
 public import Mathlib.Algebra.FiniteSupport.Defs
 public import Mathlib.Algebra.Group.Pointwise.Finset.Scalar
 public import Mathlib.Topology.Algebra.InfiniteSum.Real
-public import TauCeti.Algebra.BigOperators.Finset.LayerCake.Real
+import TauCeti.Algebra.BigOperators.Finset.LayerCake.Real
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+public import Mathlib.Order.Preorder.Finsupp
 
 /-!
 # Finite layer cakes and translation boundaries

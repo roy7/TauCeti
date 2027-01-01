@@ -11,6 +11,9 @@ import TauCeti.Analysis.Complex.AppellHumbert.Pullback
 import TauCeti.Geometry.Hodge.SelfDuality
 import TauCeti.Geometry.Hodge.WeightOne.ComplexTorus.AppellHumbert
 import TauCeti.Geometry.Hodge.WeightOne.RiemannForm.Homological
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.CategoryTheory.Category.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # One-dimensional complex tori are polarizable

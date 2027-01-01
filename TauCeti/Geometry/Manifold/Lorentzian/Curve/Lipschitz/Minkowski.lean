@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Lorentzian.Curve.Interval
 public import TauCeti.Geometry.Manifold.Lorentzian.Model.Minkowski
 import TauCeti.Analysis.Calculus.Rademacher
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Displacements along causal curves in Minkowski space

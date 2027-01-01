@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Flat.Basic
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Flat.Basic
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.TwistSign
 public import TauCeti.Geometry.Symplectic.JHolomorphic.SignCharacter.Cover
 import TauCeti.Algebra.Module.ZLattice.Basic
+public import Mathlib.NumberTheory.Real.Irrational
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The label of a torus with a flat normal line of irrational holonomy

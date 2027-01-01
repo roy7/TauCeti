@@ -9,7 +9,9 @@ public import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Pullback
 public import TauCeti.AlgebraicGeometry.IdealSheaf.ReesAlgebra.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.Pullback
-public import TauCeti.CategoryTheory.Monoidal.Functor
+import TauCeti.CategoryTheory.Monoidal.Functor
+import TauCeti.CategoryTheory.Monoidal.EqToHom
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # Pullback of the Rees algebra of an ideal sheaf

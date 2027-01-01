@@ -23,6 +23,7 @@ import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Inertia.Subg
 import TauCeti.RingTheory.Valuation.Ramification.Group
 import TauCeti.RingTheory.Valuation.Ramification.Unramified
 import TauCeti.RingTheory.Valuation.ValuationSubring
+import TauCeti.RingTheory.Invariant.Basic
 
 /-!
 # The inertia field and the residue extension of a place of a Galois extension

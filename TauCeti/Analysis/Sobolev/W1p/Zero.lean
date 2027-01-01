@@ -15,6 +15,9 @@ import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Normed.Group.Pi
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Analysis.Sobolev.TestFunctionLp.Basic
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Sobolev space `W^{1,p}_0(Ω)`

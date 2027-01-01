@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Lipschitz.Basic
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Secant
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Lipschitz.Basic
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Secant
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Homeomorph
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Realization
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Secant embeddings from quantitative separation

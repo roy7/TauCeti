@@ -7,9 +7,13 @@ module
 
 public import Mathlib.CategoryTheory.Sites.LocallyBijective
 public import Mathlib.CategoryTheory.Sites.PreservesLocallyBijective
-public import TauCeti.CategoryTheory.Sites.Point.ConstantSheaf
-public import TauCeti.CategoryTheory.Sites.Over.Basic
-public import TauCeti.CategoryTheory.Sites.Point.Over
+import TauCeti.CategoryTheory.Sites.Point.ConstantSheaf
+import TauCeti.CategoryTheory.Sites.Over.Basic
+import TauCeti.CategoryTheory.Sites.Point.Over
+public import Mathlib.CategoryTheory.Sites.Point.Basic
+public import Mathlib.CategoryTheory.Sites.Over
+public import Mathlib.CategoryTheory.Sites.ConstantSheaf
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Locally constant sheaves

@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.One
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Mathieu.TwentyFour.Golay
-public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionB.Naturality
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Mathieu.TwentyFour.Golay
+import TauCeti.LinearAlgebra.IntegralLattice.ConstructionB.Naturality
 public import Mathlib.GroupTheory.SemidirectProduct
 import TauCeti.Algebra.Module.ZMod.Exponent
+public import TauCeti.InformationTheory.Coding.Additive.Equivalence
+import TauCeti.Data.ZMod.Two
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The monomial subgroup `2¹² : M₂₄` of `Co₀`

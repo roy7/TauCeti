@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Module.Presentation.Quadratic
 
 import TauCeti.Algebra.Module.Projective.Schanuel
+import TauCeti.RingTheory.FittingIdeal.Determinant
+import TauCeti.LinearAlgebra.Determinant.Basic
+public import Mathlib.LinearAlgebra.Determinant
 
 /-!
 # Fitting ideals of extensions

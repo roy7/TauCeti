@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Fiber
-public import TauCeti.AlgebraicGeometry.Scheme.Stalk.Mono
-public import TauCeti.AlgebraicGeometry.Morphisms.Dominant
+import TauCeti.AlgebraicGeometry.Scheme.Stalk.Mono
+import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 import TauCeti.AlgebraicGeometry.Fibers.Basic
 import TauCeti.AlgebraicGeometry.Scheme.Stalk.Field
+public import Mathlib.AlgebraicGeometry.Properties
 
 /-!
 # Local rings of fibres

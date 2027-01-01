@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.Graph.Connectivity.Ear.Basic
 public import TauCeti.Combinatorics.Graph.Connectivity.EdgeConnectivity
+import TauCeti.Combinatorics.Graph.Connectivity.Bridge.Basic
+import TauCeti.Combinatorics.Graph.Connectivity.EdgeCut.Basic
 
 /-!
 # Extending a subgraph by an ear

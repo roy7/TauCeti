@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.Basic
+import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.Basic
 public import TauCeti.Analysis.Sobolev.W1p.Basic
 public import Mathlib.Topology.LocallyConstant.Basic
 import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.Ball
@@ -20,6 +20,9 @@ import TauCeti.MeasureTheory.Function.Lp.Const
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.Lp.TendstoExponentTop
 import TauCeti.MeasureTheory.Integral.Average.Tendsto
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Average
 
 /-!
 # The Poincaré–Wirtinger inequality on `W^{1,p}(Ω)`

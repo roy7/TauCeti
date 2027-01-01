@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Filtration.GradedCoderivation
+import TauCeti.LinearAlgebra.TensorCoalgebra.Filtration.GradedCoderivation
+import TauCeti.LinearAlgebra.TensorCoalgebra.OddSquare
 
 /-!
 # Unary and higher parts of the A-infinity bar differential

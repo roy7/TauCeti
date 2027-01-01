@@ -12,6 +12,7 @@ import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Independence
 import TauCeti.Probability.Independence.Completion
 import TauCeti.Probability.Martingale.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The cylindrical Wiener process and the martingale measure of a space-time noise

@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Exact.Basic
 public import TauCeti.CategoryTheory.GrothendieckGroup.Relative
-public import TauCeti.CategoryTheory.GrothendieckGroup.Split.SummandDense
+import TauCeti.CategoryTheory.GrothendieckGroup.Split.SummandDense
+public import TauCeti.CategoryTheory.Functor.SummandDense
 
 /-!
 # Exactness of `K₀(T) → K₀(C) → K₀(D)` for a summand-dense functor

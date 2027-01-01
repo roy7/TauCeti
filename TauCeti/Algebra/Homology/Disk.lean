@@ -7,7 +7,9 @@ module
 
 public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 public import Mathlib.CategoryTheory.Preadditive.Projective.Basic
-public import TauCeti.Algebra.Homology.HomologicalComplex.Double
+import TauCeti.Algebra.Homology.HomologicalComplex.Double
+public import Mathlib.Algebra.Homology.Double
+public import Mathlib.Algebra.Homology.Homotopy
 
 /-!
 # The disk complex of an object

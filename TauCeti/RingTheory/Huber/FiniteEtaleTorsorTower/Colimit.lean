@@ -15,6 +15,7 @@ import TauCeti.RingTheory.Huber.LocalizationTopology.Away
 import TauCeti.RingTheory.Huber.OpenIdeal
 import TauCeti.RingTheory.Huber.Pair.Uniform
 import TauCeti.Topology.Algebra.GroupAction.InvariantBasis
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The uniform Huber pair of the colimit of a finite étale torsor tower

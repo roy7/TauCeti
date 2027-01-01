@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.CommonRoots
-public import TauCeti.Analysis.Polynomial.RealRoots.Ordered
+import TauCeti.Analysis.Polynomial.CommonRoots
+import TauCeti.Analysis.Polynomial.RealRoots.Ordered
 
 import TauCeti.RingTheory.Polynomial.Roots
 import TauCeti.Topology.Algebra.Polynomial.Root.Multiplicity
+import TauCeti.Analysis.Polynomial.GCD
+import TauCeti.Topology.Algebra.Polynomial.Basic
+import Mathlib.Analysis.Complex.Polynomial.Basic
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Algebra.Polynomial.FieldDivision
 
 /-!
 # Common ordered real roots of a finite family of real polynomials

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.EvolutionSpace.SmulConst
-public import TauCeti.Analysis.PDE.Spectrum.Interval.Basic
+import TauCeti.Analysis.PDE.Spectrum.Interval.Basic
 import TauCeti.Analysis.Sobolev.W1p.Interval.Trace
+public import TauCeti.Analysis.PDE.IntervalDomain
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The energy identity of a Gelfand triple on explicit functions

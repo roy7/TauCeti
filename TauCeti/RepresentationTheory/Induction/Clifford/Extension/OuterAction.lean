@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Algebra.OuterAut
 public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Commutant
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The canonical outer action on a Clifford commutant

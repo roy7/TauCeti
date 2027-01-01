@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Integration.Surjective
+import TauCeti.Geometry.Manifold.DeRham.Integration.Surjective
 public import Mathlib.Geometry.Manifold.Instances.Icc
 import TauCeti.Geometry.Manifold.DeRham.DegreeZero
 import TauCeti.Geometry.Manifold.DeRham.NormedSpace
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
 
 /-!
 # Compactly supported de Rham cohomology of the real line

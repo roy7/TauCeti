@@ -7,6 +7,45 @@ module
 
 public import TauCeti.Probability.RandomMatrices.CircularUnitary.Eigenangles
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unique
+import TauCeti.Probability.RandomMatrices.CircularUnitary.Weyl
+import TauCeti.Probability.Determinantal.Correlation
+import TauCeti.Probability.Determinantal.Kernel.Integral
+import TauCeti.Probability.Determinantal.Count
+import TauCeti.MeasureTheory.Integral.Determinant.Andreief
+import TauCeti.LinearAlgebra.Matrix.Determinant.WeightedStar
+import TauCeti.MeasureTheory.Measure.IntegerValued.Atomic
+import TauCeti.MeasureTheory.Measure.Sub
+import TauCeti.Analysis.Matrix.Normal
+import TauCeti.Analysis.InnerProductSpace.NormalOperator
+import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.InnerProductSpace.Reflection
+import TauCeti.Analysis.Normed.Module.Ball.Action
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.MeasureTheory.Measure.Haar.Unique
+import TauCeti.MeasureTheory.Group.Measure
+import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.MeasureTheory.Measure.Atom
+import TauCeti.Topology.Algebra.Star.Unitary
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import TauCeti.Analysis.Complex.Circle.Basic
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import TauCeti.Analysis.Normed.Algebra.NoSmallSubgroups
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unipotent.Basic
+import TauCeti.Algebra.Star.PartialIsometry
+import TauCeti.LinearAlgebra.Eigenspace.Semisimple
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.Algebra.BigOperators.Finset.Pairs
+import TauCeti.RingTheory.Nilpotent.Units
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.Topology.Algebra.ProperAction.Basic
+import TauCeti.Topology.Maps.Proper.Basic
+import TauCeti.Data.Matrix.Basis
+import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # Checks for Weyl's integration formula on `U(n)`

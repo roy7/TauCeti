@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Algebra.Prod
 public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Basic
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # CM types on a product

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Simple.Basic
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Rudvalis.Order
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Rudvalis.Perfect
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Rudvalis.Primitive
+import TauCeti.GroupTheory.GroupAction.Simple.Basic
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Rudvalis.Order
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Rudvalis.Perfect
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Rudvalis.Primitive
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Rudvalis.Basic
+public import Mathlib.GroupTheory.Subgroup.Simple
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Simplicity of the permutation model of the Rudvalis group

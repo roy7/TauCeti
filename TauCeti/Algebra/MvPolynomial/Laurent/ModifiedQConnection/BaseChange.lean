@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.Algebra.MonoidAlgebra.Basic
 public import TauCeti.Algebra.MvPolynomial.Laurent.ModifiedQConnection.Category
 public import TauCeti.Algebra.MvPolynomial.Laurent.ModifiedQConnection.Dual
 public import TauCeti.LinearAlgebra.Dual.BaseChange
-import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
+public import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
 
 /-!
 # Base change of modified `q`-connections

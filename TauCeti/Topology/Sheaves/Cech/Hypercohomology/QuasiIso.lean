@@ -6,12 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.HomologySequenceLemmas
-public import TauCeti.Algebra.Homology.Functor.AsFunctor
+import TauCeti.Algebra.Homology.Functor.AsFunctor
 public import TauCeti.CategoryTheory.Sites.Homology
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.LongExactSequence
-public import TauCeti.Topology.Sheaves.Cech.Hypercohomology.LocallyZero
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.LongExactSequence
+import TauCeti.Topology.Sheaves.Cech.Hypercohomology.LocallyZero
 
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import TauCeti.Topology.Sheaves.Cech.Hypercohomology
+public import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+public import Mathlib.Topology.Compactness.Paracompact
+public import Mathlib.Algebra.Homology.Embedding.CochainComplex
+import Mathlib.Topology.Sheaves.Abelian
+import TauCeti.Algebra.Category.ModuleCat.AB
+public import Mathlib.Topology.Sheaves.Sheaf
 
 /-!
 # Monomorphic quasi-isomorphisms of sheaf complexes and Čech hypercohomology

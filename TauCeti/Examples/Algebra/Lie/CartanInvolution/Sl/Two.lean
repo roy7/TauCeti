@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.Lie.Classical
 public import Mathlib.Basic.Real.Basic
 public import TauCeti.Algebra.Lie.CartanInvolution.Basic
-public import TauCeti.Algebra.Lie.Derivation.NormedExp
-public import TauCeti.Algebra.Lie.SpecialLinear.Cartan.Basic
+import TauCeti.Algebra.Lie.Derivation.NormedExp
+import TauCeti.Algebra.Lie.SpecialLinear.Cartan.Basic
 import Mathlib.Analysis.SpecialFunctions.Exponential
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import TauCeti.Algebra.Lie.GeneralLinear.Basic

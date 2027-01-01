@@ -13,6 +13,8 @@ import TauCeti.Algebra.Order.BigOperators.Fin
 import TauCeti.Analysis.Normed.Group.Int
 import TauCeti.NumberTheory.Height.Arakelov.BombieriVaaler
 import TauCeti.NumberTheory.Height.Arakelov.Subspace.Covolume
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.BoundedEvaluation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Short integer equations satisfied by a tuple of a number field

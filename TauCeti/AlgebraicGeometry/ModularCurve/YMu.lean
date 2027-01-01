@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Representability
+import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Representability
 import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.ClassifyingPoint
 import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Smooth
 import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.Representability
+public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Descent
+import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.PrimitiveRoot
+public import TauCeti.AlgebraicGeometry.ModularCurve.YOne.Basic
+public import TauCeti.AlgebraicGeometry.GroupScheme.RootsOfUnity.Primitive
+public import TauCeti.AlgebraicGeometry.ResidueField
 
 /-!
 # The fine moduli scheme `Y_μ(N)`

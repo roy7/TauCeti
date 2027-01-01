@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicGeometry.AffineTransitionLimit
 public import Mathlib.AlgebraicGeometry.RelativeGluing
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Cofiltered
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Cofiltered
 
 /-!
 # Existence of cofiltered limits of schemes with affine transition maps

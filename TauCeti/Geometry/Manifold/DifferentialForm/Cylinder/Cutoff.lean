@@ -7,12 +7,14 @@ module
 
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Local
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Local
 public import TauCeti.LinearAlgebra.Basis.Fin
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+public import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
 
 /-!
 # Cut-off forms on a cylinder and their fibre integrals

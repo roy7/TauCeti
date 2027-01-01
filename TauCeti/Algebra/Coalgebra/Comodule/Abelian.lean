@@ -12,6 +12,7 @@ public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.LinearAlgebra.Basis.VectorSpace
 public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.AbelianImages
 import Mathlib.CategoryTheory.Preadditive.LeftExact
+import TauCeti.Algebra.Coalgebra.Comodule.Zero
 
 /-!
 # The abelian category of comodules over a flat coalgebra

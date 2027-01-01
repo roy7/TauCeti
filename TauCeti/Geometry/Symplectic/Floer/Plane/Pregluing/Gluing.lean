@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Error
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Linearization
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Transfer
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Error
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Linearization
+import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Transfer
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.W1p
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Regularity
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation.CompactSupport
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # Gluing a Floer cylinder to the end of a PSS plane

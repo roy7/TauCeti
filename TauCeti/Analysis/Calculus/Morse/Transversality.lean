@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.GlobalChart
-public import TauCeti.Analysis.Calculus.TransverseIntersection
+import TauCeti.Analysis.Calculus.Morse.GlobalChart
+import TauCeti.Analysis.Calculus.TransverseIntersection
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.Analysis.Calculus.Morse.RegularLevel
+public import TauCeti.Analysis.Calculus.Morse.FlowExistence
+public import TauCeti.Analysis.Calculus.Morse.Index
+import TauCeti.Analysis.Calculus.TangentCone.Chart
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Transverse intersections of unstable and stable manifolds

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.WeightFiltration
-public import TauCeti.Algebra.Lie.Dual
+import TauCeti.Algebra.Lie.Dual
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Spectrum
 
 /-!
 # Duality of the weight filtration

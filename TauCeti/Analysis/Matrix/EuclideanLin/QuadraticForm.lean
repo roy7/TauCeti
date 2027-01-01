@@ -12,6 +12,7 @@ import TauCeti.Analysis.InnerProductSpace.Coercive
 import TauCeti.Analysis.Matrix.EntrywiseOpNorm
 import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+import TauCeti.Analysis.Matrix.EuclideanLin
 
 /-!
 # Quadratic forms of real matrices on Euclidean space

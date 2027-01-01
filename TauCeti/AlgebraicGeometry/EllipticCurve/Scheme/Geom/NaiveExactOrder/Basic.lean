@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.Points
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.Points
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.NaiveLevel
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Torsion
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Torsion
 public import Mathlib.CategoryTheory.Subfunctor.Basic
 public import TauCeti.NumberTheory.ArithmeticFunction.JordanTotient
 import TauCeti.Algebra.Module.ZMod.Exponent
@@ -15,6 +15,11 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Torsion.Equalizer
 import TauCeti.AlgebraicGeometry.EqualizerCarrier
 import TauCeti.AlgebraicGeometry.RationalPoint.Basic
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.GeneratingTuples
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FieldPoints.Basic
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Points of naive exact order `N` on an elliptic curve

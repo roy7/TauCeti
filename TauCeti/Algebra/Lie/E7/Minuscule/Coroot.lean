@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Tangent
-public import TauCeti.Algebra.Lie.E7.Minuscule.Root.Coroot
+import TauCeti.Algebra.Lie.E7.Minuscule.Root.Coroot
 public import TauCeti.Algebra.Lie.E7.Minuscule.Root.Differential
+import TauCeti.Algebra.Lie.E7.Minuscule.Root.Coordinates
+import TauCeti.Algebra.Lie.E7.Minuscule.ClosedGenerators
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Simple-coroot differentials of the integral E₇ carrier

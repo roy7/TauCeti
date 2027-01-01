@@ -7,10 +7,13 @@ module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Basic
 public import Mathlib.Topology.Algebra.LinearTopology
-public import TauCeti.Topology.Algebra.LinearMapCompletion
+import TauCeti.Topology.Algebra.LinearMapCompletion
 import TauCeti.LinearAlgebra.TensorProduct.Quotient
 import TauCeti.Topology.Algebra.Module.LinearTopology.Completion
 import TauCeti.Topology.Algebra.Nonarchimedean.LinearTopology
+public import Mathlib.Topology.Algebra.GroupCompletion
+public import Mathlib.Topology.Algebra.Module.Equiv.Basic
+public import Mathlib.LinearAlgebra.TensorProduct.Map
 
 /-!
 # The completed tensor product `V ⊗^! W` of linearly topologized modules

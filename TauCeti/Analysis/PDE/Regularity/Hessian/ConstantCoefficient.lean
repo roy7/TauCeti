@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Lp
-public import TauCeti.Analysis.PDE.Ellipticity.ConstantCoefficient
+import TauCeti.Analysis.PDE.Regularity.Hessian.Lp
+import TauCeti.Analysis.PDE.Ellipticity.ConstantCoefficient
 import TauCeti.Analysis.Calculus.IteratedFDeriv.CompContinuousLinearEquiv
 import TauCeti.Analysis.PDE.Ellipticity.BilinearForm
 import TauCeti.MeasureTheory.Function.Lp.Dilation
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The Calderón–Zygmund estimate for constant-coefficient operators

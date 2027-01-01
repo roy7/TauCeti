@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Opposite
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Basic
-public import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.Algebra.Group.Subgroup.Pointwise
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Blocks
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.WeightDegree
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Positive.Blocks
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Weyl
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The positive-root and torus subgroup of a Chevalley datum

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Connecting
-public import TauCeti.Algebra.Module.GradedModule.EulerCharacteristic
+import TauCeti.Algebra.Module.GradedModule.Connecting
+import TauCeti.Algebra.Module.GradedModule.EulerCharacteristic
 public import TauCeti.LowDimTopology.Heegaard.Flavor.LongExactSequence
 public import TauCeti.LowDimTopology.Heegaard.Flavor.Tower
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Maslov grading of the long exact sequences relating `HF̂`, `HF⁻`, `HF^∞` and `HF⁺`

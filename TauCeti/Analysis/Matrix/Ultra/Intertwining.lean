@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Ultra.Mul
+import TauCeti.Analysis.Matrix.Ultra.Mul
 public import TauCeti.LinearAlgebra.Matrix.Kronecker.Pi
 import Mathlib.Analysis.Normed.Ring.Ultra
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+public import Mathlib.Analysis.Normed.Ring.Lemmas
 
 /-!
 # Ultrametric bounds for normalized intertwiners

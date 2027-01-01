@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ComplexProjectiveSpace.Basic
+import TauCeti.Topology.ComplexProjectiveSpace.Basic
 public import TauCeti.Topology.CWComplex.Classical.ComplexProjective
-public import TauCeti.Analysis.InnerProductSpace.PiL2
+import TauCeti.Analysis.InnerProductSpace.PiL2
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The inclusion `CPⁿ ⊆ CPⁿ⁺¹`

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.DirectSum.Basic
 public import Mathlib.LinearAlgebra.TensorProduct.Tower
-public import TauCeti.Algebra.Group.Coprime
+import TauCeti.Algebra.Group.Coprime
 public import TauCeti.RepresentationTheory.Induction.VirtualCharacter
 
 /-!

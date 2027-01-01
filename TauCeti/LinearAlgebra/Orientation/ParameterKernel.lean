@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Orientation.Breaking
+import TauCeti.LinearAlgebra.Orientation.Breaking
 public import TauCeti.LinearAlgebra.Orientation.LinearMapSign
 import TauCeti.LinearAlgebra.Orientation.Basic
+public import TauCeti.LinearAlgebra.Orientation.ShortExact
 
 /-!
 # The kernel line of a map out of `K × U`

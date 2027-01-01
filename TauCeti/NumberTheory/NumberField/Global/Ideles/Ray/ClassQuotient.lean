@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Approximation.Weak
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.FiniteIdeal
+import TauCeti.NumberTheory.NumberField.Global.Approximation.Weak
+import TauCeti.NumberTheory.NumberField.Global.Ideles.FiniteIdeal
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.Subgroup
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Basic
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Basic
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Exact
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Away
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Away
 
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.OpenSubgroup
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # The ray class group as a quotient of the idele class group

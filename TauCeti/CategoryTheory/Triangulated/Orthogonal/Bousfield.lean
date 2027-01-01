@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Triangulated.Orthogonal
 public import TauCeti.CategoryTheory.Localization.Bousfield
-public import TauCeti.CategoryTheory.ObjectProperty.Shift
+import TauCeti.CategoryTheory.ObjectProperty.Shift
 import Mathlib.CategoryTheory.Triangulated.Adjunction
 import TauCeti.CategoryTheory.Triangulated.Orthogonal.Adjoint
 import TauCeti.CategoryTheory.Triangulated.Orthogonal.Basic

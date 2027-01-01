@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.SectionDegree
-public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus.Triviality
+import TauCeti.AlgebraicGeometry.LineBundle.SectionDegree
+import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus.Triviality
 import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus.QuasiCompact
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
+public import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Line bundles of nonpositive degree on a cover by curves

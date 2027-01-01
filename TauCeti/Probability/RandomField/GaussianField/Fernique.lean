@@ -8,7 +8,7 @@ module
 public import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Def
 public import TauCeti.Probability.RandomField.MeanSquareContinuity
 public import TauCeti.Probability.RandomField.MetricEntropy
-public import TauCeti.Probability.RandomField.Stationary
+import TauCeti.Probability.RandomField.Stationary
 import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Basic
 import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
@@ -20,6 +20,7 @@ import TauCeti.Probability.RandomField.GaussianField.Continuity
 import TauCeti.Probability.RandomField.GaussianField.GrowthLemma
 import TauCeti.Probability.RandomField.GaussianField.SudakovMinoration
 import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Fernique's theorem for stationary Gaussian fields

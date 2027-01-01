@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.MvPowerSeries.PiTopology
-public import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
-public import TauCeti.Analysis.Normed.Ring.UnitBall
+import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
+import TauCeti.Analysis.Normed.Ring.UnitBall
 public import TauCeti.Analysis.Normed.Ring.Ultra
 public import TauCeti.RingTheory.Dagger.GaussNorm
-public import TauCeti.RingTheory.AdicCompletion.AlgHom
-public import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
+import TauCeti.RingTheory.AdicCompletion.AlgHom
+import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Coefficients
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The integral Monsky–Washnitzer algebra

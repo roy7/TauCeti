@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Module.Right.Truncation
-public import TauCeti.Algebra.Homology.DG.Twisted.DirectLimit.Basic
+import TauCeti.Algebra.Homology.DG.Twisted.DirectLimit.Basic
 public import TauCeti.Algebra.Homology.DG.Twisted.DirectLimit.Hom
-public import TauCeti.Algebra.Homology.DG.Twisted.DirectedUnion
+import TauCeti.Algebra.Homology.DG.Twisted.DirectedUnion
 public import TauCeti.Algebra.Homology.DG.Twisted.Functor
 import Mathlib.CategoryTheory.Limits.ConcreteCategory.Basic
 

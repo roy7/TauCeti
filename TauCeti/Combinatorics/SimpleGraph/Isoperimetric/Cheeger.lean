@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Eigenvalues
 public import TauCeti.Combinatorics.SimpleGraph.Isoperimetric
-public import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Fiedler.Value
+import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Fiedler.Value
 public import TauCeti.Combinatorics.WeightedGraph.Cheeger
 import TauCeti.Combinatorics.SimpleGraph.Spectrum
+import TauCeti.Combinatorics.SimpleGraph.LapMatrix.AlgebraicConnectivity
+public import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Eigenvalues
 
 /-!
 # The Cheeger inequality for the isoperimetric constant of a graph

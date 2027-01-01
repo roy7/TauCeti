@@ -7,11 +7,15 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.LocalFrame
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Pullback
-public import TauCeti.Topology.FiberBundle.Pullback.Section
+import TauCeti.Topology.FiberBundle.Pullback.Section
 import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Pullback
-import TauCeti.Topology.FiberBundle.Pullback.Atlas
+public import TauCeti.Topology.FiberBundle.Pullback.Atlas
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Connection
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Smooth
+public import Mathlib.Geometry.Manifold.VectorBundle.Pullback
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The pullback of a real Cauchy–Riemann operator along a pseudoholomorphic map

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.CoxeterElement
-public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Bipartite.Basic
+import TauCeti.GroupTheory.Coxeter.CoxeterElement
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Bipartite.Basic
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Presentation
+public import TauCeti.GroupTheory.Coxeter.Bipartite
 
 /-!
 # Conjugacy of the Coxeter elements of a Weyl group

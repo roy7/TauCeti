@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.PosDef
-public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Li.Pairing
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Li.Pairing
 
 import Mathlib.Algebra.Polynomial.Roots
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.InfinitelyManyZeros
+public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Li.Coefficients
+public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Li.TestFunction
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Gram matrices of Li's test functions

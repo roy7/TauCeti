@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Singular.Lipschitz.Basic
 public import TauCeti.AlgebraicTopology.Singular.Relative
 import TauCeti.Algebra.Homology.HomologicalComplex.QuasiIso
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Relative Lipschitz singular chains

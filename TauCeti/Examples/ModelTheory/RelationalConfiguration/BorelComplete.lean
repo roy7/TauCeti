@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.RelationalConfiguration.BorelComplete
+import TauCeti.ModelTheory.RelationalConfiguration.BorelComplete
 public import TauCeti.ModelTheory.Scott.NatPredicate
+public import TauCeti.ModelTheory.RelationalConfiguration.Isomorphism
+import TauCeti.ModelTheory.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Regression examples: Borel completeness

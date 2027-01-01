@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.BasedLoop.Approximation
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Homology
+import TauCeti.AlgebraicTopology.Singular.CompactApproximation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The singular homology of the based loop space from broken geodesics

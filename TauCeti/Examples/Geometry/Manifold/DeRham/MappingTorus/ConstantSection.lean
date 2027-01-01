@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Circle.FreeLoop.Basic
-public import TauCeti.Examples.Geometry.Manifold.DeRham.MappingTorus.PeriodCharacter
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.FreeLoop.Basic
+import TauCeti.Examples.Geometry.Manifold.DeRham.MappingTorus.PeriodCharacter
 public import TauCeti.Geometry.Manifold.DifferentialForm.Interior
-public import TauCeti.Topology.MappingSpace.FreeLoop.Basic
+import TauCeti.Topology.MappingSpace.FreeLoop.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.AddCircle
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Homotopy
+public import TauCeti.Examples.Geometry.Manifold.DeRham.MappingTorus.FiberPeriod
+public import TauCeti.Examples.Geometry.Manifold.DeRham.MappingTorus.FluxTransgression
+public import TauCeti.Geometry.Manifold.DeRham.MappingTorus.PeriodCharacter
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Examples: loops of constant sections of the torus

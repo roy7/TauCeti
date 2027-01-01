@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Modules.RationalFunctions
 public import TauCeti.AlgebraicGeometry.Scheme.RegularUnits
 public import Mathlib.Topology.Sheaves.Abelian
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Defs
 
 /-!
 # Cartier divisors on an integral scheme

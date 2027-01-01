@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Pair
-public import TauCeti.RingTheory.Huber.LocalizationTopology.Restriction
+import TauCeti.RingTheory.Huber.LocalizationTopology.Restriction
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
 
 /-!
 # Base change of rational localisations along a ring homomorphism

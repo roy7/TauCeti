@@ -8,9 +8,10 @@ module
 public import Mathlib.Geometry.Convex.Cone.Simplicial
 public import Mathlib.GroupTheory.CosetCover
 public import Mathlib.Order.Preorder.Finite
-public import TauCeti.Geometry.Convex.Cone.Face.Basic
+import TauCeti.Geometry.Convex.Cone.Face.Basic
 public import TauCeti.Geometry.Toric.Algebraic.Cone.Basic
 public import TauCeti.Geometry.Toric.Algebraic.Lattice.Basic
+import TauCeti.Geometry.Convex.Cone.Face.Finite
 
 /-!
 # Finite fans of toric cones and their morphisms

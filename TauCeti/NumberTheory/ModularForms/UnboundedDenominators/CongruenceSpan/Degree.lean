@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.ArithmeticSubgroups
+import TauCeti.NumberTheory.ModularForms.ArithmeticSubgroups
 public import TauCeti.NumberTheory.ModularForms.UnboundedDenominators.CongruenceSpan.Basic
 import Mathlib.Analysis.Real.Pi.Bounds
 import TauCeti.Algebra.Field.Subfield.Basic
@@ -14,6 +14,7 @@ import TauCeti.FieldTheory.IntermediateField.ScalarTower
 import TauCeti.NumberTheory.EulerProduct.Zeta
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Rational
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Projective.Principal
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # The degree of the congruence field `M₂N` over `ℚ(λ)`

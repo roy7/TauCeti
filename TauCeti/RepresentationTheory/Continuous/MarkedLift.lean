@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Continuous.Reduction
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Operations
 public import Mathlib.RingTheory.TensorProduct.Free
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Marked residual lifts

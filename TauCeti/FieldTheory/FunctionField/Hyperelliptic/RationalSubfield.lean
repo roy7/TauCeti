@@ -15,6 +15,9 @@ import TauCeti.FieldTheory.FunctionField.ConstantField
 import TauCeti.FieldTheory.FunctionField.RiemannRoch.Principal
 -- Proof-only: the span of the powers of a transcendental element has full dimension.
 import TauCeti.RingTheory.Algebraic.LinearIndependent
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The rational subfield of index two of a hyperelliptic function field

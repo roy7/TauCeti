@@ -11,6 +11,7 @@ import TauCeti.Algebra.Module.Torsion.Int
 import TauCeti.NumberTheory.NumberField.Units.Dirichlet
 import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
 import TauCeti.RingTheory.RootsOfUnity.IntegrallyClosed
+import TauCeti.NumberTheory.NumberField.Units.SUnit.Basic
 
 /-!
 # The unit group of a ring of `S`-integers

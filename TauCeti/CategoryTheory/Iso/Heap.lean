@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Heap.Torsor
+import TauCeti.Algebra.Heap.Torsor
 public import TauCeti.CategoryTheory.Aut.Torsor
+public import TauCeti.Algebra.Heap.Translation
 
 /-!
 # The heap of isomorphisms between two objects

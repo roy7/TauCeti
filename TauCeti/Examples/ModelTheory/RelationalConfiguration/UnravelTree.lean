@@ -7,6 +7,10 @@ module
 
 public import TauCeti.ModelTheory.RelationalConfiguration.GraphClass
 public import TauCeti.ModelTheory.RelationalConfiguration.UnravelTree
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Checks for the tagged tree of an unravelled graph code

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Duhamel
+import TauCeti.Analysis.PDE.Parabolic.Duhamel
 public import TauCeti.Analysis.PDE.Spectrum.Operator.Basic
 import TauCeti.Analysis.InnerProductSpace.Parseval
+public import TauCeti.Analysis.Semigroups.Generation.Form
+public import TauCeti.Analysis.InnerProductSpace.GelfandTriple
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Dirichlet semigroup of a divergence-form operator

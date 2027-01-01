@@ -8,6 +8,10 @@ module
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 public import TauCeti.FieldTheory.FunctionField.AffineModel.Place
 public import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Basic
+public import TauCeti.FieldTheory.FunctionField.Place.Adic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Affine models: the place of a height one prime, and the two-way correspondence

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Comodule.Tilde.Representation
-public import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange.Representation
+import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange.Representation
+public import TauCeti.CategoryTheory.Sites.Descent.Representation.Pullback
+public import TauCeti.CategoryTheory.Monoidal.Cartesian.Grp.Adjunction
+public import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
 
 /-!
 # The representation of a comodule after base change

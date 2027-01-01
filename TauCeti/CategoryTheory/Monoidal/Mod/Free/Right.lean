@@ -5,9 +5,11 @@ Authors: Jin-Cheng Guu
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Mod.Free.Monad
+import TauCeti.CategoryTheory.Monoidal.Mod.Free.Monad
 public import Mathlib.CategoryTheory.Monoidal.Opposite.Mon
 import TauCeti.CategoryTheory.Monad.LiftedComparison
+public import TauCeti.CategoryTheory.Monoidal.Mod.Free.Basic
+public import Mathlib.CategoryTheory.Monad.Adjunction
 
 /-!
 # Free right-module adjunction

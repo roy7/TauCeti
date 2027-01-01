@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Distribution.Basic
-public import TauCeti.RingTheory.Etale.AugmentedQuotient
+import TauCeti.RingTheory.Etale.AugmentedQuotient
+public import Mathlib.RingTheory.Etale.Basic
 
 /-!
 # Distributions in étale neighbourhoods of the identity

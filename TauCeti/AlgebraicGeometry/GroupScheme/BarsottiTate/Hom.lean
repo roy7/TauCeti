@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.BarsottiTate.Basic
 import TauCeti.CategoryTheory.EqToHom
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Homomorphisms of Barsotti–Tate groups

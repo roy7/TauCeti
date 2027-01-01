@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Young.StandardTableau.Corner.Basic
-public import TauCeti.LinearAlgebra.ExtendByZero
+import TauCeti.LinearAlgebra.ExtendByZero
 
 /-!
 # Functions on standard Young tableaux, decomposed over the corners

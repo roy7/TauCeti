@@ -6,9 +6,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.Surgery.NeckMetric.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.MetricComparison
+import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.MetricComparison
 public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
 import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Curve
+public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Length and area for a metric interpolating from a surgery neck to a cap

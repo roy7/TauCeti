@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.PlaceData
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Congruence
-public import TauCeti.MeasureTheory.Measure.HermitianPlace.Finite
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Congruence
+import TauCeti.MeasureTheory.Measure.HermitianPlace.Finite
 import TauCeti.Analysis.Matrix.UnitaryGroup.ScaledEichler
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.ScaledEichler
+import TauCeti.Topology.Algebra.Star.SkewAdjoint
+import TauCeti.MeasureTheory.Constructions.Polish.Units
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The measure of the top floor at a finite place

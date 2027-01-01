@@ -7,7 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Monoidal.Center.Induction.Basic
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Mate
-public import TauCeti.CategoryTheory.Semisimple.Multiplicity
+import TauCeti.CategoryTheory.Semisimple.Multiplicity
+import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # The universal end property of `Center.inductionObj`

@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.Hopf.Conjugation.Tuple
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.WordEvaluation
 public import TauCeti.GroupTheory.FreeGroup.Substitution.Induction
 import TauCeti.GroupTheory.FreeGroup.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Substitution of words in invariant functions

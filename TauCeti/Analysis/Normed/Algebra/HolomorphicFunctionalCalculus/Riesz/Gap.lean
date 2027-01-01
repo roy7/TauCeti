@@ -12,6 +12,7 @@ import TauCeti.Analysis.Matrix.Normed
 import TauCeti.Analysis.Normed.Algebra.Spectrum
 import TauCeti.Analysis.Normed.Operator.IdempotentRange
 import TauCeti.LinearAlgebra.Matrix.Triangular.BlockHom
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Quantitative stability of Riesz idempotents

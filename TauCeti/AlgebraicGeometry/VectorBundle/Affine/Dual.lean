@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Monoidal
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.InternalHom
+import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Monoidal
+import TauCeti.AlgebraicGeometry.Modules.Tilde.InternalHom
+public import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Monoidal
+public import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Tilde.Monoidal
 
 /-!
 # Dual compatibility of the affine vector-bundle equivalence

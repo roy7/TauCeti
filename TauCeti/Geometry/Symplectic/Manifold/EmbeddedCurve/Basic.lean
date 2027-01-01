@@ -12,13 +12,15 @@ public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
 public import TauCeti.Geometry.Symplectic.JHolomorphic.ConfigurationCount
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Geometry.Manifold.Complex.Analytic
-import TauCeti.Geometry.Manifold.Diffeomorph.Regularity
-import TauCeti.Geometry.Manifold.Diffeomorph.RestrictScalars
-import TauCeti.Geometry.Manifold.Immersion.Basic
+public import TauCeti.Geometry.Manifold.Diffeomorph.Regularity
+public import TauCeti.Geometry.Manifold.Diffeomorph.RestrictScalars
+public import TauCeti.Geometry.Manifold.Immersion.Basic
 import TauCeti.Geometry.Manifold.ModelWithCorners.Perfect
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.IsInvertible
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.Defs
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Embedded pseudoholomorphic curves, their classes and their configurations

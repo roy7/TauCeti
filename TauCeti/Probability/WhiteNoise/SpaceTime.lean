@@ -9,6 +9,7 @@ public import TauCeti.Probability.Malliavin.Isonormal
 public import TauCeti.Probability.Process.Filtration.Comp
 public import TauCeti.Probability.WhiteNoise.TimeSlab
 import TauCeti.Probability.Independence.Integration
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Space-time white noise relative to a filtration

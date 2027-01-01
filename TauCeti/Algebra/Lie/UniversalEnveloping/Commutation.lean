@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
 public import TauCeti.Algebra.Module.Rat
-public import TauCeti.RingTheory.DividedPowers.Commutation
+import TauCeti.RingTheory.DividedPowers.Commutation
+public import Mathlib.Algebra.Lie.UniversalEnveloping
+public import TauCeti.RingTheory.DividedPowers.Associative
+public import Mathlib.RingTheory.Binomial
 
 /-!
 # Cartan and root-vector commutation in a universal enveloping algebra

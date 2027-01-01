@@ -7,8 +7,11 @@ module
 
 public import Mathlib.Topology.LocallyConstant.Basic
 public import TauCeti.Algebra.AlgebraicGroup.CondensedFamily
-public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.ClosedOrbit
+import TauCeti.Algebra.AlgebraicGroup.InvariantWord.ClosedOrbit
 import TauCeti.GroupTheory.CrossedCocycle.Continuous
+public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Comodule.CrossedCocycle
+public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.Comparison
+public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
 
 /-!
 # Locally constant lifts and locally constant invariants

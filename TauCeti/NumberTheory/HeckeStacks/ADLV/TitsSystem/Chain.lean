@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Coxeter.DemazureProduct
-public import TauCeti.GroupTheory.TitsSystem.Coxeter
+import TauCeti.GroupTheory.TitsSystem.Coxeter
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.TitsSystem.Basic
 
 import TauCeti.GroupTheory.TitsSystem.Bruhat.Demazure
 import TauCeti.NumberTheory.HeckeStacks.ADLV.Chain.Comparison
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # He's comparison of affine Deligne–Lusztig points for a Tits system

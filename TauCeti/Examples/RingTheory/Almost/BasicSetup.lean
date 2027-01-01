@@ -7,6 +7,8 @@ module
 
 import TauCeti.RingTheory.Almost.BasicSetup
 import Mathlib.NumberTheory.Padics.RingHoms
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Examples of basic setups

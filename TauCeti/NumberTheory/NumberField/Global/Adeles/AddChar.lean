@@ -8,10 +8,10 @@ module
 public import Mathlib.NumberTheory.NumberField.AdeleRing
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
 public import TauCeti.NumberTheory.NumberField.AddChar.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Extension
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Extension
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.GaloisAction
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.InfinitePlace
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.AddChar
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.AddChar
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.FractionalIdeal
 
 import TauCeti.Algebra.Group.AddChar.Prod

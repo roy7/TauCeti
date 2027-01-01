@@ -10,7 +10,7 @@ public import Mathlib.Topology.Instances.ZMod
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.TwoBoundary
 public import TauCeti.NumberTheory.LocalField.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Massey.Dwyer
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Massey.Dwyer
 import TauCeti.Data.Fin.Basic
 import TauCeti.FieldTheory.GaloisCohomology.ArtinSchreier
 import TauCeti.FieldTheory.GaloisCohomology.TrivialFp
@@ -18,6 +18,14 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Adjace
 import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Archimedean.Duality
 import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.CohomFp
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Massey.TwistedBoundary
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Massey.DefiningSystem
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.FiniteModule
+import TauCeti.RingTheory.Huber.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.Matrix.UnitriangularP
+import Mathlib.GroupTheory.Schreier
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import TauCeti.GroupTheory.OrderOfElement.Basic
 
 /-!
 # Refined local lifting and local Massey vanishing

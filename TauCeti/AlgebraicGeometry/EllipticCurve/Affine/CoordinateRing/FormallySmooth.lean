@@ -11,7 +11,7 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Singular
 
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
-import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Eval
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Eval
 
 /-!
 # Singular points obstruct formal smoothness

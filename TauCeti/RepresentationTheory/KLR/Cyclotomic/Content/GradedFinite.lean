@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.EulerCharacteristic.GradedDimension
-public import TauCeti.RepresentationTheory.KLR.Content.Graded.Finite
+import TauCeti.RepresentationTheory.KLR.Content.Graded.Finite
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Grading
 import TauCeti.Algebra.Module.GradedModule.Basis
 import TauCeti.RepresentationTheory.KLR.Cyclotomic.Finite
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Finiteness of fixed-content cyclotomic homogeneous pieces

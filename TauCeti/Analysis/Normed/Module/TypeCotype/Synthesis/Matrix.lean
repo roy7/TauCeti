@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Length
-public import TauCeti.Analysis.Normed.Module.GaussianSum.LawNorm
+import TauCeti.Analysis.Normed.Module.TypeCotype.Length
+import TauCeti.Analysis.Normed.Module.GaussianSum.LawNorm
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
+public import TauCeti.Probability.RandomSums.CoefficientLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian extremality for matrix synthesis

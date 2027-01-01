@@ -8,10 +8,17 @@ module
 public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
 public import TauCeti.Algebra.Group.Hom.SurjectionCount
 public import TauCeti.GroupTheory.FiniteAbelian.PGroupClass.Basic
-public import TauCeti.GroupTheory.FiniteAbelian.SelfDuality
+import TauCeti.GroupTheory.FiniteAbelian.SelfDuality
 
 import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
 import TauCeti.GroupTheory.FiniteAbelian.AutCount
+import TauCeti.Combinatorics.Young.Partitions
+import TauCeti.Combinatorics.Young.Diagram
+import TauCeti.Algebra.Module.CharacterModule
+public import Mathlib.Algebra.Module.CharacterModule
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Surjections between finite abelian groups

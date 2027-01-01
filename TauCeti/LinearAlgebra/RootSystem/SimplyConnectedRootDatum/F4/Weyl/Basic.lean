@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Torus
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Torus
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.Weyl.RootSubgroup
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Weyl words on the pinned F₄ root table

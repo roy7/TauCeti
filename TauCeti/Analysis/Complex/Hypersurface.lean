@@ -14,6 +14,7 @@ import TauCeti.Analysis.Calculus.ImplicitFunction.Data
 import TauCeti.Analysis.Complex.Conformal.Rouche
 import TauCeti.LinearAlgebra.Dimension.Submodule
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Analytic discs in a complex hypersurface

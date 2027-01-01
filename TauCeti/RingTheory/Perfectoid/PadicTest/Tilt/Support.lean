@@ -7,8 +7,13 @@ module
 
 public import TauCeti.RingTheory.Perfectoid.PadicTest.Tilt.Coefficients
 public import TauCeti.RingTheory.Perfectoid.PadicTest.Tilt.KillingMaps
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.QuotientSieve
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.QuotientSieve
 import Mathlib.LinearAlgebra.TensorProduct.RightExactness
+public import TauCeti.RingTheory.Perfectoid.PadicTest.Quotient
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Support of tensor coefficients in tilts of tests

@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Complex.SiegelDomain.Parabolic
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Heisenberg
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Horoball
 import TauCeti.Analysis.InnerProductSpace.ProdL2.LinearIsometry
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Stabilizers of boundary points of the complex ball

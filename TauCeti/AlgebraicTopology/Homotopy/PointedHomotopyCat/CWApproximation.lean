@@ -15,6 +15,7 @@ import TauCeti.CategoryTheory.ObjectProperty.Reflective
 import TauCeti.Topology.Homotopy.Extension.Basepoint
 import TauCeti.Topology.Homotopy.Extension.CWComplex
 import TauCeti.Topology.PathComponent
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Pointed CW approximation

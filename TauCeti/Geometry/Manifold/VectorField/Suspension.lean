@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Prod.TimeSpace
 public import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
 import TauCeti.Geometry.Manifold.VectorField.Constant
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The suspension of a time-dependent vector field

@@ -8,6 +8,10 @@ module
 public import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent.IdempotentLoop.Basic
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.IdentityComponent
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent.IdempotentLoop.Homotopy
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.RingTheory.GrothendieckRing
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Loops of idempotents split off the stable component group

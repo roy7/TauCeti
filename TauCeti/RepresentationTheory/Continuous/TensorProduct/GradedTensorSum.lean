@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Spectral.BlockSum
+import TauCeti.Analysis.InnerProductSpace.Spectral.BlockSum
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.Completion.Prod
-public import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.Core
+import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.Core
 public import TauCeti.RepresentationTheory.Continuous.GraphSpace
-public import TauCeti.RepresentationTheory.Continuous.HermitianDilation
+import TauCeti.RepresentationTheory.Continuous.HermitianDilation
 public import TauCeti.RepresentationTheory.Continuous.TensorProduct.Completion
 import TauCeti.Topology.Algebra.Module.LinearPMap.GraphCore
+public import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.Basic
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.HermitianDilation
+import TauCeti.RepresentationTheory.Continuous.Unitary.HilbertSum
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Equivariance of the graded tensor sum

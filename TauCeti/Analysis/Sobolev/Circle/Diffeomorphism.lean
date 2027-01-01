@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Circle.ChainRule
-public import TauCeti.Analysis.Sobolev.Circle.FractionalPrecomp
+import TauCeti.Analysis.Sobolev.Circle.ChainRule
+import TauCeti.Analysis.Sobolev.Circle.FractionalPrecomp
 
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Analysis.Calculus.Deriv.AddCircle
+public import TauCeti.Analysis.Sobolev.Circle.Precomp
+public import TauCeti.Analysis.Sobolev.Circle.Multiplier
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth circle diffeomorphisms act on `H^s`

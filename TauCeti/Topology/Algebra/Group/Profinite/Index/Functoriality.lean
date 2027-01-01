@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Index.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Functoriality of profinite index

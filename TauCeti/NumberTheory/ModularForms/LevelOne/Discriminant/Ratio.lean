@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ModularForms.Discriminant
-public import TauCeti.Analysis.Complex.UpperHalfPlane.FixedDetMatrices
+import TauCeti.Analysis.Complex.UpperHalfPlane.FixedDetMatrices
 public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.MatrixModule
 import Mathlib.LinearAlgebra.Matrix.Integer
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Values

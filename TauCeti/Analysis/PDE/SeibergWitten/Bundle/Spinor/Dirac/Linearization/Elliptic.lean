@@ -8,10 +8,17 @@ module
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm.AbelianDeformation
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.DifferentialOperator
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Linearization.Basic
-public import TauCeti.Geometry.Manifold.DifferentialOperator.DirectSum
+import TauCeti.Geometry.Manifold.DifferentialOperator.DirectSum
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SmoothHalfSpinor.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Trivial
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Metric
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
+import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.Section
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.InnerProductSpace.Complex.Basic
 
 /-!
 # Ellipticity of the gauge-fixed linearized Seiberg–Witten equations

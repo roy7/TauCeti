@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.GlobalDimension
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Strong.Criterion
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.GlobalDimension
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Strong.Criterion
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Strong.Basic
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Dimension
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Basic
+public import TauCeti.RingTheory.GlobalDimension
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Adapted orders on hereditary rings

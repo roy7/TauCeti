@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Horodisc
 import TauCeti.Analysis.Complex.Fuchsian.Covolume
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Topology.Algebra.Group.Subgroup
 
 /-!
 # The compactified quotient of a Fuchsian group: carrier and topology

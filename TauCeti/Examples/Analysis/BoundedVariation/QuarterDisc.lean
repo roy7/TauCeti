@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.SurfaceArea
+import TauCeti.Analysis.BoundedVariation.SurfaceArea
 import Mathlib.Analysis.Complex.ReImTopology
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.MeasureTheory.Function.AreaFormula.Circle
+public import TauCeti.Analysis.BoundedVariation.Perimeter
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Check: truncation of the unit square by a ball

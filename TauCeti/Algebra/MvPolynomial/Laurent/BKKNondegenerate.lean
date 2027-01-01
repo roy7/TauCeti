@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MvPolynomial.Laurent.Newton.LowerFace
+import TauCeti.Algebra.MvPolynomial.Laurent.Newton.LowerFace
+public import TauCeti.Algebra.MvPolynomial.Laurent.InitialForm
+public import TauCeti.Algebra.MvPolynomial.Laurent.Newton.Ostrowski
+public import TauCeti.Analysis.Convex.Exposed.LowerFace
 
 /-!
 # Bernstein's non-degeneracy conditions for systems of Laurent polynomials

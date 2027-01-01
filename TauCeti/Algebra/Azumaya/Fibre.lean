@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Azumaya.Basic
 public import Mathlib.Algebra.DualNumber
 public import Mathlib.Algebra.Quaternion
-public import TauCeti.RingTheory.LocalProperties.Fiber
+import TauCeti.RingTheory.LocalProperties.Fiber
+public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
 
 /-!
 # Azumaya algebras and their fibres

@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Darboux.Manifold
-public import TauCeti.Geometry.Contact.Standard.ConformalLift
+import TauCeti.Geometry.Contact.Darboux.Manifold
+import TauCeti.Geometry.Contact.Standard.ConformalLift
 import TauCeti.Geometry.Contact.Levi
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.LinearAlgebra.Prod
+public import TauCeti.Geometry.Contact.Distribution
 
 /-!
 # Contact charts with prescribed first-order data

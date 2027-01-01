@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Cartan.Basic
+import TauCeti.Analysis.Matrix.Cartan.Basic
 public import TauCeti.Analysis.Matrix.Cartan.Closed.Basic
-public import TauCeti.Analysis.Matrix.Exponential.Log
+import TauCeti.Analysis.Matrix.Exponential.Log
 public import TauCeti.Analysis.Matrix.Polar.GLSymplectic
-public import TauCeti.Geometry.Lie.Exponential.Matrix.Symplectic
+import TauCeti.Geometry.Lie.Exponential.Matrix.Symplectic
 public import TauCeti.Topology.Algebra.Matrix.Realify
 import TauCeti.Topology.Algebra.SymplecticGroup
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Unitary
+import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Cartan
+import TauCeti.Algebra.Lie.Symplectic.Basic
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # Cartan decompositions of the real symplectic group and of the realified `GL(n, ℂ)`

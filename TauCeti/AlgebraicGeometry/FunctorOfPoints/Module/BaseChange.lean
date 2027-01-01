@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.CommAlgCat.Pushout
-public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Pushout
+import TauCeti.Algebra.Category.CommAlgCat.Pushout
+import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Pushout
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Module.Family
-public import TauCeti.CategoryTheory.Category.Cat
+import TauCeti.CategoryTheory.Category.Cat
 public import TauCeti.CategoryTheory.Sites.Descent.DescentToCoalgebra.Basic
 
 /-!

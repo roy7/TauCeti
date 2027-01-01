@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Bicategory.Free
+import TauCeti.CategoryTheory.Bicategory.Free
 public import Mathlib.Combinatorics.Quiver.SingleObj
+public import Mathlib.CategoryTheory.Bicategory.Free
 
 /-!
 # Isomorphic but unequal composites in a free bicategory

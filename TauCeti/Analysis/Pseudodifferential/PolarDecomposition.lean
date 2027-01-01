@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.Analysis.InnerProductSpace.Polar.Smooth
-public import TauCeti.Analysis.Pseudodifferential.Elliptic
+import TauCeti.Analysis.InnerProductSpace.Polar.Smooth
+import TauCeti.Analysis.Pseudodifferential.Elliptic
 public import TauCeti.Analysis.Pseudodifferential.StrictlyPositive
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import TauCeti.Analysis.InnerProductSpace.Polar.Bounded
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The polar decomposition of an elliptic homogeneous symbol

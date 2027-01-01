@@ -11,6 +11,12 @@ public import Mathlib.LinearAlgebra.Basis.VectorSpace
 public import Mathlib.LinearAlgebra.Dimension.Constructions
 public import Mathlib.RingTheory.TensorProduct.Finite
 public import TauCeti.Algebra.Category.FiniteIsocrystal.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The tensor product of finite isocrystals

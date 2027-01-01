@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Degree
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Degree
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.GeneralLinear
 import TauCeti.Algebra.GroupWithZero.Divisibility
 import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.Analysis.Complex.Fuchsian.Cusp.WidthRatio
+import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Lift
 
 /-!
 # The level maps `F_M → F_N` as fixed fields

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Infinitary.ToFormula
+import TauCeti.ModelTheory.Infinitary.ToFormula
 public import TauCeti.ModelTheory.Infinitary.Subst.Bounds
 
 /-!

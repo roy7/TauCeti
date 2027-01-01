@@ -13,7 +13,7 @@ public import Mathlib.Algebra.Central.Basic
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.RingTheory.Noetherian.Basic
 
-import Mathlib.Algebra.Algebra.Subalgebra.Tower
+public import Mathlib.Algebra.Algebra.Subalgebra.Tower
 
 /-!
 # Transporting and decomposing the center of an algebra

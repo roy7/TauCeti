@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere.Hurewicz
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere.Hurewicz
 public import TauCeti.Geometry.Symplectic.Manifold.Sphere
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.Analysis.Calculus.FDeriv.WithLp
@@ -17,6 +17,14 @@ import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.MeasureTheory.Measure.Lebesgue.HalfSqRadius
 import TauCeti.Topology.Homotopy.Cube.Radius
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Sphere
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
+public import TauCeti.AlgebraicTopology.Sphere.CubeQuotient
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import Mathlib.MeasureTheory.Group.Integral
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The symplectic area of spheres in the two-sphere

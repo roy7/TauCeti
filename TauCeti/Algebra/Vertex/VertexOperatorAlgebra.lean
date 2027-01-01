@@ -6,11 +6,12 @@ Authors: Fedor K. Popov, The Tau Ceti contributors, jcguu95
 module
 
 public import TauCeti.Algebra.Vertex.Graded
-public import TauCeti.Algebra.Vertex.FieldDegree
+import TauCeti.Algebra.Vertex.FieldDegree
 public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-public import TauCeti.LinearAlgebra.Eigenspace.Separation
+import TauCeti.LinearAlgebra.Eigenspace.Separation
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 import Mathlib.Tactic.NormNum
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Vertex operator algebras on an existing native state space

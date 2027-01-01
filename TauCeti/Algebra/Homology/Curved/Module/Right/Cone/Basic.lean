@@ -6,9 +6,13 @@ Authors: Wentao Li
 module
 
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Biproduct
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Homotopy
+import TauCeti.Algebra.Homology.Curved.Module.Right.Homotopy
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Shift
-public import TauCeti.Algebra.Homology.SquareZero
+import TauCeti.Algebra.Homology.SquareZero
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Mapping cones of curved differential graded right modules

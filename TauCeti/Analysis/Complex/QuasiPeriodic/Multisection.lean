@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.QuasiPeriodic.Basic
-public import TauCeti.Analysis.Contour.Argument.PowerSum
+import TauCeti.Analysis.Complex.QuasiPeriodic.Basic
+import TauCeti.Analysis.Contour.Argument.PowerSum
 import TauCeti.RingTheory.MvPolynomial.Symmetric.NewtonIdentities
+public import TauCeti.Analysis.Analytic.ZeroCount
+public import Mathlib.Algebra.Module.ZLattice.Basic
+public import Mathlib.Analysis.Complex.Circle
 
 /-!
 # Holomorphic curves in a flat line bundle of infinite-order holonomy lie on the zero section

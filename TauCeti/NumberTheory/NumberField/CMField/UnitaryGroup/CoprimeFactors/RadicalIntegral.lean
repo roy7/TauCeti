@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.Integral
-public import TauCeti.MeasureTheory.Group.ModularCharacter
+import TauCeti.MeasureTheory.Group.Integral
+import TauCeti.MeasureTheory.Group.ModularCharacter
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitPlace.Basic
-public import TauCeti.RingTheory.Idempotents.Radical
+import TauCeti.RingTheory.Idempotents.Radical
 import Mathlib.Topology.Algebra.Group.Units
 import TauCeti.Algebra.Group.Subgroup.Pointwise
 import TauCeti.Analysis.Normed.Ring.Ultra
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Integrals over `GL_n(O_w) N` of conjugation-invariant functions

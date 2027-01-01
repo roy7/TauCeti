@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Converse
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Converse
 -- Non-public: the corner and logarithm asymptotics, the corner power coordinate, the comparison
 -- with the model of an end of opening `2 * π`, Schwarz reflection and the accompanying
 -- conjugation-symmetric limit transfer, the branch facts for a power with a real base point, and
@@ -16,6 +16,9 @@ import TauCeti.Analysis.Complex.Conformal.Reflection.Corner
 import TauCeti.Analysis.Complex.Conformal.Reflection.HalfStripExterior
 import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
 import TauCeti.Analysis.Contour.PolarPart.PartialFraction
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Primitive
+import TauCeti.Analysis.Complex.Conformal.Reflection.Injective
+import TauCeti.Analysis.Complex.Conformal.Reflection.Principle
 
 /-!
 # The prevertex residues of the pre-Schwarzian derivative

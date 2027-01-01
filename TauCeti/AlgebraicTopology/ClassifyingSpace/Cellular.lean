@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.PresentationComplex
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.Homotopic
+import TauCeti.AlgebraicTopology.EilenbergMacLane.Homotopic
 public import TauCeti.AlgebraicTopology.Homotopy.KillHomotopyGroups
-public import TauCeti.Topology.CWComplex.Abstract.TwoCellAttachment
-public import TauCeti.Topology.CWComplex.Classical.DeltaGenerated
+import TauCeti.Topology.CWComplex.Abstract.TwoCellAttachment
+import TauCeti.Topology.CWComplex.Classical.DeltaGenerated
 
 import TauCeti.AlgebraicTopology.Homotopy.Whitehead
 import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The cellular classifying space of a presented group

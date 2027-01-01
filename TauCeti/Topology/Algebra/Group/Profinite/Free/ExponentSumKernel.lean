@@ -7,8 +7,12 @@ module
 
 public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Subgroup
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.BasisModification.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Character.Kernel
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Character.Kernel
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
+import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Pow
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentralSeries
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The kernel of an exponent sum of a free pro-`p` group and its graded pieces

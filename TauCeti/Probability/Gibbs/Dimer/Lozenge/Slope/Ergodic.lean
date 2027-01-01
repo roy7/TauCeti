@@ -10,6 +10,8 @@ public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Determinantal
 import TauCeti.Probability.Gibbs.Dimer.Lozenge.Corner
 import TauCeti.Probability.Gibbs.Dimer.Lozenge.Mixing
 import TauCeti.Probability.Gibbs.Dimer.Lozenge.Slope.Edge.Ergodic
+import TauCeti.Probability.Gibbs.Dimer.Lozenge.Frozen.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # An ergodic Gibbs measure of every slope

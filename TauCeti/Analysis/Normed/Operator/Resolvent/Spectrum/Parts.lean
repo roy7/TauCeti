@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Resolvent.Characterization
+import TauCeti.Analysis.Normed.Operator.Resolvent.Characterization
 public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SpectrumParts
+public import Mathlib.Analysis.Normed.Module.Basic
 
 /-!
 # The parts of the spectrum of a closed operator

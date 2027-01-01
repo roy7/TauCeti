@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.ForwardDiff.Basic
+import TauCeti.Algebra.Group.ForwardDiff.Basic
 public import TauCeti.Analysis.PositiveDefinite.Basic
-public import TauCeti.Analysis.PositiveDefinite.Kernel.Shift
+import TauCeti.Analysis.PositiveDefinite.Kernel.Shift
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Algebra.Group.ForwardDiff
+import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Differences of bounded positive-definite functions

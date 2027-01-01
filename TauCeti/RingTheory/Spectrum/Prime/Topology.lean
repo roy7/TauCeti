@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
-import Mathlib.Algebra.Module.Torsion.Basic
+public import Mathlib.Algebra.Module.Torsion.Basic
 import Mathlib.RingTheory.Finiteness.Nakayama
 import Mathlib.RingTheory.Ideal.MinimalPrime.Localization
 import TauCeti.RingTheory.Ideal.MinimalPrime.Finite

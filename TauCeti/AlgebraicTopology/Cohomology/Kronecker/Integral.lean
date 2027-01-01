@@ -7,7 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.BaseChange
 public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
-public import TauCeti.AlgebraicTopology.Cohomology.Kronecker.RestrictScalars
+import TauCeti.AlgebraicTopology.Cohomology.Kronecker.RestrictScalars
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Values of cohomology classes on integral homology classes

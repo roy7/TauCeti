@@ -5,7 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Descent.Ample
+import TauCeti.AlgebraicGeometry.Descent.Ample
+import TauCeti.AlgebraicGeometry.Descent.Fpqc
+public import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Fpqc descent of relative ampleness

@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.AllGenerators
 public import Mathlib.LinearAlgebra.Basis.Defs
 public import TauCeti.LinearAlgebra.Matrix.Alternating.Basic
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.Basic
 
 /-!
 # Native matrix coordinates for the split even orthogonal Lie algebra

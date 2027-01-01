@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.ExtDeriv
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The degree-zero Leibniz rule for manifold forms

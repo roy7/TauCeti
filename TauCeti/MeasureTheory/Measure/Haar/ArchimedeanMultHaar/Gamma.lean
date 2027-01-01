@@ -11,6 +11,8 @@ import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import Mathlib.MeasureTheory.Integral.Gamma
 import Mathlib.MeasureTheory.Integral.Pi
 import TauCeti.MeasureTheory.Measure.Haar.MultHaar
+public import TauCeti.MeasureTheory.Constructions.Polish.Units
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Gamma integrals on a product of copies of `ℂˣ`

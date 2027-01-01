@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Homology
+import TauCeti.Algebra.Module.GradedModule.Homology
 public import TauCeti.LowDimTopology.Plumbing.Covector.Cube
 public import TauCeti.LowDimTopology.Plumbing.Covector.Square
 public import TauCeti.LowDimTopology.Plumbing.Maslov.Basic
@@ -14,6 +14,10 @@ import Mathlib.Algebra.Order.Archimedean.Basic
 import TauCeti.LowDimTopology.Plumbing.Cube.Face.Translation
 import TauCeti.LowDimTopology.Plumbing.E8
 import TauCeti.LowDimTopology.Plumbing.OneVertex
+public import TauCeti.LowDimTopology.Plumbing.NegativeDefinite
+public import TauCeti.Algebra.Module.GradedModule.Monomial.Finsupp
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The absolute grading of the lattice complex on characteristic covectors

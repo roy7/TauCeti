@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.HodgeStar
 public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The bundle of two-vectors of a `Spinᶜ` structure as two-forms

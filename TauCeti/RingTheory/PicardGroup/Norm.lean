@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExteriorPower.Invertible
+import TauCeti.LinearAlgebra.ExteriorPower.Invertible
 public import TauCeti.LinearAlgebra.ExteriorPower.Localization
 public import TauCeti.RingTheory.Norm.Projective
 import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant.BaseChange
 import TauCeti.LinearAlgebra.TensorProduct.Hom
+import TauCeti.RingTheory.PicardGroup.RankOne
+import TauCeti.LinearAlgebra.Determinant.ConstantRank
+public import Mathlib.RingTheory.PicardGroup
+public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 
 /-!
 # Norms of invertible modules along finite projective algebras

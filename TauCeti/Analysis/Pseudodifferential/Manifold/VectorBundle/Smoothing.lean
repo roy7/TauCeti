@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Pseudodifferential.Manifold.Smoothing
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization
 import TauCeti.Topology.Algebra.Support
+import TauCeti.Analysis.Pseudodifferential.OutputSupport.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Operators of order `-∞` between vector bundles and pseudolocality

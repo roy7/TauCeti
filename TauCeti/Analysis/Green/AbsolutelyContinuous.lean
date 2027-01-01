@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Green.Basic
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
-public import TauCeti.MeasureTheory.Integral.CurveIntegral.Basic
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+import TauCeti.MeasureTheory.Integral.CurveIntegral.Basic
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
 
 /-!
 # Circulation along absolutely continuous curves

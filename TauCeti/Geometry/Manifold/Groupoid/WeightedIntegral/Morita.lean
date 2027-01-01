@@ -12,6 +12,7 @@ import TauCeti.Geometry.Manifold.Category.InvariantForm
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 import TauCeti.Topology.CategoryTheory.Functor.Cutoff
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.LocalDiffeomorph
 
 /-!
 # Invariance of the weighted integral under essential equivalences

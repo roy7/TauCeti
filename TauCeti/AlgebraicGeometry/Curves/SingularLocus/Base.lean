@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.SingularLocus.Basic
-public import TauCeti.RingTheory.Kaehler.UnramifiedBase
+import TauCeti.RingTheory.Kaehler.UnramifiedBase
 import TauCeti.AlgebraicGeometry.Curves.SingularLocus.Etale
 
 /-!

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.XYIdealMaximal
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.XYIdealMaximal
 public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
 
 /-!
 # Solutions of a Weierstrass equation are its degree-one affine places

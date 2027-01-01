@@ -8,6 +8,10 @@ module
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.OfHom
 public import TauCeti.RingTheory.Perfectoid.Padic
 public import TauCeti.NumberTheory.Padics.Complex.Basic
+public import Mathlib.NumberTheory.Padics.Complex
+public import Mathlib.Analysis.Normed.Field.Instances
+public import Mathlib.Topology.Algebra.TopologicallyNilpotent
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks for perfectoid tilts of uniform algebras

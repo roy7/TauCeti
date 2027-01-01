@@ -12,6 +12,9 @@ import Mathlib.Algebra.MvPolynomial.Counit
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous
 import TauCeti.RingTheory.Polynomial.Resultant.Basic
+import TauCeti.Algebra.Polynomial.Homogenize.Basic
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The resultant of binary forms under composition and linear changes of variables

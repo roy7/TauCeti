@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Group.Action.Opposite
 public import Mathlib.Algebra.Group.Action.Pretransitive
 public import Mathlib.Topology.Algebra.Group.Defs
 public import Mathlib.Topology.Algebra.MulAction
-public import TauCeti.Algebra.Group.Action.Opposite
+import TauCeti.Algebra.Group.Action.Opposite
 public import TauCeti.Algebra.Group.Action.TotalSpace
 public import TauCeti.Topology.FiberBundle.Pullback
 import TauCeti.Topology.FiberBundle.Trivialization

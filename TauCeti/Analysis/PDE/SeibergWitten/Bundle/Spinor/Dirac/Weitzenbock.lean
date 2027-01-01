@@ -5,13 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Curvature
+import TauCeti.Analysis.InnerProductSpace.AlternatingForm
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Curvature
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.MaximumPrinciple
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.MaximumPrinciple
 public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.HalfSpinor
 import TauCeti.Analysis.InnerProductSpace.Complex.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Lichnerowicz.Prod
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SpinCConnection
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central.Circle
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Clifford.Isomorphism
+public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.Orientation
+public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.QuadraticTwoForm
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Weitzenböck formula of the `Spinᶜ` Dirac operator

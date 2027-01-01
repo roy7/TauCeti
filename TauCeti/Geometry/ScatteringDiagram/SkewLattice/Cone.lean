@@ -10,6 +10,8 @@ public import TauCeti.Geometry.ScatteringDiagram.SkewLattice.AdaptedBasis
 
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import TauCeti.Geometry.Convex.Cone.Face.Simplicial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The positive cone of an adapted basis

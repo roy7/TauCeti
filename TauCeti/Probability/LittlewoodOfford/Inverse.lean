@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors, Claude
 module
 
 public import Mathlib.Topology.MetricSpace.Cover
-public import TauCeti.Probability.LittlewoodOfford.GeneratorSelection
-public import TauCeti.Probability.LittlewoodOfford.Rounding
+import TauCeti.Probability.LittlewoodOfford.GeneratorSelection
+import TauCeti.Probability.LittlewoodOfford.Rounding
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Combinatorics.Additive.WeakElement
 import TauCeti.NumberTheory.Zsqrtd.GaussianInt
 import TauCeti.Topology.MetricSpace.CoveringNumbers
+public import TauCeti.Probability.LittlewoodOfford.Concentration
+public import TauCeti.Probability.LittlewoodOfford.ControlledSecondMoment
+public import Mathlib.NumberTheory.Zsqrtd.GaussianInt
 
 /-!
 # Nets of weight vectors with a large concentration probability

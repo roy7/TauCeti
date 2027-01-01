@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumericalAnalysis.Parabolic.RitzError
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Elliptic inverse approximation for the heat equation

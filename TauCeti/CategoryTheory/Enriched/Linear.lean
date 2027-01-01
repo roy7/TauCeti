@@ -10,6 +10,8 @@ public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Monoidal.TensorMk
 public import TauCeti.CategoryTheory.Linear.Basic
 public import Mathlib.CategoryTheory.Enriched.Ordinary.Basic
+import Mathlib.Tactic.NormNum.Inv
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Linear categories enriched in modules

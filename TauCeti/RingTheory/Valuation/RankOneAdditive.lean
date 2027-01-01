@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Topology.Algebra.Valued.NormedValued
 public import TauCeti.Analysis.SpecialFunctions.Log.WithZero
-public import TauCeti.RingTheory.Valuation.ToAdditive
+import TauCeti.RingTheory.Valuation.ToAdditive
+public import TauCeti.Algebra.Order.GroupWithZero.NegLog
 
 /-!
 # Real additive valuations from valuations of rank at most one

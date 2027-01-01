@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Gluing.Transverse
+import TauCeti.Geometry.Manifold.Morse.Gluing.Transverse
 public import TauCeti.Geometry.Manifold.Morse.Stable.Pair
 import TauCeti.Geometry.Manifold.Morse.Gluing.Chain
+import TauCeti.Geometry.Manifold.Morse.Gluing.Broken
+import TauCeti.Geometry.Manifold.Morse.Stable.Manifold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Gluing the broken configurations of a Morse–Smale pair

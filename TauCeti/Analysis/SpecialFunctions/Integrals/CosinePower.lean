@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.RpowLaplace
+import TauCeti.MeasureTheory.Integral.RpowLaplace
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 import TauCeti.Analysis.SpecialFunctions.Integrals.RationalMellin
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Power-weighted cosine integrals

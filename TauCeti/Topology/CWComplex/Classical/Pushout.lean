@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.RelativeCellComplex.Pushout
-public import TauCeti.Topology.CWComplex.Abstract.Classical
-public import TauCeti.Topology.CWComplex.Abstract.ClosedEmbedding
-public import TauCeti.Topology.CWComplex.Abstract.Hausdorff
-public import TauCeti.Topology.CWComplex.Classical.Image
+import TauCeti.Topology.CWComplex.Abstract.Classical
+import TauCeti.Topology.CWComplex.Abstract.ClosedEmbedding
+import TauCeti.Topology.CWComplex.Abstract.Hausdorff
+import TauCeti.Topology.CWComplex.Classical.Image
 public import TauCeti.Topology.CWComplex.Classical.RelativeCWComplex
-public import TauCeti.Topology.CWComplex.Classical.Trans
-public import TauCeti.Topology.Homotopy.Extension.Pushout
+import TauCeti.Topology.CWComplex.Classical.Trans
+import TauCeti.Topology.Homotopy.Extension.Pushout
 import TauCeti.Topology.Homotopy.Extension.CWComplex
+import TauCeti.Topology.Category.TopCat.ClosedEmbedding
+public import TauCeti.Topology.Homotopy.Extension.Basic
 
 /-!
 # Gluing a relative CW complex to a space

@@ -8,8 +8,9 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Complex
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Complex
-public import TauCeti.Geometry.Symplectic.AlmostComplex
+import TauCeti.Geometry.Symplectic.AlmostComplex
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Chart.Deriv
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Complex-linear Cauchy–Riemann operators on Sobolev spaces

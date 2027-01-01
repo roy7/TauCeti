@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
-public import TauCeti.RingTheory.Perfectoid.Padic
+import TauCeti.RingTheory.Perfectoid.Padic
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Action
-public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
+import TauCeti.RingTheory.Perfectoid.PreTilt.Map
+public import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Galois action on the pretilt of `𝓞_ℂ_[p]`

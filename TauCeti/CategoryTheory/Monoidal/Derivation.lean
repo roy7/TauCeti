@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Module.Submodule.Range
 public import Mathlib.CategoryTheory.Linear.FunctorCategory
 public import Mathlib.CategoryTheory.Monoidal.Functor
 public import Mathlib.CategoryTheory.Monoidal.Linear
-public import TauCeti.CategoryTheory.Monoidal.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Preadditive
 public import TauCeti.CategoryTheory.Monoidal.Scalar
 import Mathlib.Tactic.CategoryTheory.Monoidal.Basic
 

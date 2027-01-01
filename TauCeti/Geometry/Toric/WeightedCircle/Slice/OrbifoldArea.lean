@@ -7,15 +7,16 @@ module
 
 public import TauCeti.Geometry.Manifold.Groupoid.WeightedIntegral.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.LiouvilleMeasure.Complex
-public import TauCeti.Geometry.Symplectic.Manifold.LiouvilleMeasure.Integral
+import TauCeti.Geometry.Symplectic.Manifold.LiouvilleMeasure.Integral
 public import TauCeti.Geometry.Toric.WeightedCircle.Area
 public import TauCeti.Geometry.Toric.WeightedCircle.Slice.Groupoid
 public import TauCeti.MeasureTheory.Constructions.BorelSpace.Sum
-public import TauCeti.MeasureTheory.Group.Action.SliceSum
+import TauCeti.MeasureTheory.Group.Action.SliceSum
 
 import TauCeti.Geometry.Manifold.Groupoid.Cutoff
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Quotient
 import TauCeti.Topology.CategoryTheory.IsomorphismClasses
+import TauCeti.RingTheory.RootsOfUnity.Basic
 
 /-!
 # The orbifold area of the weighted projective line

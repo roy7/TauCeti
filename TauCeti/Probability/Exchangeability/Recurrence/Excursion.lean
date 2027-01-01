@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.Excursion.Basic
+import TauCeti.Probability.Process.Excursion.Basic
 public import TauCeti.Probability.Process.Excursion.MarkovChain
-public import TauCeti.Probability.Exchangeability.ConditionallyIID.Const
-public import TauCeti.Probability.Exchangeability.Excursion
+import TauCeti.Probability.Exchangeability.ConditionallyIID.Const
+import TauCeti.Probability.Exchangeability.Excursion
 public import TauCeti.Probability.Recurrent.Basic
 import Mathlib.MeasureTheory.Measure.Dirac.Basic
 -- Non-public: recurrence of exchangeable processes is used only inside a proof.
 import TauCeti.Probability.Exchangeability.Recurrence.Basic
+public import TauCeti.Probability.Exchangeability.MarkovExchangeable
+public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Exchangeability of excursions

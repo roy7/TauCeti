@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
-public import TauCeti.Probability.Distributions.Gaussian.Cdf
-public import TauCeti.Analysis.Convex.Strip
+import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+import TauCeti.Analysis.Convex.Strip
 import TauCeti.Probability.Cdf
 import TauCeti.Probability.Distributions.Gaussian.Symmetry
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+public import Mathlib.Probability.CDF
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Gaussian measure and the centered inradius

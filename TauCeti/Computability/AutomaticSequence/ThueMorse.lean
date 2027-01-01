@@ -9,6 +9,7 @@ public import Mathlib.Data.ZMod.Basic
 public import TauCeti.Computability.AutomaticSequence.UniformMorphism
 import Mathlib.Algebra.CharP.Two
 import TauCeti.Data.Nat.Digits
+public import TauCeti.Computability.AutomaticSequence.Kernel
 
 /-!
 # The Thue–Morse sequence

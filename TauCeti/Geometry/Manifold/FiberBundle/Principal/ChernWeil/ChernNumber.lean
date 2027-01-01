@@ -7,9 +7,17 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
 public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.ChernWeil.FirstChernClass
-public import TauCeti.Geometry.Manifold.SmoothSingular.FundamentalClass
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.ChernWeil.FirstChernClass
+import TauCeti.Geometry.Manifold.SmoothSingular.FundamentalClass
 import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.CupProduct
+public import TauCeti.Geometry.Manifold.SmoothSingular.Period
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central
+public import TauCeti.Geometry.Lie.FundamentalVectorField.Character
+public import TauCeti.Geometry.Manifold.DeRham.Wedge
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Chern numbers of lines on four-manifolds as curvature integrals

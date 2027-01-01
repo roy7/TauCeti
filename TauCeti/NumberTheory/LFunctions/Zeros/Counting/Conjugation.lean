@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.Counting.Basic
+import TauCeti.Analysis.Meromorphic.Counting.Rectangle
 
 /-!
 # Conjugation of height-counting functions

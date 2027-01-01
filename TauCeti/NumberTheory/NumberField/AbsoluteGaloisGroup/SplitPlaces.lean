@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.DedekindDomain.SInteger
-public import TauCeti.GroupTheory.GroupAction.Closure
+import TauCeti.GroupTheory.GroupAction.Closure
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Over
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
 public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
-public import TauCeti.RingTheory.Valuation.UnitGroup
+import TauCeti.RingTheory.Valuation.UnitGroup
 
 /-!
 # `N`-units and split places

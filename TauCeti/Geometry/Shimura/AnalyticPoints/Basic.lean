@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Shimura.ShimuraData.PointTopology
 public import TauCeti.GroupTheory.GroupAction.Quotient.Hom
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Level.Arithmetic
 public import TauCeti.Topology.Covering.BalancedProduct.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The analytic points of a Shimura variety at finite level

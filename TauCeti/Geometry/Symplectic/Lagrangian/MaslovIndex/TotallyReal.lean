@@ -9,6 +9,11 @@ public import TauCeti.Geometry.Symplectic.Lagrangian.MaslovIndex
 public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Path
 import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Loop
 import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Pair
+import TauCeti.LinearAlgebra.TotallyReal.Maslov.Lagrangian
+import TauCeti.Analysis.Matrix.SymplecticGroup.UnitaryFrame
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Robbin–Salamon index of a loop of Lagrangian subspaces is its Maslov index

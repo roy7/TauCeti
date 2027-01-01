@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Function.LpSeminorm.TriangleInequality
 public import Mathlib.Probability.Kernel.Composition.MeasureComp
 public import Mathlib.Probability.Kernel.Disintegration.StandardBorel
-public import TauCeti.Probability.Kernel.Composition.MeasureCompProd
+import TauCeti.Probability.Kernel.Composition.MeasureCompProd
 public import TauCeti.Probability.Kernel.Disintegration.Countable
 import TauCeti.MeasureTheory.Measure.ProductKernel
 

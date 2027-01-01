@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Dimension.Finrank
-public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Basic
 import TauCeti.Algebra.Coalgebra.Subcomodule.Cyclic
 import TauCeti.Algebra.Coalgebra.Subcomodule.Finrank
+public import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
+public import Mathlib.RingTheory.Coalgebra.MonoidAlgebra
+public import Mathlib.RingTheory.HopfAlgebra.Basic
 
 /-!
 # Simple comodules over a monoid algebra

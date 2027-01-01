@@ -12,6 +12,7 @@ import TauCeti.Probability.BrownianMotion.Integral.Ito.Isometry
 import TauCeti.Probability.BrownianMotion.Integral.Ito.Square
 import TauCeti.Probability.Process.Indistinguishable
 public import TauCeti.Probability.SDE.ClarkCameron
+public import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Examples for the Clark–Cameron example

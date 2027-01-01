@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.Descent
-public import TauCeti.Geometry.Symplectic.Manifold.Plane
+import TauCeti.Geometry.Symplectic.Manifold.Descent
+import TauCeti.Geometry.Symplectic.Manifold.Plane
 import TauCeti.Geometry.Manifold.Submersion.Split
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.ConnectedFiber
+public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Submersion
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+public import TauCeti.Geometry.Symplectic.Standard.Compatible
+public import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Examples: basic and non-basic two-forms along `(x, y, z) ↦ (x, y)`

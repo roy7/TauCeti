@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KGroup.Basic
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Prod
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Prod
 
 import TauCeti.Algebra.Category.Ring.FiniteProducts
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The K-groups of a finite product of rings

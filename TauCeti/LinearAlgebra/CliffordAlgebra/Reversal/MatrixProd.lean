@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Basic
-public import TauCeti.LinearAlgebra.Matrix.Adjugate.FinTwo
+import TauCeti.LinearAlgebra.Matrix.Adjugate.FinTwo
 
 import Mathlib.Algebra.Central.Matrix
 import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.QuaternionProduct
+public import Mathlib.LinearAlgebra.QuadraticForm.Radical
+import TauCeti.Algebra.Subalgebra.Center.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 
 /-!
 # Reversal in a product of two-by-two matrix algebras

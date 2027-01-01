@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.IntegralLattice.Dyadic.Oddity
-public import TauCeti.NumberTheory.IntegralLattice.Symbol.RationalExcess
+import TauCeti.NumberTheory.IntegralLattice.Symbol.RationalExcess
 import Mathlib.LinearAlgebra.QuadraticForm.Signature
 import TauCeti.Data.SignType.Basic
 import TauCeti.Data.ZMod.Eight
@@ -24,6 +24,10 @@ import TauCeti.NumberTheory.Padics.BilinearForm.Unimodular
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.RingTheory.LocalRing.Basic
+public import TauCeti.NumberTheory.IntegralLattice.Symbol.Genus
+import TauCeti.NumberTheory.IntegralLattice.JordanSplitting
+public import TauCeti.NumberTheory.LocalField.QuadraticForm.Excess
+import TauCeti.NumberTheory.Padics.Basic
 
 /-!
 # The oddity formula for integral lattices

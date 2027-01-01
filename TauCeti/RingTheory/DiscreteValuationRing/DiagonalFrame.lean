@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Diagonal.Frame
-public import TauCeti.RingTheory.DiscreteValuationRing.AlgebraicRatio
+import TauCeti.LinearAlgebra.Matrix.Diagonal.Frame
+import TauCeti.RingTheory.DiscreteValuationRing.AlgebraicRatio
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 /-!
 # Divisibility through a diagonal frame over a discrete valuation ring

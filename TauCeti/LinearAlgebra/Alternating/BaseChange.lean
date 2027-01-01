@@ -7,8 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.ExteriorPower.Basis
 public import Mathlib.RingTheory.TensorProduct.IsBaseChangeHom
-public import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
+import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
 import TauCeti.LinearAlgebra.Multilinear.TensorProduct
+public import Mathlib.LinearAlgebra.ExteriorPower.BaseChange
 
 /-!
 # Extension of scalars for alternating maps

@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Euclidean
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.SmoothMap
-public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Euclidean
+import TauCeti.Geometry.Manifold.TubularNeighborhood.SmoothMap
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+public import TauCeti.Geometry.Manifold.TubularNeighborhood.VectorBundle
+import TauCeti.Geometry.Manifold.TubularNeighborhood.LocalCoordinates
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Local inverses to normal addition

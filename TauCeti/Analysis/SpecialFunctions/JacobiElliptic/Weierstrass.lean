@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
 public import TauCeti.Analysis.SpecialFunctions.JacobiElliptic.Epsilon
-public import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Modulus
+import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Modulus
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.EvenFunctions
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.HalfPeriod
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Legendre
@@ -17,6 +17,9 @@ import TauCeti.Analysis.SpecialFunctions.JacobiElliptic.Periods
 import TauCeti.Analysis.SpecialFunctions.JacobiElliptic.Quadratic
 import TauCeti.Analysis.SpecialFunctions.JacobiElliptic.Zeros
 import Mathlib.Analysis.Normed.Module.Connected
+import TauCeti.Analysis.SpecialFunctions.JacobiElliptic.QuarterPeriods
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The Weierstrass functions `℘`, `ζ` and the Jacobian elliptic functions

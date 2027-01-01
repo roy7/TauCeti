@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
-public import TauCeti.RingTheory.FiniteType.PointSeparation
+import TauCeti.RingTheory.FiniteType.PointSeparation
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Morphisms from a reduced affine group are determined on geometric points

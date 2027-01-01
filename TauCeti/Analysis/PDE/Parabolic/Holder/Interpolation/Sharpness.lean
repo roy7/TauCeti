@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.TimeIndependent
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.TimeIndependent
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import TauCeti.Analysis.Holder.Trigonometric
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Two
 
 /-!
 # The interpolation inequality for the spatial gradient is sharp

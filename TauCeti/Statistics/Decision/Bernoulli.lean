@@ -18,6 +18,10 @@ import TauCeti.Probability.Distributions.Binomial.Basic
 import TauCeti.Probability.Distributions.PoissonBinomial.Count
 import TauCeti.Probability.Moments.Variance
 import TauCeti.Statistics.Samples.Bernoulli
+import TauCeti.Probability.Distributions.BetaBinomial.Basic
+import TauCeti.Probability.Distributions.Binomial.Measurability
+import TauCeti.Probability.Distributions.Beta.Basic
+import TauCeti.Probability.Distributions.Bernoulli.Basic
 
 /-!
 # Bayes, admissible, and minimax estimation of a Bernoulli proportion

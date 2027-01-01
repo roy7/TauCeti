@@ -7,10 +7,14 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
 public import Mathlib.Algebra.Homology.HomologicalComplexLimits
-public import TauCeti.Algebra.Category.ModuleCat.AB
-public import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
 public import TauCeti.AlgebraicTopology.Singular.Twisted.CompactSupport.Basic
-public import TauCeti.Topology.Category.TopCat.Subspace
+import TauCeti.Topology.Category.TopCat.Subspace
+import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Twisted singular homology of a directed union

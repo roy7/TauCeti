@@ -11,6 +11,10 @@ import TauCeti.Dynamics.Flow.Lyapunov
 import TauCeti.Geometry.Manifold.Morse.Bott.LevelCrossing
 import TauCeti.Logic.Relation
 import TauCeti.Order.Interval.Set.Basic
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+import TauCeti.Geometry.Manifold.LinearSlice
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Level slices of transverse trajectories of an adapted pseudo-gradient

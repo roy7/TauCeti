@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.Immersed.Differential
-public import TauCeti.Geometry.Lie.Subgroup.Image
+import TauCeti.Geometry.Lie.Subgroup.Image
 import TauCeti.Geometry.Lie.Exponential.Homomorphism
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniqueness of connected immersed subgroups

@@ -8,13 +8,14 @@ module
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
 public import Mathlib.Topology.Algebra.ProperAction.Basic
 public import TauCeti.Geometry.Lie.Subgroup.Quotient
-public import TauCeti.Geometry.Lie.Subgroup.Stabilizer
+import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Geometry.Lie.FundamentalVectorField.OrbitMap
 import TauCeti.Geometry.Manifold.Immersion.Differential
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.Topology.Algebra.GroupAction.LocallyClosedOrbit
 import TauCeti.Topology.Algebra.ProperAction.Orbit
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Orbits as homogeneous spaces

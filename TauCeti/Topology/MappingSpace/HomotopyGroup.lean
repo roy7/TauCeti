@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
-public import TauCeti.Topology.Homotopy.SerreFibration.Section
-public import TauCeti.Topology.MappingSpace.Based
+import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
+import TauCeti.Topology.Homotopy.SerreFibration.Section
+import TauCeti.Topology.MappingSpace.Based
 public import TauCeti.Topology.MappingSpace.Evaluation
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.Map
 
 /-!
 # Homotopy groups of mapping spaces with fibrant evaluation

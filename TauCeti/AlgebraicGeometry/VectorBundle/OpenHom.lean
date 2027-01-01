@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.VectorBundle.Functoriality
-public import TauCeti.AlgebraicGeometry.VectorBundle.DenseOpen
+import TauCeti.AlgebraicGeometry.VectorBundle.DenseOpen
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Coherence
 import TauCeti.CategoryTheory.Monoidal.Functor.TensorObjHom
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
+import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Morphisms of finite locally free sheaves on opens

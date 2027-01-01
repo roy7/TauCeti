@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.UniversalCover
-public import TauCeti.Geometry.Manifold.Topology
+import TauCeti.Geometry.Lie.UniversalCover
+import TauCeti.Geometry.Manifold.Topology
+public import TauCeti.Geometry.Lie.Functor
+public import Mathlib.Topology.Covering.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Existence of universal covering Lie groups

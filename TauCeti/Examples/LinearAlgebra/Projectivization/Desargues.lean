@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Projectivization.Desargues
+import TauCeti.LinearAlgebra.Projectivization.Desargues
 import TauCeti.LinearAlgebra.LinearIndependent.Triple
 import Mathlib.Algebra.Field.Rat
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+import TauCeti.LinearAlgebra.Projectivization.Collinear
+public import Mathlib.LinearAlgebra.Projectivization.Collinear
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Checks for Desargues' theorem

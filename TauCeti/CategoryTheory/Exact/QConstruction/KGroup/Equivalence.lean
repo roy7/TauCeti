@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Exact.QConstruction.Equivalence
-public import TauCeti.CategoryTheory.Exact.QConstruction.KZero
+import TauCeti.CategoryTheory.Exact.QConstruction.KZero
+public import TauCeti.CategoryTheory.Exact.QConstruction.FundamentalGroup
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Homotopy
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # K-groups and exact equivalences

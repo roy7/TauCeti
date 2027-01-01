@@ -10,6 +10,12 @@ public import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
 public import TauCeti.AlgebraicGeometry.Curves.Node.Normalization.Basic
 import TauCeti.AlgebraicGeometry.Curves.Node.DeltaInvariant
 import TauCeti.AlgebraicGeometry.Curves.Node.Reduced
+import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Cohomology
+import TauCeti.AlgebraicGeometry.Noetherian
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Counting nodes over the ground field

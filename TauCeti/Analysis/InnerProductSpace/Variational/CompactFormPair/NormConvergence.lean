@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.SolutionMap
-public import TauCeti.Analysis.InnerProductSpace.Positive.Compact
+import TauCeti.Analysis.InnerProductSpace.Positive.Compact
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Pointwise convergence of discrete solution operators implies norm convergence

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Renewal.Exponential.Process
-public import TauCeti.Analysis.SpecificLimits.Monotone
+import TauCeti.Probability.Renewal.Exponential.Process
+import TauCeti.Analysis.SpecificLimits.Monotone
 import Mathlib.Probability.IdentDistribIndep
+import TauCeti.Probability.Renewal.Restart.Exponential
+import TauCeti.Probability.Renewal.Exponential.Basic
+public import Mathlib.Probability.Independence.Process.HasIndepIncrements.Basic
+import TauCeti.Probability.Distributions.Exponential.Basic
+public import Mathlib.Probability.Distributions.Poisson.Basic
 
 /-!
 # The long-run rate of Poisson counts

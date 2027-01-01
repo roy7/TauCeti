@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Renewal.Equation
+import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
 
 /-!
 # The renewal equation for the mean count

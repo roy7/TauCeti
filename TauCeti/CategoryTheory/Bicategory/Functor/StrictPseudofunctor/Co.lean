@@ -6,7 +6,8 @@ Authors: Jin-Cheng Guu
 module
 
 public import TauCeti.CategoryTheory.Bicategory.Functor.Co
-public import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
+import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
+public import Mathlib.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
 
 /-!
 # Strict 2-functors on 2-cell duals

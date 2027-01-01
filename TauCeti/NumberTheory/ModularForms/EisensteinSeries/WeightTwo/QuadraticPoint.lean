@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Quadratic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Quadratic
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Weighted
 public import TauCeti.NumberTheory.QuadraticOrder.LevelMatrix.Quotient
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weight-two division values at quadratic points

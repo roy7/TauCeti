@@ -15,10 +15,11 @@ public import Mathlib.LinearAlgebra.UnitaryGroup
 public import Mathlib.RepresentationTheory.Basic
 public import TauCeti.Analysis.ODE.NormalMode
 public import TauCeti.LinearAlgebra.Matrix.CrossProduct
-import Mathlib.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.LinearAlgebra.Eigenspace.Smul
 import TauCeti.LinearAlgebra.Matrix.OneSubVecMulVec
 import TauCeti.LinearAlgebra.Matrix.Symmetric
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The spring tetrahedron: its symmetry, its force matrix and its normal modes

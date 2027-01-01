@@ -11,6 +11,7 @@ import TauCeti.Analysis.Sobolev.Mollification.Interior
 import TauCeti.Topology.MetricSpace.Pseudo.Defs
 import Mathlib.Analysis.Calculus.BumpFunction.Convolution
 import Mathlib.Analysis.Calculus.UniformLimitsDeriv
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
 
 /-!
 # Continuous weak derivatives are classical derivatives

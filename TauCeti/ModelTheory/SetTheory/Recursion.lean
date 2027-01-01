@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.SetTheory.Definable
-public import TauCeti.SetTheory.ZFC.Basic
+import TauCeti.ModelTheory.SetTheory.Definable
+import TauCeti.SetTheory.ZFC.Basic
+import TauCeti.ModelTheory.Definability.Basic
+public import TauCeti.ModelTheory.SetTheory.ZFSet
 
 /-!
 # `∈`-recursion in a transitive model of ZF

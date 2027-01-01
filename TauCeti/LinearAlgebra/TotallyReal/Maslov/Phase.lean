@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.TotallyReal.Complex
 import TauCeti.Algebra.Module.Equiv.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The Maslov phase of maximal totally real subspaces

@@ -12,6 +12,10 @@ import TauCeti.AlgebraicGeometry.Restrict
 import TauCeti.CategoryTheory.Limits.Lattice
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Functor
+import Mathlib.AlgebraicGeometry.Modules.Tilde
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Base change of the direct image of a Čech resolution

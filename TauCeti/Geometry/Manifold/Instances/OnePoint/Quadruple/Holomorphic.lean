@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.PSLAction
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Quadruple.Basic
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Triple.Normalization
+import TauCeti.Geometry.Manifold.Instances.OnePoint.PSLAction
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Quadruple.Basic
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Triple.Normalization
 import TauCeti.Topology.Constructions.Pi
+public import TauCeti.Topology.Compactification.OnePoint.CrossRatio.Basic
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The cross ratio of four moving points of the Riemann sphere is holomorphic

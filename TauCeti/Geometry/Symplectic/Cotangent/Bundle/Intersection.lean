@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
-public import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
+import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
-public import TauCeti.Topology.VectorBundle.ZeroSection
+import TauCeti.Topology.VectorBundle.ZeroSection
 import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Geometry.Manifold.Morse.Linearization
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization.ZeroSection
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Intersections of the zero section with graphs of differentials

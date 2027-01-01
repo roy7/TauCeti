@@ -5,21 +5,29 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Centre
+import TauCeti.AlgebraicGeometry.Morphisms.Modification.Centre
 public import TauCeti.AlgebraicGeometry.Morphisms.PAlteration
-public import TauCeti.AlgebraicGeometry.Normalization.Basic
-public import TauCeti.AlgebraicGeometry.Normalization.Nagata
-public import TauCeti.AlgebraicGeometry.Normalization.Normal
+import TauCeti.AlgebraicGeometry.Normalization.Basic
+import TauCeti.AlgebraicGeometry.Normalization.Nagata
+import TauCeti.AlgebraicGeometry.Normalization.Normal
 public import TauCeti.RingTheory.UniversallyJapanese
 import Mathlib.AlgebraicGeometry.SpreadingOut
 import TauCeti.AlgebraicGeometry.Fibers.Algebraic
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
-import TauCeti.AlgebraicGeometry.Morphisms.Separated
+public import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.ResidueField
 import TauCeti.AlgebraicGeometry.Scheme.LocalSpectrum
 import TauCeti.AlgebraicGeometry.Scheme.Stalk.Mono
 import TauCeti.Topology.Sober
+public import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
+import TauCeti.AlgebraicGeometry.Scheme.IntegrallyClosed
+public import Mathlib.AlgebraicGeometry.Normalization
+import TauCeti.AlgebraicGeometry.ResidueDegree
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Normalization in the generic residue fields

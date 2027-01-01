@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.ComplexModule
 public import TauCeti.LinearAlgebra.End.GroupInverse
 import TauCeti.Geometry.Manifold.VectorBundle.Section.CompactSupport.Complexification.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Complexification of differential operators between vector bundles

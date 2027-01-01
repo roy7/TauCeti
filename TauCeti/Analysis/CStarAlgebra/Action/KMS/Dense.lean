@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.CStarAlgebra.Action.KMS.Basic
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 import TauCeti.Analysis.CStarAlgebra.Action.GaussianSmearing
+import TauCeti.Analysis.CStarAlgebra.PositiveLinearFunctional.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The dense analytic criterion for KMS states

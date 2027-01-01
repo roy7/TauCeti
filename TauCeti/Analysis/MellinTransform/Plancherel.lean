@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.MellinInversion
 import TauCeti.Analysis.Fourier.LpSpace
 import TauCeti.Analysis.MellinTransform.Basic
+import TauCeti.Analysis.Fourier.Continuous
 
 /-!
 # Mellin energy on the critical line

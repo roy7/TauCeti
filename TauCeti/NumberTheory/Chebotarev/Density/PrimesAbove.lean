@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.Compositum
+import TauCeti.FieldTheory.Galois.Compositum
 public import TauCeti.NumberTheory.Chebotarev.FrobeniusPrimeSet
 public import TauCeti.RingTheory.DedekindDomain.PrimesAbove
 public import Mathlib.NumberTheory.NumberField.DirichletDensity
@@ -15,6 +15,7 @@ import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Negligibl
 import TauCeti.NumberTheory.Chebotarev.Density.Chebotarev
 import TauCeti.NumberTheory.Chebotarev.Primes.AboveRamifiedPrimes
 import TauCeti.NumberTheory.NumberField.ResidueDegree
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The density of a Chebotarev set pulled back to a finite extension

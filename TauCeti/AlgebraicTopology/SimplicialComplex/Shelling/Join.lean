@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicTopology.SimplicialComplex.Shelling.Basic
 public import Mathlib.Order.Prod.Lex.Basic
 import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Link
 import TauCeti.AlgebraicTopology.SimplicialComplex.Shelling.Link
+import TauCeti.Data.Finset.Sum
 
 /-!
 # Joins of shellable complexes

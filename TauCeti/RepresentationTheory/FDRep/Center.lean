@@ -7,7 +7,12 @@ module
 
 public import TauCeti.CategoryTheory.Monoidal.Center.Pivotal
 public import TauCeti.CategoryTheory.Monoidal.Center.Preadditive
-public import TauCeti.RepresentationTheory.FDRep.Pivotal
+import TauCeti.RepresentationTheory.FDRep.Pivotal
+public import TauCeti.Algebra.Category.FGModuleCat.Rigid
+public import Mathlib.RepresentationTheory.FDRep
+public import Mathlib.LinearAlgebra.Trace
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Dimensions in the Drinfeld centre of a category of representations

@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Basic
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
-public import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
-public import TauCeti.Analysis.InnerProductSpace.TensorProduct.Basic
+import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
+import TauCeti.Analysis.InnerProductSpace.TensorProduct.Basic
 import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.Normed.Lp.ProdLp
 import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Intersection
+public import Mathlib.Analysis.InnerProductSpace.TensorProduct
 
 /-!
 # The external product block of two operators

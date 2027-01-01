@@ -21,6 +21,7 @@ import TauCeti.RingTheory.Perfect.Basic
 import TauCeti.RingTheory.WittVector.Teichmuller.Determinant
 import TauCeti.RingTheory.WittVector.Truncated.Basic
 import TauCeti.RingTheory.WittVector.Units
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The quadratic cone and two-by-two matrices of determinant `p ^ 2`

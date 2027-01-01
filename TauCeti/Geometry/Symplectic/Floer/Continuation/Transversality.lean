@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Continuation.SemiFredholm
+import TauCeti.Geometry.Symplectic.Floer.Continuation.SemiFredholm
 public import TauCeti.Geometry.Symplectic.Floer.Transversality.Surjective
+public import TauCeti.Geometry.Symplectic.Floer.Continuation
+public import TauCeti.Geometry.Symplectic.Floer.Continuation.AlmostComplex
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hamiltonian variations make the linearized operator of a continuation cylinder onto

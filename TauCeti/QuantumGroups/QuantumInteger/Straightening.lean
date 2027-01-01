@@ -8,6 +8,9 @@ module
 public import TauCeti.QuantumGroups.QuantumInteger.Factorial
 
 import Mathlib.Tactic.Module
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Straightening divided powers for a pair of type `A₂`

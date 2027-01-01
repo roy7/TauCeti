@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.IntersectionNumber
+import TauCeti.Geometry.Manifold.IntersectionNumber
 public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.IntersectionIndex.Parametrization
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Degree
@@ -13,6 +13,10 @@ import TauCeti.AlgebraicTopology.Singular.LocalHomology.RegularValue
 import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Degree
 import TauCeti.Topology.UrysohnsLemma.Nhds
 import TauCeti.Topology.VectorBundle.Smul
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IntersectionIndex
+public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntersectionForm
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Homological
+public import TauCeti.Geometry.Manifold.Orientation.Basic
 
 /-!
 # The self-intersection number of an immersed manifold

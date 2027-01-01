@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Map
 public import TauCeti.Geometry.Manifold.VectorBundle.Jet.FirstJet
-public import TauCeti.Geometry.Manifold.VectorBundle.Jet.Symbol
+import TauCeti.Geometry.Manifold.VectorBundle.Jet.Symbol
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Jets of vector bundle morphisms

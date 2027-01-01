@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.ODE.SecondOrder.Operator
 import TauCeti.Analysis.InnerProductSpace.Laplacian.LowerOrderMaximumPrinciple
+import TauCeti.Analysis.InnerProductSpace.Laplacian.DriftMaximumPrinciple
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Comparison and stability for second-order boundary value problems

@@ -36,6 +36,17 @@ import TauCeti.Algebra.Quaternion.CentralSimple
 import TauCeti.LinearAlgebra.Matrix.ToLin
 import TauCeti.RingTheory.Semisimple.DoubleCentralizer
 import TauCeti.RingTheory.Semisimple.SimpleArtinian
+import TauCeti.Algebra.Matrix.BaseChange
+import TauCeti.Algebra.CentralSimple.TensorProduct
+import TauCeti.Algebra.Quaternion.NormForm
+import TauCeti.Algebra.CentralSimple.Wedderburn
+import TauCeti.Algebra.Central.Matrix
+import TauCeti.Algebra.Central.TensorProduct
+import TauCeti.FieldTheory.IsSepClosed
+import TauCeti.LinearAlgebra.End.Centralizer.Basic
+import TauCeti.RingTheory.SimpleModule.Basic
+import TauCeti.LinearAlgebra.Matrix.Trace.IsIntegral
+import TauCeti.LinearAlgebra.ExtendByZero
 
 /-!
 # Subfields of a central simple algebra, and the ones that split it

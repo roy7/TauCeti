@@ -7,11 +7,13 @@ module
 
 public import Mathlib.RingTheory.EssentialFiniteness
 public import TauCeti.RingTheory.GradedAlgebra.SubmoduleBlowup
-public import TauCeti.RingTheory.LocalRing.LocalSubring
+import TauCeti.RingTheory.LocalRing.LocalSubring
 import Mathlib.RingTheory.Ideal.Nonunits
 import Mathlib.RingTheory.RingHom.EssFiniteType
 import TauCeti.RingTheory.LocalRing.Module
 import TauCeti.RingTheory.LocalRing.PrincipalProduct
+import TauCeti.Algebra.Ring.Subring.Span
+public import Mathlib.RingTheory.LocalRing.LocalSubring
 
 /-!
 # Points of the blowup of a submodule of a field

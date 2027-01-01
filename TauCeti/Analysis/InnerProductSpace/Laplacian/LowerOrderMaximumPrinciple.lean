@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.DriftMaximumPrinciple
+import TauCeti.Analysis.InnerProductSpace.Laplacian.DriftMaximumPrinciple
 -- Support only: the shared maximizer step is proof machinery, not part of this file's API.
 import TauCeti.Analysis.InnerProductSpace.Laplacian.BarrierMaximizer
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import TauCeti.Algebra.Order.Field.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Maximum principles with drift and a nonnegative zeroth-order term

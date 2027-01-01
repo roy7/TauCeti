@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Category.ModuleCat.Basic
 public import Mathlib.Algebra.Module.ULift
 public import Mathlib.CategoryTheory.Linear.LinearFunctor
 public import Mathlib.LinearAlgebra.Trace
-public import TauCeti.Algebra.Module.LinearMap.End
+import TauCeti.Algebra.Module.LinearMap.End
 public import TauCeti.CategoryTheory.Functor.RingEquivEnd
 import TauCeti.CategoryTheory.Endomorphism
 

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Cup
-public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.CupNorm
-public import TauCeti.FieldTheory.SquareClassGroup.Real
-public import TauCeti.NumberTheory.HilbertSymbol.Archimedean
+import TauCeti.FieldTheory.GaloisCohomology.MuTwo.CupNorm
+import TauCeti.FieldTheory.SquareClassGroup.Real
+import TauCeti.NumberTheory.HilbertSymbol.Archimedean
 
 /-!
 # Kummer cup products over `ℝ`

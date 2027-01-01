@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.VectorBundle.SpinStructure.AlmostComplex.Basic
 public import TauCeti.Topology.VectorBundle.SpinStructure.ExtendDeterminant
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The determinant line of the canonical `Spinᶜ` structure of a complex structure

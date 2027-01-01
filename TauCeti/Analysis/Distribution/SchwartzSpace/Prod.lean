@@ -8,8 +8,8 @@ module
 public import Mathlib.Analysis.Calculus.ContDiff.Bounds
 public import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv
 public import Mathlib.Analysis.Normed.Operator.Prod
-public import TauCeti.Analysis.Calculus.IteratedFDeriv.CompLinear
-public import TauCeti.Topology.Algebra.Module.Equiv.Pi
+import TauCeti.Analysis.Calculus.IteratedFDeriv.CompLinear
+import TauCeti.Topology.Algebra.Module.Equiv.Pi
 
 import Mathlib.Data.Fintype.Option
 

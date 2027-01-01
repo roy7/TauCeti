@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.TensorProduct
-public import TauCeti.NumberTheory.Padics.PadicInt.TensorProduct
-public import TauCeti.NumberTheory.Padics.PadicInt.Basic
-public import TauCeti.NumberTheory.LocalField.DeepUnits.Coordinates
+import TauCeti.NumberTheory.Padics.PadicInt.TensorProduct
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.NumberTheory.LocalField.DeepUnits.Coordinates
 public import Mathlib.RingTheory.Flat.TorsionFree
 public import Mathlib.RingTheory.TensorProduct.Nontrivial
+public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Noninjectivity of the local multiplicative tensor comparison

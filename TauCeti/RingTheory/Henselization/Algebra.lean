@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Henselization.Filtered
+import TauCeti.RingTheory.Henselization.Filtered
 public import TauCeti.RingTheory.Henselization.SmallModel
 public import TauCeti.Algebra.Category.CommAlgCat.SmallFilteredColimit
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The underlying algebra of a henselization

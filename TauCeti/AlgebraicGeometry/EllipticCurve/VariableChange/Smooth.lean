@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Representable
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-!
 # Smooth projection of the Weierstrass coordinate-change scheme

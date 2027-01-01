@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cayley.Smooth
+import TauCeti.Geometry.Symplectic.Cayley.Smooth
 import Mathlib.Geometry.Manifold.Algebra.LieGroup
 import Mathlib.Geometry.Manifold.Algebra.SMul
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
+public import Mathlib.Geometry.Manifold.ContMDiff.Defs
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The continuation homotopy of almost complex structures

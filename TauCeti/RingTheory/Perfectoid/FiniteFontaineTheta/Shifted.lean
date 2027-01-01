@@ -7,6 +7,11 @@ module
 
 public import TauCeti.RingTheory.Perfectoid.FiniteFontaineTheta.Basic
 public import TauCeti.RingTheory.Perfectoid.ShiftedFontaineTheta
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Frobenius-shifted finite Fontaine maps

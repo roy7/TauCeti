@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Homology.Monoidal
 public import Mathlib.CategoryTheory.Monoidal.Preadditive
-public import TauCeti.Algebra.Homology.Bifunctor.Homotopy
+import TauCeti.Algebra.Homology.Bifunctor.Homotopy
+public import Mathlib.Algebra.Homology.Homotopy
 
 /-!
 # Tensor powers of homotopy equivalences

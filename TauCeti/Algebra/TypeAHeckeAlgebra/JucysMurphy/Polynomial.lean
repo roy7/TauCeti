@@ -7,14 +7,15 @@ module
 
 public import Mathlib.LinearAlgebra.Eigenspace.Minpoly
 public import TauCeti.Algebra.Polynomial.Laurent.FractionRing
-public import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Content
-public import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Finite
-public import TauCeti.Combinatorics.Young.Partitions
-public import TauCeti.Combinatorics.Young.StandardTableau.Content
-import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
+import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Content
+import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Finite
+import TauCeti.Combinatorics.Young.Partitions
+import TauCeti.Combinatorics.Young.StandardTableau.Content
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
 import TauCeti.QuantumGroups.QuantumInteger.Laurent.Basic
 import TauCeti.LinearAlgebra.Matrix.Polynomial.Basic
 import Mathlib.FieldTheory.Minpoly.Field
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # An integral content polynomial for Jucys–Murphy elements

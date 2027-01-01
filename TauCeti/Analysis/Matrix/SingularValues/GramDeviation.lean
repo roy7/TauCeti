@@ -9,6 +9,7 @@ public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
 import TauCeti.Analysis.Matrix.EuclideanLin.Transpose
 import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
 
 /-!
 # Gram deviations from extreme singular values

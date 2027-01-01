@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.Analyt
 public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.PaddedDatum
 import TauCeti.Analysis.Complex.Circle.BigOperators
 import TauCeti.NumberTheory.NumberField.CMField.Basic
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.Transport
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Products of theta coordinates along a Riemann tuple

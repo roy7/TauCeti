@@ -9,6 +9,10 @@ public import TauCeti.Analysis.Calculus.Morse.MorseSmale.Basic
 public import TauCeti.Analysis.Calculus.Morse.SplitModel
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Calculus.TangentCone.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The split quadratic model is Morse–Smale

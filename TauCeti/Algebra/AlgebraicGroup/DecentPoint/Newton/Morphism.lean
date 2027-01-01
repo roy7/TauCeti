@@ -7,10 +7,16 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Centralizer.Basic
 public import TauCeti.Algebra.AlgebraicGroup.DecentPoint.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Representability
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Representability
 public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Newton.BreveCentralizer
 import TauCeti.Algebra.AlgebraicGroup.DecentPoint.Newton.Slopes
 import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Centralizer
+public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Newton.Centralizer
+import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Weight
+import Mathlib.Topology.Sheaves.Init
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # The Newton morphism of a decent point

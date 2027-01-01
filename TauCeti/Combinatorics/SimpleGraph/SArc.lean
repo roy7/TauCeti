@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Girth
 public import Mathlib.GroupTheory.GroupAction.SubMulAction
-public import TauCeti.Combinatorics.SimpleGraph.Backtracking
+import TauCeti.Combinatorics.SimpleGraph.Backtracking
 public import TauCeti.Combinatorics.SimpleGraph.Transitive.Basic
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.GroupTheory.Index

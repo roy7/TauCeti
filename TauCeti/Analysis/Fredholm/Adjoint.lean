@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.ClosedRange
-public import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Analysis.Fredholm.ClosedRange
+import TauCeti.Analysis.InnerProductSpace.Adjoint
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 import TauCeti.Analysis.InnerProductSpace.Projection.LinearMap
+import TauCeti.Analysis.Fredholm.Basic
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+import TauCeti.Algebra.Module.LinearMap.Index
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.InnerProductSpace.ProdL2
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Adjoints of Fredholm operators

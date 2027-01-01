@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.RootSystem.Bipartite.Duality
-public import TauCeti.LinearAlgebra.RootSystem.Component.Coefficients
+import TauCeti.Algebra.Cluster.RootSystem.Bipartite.Duality
+import TauCeti.LinearAlgebra.RootSystem.Component.Coefficients
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Bipartite.Coloring
+public import TauCeti.Algebra.Cluster.RootSystem.Bipartite.Orbit
 
 /-!
 # Bipartite reflections and irreducible components

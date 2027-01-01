@@ -6,15 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Growth
-public import TauCeti.Topology.Algebra.Group.FiniteType
+import TauCeti.Topology.Algebra.Group.FiniteType
 import Mathlib.Topology.Algebra.Group.Units
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.RapidDecay
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FirstMinimum.Definite
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.MahlerCriterion
 import TauCeti.Topology.Algebra.GroupAction.Quotient
+public import TauCeti.GroupTheory.DoubleCoset.ClassSum
 
 /-!
 # Compactness of definite quotients and finiteness of classes

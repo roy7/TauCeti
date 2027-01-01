@@ -7,11 +7,14 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Tilted
 public import Mathlib.Probability.HasLaw
-public import TauCeti.Analysis.Fourier.ExpCos
-public import TauCeti.MeasureTheory.Measure.WithDensity
-public import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
+import TauCeti.Analysis.Fourier.ExpCos
+import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
 
 import TauCeti.MeasureTheory.Measure.Tilted
+public import TauCeti.Analysis.SpecialFunctions.Bessel.I
+public import Mathlib.Analysis.Fourier.AddCircle
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # The von Mises distribution

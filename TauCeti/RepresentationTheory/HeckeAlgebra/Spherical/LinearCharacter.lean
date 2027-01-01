@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.HeckeAlgebra.Spherical.Character
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 
 import TauCeti.RepresentationTheory.LinearCharacter.WeightSpace
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The spherical Hecke character of a linear character

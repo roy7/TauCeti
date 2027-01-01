@@ -6,17 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.ZLattice.Basic
-public import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
-public import TauCeti.Algebra.Module.ZLattice.Basic
+import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
+import TauCeti.Algebra.Module.ZLattice.Basic
 public import TauCeti.Algebra.Module.ZLattice.Quotient
-public import TauCeti.Geometry.Manifold.Algebra.LieGroup
-public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+import TauCeti.Geometry.Manifold.Algebra.LieGroup
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 public import TauCeti.Geometry.Manifold.Algebra.Subgroup
-public import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.Instances.Quotient
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.Instances.Quotient
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
-public import TauCeti.Topology.Algebra.Module.Submodule
+import TauCeti.Topology.Algebra.Module.Submodule
 public import TauCeti.Topology.Covering.Quotient
 import Mathlib.Analysis.LocallyConvex.HahnBanach
 import TauCeti.Algebra.Group.Subgroup.Map
@@ -26,6 +26,9 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.GroupTheory.QuotientGroup.Basic
 import TauCeti.Topology.Algebra.Module.DiscretePreimage
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.ConstMulAction
+public import TauCeti.Topology.Algebra.Module.Quotient
 
 /-!
 # Smooth quotients by discrete subgroups and submodules

@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Monomial
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Monomial
 public import TauCeti.LinearAlgebra.IntegralLattice.InvariantAlternatingForms
 import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Mathieu.TwentyFour.Octad
 import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.NormalClosure
 import TauCeti.LinearAlgebra.Alternating.Basic
+public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Basic
+import TauCeti.Data.ZMod.Two
+import TauCeti.InformationTheory.Hamming
+import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Invariant alternating forms of the Leech lattice

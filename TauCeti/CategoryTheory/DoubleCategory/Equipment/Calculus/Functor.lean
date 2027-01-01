@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Sliding.Basic
 public import Mathlib.CategoryTheory.Adjunction.Basic
+public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Calculus.Basic
 
 /-!
 # Extension is left adjoint to restriction

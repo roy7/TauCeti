@@ -13,6 +13,10 @@ import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
 import TauCeti.RingTheory.LocalRing.Basic
 import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
 import TauCeti.RingTheory.Perfectoid.Integral.Localization
+import TauCeti.RingTheory.Perfectoid.PreTilt.Twisted.IntegralPerfectoid
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The completed local period ring at an untilt which is a field

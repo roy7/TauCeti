@@ -5,10 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Unipotent.OneParameter
-public import TauCeti.Analysis.Normed.Algebra.NilpotentExponential
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Unipotent.OneParameter
+import TauCeti.Analysis.Normed.Algebra.NilpotentExponential
 public import Mathlib.Topology.Instances.Matrix
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Basic
+public import Mathlib.Topology.Homotopy.Contractible
 
 /-!
 # Contractibility of unipotent algebraic matrix groups

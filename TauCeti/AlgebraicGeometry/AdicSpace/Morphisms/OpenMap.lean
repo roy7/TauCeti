@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.Etale.Basic
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.OpenMap
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Étale morphisms of analytic adic spaces are open

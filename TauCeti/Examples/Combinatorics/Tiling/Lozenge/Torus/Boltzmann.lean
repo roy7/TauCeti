@@ -8,6 +8,9 @@ module
 public import TauCeti.Combinatorics.Tiling.Lozenge.Torus.Boltzmann
 public import TauCeti.Examples.Combinatorics.Tiling.Lozenge.Torus.Kasteleyn
 import Mathlib.Tactic.NormNum
+import TauCeti.Examples.Combinatorics.Tiling.Lozenge.Torus.Basic
+import TauCeti.Combinatorics.Tiling.Lozenge.RowTiling
+import TauCeti.Data.Set.BoolIndicator
 
 /-!
 # Checks: Boltzmann measures on torus tilings

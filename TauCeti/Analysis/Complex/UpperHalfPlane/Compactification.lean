@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
-public import TauCeti.Topology.Compactification.OnePoint.Nhds
+import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+import TauCeti.Topology.Compactification.OnePoint.Nhds
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+public import Mathlib.Topology.Compactification.OnePoint.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The closed upper half-plane in the Riemann sphere

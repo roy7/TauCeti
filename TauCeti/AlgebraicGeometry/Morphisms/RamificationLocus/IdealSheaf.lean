@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Ramification
 public import TauCeti.AlgebraicGeometry.Morphisms.RamificationLocus
 import TauCeti.RingTheory.FittingIdeal.BaseChange
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The ramification ideal sheaf cuts out the ramification locus

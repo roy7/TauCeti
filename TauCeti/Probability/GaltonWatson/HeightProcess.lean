@@ -24,6 +24,7 @@ import TauCeti.Probability.Independence.IdenticallyDistributed
 import TauCeti.Probability.Independence.InfinitePi
 import TauCeti.Probability.Process.SkorokhodSpace.Donsker.RunningMaximum
 import TauCeti.Probability.ProductMeasure
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The height process of a critical Bienaymé–Galton–Watson forest at fixed times

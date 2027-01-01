@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Evaluation
+import TauCeti.RingTheory.PowerSeries.Evaluation
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 import Mathlib.RingTheory.AdicCompletion.Topology
 import TauCeti.RingTheory.PowerSeries.Rescale
 import TauCeti.RingTheory.MvPowerSeries.Substitution
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+public import Mathlib.RingTheory.PowerSeries.Evaluation
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
 
 /-!
 # The inverse function theorem for integral power series

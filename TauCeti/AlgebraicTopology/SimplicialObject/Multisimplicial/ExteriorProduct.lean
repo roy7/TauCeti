@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialObject.Multisimplicial.Diagonal
-public import TauCeti.CategoryTheory.Limits.FunctorCategory.Shapes.Products
+import TauCeti.CategoryTheory.Limits.FunctorCategory.Shapes.Products
+public import Mathlib.CategoryTheory.Limits.FilteredColimitCommutesProduct
 
 /-!
 # Direction edges of exterior products

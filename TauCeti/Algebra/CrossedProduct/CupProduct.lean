@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.CrossedProduct.Quaternion
+import TauCeti.Algebra.CrossedProduct.Quaternion
 public import TauCeti.Algebra.CrossedProduct.TwoTorsion
 public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Cup
 import TauCeti.Algebra.Algebra.Units.Action
 import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.FieldTheory.IntermediateField.Quadratic
+public import TauCeti.Algebra.CrossedProduct.Quadratic
+public import TauCeti.Algebra.Quaternion.BrauerClass
 
 /-!
 # The quaternion symbol as a cup product

@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.SymmetricPower.Derivation
-public import TauCeti.LinearAlgebra.SymmetricPower.Algebra
-public import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.LinearAlgebra.SymmetricPower.Algebra
+import TauCeti.RepresentationTheory.Intertwining
 public import TauCeti.RepresentationTheory.SymmetricPower
 public import TauCeti.RepresentationTheory.WeilDeligne.InertialType
-public import TauCeti.RepresentationTheory.WeilDeligne.Operations
+import TauCeti.RepresentationTheory.WeilDeligne.Operations
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Symmetric powers of raw Weil–Deligne parameters

@@ -12,7 +12,7 @@ public import Mathlib.RingTheory.DedekindDomain.Different
 public import Mathlib.RingTheory.Frobenius
 public import Mathlib.RingTheory.RamificationInertia.Inertia
 public import Mathlib.RingTheory.RamificationInertia.Ramification
-public import TauCeti.Algebra.Algebra.Epi
+import TauCeti.Algebra.Algebra.Epi
 public import TauCeti.NumberTheory.NumberField.RamifiedPrimes
 import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
@@ -20,6 +20,10 @@ import TauCeti.RingTheory.DedekindDomain.AdicValuation.Ramification.Basic
 import TauCeti.RingTheory.DedekindDomain.Different.Basic
 import TauCeti.RingTheory.Ideal.LiesOver
 import TauCeti.RingTheory.RamificationInertia.Bijective
+import TauCeti.RingTheory.Ideal.Norm.AbsNorm
+import TauCeti.NumberTheory.NumberField.AutomorphismAction
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.Algebra.Algebra.Epi
 
 /-!
 # Local invariants over `ℤ` and over `𝓞 ℚ`

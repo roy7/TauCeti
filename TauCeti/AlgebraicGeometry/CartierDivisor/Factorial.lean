@@ -9,9 +9,11 @@ public import TauCeti.AlgebraicGeometry.CartierDivisor.ClassGroup
 public import TauCeti.AlgebraicGeometry.CartierDivisor.IdealSheaf
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Factorial
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Cartier.Inverse
-public import TauCeti.AlgebraicGeometry.CartierDivisor.Effectivity
-public import TauCeti.AlgebraicGeometry.LineBundle.Affine.Picard
-public import TauCeti.AlgebraicGeometry.StructureSheaf.Stalk.Basic
+import TauCeti.AlgebraicGeometry.CartierDivisor.Effectivity
+import TauCeti.AlgebraicGeometry.LineBundle.Affine.Picard
+import TauCeti.AlgebraicGeometry.StructureSheaf.Stalk.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Divisors on normal and locally factorial schemes

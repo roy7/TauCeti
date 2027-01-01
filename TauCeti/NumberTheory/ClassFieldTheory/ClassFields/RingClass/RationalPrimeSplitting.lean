@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RingClass.QuadraticGalois
-public import TauCeti.NumberTheory.NumberField.SplitsCompletely.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RingClass.QuadraticGalois
+import TauCeti.NumberTheory.NumberField.SplitsCompletely.Basic
 import TauCeti.NumberTheory.NumberField.Global.Orders.AwayConductor.Basic
 import TauCeti.NumberTheory.NumberField.RamifiedPrimes
 import TauCeti.NumberTheory.NumberField.TotallyPositive
+public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RingClass.Field
+import TauCeti.NumberTheory.RamificationInertia.Splitting
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Rational primes represented by the norm of an order

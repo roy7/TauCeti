@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.ProjectiveBall
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Form
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Form
 public import TauCeti.LinearAlgebra.SesquilinearForm.Signature
 import TauCeti.Algebra.Module.Submodule.Pointwise
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Extension
@@ -16,6 +16,7 @@ import TauCeti.LinearAlgebra.ExtendByZero
 import TauCeti.LinearAlgebra.GeneralLinearGroup.SubmoduleOrbit
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MulVec
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SubspaceOrbit
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
 
 /-!
 # Sub-balls of the unit ball

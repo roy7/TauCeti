@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AddCircle
-public import TauCeti.GroupTheory.Divisible.Torsion
+import TauCeti.GroupTheory.Divisible.Torsion
 import TauCeti.Algebra.Group.Primary.Basic
+public import TauCeti.GroupTheory.Divisible.Basic
 
 /-!
 # Prüfer groups in the rational circle

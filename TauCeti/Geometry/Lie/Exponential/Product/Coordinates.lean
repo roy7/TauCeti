@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.CurveProduct
-public import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
+import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
+public import TauCeti.Geometry.Lie.Exponential.Basic
+public import TauCeti.Geometry.Lie.Interior
 
 /-!
 # Ordered exponential product coordinates

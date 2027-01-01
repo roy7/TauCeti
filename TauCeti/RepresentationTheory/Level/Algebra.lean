@@ -7,11 +7,11 @@ module
 
 public import Mathlib.Algebra.MonoidAlgebra.Basic
 public import TauCeti.Algebra.MonoidAlgebra.LeftCoset
-public import TauCeti.RepresentationTheory.WeightSpace
+import TauCeti.RepresentationTheory.WeightSpace
 import Mathlib.Algebra.Module.Shrink
 import TauCeti.LinearAlgebra.End.Restrict
 import TauCeti.RepresentationTheory.AsAlgebraHom
-import TauCeti.RepresentationTheory.OfMulAction.Coset.Lift
+public import TauCeti.RepresentationTheory.OfMulAction.Coset.Lift
 import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!

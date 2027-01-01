@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.GradedCochainComplex
-public import TauCeti.Algebra.Homology.ModuleCat.Tensor.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Tensor.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 
 /-!
 # Tensoring a graded cochain complex with a module

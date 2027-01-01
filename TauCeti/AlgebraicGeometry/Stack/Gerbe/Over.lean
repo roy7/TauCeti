@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Stack.OfSheaf
+import TauCeti.AlgebraicGeometry.Stack.OfSheaf
 public import TauCeti.AlgebraicGeometry.Stack.Pi
 public import TauCeti.AlgebraicGeometry.Stack.TwoFiberProduct
-public import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe.Composition
-public import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe.Descent
+import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe.Composition
+import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe.Descent
+public import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe
 
 /-!
 # Gerbes over a stack in groupoids

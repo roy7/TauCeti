@@ -7,6 +7,8 @@ module
 
 public import TauCeti.GroupTheory.GroupAction.Coinduced
 public import TauCeti.GroupTheory.Perm.WreathProduct.Monomial
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The coinduced group in coordinates

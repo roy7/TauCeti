@@ -6,7 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.GeneralizedGamma.Basic
-public import TauCeti.Probability.Distributions.Gamma.Cdf
+import TauCeti.Probability.Distributions.Gamma.Cdf
+public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Basic
+import TauCeti.Probability.Distributions.Gamma.Basic
 
 /-!
 # Generalized gamma cumulative distribution functions

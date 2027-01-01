@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Matrix.Block
-public import TauCeti.Combinatorics.Ramsey.Rado.Sufficiency
+import TauCeti.Combinatorics.Ramsey.Rado.Sufficiency
 
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import TauCeti.Data.Matrix.Block
+public import TauCeti.Combinatorics.Ramsey.Rado.Basic
 
 /-!
 # Rado's consistency theorem

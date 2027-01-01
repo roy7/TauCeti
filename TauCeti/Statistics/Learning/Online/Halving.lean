@@ -8,7 +8,7 @@ module
 public import Mathlib.Data.Nat.Log
 public import Mathlib.Data.Set.Card
 public import TauCeti.Statistics.Learning.Online.MistakeBound
-public import TauCeti.Statistics.Learning.Online.StandardOptimalLearner
+import TauCeti.Statistics.Learning.Online.StandardOptimalLearner
 
 /-!
 # The halving bound

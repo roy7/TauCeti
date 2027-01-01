@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Annulus.Weight
-public import TauCeti.KnotTheory.Grid.Commutation.ChainMap
-public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Annulus.Weight
+import TauCeti.KnotTheory.Grid.Commutation.Annulus.Weight
+import TauCeti.KnotTheory.Grid.Commutation.ChainMap
+import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Annulus.Weight
 import Mathlib.Algebra.CharP.Two
 import Mathlib.RingTheory.MvPolynomial.Basic
 import TauCeti.KnotTheory.Grid.CyclicInterval.Rotate
 import TauCeti.KnotTheory.Grid.Rectangle.Swap
+import TauCeti.KnotTheory.Grid.Commutation.Annulus.Horizontal
+import TauCeti.KnotTheory.Grid.Commutation.Annulus.Vertical
+public import TauCeti.KnotTheory.Grid.Commutation.Annulus.Basic
+import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Annulus.Horizontal
+import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Annulus.Vertical
+public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Annulus.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The diagonal coefficient of the commutation chain-map equation

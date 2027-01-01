@@ -13,6 +13,7 @@ import TauCeti.Algebra.BigOperators.Fin.EndpointAverage
 import TauCeti.Analysis.SpecificLimits.MaxOneSubPow
 import TauCeti.Probability.BrownianMotion.QuadraticVariation.PartialIncrement
 import TauCeti.Probability.Cdf
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Temporal midpoints for Brownian motion with a biased clock

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Covariant differentiation and composition of bundle maps

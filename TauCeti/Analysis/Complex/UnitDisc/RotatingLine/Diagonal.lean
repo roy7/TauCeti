@@ -12,6 +12,8 @@ import TauCeti.Analysis.Fredholm.Pi
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
 import TauCeti.LinearAlgebra.Pi.Map
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Pi.Prod
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Cauchy–Riemann operator with a diagonal boundary condition in higher rank

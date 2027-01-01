@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 import TauCeti.NumberTheory.NumberField.Discriminant.OfIntegralBasis
 import Mathlib.LinearAlgebra.FreeModule.Finite.CardQuotient
 import Mathlib.RingTheory.Localization.NormTrace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The index and discriminant of a number-field order

@@ -5,7 +5,7 @@ Authors: Arend Mellendijk, OpenAI Codex
 -/
 module
 
-public import TauCeti.NumberTheory.Divisors
+import TauCeti.NumberTheory.Divisors
 public import Mathlib.NumberTheory.ArithmeticFunction.Misc
 public import Mathlib.Algebra.Order.Field.GeomSum
 public import Mathlib.NumberTheory.PrimeCounting

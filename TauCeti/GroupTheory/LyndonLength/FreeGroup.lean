@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.CyclicallyReduced
-public import TauCeti.GroupTheory.FreeGroup.Reduce
+import TauCeti.GroupTheory.FreeGroup.CyclicallyReduced
+import TauCeti.GroupTheory.FreeGroup.Reduce
 public import TauCeti.GroupTheory.LyndonLength.Separated
 import TauCeti.GroupTheory.FreeGroup.Centralizer
+public import TauCeti.Data.List.CommonPrefix
+public import Mathlib.GroupTheory.FreeGroup.Reduce
 
 /-!
 # Word length on a free group is a free regular Lyndon length function

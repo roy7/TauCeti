@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Cup.Basic
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.UnramifiedClass
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Cup.Basic
+import TauCeti.NumberTheory.LocalField.QuadraticForm.UnramifiedClass
+import TauCeti.FieldTheory.GaloisCohomology.MuTwo.CupNorm
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.Basic
+public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Kummer cup of `2` and the unramified class

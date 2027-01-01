@@ -6,16 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Covering.FundamentalGroupCircle
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
 public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.One
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.HomologyCross
-public import TauCeti.Topology.Homotopy.Homotopic.Translation
+import TauCeti.Topology.Homotopy.Homotopic.Translation
 public import TauCeti.Topology.Instances.AddCircle.Cover
-public import TauCeti.Topology.Instances.AddCircle.Loops
-import Mathlib.Analysis.Convex.PathConnected
+import TauCeti.Topology.Instances.AddCircle.Loops
+public import Mathlib.Analysis.Convex.PathConnected
 import TauCeti.Topology.Homotopy.GenLoop.Homeomorph
 import TauCeti.Topology.MappingSpace.FreeLoop.Basic
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Basic
+import TauCeti.GroupTheory.Abelianization.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # The integral class of a positive circuit of an additive circle

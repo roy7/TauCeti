@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.LocallyFinite.Basic
+import TauCeti.Topology.LocallyFinite.Basic
 public import Mathlib.Topology.Compactness.Compact
 import Mathlib.Topology.Compactness.LocallyFinite
+public import Mathlib.Topology.LocallyFinite
 
 /-!
 # Locally finite projected families

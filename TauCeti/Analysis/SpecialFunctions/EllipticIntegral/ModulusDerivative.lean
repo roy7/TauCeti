@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Elementary
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Elementary
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import TauCeti.Analysis.Calculus.ParametricIntegral.Basic
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Deriv
+public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Legendre
 
 /-!
 # Continuity and derivatives of Legendre's integrals in the modulus

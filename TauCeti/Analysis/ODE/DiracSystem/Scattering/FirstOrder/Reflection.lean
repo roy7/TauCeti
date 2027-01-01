@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Riccati
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Riccati
 public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Reflection.Limit
 import TauCeti.Analysis.ODE.DiracSystem.Scattering.Reflection.Integrable
 import TauCeti.Analysis.Normed.Ring.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.Decay
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Bound
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # First-order approximation of Dirac reflection

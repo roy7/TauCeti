@@ -13,6 +13,9 @@ import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Analysis.Calculus.Sard.EqualDimension
 import TauCeti.Analysis.Normed.Module.FiniteDimension
 import TauCeti.MeasureTheory.Measure.Haar.Unique
+import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.Analysis.Calculus.SecondDerivative
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # Almost every linear perturbation of a function is Morse

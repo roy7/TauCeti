@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
-public import TauCeti.MeasureTheory.Integral.Bind
-public import TauCeti.Probability.Distributions.Semicircle.Moments
-public import TauCeti.Probability.Moments.WeakConvergence
-public import TauCeti.Probability.RandomMatrix.LeadingMoments
+import TauCeti.MeasureTheory.Integral.Bind
+import TauCeti.Probability.Distributions.Semicircle.Moments
+import TauCeti.Probability.Moments.WeakConvergence
+import TauCeti.Probability.RandomMatrix.LeadingMoments
 import TauCeti.MeasureTheory.Integral.Bochner.CauchySchwarz
 import TauCeti.Probability.RandomMatrix.Wigner.Trace.Integrability
+import TauCeti.Probability.RandomMatrix.MomentBounds
+public import TauCeti.Probability.RandomMatrix.Wigner.Basic
+public import TauCeti.Probability.Distributions.Semicircle.LocationScale
+import Mathlib.Combinatorics.Enumerative.DyckWord
+public import Mathlib.Combinatorics.Enumerative.Catalan.Basic
 
 /-!
 # Expected empirical spectral moments and expected semicircle law for Wigner matrices

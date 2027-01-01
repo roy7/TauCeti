@@ -18,6 +18,13 @@ import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern.StiefelWhitney
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.EulerClass
 import TauCeti.Topology.VectorBundle.Riemannian.Existence
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Algebra.Category.ModuleCat.AB
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Monoidal.Mon
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Integral lifts of the second Stiefel–Whitney class of a closed surface

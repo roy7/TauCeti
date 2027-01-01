@@ -10,12 +10,26 @@ public import Mathlib.AlgebraicTopology.Quasicategory.StrictBicategory
 public import Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.PushoutProduct
 public import Mathlib.AlgebraicTopology.SimplicialSet.NerveAdjunction
 public import TauCeti.AlgebraicTopology.Quasicategory.FullyFaithful
-public import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
+import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
 public import TauCeti.AlgebraicTopology.SimplicialSet.HoFunctorIhom
 public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.FunctorCategory
-public import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.Realization
-public import TauCeti.CategoryTheory.Bicategory.Adjunction.Basic
-public import TauCeti.CategoryTheory.Bicategory.CatEnriched
+import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.Realization
+import TauCeti.CategoryTheory.Bicategory.Adjunction.Basic
+import TauCeti.CategoryTheory.Bicategory.CatEnriched
+import TauCeti.AlgebraicTopology.Quasicategory.PointwiseEquivalence
+import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.EssImage
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
+public import Mathlib.CategoryTheory.Bicategory.Adjunction.Basic
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Categorical equivalences of quasicategories

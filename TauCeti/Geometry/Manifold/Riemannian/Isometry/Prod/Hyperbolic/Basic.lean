@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Ricci
-public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Ricci
+import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Curvature
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Isometries of hyperbolic space crossed with a line preserve the tangent splitting

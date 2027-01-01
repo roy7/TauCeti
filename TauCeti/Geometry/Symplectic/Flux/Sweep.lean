@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Flux
+import TauCeti.Geometry.Symplectic.Flux
 public import TauCeti.Geometry.Symplectic.Flux.Hamiltonian
-public import TauCeti.Geometry.Manifold.DeRham.Period
+import TauCeti.Geometry.Manifold.DeRham.Period
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Homotopy
 public import TauCeti.Geometry.Manifold.DeRham.HomologyPeriod
 import TauCeti.Geometry.Manifold.Instances.Icc
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # The flux pairs with a cycle as the area of the cylinder it sweeps

@@ -6,7 +6,7 @@ Authors: Claude Code
 module
 
 public import Mathlib.Order.KrullDimension
-public import TauCeti.Probability.MarkovChain.CouplingFromThePast.Composition
+import TauCeti.Probability.MarkovChain.CouplingFromThePast.Composition
 public import TauCeti.Probability.MarkovChain.CouplingFromThePast.Coalescence
 public import TauCeti.Probability.MarkovChain.Mixing
 import TauCeti.MeasureTheory.MeasurableSpace.Ne

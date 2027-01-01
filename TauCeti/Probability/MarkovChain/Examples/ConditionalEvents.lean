@@ -8,6 +8,16 @@ module
 import Mathlib.Probability.Distributions.Bernoulli
 import TauCeti.Probability.MarkovChain.Filtered.Event
 import TauCeti.Probability.Process.Filtration.Comp
+import Mathlib.Tactic.Positivity.Finset
+import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.Kernel.IonescuTulcea.Traj
+import TauCeti.Probability.Process.PathLaw.FiniteMarginals
+import TauCeti.Probability.Kernel.IonescuTulcea.Maps
+import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.Probability.Process.PathLaw.Filtration
+import TauCeti.Probability.Kernel.Composition.MeasureCompProd
+import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
 
 /-!
 # Boundary cases for conditional event tests of the Markov property

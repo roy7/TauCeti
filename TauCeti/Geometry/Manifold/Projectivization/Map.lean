@@ -8,11 +8,17 @@ module
 public import Mathlib.Geometry.Manifold.Algebra.SMul
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
 public import Mathlib.LinearAlgebra.Projectivization.Action
-public import TauCeti.Geometry.Manifold.Instances.Projectivization
+import TauCeti.Geometry.Manifold.Instances.Projectivization
 public import TauCeti.Geometry.Manifold.Projectivization.MFDeriv
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
 import TauCeti.Geometry.Manifold.Immersion.Differential
+import TauCeti.Analysis.Calculus.ContDiff.FinInsertNth
+import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Maps of projective spaces given in homogeneous coordinates are analytic

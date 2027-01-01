@@ -8,11 +8,13 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 public import Mathlib.AlgebraicGeometry.Morphisms.OpenImmersion
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
-public import TauCeti.CategoryTheory.Monoidal.Grp.Subobject
+import TauCeti.CategoryTheory.Monoidal.Grp.Subobject
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
 import TauCeti.AlgebraicGeometry.Morphisms.OverTensorUnit
+import TauCeti.CategoryTheory.Monoidal.Mon
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-!
 # Open subgroup schemes

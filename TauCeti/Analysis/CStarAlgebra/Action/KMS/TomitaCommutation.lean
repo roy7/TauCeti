@@ -11,6 +11,7 @@ import TauCeti.Analysis.CStarAlgebra.Action.GaussianSmearing
 import TauCeti.Analysis.CStarAlgebra.GNS.Conjugation.Commutant
 import TauCeti.RepresentationTheory.Continuous.Basic
 import TauCeti.RepresentationTheory.Continuous.Unitary.GaussianSmearing
+import TauCeti.Analysis.Complex.RealIdentity
 
 /-!
 # Tomita commutation for KMS states

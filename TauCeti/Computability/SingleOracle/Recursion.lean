@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.SingleOracle.Universal
+import TauCeti.Computability.SingleOracle.Universal
 import TauCeti.Data.PFun.Basic
+public import TauCeti.Computability.SingleOracle.Code
 
 /-!
 # Recursion for oracle programs

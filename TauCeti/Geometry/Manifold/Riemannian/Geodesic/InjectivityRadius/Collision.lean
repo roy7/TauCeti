@@ -5,9 +5,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Distance
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Distance
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Extension
 import TauCeti.Geometry.Manifold.IsManifold.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Length
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
+import TauCeti.Geometry.Manifold.Riemannian.PathELength
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Injectivity radius bounds from geodesic collisions

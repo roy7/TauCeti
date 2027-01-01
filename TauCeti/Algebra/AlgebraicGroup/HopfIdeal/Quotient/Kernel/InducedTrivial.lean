@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Exact
 public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Trivial.Pullback
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.InducedTrivial
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Coinvariants
+import TauCeti.Algebra.HopfAlgebra.Basic
 
 /-!
 # Induction from the kernel of a morphism of affine groups

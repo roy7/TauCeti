@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Chart.Interior
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Chart
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Chart.Interior
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Chart
 public import TauCeti.Geometry.Manifold.Orientation.Interval
-public import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
+import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import Mathlib.Analysis.Calculus.Deriv.Basic
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.CompactSupport
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Chart.Basis
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Canonical oriented interval integration

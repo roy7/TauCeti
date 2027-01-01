@@ -11,8 +11,9 @@ public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 public import TauCeti.Analysis.ODE.RungeKutta.Embedded
 public import TauCeti.Analysis.ODE.RungeKutta.ExplicitEuler
 public import TauCeti.Analysis.ODE.RungeKutta.Implicit.Midpoint
-public import TauCeti.Analysis.ODE.RungeKutta.Invariants
-public import TauCeti.Examples.Analysis.ODE.RungeKutta.AlgebraicStability
+import TauCeti.Analysis.ODE.RungeKutta.Invariants
+import TauCeti.Examples.Analysis.ODE.RungeKutta.AlgebraicStability
+public import TauCeti.Analysis.ODE.RungeKutta.NonlinearStability
 
 /-!
 # Checks for linear and quadratic invariants of Runge–Kutta steps

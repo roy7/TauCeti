@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.ComplexAnalyticSpace.SchemeAnalytification.OpenImmersion
 public import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
 import TauCeti.Geometry.RingedSpace.LocallyRingedSpace.Basic
+import TauCeti.Geometry.ComplexAnalyticSpace.Affine.UniversalProperty
+public import TauCeti.Geometry.ComplexAnalyticSpace.Affine.Scheme
 
 /-!
 # The analytification of an affine complex scheme

@@ -7,13 +7,17 @@ module
 
 public import Mathlib.CategoryTheory.Action.Limits
 public import Mathlib.CategoryTheory.Triangulated.Pretriangulated
-public import TauCeti.CategoryTheory.Action.TrivialOn.Basic
+import TauCeti.CategoryTheory.Action.TrivialOn.Basic
 public import TauCeti.CategoryTheory.Preadditive.Compact.Basic
-public import TauCeti.CategoryTheory.Preadditive.Telescope
-public import TauCeti.RepresentationTheory.Smooth.UnitProOrder
+import TauCeti.CategoryTheory.Preadditive.Telescope
+import TauCeti.RepresentationTheory.Smooth.UnitProOrder
 import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.Algebra.Ring.SquareZero
 import TauCeti.CategoryTheory.Triangulated.Compact.Telescope
+public import Mathlib.CategoryTheory.Galois.ContAction
+public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
+public import TauCeti.Topology.Algebra.Module.FGContinuous.Basic
+public import Mathlib.RingTheory.Jacobson.Radical
 
 /-!
 # Trivial actions, extensions and homotopy colimits

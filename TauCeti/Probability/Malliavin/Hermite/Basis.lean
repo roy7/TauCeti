@@ -9,6 +9,8 @@ public import TauCeti.Probability.Malliavin.Chaos.Basic
 public import TauCeti.Probability.Malliavin.Hermite.Product
 import TauCeti.Probability.Malliavin.Decomposition
 import TauCeti.Topology.Algebra.Module.Span
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.Module.Submodule
 
 /-!
 # The Hermite basis of the Wiener chaoses

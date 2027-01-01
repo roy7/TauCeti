@@ -7,10 +7,12 @@ module
 
 public import Mathlib.RepresentationTheory.FDRep
 public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
-public import TauCeti.RepresentationTheory.Irreducible.PairwiseCommute
+import TauCeti.RepresentationTheory.Irreducible.PairwiseCommute
 import TauCeti.LinearAlgebra.Eigenspace.Split
 import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.Simple.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+public import Mathlib.RepresentationTheory.Irreducible
 
 /-!
 # Commutative groups over fields with enough roots of unity

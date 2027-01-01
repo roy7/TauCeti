@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Basic
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Action
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Basic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Action
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart
+public import TauCeti.Geometry.Symplectic.Floer.Action
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Compactness of pairs of pants with bounded end actions

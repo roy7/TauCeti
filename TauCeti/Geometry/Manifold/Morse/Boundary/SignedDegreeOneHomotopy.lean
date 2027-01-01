@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Boundary.DegreeOneHomotopy
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedChainComplex
 import TauCeti.Data.Set.Card
+import TauCeti.LinearAlgebra.Finsupp.IntMatrixMap
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Integral chain homotopies counting trajectories of index `-1` with signs

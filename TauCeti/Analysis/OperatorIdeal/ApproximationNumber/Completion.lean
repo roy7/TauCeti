@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Completion
+import TauCeti.Analysis.Normed.Operator.Completion
 public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Equivalence
 import TauCeti.Topology.Algebra.LinearMapCompletion
+public import Mathlib.Analysis.Normed.Module.Completion
 
 /-!
 # Approximation numbers of completed operators

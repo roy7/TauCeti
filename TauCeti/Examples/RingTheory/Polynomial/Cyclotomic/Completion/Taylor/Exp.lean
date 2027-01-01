@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Exp
+import Mathlib.Algebra.Order.Floor.Semifield
+public import Mathlib.Basic.FunLike.Basic
+public import Mathlib.Data.Int.Notation
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # The exponential-coordinate Taylor expansion: reference values

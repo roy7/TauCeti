@@ -7,7 +7,9 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 public import TauCeti.Algebra.Category.ModuleCat.SymmetricPower.Basic
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.BaseChange
+import TauCeti.LinearAlgebra.SymmetricAlgebra.BaseChange
+public import TauCeti.Algebra.Bialgebra.SymmetricAlgebra.BaseChange
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Extension of scalars and symmetric powers

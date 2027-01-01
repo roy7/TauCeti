@@ -16,6 +16,9 @@ public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.OneAddSq
 import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Resolvent
 import TauCeti.Analysis.Normed.Operator.Resolvent.Unbounded
 import TauCeti.MeasureTheory.Measure.ResolventTransform.Inversion
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Intertwining
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
 
 /-!
 # The spectral measure of a self-adjoint partial linear map

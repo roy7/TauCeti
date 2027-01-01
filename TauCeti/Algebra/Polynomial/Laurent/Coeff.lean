@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Polynomial.Laurent
 -- Public: `TauCeti.Algebra.MonoidAlgebra.Basic` tags `AddMonoidAlgebra.coeff_natCast_mul` as a
 -- `simp` lemma, and re-exporting it keeps that lemma in the `simp` set of this file's importers.
-public import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.Algebra.MonoidAlgebra.Basic
 
 import TauCeti.Algebra.MonoidAlgebra.Eigenvector
 

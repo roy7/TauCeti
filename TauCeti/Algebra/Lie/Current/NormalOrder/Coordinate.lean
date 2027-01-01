@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.LaurentSeries.Substitution.Schwarzian
 
 import TauCeti.RingTheory.HahnSeries.Addition
 import TauCeti.RingTheory.LaurentSeries.Substitution.MonomialSum
+import TauCeti.Algebra.Category.ModuleCat.Tower.Summation
+import TauCeti.RingTheory.LaurentSeries.Substitution.Lattice
 
 /-!
 # Coordinate changes of normally ordered quadratic modes

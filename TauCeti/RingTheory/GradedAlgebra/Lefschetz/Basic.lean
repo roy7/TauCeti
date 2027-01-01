@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.PerfectPairing.Finite
-public import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.PerfectPairing.Finite
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
 public import TauCeti.RingTheory.GradedAlgebra.PowMul
 import TauCeti.Algebra.BigOperators.AlternatingSum
 import TauCeti.Algebra.DirectSum.IsCompl
 import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
 import TauCeti.LinearAlgebra.LinearMap.Comp
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.PosDef
+public import Mathlib.LinearAlgebra.PerfectPairing.Basic
+public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Lefschetz decomposition and Hodge–Riemann relations

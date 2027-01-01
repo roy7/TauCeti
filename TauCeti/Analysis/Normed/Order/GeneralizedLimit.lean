@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Order.Module.PositiveLinearMap
-public import TauCeti.Analysis.Normed.Order.PositiveLinearMap
+import TauCeti.Analysis.Normed.Order.PositiveLinearMap
 public import TauCeti.Topology.ContinuousMap.Bounded.Normed
 import Mathlib.Algebra.Order.BigOperators.Expect
 import Mathlib.Analysis.SpecificLimits.Basic

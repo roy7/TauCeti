@@ -5,11 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Biproducts
-public import TauCeti.Algebra.Homology.HomologySequenceLemmas
+import TauCeti.Algebra.Category.ModuleCat.Biproducts
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
 public import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Basic
 public import TauCeti.AlgebraicTopology.Cohomology.Relative
 public import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Relative
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Relative.MayerVietoris
+import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Equiv
+import TauCeti.Algebra.Homology.HomologySequenceBiprod
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.Data.Set.Lattice
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The Mayer–Vietoris sequence of two pairs in singular cohomology

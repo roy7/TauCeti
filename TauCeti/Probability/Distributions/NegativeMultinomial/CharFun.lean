@@ -10,6 +10,8 @@ public import TauCeti.Probability.Distributions.Multinomial.Basic
 import TauCeti.Probability.Distributions.Gamma.CharFun
 import TauCeti.Probability.Distributions.Poisson.CharFun
 import TauCeti.MeasureTheory.Integral.Bind
+import TauCeti.Probability.Distributions.Poisson.Measurability
+import TauCeti.Probability.Distributions.Gamma.Basic
 
 /-!
 # Characteristic functions of negative-multinomial laws

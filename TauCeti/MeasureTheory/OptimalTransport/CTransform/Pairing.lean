@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Convex.Subdifferential.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.CTransform.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.Cost.Pairing
+import TauCeti.Data.EReal.Operations
 
 /-!
 # The `c`-transform for the cost induced by a pairing

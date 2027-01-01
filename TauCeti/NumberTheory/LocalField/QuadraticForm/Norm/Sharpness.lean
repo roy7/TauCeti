@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Filtration
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Filtration
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Bimultiplicativity
 
 import TauCeti.NumberTheory.LocalField.QuadraticForm.UnramifiedClass
+public import TauCeti.NumberTheory.LocalField.QuadraticForm.Defect.Basic
+public import TauCeti.NumberTheory.HilbertSymbol.Norm.Subgroup
 
 /-!
 # The sharp depth of quadratic unit norms

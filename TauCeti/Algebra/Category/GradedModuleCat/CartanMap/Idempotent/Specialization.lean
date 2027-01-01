@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ForgetGrading
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Projective.Basic
-public import TauCeti.RepresentationTheory.GrothendieckGroup.ProjectiveBasis
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Projective.Basic
+import TauCeti.RepresentationTheory.GrothendieckGroup.ProjectiveBasis
+public import TauCeti.RingTheory.Idempotents.Primitive.Basic
+public import Mathlib.RingTheory.Idempotents
 
 /-!
 # Forgetting the grading on the idempotent projective basis

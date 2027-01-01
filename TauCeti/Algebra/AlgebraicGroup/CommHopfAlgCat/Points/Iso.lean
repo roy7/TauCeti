@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.CentralPoint
-public import TauCeti.Algebra.Category.Grp.Functor
+import TauCeti.Algebra.Category.Grp.Functor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Morphisms of commutative Hopf algebras from their points

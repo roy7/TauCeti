@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Serre.Aut
+import TauCeti.Combinatorics.Graph.Serre.Reduction
 
 /-!
 # Collapsing a set of edges of a Serre graph

@@ -8,6 +8,9 @@ module
 public import TauCeti.FieldTheory.FunctionField.Belyi.Descent
 import TauCeti.Algebra.Algebra.Equiv
 import TauCeti.FieldTheory.FunctionField.Belyi.FiniteDescent
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Rigid Belyi pairs are defined over their field of moduli

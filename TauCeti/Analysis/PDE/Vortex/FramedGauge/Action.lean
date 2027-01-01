@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Regularity
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.Regularity
+public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Sobolev
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The smooth Sobolev gauges acting on the affine field space

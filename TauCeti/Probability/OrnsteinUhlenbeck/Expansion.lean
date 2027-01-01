@@ -10,6 +10,7 @@ public import TauCeti.Probability.OrnsteinUhlenbeck.Mehler
 import TauCeti.Analysis.Normed.Ring.InfiniteSum
 import TauCeti.Analysis.SpecialFunctions.Exp.Half
 import TauCeti.Analysis.SpecialFunctions.Hermite.Mehler
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Hermite expansion of Mehler's kernel

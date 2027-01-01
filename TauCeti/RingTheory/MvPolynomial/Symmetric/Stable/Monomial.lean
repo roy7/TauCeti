@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.MonomialProduct
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Monomial
+import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Monomial
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Map
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary.Monomial
+public import TauCeti.Combinatorics.Enumerative.Partition.MergeCount
+import TauCeti.LinearAlgebra.Finsupp.VectorSpace
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The monomial symmetric functions and the monomial basis

@@ -5,8 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Wang
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.Wang
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+public import TauCeti.Topology.MappingTorus.Basic
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import TauCeti.Topology.CWComplex.Classical.FiniteCWType
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+public import Mathlib.RingTheory.Noetherian.Defs
 
 /-!
 # Finitely generated homology of a mapping torus

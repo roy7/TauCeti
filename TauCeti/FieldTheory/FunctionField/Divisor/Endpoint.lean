@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Divisor.WeilReciprocity
-public import TauCeti.FieldTheory.FunctionField.Divisor.RatFunc
-public import TauCeti.FieldTheory.FunctionField.Divisor.Normalization
-public import TauCeti.FieldTheory.FunctionField.RiemannRoch.DegreeZero
+import TauCeti.FieldTheory.FunctionField.Divisor.WeilReciprocity
+import TauCeti.FieldTheory.FunctionField.Divisor.RatFunc
+import TauCeti.FieldTheory.FunctionField.Divisor.Normalization
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.DegreeZero
 import TauCeti.FieldTheory.FunctionField.RiemannRoch.RatFunc
+public import TauCeti.FieldTheory.FunctionField.Divisor.Eval
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Normalizing a principal divisor at two places

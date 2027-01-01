@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.MahlerMeasure
-public import TauCeti.Analysis.Polynomial.SupNorm.Basic
-public import TauCeti.Data.Nat.Choose.Central
+import TauCeti.Analysis.Polynomial.MahlerMeasure
+import TauCeti.Analysis.Polynomial.SupNorm.Basic
+import TauCeti.Data.Nat.Choose.Central
 import TauCeti.Analysis.Normed.Module.Basic
+public import Mathlib.Analysis.Polynomial.Norm
 
 /-!
 # The Gelfond bound for polynomial factors

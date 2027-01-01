@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Torus
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
 public import TauCeti.Algebra.AlgebraicGroup.Solvable.Basic
 import TauCeti.Algebra.AlgebraicGroup.Solvable.LieKolchin
-import TauCeti.Algebra.Coalgebra.Comodule.Flag.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.Flag.Basic
 import TauCeti.Algebra.Coalgebra.Subcomodule.Corestrict
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Matrix-entry equations from invariant coordinate lines

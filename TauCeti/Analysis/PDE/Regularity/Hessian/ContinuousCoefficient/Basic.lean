@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Interior
+import TauCeti.Analysis.PDE.Regularity.Hessian.Interior
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
 import TauCeti.Topology.Instances.Matrix
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The interior Calderón–Zygmund estimate for continuous coefficients

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Product
 public import TauCeti.Algebra.Lie.Reductive.Enveloping.Center
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The Harish-Chandra isomorphism of a reductive Lie algebra

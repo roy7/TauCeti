@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.Manifold.Nijenhuis
 import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 import TauCeti.Analysis.Calculus.FDeriv.Prod
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Nijenhuis equations in a product trivialization

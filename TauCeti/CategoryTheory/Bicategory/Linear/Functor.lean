@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
-public import TauCeti.CategoryTheory.Bicategory.Linear.Basic
+import TauCeti.CategoryTheory.Bicategory.Linear.Basic
 public import TauCeti.CategoryTheory.Preadditive.Mat
 
 /-!

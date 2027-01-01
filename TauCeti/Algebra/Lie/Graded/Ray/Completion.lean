@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Graded.CompletedBCHGroup
-public import TauCeti.Algebra.Lie.Graded.Ray.Abelian
+import TauCeti.Algebra.Lie.Graded.Ray.Abelian
+public import TauCeti.Algebra.Lie.Graded.Ray.Basic
 
 /-!
 # Completed BCH subgroups on supported rays

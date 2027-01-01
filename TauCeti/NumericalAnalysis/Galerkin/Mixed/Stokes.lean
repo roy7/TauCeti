@@ -11,6 +11,7 @@ import TauCeti.Analysis.Convex.Uniform.Basic
 import TauCeti.MeasureTheory.Function.L2Space.Integral
 import TauCeti.NumericalAnalysis.Galerkin.DiscreteInfSup
 import TauCeti.NumericalAnalysis.Galerkin.Mixed.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Quasi-optimality for conforming Stokes pairs

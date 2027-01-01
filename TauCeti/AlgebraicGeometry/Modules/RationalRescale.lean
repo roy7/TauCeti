@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.RationalEmbedding
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Defs
 
 /-!
 # Rescaling a rational trivialization of a line bundle

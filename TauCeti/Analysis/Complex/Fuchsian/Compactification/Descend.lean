@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 
 /-!
 # Descent of invariant functions to the compactified quotient

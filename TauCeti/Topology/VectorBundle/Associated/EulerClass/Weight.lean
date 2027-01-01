@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Associated.EulerClass
+import TauCeti.Topology.VectorBundle.Associated.EulerClass
 import TauCeti.LinearAlgebra.Basis.Diagonal
 import TauCeti.RepresentationTheory.Compact.Commutative
+public import TauCeti.AlgebraicTopology.Cohomology.Cup.DegreeTwo
+public import TauCeti.Topology.VectorBundle.Associated.Circle.Character
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Euler classes of associated bundles through weight bases

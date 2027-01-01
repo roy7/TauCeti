@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Algebra.Augmentation
 public import TauCeti.Algebra.Homology.DG.Coalgebra.Cobar.TwistingCochain
-public import TauCeti.Algebra.Module.GradedModule.Quotient
+import TauCeti.Algebra.Module.GradedModule.Quotient
 import TauCeti.LinearAlgebra.TensorAlgebra.Basic
+public import TauCeti.LinearAlgebra.TensorAlgebra.Derivation
 
 /-!
 # The canonical augmentation of the cobar construction

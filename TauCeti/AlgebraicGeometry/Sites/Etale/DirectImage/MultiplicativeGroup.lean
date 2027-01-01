@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Sites.Etale.MultiplicativeGroup
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback
 import TauCeti.AlgebraicGeometry.Sites.Big.Pushforward
 import TauCeti.CategoryTheory.Adjunction.Mates
+import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
 
 /-!
 # Restriction of units and pullback of `𝔾_m` on the small étale site

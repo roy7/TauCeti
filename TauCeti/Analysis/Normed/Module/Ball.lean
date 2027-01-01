@@ -13,7 +13,7 @@ public import Mathlib.Analysis.Normed.Module.Ball.Pointwise
 public import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.LinearAlgebra.AffineSpace.Midpoint
 public import Mathlib.LinearAlgebra.Span.Defs
-public import TauCeti.Analysis.Normed.Module.RCLike.Real
+import TauCeti.Analysis.Normed.Module.RCLike.Real
 import Mathlib.Analysis.Normed.Affine.AddTorsor
 import Mathlib.Tactic.Module
 import Mathlib.Topology.Algebra.Module.Equiv.Basic

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.BaseChange
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Rigidity
+import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Rigidity
 public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
 
 /-!

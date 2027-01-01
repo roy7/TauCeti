@@ -9,7 +9,10 @@ public import TauCeti.Algebra.Homology.DerivedCategory.Homology.In
 public import TauCeti.CategoryTheory.Adjunction.Additive
 public import TauCeti.CategoryTheory.Preadditive.Projective.Internal
 public import TauCeti.Condensed.Light.NullSequence.Projective
-public import TauCeti.Condensed.Light.Solid.Abelian
+import TauCeti.Condensed.Light.Solid.Abelian
+public import TauCeti.Condensed.Light.Solid.Basic
+import TauCeti.Algebra.Homology.DerivedCategory.ExactFunctor
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Light solid objects of the derived category

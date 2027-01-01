@@ -7,15 +7,17 @@ module
 
 public import Mathlib.MeasureTheory.Group.Measure
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
-public import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Pow
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Integrable
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Coordinates
+import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Pow
+import TauCeti.Geometry.Manifold.ContMDiffMap.Integrable
+import TauCeti.Geometry.Manifold.DifferentialOperator.Coordinates
 public import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.Basic
 import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import TauCeti.Algebra.BigOperators.Pi
 import TauCeti.Geometry.Manifold.MFDeriv.Localized
+import TauCeti.Geometry.Manifold.ContMDiffMap.Support
+public import TauCeti.RingTheory.Derivation.Coordinates
 
 /-!
 # The formal transpose of a differential operator

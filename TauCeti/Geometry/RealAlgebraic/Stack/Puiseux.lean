@@ -6,7 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.RealAlgebraic.Stack.Delineation
-public import TauCeti.Analysis.Polynomial.Puiseux.RealRoots
+import TauCeti.Analysis.Polynomial.Puiseux.RealRoots
+import TauCeti.Topology.Algebra.Polynomial.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Analytic.Constructions
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Local delineations from prepared complex splittings

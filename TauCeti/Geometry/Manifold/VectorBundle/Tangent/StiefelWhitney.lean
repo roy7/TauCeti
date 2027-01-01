@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Geometry.Manifold.VectorBundle.Tangent
-public import TauCeti.Topology.VectorBundle.Projectivization.Isomorphism
+import TauCeti.Topology.VectorBundle.Projectivization.Isomorphism
 public import TauCeti.Topology.VectorBundle.Projectivization.StiefelWhitney
-public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
 public import TauCeti.Topology.VectorBundle.Riemannian.WithFiberMetric
 import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Stiefel–Whitney classes of the tangent bundle

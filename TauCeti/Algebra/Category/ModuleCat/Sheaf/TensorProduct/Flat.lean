@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Presheaf.Flat
-public import TauCeti.Algebra.Category.ModuleCat.Presheaf.Projective
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.Flat
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.Projective
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Cover
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Yoneda
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Closed
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Yoneda
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Closed
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Free
 import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.SheafOfModules
 import TauCeti.CategoryTheory.Monoidal.Limits
 import TauCeti.CategoryTheory.Abelian.Exact
+import Mathlib.CategoryTheory.Monoidal.Closed.Braided
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Monoidal
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Flatness of free module sheaves on representables

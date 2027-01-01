@@ -8,6 +8,7 @@ module
 public import TauCeti.Examples.Geometry.Manifold.DeRham.MappingTorus.FiberPeriod
 public import TauCeti.Examples.Geometry.Manifold.DeRham.MappingTorus.FluxTransgression
 public import TauCeti.Geometry.Manifold.DeRham.MappingTorus.PeriodCharacter
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Examples: the period character on the torus

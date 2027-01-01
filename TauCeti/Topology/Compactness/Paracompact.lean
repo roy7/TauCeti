@@ -8,6 +8,7 @@ module
 public import Mathlib.Topology.Compactness.Paracompact
 public import Mathlib.Topology.Homeomorph.Lemmas
 import TauCeti.Topology.Compactness.SigmaCompact
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Paracompactness of regular Lindelöf spaces

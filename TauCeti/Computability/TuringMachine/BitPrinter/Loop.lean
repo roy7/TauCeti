@@ -8,6 +8,8 @@ module
 public import TauCeti.Computability.TuringMachine.BitPrinter.Basic
 import Mathlib.Basic.Finite.Sum
 import Mathlib.Tactic.DeriveFintype
+import TauCeti.Computability.TuringMachine.Emit
+import TauCeti.Computability.TuringMachine.Scan
 
 /-!
 # Indexed loops for bit printers

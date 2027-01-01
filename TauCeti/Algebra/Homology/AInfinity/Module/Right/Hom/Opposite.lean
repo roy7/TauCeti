@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded
-public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Opposite
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Opposite
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Morphisms of left `A∞` modules as morphisms over the opposite algebra

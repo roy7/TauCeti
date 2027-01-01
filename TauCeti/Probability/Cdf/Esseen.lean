@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Stieltjes
-public import TauCeti.Probability.Cdf.Smoothing
+import TauCeti.Probability.Cdf.Smoothing
 import Mathlib.MeasureTheory.Measure.CharacteristicFunction.TaylorExpansion
 import TauCeti.Analysis.Bochner.CharFun.Basic
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Sinc
 import TauCeti.MeasureTheory.Integral.OddSymmetric
 import TauCeti.MeasureTheory.Measure.CharacteristicFunction.Continuity
+public import Mathlib.Probability.CDF
 
 /-!
 # Esseen's smoothing inequality

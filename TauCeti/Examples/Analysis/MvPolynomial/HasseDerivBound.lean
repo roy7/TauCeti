@@ -9,6 +9,10 @@ import Mathlib.Analysis.Complex.Basic
 import TauCeti.Analysis.MvPolynomial.HasseDerivBound
 import TauCeti.Examples.Analysis.Polynomial.HasseDerivBound
 import TauCeti.RingTheory.MvPolynomial.Abv.Taylor
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Examples of bounds on evaluated multivariate Hasse derivatives

@@ -5,7 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGroup.LazardRing.LeadingTerm
+import TauCeti.RingTheory.FormalGroup.LazardRing.LeadingTerm
+import TauCeti.RingTheory.FormalGroup.LazardRing.Polynomial
+public import TauCeti.RingTheory.FormalGroup.LazardRing.Indecomposable
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The generic Lubin–Tate law

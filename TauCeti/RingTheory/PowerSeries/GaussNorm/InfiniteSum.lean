@@ -11,6 +11,9 @@ public import Mathlib.RingTheory.PowerSeries.Restricted
 import Mathlib.Analysis.Normed.Group.Tannery
 import Mathlib.Topology.Algebra.InfiniteSum.Nonarchimedean
 import TauCeti.RingTheory.PowerSeries.GaussNorm
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Infinite sums of restricted power series controlled by the Gauss norm

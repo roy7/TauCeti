@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Valuation.ValuationSubring
-public import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
-public import TauCeti.Analysis.Normed.Ring.WithAbs
+import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
+import TauCeti.Analysis.Normed.Ring.WithAbs
 public import TauCeti.RingTheory.Robba.Amice.Basic
-public import TauCeti.Topology.Algebra.Valued.DiscreteValuationRing
+import TauCeti.Topology.Algebra.Valued.DiscreteValuationRing
 import Mathlib.RingTheory.PowerSeries.Inverse
 import Mathlib.Topology.Algebra.InfiniteSum.Nonarchimedean
 import TauCeti.RingTheory.Robba.OpenDisc
+public import Mathlib.Analysis.Normed.Field.WithAbs
 
 /-!
 # The Amice ring over a discretely valued field is a field

@@ -11,6 +11,8 @@ public import TauCeti.Topology.VectorBundle.Orientation.Basic
 public import TauCeti.Geometry.Manifold.Orientation.OrientedAtlas
 import TauCeti.Topology.VectorBundle.Coordinates
 public import Mathlib.Topology.LocallyConstant.Basic
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Source-indexed orientation lifts

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 public import Mathlib.Analysis.Normed.Module.DoubleDual
-public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Basic
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Basic
 import TauCeti.Analysis.Calculus.ContDiff.Gluing
 import TauCeti.Analysis.Calculus.DifferentialForm.Gradient
 import TauCeti.Analysis.Calculus.DifferentialForm.SimplyConnected
@@ -15,6 +15,7 @@ import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
 import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.SimplyConnected
 import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.TangentLattice
 import TauCeti.Topology.Covering.LiftOn
+public import TauCeti.Geometry.Lie.Exponential.Basic
 
 /-!
 # Exponentials of gradients on the dual of the Lie algebra

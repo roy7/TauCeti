@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.Nef.Pullback
+import TauCeti.AlgebraicGeometry.IntersectionNumber.Nef.Pullback
 public import TauCeti.AlgebraicGeometry.LineBundle.Ample
 import TauCeti.AlgebraicGeometry.Curves.Degree.Criterion
 import TauCeti.AlgebraicGeometry.Curves.Projectivity
@@ -19,6 +19,11 @@ import TauCeti.AlgebraicGeometry.LineBundle.Limit.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.ContractedCurve
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.Nef.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Numerical triviality and nefness under field extension

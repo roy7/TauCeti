@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Bubbling
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.CompactSet
-public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Manifold
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Bubbling
+import TauCeti.Geometry.Symplectic.Floer.Compactness.CompactSet
+import TauCeti.Geometry.Symplectic.Floer.Rescaling.Manifold
 import TauCeti.Analysis.Normed.Module.Ball.Rescale.Basic
 import TauCeti.Geometry.Manifold.ContMDiff.AddSmul
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Integral
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Convergence of Floer solutions rescaled at a bubbling point

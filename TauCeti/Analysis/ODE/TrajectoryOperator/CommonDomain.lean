@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.GraphStep.Coordinates
-public import TauCeti.Analysis.Sobolev.GraphStep.ZeroAtInfty
-public import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Analysis.Sobolev.GraphStep.ZeroAtInfty
+import TauCeti.Analysis.Fredholm.Basic
 public import TauCeti.MeasureTheory.Function.Lp.Operator.LpMultiplication
 import Mathlib.Analysis.InnerProductSpace.Projection.Submodule
 import Mathlib.MeasureTheory.Function.L2Space
@@ -18,6 +18,10 @@ import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Analysis.Calculus.LineDeriv.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The trajectory operator over a common domain

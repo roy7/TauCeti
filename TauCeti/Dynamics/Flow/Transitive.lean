@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Flow.Basic
-public import TauCeti.Dynamics.Transitive
+import TauCeti.Dynamics.Flow.Basic
+import TauCeti.Dynamics.Transitive
+public import Mathlib.Dynamics.Flow
+public import Mathlib.Dynamics.Transitive
+public import Mathlib.GroupTheory.GroupAction.IterateAct
 
 /-!
 # Topologically transitive flows

@@ -12,6 +12,10 @@ import TauCeti.Analysis.Fourier.FinsetSum
 import TauCeti.Analysis.Fourier.Multiplier.Mihlin.Trace
 import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Rectangle.RademacherLocalization
 import TauCeti.Analysis.Normed.Lp.MeasurableSpace
+import TauCeti.Analysis.Fourier.Multiplier.Mihlin.FaceExpansion
+import TauCeti.MeasureTheory.Integral.FaceExpansion
+import TauCeti.Analysis.Fourier.Multiplier.Integral
+import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Randomized localization of Mihlin symbols to Whitney cubes

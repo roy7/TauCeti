@@ -6,13 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.CartanInvolution.RealRank
-public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Basic
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Basic
 public import TauCeti.Algebra.Lie.Killing.CompactIdeal.NoCompactFactors
 import TauCeti.Algebra.Lie.CartanInvolution.Ideal
 import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.RealRank
 import TauCeti.Algebra.Lie.CompactRealForm.Commute
 import TauCeti.Algebra.Lie.Killing.Basic
 import TauCeti.Algebra.Lie.Submodule.Decomposition
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.DedekindDomain.Basic
+import TauCeti.Algebra.Lie.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The real rank and the compact factors

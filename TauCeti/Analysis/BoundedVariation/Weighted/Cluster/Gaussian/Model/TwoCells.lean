@@ -13,6 +13,7 @@ import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.Probability.Distributions.Gaussian.Basic
 import TauCeti.Probability.Distributions.Gaussian.Cdf
 import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The canonical Gaussian model cluster with two cells

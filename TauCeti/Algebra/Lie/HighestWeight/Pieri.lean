@@ -7,6 +7,96 @@ module
 
 public import TauCeti.Algebra.Lie.HighestWeight.Minuscule
 public import TauCeti.Algebra.Lie.HighestWeight.RacahSpeiser
+public import TauCeti.Algebra.Lie.HighestWeight.Tensor
+import TauCeti.LinearAlgebra.RootSystem.Weyl.DominantIntegral
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.DotAction
+public import Mathlib.RingTheory.DedekindDomain.Basic
+public import Mathlib.Algebra.CharP.Invertible
+import TauCeti.Algebra.Lie.HighestWeight.Weyl.Inversion
+import TauCeti.Algebra.Lie.HighestWeight.Weyl.Character
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.FixedPoint
+import TauCeti.Algebra.Lie.HighestWeight.Character
+import TauCeti.LinearAlgebra.RootSystem.Weyl.IntegralDetermination
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.WeylGroup
+import TauCeti.Algebra.Ring.Action.Invariant
+import TauCeti.LinearAlgebra.RootSystem.BraidRelation
+import TauCeti.Algebra.Lie.HighestWeight.Multiplicity
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Character
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Decomposition
+import TauCeti.Data.Finsupp.Sum
+import TauCeti.Data.Multiset.Sort
+import TauCeti.Algebra.Lie.UniversalEnveloping.Subalgebra
+import TauCeti.RingTheory.MvPolynomial.RestrictTotalDegree
+import TauCeti.LinearAlgebra.RootSystem.RankTwo
+import TauCeti.LinearAlgebra.RootSystem.Classification
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+import TauCeti.Algebra.Lie.HighestWeight.Separation
+import TauCeti.Algebra.Lie.Weights.Casimir
+import TauCeti.Algebra.Lie.Weights.Positivity
+import TauCeti.LinearAlgebra.RootSystem.Inversions.DominantChamber
+import TauCeti.LinearAlgebra.RootSystem.FundamentalDomain
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Exchange
+import TauCeti.Algebra.Lie.HighestWeight.Weight.Support
+import TauCeti.Algebra.Lie.HighestWeight.Reflection
+import TauCeti.Algebra.Lie.HighestWeight.Integrable
+import TauCeti.Algebra.Lie.Weights.Integrable
+import TauCeti.LinearAlgebra.RootSystem.Finite.CanonicalBilinear
+import TauCeti.Algebra.Lie.Weights.Exact
+import TauCeti.Algebra.Lie.Weights.WeylInvariance
+import TauCeti.Algebra.Lie.Weights.Reflection
+import TauCeti.LinearAlgebra.Dimension.TensorProduct
+import TauCeti.Algebra.Lie.Submodule.DirectSum
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.Algebra.Lie.HighestWeight.Trivial
+import TauCeti.Algebra.Lie.HighestWeight.Integrability
+import TauCeti.Algebra.Lie.HighestWeight.Module
+import TauCeti.Algebra.Lie.Weights.Diagonalizable
+import TauCeti.Algebra.Lie.Weights.Semisimple
+import TauCeti.Algebra.Lie.DirectSum
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
+import TauCeti.LinearAlgebra.RootSystem.Reduced
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+import TauCeti.Geometry.Convex.Cone.Face.Simplicial
+import TauCeti.Geometry.Convex.Cone.Face.Finite
+import TauCeti.Algebra.Lie.Weights.Killing
+import TauCeti.Algebra.Lie.Sl2.WeightMultiplicity
+import TauCeti.Algebra.Lie.Sl2.Decomposition
+import TauCeti.Algebra.Lie.Sl2.Spectrum
+import TauCeti.Algebra.Lie.Sl2.CompleteReducibility
+import TauCeti.Algebra.Lie.Sl2.Casimir.Basic
+import TauCeti.Algebra.Lie.Sl2.Classification
+import TauCeti.Algebra.Lie.Subalgebra.Top
+import TauCeti.Algebra.Lie.Submodule.Atom
+import TauCeti.Algebra.Lie.Schur
+import TauCeti.Algebra.Lie.Weights.Central
+import TauCeti.Algebra.Lie.Quotient
+import TauCeti.GroupTheory.Coxeter.ExchangeCondition
+import TauCeti.GroupTheory.Coxeter.Dihedral
+import TauCeti.GroupTheory.Coxeter.StrongExchange
+import TauCeti.GroupTheory.Coxeter.Length
+import TauCeti.GroupTheory.Coxeter.Basic
+import TauCeti.GroupTheory.Coxeter.Matrix
+import TauCeti.LinearAlgebra.Reflection
+import TauCeti.RingTheory.Polynomial.Chebyshev.Divisibility
+import TauCeti.RingTheory.Polynomial.Chebyshev.Growth
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
+import TauCeti.Algebra.Lie.Submodule.Finrank
+import TauCeti.LinearAlgebra.Eigenspace.Separation
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import TauCeti.LinearAlgebra.Eigenspace.Semisimple
+import TauCeti.RingTheory.MvPolynomial.RestrictSupport
+import TauCeti.Data.Finsupp.Multiset
+import TauCeti.LinearAlgebra.End.LocallyNilpotent
+import TauCeti.LinearAlgebra.TensorProduct.Decomposition
+import TauCeti.Data.Finsupp.Order
+import TauCeti.Data.Finsupp.MapDomain
+import TauCeti.Algebra.Lie.Basic
+import TauCeti.Algebra.Lie.GeneralLinear.Finrank
+import TauCeti.Algebra.Lie.GeneralLinear.Basic
+import TauCeti.Algebra.Lie.Matrix.Single
+import TauCeti.LinearAlgebra.Dimension.DirectSum
+import TauCeti.Order.SupIndep
 
 /-!
 # The minuscule Pieri rule

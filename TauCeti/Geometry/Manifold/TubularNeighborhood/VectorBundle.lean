@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.TubularNeighborhood.Trivialization
 public import Mathlib.Geometry.Manifold.VectorBundle.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The smooth Euclidean normal bundle

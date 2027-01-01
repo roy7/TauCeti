@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.ZariskisMainTheorem
-public import TauCeti.RingTheory.QuasiFinite.Localization
+import TauCeti.RingTheory.QuasiFinite.Localization
 
 /-!
 # Consequences of Zariski's main theorem

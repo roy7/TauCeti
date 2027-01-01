@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Bigraded.Inversion
-public import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.InternalGrading
+import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.InternalGrading
 import TauCeti.Algebra.Module.GradedModule.Transpose
 import TauCeti.KnotTheory.Grid.Differential.Mirror
 import TauCeti.KnotTheory.Grid.Grading.Mirror
+public import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.Bigraded
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The mirror duality of fully blocked grid homology

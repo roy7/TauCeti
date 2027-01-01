@@ -6,8 +6,10 @@ Authors: Claude
 module
 
 public import Mathlib.MeasureTheory.Measure.Dirac.Basic
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.MvPolynomial
+import TauCeti.MeasureTheory.Constructions.BorelSpace.MvPolynomial
 import TauCeti.MeasureTheory.Measure.Dirac
+public import TauCeti.Algebra.MvPolynomial.SignSets
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 
 /-!
 # Bisection of measures and finite sets by polynomials

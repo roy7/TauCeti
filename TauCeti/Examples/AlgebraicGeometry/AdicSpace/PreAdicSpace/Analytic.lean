@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Analytic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Tests for analytic points of pre-adic spaces

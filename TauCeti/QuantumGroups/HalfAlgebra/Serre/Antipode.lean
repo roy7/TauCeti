@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Symmetrizable
-public import TauCeti.LinearAlgebra.Matrix.Cartan.RootForm
+import TauCeti.LinearAlgebra.Matrix.Cartan.RootForm
 public import TauCeti.QuantumGroups.HalfAlgebra.Serre.Grading
 
 /-!

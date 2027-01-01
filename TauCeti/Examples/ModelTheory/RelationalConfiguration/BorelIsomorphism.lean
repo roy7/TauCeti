@@ -8,6 +8,38 @@ module
 public import Mathlib.Analysis.Real.Cardinality
 public import TauCeti.ModelTheory.RelationalConfiguration.BorelIsomorphism
 public import TauCeti.ModelTheory.Scott.Unary
+public import Mathlib.ModelTheory.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import TauCeti.ModelTheory.RelationalConfiguration.Separation
+import TauCeti.ModelTheory.RelationalConfiguration.BFTree
+import TauCeti.ModelTheory.RelationalConfiguration.ScottHeight
+import TauCeti.ModelTheory.BackAndForth.AllLevels
+import TauCeti.ModelTheory.BackAndForth.ChainLimit
+import TauCeti.ModelTheory.BackAndForth.ExtensionSpectrum
+import TauCeti.MeasureTheory.Constructions.Polish.Perfect
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Perm
+import TauCeti.ModelTheory.BackAndForth.Countable
+import TauCeti.ModelTheory.BackAndForth.Presentation
+import TauCeti.ModelTheory.PartialEquiv
+import TauCeti.ModelTheory.Infinitary.Equiv
+import TauCeti.MeasureTheory.Constructions.Polish.Analytic
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Neighborhood
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Algebra.Group.Subgroup.Ker
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Algebra.Group.Submonoid.Units
+import TauCeti.GroupTheory.GroupAction.FixedPoints
+import TauCeti.Algebra.Group.Prod
+import TauCeti.Data.Fin.Tuple.Basic
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
 
 /-!
 # Examples: Borel isomorphism needs countably many relation symbols

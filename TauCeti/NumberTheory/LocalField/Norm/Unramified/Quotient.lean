@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Norm.Unramified.Basic
+import TauCeti.NumberTheory.LocalField.Norm.Unramified.Basic
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+public import TauCeti.NumberTheory.LocalField.RamificationIndex
+public import TauCeti.RingTheory.Norm.Units
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The norm quotient of an unramified local extension

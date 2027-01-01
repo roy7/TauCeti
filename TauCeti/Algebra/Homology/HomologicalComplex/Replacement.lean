@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomotopyCofiber
+import TauCeti.Algebra.Homology.HomotopyCofiber
 import TauCeti.Algebra.Homology.ComplexShape.Basic
 import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import Mathlib.Algebra.Homology.HomologicalComplexAbelian
+public import Mathlib.Algebra.Homology.QuasiIso
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
+import Mathlib.Data.Set.Finite.Basic
 
 /-!
 # Replacements of complexes by complexes with better terms

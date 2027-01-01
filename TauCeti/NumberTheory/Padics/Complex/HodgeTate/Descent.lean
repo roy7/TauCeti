@@ -15,6 +15,7 @@ import Mathlib.Topology.Algebra.Group.Basic
 import Mathlib.Topology.Algebra.OpenSubgroup
 import TauCeti.FieldTheory.KrullTopology
 import TauCeti.RepresentationTheory.GaloisDescent.Discrete
+import TauCeti.NumberTheory.Padics.Complex.GaloisAction
 
 /-!
 # Galois descent for Hodge–Tate maps and Hodge–Tate jumps

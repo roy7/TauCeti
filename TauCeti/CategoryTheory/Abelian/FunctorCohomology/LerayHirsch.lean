@@ -7,11 +7,13 @@ module
 
 public import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
 public import TauCeti.Algebra.Homology.Ext.LerayHirsch
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Devissage
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Devissage
 
 import Mathlib.Algebra.Category.Grp.AB
 import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.EnoughInjectives
 import TauCeti.CategoryTheory.Abelian.GrothendieckCategory.FunctorCategory
+public import Mathlib.Algebra.Category.Grp.Adjunctions
+public import Mathlib.CategoryTheory.Abelian.FunctorCategory
 
 /-!
 # The Leray–Hirsch theorem for functors

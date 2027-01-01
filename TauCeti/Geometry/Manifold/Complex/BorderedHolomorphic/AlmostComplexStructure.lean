@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.Basic
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 import TauCeti.Geometry.Manifold.Diffeomorph.MaximalAtlas
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The almost complex structure of a Riemann surface with boundary

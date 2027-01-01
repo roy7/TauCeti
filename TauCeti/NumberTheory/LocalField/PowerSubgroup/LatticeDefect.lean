@@ -5,18 +5,28 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.GroupAction.TypeTags
-public import TauCeti.Algebra.Module.Torsion.Snake
+import TauCeti.Algebra.GroupAction.TypeTags
+import TauCeti.Algebra.Module.Torsion.Snake
 public import TauCeti.NumberTheory.LocalField.DeepUnits.Basic
-public import TauCeti.NumberTheory.LocalField.IntegerRing.LatticeDefect
-public import TauCeti.NumberTheory.LocalField.Logarithm
-public import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
+import TauCeti.NumberTheory.LocalField.IntegerRing.LatticeDefect
+import TauCeti.NumberTheory.LocalField.Logarithm
+import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
 public import TauCeti.NumberTheory.LocalField.UnitFiltration.GaloisAction
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.Graded
-public import TauCeti.NumberTheory.LocalField.Units.Decomposition
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.LatticeDefect.Finite
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.LatticeDefect.Trivial
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Graded
+import TauCeti.NumberTheory.LocalField.Units.Decomposition
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.LatticeDefect.Finite
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.LatticeDefect.Trivial
 public import TauCeti.RingTheory.RootsOfUnity.Basic
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.LatticeDefect.Basic
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Ring
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Permutation.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Pow.Basic
+public import TauCeti.NumberTheory.LocalField.GaloisAction
+public import TauCeti.RingTheory.Subring.Torsion
+public import TauCeti.RingTheory.DiscreteValuationRing.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The class of `Lˣ ⧸ (Lˣ)^ℓ` in `G₀(k[Gal(L/K)])`

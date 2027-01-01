@@ -8,13 +8,14 @@ module
 public import Mathlib.Topology.Algebra.ProperAction.Basic
 public import TauCeti.Geometry.Lie.FundamentalVectorField
 public import TauCeti.Geometry.Lie.Subgroup.Embedded
-public import TauCeti.Geometry.Lie.Tangent.Differential
+import TauCeti.Geometry.Lie.Tangent.Differential
 import TauCeti.Geometry.Lie.Subgroup.Embedded.LocalSection
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Geometry.Manifold.GroupAction.TransverseSlice
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.Topology.Algebra.ProperAction.Orbit
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 
 /-!
 # Linear slices of proper actions on Banach manifolds

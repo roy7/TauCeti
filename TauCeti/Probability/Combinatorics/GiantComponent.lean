@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.LargeComponents
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.LargeComponents
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.MeasureTheory.Measure.Real
 public import Mathlib.MeasureTheory.Constructions.SimpleGraph
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
+public import TauCeti.Combinatorics.SimpleGraph.Connectivity.ComponentSize
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The giant component of a random graph from a gap in the component sizes

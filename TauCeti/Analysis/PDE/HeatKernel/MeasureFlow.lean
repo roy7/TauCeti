@@ -13,6 +13,7 @@ import TauCeti.Analysis.PDE.HeatKernel.CauchyPotential.Gaussian
 import TauCeti.Analysis.SpecialFunctions.Integrals.Sqrt.Quadratic
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Probability.Distributions.Gaussian.ChapmanKolmogorov
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The heat flow of a measure and its Duhamel integrands

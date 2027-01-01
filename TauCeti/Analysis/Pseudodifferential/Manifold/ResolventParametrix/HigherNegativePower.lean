@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.ResolventParametrix.ClassicalPower
-public import TauCeti.Analysis.Pseudodifferential.Composition.Division
+import TauCeti.Analysis.Pseudodifferential.Manifold.ResolventParametrix.ClassicalPower
+import TauCeti.Analysis.Pseudodifferential.Composition.Division
 import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.ChartQuantization.DifferentialOperator
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.ChartQuantization.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.Power.Basic
+public import TauCeti.Analysis.Pseudodifferential.Manifold.L2
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 
 /-!
 # From the negative power `A^{-σ}` to `A^{-(σ + 1)}` for an operator of Laplace type

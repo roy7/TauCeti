@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 public import TauCeti.Algebra.Homology.BalancedTor.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Changing the ground ring of `Tor` over a ring

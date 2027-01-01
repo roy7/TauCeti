@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
-public import TauCeti.Algebra.Polynomial.Bivariate.Basic
-public import TauCeti.RingTheory.Ideal.Quotient.Operations
-import Mathlib.RingTheory.Localization.Integral
+import TauCeti.Algebra.Polynomial.Bivariate.Basic
+import TauCeti.RingTheory.Ideal.Quotient.Operations
+public import Mathlib.RingTheory.Localization.Integral
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.Algebra.Polynomial.Bivariate
 
 /-!
 # Naturality of bivariate polynomial evaluation

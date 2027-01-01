@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Lift
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Lift
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Order
 public import TauCeti.Analysis.Complex.RiemannSurface.WeierstrassMap
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Torus
@@ -17,6 +17,12 @@ import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Order
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.RationalFunction
 import TauCeti.Geometry.Manifold.ChartedSpace
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GenericPoint.Basic
+import TauCeti.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+public import Mathlib.Analysis.Convex.Contractible
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # The function field of a complex torus

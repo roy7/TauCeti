@@ -15,6 +15,8 @@ import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Contraction
 import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.HarmonicMeasure
 import Mathlib.Analysis.Convex.Integral
 import Mathlib.Analysis.Convex.SpecificFunctions.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Outer multipliers of Hardy spaces of the upper half-plane

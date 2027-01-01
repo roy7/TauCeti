@@ -14,6 +14,7 @@ import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.LinearAlgebra.Matrix.Spanning
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Span
 import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # Absolute irreducibility of matrix representations

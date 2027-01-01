@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Almost.Elements
-public import TauCeti.RingTheory.Almost.Hom
+import TauCeti.RingTheory.Almost.Elements
+import TauCeti.RingTheory.Almost.Hom
 public import TauCeti.RingTheory.Almost.Monoidal
 
 import all TauCeti.RingTheory.Almost.Module.Basic

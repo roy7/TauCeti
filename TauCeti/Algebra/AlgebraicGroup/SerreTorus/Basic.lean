@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.SerreTorus.CharacterLattice
-public import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.Equivalence
-public import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.EssentialImage
+import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.Equivalence
+import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.EssentialImage
+import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.Faithful
+public import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.Functoriality
 
 /-!
 # The Serre torus of a CM field

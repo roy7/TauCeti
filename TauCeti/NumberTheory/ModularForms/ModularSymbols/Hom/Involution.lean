@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Hom.Gamma1
+import TauCeti.NumberTheory.ModularForms.ModularSymbols.Hom.Gamma1
 import TauCeti.LinearAlgebra.Eigenspace.Separation
 import TauCeti.NumberTheory.HeckeRing.GL2.Sigma0.Action
 import TauCeti.NumberTheory.ModularForms.Conjugate
+public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Hom.Diamond
+public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Hom.Hecke
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # The involution at infinity and the signs of modular symbols

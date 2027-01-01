@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.AdjoinRoot
+import TauCeti.NumberTheory.NumberField.Global.Adeles.AdjoinRoot
 import TauCeti.NumberTheory.NumberField.CMField.Basic
+public import TauCeti.NumberTheory.NumberField.AdjoinRoot
 
 /-!
 # Conjugation and the finite adeles of a CM field obtained by adjoining a root

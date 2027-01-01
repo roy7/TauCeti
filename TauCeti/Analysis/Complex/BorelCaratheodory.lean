@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Complex.BorelCaratheodory
 public import Mathlib.Analysis.Complex.AbsMax
 public import Mathlib.Analysis.Calculus.LogDeriv
-public import TauCeti.Analysis.Complex.Liouville
+import TauCeti.Analysis.Complex.Liouville
 import TauCeti.Analysis.Complex.MeanValue
 import TauCeti.Analysis.Complex.BranchLogRoot
 import TauCeti.Analysis.Convex.SimplyConnected

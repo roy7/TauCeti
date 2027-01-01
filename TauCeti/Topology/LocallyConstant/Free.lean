@@ -11,8 +11,8 @@ public import Mathlib.LinearAlgebra.TensorProduct.Pi
 public import Mathlib.RingTheory.TensorProduct.Free
 public import Mathlib.Topology.Category.Profinite.Nobeling.Induction
 public import Mathlib.Topology.DiscreteQuotient
-public import TauCeti.Topology.DiscreteQuotient
-public import TauCeti.Topology.LocallyConstant.Algebra
+import TauCeti.Topology.DiscreteQuotient
+import TauCeti.Topology.LocallyConstant.Algebra
 
 /-!
 # Locally constant functions on a profinite set form a free module

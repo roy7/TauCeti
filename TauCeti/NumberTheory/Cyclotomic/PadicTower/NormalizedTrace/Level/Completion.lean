@@ -6,8 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.NumberTheory.Cyclotomic.PadicTower.NormalizedTrace.Level.Basic
-public import TauCeti.Analysis.Normed.Field.NormalizedTrace.Galois
+import TauCeti.Analysis.Normed.Field.NormalizedTrace.Galois
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import TauCeti.Analysis.Normed.Field.NormalizedTrace.Basic
+public import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Completion
 
 /-!
 # Bounded normalized traces to finite levels of the completed cyclotomic tower

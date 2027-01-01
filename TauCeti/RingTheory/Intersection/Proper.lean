@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Intersection.Basic
-public import TauCeti.RingTheory.CohenMacaulay.RegularSequence
+import TauCeti.RingTheory.Intersection.Basic
+import TauCeti.RingTheory.CohenMacaulay.RegularSequence
+public import TauCeti.RingTheory.CohenMacaulay.Basic
+import TauCeti.RingTheory.Length
 
 /-!
 # Local intersection multiplicities of products of equations

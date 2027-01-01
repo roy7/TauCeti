@@ -8,11 +8,12 @@ module
 public import Mathlib.Algebra.MvPolynomial.Funext
 public import Mathlib.RingTheory.MvPolynomial.DeterminantalIdeal
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Basic
-public import TauCeti.LinearAlgebra.Matrix.Rank
+import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Basic
+import TauCeti.LinearAlgebra.Matrix.Rank
 public import TauCeti.Topology.Algebra.MvPolynomial.Zariski.Module
-public import TauCeti.Topology.Algebra.MvPolynomial.ZeroLocus
+import TauCeti.Topology.Algebra.MvPolynomial.ZeroLocus
 import TauCeti.LinearAlgebra.Matrix.Rank.Polynomial
+public import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-!
 # Rank bounds are closed conditions

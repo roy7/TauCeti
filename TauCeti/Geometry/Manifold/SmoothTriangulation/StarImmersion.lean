@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Secant
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Secant
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Edgewise
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Edgewise
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Coordinates
 import TauCeti.Analysis.Calculus.Deriv.Slope
 import TauCeti.Analysis.Convex.StdSimplex.Faces
@@ -16,6 +16,10 @@ import TauCeti.Analysis.Calculus.FDeriv.Antilipschitz
 import Mathlib.Analysis.Calculus.Deriv.AffineMap
 import Mathlib.Analysis.Calculus.TangentCone.Real
 import TauCeti.Geometry.Manifold.SmoothTriangulation.Lipschitz.Global
+public import TauCeti.Geometry.Manifold.SmoothTriangulation.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Realization
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
+import TauCeti.Topology.MetricSpace.Antilipschitz.Basic
 
 /-!
 # Star immersions of complexes

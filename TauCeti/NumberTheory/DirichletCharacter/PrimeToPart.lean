@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.ZMod.ExactDivisor
-public import TauCeti.NumberTheory.DirichletCharacter.Conductor
+import TauCeti.NumberTheory.DirichletCharacter.Conductor
+public import Mathlib.NumberTheory.DirichletCharacter.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The prime-to-p part of a Dirichlet character

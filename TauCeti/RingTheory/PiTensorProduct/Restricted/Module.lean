@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.PiTensorProduct.Restricted
+import TauCeti.RingTheory.PiTensorProduct.Basic
 
 /-!
 # The action of a restricted tensor product algebra on a restricted tensor product of modules

@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.SchurHorn
+import TauCeti.Analysis.InnerProductSpace.SchurHorn
+import TauCeti.Analysis.Convex.PermutationOrbit
+public import Mathlib.Analysis.InnerProductSpace.Spectrum
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Davis's lower bound on the change of eigenvalues

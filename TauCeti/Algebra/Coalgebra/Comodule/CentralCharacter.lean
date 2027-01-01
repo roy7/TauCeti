@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
-public import TauCeti.Algebra.Coalgebra.Comodule.Weight.Space
+import TauCeti.Algebra.Coalgebra.Comodule.Weight.Space
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Basic
 import TauCeti.Algebra.Coalgebra.Subcomodule.Convolution
 import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
 import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.RepresentationTheory.Irreducible
+public import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
+public import Mathlib.RingTheory.Coalgebra.Convolution
+public import Mathlib.RingTheory.Coalgebra.GroupLike
 
 /-!
 # The central character of a simple comodule

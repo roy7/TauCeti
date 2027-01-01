@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Topology.Category.TopCat.Sphere
 public import Mathlib.Topology.Compactification.OnePoint.Sphere
-public import TauCeti.Geometry.Sphere.LinearIsometry
-import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import TauCeti.Geometry.Sphere.LinearIsometry
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # The one-point compactification of `ℝ^k` as a sphere with a prescribed basepoint

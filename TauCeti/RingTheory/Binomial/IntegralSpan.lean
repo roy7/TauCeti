@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Binomial
+import TauCeti.RingTheory.Binomial
 public import Mathlib.Algebra.Group.Pointwise.Set.ListOfFn
+public import Mathlib.RingTheory.Binomial
+import TauCeti.Algebra.Ring.Subgroup
 
 /-!
 # Ordered integral spanning for commuting binomial generators

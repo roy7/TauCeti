@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.FibreClass
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.FibreClass
 import TauCeti.LinearAlgebra.Dual.Lemmas
 import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
 import TauCeti.Algebra.Homology.UniversalCoefficient.Basic
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
 import TauCeti.AlgebraicTopology.Singular.MappingTorus.FirstCohomology
 import TauCeti.AlgebraicTopology.Singular.MappingTorus.Torsion
+public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Basic
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
 
 /-!
 # The second cohomology of a surface mapping torus

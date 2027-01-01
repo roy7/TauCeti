@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Classified
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.AffineSubmodule
+import TauCeti.AlgebraicGeometry.Modules.Pullback.AffineSubmodule
 public import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.CompatibleFlags
 public import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.Family
 import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Functor
 import TauCeti.AlgebraicGeometry.Modules.Epi
 import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.Product
 import TauCeti.AlgebraicGeometry.VectorBundle.Epimorphism
+import TauCeti.AlgebraicGeometry.Cover.Open
+import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 
 /-!
 # Morphisms to the flag bundle and nested families of quotients

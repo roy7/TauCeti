@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.Multilinear.Basic
-public import TauCeti.MeasureTheory.Measure.Haar.ContinuousMulEquiv
+import TauCeti.MeasureTheory.Measure.Haar.ContinuousMulEquiv
 public import TauCeti.RepresentationTheory.Automorphic.Bessel.Average
 import TauCeti.MeasureTheory.Integral.Bochner.Multilinear
 

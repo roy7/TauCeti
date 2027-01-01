@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Homotopy
-public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Homotopy
+import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
 import TauCeti.Analysis.Normed.Module.BijectivePerturbation
 import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.UnitFrequency
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Reading
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Closeness to an elliptic family relative to its size

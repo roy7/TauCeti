@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Functor.Basic
 public import Mathlib.CategoryTheory.Limits.Shapes.FunctorToTypes
 public import Mathlib.CategoryTheory.Subfunctor.Equalizer
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Equality locus of relative effective Cartier divisors

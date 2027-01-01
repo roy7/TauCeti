@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Completion
-public import TauCeti.RingTheory.Huber.Pair
+import TauCeti.RingTheory.Huber.Pair
 import TauCeti.Algebra.Ring.Subgroup
 import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Adjoin
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+import TauCeti.Topology.Algebra.Ring.Subring
 
 /-!
 # The plus ring `A_U⁺` of a rational localisation

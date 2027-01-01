@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import TauCeti.Geometry.Manifold.LocallyPlanar
-public import TauCeti.Topology.CWComplex.Regular.OfCells
+import TauCeti.Topology.CWComplex.Regular.OfCells
 public import TauCeti.Topology.TameDisc.Subdivision
 import TauCeti.Topology.TameDisc.Surface
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Regular cell decompositions of compact surfaces

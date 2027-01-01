@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.TorusAutomorphism
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.TorusAutomorphism
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Zeta
 import TauCeti.Dynamics.PeriodicPts.PeriodicPair
 import TauCeti.LinearAlgebra.Matrix.CokernelIndex
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.TorsionLabel.Torus
+public import TauCeti.Dynamics.CatMap
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Zeta
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The orbit-torus counts of the suspension of a linear automorphism of the two-torus

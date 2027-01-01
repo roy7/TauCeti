@@ -8,6 +8,8 @@ module
 public import Mathlib.MeasureTheory.Measure.Typeclasses.NullSingletonClass
 public import TauCeti.Analysis.PositiveDefinite.CircleMoment
 import TauCeti.MeasureTheory.Measure.Real
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Monic orthogonal polynomials on the unit circle

@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Probability.Distributions.ChiSquared.Basic
 public import TauCeti.Probability.Distributions.Gamma.Quantile
-public import TauCeti.Probability.Quantile.Map
+import TauCeti.Probability.Quantile.Map
 public import Mathlib.Topology.Instances.EReal.Lemmas
+import TauCeti.Probability.Distributions.Dirac
 
 /-!
 # Quantiles of chi-squared laws

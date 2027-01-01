@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.Comm
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Comm
 public import TauCeti.Analysis.CStarAlgebra.Quotient
+public import TauCeti.Analysis.CStarAlgebra.MinTensor.Product
 
 /-!
 # Exact C*-algebras

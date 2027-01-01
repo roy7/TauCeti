@@ -13,7 +13,7 @@ public import Mathlib.Algebra.Order.Archimedean.Basic
 -- `Valued` supplies the valuation topology on `K`, `Matrix m m K`, and `GL m K`.
 public import Mathlib.Topology.Algebra.Valued.ValuationTopology
 -- `TauCeti.mem_map_iwahoriOne_iff`, `diagGL_mem_map_iwahoriOne_iff`, and Iwahori conjugation.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Valuation
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Valuation
 public import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 -- `TauCeti.mem_map_iwahoriOne_iff_valued`, `isOpen_map_iwahoriOne`, `isCompact_map_iwahoriOne`.
@@ -26,6 +26,7 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Lift
 import Mathlib.Topology.Compactness.Compact
 -- `Continuous.generalLinearGroup_map`.
 import Mathlib.Topology.Algebra.Group.Matrix
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
 
 /-!
 # Twisted conjugacy in pro-`p` Iwahori double cosets of `GL_m`

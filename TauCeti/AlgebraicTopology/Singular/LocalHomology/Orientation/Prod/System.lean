@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cross.Left
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cross.Left
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Basic
 import TauCeti.AlgebraicTopology.FundamentalGroupoid.CoverGeneration
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Prod
+import TauCeti.Topology.OpenPartialHomeomorph.ClosedBall
 
 /-!
 # The cross product with a fixed local class along a slice of a product

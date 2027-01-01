@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.BinaryQuartic.Projective
 public import TauCeti.GroupTheory.GroupAction.Orbit.Weight
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.ProjectiveImage
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Integral orbit weights of binary quartics

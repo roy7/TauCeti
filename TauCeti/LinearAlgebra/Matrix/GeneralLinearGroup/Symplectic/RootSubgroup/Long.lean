@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Data.Fin.Sum
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
+import TauCeti.LinearAlgebra.SymplecticGroup
 
 /-!
 # Long-root transvection subgroups of the symplectic group

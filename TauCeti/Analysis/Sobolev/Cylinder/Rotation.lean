@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Sobolev.Cylinder.W1p
 import TauCeti.Algebra.Order.Floor.Ring
 import TauCeti.MeasureTheory.Measure.AddCircle
+import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
 
 /-!
 # Rotation of the cylinder acts isometrically on `W^{1,p}`

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Excision
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Excision
 public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
 import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Manifold
 import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Corner
 import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Rigid
+public import TauCeti.AlgebraicTopology.Singular.Cubical.ChainComplex
+public import Mathlib.Topology.Category.TopPair
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Algebra.Homology.HomologicalComplexLimits
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The injectivity condition of homotopy uniqueness for the continuation spaces

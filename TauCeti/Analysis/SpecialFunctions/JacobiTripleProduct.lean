@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.SpecialFunctions.QPochhammer
 import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Theta.Basic
 import TauCeti.Data.Int.MulPred
+import TauCeti.Analysis.Normed.Ring.Basic
+import TauCeti.Algebra.Ring.Parity
 
 /-!
 # Jacobi's triple product identity

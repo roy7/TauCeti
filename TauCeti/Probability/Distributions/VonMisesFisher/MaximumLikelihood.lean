@@ -9,6 +9,8 @@ public import TauCeti.Probability.Distributions.VonMisesFisher.Moments
 import TauCeti.Probability.Distributions.VonMisesFisher.PDF
 import TauCeti.Analysis.Normed.MulAction
 import TauCeti.Statistics.ExponentialFamily.MaximumLikelihood
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Maximum likelihood for the von Mises–Fisher law

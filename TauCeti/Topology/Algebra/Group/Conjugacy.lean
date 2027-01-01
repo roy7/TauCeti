@@ -11,6 +11,7 @@ public import Mathlib.Topology.Algebra.Group.Basic
 public import Mathlib.Topology.Compactness.Compact
 public import TauCeti.GroupTheory.Coset.Conjugacy.Orbit
 public import TauCeti.GroupTheory.Subgroup.NormalizerOrbit
+import TauCeti.GroupTheory.GroupAction.ConjAct
 
 /-!
 # Conjugacy in topological groups

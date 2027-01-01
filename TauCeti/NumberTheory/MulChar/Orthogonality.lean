@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coset.Fiber
-public import TauCeti.GroupTheory.FiniteAbelian.CharacterOrthogonality
-public import TauCeti.NumberTheory.MulChar.Basic
-public import TauCeti.NumberTheory.MulChar.Duality
+import TauCeti.GroupTheory.Coset.Fiber
+import TauCeti.GroupTheory.FiniteAbelian.CharacterOrthogonality
+import TauCeti.NumberTheory.MulChar.Basic
+import TauCeti.NumberTheory.MulChar.Duality
 import TauCeti.Algebra.Group.Units.PowEq
 import TauCeti.RingTheory.RootsOfUnity.Basic
+public import Mathlib.NumberTheory.MulChar.Basic
+public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 
 /-!
 # Orthogonality relations for multiplicative characters

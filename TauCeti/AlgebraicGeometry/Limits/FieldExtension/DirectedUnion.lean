@@ -7,9 +7,12 @@ module
 
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 public import TauCeti.Algebra.Category.Ring.DirectedUnion
-public import TauCeti.AlgebraicGeometry.Limits.Descent
+import TauCeti.AlgebraicGeometry.Limits.Descent
 import Mathlib.AlgebraicGeometry.Noetherian
 import TauCeti.FieldTheory.IntermediateField.Inclusion
+public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
+import Mathlib.AlgebraicGeometry.QuasiAffine
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Field extensions as directed unions of intermediate fields

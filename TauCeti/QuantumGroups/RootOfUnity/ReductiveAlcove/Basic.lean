@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.RootOfUnity.LevelAlcove
-public import TauCeti.LinearAlgebra.RootSystem.Opposition.Basic
+import TauCeti.QuantumGroups.RootOfUnity.LevelAlcove
+import TauCeti.LinearAlgebra.RootSystem.Opposition.Basic
 import TauCeti.LinearAlgebra.RootSystem.CorootKer
 import TauCeti.LinearAlgebra.RootSystem.Reduced
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector.Parabolic
+public import TauCeti.QuantumGroups.RootOfUnity.Alcove.Basic
+public import TauCeti.QuantumGroups.RootOfUnity.LevelPairing.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Alcove
 
 /-!
 # The level-`ℓ` alcove of a reductive root datum

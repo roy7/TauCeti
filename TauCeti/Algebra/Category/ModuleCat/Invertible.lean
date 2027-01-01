@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PicardGroup
-public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
+import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Monoidal
 public import TauCeti.CategoryTheory.Monoidal.InvertibleObject
-public import TauCeti.CategoryTheory.Skeletal
+import TauCeti.CategoryTheory.Skeletal
+public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-!
 # The category of invertible modules over a commutative ring

@@ -8,8 +8,12 @@ module
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
-public import TauCeti.Combinatorics.ElectricalNetwork.HittingTime
+import TauCeti.Combinatorics.ElectricalNetwork.HittingTime
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.EscapeProbability
+import TauCeti.Combinatorics.ElectricalNetwork.CommuteTime
+import TauCeti.Combinatorics.ElectricalNetwork.ResistanceMetric
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Mean hitting times from voltages and effective resistances

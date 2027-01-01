@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Sliding.Basic
-public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Opposite.Square
+import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Opposite.Square
+public import Mathlib.CategoryTheory.Bicategory.Adjunction.Mate
 
 /-!
 # Pasting companion and conjoint slides

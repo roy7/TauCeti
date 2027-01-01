@@ -11,6 +11,8 @@ import TauCeti.NumberTheory.ModularForms.ThetaLift.PointDatum.Action
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar.Unimodular
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.TameModulus
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Level.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
 
 /-!
 # The transposed lifts (descents) of the triangles of the theta chain

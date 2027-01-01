@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Torus
-public import TauCeti.Topology.ContinuousMap.Pi
-public import TauCeti.Topology.FiberBundle.Associated.BaseMap
+import TauCeti.Topology.ContinuousMap.Pi
+import TauCeti.Topology.FiberBundle.Associated.BaseMap
 public import TauCeti.Topology.FiberBundle.Associated.FiberInclusion
 public import TauCeti.Topology.FiberBundle.Associated.TrivialAction
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The finite Borel constructions of a torus space

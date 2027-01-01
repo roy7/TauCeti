@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.Sympathetic.Perfectoid.Basic
+import TauCeti.Analysis.Normed.Algebra.Sympathetic.Perfectoid.Basic
 public import TauCeti.Analysis.Normed.Algebra.Sympathetic.VectorSpace
+public import TauCeti.RingTheory.Perfectoid.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Reduction to a perfectoid base field

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KGroup.Prod
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Ring
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KGroup.Prod
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Ring
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KGroup.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Checks for the K-groups of a ring

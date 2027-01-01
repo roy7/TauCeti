@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.Action
-public import TauCeti.Geometry.Diffeomorphism.Inversion
-public import TauCeti.Topology.Algebra.GroupAction.Orbit.Trivialization
+import TauCeti.Geometry.Diffeomorphism.Inversion
+import TauCeti.Topology.Algebra.GroupAction.Orbit.Trivialization
+import TauCeti.Geometry.Diffeomorphism.Composition
+public import TauCeti.Geometry.Diffeomorphism.Topology
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Evaluation on the diffeomorphism group of a compact Lie group

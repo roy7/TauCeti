@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LaurentSeries.Puiseux.AlgClosure
-public import TauCeti.RingTheory.LaurentSeries.Puiseux.Uniformizer
-public import TauCeti.RingTheory.LaurentSeries.Substitution.Basic
+import TauCeti.RingTheory.LaurentSeries.Puiseux.AlgClosure
+import TauCeti.RingTheory.LaurentSeries.Puiseux.Uniformizer
+import TauCeti.RingTheory.LaurentSeries.Substitution.Basic
+public import TauCeti.RingTheory.LaurentSeries.Substitution.Coordinate
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Parameter changes act trivially on the Galois group of `K⸨X⸩`

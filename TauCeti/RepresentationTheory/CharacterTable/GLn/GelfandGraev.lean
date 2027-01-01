@@ -23,6 +23,7 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
 import Mathlib.FieldTheory.Finite.Basic
 -- Non-public: `CharP.char_is_prime` is the primality of the characteristic of `F`.
 import Mathlib.Algebra.CharP.Lemmas
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Gelfand–Graev representation of `GLₙ₊₁(F)`

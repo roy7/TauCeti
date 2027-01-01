@@ -8,7 +8,8 @@ module
 public import TauCeti.Algebra.Vertex.CTwo.Algebra
 public import TauCeti.Algebra.Vertex.Commutative
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
-import TauCeti.LinearAlgebra.LinearMap.Ker
+public import TauCeti.LinearAlgebra.LinearMap.Ker
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The `C₂`-algebra of a commutative vertex algebra

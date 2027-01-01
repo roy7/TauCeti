@@ -5,15 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.MayerVietoris
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Euclidean.Duality
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Manifold
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.MayerVietoris
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Euclidean.Duality
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Manifold
 public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.ModTwo.Coefficients
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.ModTwo.Coefficients
 
 import TauCeti.CategoryTheory.Linear.Int
 import TauCeti.Geometry.Manifold.ModelTransport.Finrank
+public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Basic
+import TauCeti.Geometry.Manifold.MayerVietoris
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import Mathlib.RingTheory.PicardGroup
+public import Mathlib.GroupTheory.Torsion
 
 /-!
 # Poincaré duality for manifolds with a fundamental class

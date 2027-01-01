@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Determinant
-public import TauCeti.Algebra.Module.LinearMap.Index
-public import TauCeti.LinearAlgebra.LinearEquiv.Basic
+import TauCeti.Algebra.Module.LinearMap.Index
+import TauCeti.LinearAlgebra.LinearEquiv.Basic
 public import TauCeti.LinearAlgebra.Prod.FstProdCoprod
 public import TauCeti.NumberTheory.ModularForms.VectorValued.ExponentShiftSchurObstruction.Coefficients
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The finite Schur block of a shifted principal part

@@ -10,6 +10,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroOne.Basic
 import TauCeti.Geometry.Manifold.Instances.OnePoint.LineBundle
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import Mathlib.Tactic.Ring
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Examples: the native `(0,1)`-range bundle

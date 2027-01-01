@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.FreeLoopTwist
+import TauCeti.AlgebraicTopology.DGLocalSystem.FreeLoopTwist
 public import TauCeti.Topology.Homotopy.Monodromy.SignCharacter
+public import TauCeti.AlgebraicTopology.DGLocalSystem.RankOne
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The sign local system of a covering as a rank-one DG local system

@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.Lie.Weights.FormalCharacter
 import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
+import TauCeti.Algebra.Lie.Submodule.Finrank
+import TauCeti.LinearAlgebra.Basis.Diagonal
+import TauCeti.LinearAlgebra.Basis.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Formal characters from a weight basis

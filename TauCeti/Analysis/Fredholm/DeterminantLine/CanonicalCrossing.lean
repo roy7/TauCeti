@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fredholm.DeterminantLine.AlmostComplex
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Crossing
+import TauCeti.Analysis.Fredholm.DeterminantLine.Crossing
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Calculus.Deriv.Mul
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The canonical orientation across a regular crossing

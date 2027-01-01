@@ -10,6 +10,7 @@ public import TauCeti.Probability.Martingale.Difference.Matrix
 import TauCeti.MeasureTheory.Function.Lp.Iterated
 import TauCeti.MeasureTheory.Function.LpSeminorm.Count
 import TauCeti.Probability.Martingale.TypeCotype.Duality
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Martingale type and cotype bounds for difference matrices

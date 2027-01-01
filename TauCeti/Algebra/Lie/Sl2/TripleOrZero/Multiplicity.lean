@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.Multiplicity
+import TauCeti.Algebra.Lie.Sl2.Multiplicity
 public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Basic
 import TauCeti.Algebra.Lie.Sl2.TripleOrZero.EigenspaceMap
 import TauCeti.LinearAlgebra.Eigenspace.ZeroEndomorphism
+public import TauCeti.Algebra.Lie.Multiplicity
+public import TauCeti.Algebra.Lie.Sl2.Standard
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The graded multiplicities of a module restricted along a triple

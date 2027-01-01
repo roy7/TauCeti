@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedForm.Basic
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.MaximalAccretive
+import TauCeti.LinearAlgebra.LinearPMap.SmulSub
 
 /-!
 # The maximal accretive operator of an accretive form

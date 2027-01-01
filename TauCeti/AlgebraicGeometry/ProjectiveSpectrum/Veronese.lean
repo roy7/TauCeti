@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.BaseChange
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.BaseChange
 public import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Veronese
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.FiniteSet
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
 
 /-!
 # The projective spectrum of a Veronese subalgebra

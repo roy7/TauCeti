@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.ResidueCorrespondence
-public import TauCeti.NumberTheory.LocalField.Teichmuller
+import TauCeti.NumberTheory.LocalField.Teichmuller
 public import Mathlib.RingTheory.Frobenius
 import TauCeti.Algebra.Ring.Frobenius.Lift
 import TauCeti.FieldTheory.Galois.Cyclic
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+public import TauCeti.NumberTheory.LocalField.Henselian
+public import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Frobenius in unramified local fields

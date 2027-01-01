@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.Complex.Orientation
 import Mathlib.Tactic.TypeStar
 import TauCeti.Geometry.Manifold.Complex.Orientation.Determinant
 import TauCeti.Topology.Algebra.Module.Determinant
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Orientation of the integral linear action on a complex torus

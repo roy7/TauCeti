@@ -8,6 +8,44 @@ module
 public import TauCeti.Dynamics.Billiard.ConvexTable.CosCoordinates
 public import TauCeti.Dynamics.Billiard.ConvexTable.Exit
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.InverseDeriv
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.Dynamics.Billiard.ConvexTable.MonotoneTwist
+import TauCeti.Dynamics.TwistMap.FiberConj
+import TauCeti.Dynamics.TwistMap.OpenStrip.Deck
+import TauCeti.Dynamics.Circle.RotationNumber.Comparison
+import TauCeti.Dynamics.Circle.RotationNumber.Displacement
+import TauCeti.Dynamics.Billiard.GeneratingFunction
+import TauCeti.Dynamics.Billiard.Continuous
+import TauCeti.Dynamics.Rotation.Orbit
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.NegCos
+import TauCeti.LinearAlgebra.BilinearForm.PolarizationForm
+import TauCeti.Analysis.InnerProductSpace.TwoDim
+import TauCeti.Analysis.Calculus.DifferentialForm.Const
+import TauCeti.Analysis.Calculus.DifferentialForm.Basic
+import TauCeti.Analysis.Normed.Module.Alternating.Wedge
+import TauCeti.Analysis.Normed.Module.Alternating.Curry
+import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Assoc
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+import TauCeti.Geometry.Sphere.Circle
+import TauCeti.Geometry.Sphere.LinearIsometry
+import TauCeti.Analysis.InnerProductSpace.Reflection
+import TauCeti.Analysis.Normed.Module.Ball.Action
+import TauCeti.Topology.LocallyConnected
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import TauCeti.Analysis.Complex.Circle.Basic
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import TauCeti.Analysis.Normed.Algebra.NoSmallSubgroups
+import TauCeti.LinearAlgebra.BilinearForm.Isometry
+import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
+import TauCeti.LinearAlgebra.Matrix.Alternating.Basic
+import TauCeti.LinearAlgebra.Matrix.IdealEntries
+import TauCeti.Topology.Algebra.ProperAction.Basic
+import TauCeti.Topology.Maps.Proper.Basic
+import TauCeti.Algebra.Ring.Invertible
+import TauCeti.Data.Fin.SuccAbove
+import TauCeti.LinearAlgebra.Determinant.Prod
+import TauCeti.Algebra.Ring.Units
+import TauCeti.Data.Fin.Basic
 
 /-!
 # The billiard map in the coordinates `(s, v)`: checks

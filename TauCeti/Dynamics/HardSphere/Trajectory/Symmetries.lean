@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Dynamics.HardSphere.Trajectory.Basic
 import TauCeti.Dynamics.HardSphere.Configurations.Contact.SignedScatter
+import TauCeti.Topology.Codiscrete
 
 /-!
 # Symmetries of hard-sphere trajectories

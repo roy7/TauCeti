@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.Unit
-public import TauCeti.AlgebraicGeometry.Modules.Sections
+import TauCeti.AlgebraicGeometry.Modules.Sections
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The graded map from a graded algebra to the direct images of its twisting sheaves

@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundlePushforward.Complex
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.ComplexLinear.Density
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Pushforward
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundlePushforward.Complex
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.ComplexLinear.Density
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Pushforward
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundlePushforward
+public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Pushforward
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet
+public import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM.Complex
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.CompactSupport
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The complex wave front set of a pushforward of densities with values in a complex bundle

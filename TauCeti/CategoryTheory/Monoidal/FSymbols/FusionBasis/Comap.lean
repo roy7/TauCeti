@@ -7,6 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Extraction
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Transport
+import Mathlib.CategoryTheory.HomCongr
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Relabeling fusion bases

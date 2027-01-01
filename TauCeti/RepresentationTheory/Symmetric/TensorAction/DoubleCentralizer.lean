@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Basic
-public import TauCeti.RepresentationTheory.AsAlgebraHom
+import TauCeti.RepresentationTheory.AsAlgebraHom
 
 /-!
 # The tensor bicentralizer in the faithful range

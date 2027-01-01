@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.PushforwardContinuous
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Exactness
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Exactness
 import TauCeti.CategoryTheory.Sites.Continuous
 import TauCeti.CategoryTheory.Sites.LocallyBijective
 

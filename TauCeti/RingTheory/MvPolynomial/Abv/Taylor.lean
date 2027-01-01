@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
-public import TauCeti.RingTheory.MvPolynomial.Abv.Eval
+import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
+import TauCeti.RingTheory.MvPolynomial.Abv.Eval
 public import TauCeti.RingTheory.MvPolynomial.WeightedIndex
 
 import TauCeti.Algebra.MvPolynomial.Degrees
+import TauCeti.RingTheory.MvPolynomial.HasseDeriv.Taylor
+public import Mathlib.Analysis.Normed.Ring.WithAbs
+import TauCeti.Data.Finsupp.Interval
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The value of a polynomial at one absolute value

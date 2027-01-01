@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.Periodic.Norm
+import TauCeti.LowDimTopology.Heegaard.Periodic.Norm
 public import TauCeti.LowDimTopology.Heegaard.Triple.SpincAdmissibility
+import TauCeti.Analysis.Normed.Group.LatticeBound
+public import Mathlib.Analysis.Normed.Ring.Lemmas
 
 /-!
 # Admissibility of Heegaard triples from norms on doubly periodic domains

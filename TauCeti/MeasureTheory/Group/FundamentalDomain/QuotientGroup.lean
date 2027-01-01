@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Group.FundamentalDomain
-public import TauCeti.MeasureTheory.Group.QuotientGroup
+import TauCeti.MeasureTheory.Group.QuotientGroup
 import TauCeti.MeasureTheory.Function.LusinN.Basic
 
 /-!

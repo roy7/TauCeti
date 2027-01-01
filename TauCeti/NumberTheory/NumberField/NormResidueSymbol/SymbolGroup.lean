@@ -11,6 +11,10 @@ public import TauCeti.RingTheory.MilnorK.Sign
 import TauCeti.NumberTheory.HilbertSymbol.SymbolGroup
 import TauCeti.NumberTheory.NumberField.NormResidueSymbol.ProductFormula
 import TauCeti.NumberTheory.NumberField.NormResidueSymbol.Quadratic
+import TauCeti.NumberTheory.QuadraticForm.Global.ArchimedeanSymbol
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Reciprocity on `K₂` of a number field

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.RamificationInertia.Unramified
-public import TauCeti.NumberTheory.NumberField.Discriminant.Relative
-public import TauCeti.RingTheory.DedekindDomain.Discriminant.Ramification
+import TauCeti.NumberTheory.NumberField.Discriminant.Relative
+import TauCeti.RingTheory.DedekindDomain.Discriminant.Ramification
+public import TauCeti.RingTheory.DedekindDomain.Discriminant.Basic
 
 /-!
 # Ramification and relative discriminants of number fields

@@ -7,10 +7,12 @@ module
 
 public import Mathlib.AlgebraicGeometry.Birational.Dominant
 public import Mathlib.AlgebraicGeometry.Noetherian
-public import TauCeti.AlgebraicGeometry.Birational.RationalMap.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Composition
+import TauCeti.AlgebraicGeometry.Birational.RationalMap.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Modification.Composition
 public import TauCeti.AlgebraicGeometry.Morphisms.Modification.GraphClosure
 public import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 
 /-!
 # The graph of a rational map

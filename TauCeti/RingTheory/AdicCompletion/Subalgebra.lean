@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Finite
+import TauCeti.RingTheory.AdicCompletion.Finite
+public import Mathlib.RingTheory.AdicCompletion.Basic
 
 /-!
 # Adic separatedness of subalgebras

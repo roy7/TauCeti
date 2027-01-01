@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Measure.Units.WeightIntegral
-public import TauCeti.Topology.Algebra.Group.Compact.FiniteOrderCharacter
+import TauCeti.Topology.Algebra.Group.Compact.FiniteOrderCharacter
 import Mathlib.NumberTheory.Padics.Complex
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Uniqueness of interpolation at finite-order weights

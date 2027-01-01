@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.NormTwoShell.Reindex
-public import TauCeti.LinearAlgebra.WeightedCycle.Family.SignedPerm
+import TauCeti.LinearAlgebra.WeightedCycle.Family.SignedPerm
+public import TauCeti.GroupTheory.Perm.Cycle.Coeff
+import TauCeti.GroupTheory.Perm.SumCongr
+import TauCeti.GroupTheory.Perm.Cycle.Enumeration
+public import Mathlib.LinearAlgebra.FixedSubmodule
 
 /-!
 # The integral fixed basis of a pinned diagram action

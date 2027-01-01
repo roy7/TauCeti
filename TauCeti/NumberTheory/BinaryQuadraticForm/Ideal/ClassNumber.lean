@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.PicEquivalence
+import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.PicEquivalence
 public import TauCeti.NumberTheory.BinaryQuadraticForm.PrimitiveReduced
 public import Mathlib.NumberTheory.NumberField.ClassNumber
 public import Mathlib.RingTheory.UniqueFactorizationDomain.Defs
-public import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.OrderOfConductor
+import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.OrderOfConductor
 public import TauCeti.NumberTheory.QuadraticOrder.ComplexEmbedding
 public import Mathlib.RingTheory.PicardGroup
 import TauCeti.RingTheory.PicardGroup.BaseChange
@@ -21,6 +21,10 @@ import TauCeti.NumberTheory.NumberField.ClassNumber.RingEquiv
 import TauCeti.NumberTheory.NumberField.Global.Orders.Maximal
 import TauCeti.NumberTheory.QuadraticOrder.Embedding
 import TauCeti.NumberTheory.QuadraticOrder.NormOne
+public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Class
+import TauCeti.NumberTheory.FundamentalDiscriminant
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.Algebra.Ring.IsFormallyReal
 
 /-!
 # Class numbers of imaginary quadratic orders from reduced forms

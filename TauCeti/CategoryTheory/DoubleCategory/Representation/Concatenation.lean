@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Representation.Bicategory
-public import TauCeti.CategoryTheory.DoubleCategory.Globular.Pasting
+import TauCeti.CategoryTheory.DoubleCategory.Globular.Pasting
 public import Mathlib.CategoryTheory.Whiskering
 
 /-!

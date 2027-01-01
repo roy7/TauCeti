@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.BetaNegativeBinomial.Cdf
-public import TauCeti.Probability.Quantile.Discrete
+import TauCeti.Probability.Distributions.BetaNegativeBinomial.Cdf
+import TauCeti.Probability.Quantile.Discrete
+public import TauCeti.Probability.Distributions.BetaNegativeBinomial.Basic
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of beta-negative-binomial laws

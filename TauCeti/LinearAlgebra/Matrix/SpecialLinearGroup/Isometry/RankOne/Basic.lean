@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Map
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.GraphAutomorphism
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Normalizer
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Basic
 
 /-!
 # The diagonal torus and Weyl representative of the rank-one unitary group

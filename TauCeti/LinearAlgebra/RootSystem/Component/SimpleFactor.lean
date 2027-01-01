@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Balanced.Finite
-public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Basic
-public import TauCeti.LinearAlgebra.RootSystem.Component.Base
+import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Basic
+import TauCeti.LinearAlgebra.RootSystem.Component.Base
 public import TauCeti.LinearAlgebra.RootSystem.Symmetrizer
 import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Positive
 import TauCeti.LinearAlgebra.RootSystem.RootSpan
+public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Balanced.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Component.Pairing
 
 /-!
 # The simple factors of a root pairing over a field

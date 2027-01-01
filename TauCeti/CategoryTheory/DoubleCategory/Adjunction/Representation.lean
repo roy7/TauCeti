@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Right.Basic
-public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Left.Representation
-public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Vertical.Basic
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Right.Basic
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Left.Representation
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Vertical.Basic
 public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Globular
 public import TauCeti.CategoryTheory.DoubleCategory.Implicit.CellEquiv
 public import TauCeti.CategoryTheory.DoubleCategory.Representation.Reduction

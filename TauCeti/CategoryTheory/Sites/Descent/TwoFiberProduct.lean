@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Sites.Descent.IsStack
 public import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct
-public import TauCeti.CategoryTheory.Sites.Descent.DescentData
+import TauCeti.CategoryTheory.Sites.Descent.DescentData
 
 /-!
 # The 2-fiber product of stacks

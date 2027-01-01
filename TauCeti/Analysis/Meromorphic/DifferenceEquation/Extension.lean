@@ -8,8 +8,9 @@ module
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.EndpointCharts
 public import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 public import TauCeti.Data.Matrix.Basic
-public import TauCeti.Analysis.Meromorphic.DifferenceEquation.Dilation
+import TauCeti.Analysis.Meromorphic.DifferenceEquation.Dilation
 import TauCeti.Order.Filter.Germ.Matrix
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Meromorphic extension of local horizontal q-difference maps

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.Hecke.Reverse
+import TauCeti.GroupTheory.Coxeter.Hecke.Reverse
 import TauCeti.GroupTheory.Coxeter.Artin
 import TauCeti.GroupTheory.Coxeter.Length
+public import TauCeti.GroupTheory.Coxeter.Hecke.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The bar involution of an Iwahori–Hecke algebra

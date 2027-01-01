@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
-public import TauCeti.Analysis.Calculus.ContinuousMap.Basic
-public import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
+import TauCeti.Analysis.Calculus.ContinuousMap.Basic
+import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
 import TauCeti.Analysis.Calculus.ContinuousMap.Parameter
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Smooth parameter dependence for autonomous ODEs

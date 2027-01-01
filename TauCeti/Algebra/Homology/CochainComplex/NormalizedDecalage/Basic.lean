@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Homology.QuasiIso
 public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.Algebra.Regular.SMul
-public import TauCeti.Algebra.Homology.AddCommGrpCat.Basic
+import TauCeti.Algebra.Homology.AddCommGrpCat.Basic
+public import Mathlib.Algebra.Category.Grp.Abelian
 
 /-!
 # The normalized décalage of a cochain complex of abelian groups

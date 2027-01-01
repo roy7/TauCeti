@@ -9,6 +9,7 @@ public import Mathlib.Analysis.InnerProductSpace.Basic
 public import TauCeti.Geometry.Manifold.RegularValue
 import TauCeti.Analysis.InnerProductSpace.Calculus
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Regular values of linear functionals

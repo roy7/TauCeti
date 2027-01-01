@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.CoboundaryExpansion.CheegerConstant
+import TauCeti.Combinatorics.CoboundaryExpansion.CheegerConstant
 public import TauCeti.Combinatorics.CoboundaryExpansion.Replication
 import TauCeti.Combinatorics.CoboundaryExpansion.Cochain.MovedNorm
 import TauCeti.Combinatorics.CoboundaryExpansion.Staircase

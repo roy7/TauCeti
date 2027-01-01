@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.HomologyLift
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.HomologyLift
 public import TauCeti.Geometry.Symplectic.Floer.Seamed.TorusClassCover
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.GroupTheory.Abelianization.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Loops of constant sections and the torsion of the group of swept classes

@@ -15,6 +15,7 @@ import Mathlib.Algebra.Polynomial.Eval.Coeff
 import TauCeti.Algebra.Category.CommAlgCat.Quotient
 import TauCeti.CategoryTheory.Sites.Subsheaf
 import TauCeti.RingTheory.LocalRing.RingHom.Basic
+import TauCeti.CategoryTheory.Subfunctor.Representable
 
 /-!
 # Open and closed subfunctors of a functor on the affine site

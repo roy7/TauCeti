@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Analysis.Calculus.TangentCone.Defs
 public import Mathlib.LinearAlgebra.Span.Defs
-public import TauCeti.Dynamics.Flow.Variational
+import TauCeti.Dynamics.Flow.Variational
 import TauCeti.Analysis.Calculus.TangentCone.Chart
 import TauCeti.Dynamics.Flow.Stable
+public import Mathlib.Dynamics.Flow
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # Tangent spaces of invariant sets along a flow

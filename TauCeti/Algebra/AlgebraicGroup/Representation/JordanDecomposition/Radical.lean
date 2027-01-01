@@ -5,10 +5,20 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.ClosedFactors
+import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.ClosedFactors
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Construction
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Separation
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Central.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.UnipotentMorphism
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.Properties
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Reduced
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The unipotent radical of a commutative affine group

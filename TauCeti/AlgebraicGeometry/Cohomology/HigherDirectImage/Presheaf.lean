@@ -7,13 +7,16 @@ module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.InjectiveResolution
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Sheaf
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution
+import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution
 public import Mathlib.Algebra.Category.ModuleCat.Presheaf.Sheafification
 import TauCeti.AlgebraicGeometry.Cohomology.Flasque
 public import TauCeti.AlgebraicGeometry.Modules.Pushforward.HomologicalComplex
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Pushforward
 import TauCeti.CategoryTheory.Abelian.Injective.Resolution.Basic
+import TauCeti.CategoryTheory.Abelian.RightDerived
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The module presheaf of higher direct images

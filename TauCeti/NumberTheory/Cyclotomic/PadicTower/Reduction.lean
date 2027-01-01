@@ -15,6 +15,8 @@ import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
 import TauCeti.RingTheory.Polynomial.Cyclotomic.PrimePow
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Roots
 import TauCeti.RingTheory.RootsOfUnity.CyclotomicUnits
+public import TauCeti.RingTheory.DiscreteValuationRing.IntegralClosure.Padic
+import Mathlib.GroupTheory.Nilpotent
 
 /-!
 # Reduction and polynomial unit lifts in the local cyclotomic tower

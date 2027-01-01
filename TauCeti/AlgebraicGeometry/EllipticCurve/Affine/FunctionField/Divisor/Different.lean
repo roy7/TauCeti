@@ -5,13 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Divisor.InvariantDifferential
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Ramification
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Divisor.InvariantDifferential
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Ramification
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.PointPlace
 -- Proof-only: Dedekind's different theorem, `e = d + 1` at tame places, and `e ≤ [F' : F]`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TwoTorsion
 import TauCeti.FieldTheory.FunctionField.Different.Tame
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Independence
+public import TauCeti.FieldTheory.FunctionField.Differential.Comparison
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.InvariantDifferential
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Separating
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Separable
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Degree
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The different of the function field of an elliptic curve over `F(x)`

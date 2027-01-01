@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.EqualityLocus
-public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Cyclic.Orbits
+import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.EqualityLocus
+import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Cyclic.Orbits
 import TauCeti.AlgebraicGeometry.ModularCurve.Comparison
+public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Cyclic.Action
+import TauCeti.CategoryTheory.Monoidal.Cartesian.FunctorCategory
+import TauCeti.AlgebraicGeometry.ResidueField
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Local change of markings of a cyclic subgroup

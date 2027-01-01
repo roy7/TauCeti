@@ -9,6 +9,9 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.SingularPointCount
 import Mathlib.Algebra.Polynomial.SpecificDegree
 import Mathlib.FieldTheory.Finite.GaloisField
 import TauCeti.FieldTheory.Finite.Galois.Group
+public import TauCeti.AlgebraicGeometry.EllipticCurve.NodePolynomial
+public import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
+import TauCeti.Algebra.Polynomial.QuadraticDiscriminant
 
 /-!
 # Point counts of a nonsplit node over the finite extensions

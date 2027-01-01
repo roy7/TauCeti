@@ -11,6 +11,7 @@ import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Affine
 import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Translation
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.VertexSector
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 
 /-!
 # Stabilizers of ideal vertices in locally finite tessellations

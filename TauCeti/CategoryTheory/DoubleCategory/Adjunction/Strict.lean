@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Left.Bicategory
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Left.Bicategory
 public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Representation
-public import TauCeti.CategoryTheory.DoubleCategory.Implicit.RepresentedFunctor.Strict
-public import TauCeti.CategoryTheory.Bicategory.Adj.Strict
+import TauCeti.CategoryTheory.DoubleCategory.Implicit.RepresentedFunctor.Strict
+import TauCeti.CategoryTheory.Bicategory.Adj.Strict
 import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Vertical.Bicategory
 
 /-!

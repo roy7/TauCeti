@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.WittVector.Ramified.RobbaRing.PuncturedDisc.Basic
 
 import TauCeti.Algebra.Group.Units.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Maps between the rings of punctured relative period discs

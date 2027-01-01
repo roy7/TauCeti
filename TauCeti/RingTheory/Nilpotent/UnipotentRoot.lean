@@ -13,6 +13,11 @@ import TauCeti.Algebra.Group.Semiconj
 import Mathlib.Algebra.Group.Submonoid.Units
 import Mathlib.Dynamics.Newton
 import TauCeti.Algebra.Algebra.NatCast
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.RingTheory.Adjoin.Polynomial.Basic
 
 /-!
 # Roots of unipotent elements

@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.KLR.Polynomial.Representation
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Grading
 public import TauCeti.RepresentationTheory.KLR.Grading
 public import TauCeti.Algebra.Category.GradedModuleCat.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The graded polynomial module of a quiver Hecke algebra

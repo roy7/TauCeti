@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity.Flow
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Associativity.CappedOrbit
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Associativity.CappedOrbit
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Pullback
 import TauCeti.Topology.Separation.Basic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Associativity
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.CappedOrbit
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.GluedDisc
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
+import TauCeti.MeasureTheory.Function.Jacobian.Plane
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The energy of every member of the associativity family at its capped orbits

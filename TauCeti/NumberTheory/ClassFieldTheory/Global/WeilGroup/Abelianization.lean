@@ -9,6 +9,8 @@ public import TauCeti.GroupTheory.GroupExtension.Transfer.Basic
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.WeilGroup.Relative
 import TauCeti.GroupTheory.GroupExtension.Abelianization
 import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.SubgroupCohomology
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The abelianization of the relative Weil group

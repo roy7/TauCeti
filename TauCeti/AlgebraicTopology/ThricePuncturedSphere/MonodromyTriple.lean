@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FundamentalGroup
-public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Fiber.Transport
-public import TauCeti.Algebra.GroupAction.PermutationRepresentation
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FundamentalGroup
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Fiber.Transport
+import TauCeti.Algebra.GroupAction.PermutationRepresentation
 public import TauCeti.Combinatorics.PermutationTriple.Basic
-public import TauCeti.GroupTheory.Perm.PermCongr
-public import TauCeti.Topology.Homotopy.Monodromy.Basic
-public import TauCeti.Topology.Homotopy.Monodromy.Functoriality
+import TauCeti.GroupTheory.Perm.PermCongr
+import TauCeti.Topology.Homotopy.Monodromy.Basic
+import TauCeti.Topology.Homotopy.Monodromy.Functoriality
+public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.PeripheralLoops
+public import Mathlib.Topology.Homotopy.Lifting
+public import TauCeti.Logic.Function.Fiber
 
 /-!
 # The monodromy triple of a cover of the thrice-punctured sphere

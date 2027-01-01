@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.RealAlgebraic.CAD.Basic
-public import TauCeti.Analysis.Analytic.Submanifold.Transport
+import TauCeti.Analysis.Analytic.Submanifold.Transport
 import Mathlib.Topology.Algebra.Module.Equiv.Pi
 import Mathlib.Topology.Algebra.Module.Equiv.Prod
+public import TauCeti.Analysis.Analytic.Submanifold.Basic
 
 /-!
 # Changing the base of a cylindrical stack

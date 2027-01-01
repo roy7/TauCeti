@@ -7,7 +7,10 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Projective
 public import TauCeti.AlgebraicTopology.Cohomology.FilteredSpace
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Convergence
+import TauCeti.AlgebraicTopology.Singular.Fibration.Convergence
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import TauCeti.Topology.CWComplex.Classical.CompactSupport
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The cohomological Serre spectral sequence over a CW complex

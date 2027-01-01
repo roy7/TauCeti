@@ -5,7 +5,8 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+public import Mathlib.LinearAlgebra.RootSystem.WeylGroup
 
 /-!
 # Comparing Weyl groups through their reflection permutations

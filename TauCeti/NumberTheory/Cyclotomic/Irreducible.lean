@@ -17,6 +17,7 @@ import TauCeti.RingTheory.Polynomial.Cyclotomic.PrimePow
 import TauCeti.RingTheory.RootsOfUnity.Basic
 import TauCeti.RingTheory.RootsOfUnity.CompatibleRoots
 import TauCeti.RingTheory.RootsOfUnity.FourthAndSixth
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Basic
 
 /-!
 # Irreducibility of the cyclotomic polynomial from the degree of a cyclotomic extension

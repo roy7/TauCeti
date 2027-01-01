@@ -5,9 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.NegativeBinomial.Transforms
+import TauCeti.Probability.Distributions.NegativeBinomial.Transforms
 
 import TauCeti.Probability.Moments.IntegrableExpMul
+public import TauCeti.Probability.Distributions.NegativeBinomial.Basic
 
 /-!
 # Observable formulas for the negative-binomial distribution

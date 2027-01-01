@@ -7,8 +7,17 @@ module
 
 public import TauCeti.Algebra.Module.ProjectiveCover.Basic
 public import TauCeti.RingTheory.Jacobson.Semiperfect
-public import TauCeti.RingTheory.Uniserial.Basic
+import TauCeti.RingTheory.Uniserial.Basic
 import TauCeti.Algebra.Module.ProjectiveCover.Semiperfect
+import TauCeti.Algebra.Module.ProjectiveCover.Simple
+public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
+import TauCeti.Algebra.Module.Submodule.Superfluous
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Projective covers of uniserial modules

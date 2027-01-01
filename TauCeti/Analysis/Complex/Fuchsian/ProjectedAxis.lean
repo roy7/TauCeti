@@ -19,6 +19,9 @@ import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Length
 import TauCeti.Topology.Algebra.ConstMulAction.TorsionFree
 import TauCeti.Topology.EMetricSpace.BoundedVariation
 import TauCeti.Topology.EMetricSpace.BoundedVariation.LocalIsometry
+public import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+public import TauCeti.Topology.MetricSpace.IsometricSMul
+import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # Projected hyperbolic axes in Fuchsian quotients

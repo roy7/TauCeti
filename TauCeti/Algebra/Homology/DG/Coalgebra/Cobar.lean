@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Coalgebra.Defs
-public import TauCeti.Algebra.Module.GradedModule.Shift
-public import TauCeti.LinearAlgebra.TensorAlgebra.Derivation
+import TauCeti.Algebra.Module.GradedModule.Shift
+import TauCeti.LinearAlgebra.TensorAlgebra.Derivation
 import TauCeti.RingTheory.GradedAlgebra.SignedDerivation.Generators
+public import TauCeti.Algebra.Module.GradedModule.KoszulTwist.Algebra
+public import TauCeti.Algebra.Homology.DG.Algebra.Defs
+public import TauCeti.LinearAlgebra.TensorAlgebra.Grading
 
 /-!
 # The cobar construction of a differential graded coalgebra

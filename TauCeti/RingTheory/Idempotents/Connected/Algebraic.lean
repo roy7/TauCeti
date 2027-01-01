@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Idempotents.Algebraic
-public import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import TauCeti.RingTheory.Idempotents.Algebraic
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Reduced connected algebraic algebras are fields

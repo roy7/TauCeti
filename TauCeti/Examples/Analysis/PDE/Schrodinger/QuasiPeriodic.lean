@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Schrodinger.QuasiPeriodic
+import TauCeti.Analysis.PDE.Schrodinger.QuasiPeriodic
 public import Mathlib.MeasureTheory.Function.EssSup
 import TauCeti.MeasureTheory.Function.EssSup.Basic
 import TauCeti.MeasureTheory.Measure.OpenPos
 import Mathlib.NumberTheory.Real.Irrational
 import Mathlib.Topology.Instances.AddCircle.DenseSubgroup
+public import TauCeti.Analysis.PDE.Schrodinger.BoundedPotential
+import TauCeti.Analysis.InnerProductSpace.ExponentialSum
+public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
 
 /-!
 # A quasi-periodic potential on the line

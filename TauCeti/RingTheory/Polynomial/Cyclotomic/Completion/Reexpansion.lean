@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Basic
 public import TauCeti.RingTheory.PowerSeries.Translation
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Topology
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Re-expansion at close cyclotomic roots

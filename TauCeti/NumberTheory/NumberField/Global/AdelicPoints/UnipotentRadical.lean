@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.UnipotentRadical
-public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Discrete
+import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Discrete
 import TauCeti.Algebra.Group.Subgroup.Pointwise
 import TauCeti.NumberTheory.NumberField.Countable
 import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
 import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.HopfIdeal
 import TauCeti.Topology.Algebra.PointTopology.HopfIdeal
+public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.RingTheory.DedekindDomain.Countable
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+import TauCeti.Topology.Algebra.PointTopology.Separation
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Adelic points of the unipotent radical of a closed subgroup

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
-public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
-public import TauCeti.Geometry.Manifold.Measure.Submersion
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import TauCeti.Geometry.Manifold.Measure.Submersion
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
+public import TauCeti.Geometry.Manifold.Measure
+public import Mathlib.Geometry.Manifold.Instances.Sphere
 
 /-!
 # The covering of the circle by the real line and null sets

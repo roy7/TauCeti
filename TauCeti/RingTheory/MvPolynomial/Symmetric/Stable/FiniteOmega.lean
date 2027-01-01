@@ -12,6 +12,9 @@ public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Omega
 import TauCeti.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Specialization
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The involution `ω` in finitely many variables

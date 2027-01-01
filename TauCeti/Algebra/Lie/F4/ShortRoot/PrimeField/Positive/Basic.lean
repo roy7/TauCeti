@@ -7,12 +7,15 @@ module
 
 public import Mathlib.Algebra.Field.ZMod
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.ClosedGenerators
-public import TauCeti.Algebra.AlgebraicGroup.Connected.Generated
+import TauCeti.Algebra.AlgebraicGroup.Connected.Generated
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.Reduced
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Equalizer
 import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.CoordinateBaseChange
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.SmoothConnected
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.Smooth
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Reduced
+import Mathlib.GroupTheory.Nilpotent
 
 /-!
 # The positive subgroup of the short-root F₄ carrier over 𝔽₂

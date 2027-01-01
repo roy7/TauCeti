@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.Defs
-public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution.NormalizedIndicator
+import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution.NormalizedIndicator
+public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Checks for the normalised idempotents of a Hecke algebra

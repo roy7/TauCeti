@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Flow.Related
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ContactType
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reeb.Basic
+import TauCeti.Geometry.Manifold.Flow.Related
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ContactType
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reeb.Basic
 import TauCeti.Topology.FiberBundle.Separation
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.EulerField
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Codisc
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
+public import TauCeti.Geometry.Contact.Reeb
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Reeb flow of the unit cosphere bundle is the cogeodesic flow

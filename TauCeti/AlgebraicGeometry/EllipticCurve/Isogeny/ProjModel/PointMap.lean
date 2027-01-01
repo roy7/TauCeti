@@ -8,9 +8,13 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Place
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.ProjModel
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.PointMap
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Kernel
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Kernel
 import TauCeti.AlgebraicGeometry.Curves.Restrict
 import TauCeti.AlgebraicGeometry.RationalPoint.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Kernel
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The algebraic and geometric point maps of a Weierstrass isogeny

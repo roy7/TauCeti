@@ -15,6 +15,7 @@ import TauCeti.LinearAlgebra.Charpoly.Nilpotent
 import TauCeti.LinearAlgebra.Charpoly.Pi
 import TauCeti.LinearAlgebra.Charpoly.Trace
 import TauCeti.RingTheory.Artinian.Finite
+import Mathlib.RingTheory.FiniteLength
 
 /-!
 # Characteristic polynomials of multiplication in a finite algebra over a field

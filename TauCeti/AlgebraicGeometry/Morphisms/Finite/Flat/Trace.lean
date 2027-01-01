@@ -15,6 +15,8 @@ public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.Projec
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.OpensBasis
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.Modules.Pushforward.Unit
+import TauCeti.AlgebraicGeometry.Modules.Pullback.TensorSections
+public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
 
 /-!
 # The trace of a finite locally free morphism of schemes

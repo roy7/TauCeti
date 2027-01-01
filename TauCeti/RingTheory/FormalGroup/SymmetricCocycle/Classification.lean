@@ -11,6 +11,7 @@ import TauCeti.Algebra.GCDMonoid.Finset
 import TauCeti.Data.Nat.Choose.Lucas
 import TauCeti.RingTheory.Finiteness.Nakayama.Basic
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Defs
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The symmetric 2-cocycle lemma

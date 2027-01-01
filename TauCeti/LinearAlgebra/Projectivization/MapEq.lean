@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Projectivization.Basic
-public import TauCeti.LinearAlgebra.LinearMap.Proportional
+import TauCeti.LinearAlgebra.Projectivization.Basic
+import TauCeti.LinearAlgebra.LinearMap.Proportional
+public import Mathlib.LinearAlgebra.Projectivization.Basic
 
 /-!
 # Semilinear maps inducing the same projective map

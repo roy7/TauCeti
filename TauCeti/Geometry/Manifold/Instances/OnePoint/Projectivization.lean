@@ -8,7 +8,9 @@ module
 public import Mathlib.Geometry.Manifold.Diffeomorph
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
 public import TauCeti.Geometry.Manifold.Instances.Projectivization
-public import TauCeti.LinearAlgebra.Projectivization.OnePoint
+import TauCeti.LinearAlgebra.Projectivization.OnePoint
+public import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The projective line `OnePoint 𝕜` is the projective space `ℙ 𝕜 (Fin 2 → 𝕜)`

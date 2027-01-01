@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.RestrictToIdeal
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Laurent.Basic
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Spectral
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Laurent.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Spectral
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Carrier
+public import TauCeti.Topology.Spectral.ProConstructible
+import TauCeti.Topology.Spectral.SpectralMap
 
 /-!
 # The trivial points of `Spa(A, A⁺)`

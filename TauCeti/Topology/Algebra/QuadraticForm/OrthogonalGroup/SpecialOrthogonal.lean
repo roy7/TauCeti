@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Closed
+import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Closed
 public import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 public import Mathlib.Topology.Algebra.Group.ClosedSubgroup
+public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
+public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
+import TauCeti.Topology.Algebra.Group.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # The special orthogonal group inside the orthogonal group

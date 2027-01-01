@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.GroupTheory.SimpleGroupUniverse
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Assembly.HalfFrobenius
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Assembly.HalfFrobenius
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Presentation
 public import Mathlib.GroupTheory.SpecificGroups.Alternating
+public import TauCeti.GroupTheory.SpecificGroups.CFSG.Assembly.LieType
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The statement of the classification of finite simple groups

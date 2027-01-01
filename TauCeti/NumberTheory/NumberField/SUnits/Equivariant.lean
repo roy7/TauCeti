@@ -8,13 +8,17 @@ module
 public import Mathlib.Algebra.Group.Action.Sum
 public import TauCeti.Algebra.GroupAction.TypeTags
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.GaloisAction
-public import TauCeti.NumberTheory.NumberField.SUnits.LogEmbedding
-public import TauCeti.NumberTheory.NumberField.Units.SUnit.Basic
+import TauCeti.NumberTheory.NumberField.SUnits.LogEmbedding
+import TauCeti.NumberTheory.NumberField.Units.SUnit.Basic
 public import TauCeti.NumberTheory.RamificationInertia.Galois
 import TauCeti.LinearAlgebra.Dimension.Prod
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
 import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
 import TauCeti.NumberTheory.NumberField.SUnits.Lattice
+import Mathlib.NumberTheory.Height.NumberField
+public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
+import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The equivariant `S`-unit theorem

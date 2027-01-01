@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.FDRep.Basic
-public import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.Invariants
 import Mathlib.LinearAlgebra.PID
+public import Mathlib.RepresentationTheory.Invariants
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # Invariants of finite-dimensional representations

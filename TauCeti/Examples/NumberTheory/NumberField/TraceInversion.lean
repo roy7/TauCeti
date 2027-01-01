@@ -12,6 +12,26 @@ import TauCeti.FieldTheory.GaloisGroups.Cubic
 import TauCeti.NumberTheory.NumberField.Index.PureCubic
 import TauCeti.RingTheory.AdjoinRoot.Basic
 import TauCeti.RingTheory.Localization.Away.Basic
+public import Mathlib.Algebra.Polynomial.Basic
+import TauCeti.NumberTheory.NumberField.Unramified.LocalizationAway
+import TauCeti.NumberTheory.NumberField.Index.DedekindCriterion
+import TauCeti.FieldTheory.GaloisGroups.Degree
+import TauCeti.FieldTheory.GaloisGroups.Discriminant.Basic
+import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+import TauCeti.GroupTheory.Perm.SylowFive
+import TauCeti.GroupTheory.Sylow.Basic
+import TauCeti.GroupTheory.GroupAction.FinRotate
+import TauCeti.NumberTheory.NumberField.Index.Discriminant
+import TauCeti.NumberTheory.NumberField.Index.PowerBasis
+import TauCeti.FieldTheory.GaloisGroups.Orbits
+import TauCeti.RingTheory.Polynomial.Monic.Irreducible
+import TauCeti.GroupTheory.Perm.Recognition
+import TauCeti.GroupTheory.GroupAction.Transitive
+import TauCeti.GroupTheory.Perm.PermCongr
+import TauCeti.GroupTheory.Solvable.Basic
+import TauCeti.GroupTheory.Commutator.Basic
+import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.Data.Int.Cast.Basic
 
 /-!
 # Examples of the trace inversion condition

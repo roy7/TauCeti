@@ -9,6 +9,12 @@ import TauCeti.RingTheory.AdicCompletion.Basic
 import TauCeti.RingTheory.AdicCompletion.Noetherian
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.UniversalValues.Basic
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.UniversalValues.Injective
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Comaximal
+import TauCeti.RingTheory.Polynomial.FamilyLimit.AdicCompletion
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Cofinal
+import TauCeti.Algebra.Polynomial.Module.Regular
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Expand
+import TauCeti.Algebra.Polynomial.Module.Basic
 
 /-!
 # Evaluation uniqueness: examples

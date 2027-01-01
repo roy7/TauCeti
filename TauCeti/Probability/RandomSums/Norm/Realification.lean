@@ -12,6 +12,7 @@ import TauCeti.Probability.RandomSums.Norm.Semicontinuity
 import TauCeti.Probability.RandomSums.UnitRandomization
 import TauCeti.Probability.Distributions.Rademacher.ComplexContraction
 import TauCeti.Probability.Distributions.Rademacher.Realization
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Comparing real signs and complex phases

@@ -7,13 +7,16 @@ module
 
 public import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 public import TauCeti.Algebra.Homology.Embedding.LinearYoneda
-public import TauCeti.Algebra.Homology.Embedding.MapExtend
+import TauCeti.Algebra.Homology.Embedding.MapExtend
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Relative
-public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Cap
-public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Coordinates
+import TauCeti.AlgebraicTopology.Singular.ModuleChains.Cap
+import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Coordinates
 public import TauCeti.AlgebraicTopology.Singular.Twisted.QuotientCovering
-public import TauCeti.RepresentationTheory.Rep.CoinvariantsTensor
+import TauCeti.RepresentationTheory.Rep.CoinvariantsTensor
 import TauCeti.AlgebraicTopology.Singular.Twisted.Constant.Naturality
+public import TauCeti.AlgebraicTopology.Singular.Twisted.EquivariantMap
+public import TauCeti.Algebra.Homology.Embedding.Add
+public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 
 /-!
 # Twisted homology of a quotient pair from an equivariant cap product

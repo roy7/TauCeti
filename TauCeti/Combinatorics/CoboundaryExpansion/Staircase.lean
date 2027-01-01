@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.CoboundaryExpansion.CheegerConstant
-public import TauCeti.GroupTheory.Perm.MovedNorm
+import TauCeti.GroupTheory.Perm.MovedNorm
 import TauCeti.Combinatorics.CoboundaryExpansion.GraphCochain
 import TauCeti.Combinatorics.CoboundaryExpansion.StarBound
 import TauCeti.Combinatorics.SimpleGraph.Staircase

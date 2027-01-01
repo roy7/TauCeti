@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Polynomial.Laurent.RatFunc
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
 public import TauCeti.FieldTheory.RatFunc.Mobius
 public import TauCeti.FieldTheory.RatFunc.Specialization
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
 import TauCeti.Algebra.Polynomial.Laurent.Polynomial
 import TauCeti.FieldTheory.FunctionField.Belyi.BranchPoints
+import TauCeti.Algebra.Polynomial.Laurent.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Laurent polynomials regular at zero and at infinity

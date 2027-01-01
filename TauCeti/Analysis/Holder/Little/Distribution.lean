@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Local.Little
-public import TauCeti.Analysis.Holder.Distribution
+import TauCeti.Analysis.Holder.Distribution
 public import TauCeti.Analysis.Holder.Little.Basic
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Holder.Little.Cutoff
 import TauCeti.Analysis.Holder.Zygmund.Little
 import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Distributions that are little `C^{k,α}` near a point

@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Dual
 public import Mathlib.Analysis.LocallyConvex.Separation
 public import TauCeti.Analysis.Convex.Subdifferential.Basic
+import TauCeti.Data.EReal.Operations
 
 /-!
 # The Fenchel–Moreau theorem

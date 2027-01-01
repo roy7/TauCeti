@@ -7,9 +7,13 @@ module
 
 public import TauCeti.Analysis.MvPolynomial.RaviartThomas.Trace
 public import TauCeti.Geometry.Euclidean.Altitude
-public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Moments.Basic
+import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Moments.Basic
 import TauCeti.Analysis.Convex.Topology
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.FacetFactor
+import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Unisolvence of the Raviart–Thomas element

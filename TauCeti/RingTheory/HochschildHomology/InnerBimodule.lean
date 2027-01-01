@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.TensorProduct.Maps
 import Mathlib.Algebra.Module.TransferInstance
-import TauCeti.Algebra.Algebra.Hom
+public import TauCeti.Algebra.Algebra.Hom
 import TauCeti.RingTheory.TensorProduct.Basic
 
 /-!

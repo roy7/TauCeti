@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.Restricted.PowerSeries
-public import TauCeti.Topology.UniformSpace.UniformConvergence.Limit
+import TauCeti.Topology.UniformSpace.UniformConvergence.Limit
 public import Mathlib.Topology.Algebra.UniformConvergence
 
 /-!

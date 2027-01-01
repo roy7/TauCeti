@@ -7,9 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.SphereResolution
 public import TauCeti.AlgebraicTopology.DGLocalSystem.CellResolution.Coefficients
-public import TauCeti.Algebra.Homology.DG.Algebra.Augmentation.Cohomology
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.PathLoop
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Sphere.BrownModel
+import TauCeti.Algebra.Homology.DG.Algebra.Augmentation.Cohomology
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.PathLoop
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Sphere.BrownModel
 
 /-!
 # The sphere with coefficients in its loop chains

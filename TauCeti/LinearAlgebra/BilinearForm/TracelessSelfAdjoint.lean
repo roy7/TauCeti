@@ -7,7 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 public import Mathlib.LinearAlgebra.Trace
-public import TauCeti.LinearAlgebra.BilinearForm.SelfAdjoint
+import TauCeti.LinearAlgebra.BilinearForm.SelfAdjoint
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Traceless self-adjoint endomorphisms annihilating a vector

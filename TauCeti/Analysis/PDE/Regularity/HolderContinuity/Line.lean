@@ -16,6 +16,7 @@ import TauCeti.Data.ENNReal.Inv
 import TauCeti.MeasureTheory.Integral.Bochner.CauchySchwarz
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.PowerBounds
+import TauCeti.Topology.MetricSpace.Holder
 
 /-!
 # De Giorgi's theorem on the line

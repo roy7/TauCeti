@@ -8,10 +8,14 @@ module
 public import Mathlib.Analysis.Normed.Ring.Basic
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.Topology.Algebra.Group.Basic
-public import TauCeti.Analysis.Asymptotics.RapidDecay
+import TauCeti.Analysis.Asymptotics.RapidDecay
 import Mathlib.Analysis.Normed.Group.Continuity
 import Mathlib.Topology.Algebra.Ring.Real
 import Mathlib.Topology.Order.Compact
+public import TauCeti.Analysis.Asymptotics.ModerateGrowth
+import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Heights on a topological group

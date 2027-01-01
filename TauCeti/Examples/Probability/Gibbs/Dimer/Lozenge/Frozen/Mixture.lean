@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Frozen.Mixture
-public import TauCeti.Examples.Probability.Gibbs.Dimer.Lozenge.Slope
-public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Slope.Edge.Basic
+import TauCeti.Probability.Gibbs.Dimer.Lozenge.Frozen.Mixture
+import TauCeti.Examples.Probability.Gibbs.Dimer.Lozenge.Slope
+import TauCeti.Probability.Gibbs.Dimer.Lozenge.Slope.Edge.Basic
+public import TauCeti.Examples.Probability.Gibbs.Dimer.Lozenge.Frozen.Basic
+public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Slope.Basic
+import TauCeti.MeasureTheory.Constructions.FullShift.Shift
 
 /-!
 # Checks for the extreme points of slope fibres

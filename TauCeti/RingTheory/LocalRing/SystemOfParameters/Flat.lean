@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.Ideal.GoingDown
 public import TauCeti.RingTheory.LocalRing.SystemOfParameters.Basic
 import TauCeti.RingTheory.AdicCompletion.LocalRing
 import TauCeti.RingTheory.KrullDimension.Fiber
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Systems of parameters along flat local homomorphisms and completion

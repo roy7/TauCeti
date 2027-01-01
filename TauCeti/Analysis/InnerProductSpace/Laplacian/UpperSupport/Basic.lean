@@ -5,10 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.Calculus.FDeriv.QuadraticMap
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Topology.Ultrafilter
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+public import TauCeti.Analysis.InnerProductSpace.Trace.Continuous
 
 /-!
 # Smooth touching upper supports from approximate quadratic bounds

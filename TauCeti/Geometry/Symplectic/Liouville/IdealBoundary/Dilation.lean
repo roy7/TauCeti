@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.Normed.Module.Normalize
 public import TauCeti.Geometry.Symplectic.Liouville.IdealBoundary.Basic
 import TauCeti.Geometry.Manifold.Flow.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Ideal contact boundary of a positive dilation

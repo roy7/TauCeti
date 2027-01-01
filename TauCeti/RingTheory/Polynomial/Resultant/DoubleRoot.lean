@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
 import Mathlib.Algebra.Polynomial.Degree.IsMonicOfDegree
 import Mathlib.Algebra.Polynomial.Lifts
 import Mathlib.Data.ZMod.Units
@@ -17,6 +17,8 @@ import TauCeti.Algebra.Polynomial.Map.ZMod
 import TauCeti.Algebra.Polynomial.PartialFractions
 import TauCeti.RingTheory.Polynomial.Monic.Squarefree
 import TauCeti.RingTheory.Polynomial.Resultant.CommonFactor
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The discriminant near a polynomial with a single double root

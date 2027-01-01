@@ -9,7 +9,7 @@ public import Mathlib.RepresentationTheory.Coinvariants
 public import Mathlib.RepresentationTheory.Intertwining
 public import Mathlib.RepresentationTheory.Subrepresentation
 public import TauCeti.Algebra.MonoidAlgebra.Augmentation.Basic
-public import TauCeti.RepresentationTheory.OfMulAction
+import TauCeti.RepresentationTheory.OfMulAction
 import TauCeti.Algebra.Module.Submodule.Map
 
 /-!

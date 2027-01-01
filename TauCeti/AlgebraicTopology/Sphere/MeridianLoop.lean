@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.LocalDegree
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.LoopSpace
-public import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.LocalDegree
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.LoopSpace
+import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
 public import TauCeti.AlgebraicTopology.Sphere.Stiefel.MeridianProduct
-public import TauCeti.Topology.Homotopy.HomotopyGroup.BasepointChange
+import TauCeti.Topology.Homotopy.HomotopyGroup.BasepointChange
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.UnitInterval
 import TauCeti.Topology.Path.Basic
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Sphere
+public import TauCeti.AlgebraicTopology.Sphere.CubeQuotient
 
 /-!
 # The meridian loops generate the homology of the loop space of a sphere

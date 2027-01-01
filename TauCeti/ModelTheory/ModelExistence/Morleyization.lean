@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.ModelExistence.AElementary
-public import TauCeti.ModelTheory.Infinitary.Equiv
-public import TauCeti.ModelTheory.Infinitary.LanguageMap
-public import TauCeti.ModelTheory.Infinitary.Substitution
-public import TauCeti.ModelTheory.Infinitary.Subst.Bounds
+import TauCeti.ModelTheory.Infinitary.Equiv
+import TauCeti.ModelTheory.Infinitary.LanguageMap
+import TauCeti.ModelTheory.Infinitary.Substitution
+import TauCeti.ModelTheory.Infinitary.Subst.Bounds
 
 /-!
 # The Morleyization of a language by a family of infinitary formulas

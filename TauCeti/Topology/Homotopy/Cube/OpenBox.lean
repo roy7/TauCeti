@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Homotopy.Cube.Radius
-public import TauCeti.Topology.Homotopy.Extension.Ball
+import TauCeti.Topology.Homotopy.Extension.Ball
+public import TauCeti.Topology.Homotopy.Extension.Basic
 
 /-!
 # Radial deformation onto the bottom and sides of a cube cylinder

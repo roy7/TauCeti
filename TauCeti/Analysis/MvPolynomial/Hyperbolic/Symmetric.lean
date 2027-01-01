@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
-public import TauCeti.Analysis.MvPolynomial.Hyperbolic.Garding
+import TauCeti.Analysis.MvPolynomial.Hyperbolic.Garding
 import TauCeti.Algebra.BigOperators.Perm
 import TauCeti.Analysis.MvPolynomial.Hyperbolic.Concave
+public import TauCeti.Analysis.MvPolynomial.Hyperbolic
 
 /-!
 # Gårding cones in the direction `e = (1, …, 1)`

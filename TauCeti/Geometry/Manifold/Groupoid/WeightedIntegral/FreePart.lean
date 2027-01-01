@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Measure.Integral
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Measure.Integral
 public import TauCeti.Geometry.Manifold.Groupoid.WeightedIntegral.Basic
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Measure.LocalHomeomorph
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Measure
+public import TauCeti.Geometry.Manifold.Density.Basic
 
 /-!
 # Weighted integrals and the free part of the coarse space

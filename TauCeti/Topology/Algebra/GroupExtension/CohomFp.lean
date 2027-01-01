@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
 public import TauCeti.Topology.Algebra.GroupExtension.Cohomology
+import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # The class of a profinite extension by `𝔽_p` in `H²(G, 𝔽_p)`

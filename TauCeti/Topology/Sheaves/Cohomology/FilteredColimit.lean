@@ -12,6 +12,8 @@ import TauCeti.Topology.QuasiSeparated
 public import Mathlib.Topology.Sheaves.Sheaf
 public import Mathlib.Topology.Spectral.Prespectral
 public import Mathlib.Topology.QuasiSeparated
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Sheaf cohomology of quasi-compact open sets commutes with filtered colimits

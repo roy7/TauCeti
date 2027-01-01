@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Inflation
-public import TauCeti.NumberTheory.LocalField.Cohomology
-public import TauCeti.NumberTheory.LocalField.RootsOfUnity.Cyclotomic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomFp
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Inflation
+import TauCeti.NumberTheory.LocalField.Cohomology
+import TauCeti.NumberTheory.LocalField.RootsOfUnity.Cyclotomic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomFp
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.ProP
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp
+public import Mathlib.NumberTheory.Padics.ValuativeRel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Rank
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
+import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
+public import Mathlib.NumberTheory.Cyclotomic.Basic
 
 /-!
 # Finite generation and rank of local maximal pro-`p` Galois groups

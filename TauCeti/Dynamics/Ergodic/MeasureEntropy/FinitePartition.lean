@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
 public import TauCeti.InformationTheory.LabelEntropy
-public import TauCeti.InformationTheory.PartitionEntropy.Conditional
+import TauCeti.InformationTheory.PartitionEntropy.Conditional
 import TauCeti.InformationTheory.PartitionEntropy.Finite
+public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
 
 /-!
 # Entropy rates under conditional entropy, and the finite-partition formula

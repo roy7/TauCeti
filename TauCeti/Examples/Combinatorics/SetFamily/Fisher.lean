@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SetFamily.Fisher
+import TauCeti.Combinatorics.SetFamily.Fisher
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import TauCeti.Examples.Combinatorics.SetFamily.FranklWilson
+public import Mathlib.Combinatorics.SetFamily.Intersecting
 
 /-!
 # Examples for nonuniform Fisher's inequality

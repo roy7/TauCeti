@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.TitsSystem.FixedPoints.TitsSystem
 public import TauCeti.GroupTheory.TitsSystem.Split
 import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.GroupTheory.FixedSubgroup.Factorization
 
 /-!
 # The split Tits system on the fixed points of an endomorphism

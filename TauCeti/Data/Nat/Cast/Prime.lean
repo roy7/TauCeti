@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Nat.Factorization.Induction
-public import TauCeti.Data.Nat.Cast.IsUnit
+import TauCeti.Data.Nat.Cast.IsUnit
 
 /-!
 # Natural numbers whose prime divisors cast to units

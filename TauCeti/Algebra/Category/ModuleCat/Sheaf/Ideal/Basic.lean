@@ -8,7 +8,9 @@ module
 public import Mathlib.Algebra.Order.Kleene
 public import Mathlib.RingTheory.Ideal.Maps
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Defs
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Submodule
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Submodule
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Submodule
+public import Mathlib.CategoryTheory.Sites.Spaces
 
 /-!
 # Products and powers of ideal sheaves

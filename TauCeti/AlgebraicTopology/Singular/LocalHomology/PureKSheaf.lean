@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Embedding.ExtendHomology.ExactAt
+import TauCeti.Algebra.Homology.Embedding.ExtendHomology.ExactAt
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.HomotopyKSheaf
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.KSheaf
 public import TauCeti.Topology.Sheaves.KSheaf.Pure.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.HalfSpace
+import TauCeti.Analysis.Normed.Module.HalfSpace
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Compact
 
 /-!
 # Local chains on a manifold form a pure homotopy K-sheaf

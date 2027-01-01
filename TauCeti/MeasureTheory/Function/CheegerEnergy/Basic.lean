@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.MeanInequalitiesPow
 public import Mathlib.MeasureTheory.Function.LpSpace.Basic
-public import TauCeti.MeasureTheory.Function.LocalLipschitzConstant
-public import TauCeti.Topology.Semicontinuity.Basic
+import TauCeti.MeasureTheory.Function.LocalLipschitzConstant
+import TauCeti.Topology.Semicontinuity.Basic
+public import TauCeti.Topology.EMetricSpace.LocalLipschitzConstant
 
 /-!
 # The Cheeger energy of a metric-measure space

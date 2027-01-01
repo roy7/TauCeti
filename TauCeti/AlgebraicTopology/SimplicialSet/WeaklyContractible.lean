@@ -9,13 +9,14 @@ public import Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.PushoutP
 public import Mathlib.AlgebraicTopology.SimplicialSet.Homotopy
 public import Mathlib.AlgebraicTopology.SimplicialSet.Nonempty
 public import Mathlib.CategoryTheory.SingleObj
-public import TauCeti.AlgebraicTopology.SimplicialSet.Discrete
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Groupoid
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.SingleObj
-public import TauCeti.AlgebraicTopology.SimplicialSet.PiZero
-public import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
-public import TauCeti.CategoryTheory.Monoidal.Closed.Cartesian
+import TauCeti.AlgebraicTopology.SimplicialSet.Discrete
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Groupoid
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.SingleObj
+import TauCeti.AlgebraicTopology.SimplicialSet.PiZero
+import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
+import TauCeti.CategoryTheory.Monoidal.Closed.Cartesian
 public import TauCeti.CategoryTheory.Monoidal.Closed.Swap
+public import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Component
 
 /-!
 # Weakly contractible simplicial sets

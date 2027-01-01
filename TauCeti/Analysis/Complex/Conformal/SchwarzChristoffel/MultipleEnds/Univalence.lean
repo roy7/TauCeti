@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.MultipleEnds.SheetCount
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.MultipleEnds.SheetCount
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.MultipleEnds.FiniteBoundary
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.MultipleEnds.Covering
 
 /-!
 # Single-sheet univalence for Schwarz--Christoffel maps with several ends

@@ -11,7 +11,7 @@ public import Mathlib.MeasureTheory.Measure.Trim
 public import Mathlib.MeasureTheory.Measure.OpenPos
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
 public import Mathlib.Topology.Order.Compact
-public import TauCeti.MeasureTheory.Measure.Restrict.Partition
+import TauCeti.MeasureTheory.Measure.Restrict.Partition
 import Mathlib.MeasureTheory.MeasurableSpace.Constructions
 import Mathlib.Order.SuccPred.IntervalSucc
 

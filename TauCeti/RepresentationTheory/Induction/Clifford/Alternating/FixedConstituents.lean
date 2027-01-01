@@ -13,6 +13,9 @@ import TauCeti.RepresentationTheory.Induction.Permutation
 import TauCeti.RepresentationTheory.Induction.Character
 import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Adjunction
 import TauCeti.RepresentationTheory.CharacterTable.Determined
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.RepresentationTheory.Irreducible
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Recovering the fixed constituents for `A₄ ◁ S₄`

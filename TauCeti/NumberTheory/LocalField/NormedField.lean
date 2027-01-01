@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Order.WithTop.Untop0
 public import Mathlib.Analysis.Normed.Group.Ultra
 public import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 public import TauCeti.NumberTheory.LocalField.NormalizedValuation
-import TauCeti.RingTheory.Valuation.ValuativeRel.ValueGroup
+public import TauCeti.RingTheory.Valuation.ValuativeRel.ValueGroup
 
 /-!
 # The normed-field structure of a nonarchimedean local field

@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Algebra.Algebra.Rat
 public import Mathlib.RingTheory.PowerSeries.Inverse
-public import TauCeti.RingTheory.PowerSeries.Log.Basic
+import TauCeti.RingTheory.PowerSeries.Log.Basic
 
 import TauCeti.RingTheory.MvPowerSeries.Derivative
 import TauCeti.RingTheory.MvPowerSeries.Units
 import TauCeti.RingTheory.PowerSeries.Derivative
 import TauCeti.RingTheory.PowerSeries.Geometric.Basic
+public import TauCeti.RingTheory.MvPowerSeries.Log
+import TauCeti.RingTheory.PowerSeries.Substitution
 
 /-!
 # The rational polylogarithm series

@@ -20,6 +20,8 @@ import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.KoszulComplex.Comparison
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Square
 import TauCeti.RingTheory.Regular.ProjectiveDimension
+import TauCeti.Algebra.Homology.Single.Cokernel
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Projective dimension over a local ring

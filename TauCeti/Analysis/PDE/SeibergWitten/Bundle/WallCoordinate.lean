@@ -7,16 +7,24 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntersectionForm
 public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
 public import TauCeti.Geometry.Manifold.DeRham.Harmonic.Signature
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central.Circle
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.SpinC
 public import TauCeti.Geometry.Manifold.SmoothSingular.Area
-public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.FirstChernClass
+import TauCeti.Topology.VectorBundle.SpinStructure.Twist.FirstChernClass
 import TauCeti.Analysis.PDE.SeibergWitten.Reducible
 import TauCeti.Analysis.PDE.SeibergWitten.WallCoordinate
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.ChernWeil.PoincareDual
 import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Pairing
+public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Basic
+public import TauCeti.Topology.VectorBundle.SpinStructure.FirstChernClass
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The wall coordinate of a `Spinᶜ` structure on a closed four-manifold

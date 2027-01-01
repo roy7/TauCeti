@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.Data.Fintype.Pi
 public import TauCeti.LinearAlgebra.QuadraticForm.Arf.Trace
-public import TauCeti.LinearAlgebra.QuadraticForm.CharTwo
+import TauCeti.LinearAlgebra.QuadraticForm.CharTwo
 import Mathlib.Algebra.CharP.Two
 import Mathlib.FieldTheory.Finiteness
 import Mathlib.LinearAlgebra.Dimension.Finrank

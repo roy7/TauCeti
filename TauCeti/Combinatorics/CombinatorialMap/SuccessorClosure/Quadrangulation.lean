@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.CombinatorialMap.SuccessorClosure.Vertex
+import TauCeti.Combinatorics.CombinatorialMap.SuccessorClosure.Vertex
 public import TauCeti.Combinatorics.CombinatorialMap.Bipartite
 public import TauCeti.Combinatorics.CombinatorialMap.LabelledTree
+public import TauCeti.Combinatorics.CombinatorialMap.SuccessorClosure.Closure
 
 /-!
 # The closure of a labelled map is a quadrangulation

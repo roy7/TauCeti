@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Generator.Uniqueness
+import TauCeti.Analysis.Semigroups.Generator.Uniqueness
 import TauCeti.LinearAlgebra.LinearPMap.Basic
+import TauCeti.Analysis.Semigroups.Generator.OrbitDerivative
+public import TauCeti.Analysis.Semigroups.Generator.Basic
 
 /-!
 # Semigroups whose generators are negatives of one another are mutually inverse

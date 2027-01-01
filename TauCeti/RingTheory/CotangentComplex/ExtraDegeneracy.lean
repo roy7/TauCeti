@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.SimplicialObject.Op
 public import TauCeti.RingTheory.CotangentComplex.Model
 import TauCeti.AlgebraicTopology.DoldKan.ModuleCat
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The complex of differentials of a contractible simplicial algebra

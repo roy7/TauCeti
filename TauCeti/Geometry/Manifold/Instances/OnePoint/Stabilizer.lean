@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.DistinctTriples
-public import TauCeti.Topology.Algebra.GroupAction.Orbit.Trivialization
+import TauCeti.Geometry.Manifold.Instances.OnePoint.DistinctTriples
+import TauCeti.Topology.Algebra.GroupAction.Orbit.Trivialization
 public import TauCeti.Topology.Compactification.OnePoint.Stabilizer
 import TauCeti.FieldTheory.IsAlgClosed.Units
 import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+import TauCeti.Geometry.Manifold.Instances.OnePoint.ContinuousSMul
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+public import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
+public import Mathlib.Topology.Algebra.Group.Matrix
+public import Mathlib.Topology.FiberBundle.Trivialization
+public import Mathlib.Topology.MetricSpace.ProperSpace
 
 /-!
 # Point stabilizers and orbit maps of the Möbius action

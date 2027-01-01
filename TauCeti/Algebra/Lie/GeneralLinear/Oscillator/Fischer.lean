@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.GeneralLinear.KHighest
 public import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.DualPair
 public import TauCeti.RingTheory.MvPolynomial.JetPairing.Fischer.Complement
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Fock operators and the Fischer pairing

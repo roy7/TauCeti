@@ -7,6 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Monoidal.NaturalTransformation
 public import TauCeti.CategoryTheory.Monoidal.Rigid.DualFunctor
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Pivotal categories

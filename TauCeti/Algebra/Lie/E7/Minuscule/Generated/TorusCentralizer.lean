@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.E7.Minuscule.Generated.StandardComodule
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Centralizer
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Centralizer
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.Centralizer.Basic
 
 /-!
 # The schematic weight-torus centralizer in the generated E₇ carrier

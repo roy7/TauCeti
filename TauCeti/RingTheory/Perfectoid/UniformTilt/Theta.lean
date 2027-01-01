@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Perfectoid.FontaineTheta
-public import TauCeti.RingTheory.Huber.Pair.Complete
+import TauCeti.RingTheory.Huber.Pair.Complete
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.Plus
 import TauCeti.RingTheory.Ideal.Quotient.Frobenius
 import TauCeti.RingTheory.WittVector.Teichmuller.Coeff

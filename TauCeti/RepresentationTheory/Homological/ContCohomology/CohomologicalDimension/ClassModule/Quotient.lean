@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Extension
 import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.MaximalProP
+import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Quotients of a pro-`p` class-module extension

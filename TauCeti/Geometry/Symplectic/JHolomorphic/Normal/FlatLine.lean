@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.FlatLine
-public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Connection
+import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Connection
 public import TauCeti.Geometry.Symplectic.Manifold.Kahler
-public import TauCeti.Geometry.Symplectic.Manifold.Quotient
+import TauCeti.Geometry.Symplectic.Manifold.Quotient
 public import TauCeti.Geometry.Symplectic.Prod.Basic
 import TauCeti.Analysis.Calculus.DifferentialForm.Const
 import TauCeti.Geometry.Symplectic.Manifold.Kahler.LocalDiffeomorph
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.CouplingForm
+public import TauCeti.Geometry.Symplectic.Complex.Line
+public import TauCeti.Geometry.Manifold.Instances.Quotient
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The coupling form of a flat normal line over a torus

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.LatticeDefect.Finite
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.LatticeDefect.Finite
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Permutation.Basic
-public import TauCeti.RepresentationTheory.Lattice
+import TauCeti.RepresentationTheory.Lattice
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.LatticeDefect.Basic
+public import TauCeti.Algebra.Module.Torsion.Int
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The lattice defect of a lattice

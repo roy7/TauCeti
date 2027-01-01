@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Yamabe.Bubble.Moments
-public import TauCeti.MeasureTheory.Integral.Radial.Basic
+import TauCeti.Analysis.PDE.Yamabe.Bubble.Moments
+import TauCeti.MeasureTheory.Integral.Radial.Basic
+public import TauCeti.Analysis.PDE.Yamabe.Bubble.Basic
+public import Mathlib.NumberTheory.Harmonic.Defs
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Quadratic moments of Yamabe bubbles

@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
 public import TauCeti.Algebra.Homology.Ext.Total
 import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Surjectivity of torsion pullbacks on Ext and TotalExt

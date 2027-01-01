@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.AlexanderSpanier.Cup.Basic
-public import TauCeti.AlgebraicTopology.AlexanderSpanier.Homotopy
+import TauCeti.AlgebraicTopology.AlexanderSpanier.Homotopy
 public import TauCeti.AlgebraicTopology.AlexanderSpanier.Relative
 
 import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 import TauCeti.Algebra.Homology.ModuleCat.Basic
 import TauCeti.AlgebraicTopology.AlexanderSpanier.Excision
+public import Mathlib.Topology.Homotopy.Basic
 
 /-!
 # The relative cup product in Alexander–Spanier cohomology

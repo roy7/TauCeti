@@ -13,9 +13,14 @@ public import TauCeti.Algebra.Coalgebra.DirectLimit
 import Mathlib.Data.Fintype.Order
 import TauCeti.Algebra.Bialgebra.BaseChange
 import TauCeti.Algebra.Bialgebra.Tensor.Product
-import TauCeti.Algebra.Colimit.DirectLimit
+public import TauCeti.Algebra.Colimit.DirectLimit
 import TauCeti.Algebra.Colimit.FinitePresentation
 import TauCeti.Algebra.Colimit.Module
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Directed colimits of bialgebras

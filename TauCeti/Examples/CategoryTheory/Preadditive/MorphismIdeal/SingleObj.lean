@@ -7,6 +7,9 @@ module
 
 public import Mathlib.Data.Matrix.Basis
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.SingleObj
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # A principal left ideal that is not two-sided, in the category of a ring

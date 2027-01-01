@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.BinaryQuartic.OrbitWeight
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Cartan
-public import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Cartan
+import TauCeti.NumberTheory.Padics.RingHoms
 import Mathlib.RingTheory.UniqueFactorizationDomain.Multiplicity
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 
 /-!
 # Integral translates of binary quartics over a discrete valuation ring

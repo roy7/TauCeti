@@ -5,15 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.Classical
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ResolventParametrix.ClassicalOperator
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ResolventParametrix.WeakParameter.ClassicalPower
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ResolventParametrix.WeakParameter.NegativePower
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.Classical
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ResolventParametrix.ClassicalOperator
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ResolventParametrix.WeakParameter.ClassicalPower
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ResolventParametrix.WeakParameter.NegativePower
 import TauCeti.Analysis.InnerProductSpace.Positive.Relative
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Positivity
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Positivity
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ResolventParametrix.WeakParameter.PrincipalSymbol
 import TauCeti.Topology.VectorBundle.Riemannian.Induced.Basic
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.Sobolev
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.ApproximateResolvent
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Rpow
+public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Balakrishnan
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import TauCeti.Analysis.InnerProductSpace.Complex.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The powers of a positive elliptic operator on a bundle and their principal symbols

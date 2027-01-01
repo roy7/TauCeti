@@ -11,6 +11,10 @@ public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
 
 import TauCeti.CategoryTheory.Preadditive.ModCat.IdealAction.Nakayama
 import TauCeti.CategoryTheory.Preadditive.ModCat.Submodule
+import TauCeti.CategoryTheory.Functor.OfSequence
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # T-nilpotence and right modules

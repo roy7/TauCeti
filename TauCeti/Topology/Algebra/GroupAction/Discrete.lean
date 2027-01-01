@@ -13,7 +13,7 @@ public import Mathlib.Topology.Algebra.MulAction
 public import Mathlib.Topology.Instances.ZMod
 public import Mathlib.Topology.LocallyConstant.Basic
 public import TauCeti.Algebra.GroupAction.DiagonalOrbits
-public import TauCeti.GroupTheory.GroupAction.Effective
+import TauCeti.GroupTheory.GroupAction.Effective
 public import TauCeti.GroupTheory.SpecificGroups.Cyclic.Action.Character
 import TauCeti.Topology.Algebra.MulAction.Discrete
 

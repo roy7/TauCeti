@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Module.Ball.RadialEquiv
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
+import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
 public import TauCeti.LowDimTopology.SeifertFibration
 
 /-!

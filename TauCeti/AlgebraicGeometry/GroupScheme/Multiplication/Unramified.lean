@@ -6,12 +6,14 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.FormallySmooth.Lift.Torsor
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
 import TauCeti.Algebra.Group.Subgroup.Ker
 import TauCeti.AlgebraicGeometry.GroupScheme.Infinitesimal.Derivation
 import TauCeti.AlgebraicGeometry.Scheme.CoefficientInvertibility
 import TauCeti.CategoryTheory.Comma.Over
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.CommGrp_
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # Formally unramified multiplication on commutative group schemes

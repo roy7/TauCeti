@@ -7,6 +7,7 @@ module
 
 public import TauCeti.KnotTheory.SmoothLink.Basic
 public import TauCeti.LowDimTopology.SolidTorusNeighborhood.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Disjoint solid-torus neighbourhoods of links

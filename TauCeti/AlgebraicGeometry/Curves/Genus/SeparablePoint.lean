@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.SerreDuality
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.SerreDuality
 public import Mathlib.AlgebraicGeometry.Geometrically.Integral
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import TauCeti.AlgebraicGeometry.Curves.Genus.ConstantExtension
@@ -15,6 +15,15 @@ import TauCeti.AlgebraicGeometry.Modules.Differentials.Rank
 import TauCeti.AlgebraicGeometry.Modules.Differentials.Rational
 import TauCeti.FieldTheory.FunctionField.Consequences.SeparablePlace
 import TauCeti.FieldTheory.FunctionField.Consequences.SeparatingElement
+public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
+import TauCeti.AlgebraicGeometry.RationalPoint.ResidueField
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import TauCeti.AlgebraicGeometry.LineBundle.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Separable points of small degree on curves of genus at least two

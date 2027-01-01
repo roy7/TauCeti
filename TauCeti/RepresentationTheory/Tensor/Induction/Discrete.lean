@@ -9,7 +9,11 @@ public import TauCeti.RepresentationTheory.Tensor.Induction.Basic
 import TauCeti.Algebra.Algebra.ULift
 import TauCeti.RingTheory.PiTensorProduct.Surjective
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Basic
-public import TauCeti.Topology.Algebra.Group.WreathProduct.Monomial
+import TauCeti.Topology.Algebra.Group.WreathProduct.Monomial
+public import TauCeti.Topology.Algebra.Group.WreathProduct.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Tensor induction of discrete continuous representations

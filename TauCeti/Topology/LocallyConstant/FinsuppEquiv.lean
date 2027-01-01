@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-public import TauCeti.Topology.LocallyConstant.Algebra
+import TauCeti.Topology.LocallyConstant.Algebra
+public import Mathlib.Topology.LocallyConstant.Algebra
 
 /-!
 # Locally constant families of finitely supported functions on a finite set

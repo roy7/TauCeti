@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.CoefficientSemifield.Hom
-public import TauCeti.Algebra.Group.FreeAbelianCharacter
+import TauCeti.Algebra.Group.FreeAbelianCharacter
 public import TauCeti.Algebra.Tropical.Basic
 public import Mathlib.Algebra.Order.Group.Int
 import Mathlib.Algebra.Tropical.BigOperators
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Tropical coefficient semifields

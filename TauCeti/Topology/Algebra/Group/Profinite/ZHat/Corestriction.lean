@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.ZMod
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
+public import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Computing corestriction on the profinite integers

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral.Mul
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral.Mul
 public import TauCeti.LinearAlgebra.LinearPMap.DomainPow
-public import TauCeti.MeasureTheory.Function.LpSeminorm.Polynomial
+import TauCeti.MeasureTheory.Function.LpSeminorm.Polynomial
+public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral
+import TauCeti.MeasureTheory.VectorMeasure.ScalarIntegral
 
 /-!
 # Polynomial spectral integrals on their full domains

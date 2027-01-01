@@ -7,10 +7,14 @@ module
 
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Quotient.ConstantLoop
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Quotient.Tangent.Subfunctor.Basic
-public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Quotient.Tangent.Weight
+import TauCeti.AlgebraicGeometry.AffineGrassmannian.Quotient.Tangent.Weight
 import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace.Values
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 import TauCeti.LinearAlgebra.Submodule.ISupMap
+import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Coweight.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Coweight.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weights of the tangent space and the curve span of a subfunctor of the loop Grassmannian

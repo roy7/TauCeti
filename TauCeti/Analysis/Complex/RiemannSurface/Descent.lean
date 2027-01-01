@@ -13,6 +13,9 @@ import TauCeti.Analysis.Complex.RiemannSurface.Ramification
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Manifold.Complex.Chart
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Holomorphic descent along finite holomorphic maps

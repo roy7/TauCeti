@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.KacMoody.Functoriality
+import TauCeti.Algebra.Lie.KacMoody.Functoriality
 public import TauCeti.Algebra.Lie.KacMoody.RootSpace
 import TauCeti.Algebra.Lie.KacMoody.CartanInjective
 import TauCeti.Algebra.Lie.Presentation.Serre.FiniteType
 import TauCeti.Algebra.Lie.Solvable.Basic
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Transport
+public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Iso
 
 /-!
 # Pinned Lie algebras and the isomorphism theorem

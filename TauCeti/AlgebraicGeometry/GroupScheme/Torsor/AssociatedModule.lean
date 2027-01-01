@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Fpqc
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Fpqc
 public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Monoidal
 public import TauCeti.AlgebraicGeometry.VectorBundle.Rank
-public import TauCeti.CategoryTheory.Sites.Descent.Representation.Cohomologous
+import TauCeti.CategoryTheory.Sites.Descent.Representation.Cohomologous
 public import TauCeti.CategoryTheory.Sites.Descent.Representation.Monoidal
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.GrpObj
 import TauCeti.AlgebraicGeometry.Descent.FiniteLocallyFreeSheaf.Fpqc
 import TauCeti.AlgebraicGeometry.GroupScheme.Torsor
 import TauCeti.CategoryTheory.Sites.Descent.Representation.Associated.Monoidal
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The quasi-coherent module associated with a torsor and a representation

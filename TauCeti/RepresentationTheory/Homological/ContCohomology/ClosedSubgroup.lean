@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Topology.FilteredColimits
+import TauCeti.Algebra.Category.ModuleCat.Topology.FilteredColimits
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CompactDiscrete
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialGroup
-public import TauCeti.Topology.Algebra.Group.Profinite.Basic
-public import TauCeti.Topology.Separation.ZeroDimensional
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialGroup
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.Topology.Separation.ZeroDimensional
 import Mathlib.Topology.Separation.Connected
 import TauCeti.RepresentationTheory.Homological.ContCohomology.ContinuousMulEquiv
 import TauCeti.Topology.Algebra.Group.CompactOpenSubgroup
+import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The cohomology of a closed subgroup as a colimit over the open subgroups containing it

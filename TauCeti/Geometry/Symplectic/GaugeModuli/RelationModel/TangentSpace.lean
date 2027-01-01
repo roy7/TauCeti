@@ -12,6 +12,7 @@ import TauCeti.Geometry.Manifold.MFDeriv.Pi
 import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.Geometry.Symplectic.GaugeModuli.RelationModel.Submersion
 import TauCeti.LinearAlgebra.Matrix.SpecialUnitaryGroup.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The tangent spaces of the coprime relation moduli

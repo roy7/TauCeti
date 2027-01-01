@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Distributions.Hypergeometric.Basic
 public import TauCeti.Probability.Distributions.MultivariateHypergeometric.Basic
+import TauCeti.Data.Nat.Choose.Vandermonde
 
 /-!
 # Coordinate marginals of the multivariate hypergeometric distribution

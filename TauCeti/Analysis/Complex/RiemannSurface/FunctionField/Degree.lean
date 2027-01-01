@@ -14,6 +14,7 @@ import Mathlib.RingTheory.Polynomial.Vieta
 import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Order
 import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Separation
 import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The degree of a meromorphic function over `ℂ(t)`

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.BrownianMotion.TimeIntegral.Basic
-public import TauCeti.MeasureTheory.Integral.Bochner.Lp
+import TauCeti.MeasureTheory.Integral.Bochner.Lp
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.ChoquetDeny
+import TauCeti.MeasureTheory.Group.ChoquetDeny
 public import TauCeti.Probability.Renewal.Lattice.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Harmonic measures of a nonlattice law are multiples of Lebesgue measure

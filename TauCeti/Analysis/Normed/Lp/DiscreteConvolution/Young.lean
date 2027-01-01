@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Lp.DiscreteConvolution
+import TauCeti.Analysis.Normed.Lp.DiscreteConvolution
 import Mathlib.MeasureTheory.Group.Measure
 import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
 import TauCeti.Analysis.Convolution.Young
 import TauCeti.Analysis.MeanInequalities
 import TauCeti.MeasureTheory.Function.LpSeminorm.Count
+import TauCeti.Topology.Algebra.InfiniteSum.DiscreteConvolution
+public import Mathlib.Topology.Algebra.InfiniteSum.DiscreteConvolution
+public import Mathlib.Analysis.Normed.Operator.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Young's convolution inequality for discrete convolution

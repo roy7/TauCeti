@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Index
+import TauCeti.Analysis.Calculus.Morse.Index
 public import TauCeti.Geometry.Manifold.Instances.Projectivization
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
 public import TauCeti.Geometry.Manifold.Morse.Hessian
@@ -18,6 +18,10 @@ import TauCeti.Analysis.Normed.Group.Basic
 import TauCeti.Data.Set.Card
 import TauCeti.Geometry.Manifold.Morse.Diffeomorph
 import TauCeti.LinearAlgebra.Dimension.Pi
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+public import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Moment functions on projective space

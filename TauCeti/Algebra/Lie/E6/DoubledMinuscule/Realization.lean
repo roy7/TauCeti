@@ -9,7 +9,8 @@ public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Datum
 public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Frobenius
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Scheme
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.OperatorCongr
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.OperatorCongr
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Realization of the doubled minuscule Chevalley datum

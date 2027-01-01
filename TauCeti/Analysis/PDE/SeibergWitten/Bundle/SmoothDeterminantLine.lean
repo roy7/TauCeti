@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Determinant
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Determinant
 public import TauCeti.Topology.VectorBundle.SpinStructure.Spinor
+public import TauCeti.Topology.VectorBundle.Determinant
 
 /-!
 # The determinant line of a half-spinor bundle as a smooth line bundle

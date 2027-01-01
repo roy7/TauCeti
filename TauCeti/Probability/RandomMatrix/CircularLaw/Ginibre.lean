@@ -11,6 +11,8 @@ public import TauCeti.Probability.RandomMatrices.Ginibre.Basic
 import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Moments
 import TauCeti.Probability.RandomMatrices.Ginibre.Frobenius
 import TauCeti.Probability.RandomMatrix.CircularLaw.IID
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The circular law for complex Ginibre matrices

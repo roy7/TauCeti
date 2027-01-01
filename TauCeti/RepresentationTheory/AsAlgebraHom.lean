@@ -8,10 +8,11 @@ module
 public import Mathlib.Algebra.MonoidAlgebra.MapDomain
 public import Mathlib.RepresentationTheory.Basic
 public import TauCeti.Algebra.MonoidAlgebra.Augmentation.Basic
-public import TauCeti.Algebra.MonoidAlgebra.MapDomain
-public import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import TauCeti.RepresentationTheory.Intertwining
 import TauCeti.Algebra.Algebra.Subalgebra.Centralizer
 import TauCeti.LinearAlgebra.End.Centralizer.Basic
+public import Mathlib.RepresentationTheory.Intertwining
 
 /-!
 # The monoid-algebra action of a representation

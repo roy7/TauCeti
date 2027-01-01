@@ -11,6 +11,7 @@ public import Mathlib.CategoryTheory.Linear.LinearFunctor
 public import TauCeti.CategoryTheory.FinitelyPresentedFunctor.Basic
 
 import TauCeti.CategoryTheory.Functor.LocallySmall
+public import TauCeti.CategoryTheory.Preadditive.AdditiveFunctor.Basic
 
 /-!
 # Modules over a preadditive category

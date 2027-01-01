@@ -8,13 +8,18 @@ module
 public import Mathlib.Algebra.Ring.Action.Invariant
 public import TauCeti.NumberTheory.LocalField.Teichmuller
 public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.Uniformizer
-public import TauCeti.RingTheory.DiscreteValuationRing.RamificationGroup
-public import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Uniformizer
+import TauCeti.RingTheory.DiscreteValuationRing.RamificationGroup
+import TauCeti.RingTheory.Invariant.Basic
 public import TauCeti.RingTheory.LocalRing.FixedPoints.Basic
 import TauCeti.NumberTheory.LocalField.Units.Decomposition
 import TauCeti.RingTheory.LocalRing.RamificationGroup.UnitFiltration
 import TauCeti.RingTheory.Valuation.ValuativeRel.Action
+public import TauCeti.RingTheory.LocalRing.RamificationGroup.Basic
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The quotient embeddings of the ramification filtration of a local field

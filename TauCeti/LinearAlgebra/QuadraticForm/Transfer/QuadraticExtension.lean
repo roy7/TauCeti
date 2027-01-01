@@ -7,8 +7,11 @@ module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.Hyperbolic
 public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Basic
-public import TauCeti.RingTheory.Norm.Quadratic
+import TauCeti.RingTheory.Norm.Quadratic
 import TauCeti.LinearAlgebra.QuadraticForm.Basic
+public import TauCeti.LinearAlgebra.Dimension.IsQuadraticExtension
+import TauCeti.Algebra.Algebra.Frobenius.DivisionRing
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Trace transfer in a quadratic algebra

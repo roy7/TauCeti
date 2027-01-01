@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Incompressible.LerayProjection.Sobolev
-public import TauCeti.Analysis.Sobolev.AubinLions.WholeSpace
+import TauCeti.Analysis.Sobolev.AubinLions.WholeSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 
 /-!
 # The Aubin–Lions theorem for solenoidal fields

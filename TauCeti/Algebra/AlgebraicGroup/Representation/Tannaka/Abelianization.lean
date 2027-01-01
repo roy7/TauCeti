@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Equivalence
+import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Equivalence
 public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Abelianization
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Reconstruction
 
 /-!
 # Tensor automorphisms as points of the abelianization

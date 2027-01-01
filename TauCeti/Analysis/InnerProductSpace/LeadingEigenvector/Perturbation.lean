@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.LeadingEigenvector.Basic
-public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.SinTheta.Corollaries
-public import TauCeti.Analysis.InnerProductSpace.UnitVector
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.SinTheta.Corollaries
+import TauCeti.Analysis.InnerProductSpace.UnitVector
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Davis–Kahan for the leading eigenvector

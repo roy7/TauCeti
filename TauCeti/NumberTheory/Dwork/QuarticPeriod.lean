@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.SpecialFunctions.OrdinaryHypergeometric
 public import Mathlib.Analysis.SpecialFunctions.RegularizedHypergeometric
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Clausen
+import TauCeti.Analysis.SpecialFunctions.OrdinaryHypergeometric
 
 /-!
 # The holomorphic period of the Dwork quartic family

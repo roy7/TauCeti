@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Galerkin.InverseEvolution
+import TauCeti.Analysis.PDE.Parabolic.Galerkin.InverseEvolution
 import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.NormConvergence
 import TauCeti.Analysis.Semigroups.CauchyProblem.CompactInverse.Perturbation
+import TauCeti.Analysis.Semigroups.CauchyProblem.CompactInverse.Basic
+import TauCeti.Analysis.Semigroups.CauchyProblem.InverseEvolution
+public import TauCeti.Analysis.PDE.Parabolic.Galerkin.Semidiscrete
+public import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.SolutionMap
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Semidiscrete error in terms of elliptic inverses

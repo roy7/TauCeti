@@ -12,6 +12,7 @@ import TauCeti.Algebra.BigOperators.Fin.SplitAt
 import TauCeti.Combinatorics.Enumerative.WordCut
 import TauCeti.Data.Finsupp.Single
 import TauCeti.Order.Sum.Fin
+import TauCeti.Algebra.MvPolynomial.Rename
 
 /-!
 # Monomial quasisymmetric polynomials

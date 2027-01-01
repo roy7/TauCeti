@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.CircleMethod.PrimeExpSum
-public import TauCeti.NumberTheory.CircleMethod.SiegelWalfisz
+import TauCeti.NumberTheory.CircleMethod.SiegelWalfisz
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
+import TauCeti.NumberTheory.CircleMethod.RamanujanSum
+public import TauCeti.NumberTheory.Chebyshev.SiegelWalfisz
 
 /-!
 # The prime exponential sum on the major arcs

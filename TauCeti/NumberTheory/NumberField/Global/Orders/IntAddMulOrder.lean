@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Orders.Discriminant
-public import TauCeti.NumberTheory.NumberField.Global.Orders.Maximal
+import TauCeti.NumberTheory.NumberField.Global.Orders.Maximal
 public import Mathlib.Data.ZMod.QuotientRing
 public import Mathlib.NumberTheory.NumberField.Units.Basic
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.IntCast
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Norm
+public import TauCeti.NumberTheory.NumberField.Global.Orders.Picard
 
 /-!
 # The order `ℤ + f 𝓞 K`

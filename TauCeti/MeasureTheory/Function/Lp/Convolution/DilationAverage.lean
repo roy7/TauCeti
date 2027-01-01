@@ -8,6 +8,7 @@ module
 public import TauCeti.MeasureTheory.Function.Lp.Convolution.Basic
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.MeasureTheory.Integral.Bochner.Lp
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Averages of dilated convolution kernels

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Bivariate.Plackett
+import TauCeti.Probability.Distributions.Gaussian.Bivariate.Plackett
 import Mathlib.MeasureTheory.Measure.Portmanteau
 import TauCeti.Analysis.Calculus.Deriv.MeanValue
 import TauCeti.Probability.Distributions.Gaussian.Continuity
 import TauCeti.Probability.Distributions.Gaussian.Multivariate
+public import TauCeti.Probability.Distributions.Gaussian.Bivariate.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Concordance of the standard bivariate normal law

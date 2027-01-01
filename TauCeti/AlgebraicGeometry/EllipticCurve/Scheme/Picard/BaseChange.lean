@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FieldPoints.Naturality
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FieldPoints.Naturality
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Picard.Basic
-public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
+import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
 import TauCeti.AlgebraicGeometry.LineBundle.FieldExtension
 import TauCeti.AlgebraicGeometry.RationalPoint.IdealSheaf
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.VariableChange.Hom
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.MapAlong
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Base change of line bundles on an elliptic Weierstrass curve

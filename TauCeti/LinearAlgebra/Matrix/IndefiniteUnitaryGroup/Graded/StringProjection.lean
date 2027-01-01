@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.OddGluedBasis
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The projection defect of an odd glued string

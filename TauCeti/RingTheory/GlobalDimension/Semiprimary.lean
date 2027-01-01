@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.HopkinsLevitzki
-public import TauCeti.Algebra.Category.ModuleCat.Quotient
+import TauCeti.Algebra.Category.ModuleCat.Quotient
 public import TauCeti.RingTheory.GlobalDimension
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+import TauCeti.RingTheory.Jacobson.Semilocal
+import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # The global dimension of a semiprimary ring

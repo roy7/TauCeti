@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Evaluation
-public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Sections
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Sections
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Topology.Sheaves.Exact
+public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Basic
 
 /-!
 # The point-twist exact sequence for holomorphic bundles

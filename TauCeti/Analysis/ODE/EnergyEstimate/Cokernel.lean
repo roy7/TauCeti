@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.ClosedRange
-public import TauCeti.Analysis.ODE.EnergyEstimate.Sobolev
-public import TauCeti.Analysis.Sobolev.GraphStep.Coordinates
+import TauCeti.Analysis.Fredholm.ClosedRange
+import TauCeti.Analysis.ODE.EnergyEstimate.Sobolev
+import TauCeti.Analysis.Sobolev.GraphStep.Coordinates
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import TauCeti.Analysis.ODE.TrajectoryOperator.Kernel
 import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.ODE.Caratheodory
+import TauCeti.Analysis.Sobolev.W1p.Density
+import TauCeti.Analysis.Calculus.LineDeriv.Basic
+import TauCeti.MeasureTheory.Function.LocallyIntegrable
 
 /-!
 # The cokernel of the trajectory operator

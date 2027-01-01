@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.AssociationScheme.Hamming.Basic
-public import TauCeti.Combinatorics.AssociationScheme.PerfectSet
+import TauCeti.Combinatorics.AssociationScheme.PerfectSet
 public import TauCeti.InformationTheory.Coding.DistanceDistribution
 public import TauCeti.InformationTheory.Coding.Krawtchouk.Basic
 
@@ -16,6 +16,7 @@ import Mathlib.Data.Matrix.Mul
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.InformationTheory.Coding.Krawtchouk.Kernel
 import TauCeti.InformationTheory.Hamming.Ball
+import TauCeti.InformationTheory.Hamming
 
 /-!
 # Lloyd's theorem for perfect codes in Hamming space

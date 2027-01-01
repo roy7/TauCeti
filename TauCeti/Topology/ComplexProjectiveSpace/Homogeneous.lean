@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.EuclideanLin
-public import TauCeti.Analysis.Normed.Module.Ball.Action
-public import TauCeti.Geometry.Sphere.LinearIsometry
+import TauCeti.Analysis.Normed.Module.Ball.Action
+import TauCeti.Geometry.Sphere.LinearIsometry
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Block
-public import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Topology.Algebra.UnitaryGroup
 public import TauCeti.Topology.ComplexProjectiveSpace.Basic
 import TauCeti.Topology.Algebra.GroupAction.Transitive
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Complex projective space as the homogeneous space `U(n + 1) / (U(1) × U(n))`

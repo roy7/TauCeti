@@ -9,6 +9,10 @@ public import Mathlib.Topology.Connected.Basic
 public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 public import TauCeti.RingTheory.GradedAlgebra.Lefschetz.Basic
 import TauCeti.Analysis.Matrix.Hermitian.Signature.BilinearForm
+import TauCeti.LinearAlgebra.PerfectPairing.Finite
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.PosDef
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Hodge–Riemann relations along a nonsingular family

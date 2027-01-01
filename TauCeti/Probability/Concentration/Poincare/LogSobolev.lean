@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 public import TauCeti.MeasureTheory.Integral.Entropy.Basic
-public import TauCeti.MeasureTheory.Integral.Dilation
-public import TauCeti.Probability.Distributions.Bernoulli.Basic
+import TauCeti.MeasureTheory.Integral.Dilation
+import TauCeti.Probability.Distributions.Bernoulli.Basic
+public import Mathlib.Probability.Distributions.Bernoulli
+import TauCeti.Analysis.Calculus.FDeriv.Comp
 
 /-!
 # Poincaré and logarithmic Sobolev inequalities

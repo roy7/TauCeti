@@ -7,6 +7,10 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.ClassFormation
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Product
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Cup product with a class of a finite normal layer

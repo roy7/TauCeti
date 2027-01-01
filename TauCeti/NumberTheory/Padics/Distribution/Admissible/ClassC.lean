@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.Padics.Distribution.Admissible.Basic
 public import TauCeti.NumberTheory.Padics.Distribution.Amice.ClassC
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Distributions of order `r` are the continuous functionals on `C^r`

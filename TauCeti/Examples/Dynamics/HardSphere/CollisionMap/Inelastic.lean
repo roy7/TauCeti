@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.Dynamics.HardSphere.CollisionMap.FixedTime
+import TauCeti.Examples.Dynamics.HardSphere.CollisionMap.FixedTime
+public import TauCeti.Dynamics.HardSphere.TwoBody.Map
 
 /-!
 # Examples: the totally inelastic two-body rule

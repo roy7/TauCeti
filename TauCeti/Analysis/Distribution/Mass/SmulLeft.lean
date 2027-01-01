@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Distribution.TestFunction.SmulLeft
 public import Mathlib.Analysis.Distribution.Support
 import TauCeti.Analysis.Distribution.Mass.Support
 import TauCeti.Analysis.Normed.Module.Alternating.Uncurry.Fin
+import TauCeti.Analysis.Distribution.Support
 
 /-!
 # Mass of smooth multiples and contractions of currents

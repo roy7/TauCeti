@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus
 public import TauCeti.Geometry.Manifold.Orientation.Prod
-public import TauCeti.Geometry.Manifold.Orientation.Quotient
+import TauCeti.Geometry.Manifold.Orientation.Quotient
+public import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The orientation of a mapping torus

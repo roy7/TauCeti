@@ -10,6 +10,11 @@ public import TauCeti.ModelTheory.ModelCompleteness
 public import Mathlib.Basic.Real.Basic
 import TauCeti.Algebra.Order.Group.Divisible
 import TauCeti.ModelTheory.QuantifierElimination.Embeddings
+import TauCeti.ModelTheory.QuantifierElimination.Models
+import TauCeti.ModelTheory.Algebra.Group.TermWord
+import TauCeti.ModelTheory.Complexity
+import TauCeti.ModelTheory.Syntax
+import TauCeti.GroupTheory.Divisible.Basic
 
 /-!
 # Quantifier elimination for divisible ordered abelian groups

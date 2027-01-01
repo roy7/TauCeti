@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.AInfinity.Induced
 public import TauCeti.CategoryTheory.Graded.ShiftClosure
+import TauCeti.CategoryTheory.AInfinity.Stasheff
 
 /-!
 # Formal shifts of an A-infinity category

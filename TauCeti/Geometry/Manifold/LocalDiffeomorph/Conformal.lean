@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import Mathlib.Geometry.Manifold.Riemannian.Basic
-public import TauCeti.Analysis.Calculus.Conformal.Liouville
+import TauCeti.Analysis.Calculus.Conformal.Liouville
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
+public import Mathlib.Geometry.Euclidean.Inversion.Basic
+public import Mathlib.Analysis.Calculus.Conformal.NormedSpace
 
 /-!
 # Transitions between conformal charts

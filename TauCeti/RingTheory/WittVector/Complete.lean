@@ -9,8 +9,8 @@ public import Mathlib.RingTheory.AdicCompletion.Topology
 public import Mathlib.RingTheory.WittVector.DiscreteValuationRing
 public import Mathlib.RingTheory.WittVector.TeichmullerSeries
 public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Module.Basic
-public import TauCeti.RingTheory.Valuation.Integers
-public import TauCeti.Topology.Algebra.Valued.NormedValued
+import TauCeti.RingTheory.Valuation.Integers
+import TauCeti.Topology.Algebra.Valued.NormedValued
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.RingTheory.AdicCompletion.Coordinates
 import TauCeti.RingTheory.AdicCompletion.Finite
@@ -21,6 +21,7 @@ import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.Ideal.Span.Pair
 import TauCeti.RingTheory.WittVector.Defs
 import TauCeti.RingTheory.WittVector.Units
+public import Mathlib.Topology.Algebra.Valued.NormedValued
 
 /-!
 # `(p, [ϖ])`-adic completeness of Witt vectors of a perfect ring

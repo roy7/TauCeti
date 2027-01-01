@@ -5,7 +5,8 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Quasirandom.Codegree
+import TauCeti.Combinatorics.SimpleGraph.Quasirandom.Codegree
+public import TauCeti.Combinatorics.SimpleGraph.Quasirandom.Basic
 
 /-!
 # Convergence of densities implies discrepancy

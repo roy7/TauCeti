@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.FilteredColimits
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.FilteredColimits
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable
+public import Mathlib.Algebra.Category.Ring.Basic
+public import Mathlib.CategoryTheory.Filtered.Basic
 
 /-!
 # Algebraic `K₁` of a filtered colimit of rings

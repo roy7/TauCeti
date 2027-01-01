@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.SparsePlaces
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.SparsePlaces
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.OfInt
 
 /-!
 # Near pairs of sparse cyclotomic places

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.E6.Minuscule.GroupScheme
 public import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.RankOne.Basic
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.RankOne
 
 /-!

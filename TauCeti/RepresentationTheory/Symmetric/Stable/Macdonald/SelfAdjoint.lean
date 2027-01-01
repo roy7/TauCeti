@@ -14,6 +14,11 @@ import TauCeti.RingTheory.PowerSeries.Exp.Subst
 import TauCeti.RingTheory.PowerSeries.Log.Basic
 import TauCeti.RepresentationTheory.Symmetric.Stable.ExponentialFormula
 import TauCeti.RepresentationTheory.Symmetric.Stable.WeightedCauchy
+import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Macdonald's difference operators are self-adjoint for the `(q, t)`-scalar product

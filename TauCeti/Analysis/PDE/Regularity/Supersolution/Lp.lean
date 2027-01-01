@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Supersolution.Basic
+import TauCeti.Analysis.PDE.Regularity.Supersolution.Basic
 import TauCeti.Analysis.PDE.Regularity.Supersolution.LowerOrder
+import TauCeti.Analysis.PDE.Regularity.LocalBoundedness.Basic
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Lower bounds from negative powers of supersolutions

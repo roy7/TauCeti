@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.Generation
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.Generation
 import TauCeti.GroupTheory.GroupAction.TwoTransitive.DoubleCoset
+public import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.Torus
 
 /-!
 # The order of the Suzuki groups

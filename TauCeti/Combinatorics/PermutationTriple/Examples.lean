@@ -5,17 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.PermutationTriple.EulerCharacteristic
+import TauCeti.Combinatorics.PermutationTriple.EulerCharacteristic
 public import TauCeti.Combinatorics.PermutationTriple.GeometryType
 public import TauCeti.Combinatorics.PermutationTriple.BlockQuotient
 public import TauCeti.Combinatorics.PermutationTriple.Regular
-public import TauCeti.GroupTheory.GroupAction.FinRotate
-public import TauCeti.GroupTheory.Perm.OrbitCount.FinRotate
+import TauCeti.GroupTheory.GroupAction.FinRotate
+import TauCeti.GroupTheory.Perm.OrbitCount.FinRotate
 public import Mathlib.GroupTheory.Perm.Closure
 public import Mathlib.GroupTheory.Perm.Cycle.Concrete
 import Mathlib.Data.ZMod.QuotientGroup
 import Mathlib.Tactic.Linarith
 import TauCeti.Logic.Equiv.Fin.Rotate
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Examples of permutation triples

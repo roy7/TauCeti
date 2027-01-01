@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.SymbolQuantization
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.LocallyFiniteSum
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.LocallyFiniteSum
 import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
 import TauCeti.Geometry.Manifold.BumpFunction
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Geometry.Manifold.PartitionOfUnity.EnlargedCutoff
 import TauCeti.Topology.VectorBundle.Trivialization
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+import TauCeti.Analysis.Pseudodifferential.Manifold.Composition
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocallyFiniteSum
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Quantization of principal symbols between vector bundles

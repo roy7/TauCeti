@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Tree.KeptSubtree
-public import TauCeti.Probability.Distributions.SetBernoulli
+import TauCeti.Probability.Distributions.SetBernoulli
 public import TauCeti.Probability.GaltonWatson.Thinning
 public import TauCeti.Probability.GaltonWatson.Tree
 import TauCeti.Probability.GaltonWatson.BranchingProperty

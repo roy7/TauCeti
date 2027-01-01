@@ -5,14 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.ContinuousExistence
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.ContinuousExistence
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.Basic
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.PadicEmbedding
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FiniteComponent
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FinitePart
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FiniteComponent
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FinitePart
 public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.ArtinMap
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Restriction
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FiniteArtinMap
+public import Mathlib.NumberTheory.Padics.Complex
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Topology.Algebra.Group.LocallyConstant
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The `p`-adic Galois character of an algebraic Hecke character

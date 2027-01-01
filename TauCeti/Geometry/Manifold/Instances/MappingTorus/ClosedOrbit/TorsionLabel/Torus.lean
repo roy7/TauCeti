@@ -8,10 +8,11 @@ module
 public import TauCeti.AlgebraicTopology.Singular.Torus.FirstHomology
 public import TauCeti.Dynamics.TorusAutomorphism
 public import TauCeti.Dynamics.TorusAutomorphism.Torsion.Basic
-public import TauCeti.Geometry.Manifold.DeRham.MappingTorus.TimeClass
-public import TauCeti.Geometry.Manifold.Instances.AddCircle.Torus
+import TauCeti.Geometry.Manifold.DeRham.MappingTorus.TimeClass
+import TauCeti.Geometry.Manifold.Instances.AddCircle.Torus
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.TorsionLabel.Basic
 import TauCeti.Algebra.AddCircle
+import TauCeti.GroupTheory.QuotientGroup.Basic
 
 /-!
 # Torsion labels of the closed orbits of a linear torus map

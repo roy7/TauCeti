@@ -7,11 +7,14 @@ module
 
 public import TauCeti.Algebra.Cluster.Examples.SomosFour.Basic
 public import TauCeti.Algebra.Cluster.Examples.SomosFour.Recurrence
-public import TauCeti.Algebra.Cluster.Seed.Classical
+import TauCeti.Algebra.Cluster.Seed.Classical
 public import TauCeti.Algebra.Cluster.CoefficientSemifield.Subgroup.Ordered
 
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
+import TauCeti.Algebra.Cluster.Laurent.Specialization
+public import TauCeti.Algebra.Cluster.Seed.Word
+public import TauCeti.Algebra.Cluster.CoefficientSemifield.Universal
 
 /-!
 # Integrality of the Somos–4 sequence via the Laurent phenomenon

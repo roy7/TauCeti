@@ -5,13 +5,21 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Metric.FirstJet
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Distance
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Metric.FirstJet
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Distance
 import TauCeti.Analysis.InnerProductSpace.Coercive
 import TauCeti.Topology.Algebra.Module.SymmetricBilinear.Basic
 import TauCeti.Topology.ContinuousMap.Ascoli
 import TauCeti.Topology.MetricSpace.EBall
 import TauCeti.Topology.MetricSpace.Lipschitz.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.Pullback.Basic
+public import TauCeti.Analysis.Normed.Operator.NormedSpace
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Derivative.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Norm.Basic
+import TauCeti.Analysis.Normed.Operator.Bilinear
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Compactness of exponential pullback metrics

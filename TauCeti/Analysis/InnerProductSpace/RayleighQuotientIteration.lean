@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.InverseIteration
+import TauCeti.Analysis.InnerProductSpace.InverseIteration
 public import TauCeti.Analysis.InnerProductSpace.Spectral.RayleighQuotient
 import Mathlib.Analysis.SpecificLimits.Basic
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Eigenbasis
 
 /-!
 # Local cubic convergence of Rayleigh quotient iteration

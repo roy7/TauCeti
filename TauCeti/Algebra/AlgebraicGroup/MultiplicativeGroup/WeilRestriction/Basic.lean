@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
 public import TauCeti.Algebra.HopfAlgebra.WeilRestriction
-public import TauCeti.Algebra.Polynomial.Laurent.Smooth
-public import TauCeti.RingTheory.WeilRestriction.Smooth
+import TauCeti.Algebra.Polynomial.Laurent.Smooth
+import TauCeti.RingTheory.WeilRestriction.Smooth
 
 /-!
 # The Weil restriction of the multiplicative group

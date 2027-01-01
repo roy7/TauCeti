@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Module.HilbertSum
-public import TauCeti.Analysis.CStarAlgebra.Multiplier.CompactOperator.Basic
-public import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Self
+import TauCeti.Analysis.CStarAlgebra.Multiplier.CompactOperator.Basic
+import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Self
 import TauCeti.Analysis.CStarAlgebra.Module.HilbertSum.Orthogonal
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.HilbertSum
+public import TauCeti.Analysis.CStarAlgebra.Module.Self
+public import TauCeti.Analysis.CStarAlgebra.Multiplier.Nondegenerate
+public import TauCeti.Analysis.Normed.Operator.Compact.Calkin
 
 /-!
 # C⋆-algebras on which the compact operators act nondegenerately

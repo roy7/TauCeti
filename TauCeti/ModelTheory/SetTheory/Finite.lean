@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.SetTheory.Function
-public import TauCeti.ModelTheory.SetTheory.Rank
+import TauCeti.ModelTheory.SetTheory.Rank
+import TauCeti.ModelTheory.SetTheory.Definable
+import TauCeti.ModelTheory.Definability.Basic
+import TauCeti.SetTheory.ZFC.Basic
 
 /-!
 # Finite sets in a transitive model of ZF

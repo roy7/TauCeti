@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.GradedAlgebra.Localization
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.BaseChange
+import TauCeti.AlgebraicGeometry.Modules.GradedAlgebra.Localization
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.BaseChange
+public import TauCeti.AlgebraicGeometry.Modules.GradedAlgebra.Sections
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
+public import Mathlib.AlgebraicGeometry.Sites.SmallAffineZariski
+import Mathlib.CategoryTheory.ExtremalEpi
+public import TauCeti.RingTheory.GradedAlgebra.DirectSum
 
 /-!
 # The relative `Proj` of a graded quasi-coherent algebra

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
+import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
 public import Mathlib.CategoryTheory.Preadditive.Yoneda.Basic
 public import Mathlib.Algebra.Module.Shrink
 public import Mathlib.CategoryTheory.Limits.Yoneda
+public import Mathlib.LinearAlgebra.Span.Basic
+import Mathlib.Tactic.NormNum.Inv
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # The forgetful functor on modules is corepresentable

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ACL.WeakDeriv
+import TauCeti.Analysis.Calculus.ACL.WeakDeriv
 import Mathlib.Analysis.Calculus.BumpFunction.Convolution
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
@@ -21,6 +21,9 @@ import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
 import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
 import TauCeti.Topology.ContinuousOn.Dense
+public import TauCeti.Analysis.Calculus.ACL.Basic
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 
 /-!
 # Continuous weakly differentiable maps are `ACL`

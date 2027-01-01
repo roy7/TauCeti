@@ -8,6 +8,7 @@ module
 public import TauCeti.FieldTheory.GaloisCohomology.KalethaGroup.Hom
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.RootsOfUnity
 import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.FiniteModule
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The second cohomology of the finite levels of Kaletha's group

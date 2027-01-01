@@ -8,7 +8,11 @@ module
 public import Mathlib.CategoryTheory.Functor.KanExtension.DenseIff
 public import Mathlib.CategoryTheory.Sites.IsSheafFor
 public import Mathlib.CategoryTheory.Sites.SheafOfTypes
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Action
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Action
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.Mod
+public import Mathlib.CategoryTheory.Monoidal.Grp
+public import Mathlib.CategoryTheory.Endomorphism
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Actions of a group object covered by its global sections

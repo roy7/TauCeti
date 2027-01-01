@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Angle
-public import TauCeti.Analysis.Calculus.FDeriv.Matrix
+import TauCeti.Analysis.Calculus.FDeriv.Matrix
 public import TauCeti.LinearAlgebra.Matrix.TransposeLattice
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniqueness of action variables up to integral affine changes

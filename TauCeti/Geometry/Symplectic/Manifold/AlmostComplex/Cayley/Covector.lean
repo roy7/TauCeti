@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cayley.Covector
+import TauCeti.Geometry.Symplectic.Cayley.Covector
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Contractible
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Segment
 import TauCeti.Topology.Homotopy.DeformationRetract
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cayley segments and contractions with a prescribed composite

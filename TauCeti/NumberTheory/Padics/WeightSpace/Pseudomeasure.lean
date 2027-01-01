@@ -6,8 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Meromorphic.Order
-public import TauCeti.NumberTheory.Padics.Measure.ExtendCoefficients.Pseudomeasure
-public import TauCeti.NumberTheory.Padics.WeightSpace.Measure
+import TauCeti.NumberTheory.Padics.Measure.ExtendCoefficients.Pseudomeasure
+import TauCeti.NumberTheory.Padics.WeightSpace.Measure
+public import TauCeti.RingTheory.Iwasawa.Pseudomeasure
+public import TauCeti.NumberTheory.Padics.Measure.ExtendCoefficients.Algebra
+public import TauCeti.NumberTheory.Padics.WeightSpace.Basic
+public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Units
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.NumberTheory.Padics.PadicInt.Basic
+public import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pseudomeasures on weight discs

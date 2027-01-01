@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Vertex.StateFieldProduct
-public import TauCeti.Algebra.Vertex.Borcherds.Field
+import TauCeti.Algebra.Vertex.StateFieldProduct
+import TauCeti.Algebra.Vertex.Borcherds.Field
 import TauCeti.Algebra.BigOperators.Finprod
+public import TauCeti.Algebra.Vertex.Axioms
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Integer field products and the Borcherds identity

@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Invariants
-public import TauCeti.RingTheory.Invariant.Free
+import TauCeti.RingTheory.Invariant.Free
 import Mathlib.LinearAlgebra.TensorProduct.Lift
-public import TauCeti.Algebra.Algebra.SMulDistribClass
+import TauCeti.Algebra.Algebra.SMulDistribClass
 import TauCeti.Algebra.Group.Action.MulDistribMulAction
-public import TauCeti.LinearAlgebra.TensorProduct.SMulDistribClass
+import TauCeti.LinearAlgebra.TensorProduct.SMulDistribClass
 public import TauCeti.RepresentationTheory.NormInvariants
 import TauCeti.RingTheory.Invariant.Basic
+public import Mathlib.RingTheory.Invariant.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Galois descent of modules along a free action of a finite group

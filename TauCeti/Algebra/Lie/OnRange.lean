@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.OfAssociative
-public import TauCeti.LinearAlgebra.Isomorphisms
+import TauCeti.LinearAlgebra.Isomorphisms
 
 /-!
 # The Lie homomorphism induced on the range of a linear map

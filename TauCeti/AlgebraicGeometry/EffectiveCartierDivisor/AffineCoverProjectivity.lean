@@ -5,9 +5,11 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.CanonicalSection
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.CanonicalSection
 public import TauCeti.AlgebraicGeometry.LineBundle.Ample
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Embedding
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Embedding
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
 
 /-!
 # Affine Cartier covers from a common line-bundle class

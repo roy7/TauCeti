@@ -5,15 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Ramification
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
-public import TauCeti.NumberTheory.Multiquadratic.Unramified.Maximality
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Ramification
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import TauCeti.NumberTheory.Multiquadratic.Unramified.Maximality
 import Mathlib.NumberTheory.NumberField.CMField
 import Mathlib.RingTheory.RingHom.Unramified
 import TauCeti.FieldTheory.AlgHom
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Defs
 import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.GaloisGroup
 import TauCeti.NumberTheory.RamificationInertia.Tower
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Quadratic
+public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Degree
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Degree
+import TauCeti.FieldTheory.IntermediateField.Quadratic
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
+public import Mathlib.FieldTheory.Galois.Abelian
+public import Mathlib.RingTheory.Unramified.Locus
 
 /-!
 # The genus-field candidate of a real quadratic field

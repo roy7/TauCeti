@@ -12,14 +12,14 @@ public import Mathlib.LinearAlgebra.QuadraticForm.Basic
 public import Mathlib.Topology.Algebra.Group.ClosedSubgroup
 public import Mathlib.Topology.Sets.Opens
 public import TauCeti.Analysis.Matrix.Frobenius
-public import TauCeti.Geometry.Lie.Subgroup.Unitary.Basic
-public import TauCeti.Geometry.Manifold.Algebra.LieGroup
+import TauCeti.Geometry.Lie.Subgroup.Unitary.Basic
+import TauCeti.Geometry.Manifold.Algebra.LieGroup
 public import TauCeti.RepresentationTheory.InvariantForm
 public import TauCeti.Topology.Algebra.UnitaryGroup
 import Mathlib.Algebra.Star.UnitaryStarAlgAut
 import TauCeti.Algebra.Star.Unitary.Basic
 import TauCeti.Analysis.Matrix.Exponential.Block
-import TauCeti.Analysis.Matrix.Normed
+public import TauCeti.Analysis.Matrix.Normed
 import TauCeti.Analysis.Normed.Algebra.MatrixExponential
 import TauCeti.Analysis.SpecialFunctions.Exponential
 import TauCeti.Geometry.Lie.Subgroup.Countable.Basic
@@ -29,6 +29,10 @@ import TauCeti.LinearAlgebra.Matrix.Block
 import TauCeti.LinearAlgebra.Matrix.Hermitian.Basic
 import TauCeti.LinearAlgebra.Matrix.Trace.Hermitian
 import TauCeti.LinearAlgebra.Matrix.Unique
+public import TauCeti.Geometry.Lie.Subgroup.Units
+public import TauCeti.Geometry.Manifold.PullbackGroupoid
+import TauCeti.Topology.Algebra.Star.Unitary
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The matrix Lie algebra of a closed subgroup of the unitary group

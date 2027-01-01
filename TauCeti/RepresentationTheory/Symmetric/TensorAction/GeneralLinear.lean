@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Kronecker.FactorPermutation
+import TauCeti.LinearAlgebra.Matrix.Kronecker.FactorPermutation
 public import TauCeti.RepresentationTheory.ClassicalGroups.TensorPower.Basic
-public import TauCeti.RepresentationTheory.Symmetric.TensorAction.SchurWeyl
+import TauCeti.RepresentationTheory.Symmetric.TensorAction.SchurWeyl
+import TauCeti.RepresentationTheory.AsAlgebraHom
 
 /-!
 # Schur-Weyl duality between the images of `k[GLₙ]` and `k[S_d]`

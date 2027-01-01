@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Exponential
-public import TauCeti.Analysis.CStarAlgebra.PedersenIdeal.ZeroAtInfty
+import TauCeti.Analysis.CStarAlgebra.PedersenIdeal.ZeroAtInfty
 public import TauCeti.Analysis.SpecialFunctions.Hat
 import TauCeti.Analysis.Distribution.SchwartzSpace.Gaussian
+public import TauCeti.Analysis.CStarAlgebra.PedersenIdeal
 
 /-!
 # The Pedersen ideal of `C₀(ℝ)`

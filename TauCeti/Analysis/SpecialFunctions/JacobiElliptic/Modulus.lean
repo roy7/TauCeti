@@ -6,10 +6,13 @@ Authors: witeg4
 module
 
 public import TauCeti.Analysis.SpecialFunctions.JacobiElliptic.Epsilon
-public import TauCeti.NumberTheory.ModularForms.ModularLambda.Theta
+import TauCeti.NumberTheory.ModularForms.ModularLambda.Theta
 import TauCeti.Analysis.ODE.Complex.OrdinaryPoint
 import TauCeti.Analysis.SpecialFunctions.JacobiElliptic.Derivative
 import Mathlib.Analysis.Normed.Module.Connected
+public import TauCeti.NumberTheory.ModularForms.ModularLambda.Basic
+import TauCeti.Analysis.SpecialFunctions.JacobiElliptic.Quadratic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Dependence of the Jacobian elliptic functions on the squared modulus

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.RegularValue.Factorization
+import TauCeti.Geometry.Manifold.RegularValue.Factorization
 import Mathlib.Topology.Order.IntermediateValue
+public import TauCeti.Geometry.Manifold.RegularValue
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Separation by a regular scalar level

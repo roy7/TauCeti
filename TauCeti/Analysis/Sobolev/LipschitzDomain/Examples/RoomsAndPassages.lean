@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.BoundaryPart
+import TauCeti.Analysis.Sobolev.LipschitzDomain.BoundaryPart
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.InnerProductSpace.OfLinearIsometry
 import TauCeti.Analysis.Normed.Lp.ProdLp
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
+public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Rooms and passages: Poincaré inequalities fail without the Lipschitz hypothesis

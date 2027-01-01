@@ -11,6 +11,8 @@ public import Mathlib.Topology.Algebra.Group.Units
 public import TauCeti.RingTheory.PowerSeries.Frobenius.Norm
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.RingTheory.PowerSeries.Frobenius.Limit
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Norm-fixed units of `ℤ_p⟦T⟧`

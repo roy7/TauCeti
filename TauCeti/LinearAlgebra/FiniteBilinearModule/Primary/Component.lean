@@ -9,6 +9,10 @@ public import TauCeti.LinearAlgebra.FiniteBilinearModule.Quadratic.Basic
 public import Mathlib.GroupTheory.Torsion
 import Mathlib.Data.Nat.Factorization.Basic
 import TauCeti.Algebra.Group.Primary.Basic
+import TauCeti.Algebra.Module.CharacterModule
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Primary components of finite bilinear and quadratic modules

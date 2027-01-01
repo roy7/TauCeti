@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Divisible.Rat
-public import TauCeti.GroupTheory.Divisible.Units
+import TauCeti.GroupTheory.Divisible.Rat
+import TauCeti.GroupTheory.Divisible.Units
 public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
+public import Mathlib.GroupTheory.Divisible
 
 /-!
 # Units of absolutely integrally closed rings

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.LocalNormalForm
-public import TauCeti.Analysis.Complex.RiemannSurface.Degree
+import TauCeti.Analysis.Complex.RiemannSurface.LocalNormalForm
+import TauCeti.Analysis.Complex.RiemannSurface.Degree
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Logic.Equiv.PartialEquiv
+public import TauCeti.Analysis.Complex.RiemannSurface.LocalMultiplicity
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Discs above a branch value

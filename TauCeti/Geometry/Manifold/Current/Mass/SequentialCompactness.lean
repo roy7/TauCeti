@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Current.Mass.Compactness
+import TauCeti.Geometry.Manifold.Current.Mass.Compactness
 import Mathlib.Data.Finsupp.Encodable
 import Mathlib.Logic.Equiv.List
 import TauCeti.Analysis.Normed.Module.Basic
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.SecondCountable
 import TauCeti.Geometry.Manifold.Current.DenseTests
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+public import TauCeti.Geometry.Manifold.Current.Mass
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Weakly convergent subsequences of mass-bounded currents

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.BoundaryFlow.Collar
-public import TauCeti.Geometry.Symplectic.Liouville.GluedCompletion
+import TauCeti.Geometry.Manifold.Boundary.BoundaryFlow.Collar
+import TauCeti.Geometry.Symplectic.Liouville.GluedCompletion
 import TauCeti.Geometry.Manifold.Boundary.BoundaryFlow.Continuous
 import TauCeti.Geometry.Manifold.Boundary.Collar.Local
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
@@ -19,6 +19,18 @@ import TauCeti.Geometry.Manifold.ModelTransport.Diffeomorph
 import TauCeti.Geometry.Manifold.ModelTransport.EuclideanSpace
 import TauCeti.Geometry.Symplectic.Liouville.Collar.Basic
 import TauCeti.Geometry.Symplectic.Liouville.VectorField.Interior
+public import TauCeti.Geometry.Manifold.IntegralCurve.Forward
+public import TauCeti.Geometry.Symplectic.Liouville.Completion
+public import TauCeti.Geometry.Contact.Symplectization.Basic
+public import TauCeti.Geometry.Manifold.Boundary.Orientation
+public import TauCeti.Geometry.Manifold.Boundary.Charts
+public import TauCeti.Geometry.Manifold.Boundary.Interior
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The completion of a Liouville domain with boundary

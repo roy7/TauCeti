@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Module.TensorProduct.Complex
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Grading.Unit
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Grading.Unit
+public import TauCeti.Algebra.Homology.GradedCochainComplex
 
 /-!
 # Unit isomorphisms for balanced DG tensor complexes

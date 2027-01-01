@@ -8,9 +8,11 @@ module
 public import Mathlib.RingTheory.PowerSeries.Restricted
 public import Mathlib.Topology.Algebra.InfiniteSum.Module
 public import Mathlib.Topology.Algebra.InfiniteSum.Nonarchimedean
-public import TauCeti.Analysis.Matrix.Ultra.Basic
-public import TauCeti.Analysis.SpecificLimits.ProductMajorant
+import TauCeti.Analysis.Matrix.Ultra.Basic
+import TauCeti.Analysis.SpecificLimits.ProductMajorant
 public import TauCeti.LinearAlgebra.Matrix.Minor
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 
 /-!
 # Principal-minor series of infinite matrices

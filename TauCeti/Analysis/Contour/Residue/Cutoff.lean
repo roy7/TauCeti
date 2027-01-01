@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.DifferentialForm.Complex
-public import TauCeti.Analysis.Calculus.DifferentialForm.Stokes
-public import TauCeti.Analysis.Contour.Residue.Theorem
+import TauCeti.Analysis.Calculus.DifferentialForm.Stokes
+import TauCeti.Analysis.Contour.Residue.Theorem
 import TauCeti.MeasureTheory.Integral.Circle.Integral
+import TauCeti.Analysis.Calculus.DifferentialForm.Basic
+public import TauCeti.Analysis.Contour.Residue.Basic
 
 /-!
 # The residue at an isolated singularity as the integral of a cutoff

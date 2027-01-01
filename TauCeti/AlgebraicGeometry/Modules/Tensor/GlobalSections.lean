@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Tensor.Sections
-public import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
+import TauCeti.AlgebraicGeometry.Modules.Tensor.Sections
+import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
 
 /-!
 # Global scalar multiplication on tensor products of modules

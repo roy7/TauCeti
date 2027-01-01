@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
 import TauCeti.RingTheory.Invariant.Normal.Finite
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Normality of glued finite group quotients

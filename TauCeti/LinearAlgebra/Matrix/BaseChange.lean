@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 public import Mathlib.LinearAlgebra.TensorProduct.Pi
-public import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Algebra.Algebra.Pi
 

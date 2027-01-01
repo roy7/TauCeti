@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.ContMDiffOne
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.ContMDiffOne
 import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Schrodinger
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Schrödinger lower bounds for once differentiable tests

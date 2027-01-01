@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.GrothendieckGroup.Split.Zero
-public import TauCeti.CategoryTheory.Monoidal.FSymbols.FusionBasis.GrothendieckRing
-public import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.FusionBasis
+import TauCeti.CategoryTheory.GrothendieckGroup.Split.Zero
+import TauCeti.CategoryTheory.Monoidal.FSymbols.FusionBasis.GrothendieckRing
+import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.FusionBasis
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.Linear
+public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The split Grothendieck ring of the model of F-symbols

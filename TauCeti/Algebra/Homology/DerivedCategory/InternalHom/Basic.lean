@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Algebra.Homology.DerivedCategory.DerivedHom
 public import TauCeti.Algebra.Homology.InternalHomComplex.Homotopy
-public import TauCeti.Algebra.Homology.InternalHomComplex.KInjective
+import TauCeti.Algebra.Homology.InternalHomComplex.KInjective
+import TauCeti.Algebra.Homology.InternalHomComplex.Unit
+public import Mathlib.CategoryTheory.Generator.Basic
+public import Mathlib.CategoryTheory.Linear.Yoneda
 
 /-!
 # The derived internal Hom of unbounded complexes

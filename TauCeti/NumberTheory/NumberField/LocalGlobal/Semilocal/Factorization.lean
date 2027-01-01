@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Basic
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Basic
 public import Mathlib.Algebra.Polynomial.FieldDivision
 public import Mathlib.FieldTheory.PrimitiveElement
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Completion
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Semilocal
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+public import TauCeti.RingTheory.AdjoinRoot.Factors
 
 /-!
 # The factor-field construction of the semi-local decomposition

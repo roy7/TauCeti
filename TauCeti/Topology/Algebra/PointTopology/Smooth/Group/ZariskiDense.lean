@@ -17,6 +17,9 @@ import TauCeti.NumberTheory.LocalField.NormedField
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
 import TauCeti.Topology.Algebra.PointTopology.Group
 import TauCeti.Topology.Algebra.PointTopology.Smooth.ZariskiDense
+import Mathlib.RingTheory.Smooth.Flat
+import Mathlib.FieldTheory.PurelyInseparable.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Open subgroups of rational points are Zariski dense

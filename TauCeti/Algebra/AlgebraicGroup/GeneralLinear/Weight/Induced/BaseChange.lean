@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Induced.DualWeylModule
 public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
 import Mathlib.LinearAlgebra.TensorProduct.Basis
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Induced
 
 /-!
 # Arbitrary base change of the lower-Borel induced modules of GLₙ

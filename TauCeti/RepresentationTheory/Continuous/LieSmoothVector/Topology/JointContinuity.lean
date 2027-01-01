@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
+import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
 public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology.Action
-public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology.BasisChange
-public import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
+import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology.BasisChange
+import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
+import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.BasisChange
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The action on the smooth vectors is jointly continuous

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Orthonormal.CalibratedFrame
-public import TauCeti.Geometry.Manifold.Instances.Stiefel
+import TauCeti.Geometry.Manifold.Instances.Stiefel
 import TauCeti.Geometry.Manifold.Instances.Stiefel.Comass
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Calibrated frames in the Stiefel manifold

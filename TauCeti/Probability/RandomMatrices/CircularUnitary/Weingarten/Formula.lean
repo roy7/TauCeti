@@ -23,6 +23,7 @@ import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
 import TauCeti.RepresentationTheory.ClassicalGroups.Unitary.SchurWeyl
 import TauCeti.RepresentationTheory.Compact.Averaging
 import TauCeti.Topology.Instances.Matrix.KroneckerPi
+import Mathlib.MeasureTheory.Group.Integral
 
 /-!
 # The Weingarten formula

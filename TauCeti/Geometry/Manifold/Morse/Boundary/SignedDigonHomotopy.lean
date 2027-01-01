@@ -8,10 +8,13 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Digon.Basic
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Sign
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedDegreeOneHomotopy
-public import TauCeti.Geometry.Manifold.Morse.Stable.ChartChange
-public import TauCeti.LinearAlgebra.Orientation.LinearMapSign
-public import TauCeti.LinearAlgebra.Orientation.Prod
+import TauCeti.Geometry.Manifold.Morse.Stable.ChartChange
+import TauCeti.LinearAlgebra.Orientation.LinearMapSign
+import TauCeti.LinearAlgebra.Orientation.Prod
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The integral digon homotopy: signs of rigid parametrized intersections

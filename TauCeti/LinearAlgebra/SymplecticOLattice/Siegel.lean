@@ -8,6 +8,8 @@ module
 public import Mathlib.LinearAlgebra.SymplecticGroup
 public import TauCeti.LinearAlgebra.SymplecticOLattice.Basic
 import TauCeti.LinearAlgebra.SymplecticGroup
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 
 /-!
 # The Siegel lattice

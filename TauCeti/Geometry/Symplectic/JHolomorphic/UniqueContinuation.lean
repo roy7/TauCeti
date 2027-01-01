@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.Similarity
+import TauCeti.Analysis.Complex.CauchyRiemann.Similarity
 public import TauCeti.LinearAlgebra.TotallyReal.Basic
 import TauCeti.Analysis.Calculus.ContDiff.Differentiable
 import TauCeti.Analysis.Calculus.TangentCone.Basic
@@ -18,6 +18,11 @@ import TauCeti.Analysis.Sobolev.Local.HalfPlane
 import TauCeti.Topology.Codiscrete
 import TauCeti.Geometry.Symplectic.Complex.Module.Conjugacy
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Unique continuation and isolated point preimages of J-holomorphic curves

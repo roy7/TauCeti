@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Galois.Basic
-public import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.RingTheory.Invariant.Basic
 import TauCeti.Algebra.Polynomial.BigOperators
 import TauCeti.FieldTheory.Galois.IsGaloisGroup
 import Mathlib.Algebra.Pointwise.Stabilizer
 import TauCeti.FieldTheory.KrullTopology
 import TauCeti.FieldTheory.Galois.OpenSubgroup
+public import Mathlib.RingTheory.IsGaloisGroup.Defs
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Products of linear factors over Galois-stable finite sets

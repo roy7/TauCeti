@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
-public import TauCeti.AlgebraicTopology.Quasicategory.OuterHorn.Parametrized
+import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
+import TauCeti.AlgebraicTopology.Quasicategory.OuterHorn.Parametrized
 public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.HeteroMap
 public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.NatTrans
 public import TauCeti.AlgebraicTopology.SimplicialSet.WeaklyContractible
 import TauCeti.AlgebraicTopology.SimplicialSet.Colimits
 import TauCeti.AlgebraicTopology.SimplicialSet.InternalHom.Colimits
 import Mathlib.CategoryTheory.Limits.Types.Pushouts
+import TauCeti.AlgebraicTopology.Quasicategory.OuterHorn.Basic
+public import TauCeti.AlgebraicTopology.Quasicategory.Core
+import Mathlib.CategoryTheory.Extensive
 
 /-!
 # Equivalences in functor quasicategories are detected pointwise

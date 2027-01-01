@@ -5,8 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Uniform.Sphere.Coordinate
-public import TauCeti.Probability.Distributions.Uniform.Sphere.OneDimensional
+import TauCeti.Probability.Distributions.Uniform.Sphere.Coordinate
+import TauCeti.Probability.Distributions.Uniform.Sphere.OneDimensional
+public import TauCeti.Probability.Distributions.Uniform.Sphere.Basic
+public import TauCeti.Probability.Quantile
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Quantile endpoints of uniform sphere projections

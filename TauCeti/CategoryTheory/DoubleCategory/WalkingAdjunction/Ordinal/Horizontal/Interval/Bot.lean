@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Interval.Action
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Interval.Left
-public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing.Duality
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Interval.Left
+import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing.Duality
+public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.OrdinalSum
+public import TauCeti.AlgebraicTopology.SimplexCategory.TopBotDuality
 
 /-!
 # Positive-to-negative horizontal composition with negative endomorphisms

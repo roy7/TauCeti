@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.LayerCake
+import TauCeti.MeasureTheory.Integral.LayerCake
 -- Proof-only: the layer-cake formula in `ℝ≥0∞`.
 import TauCeti.Analysis.SpecialFunctions.Pow.Integral
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Integrating a comparison of distribution functions above a threshold

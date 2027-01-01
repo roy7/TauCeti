@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.FrobeniusRiesz.AdmissiblePair
-public import TauCeti.NumberTheory.FrobeniusRiesz.DyadicConductor
+import TauCeti.NumberTheory.FrobeniusRiesz.DyadicConductor
 import Mathlib.Data.Nat.GCD.Prime
 import TauCeti.NumberTheory.ClassFieldTheory.Global.AdmissibleModulus.Ramification
 import TauCeti.NumberTheory.FrobeniusRiesz.Host.Degree
@@ -14,6 +14,11 @@ import TauCeti.NumberTheory.FrobeniusRiesz.Host.Splitting
 import TauCeti.NumberTheory.NumberField.Global.RayClass.Rat
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
 import TauCeti.NumberTheory.NumberField.SplitsCompletely.Basic
+public import TauCeti.NumberTheory.FrobeniusRiesz.Host.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.AdmissibleModulus.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Splitting at the conductor of a dyadic host

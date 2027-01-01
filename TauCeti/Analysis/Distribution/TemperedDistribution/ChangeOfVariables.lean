@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Analysis.Distribution.TemperedDistribution
 public import TauCeti.Analysis.Distribution.SchwartzSpace.ChangeOfVariables
-public import TauCeti.Analysis.Distribution.TemperateGrowth
+import TauCeti.Analysis.Distribution.TemperateGrowth
 public import TauCeti.MeasureTheory.Function.Lp.Precomposition
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Analysis.Distribution.TemperedDistribution.SmulLeft
 import TauCeti.MeasureTheory.Function.Jacobian
 import TauCeti.Topology.Compactness.SigmaCompact
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pullback of tempered distributions along a change of variables

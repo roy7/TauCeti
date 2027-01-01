@@ -14,6 +14,9 @@ import TauCeti.Algebra.Group.Hom.Lift
 import TauCeti.FieldTheory.FrobeniusWeil.Drinfeld
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 import TauCeti.RepresentationTheory.Continuous.StableLattice.OpenNormal
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Descent of representations of the Frobenius–Weil group

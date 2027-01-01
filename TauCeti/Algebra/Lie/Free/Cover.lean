@@ -10,8 +10,8 @@ public import Mathlib.Algebra.Lie.Free
 public import Mathlib.Algebra.Module.Rat
 public import Mathlib.LinearAlgebra.Basis.VectorSpace
 public import Mathlib.LinearAlgebra.TensorProduct.Basis
-public import TauCeti.Algebra.Lie.BaseChange.Hom
-public import TauCeti.Algebra.Lie.Rat
+import TauCeti.Algebra.Lie.BaseChange.Hom
+import TauCeti.Algebra.Lie.Rat
 
 /-!
 # Lie algebras over `ℚ`-algebras are quotients of Lie algebras free as modules

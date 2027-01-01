@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Computability.Enumeration.Relative.Code
 public import TauCeti.Computability.Enumeration.Serialization
-public import TauCeti.Computability.Hierarchy.One
+import TauCeti.Computability.Hierarchy.One
+public import TauCeti.Computability.Hierarchy.Basic
+import TauCeti.Computability.Partrec.FiniteSet
+import TauCeti.Computability.RecursiveIn
 
 /-!
 # Relative stage characterizations of Σ⁰₁ sets

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.StableRange
-import Mathlib.LinearAlgebra.Transvection.Basic
+public import Mathlib.LinearAlgebra.Transvection.Basic
 import TauCeti.LinearAlgebra.Quotient.Pi.SpanSingleton
+import TauCeti.LinearAlgebra.Unimodular
 
 /-!
 # Unimodular vectors of `Rⁿ × N` in the stable range

@@ -6,15 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.MeasurableSpace
-public import TauCeti.Analysis.Matrix.Realify
-public import TauCeti.Probability.Independence.Decoupling
-public import TauCeti.Probability.Moments.SubGaussian.ExponentialMoments
+import TauCeti.Analysis.Matrix.Realify
+import TauCeti.Probability.Independence.Decoupling
+import TauCeti.Probability.Moments.SubGaussian.ExponentialMoments
 import TauCeti.Analysis.Complex.Euclidean.Matrix
 import TauCeti.Analysis.Matrix.DotProduct
 import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.Probability.Independence.Integration
 import TauCeti.Probability.Moments.SubGaussian.LinearForms
 import TauCeti.Probability.Moments.SubExponential
+import TauCeti.Probability.Moments.SubGaussian.Basic
+import TauCeti.Probability.Moments.Basic
+public import Mathlib.Probability.Moments.SubGaussian
+import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Analysis.Matrix.EuclideanLin
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # The Hanson–Wright inequality for sub-Gaussian quadratic forms

@@ -21,6 +21,9 @@ import TauCeti.MeasureTheory.Measure.HermitianMatrix.Corner
 import TauCeti.MeasureTheory.Measure.HermitianMatrix.Jacobian
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.MeasureTheory.Measure.Haar.Matrix.Basic
+import Mathlib.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Lebesgue measure on the frames dual to the Bessel frame

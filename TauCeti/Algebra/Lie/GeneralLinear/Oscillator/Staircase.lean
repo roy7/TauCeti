@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.Highest
 import TauCeti.Data.Finset.Basic
 import TauCeti.RingTheory.MvPolynomial.DeterminantalIdeal
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Products of staircase minors are jointly highest vectors

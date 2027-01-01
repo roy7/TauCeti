@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Generator.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Generator.Basic
 public import TauCeti.RingTheory.DominantDimension.Basic
 
 import Mathlib.RingTheory.HopkinsLevitzki
 import TauCeti.Algebra.Category.FGModuleCat.Generator.Endomorphism
 import TauCeti.Algebra.Module.Injective.Copresentation.DoubleCentralizer
 import TauCeti.RingTheory.Noetherian.LinearMap
+public import TauCeti.CategoryTheory.Generator.GeneratorCogenerator
+import Mathlib.Algebra.Category.ModuleCat.Projective
+public import Mathlib.Algebra.Category.FGModuleCat.Basic
+import Mathlib.Algebra.Category.ModuleCat.Injective
 
 /-!
 # The Morita-Tachikawa correspondence

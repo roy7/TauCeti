@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SpecialOrthogonal.Center
+import TauCeti.Algebra.AlgebraicGroup.SpecialOrthogonal.Center
 public import TauCeti.Algebra.AlgebraicGroup.SpecialOrthogonal.Semisimple
 public import TauCeti.Algebra.AlgebraicGroup.Adjoint.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Odd-dimensional special orthogonal groups are adjoint

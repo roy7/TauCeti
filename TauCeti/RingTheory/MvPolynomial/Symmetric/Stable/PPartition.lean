@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.PPartition
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.PPartition
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Schur functions as P-partition enumerators

@@ -8,6 +8,8 @@ module
 public import Mathlib.Topology.Instances.Matrix
 public import Mathlib.Topology.Instances.ZMod
 public import TauCeti.LinearAlgebra.Matrix.PinPlusPlane.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The sign between two `Pin⁺` lifts

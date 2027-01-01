@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.BrownianMotion.Basic
-public import TauCeti.Topology.MetricSpace.BoxCountingDimension
+import TauCeti.Topology.MetricSpace.BoxCountingDimension
 import TauCeti.MeasureTheory.Measure.Interval
 import TauCeti.Probability.BrownianMotion.Level.Dimension
 import TauCeti.Probability.BrownianMotion.Level.Hit

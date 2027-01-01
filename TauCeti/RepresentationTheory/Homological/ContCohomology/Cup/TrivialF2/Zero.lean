@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.GradedAlgebra
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Degree zero with trivial mod-two coefficients

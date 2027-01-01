@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.ComplexProjectiveSpace
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Generator
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.ComplexProjectiveSpace
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Generator
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Loop
 public import TauCeti.Geometry.Symplectic.Floer.CoefficientComparison
 public import TauCeti.Geometry.Symplectic.Floer.Laurent
+public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Clutching
+public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Exact
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Capped Floer coefficients on complex projective space

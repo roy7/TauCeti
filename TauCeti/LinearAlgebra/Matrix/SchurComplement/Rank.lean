@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Rank.Block
+import TauCeti.LinearAlgebra.Matrix.Rank.Block
 import TauCeti.Data.Matrix.Block
+public import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-!
 # Rank of generalized Schur complements

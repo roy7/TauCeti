@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RingClass.Tower
-public import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.ConductorChange
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RingClass.Tower
+import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.ConductorChange
 import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Values
 import TauCeti.NumberTheory.NumberField.Discriminant.RootDiscr
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RingClass.Field
+public import TauCeti.NumberTheory.NumberField.Global.Orders.IntAddMulOrder
+public import Mathlib.NumberTheory.NumberField.QuadraticField.Basic
+public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Character
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Degrees in the tower of ring class fields of a quadratic field

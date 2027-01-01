@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Reduction
+import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Reduction
 public import TauCeti.RingTheory.Etale.Deformation.Completion
 import Mathlib.RingTheory.Flat.TorsionFree
 import Mathlib.RingTheory.Smooth.Flat
@@ -15,6 +15,8 @@ import TauCeti.RingTheory.AdicCompletion.Basic
 import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Quotient
 import TauCeti.RingTheory.AdicCompletion.Regular.Basic
 import TauCeti.RingTheory.AdicCompletion.Regular.Reduction
+public import TauCeti.Algebra.Homology.ModuleCat.CompletelyFlat.Basic
+public import TauCeti.RingTheory.AdicCompletion.DerivedComplete
 
 /-!
 # Completed étale lifts along a regular principal ideal

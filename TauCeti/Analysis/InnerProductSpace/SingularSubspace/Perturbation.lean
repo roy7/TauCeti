@@ -6,8 +6,11 @@ Authors: Jon Crall, GPT-6
 module
 
 public import TauCeti.Analysis.InnerProductSpace.SingularSubspace.Basic
-public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.SinTheta.Corollaries
-public import TauCeti.Analysis.InnerProductSpace.Gram.Perturbation
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.SinTheta.Corollaries
+import TauCeti.Analysis.InnerProductSpace.Gram.Perturbation
+public import TauCeti.Analysis.InnerProductSpace.Projection.PrincipalAngle
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # Gram perturbation bounds for singular subspaces

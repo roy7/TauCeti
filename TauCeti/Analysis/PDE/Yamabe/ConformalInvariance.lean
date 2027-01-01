@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Analysis.PDE.Yamabe.Quotient
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.WithMetric
+import TauCeti.Analysis.PDE.Yamabe.Energy
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Conformal
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Conformal invariance of the Yamabe quotient

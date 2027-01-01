@@ -8,6 +8,9 @@ module
 public import TauCeti.KnotTheory.Khovanov.EnhancedState.Basic
 import TauCeti.KnotTheory.PDCode.ResolvedCircle.Planar
 import TauCeti.KnotTheory.PDCode.VertexResolution
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Planar evaluations of the enhanced state sum

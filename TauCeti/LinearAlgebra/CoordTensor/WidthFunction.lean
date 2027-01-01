@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.Pseudo.Defs
-public import TauCeti.LinearAlgebra.CoordTensor.ForcedValue
+import TauCeti.LinearAlgebra.CoordTensor.ForcedValue
 public import TauCeti.LinearAlgebra.CoordTensor.MoveLeg
+public import TauCeti.LinearAlgebra.CoordTensor.LocalPrice
 
 /-!
 # Labels, wires, moving legs and the width function of a local price

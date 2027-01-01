@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Subalgebra.Character
-public import TauCeti.Algebra.Lie.Current.CentralExtension
+import TauCeti.Algebra.Lie.Subalgebra.Character
+import TauCeti.Algebra.Lie.Current.CentralExtension
 public import TauCeti.Algebra.Lie.Current.Topology
 public import TauCeti.Algebra.Lie.Extension.Topology
-public import TauCeti.Algebra.Lie.Abelian
+import TauCeti.Algebra.Lie.Abelian
 import TauCeti.LinearAlgebra.Submodule.Compl
+public import TauCeti.Algebra.Lie.Current.ResidueCocycle
+public import Mathlib.Algebra.Lie.Character
 
 /-!
 # Canonical splittings over nonnegative-order currents

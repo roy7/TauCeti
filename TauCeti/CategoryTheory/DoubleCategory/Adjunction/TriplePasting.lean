@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.CategoryTheory.Bicategory.Adjunction.Mate
-public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Square
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Square
+public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Representation
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Left.Pasting
 
 /-!
 # Triple pasting and concatenation comparisons for mates

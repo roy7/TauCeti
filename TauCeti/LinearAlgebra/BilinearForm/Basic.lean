@@ -8,12 +8,13 @@ module
 public import Mathlib.GroupTheory.OrderOfElement
 public import Mathlib.LinearAlgebra.Determinant
 public import Mathlib.LinearAlgebra.BilinearForm.Properties
-public import TauCeti.LinearAlgebra.QuadraticForm.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Basic
 public import Mathlib.Tactic.LinearCombination
 import Mathlib.Algebra.Module.LinearMap.DivisionRing
 import Mathlib.LinearAlgebra.Center
 import Mathlib.Tactic.Ring
 import TauCeti.LinearAlgebra.Determinant.Prod
+public import Mathlib.LinearAlgebra.QuadraticForm.Basic
 
 /-!
 # Basic identities for bilinear forms

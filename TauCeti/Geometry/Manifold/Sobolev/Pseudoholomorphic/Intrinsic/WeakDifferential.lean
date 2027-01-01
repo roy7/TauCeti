@@ -11,6 +11,7 @@ import TauCeti.Geometry.Manifold.Sobolev.LocalMap.WeakDeriv.Calculus
 import TauCeti.Geometry.Manifold.Sobolev.Map.Surface
 import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic.Intrinsic.Analytic
 import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic.Regularity
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Cauchy–Riemann equation for the weak differential of a Sobolev map

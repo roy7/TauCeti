@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.EllipticRegularity
-public import TauCeti.Analysis.PDE.Vortex.Fredholm
+import TauCeti.Analysis.PDE.Vortex.EllipticRegularity
+import TauCeti.Analysis.PDE.Vortex.Fredholm
 public import TauCeti.Analysis.PDE.Vortex.Gauge.Symbol
 public import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.SoftMin
 import TauCeti.Analysis.Calculus.FDeriv.Norm
@@ -19,6 +19,10 @@ import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.MeasureTheory.Measure.Restrict
+public import TauCeti.Analysis.PDE.Vortex.FieldSpace
+public import TauCeti.Analysis.Sobolev.W1p.Basic
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exponential decay on the Sobolev scale for the right inverse at a plane vortex

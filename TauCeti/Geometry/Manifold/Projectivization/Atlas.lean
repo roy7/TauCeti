@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.Comap.Basic
-public import TauCeti.Geometry.Manifold.Projectivization.Map
+import TauCeti.Geometry.Manifold.Instances.Comap.Basic
+import TauCeti.Geometry.Manifold.Projectivization.Map
+public import TauCeti.Geometry.Manifold.Instances.Projectivization
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The atlas of projective space with an arbitrary number of coordinates

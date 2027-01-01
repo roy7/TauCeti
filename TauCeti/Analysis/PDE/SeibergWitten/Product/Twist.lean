@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Product.Label
-public import TauCeti.Geometry.Manifold.SmoothGoodCover.CircleBundle.FirstChernClass
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.AddCircleProd
-public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.FirstChernClass
-public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Transitive
+import TauCeti.Analysis.PDE.SeibergWitten.Product.Label
+import TauCeti.Geometry.Manifold.SmoothGoodCover.CircleBundle.FirstChernClass
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.AddCircleProd
+import TauCeti.Topology.VectorBundle.SpinStructure.Twist.FirstChernClass
+import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Transitive
+public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Basic
+public import TauCeti.Topology.VectorBundle.SpinStructure.FirstChernClass
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine
+public import TauCeti.Geometry.Manifold.DifferentialForm.Interior
+public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
 
 /-!
 # Twisted `Spinᶜ` structures on `(ℝ / pℤ) × Y` with pulled-back labels

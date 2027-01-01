@@ -14,6 +14,7 @@ public import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 import Mathlib.Analysis.Normed.Operator.Banach
 import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
 import Mathlib.Geometry.Manifold.Algebra.LieGroup
+import TauCeti.Algebra.Ring.Units
 
 /-!
 # Smooth compatible Cayley interpolation

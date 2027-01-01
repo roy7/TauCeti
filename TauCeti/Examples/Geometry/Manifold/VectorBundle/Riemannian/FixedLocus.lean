@@ -8,7 +8,8 @@ module
 public import Mathlib.Topology.ContinuousMap.Compact
 public import TauCeti.Geometry.Manifold.Riemannian.Circle.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.FixedLocus
-public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Dual
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Dual
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks of the metric cone and of prescribed values on the circle

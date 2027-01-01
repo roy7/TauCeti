@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
-public import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
 public import TauCeti.Algebra.Homology.Ext.Total
 public import TauCeti.CategoryTheory.ObjectProperty.Extensions
 import TauCeti.Algebra.Homology.Ext.Map.NatTrans

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.WeylModule.Basic
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.PresentedWeylModule
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Comparison of the presented Weyl module with the Weyl lattice

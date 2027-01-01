@@ -14,6 +14,8 @@ public import Mathlib.Topology.Sets.Opens
 public import TauCeti.Topology.ConnectedComponents
 import TauCeti.Topology.ContinuousMap.Glue.DisjointOpen
 import TauCeti.Topology.Neighborhoods
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Algebra.CharP.Defs
 
 /-!
 # Lusternik–Schnirelmann categorical covers

@@ -11,6 +11,7 @@ import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.LinearAlgebra.RootSystem.BaseChange.Base
 import TauCeti.LinearAlgebra.RootSystem.BaseChange.WeylGroup
 import TauCeti.LinearAlgebra.RootSystem.Flip
+import TauCeti.LinearAlgebra.RootSystem.HalfIntegral.Basic
 
 /-!
 # The test roots of a root datum

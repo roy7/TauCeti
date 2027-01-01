@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.ExchangeMatrix.Diagram.Orientation
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Basic
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Basic
 
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Algebra.BigOperators.Ring.Finset

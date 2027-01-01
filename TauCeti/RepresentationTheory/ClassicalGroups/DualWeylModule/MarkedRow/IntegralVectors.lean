@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.MarkedRow.Basic
-public import TauCeti.RingTheory.Valuation.ColengthDvd
+import TauCeti.RingTheory.Valuation.ColengthDvd
+public import TauCeti.Algebra.Module.Submodule.ColengthDvd
+public import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Colength of the direct marked-row lattice

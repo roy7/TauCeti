@@ -14,6 +14,7 @@ import TauCeti.Analysis.Complex.SlitPlane
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.Analysis.SpecialFunctions.Gamma.Order
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Gauss
+import TauCeti.Analysis.SpecialFunctions.Hypergeometric.MellinBarnes
 
 /-!
 # Mellin–Barnes continuation of Euler's integral and the Gauss hypergeometric function

@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Coxeter
 public import Mathlib.Algebra.BigOperators.Ring.List
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Reduced-word elements of the type-A Hecke algebra

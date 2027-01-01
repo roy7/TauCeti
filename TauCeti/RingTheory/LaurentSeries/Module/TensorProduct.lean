@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Flat.Basic
 public import TauCeti.RingTheory.HahnSeries.TensorProduct
 public import TauCeti.RingTheory.LaurentSeries.Module.Lattice
-public import TauCeti.RingTheory.PowerSeries.Trunc
+import TauCeti.RingTheory.PowerSeries.Trunc
 import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!

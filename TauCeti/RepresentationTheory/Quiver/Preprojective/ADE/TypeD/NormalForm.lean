@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.Basic
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.Basic
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.Words
 -- Reuse the internal path reduction without exposing its auxiliary definitions.
 import all TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.Basic
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Corner
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Corner
 
 /-!
 # Finite corner spanning families for type-`D` preprojective algebras

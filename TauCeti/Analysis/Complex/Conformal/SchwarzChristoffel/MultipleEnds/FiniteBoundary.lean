@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.MultipleEnds.Covering
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.MultipleEnds.Covering
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.SphericalExtension
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Image
 
 /-!
 # Finite boundary values of a Schwarz--Christoffel map with several ends

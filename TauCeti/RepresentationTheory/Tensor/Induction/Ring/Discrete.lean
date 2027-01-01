@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Tensor.Induction.Ring.Basic
 public import TauCeti.RepresentationTheory.Tensor.Induction.ChangeTransversal.Discrete
+import TauCeti.Topology.Algebra.Group.WreathProduct.Monomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Tensor induction of discrete continuous rings and its equivariant multiplication

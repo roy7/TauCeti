@@ -12,6 +12,8 @@ import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.SchematicDensity
 import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact
 import TauCeti.AlgebraicGeometry.Modules.StructureSheafSequence.Basic
 import TauCeti.AlgebraicGeometry.VectorBundle.OpenCover
+import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 
 /-!
 # Faithfulness of pullback for finite locally free sheaves

@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
-public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.PullHom
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.PullHom
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.DescentDatum
-public import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
+import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
 import TauCeti.AlgebraicGeometry.Modules.Pullback.BaseChange
 import TauCeti.AlgebraicGeometry.Scheme.Opens
 import TauCeti.AlgebraicGeometry.Sites.Big.Module
 import TauCeti.RingTheory.Flat.IsBaseChange
+public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Basic
 
 /-!
 # Descent data on sheaves of modules over a descent datum

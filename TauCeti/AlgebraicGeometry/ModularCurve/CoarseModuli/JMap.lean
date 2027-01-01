@@ -11,6 +11,10 @@ public import TauCeti.AlgebraicGeometry.ModularCurve.JLine
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Restrict
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.NonZeroDivisors
 import TauCeti.AlgebraicGeometry.Pullback.SpecMap
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The `j`-map of a coarse moduli scheme

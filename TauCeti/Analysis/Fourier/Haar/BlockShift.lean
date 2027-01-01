@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Randomized.OnCover
+import TauCeti.Analysis.Normed.Module.UMD.Randomized.OnCover
 public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Bochner
-public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Martingale
+import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Martingale
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Analysis.Normed.Module.UMD.Randomized.Symmetrization
 import TauCeti.Analysis.Normed.Module.RademacherSum.Contraction
 import TauCeti.Probability.Distributions.Rademacher.Moment
 import TauCeti.Probability.Martingale.Difference.Series
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Basic
+import TauCeti.Probability.Martingale.Difference.OnCover
+public import TauCeti.Probability.Process.Filtration.Comp
+import TauCeti.MeasureTheory.Function.Lp.Iterated
+import Mathlib.Probability.Moments.Variance
+import TauCeti.MeasureTheory.Group.Arithmetic
 
 /-!
 # Haar shifts with bounded real generators on one generation

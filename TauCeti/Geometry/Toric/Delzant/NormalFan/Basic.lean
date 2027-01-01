@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.KreinMilman
-public import TauCeti.Geometry.Convex.Cone.Face.Exposed
-public import TauCeti.Geometry.Toric.Algebraic.Ray.Face
+import TauCeti.Analysis.Convex.KreinMilman
+import TauCeti.Geometry.Convex.Cone.Face.Exposed
+import TauCeti.Geometry.Toric.Algebraic.Ray.Face
 public import TauCeti.Geometry.Toric.Algebraic.Regular
-public import TauCeti.Geometry.Toric.Delzant.Face.Basic
+import TauCeti.Geometry.Toric.Delzant.Face.Basic
 
 import Mathlib.Analysis.LocallyConvex.SeparatingDual
+public import TauCeti.Geometry.Toric.Delzant.TangentCone
+import TauCeti.Geometry.Convex.Cone.Basis
+import TauCeti.Geometry.Convex.Cone.Face.Finite
 
 /-!
 # The normal fan of a Delzant polytope

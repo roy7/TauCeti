@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GroupAlgebra.Ribet.Lemma
+import TauCeti.RepresentationTheory.GroupAlgebra.Ribet.Lemma
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.ClassTriangleCost
+public import TauCeti.RepresentationTheory.GroupAlgebra.TraceIdeal
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Ribet's lemma to first order, with hypotheses on character classes

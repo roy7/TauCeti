@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Etale.Proper.Constructions
+import TauCeti.Geometry.Manifold.Etale.Proper.Constructions
 public import TauCeti.Geometry.Manifold.Groupoid.Prod
-public import TauCeti.Topology.CategoryTheory.Etale
+import TauCeti.Topology.CategoryTheory.Etale
+public import TauCeti.Geometry.Manifold.Etale.Proper.Basic
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.CategoryTheory.Endomorphism
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Consequences of proper étaleness

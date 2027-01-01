@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LegendreSymbol.Basic
-public import TauCeti.NumberTheory.DirichletCharacter.Quadratic
+import TauCeti.NumberTheory.DirichletCharacter.Quadratic
 import Mathlib.Data.ZMod.Coprime
 import TauCeti.Data.ZMod.PrincipalUnits
 import TauCeti.NumberTheory.LegendreSymbol.QuadraticChar.Basic
+public import Mathlib.NumberTheory.DirichletCharacter.Basic
+import TauCeti.NumberTheory.MulChar.Basic
 
 /-!
 # Quadratic Dirichlet characters at an odd prime-power level

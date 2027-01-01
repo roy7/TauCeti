@@ -8,6 +8,7 @@ module
 public import TauCeti.MeasureTheory.Function.FunctionNorm.Marcinkiewicz.Basic
 public import TauCeti.MeasureTheory.Function.Lp.WeakLp.Basic
 import Mathlib.Tactic.Ring
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The power Marcinkiewicz norm on weak Lebesgue spaces

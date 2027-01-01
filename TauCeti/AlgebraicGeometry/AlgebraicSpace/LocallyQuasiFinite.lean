@@ -9,6 +9,9 @@ public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Etale
 import TauCeti.AlgebraicGeometry.AlgebraicSpace.Diagonal
 import TauCeti.AlgebraicGeometry.Descent.LocallyQuasiFinite
 import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
+import TauCeti.AlgebraicGeometry.Sites.Etale.MorphismProperty
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.Pullback
+public import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 
 /-!
 # Locally quasi-finite morphisms of algebraic spaces

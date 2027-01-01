@@ -9,6 +9,8 @@ public import Mathlib.Analysis.Complex.Harmonic.MeanValue
 public import Mathlib.Analysis.InnerProductSpace.Laplacian
 import Mathlib.Analysis.InnerProductSpace.Harmonic.Constructions
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Projection
+import Mathlib.Analysis.Calculus.FDeriv.Pow
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Circle averages of `x² - y²` and of `x²`

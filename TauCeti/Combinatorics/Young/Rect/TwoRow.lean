@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.Young.Rect.Basic
 public import TauCeti.Combinatorics.Young.StandardTableau.Basic
 import TauCeti.Combinatorics.Enumerative.Catalan.Basic
 import TauCeti.Combinatorics.Young.HookLength.Formula
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Standard Young tableaux with two rows of equal length

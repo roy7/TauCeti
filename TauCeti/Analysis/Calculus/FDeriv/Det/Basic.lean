@@ -10,7 +10,7 @@ public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.Analysis.Calculus.FDeriv.Analytic
 public import Mathlib.Analysis.Matrix.Normed
 public import TauCeti.Analysis.Normed.Module.Alternating.TopDegree
-public import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
+import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 public import TauCeti.Topology.Algebra.Module.Trace
 public import TauCeti.Topology.Instances.Matrix.Trace
 import TauCeti.Analysis.Matrix.Normed

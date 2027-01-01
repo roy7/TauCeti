@@ -5,9 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.MeasureTheory.Function.Lp.Norm
 
 import TauCeti.Probability.Moments.CenteredTruncation
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Bounded approximation preserving the first two moments

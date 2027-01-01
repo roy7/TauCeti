@@ -11,6 +11,7 @@ public import TauCeti.Analysis.PDE.HopfLax.Basic
 import TauCeti.Analysis.Convex.Legendre.Strong
 import TauCeti.Analysis.PDE.HopfLax.Lipschitz
 import TauCeti.Analysis.Convex.Strong
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Semiconcavity of the Hopf–Lax formula

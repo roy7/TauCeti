@@ -7,9 +7,16 @@ module
 
 public import TauCeti.Combinatorics.Optimization.QuadraticBinary.Basic
 public import TauCeti.Combinatorics.SimpleGraph.LatticeGraph
-public import TauCeti.Probability.Gibbs.Potential.FKG
+import TauCeti.Probability.Gibbs.Potential.FKG
 import Mathlib.Logic.Equiv.Bool
 import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
+import TauCeti.Probability.Gibbs.Potential.Integral
+public import TauCeti.Probability.Gibbs.Potential.Specification
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cylinder
+import TauCeti.MeasureTheory.Constructions.Cylinder.FullShift
+public import Mathlib.Dynamics.SymbolicDynamics.Basic
+public import TauCeti.Order.Lattice.Submodular
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The Ising model: potential, kernels and monotonicity in finite volume

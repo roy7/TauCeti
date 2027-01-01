@@ -6,14 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.BigOperators.Finprod
-public import TauCeti.AlgebraicGeometry.Cohomology.ClosedImmersion.Linear
-public import TauCeti.AlgebraicGeometry.Cohomology.Spec
+import TauCeti.AlgebraicGeometry.Cohomology.ClosedImmersion.Linear
+import TauCeti.AlgebraicGeometry.Cohomology.Spec
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.AlgebraicGeometry.Cohomology.Biproduct
 import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Affine
 import TauCeti.AlgebraicGeometry.Cohomology.QuasiSeparated
 import TauCeti.RingTheory.Length
 import TauCeti.RingTheory.Length.Free
+import TauCeti.AlgebraicGeometry.Cohomology.Affine
+public import TauCeti.AlgebraicGeometry.Cohomology.EulerCharacteristic
+public import Mathlib.AlgebraicGeometry.Group.Affine
+public import TauCeti.AlgebraicGeometry.LineBundle.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-!
 # The length Euler characteristic of a sheaf of modules on a scheme

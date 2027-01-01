@@ -5,11 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Subresultant.FirstNonzero
-public import TauCeti.Analysis.Polynomial.ContinuityOfRoots.Basic
+import TauCeti.RingTheory.Polynomial.Subresultant.FirstNonzero
+import TauCeti.Analysis.Polynomial.ContinuityOfRoots.Basic
 import Mathlib.Topology.Instances.Matrix
 import TauCeti.Topology.Algebra.Polynomial.Basic
 import TauCeti.RingTheory.Polynomial.Roots
+import TauCeti.RingTheory.Polynomial.Subresultant.GCD
+public import TauCeti.RingTheory.Polynomial.Subresultant.Polynomial
+public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Field.Lemmas
+public import Mathlib.Analysis.Normed.Field.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Topology.MetricSpace.ProperSpace
+public import Mathlib.Topology.Algebra.Field
 
 /-!
 # Continuous monic gcds of polynomial families

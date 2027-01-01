@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Finsupp.Weight
+import TauCeti.Data.Finsupp.Weight
+public import Mathlib.Data.Finsupp.Weight
+public import Mathlib.Order.Interval.Finset.Nat
 
 /-!
 # Free families of integers

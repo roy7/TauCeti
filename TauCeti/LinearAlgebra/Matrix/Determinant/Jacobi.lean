@@ -8,7 +8,7 @@ module
 public import Mathlib.Data.Fintype.Sort
 public import Mathlib.LinearAlgebra.Matrix.Block
 public import Mathlib.Tactic.LinearCombination
-public import TauCeti.GroupTheory.Perm.Inversion
+import TauCeti.GroupTheory.Perm.Inversion
 
 import TauCeti.Order.Hom.PowersetCard
 

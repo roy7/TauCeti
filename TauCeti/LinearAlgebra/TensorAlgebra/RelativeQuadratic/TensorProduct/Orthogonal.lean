@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduc
 public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.Generators
 public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.RelationBlocks
 public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Dual.Basic
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.RightDual.External
 
 /-!
 # The right orthogonal of the product relations

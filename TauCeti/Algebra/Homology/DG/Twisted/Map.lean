@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.Homotopy
+import TauCeti.Algebra.Homology.DG.Twisted.Homotopy
 public import TauCeti.Algebra.Homology.DG.Twisted.Invertible
 public import TauCeti.Algebra.Homology.DG.Module.Right.Restriction.Basic
 

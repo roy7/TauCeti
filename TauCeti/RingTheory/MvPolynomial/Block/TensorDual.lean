@@ -8,7 +8,8 @@ module
 public import Mathlib.Data.Finsupp.Weight
 public import Mathlib.LinearAlgebra.PiTensorProduct.Dual
 public import Mathlib.RingTheory.PiTensorProduct
-public import TauCeti.RingTheory.MvPolynomial.Basic
+import TauCeti.RingTheory.MvPolynomial.Basic
+public import Mathlib.RingTheory.MvPolynomial.Basic
 
 /-!
 # Tensor products and partial contractions of linear forms on multivariate polynomials

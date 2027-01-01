@@ -11,6 +11,9 @@ public import TauCeti.Analysis.Calculus.DifferentialForm.Codifferential
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The exterior derivative, the codifferential and the Hodge Laplacian in an orthonormal frame

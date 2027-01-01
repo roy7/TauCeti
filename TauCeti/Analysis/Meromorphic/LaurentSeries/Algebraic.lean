@@ -11,6 +11,10 @@ import TauCeti.Analysis.Polynomial.Puiseux.Monic
 import TauCeti.Order.Filter.Germ.Polynomial
 import TauCeti.RingTheory.Polynomial.Radical
 import TauCeti.RingTheory.Polynomial.ScaleRoots
+import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Algebraic Laurent series converge

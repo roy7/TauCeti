@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Dual.Bimodule.Basic
-public import TauCeti.LinearAlgebra.Multilinear.Curry
+import TauCeti.LinearAlgebra.Multilinear.Curry
 public import TauCeti.RingTheory.HochschildCohomology.Bimodule
 public import TauCeti.RingTheory.HochschildCohomology.Complex
 import TauCeti.Algebra.Homology.ModuleCat.Basic

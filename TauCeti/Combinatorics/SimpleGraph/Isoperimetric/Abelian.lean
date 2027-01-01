@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Log.Asymptotics
-public import TauCeti.Combinatorics.SimpleGraph.Cayley.Diameter
-public import TauCeti.Combinatorics.SimpleGraph.Isoperimetric.Diameter
+import TauCeti.Analysis.SpecialFunctions.Log.Asymptotics
+import TauCeti.Combinatorics.SimpleGraph.Cayley.Diameter
+import TauCeti.Combinatorics.SimpleGraph.Isoperimetric.Diameter
+import TauCeti.Combinatorics.SimpleGraph.Cayley.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Cayley
+public import TauCeti.Combinatorics.SimpleGraph.Isoperimetric
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The abelian obstruction to expansion

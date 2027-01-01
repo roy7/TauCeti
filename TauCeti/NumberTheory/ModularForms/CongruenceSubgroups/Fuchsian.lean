@@ -12,6 +12,7 @@ public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Cusp.Width
 import TauCeti.NumberTheory.Modular.ConjugateTranslation
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 import TauCeti.NumberTheory.ModularForms.WithCenter
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Congruence subgroups as cofinite Fuchsian groups

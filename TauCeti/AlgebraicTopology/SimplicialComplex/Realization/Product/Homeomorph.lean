@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Product.Injective
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Product.Existence
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Product.Injective
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Product.Existence
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Product.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Realizing finite ordered products

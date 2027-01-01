@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.Algebra.Ring.Fin
-public import TauCeti.Algebra.Star.Unitary.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Center
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Four
+import TauCeti.Algebra.Star.Unitary.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Center
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Four
 public import TauCeti.RingTheory.Idempotents.Corner.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.EvenUnitary
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Four-dimensional Spin groups with split centre

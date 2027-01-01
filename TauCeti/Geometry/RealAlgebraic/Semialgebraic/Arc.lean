@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.MatrixGroup
-public import TauCeti.Analysis.Polynomial.Matrix.Basic
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.MatrixGroup
+import TauCeti.Analysis.Polynomial.Matrix.Basic
 import TauCeti.Geometry.RealAlgebraic.CAD.Existence
 import TauCeti.Analysis.Polynomial.Tail
 import Mathlib.Analysis.Matrix.Normed
+public import TauCeti.Analysis.Polynomial.Path
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
+public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 /-!
 # Polynomial arcs in real matrix groups

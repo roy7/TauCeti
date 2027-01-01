@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Braided.Modular.SMatrix
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Tensor
+import TauCeti.CategoryTheory.Monoidal.Scalar
+import TauCeti.CategoryTheory.Linear.Endomorphism
 
 /-!
 # Transparent simple objects and the S-matrix

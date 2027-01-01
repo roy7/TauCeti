@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Probability.Distributions.Bernoulli
 public import TauCeti.MeasureTheory.Measure.NNReal
-public import TauCeti.Probability.PointProcess.Poisson.Independence
-public import TauCeti.Probability.PointProcess.Poisson.Marking
+import TauCeti.Probability.PointProcess.Poisson.Independence
+import TauCeti.Probability.PointProcess.Poisson.Marking
 import TauCeti.MeasureTheory.MeasurableSpace.Embedding
 import TauCeti.MeasureTheory.Measure.Measurability
 import TauCeti.MeasureTheory.Measure.Prod
@@ -17,6 +17,10 @@ import TauCeti.Probability.Independence.InfinitePi
 import TauCeti.Probability.Independence.Map
 import TauCeti.Probability.Kernel.Composition.MeasureCompProd
 import TauCeti.Probability.PointProcess.Poisson.IntegerValued
+public import TauCeti.Probability.PointProcess.Marking.Law
+public import TauCeti.Probability.PointProcess.Poisson.Basic
+import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+import Mathlib.Algebra.Order.Floor.Extended
 
 /-!
 # Independent thinning of Poisson random measures and temporal processes

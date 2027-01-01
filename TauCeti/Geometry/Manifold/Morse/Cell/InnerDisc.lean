@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Cell.Annulus
+import TauCeti.Geometry.Manifold.Morse.Cell.Annulus
 import TauCeti.AlgebraicTopology.Disk.Annulus
 import TauCeti.Topology.UnitInterval.Basic
+public import TauCeti.Geometry.Manifold.Morse.Cell.Map
+import TauCeti.Geometry.Manifold.Morse.Deformation
+public import Mathlib.Geometry.Manifold.MFDeriv.Defs
+public import Mathlib.Geometry.Manifold.ContMDiff.Defs
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Homotopies of characteristic maps from homotopies of small Morse discs

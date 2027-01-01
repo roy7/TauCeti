@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Combinatorics.Quiver.Line
 public import TauCeti.RepresentationTheory.Quiver.Representation.DimensionVector
-public import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
 public import Mathlib.CategoryTheory.Linear.FunctorCategory
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Interval representations of a linearly oriented quiver

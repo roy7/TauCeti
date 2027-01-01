@@ -5,7 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.InformationTheory.Coding.GeneratorParityCheck
+import TauCeti.InformationTheory.Coding.GeneratorParityCheck
+import TauCeti.InformationTheory.Coding.RowOperations
+public import TauCeti.Data.Matrix.DeleteRow
+public import TauCeti.InformationTheory.Coding.Matrix
 
 /-!
 # Removing redundant parity checks

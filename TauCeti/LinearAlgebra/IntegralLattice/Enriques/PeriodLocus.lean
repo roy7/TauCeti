@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Primitive.Basic
+import TauCeti.Algebra.Module.Primitive.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.Divisibility
 public import TauCeti.LinearAlgebra.IntegralLattice.PeriodDomain
 

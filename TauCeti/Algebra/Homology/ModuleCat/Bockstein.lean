@@ -9,9 +9,10 @@ public import TauCeti.Algebra.Category.ModuleCat.Tower.PowerKernel
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Reduction
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Subsequence
 public import TauCeti.Algebra.Homology.ModuleCat.AdicCompletion
-import TauCeti.Algebra.Category.ModuleCat.Tower.Exact
+public import TauCeti.Algebra.Category.ModuleCat.Tower.Exact
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.RingTheory.AdicCompletion.DerivedComplete.BoundedTorsion
+import TauCeti.Algebra.Category.ModuleCat.Tower.ProZero
 
 /-!
 # The Bockstein sequence of towers

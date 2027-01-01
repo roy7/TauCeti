@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Monic.Reciprocal
-public import TauCeti.Analysis.Polynomial.Puiseux.Monic
+import TauCeti.Analysis.Polynomial.Monic.Reciprocal
+import TauCeti.Analysis.Polynomial.Puiseux.Monic
 import Mathlib.Analysis.Convex.Contractible
 import Mathlib.Analysis.Analytic.Polynomial
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Puiseux splitting in reciprocal root coordinates

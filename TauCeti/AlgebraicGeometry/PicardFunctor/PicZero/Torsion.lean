@@ -7,14 +7,18 @@ module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Degree
 public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Basic
-public import TauCeti.AlgebraicGeometry.PicardFunctor.ComponentTorsor.Basic
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Representability
+import TauCeti.AlgebraicGeometry.PicardFunctor.ComponentTorsor.Basic
+import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Representability
 public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Jacobian
 import TauCeti.AlgebraicGeometry.AbelianVariety.End.Degree
 import TauCeti.AlgebraicGeometry.Curves.Picard.Smooth
 import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Etale
 import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Finite
 import TauCeti.AlgebraicGeometry.PicardFunctor.FinitePresentation
+import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Torsion of the degree-zero Picard scheme of a curve

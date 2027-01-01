@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.Spectrum
+import TauCeti.Algebra.Lie.Sl2.Spectrum
 public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Basic
-public import TauCeti.LinearAlgebra.Eigenspace.ZeroEndomorphism
+import TauCeti.LinearAlgebra.Eigenspace.ZeroEndomorphism
+import TauCeti.Algebra.Lie.Sl2.WeightString
 
 /-!
 # The spectrum of the neutral element of a zero-inclusive triple

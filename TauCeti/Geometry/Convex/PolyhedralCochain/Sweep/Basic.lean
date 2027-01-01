@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Convex.PolyhedralCochain.Basic
-public import TauCeti.Analysis.Convex.Polyhedron.Rational.Sweep
+import TauCeti.Analysis.Convex.Polyhedron.Rational.Sweep
 public import TauCeti.Analysis.Convex.Sweep.Basic
-public import TauCeti.Analysis.Convex.Recession.Basic
+import TauCeti.Analysis.Convex.Recession.Basic
 public import TauCeti.LinearAlgebra.Alternating.Contraction
 
 /-!

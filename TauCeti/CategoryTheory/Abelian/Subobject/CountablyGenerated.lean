@@ -9,11 +9,13 @@ public import Mathlib.CategoryTheory.Abelian.Basic
 public import Mathlib.CategoryTheory.Retract
 public import Mathlib.CategoryTheory.Subobject.Lattice
 public import Mathlib.CategoryTheory.Subobject.Limits
-public import TauCeti.Order.ModularLattice.CountablyGenerated
+import TauCeti.Order.ModularLattice.CountablyGenerated
 
 import TauCeti.CategoryTheory.Abelian.Subobject.Modular
 import TauCeti.CategoryTheory.Subobject.Retract
 import TauCeti.Order.SupIndep
+import Mathlib.Algebra.Homology.ShortComplex.Abelian
+public import TauCeti.Order.CompactlyGenerated
 
 /-!
 # Kaplansky's theorem in abelian categories

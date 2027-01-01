@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.Ext.DualNumbers
 public import TauCeti.RepresentationTheory.GrothendieckGroup.Cartan.Basic
+import TauCeti.RingTheory.CompositionSeries.Additivity
 
 /-!
 # The Cartan matrix of the dual numbers

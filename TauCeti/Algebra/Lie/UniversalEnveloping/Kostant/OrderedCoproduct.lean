@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Comultiplication
-public import TauCeti.RingTheory.TensorProduct.Basic
+import TauCeti.RingTheory.TensorProduct.Basic
 import Mathlib.LinearAlgebra.Multilinear.Basic
 
 /-!

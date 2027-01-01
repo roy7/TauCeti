@@ -22,6 +22,7 @@ import TauCeti.RingTheory.NoetherNormalization.CompleteLocal
 import TauCeti.RingTheory.Regular.RegularSequence
 import TauCeti.RingTheory.RegularLocalRing.MvPowerSeries
 import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
+import Mathlib.RingTheory.KrullDimension.Field
 
 /-!
 # Complete Noetherian local rings are Nagata

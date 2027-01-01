@@ -7,9 +7,13 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.InverseTranspose
 public import TauCeti.Analysis.Matrix.Cartan.Closed.FiniteModel
-public import TauCeti.Geometry.Lie.Subgroup.HopfIdeal
+import TauCeti.Geometry.Lie.Subgroup.HopfIdeal
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Topology
 public import TauCeti.Topology.Algebra.PointTopology.RealComponents
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Cartan decomposition of the real points of a transpose-stable subgroup of `GLₙ`

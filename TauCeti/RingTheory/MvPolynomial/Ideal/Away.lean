@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Ideal.Philippon
+import TauCeti.RingTheory.MvPolynomial.Ideal.Philippon
 import TauCeti.Algebra.MvPolynomial.Equiv
 import TauCeti.RingTheory.MvPolynomial.Ideal
+public import TauCeti.RingTheory.MvPolynomial.Ideal.HilbertFunction
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.KrullDimension.Basic
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Philippon's upper bound away from a coordinate hyperplane

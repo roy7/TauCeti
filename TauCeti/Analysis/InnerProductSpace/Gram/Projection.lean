@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
-public import TauCeti.Analysis.InnerProductSpace.Gram.ChangeOfFamily
-public import TauCeti.Analysis.InnerProductSpace.Gram.Fischer
+import TauCeti.Analysis.InnerProductSpace.Gram.ChangeOfFamily
+import TauCeti.Analysis.InnerProductSpace.Gram.Fischer
 import TauCeti.Analysis.InnerProductSpace.Gram.Basic
+public import Mathlib.Analysis.InnerProductSpace.GramMatrix
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.LinearAlgebra.Matrix.SchurComplement
 
 /-!
 # Gram determinants of a family completed by a second family

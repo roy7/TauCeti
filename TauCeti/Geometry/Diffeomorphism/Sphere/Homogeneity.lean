@@ -5,9 +5,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Homogeneity
-public import TauCeti.Geometry.Manifold.Instances.Sphere.Stereographic
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Homogeneity
+import TauCeti.Geometry.Manifold.Instances.Sphere.Stereographic
 import TauCeti.Geometry.Sphere.Connected
+public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Basic
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Two-point homogeneity of unit spheres

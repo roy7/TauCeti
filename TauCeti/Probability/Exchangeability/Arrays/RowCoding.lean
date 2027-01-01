@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 -- Public: the directing-measure equivariance is transported to the canonical coding law.
-public import TauCeti.Probability.Exchangeability.Arrays.JointLaw
+import TauCeti.Probability.Exchangeability.Arrays.JointLaw
 -- Public: the canonical coupled coding law appears in the statements.
 public import TauCeti.Probability.Process.Array.RowCoding
 -- Non-public: the path coding identity is used to identify the coupled row law.
 import TauCeti.Probability.DeFinetti.Coding
 -- Non-public: measurability of pushforward on probability measures is used in the symmetry proof.
 import TauCeti.MeasureTheory.Measure.Measurability
+import TauCeti.Probability.Process.IIDMixture.Coding
+public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
+public import TauCeti.Probability.Exchangeability.Arrays.Basic
+import TauCeti.Probability.Process.PathLaw.Array
 
 /-!
 # Coupled row coding for separately exchangeable arrays

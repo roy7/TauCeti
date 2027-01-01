@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Topology
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Topology
+public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
+public import Mathlib.Topology.Algebra.Group.Subgroup
 
 /-!
 # Cocycle vanishing on a closed normal closure

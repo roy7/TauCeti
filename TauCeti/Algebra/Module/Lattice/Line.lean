@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Lattice
+import TauCeti.Algebra.Module.Lattice
 import TauCeti.LinearAlgebra.Span.Basic
+public import Mathlib.Algebra.Module.Lattice.Full
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # Full lattices in a field

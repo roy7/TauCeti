@@ -9,14 +9,17 @@ public import Mathlib.RingTheory.Etale.StandardEtale
 public import Mathlib.RingTheory.RingHom.Smooth
 public import Mathlib.RingTheory.Smooth.Locus
 public import Mathlib.RingTheory.Smooth.StandardSmoothOfFree
-public import TauCeti.RingTheory.Extension.Presentation.Submersive
-public import TauCeti.Topology.Algebra.PointTopology.Presentation
+import TauCeti.RingTheory.Extension.Presentation.Submersive
+import TauCeti.Topology.Algebra.PointTopology.Presentation
 import Mathlib.Analysis.Normed.Field.Lemmas
 import Mathlib.RingTheory.Unramified.LocalStructure
 import TauCeti.Algebra.MvPolynomial.Sum
 import TauCeti.Analysis.MvPolynomial.Implicit
 import TauCeti.RingTheory.Localization.AlgHom
 import TauCeti.Topology.Algebra.PointTopology.Smooth.Localization
+import TauCeti.RingTheory.Extension.Presentation.Basic
+public import TauCeti.Topology.Algebra.PointTopology.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Smooth maps on affine point spaces are open

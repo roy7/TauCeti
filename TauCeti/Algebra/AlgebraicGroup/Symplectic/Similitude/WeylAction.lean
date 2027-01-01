@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.MonoidAlgebra.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.WeylGroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.Weight
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The reciprocal Weyl action on the Laurent character algebra of `GSp₂g`

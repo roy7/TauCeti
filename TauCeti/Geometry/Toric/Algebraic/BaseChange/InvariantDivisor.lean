@@ -14,6 +14,9 @@ public import TauCeti.Geometry.Toric.Algebraic.Fan.Ray
 import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
 import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
 import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Separation
+import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
+import TauCeti.Geometry.Convex.Cone.Face.Basic
 
 /-!
 # Invariant prime divisors of toric schemes

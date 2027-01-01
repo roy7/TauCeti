@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Grading.Classification
+import TauCeti.CategoryTheory.Monoidal.Grading.Classification
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Torsor
+public import TauCeti.CategoryTheory.Monoidal.Grading.MonoidalAut
+public import TauCeti.CategoryTheory.Monoidal.Grading.Character
 
 /-!
 # Classifying pivotal structures by universal grading characters

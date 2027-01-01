@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.LevelDeformation.OuterDerivation
-public import TauCeti.Algebra.Lie.Derivation.DividedCommutator.LieRinehart
+import TauCeti.Algebra.Lie.Derivation.DividedCommutator.LieRinehart
 import TauCeti.Algebra.Lie.Current.LevelDeformation.Section
+public import TauCeti.Algebra.Lie.Derivation.DividedCommutator.CompletedDifferential
+public import TauCeti.RingTheory.Poisson.CompletedCotangent
 
 /-!
 # Outer derivations attached to continuous differentials of the center of `Û`

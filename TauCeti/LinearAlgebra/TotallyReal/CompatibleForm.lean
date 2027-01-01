@@ -7,6 +7,13 @@ module
 
 public import TauCeti.LinearAlgebra.TotallyReal.Basic
 public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Bilinear forms compatible with a maximal totally real subspace

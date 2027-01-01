@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Action
 public import TauCeti.Algebra.Category.ModuleCat.Tower.SmoothEquivalence.CentralCharacter.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Tower.SmoothEquivalence.Twist
+import TauCeti.Algebra.Category.ModuleCat.Tower.SmoothEquivalence.Twist
 
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Twisting smooth modules with a central character of the completion

@@ -10,6 +10,8 @@ import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Center
 import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Transvection
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
 
 /-!
 # Spin groups of polarized six-dimensional quadratic spaces

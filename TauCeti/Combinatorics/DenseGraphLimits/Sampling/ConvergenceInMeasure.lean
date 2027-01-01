@@ -5,10 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.CutDistance
+import TauCeti.Combinatorics.DenseGraphLimits.Sampling.CutDistance
 public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Infinite
 public import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.UnitIntervalEmbedding
 public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.FiniteGraph.Basic
 
 /-!
 # Convergence in measure of graphon samples

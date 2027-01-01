@@ -10,7 +10,7 @@ public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Expand
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Defs
-public import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
 
 /-!
 # The symmetric homogeneous polynomials of a fixed degree

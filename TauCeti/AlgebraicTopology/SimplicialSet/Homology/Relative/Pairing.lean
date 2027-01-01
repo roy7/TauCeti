@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Pairing
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Relative.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Relative.Basic
+public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.Relative
 
 /-!
 # Coefficient pairings on relative simplicial chains

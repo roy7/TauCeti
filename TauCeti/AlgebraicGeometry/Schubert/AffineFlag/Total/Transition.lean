@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.DirectSum
+public import TauCeti.AlgebraicGeometry.Grassmannian.IdealLocus
+public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Forget
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The total-lattice embedding of a transition scheme

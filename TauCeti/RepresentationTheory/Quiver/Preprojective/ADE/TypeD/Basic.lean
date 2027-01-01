@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.SquareZeroPair
-public import TauCeti.Algebra.Ring.LadderValley
+import TauCeti.Algebra.Algebra.SquareZeroPair
+import TauCeti.Algebra.Ring.LadderValley
 public import TauCeti.Combinatorics.SimpleGraph.Finite
 public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
 public import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Basic
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Admissible
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.GraphOrientation
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Admissible
+import TauCeti.RepresentationTheory.Quiver.Preprojective.GraphOrientation
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless
 
 /-!
 # Path reduction in the type-`D` preprojective algebra

@@ -6,17 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Contour.Crossing.LipschitzRegularity
-public import TauCeti.Analysis.Contour.Winding.RealIntegral.Basic
+import TauCeti.Analysis.Contour.Winding.RealIntegral.Basic
 public import TauCeti.Analysis.Contour.PwC1ImmersionOn
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 import TauCeti.Analysis.Contour.Crossing.Finiteness
 import TauCeti.Analysis.Contour.Crossing.PVAggregation
 import TauCeti.Analysis.Contour.Crossing.Windows
 import TauCeti.Analysis.Contour.InvSubCPVExistence
-public import TauCeti.Analysis.Contour.Winding.LipschitzBoundedIntegrand
+import TauCeti.Analysis.Contour.Winding.LipschitzBoundedIntegrand
 import TauCeti.Analysis.Contour.Winding.SegmentSum
 import TauCeti.Analysis.Contour.Winding.PrincipalValueRealIntegral
 import TauCeti.Analysis.Calculus.ContDiff.PiecewiseC1On.AbsolutelyContinuous
+public import TauCeti.Analysis.Contour.Winding.Integrand
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
 
 /-!
 # The real bounded-integrand formula for the winding number, allowing crossings

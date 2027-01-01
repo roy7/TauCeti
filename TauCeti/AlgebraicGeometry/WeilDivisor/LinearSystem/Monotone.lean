@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.WeilDivisor.LinearSystem.Addition
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import TauCeti.AlgebraicGeometry.WeilDivisor.LinearSystem.Addition
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+public import TauCeti.AlgebraicGeometry.WeilDivisor.LinearSystem.Basic
 
 /-!
 # Effective monotonicity of complete linear systems

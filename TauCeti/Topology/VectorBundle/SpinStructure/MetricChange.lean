@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Orientation
+import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Orientation
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.MetricChange
 public import TauCeti.Topology.VectorBundle.SpinStructure.Orientation
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # Spin structures under a change of metric

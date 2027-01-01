@@ -7,6 +7,7 @@ module
 
 public import TauCeti.InformationTheory.Coding.Semilinear.Basic
 public import TauCeti.InformationTheory.Coding.Weight.Enumerator
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Weight enumerators of semilinearly equivalent codes

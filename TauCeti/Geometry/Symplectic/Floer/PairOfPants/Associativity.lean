@@ -12,6 +12,9 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Affine
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.End.Pullback
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.MovingEnds
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Family
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The associativity family of Floer data

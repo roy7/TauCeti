@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.FDRep
-public import TauCeti.RepresentationTheory.OfModule
+import TauCeti.RepresentationTheory.OfModule
 public import TauCeti.RepresentationTheory.Symmetric.Symmetrizer
 
 /-!

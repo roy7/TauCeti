@@ -7,9 +7,10 @@ module
 
 public import Mathlib.RingTheory.SimpleModule.WedderburnArtin
 public import Mathlib.RingTheory.TwoSidedIdeal.Operations
-public import TauCeti.RingTheory.Idempotents.Corner.Basic
+import TauCeti.RingTheory.Idempotents.Corner.Basic
 import TauCeti.RingTheory.Idempotents.Matrix
 import TauCeti.RingTheory.TwoSidedIdeal.Full
+public import Mathlib.RingTheory.Idempotents
 
 /-!
 # A full idempotent with a basic corner in a semisimple ring

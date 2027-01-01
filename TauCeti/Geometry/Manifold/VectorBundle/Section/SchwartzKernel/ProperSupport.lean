@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.Support
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.Support
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.Operator
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.Transpose
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.Transpose
 
 /-!
 # Proper support of operators and of their Schwartz kernels

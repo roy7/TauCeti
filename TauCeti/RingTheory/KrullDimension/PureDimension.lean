@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Support
-public import TauCeti.RingTheory.KrullDimension.Quotient
+import TauCeti.RingTheory.KrullDimension.Quotient
 import TauCeti.RingTheory.Finiteness.Action
 import TauCeti.RingTheory.Ideal.MinimalPrime.Basic
 import TauCeti.RingTheory.Ideal.MinimalPrime.TorsionFree
 import TauCeti.RingTheory.KrullDimension.Integral
+public import TauCeti.Topology.PureDimension
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Pure dimension of spectra and of supports

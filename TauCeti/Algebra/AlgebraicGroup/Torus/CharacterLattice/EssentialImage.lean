@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.Functoriality
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Character.Equivalence
 import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.Characterization
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Every Galois lattice is the character lattice of a torus

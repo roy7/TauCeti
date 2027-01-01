@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.DoubleDual
-public import TauCeti.Analysis.Normed.Module.Dual.Submodule
-public import TauCeti.Analysis.Normed.Module.Dual.Quotient
-public import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
+import TauCeti.Analysis.Normed.Module.Dual.Submodule
+import TauCeti.Analysis.Normed.Module.Dual.Quotient
+import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
 import Mathlib.Analysis.Normed.Operator.Banach
+public import Mathlib.Analysis.Normed.Group.Quotient
 
 /-!
 # Reflexivity of subspaces and quotients

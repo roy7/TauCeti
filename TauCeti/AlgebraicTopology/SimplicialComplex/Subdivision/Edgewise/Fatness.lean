@@ -9,11 +9,16 @@ public import Mathlib.Analysis.Normed.Group.Constructions
 public import Mathlib.Analysis.Normed.Group.Real
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Basic
 
-import Mathlib.Analysis.Normed.Ring.Lemmas
+public import Mathlib.Analysis.Normed.Ring.Lemmas
 import Mathlib.Data.Fintype.Fin
 import Mathlib.Tactic.Rify
 import TauCeti.Algebra.Order.BigOperators.ChainCombination
 import TauCeti.Data.Fintype.Card.FilterOrder
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Algebra.CharP.Defs
 
 /-!
 # The simplices of edgewise subdivisions are small and uniformly fat

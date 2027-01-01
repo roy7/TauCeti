@@ -6,15 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Complex.Module.Hom
-public import TauCeti.Geometry.Symplectic.Complex.OrthonormalBasis
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Kahler
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.CircleLift
+import TauCeti.Geometry.Symplectic.Complex.OrthonormalBasis
+import TauCeti.LinearAlgebra.CliffordAlgebra.Kahler
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.CircleLift
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.UnitaryLift
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Basic
 public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
 import TauCeti.Analysis.Normed.Module.QuadraticMap
 import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.HalfSpin
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.TorusCharacter
+import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Basic
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
+import TauCeti.Geometry.Symplectic.CompatibleMetric
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The canonical `Spinᶜ` lift of the unitary group

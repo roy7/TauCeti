@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.ForwardDiff.Basic
-public import TauCeti.RingTheory.LambdaRing.Adams
-public import TauCeti.RingTheory.LambdaRing.Binomial
+import TauCeti.RingTheory.LambdaRing.Adams
+import TauCeti.RingTheory.LambdaRing.Binomial
 public import TauCeti.RingTheory.LambdaRing.LocallyConstant
 public import TauCeti.RingTheory.LambdaRing.Pi
 public import TauCeti.RingTheory.LambdaRing.Prod
 public import TauCeti.RingTheory.LambdaRing.UniversalSeries
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import TauCeti.RingTheory.PowerSeries.Rescale
+import TauCeti.Algebra.MonoidAlgebra.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Special λ-rings

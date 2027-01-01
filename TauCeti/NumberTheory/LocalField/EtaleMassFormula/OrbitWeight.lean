@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.MassFormula.Basic
-public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 import TauCeti.FieldTheory.Galois.OpenSubgroup
 import TauCeti.GroupTheory.GroupAction.Orbit.Card
 import TauCeti.NumberTheory.LocalField.EtaleMassFormula.SubfieldCount
 import Mathlib.Algebra.BigOperators.Finprod
+public import Mathlib.Algebra.Group.Action.Sigma
+public import Mathlib.Algebra.Group.Action.Sum
 
 /-!
 # Discriminant weights of Galois actions

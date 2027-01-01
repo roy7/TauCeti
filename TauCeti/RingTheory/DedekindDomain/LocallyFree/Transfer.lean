@@ -12,6 +12,8 @@ import Mathlib.LinearAlgebra.Dimension.Domain
 import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Transfer.Pi
 import TauCeti.Algebra.Module.Projective.RestrictScalars
 import TauCeti.RingTheory.Finiteness.Basic
+import TauCeti.RingTheory.DedekindDomain.Steinitz.Determinant
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The transfer on projective `K₀` of Dedekind domains

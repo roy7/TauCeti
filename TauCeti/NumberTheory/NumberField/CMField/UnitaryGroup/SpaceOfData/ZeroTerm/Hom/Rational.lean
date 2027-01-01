@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Rational
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Rational Heisenberg translations of matrix slices

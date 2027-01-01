@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Filling.Basic
 import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Lipschitz
 import TauCeti.Topology.EMetricSpace.Lipschitz
 import TauCeti.Topology.EMetricSpace.Lipschitz.Compact
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Postcomposition of Lipschitz fillings

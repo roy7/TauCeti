@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.Stable.Rotation
-public import TauCeti.CategoryTheory.Exact.Stable.TriangleMorphism
+import TauCeti.CategoryTheory.Exact.Stable.Rotation
+import TauCeti.CategoryTheory.Exact.Stable.TriangleMorphism
+public import TauCeti.CategoryTheory.Exact.Stable.Triangulation
+public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Additive
 
 /-!
 # The stable category of a Frobenius exact category is pretriangulated

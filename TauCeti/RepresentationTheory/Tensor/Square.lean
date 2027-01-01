@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.TensorSquare
 public import TauCeti.RepresentationTheory.ExteriorPower
 public import TauCeti.RepresentationTheory.SymmetricPower
 public import TauCeti.RepresentationTheory.Tensor.Power
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Tensor-square decompositions of representations

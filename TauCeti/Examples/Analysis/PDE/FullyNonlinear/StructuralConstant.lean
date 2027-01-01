@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.FullyNonlinear.AdmissiblePair
-public import TauCeti.Analysis.PDE.FullyNonlinear.HessianCone.Pair
-public import TauCeti.Analysis.MvPolynomial.Hyperbolic.Esymm
+import TauCeti.Analysis.PDE.FullyNonlinear.HessianCone.Pair
+import TauCeti.Analysis.MvPolynomial.Hyperbolic.Esymm
 public import Mathlib.Analysis.SpecialFunctions.Sqrt
 
 import TauCeti.Analysis.Calculus.FDeriv.Pi.Basic
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import TauCeti.Analysis.Calculus.LineDeriv.Basic
+public import TauCeti.Analysis.MvPolynomial.Hyperbolic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 
 /-!
 # Checks: structural constants of the Hessian and the pure quotient pairs

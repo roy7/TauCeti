@@ -7,12 +7,13 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Hom
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.HomologyZero
-public import TauCeti.Topology.PathSpace.Moore
-public import TauCeti.RingTheory.GradedAlgebra.Trivial
-public import TauCeti.Algebra.Homology.DG.Algebra.Cohomology
-public import TauCeti.Algebra.Homology.DG.Algebra.Hom.Cohomology
+import TauCeti.Topology.PathSpace.Moore
+import TauCeti.RingTheory.GradedAlgebra.Trivial
+import TauCeti.Algebra.Homology.DG.Algebra.Cohomology
+import TauCeti.Algebra.Homology.DG.Algebra.Hom.Cohomology
 public import TauCeti.Algebra.MonoidAlgebra.Augmentation.Basic
-public import TauCeti.Algebra.Module.GradedModule.Internal
+import TauCeti.Algebra.Module.GradedModule.Internal
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The augmented DG algebra of chains on the Moore loop space

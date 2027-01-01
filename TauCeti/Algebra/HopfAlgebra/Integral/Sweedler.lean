@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Decomposition
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Decomposition
 public import TauCeti.Algebra.HopfAlgebra.Integral
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Basic
 import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Isotypic
+import TauCeti.Algebra.Coalgebra.Comodule.Preadditive
+public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Sweedler's invariant integral on cosemisimple bialgebras

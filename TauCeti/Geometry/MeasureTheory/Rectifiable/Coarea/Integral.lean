@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.MeasureTheory.Rectifiable.TangentialCoarea
+import TauCeti.Geometry.MeasureTheory.Rectifiable.TangentialCoarea
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import TauCeti.MeasureTheory.Integral.MeasureFamily
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Rademacher
+public import TauCeti.Geometry.MeasureTheory.Rectifiable.TangentialFDeriv
+import TauCeti.MeasureTheory.Function.Coarea.Eilenberg
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The coarea formula for the Bochner integral on rectifiable sets

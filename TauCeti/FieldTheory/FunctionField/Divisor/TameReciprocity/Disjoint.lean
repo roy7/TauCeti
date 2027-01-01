@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Divisor.TameReciprocity.RatFunc
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Norm
+import TauCeti.FieldTheory.FunctionField.Divisor.TameReciprocity.RatFunc
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Norm
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.FieldTheory.RatFunc.Transcendental
+import TauCeti.FieldTheory.FunctionField.Divisor.TameReciprocity.Basic
+public import TauCeti.FieldTheory.FunctionField.Place.TameValue
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
+public import TauCeti.FieldTheory.FunctionField.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weil reciprocity for the tame symbol: functions with disjoint divisors

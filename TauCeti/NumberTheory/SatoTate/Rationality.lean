@@ -12,6 +12,10 @@ import TauCeti.RepresentationTheory.Compact.Invariants
 import TauCeti.Topology.Algebra.Group.ContinuousAut.ClosedSubgroup
 import TauCeti.Topology.Instances.Matrix.Compound
 import TauCeti.Topology.Instances.Matrix.KroneckerPi
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The rationality condition for closed subgroups of `U(d)`

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.PartitionEntropy.Convolution
-public import TauCeti.MeasureTheory.Group.Convolution.Countable
+import TauCeti.InformationTheory.PartitionEntropy.Convolution
+import TauCeti.MeasureTheory.Group.Convolution.Countable
 import TauCeti.Analysis.SpecificLimits.Cesaro.ENNReal
 import TauCeti.Analysis.Subadditive
 import TauCeti.InformationTheory.PartitionEntropy.Finite
 import TauCeti.Topology.Instances.ENNReal
+public import TauCeti.InformationTheory.PartitionEntropy
+public import TauCeti.MeasureTheory.Group.Convolution.Power
 
 /-!
 # The Avez entropy of a random walk

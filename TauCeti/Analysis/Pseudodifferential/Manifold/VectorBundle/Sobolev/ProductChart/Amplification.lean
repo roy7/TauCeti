@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.ProductChart
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.ProductChart
 public import TauCeti.Geometry.Manifold.VectorBundle.EuclideanProd
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.L2
-public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor.ContMDiff
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.L2
+import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor.ContMDiff
 import TauCeti.Analysis.InnerProductSpace.TensorProduct.Completion
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Lp
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PatchedQuantization
@@ -17,6 +17,13 @@ import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.ExternalTensor
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.ExternalTensor.Norm
 import TauCeti.Analysis.InnerProductSpace.TensorProduct
 import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Complex
+public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+public import TauCeti.MeasureTheory.Function.LpSection.Dense
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The amplifications `P ⊗ 1` and `1 ⊗ Q` on the Sobolev spaces of `M × N`

@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.PolynomialApproximation.Representation
-public import TauCeti.Analysis.Sobolev.Wkp.AveragedTaylor
+import TauCeti.Analysis.Sobolev.Wkp.AveragedTaylor
 import TauCeti.Analysis.Calculus.IteratedFDeriv.DirectionList
 import TauCeti.Analysis.Sobolev.Wkp.Classical
 import TauCeti.Analysis.Sobolev.Wkp.Exponent
 import TauCeti.Analysis.Sobolev.Wkp.MeyersSerrin
 import TauCeti.MeasureTheory.Integral.RieszPotential.Bounded
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Calculus.IteratedGradient.Contraction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Sobolev representation formula for Sobolev functions

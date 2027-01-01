@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CanonicalProduct.PrimaryProduct
+import TauCeti.Analysis.Complex.CanonicalProduct.PrimaryProduct
 public import TauCeti.Analysis.Complex.CanonicalProduct.RankBound
 import Mathlib.Analysis.Complex.CauchyIntegral
 import TauCeti.Analysis.Analytic.Order
 import TauCeti.Analysis.Complex.DivisorFactorization
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Analysis.Complex.CanonicalProduct.ElementaryFactor
+public import Mathlib.Analysis.Meromorphic.Divisor
 
 /-!
 # Canonical products over sets of finite rank

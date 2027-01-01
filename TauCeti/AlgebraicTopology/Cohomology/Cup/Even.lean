@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Ring
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Even classes are central in the cohomology ring

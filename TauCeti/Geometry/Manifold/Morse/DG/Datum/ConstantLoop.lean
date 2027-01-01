@@ -6,8 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.DG.Datum.Umkehr
-public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.ConstantLoop
+import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.ConstantLoop
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.ModTwo.Coefficients
+public import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.RowFinite
+public import TauCeti.Topology.MappingSpace.FreeLoop.Basic
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.GroupTheory.Nilpotent
+import TauCeti.RingTheory.LocalRing.Basic
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Constant loops and the Umkehr map of a map of nonzero mod 2 degree

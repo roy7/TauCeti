@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
-public import TauCeti.Algebra.Homology.Ext.Presentation
+import TauCeti.Algebra.Homology.Ext.Presentation
 public import TauCeti.Algebra.Homology.DerivedCategory.Ext.WithAction
 public import TauCeti.Algebra.Category.ModuleCat.End
-public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.HomCokernel
+import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.HomCokernel
+public import TauCeti.Algebra.Module.AuslanderReiten.DualPresentation
 
 /-!
 # The right transpose of a projective resolution of length one

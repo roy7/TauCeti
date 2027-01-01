@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.CharPoly
 public import TauCeti.Combinatorics.Matroid.CharacteristicPolynomial.Basic
-public import TauCeti.Combinatorics.Matroid.Flat.Mobius
+import TauCeti.Combinatorics.Matroid.Flat.Mobius
 public import TauCeti.Combinatorics.Matroid.Flat.Whitney
 import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra
 import TauCeti.Combinatorics.Matroid.Flat.Geometric

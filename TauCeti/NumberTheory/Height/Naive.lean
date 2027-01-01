@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Minpoly.Primitive
-public import TauCeti.Analysis.Polynomial.SupNorm.Roots
+import TauCeti.Analysis.Polynomial.SupNorm.Roots
 public import Mathlib.NumberTheory.Height.NumberField
 import TauCeti.Algebra.Field.LinearFractional
 import TauCeti.Algebra.Polynomial.Homogenize.Substitution
@@ -15,6 +15,13 @@ import TauCeti.Analysis.Polynomial.SupNorm.Factor
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Mobius
 import TauCeti.RingTheory.Polynomial.Primitive
 import Mathlib.Analysis.Normed.Ring.Int
+import TauCeti.Analysis.Polynomial.SupNorm.Basic
+import TauCeti.RingTheory.Algebraic.Denominator
+public import Mathlib.Analysis.Polynomial.Norm
+import TauCeti.Algebra.Polynomial.Homogenize.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Naive height of an algebraic number

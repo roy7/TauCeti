@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Network.MinimumCut.CutTree
-public import TauCeti.Combinatorics.Network.MinimumCut.Noncrossing
+import TauCeti.Combinatorics.Network.MinimumCut.Noncrossing
 import Mathlib.Combinatorics.SimpleGraph.Star
 import TauCeti.Data.Sym.Sym2
+import TauCeti.Combinatorics.Network.MinimumCut.Symmetric
 
 /-!
 # Existence of Gomory–Hu cut trees

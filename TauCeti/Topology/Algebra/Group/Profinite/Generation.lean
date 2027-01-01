@@ -7,12 +7,15 @@ module
 
 public import Mathlib.GroupTheory.Rank
 public import Mathlib.Topology.Compactness.Compact
-public import TauCeti.Topology.Algebra.Group.GeneratingTuples
+import TauCeti.Topology.Algebra.Group.GeneratingTuples
 public import TauCeti.Topology.Algebra.Group.Generation.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
 import Mathlib.Topology.Separation.Connected
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.Topology.Algebra.Group.Profinite.Section
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Topological generation of profinite groups

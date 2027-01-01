@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Boundary
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Boundary
 public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Representation
-public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Vertical.Pasting
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Vertical.Pasting
 public import TauCeti.CategoryTheory.DoubleCategory.Implicit.Square
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Left.Pasting
+import TauCeti.CategoryTheory.Bicategory.Adjunction.Mate
+import TauCeti.CategoryTheory.Bicategory.Basic
 
 /-!
 # Represented adjoint squares

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Ellipticity.Basic
+import TauCeti.Analysis.PDE.Ellipticity.Basic
 public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
-public import TauCeti.Analysis.Sobolev.D1p0.W1p
+import TauCeti.Analysis.Sobolev.D1p0.W1p
 import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 import TauCeti.Analysis.InnerProductSpace.LaxMilgram
 import TauCeti.Analysis.PDE.EnergyForm.L2
 import TauCeti.MeasureTheory.Function.L2Space
+public import TauCeti.Analysis.Sobolev.D1p0.Basic
 
 /-!
 # Weak solutions of finite energy in `D^{1,2}_0(Ω)`

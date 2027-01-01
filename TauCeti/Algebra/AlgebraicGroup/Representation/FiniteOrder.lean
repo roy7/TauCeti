@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Semisimple
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Semisimple
 import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.CharP
 import TauCeti.LinearAlgebra.End.FiniteOrder
+public import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Finite-order points of affine groups

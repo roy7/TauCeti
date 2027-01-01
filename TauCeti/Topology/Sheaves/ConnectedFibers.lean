@@ -8,6 +8,8 @@ module
 public import TauCeti.Topology.Sheaves.Stalks.Pullback
 import TauCeti.Topology.Sheaves.FiberStalk
 import Mathlib.Topology.Connected.Clopen
+import Mathlib.Algebra.Group.End
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Inverse images along closed maps with connected fibres

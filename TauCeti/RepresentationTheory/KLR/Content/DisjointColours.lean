@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.KLR.Content.Induction
 import TauCeti.RepresentationTheory.KLR.Content.Induction.Exact
 import TauCeti.RepresentationTheory.KLR.Grading
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Concatenation of quiver Hecke algebras of disjoint contents

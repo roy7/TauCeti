@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.CochainComplexOpposite
-public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Componentwise.ParityFold
+import TauCeti.Algebra.Homology.ReidemeisterTorsion.Componentwise.ParityFold
 public import TauCeti.RingTheory.NovikovSeries.IntegerComplex
 public import TauCeti.RingTheory.NovikovSeries.ParityComplex.Torsion
 

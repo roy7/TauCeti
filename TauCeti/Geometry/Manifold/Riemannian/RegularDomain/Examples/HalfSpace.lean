@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Boundary
+import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Boundary
 public import TauCeti.Geometry.Manifold.RegularValue.LinearFunctional
+public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A closed half-space as a regular domain

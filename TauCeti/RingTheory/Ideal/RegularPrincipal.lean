@@ -5,9 +5,9 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.RingTheory.Localization.Ideal
-public import TauCeti.RingTheory.Localization.Away.Basic
-public import TauCeti.RingTheory.Flat.NonZeroDivisors
+import TauCeti.RingTheory.Localization.Ideal
+import TauCeti.RingTheory.Localization.Away.Basic
+import TauCeti.RingTheory.Flat.NonZeroDivisors
 public import Mathlib.RingTheory.Ideal.IsPrincipal
 public import Mathlib.RingTheory.Localization.Away.Basic
 public import Mathlib.RingTheory.RingHom.Flat

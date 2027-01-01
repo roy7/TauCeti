@@ -5,11 +5,13 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Analysis.Matrix.PosDef
-public import TauCeti.Analysis.Matrix.PosDef.Measurable
-public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Basic
+import TauCeti.Analysis.Matrix.PosDef
+import TauCeti.Analysis.Matrix.PosDef.Measurable
+import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Basic
 public import Mathlib.LinearAlgebra.Matrix.PosDef
 import Mathlib.Algebra.Order.Star.Real
+public import Mathlib.Analysis.RCLike.Basic
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Topology of the positive-definite cone of real symmetric matrices

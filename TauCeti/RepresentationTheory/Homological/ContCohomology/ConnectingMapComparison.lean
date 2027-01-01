@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ContinuousCohomologyIso
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
+import TauCeti.Topology.Discrete
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The explicit and canonical connecting maps agree

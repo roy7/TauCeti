@@ -5,7 +5,7 @@ Authors: Kim Morrison
 -/
 module
 
-public import TauCeti.Algebra.Order.Ring.Ordering.Extension
+import TauCeti.Algebra.Order.Ring.Ordering.Extension
 public import Mathlib.Algebra.Ring.Semireal.Basic
 
 /-! # Orderings of semireal rings

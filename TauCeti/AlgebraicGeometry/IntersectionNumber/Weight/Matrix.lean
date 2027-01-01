@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.Matrix
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.Weight.Basic
+import TauCeti.AlgebraicGeometry.IntersectionNumber.Weight.Basic
+public import TauCeti.AlgebraicGeometry.SpecialFiber.Weight
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weights of the components of the special fibre divide the intersection matrix

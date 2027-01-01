@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Transform.OperatorField.PaleyWalsh
+import TauCeti.Probability.Martingale.Transform.OperatorField.PaleyWalsh
 import TauCeti.Probability.Martingale.PaleyWalsh.Subordination.Sharpness
 import Mathlib.Analysis.Normed.Module.HahnBanach
+public import TauCeti.Probability.Martingale.Transform.OperatorField.Basic
+import TauCeti.Probability.Martingale.PaleyWalsh.FiniteFiltration
+import TauCeti.Probability.Martingale.Basic
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Sharp lower bounds for operator martingale transforms

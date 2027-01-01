@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Matrix.Basis
+import TauCeti.Data.Matrix.Basis
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
 -- `Ideal.Quotient.mk` occurs in the statements about principal congruence subgroups below.
 public import Mathlib.RingTheory.Ideal.Quotient.Defs

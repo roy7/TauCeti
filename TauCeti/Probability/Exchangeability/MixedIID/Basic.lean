@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Basic
-public import TauCeti.MeasureTheory.Measure.ProductKernel
+import TauCeti.Probability.Exchangeability.Basic
+import TauCeti.MeasureTheory.Measure.ProductKernel
 import TauCeti.MeasureTheory.Constructions.Pi
+public import Mathlib.MeasureTheory.Measure.FiniteMeasurePi
+public import TauCeti.Probability.Process.PathLaw.Basic
 
 /-!
 # Mixed i.i.d. families

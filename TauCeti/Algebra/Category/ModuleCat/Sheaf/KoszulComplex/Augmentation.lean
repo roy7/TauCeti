@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.KoszulComplex.Basic
-public import TauCeti.Algebra.Homology.ChainComplex.Exact
+import TauCeti.Algebra.Homology.ChainComplex.Exact
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Abelian
+public import Mathlib.Algebra.Homology.SingleHomology
 
 /-!
 # Augmentations of the Koszul complex

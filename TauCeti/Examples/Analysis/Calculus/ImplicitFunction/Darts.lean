@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Strong.InnerProductSpace
-public import TauCeti.Analysis.Calculus.ImplicitFunction.Contracting
+import TauCeti.Analysis.Calculus.ImplicitFunction.Contracting
 public import TauCeti.Analysis.Optimization.GradientDescent.Basic
-public import TauCeti.Analysis.Optimization.LipschitzSmooth
+import TauCeti.Analysis.Optimization.LipschitzSmooth
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import TauCeti.Topology.MetricSpace.Contracting
+public import TauCeti.Analysis.Calculus.ParametricFDeriv
 
 /-!
 # DARTS' approximations of the architecture gradient on its scalar example

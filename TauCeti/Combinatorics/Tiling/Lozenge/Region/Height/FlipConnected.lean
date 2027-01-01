@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tiling.Lozenge.Region.Height.Lattice
-public import TauCeti.Combinatorics.Tiling.Lozenge.Region.Height.Boundary
-public import TauCeti.Combinatorics.Tiling.Lozenge.Region.BoundaryConnected
+import TauCeti.Combinatorics.Tiling.Lozenge.Region.Height.Lattice
+import TauCeti.Combinatorics.Tiling.Lozenge.Region.Height.Boundary
+import TauCeti.Combinatorics.Tiling.Lozenge.Region.BoundaryConnected
+public import TauCeti.Combinatorics.Tiling.Lozenge.Region.Height.Basic
+public import TauCeti.Combinatorics.Tiling.Lozenge.Flip
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Flip connectivity of lozenge tilings

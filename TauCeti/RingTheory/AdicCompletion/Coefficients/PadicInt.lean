@@ -9,6 +9,7 @@ public import Mathlib.NumberTheory.Padics.PadicIntegers
 public import TauCeti.RingTheory.AdicCompletion.Coefficients.Basic
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.RingTheory.Regular.RegularSequence
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The ℓ-adic integers as coefficients

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SierpinskiGasket.Measure
+import TauCeti.Analysis.SierpinskiGasket.Measure
 public import TauCeti.Analysis.SierpinskiGasket.PiecewiseHarmonic
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Analysis.SierpinskiGasket.Dirichlet
 import TauCeti.MeasureTheory.Integral.Bochner.Set
+public import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.SelfSimilarMeasure
+import TauCeti.Analysis.SierpinskiGasket.Neighbors
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 
 /-!
 # Integrals of products of harmonic functions on the Sierpiński gasket

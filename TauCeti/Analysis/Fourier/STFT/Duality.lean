@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Fourier.STFT.Schwartz
 public import TauCeti.Analysis.Fourier.STFT.Symplectic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Symplectic Fourier duality of Wigner and ambiguity distributions

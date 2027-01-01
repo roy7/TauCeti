@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GameTheory.Cooperative.Core
-public import TauCeti.GameTheory.Cooperative.MarginalVector
+import TauCeti.GameTheory.Cooperative.MarginalVector
 public import TauCeti.GameTheory.Cooperative.Shapley.Basic
 import TauCeti.Algebra.BigOperators.Finset.PartialSum
 import TauCeti.Data.Fintype.Sort

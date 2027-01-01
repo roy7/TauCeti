@@ -10,6 +10,10 @@ public import TauCeti.Geometry.Manifold.Morse.VectorFieldClass
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Trapping
 import TauCeti.Geometry.Manifold.Morse.Stable.Trajectory.Ball
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cancelling the critical points of a Morse function along trajectories

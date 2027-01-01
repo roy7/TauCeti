@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Puiseux.RootDifference.Basic
-public import TauCeti.Analysis.Analytic.ConstantOrder.Global
+import TauCeti.Analysis.Polynomial.Puiseux.RootDifference.Basic
+import TauCeti.Analysis.Analytic.ConstantOrder.Global
 import Mathlib.Topology.LocallyConstant.Basic
+import TauCeti.Analysis.Analytic.ConstantOrder.Basic
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Global power-times-unit forms of root differences

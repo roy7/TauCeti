@@ -8,10 +8,10 @@ module
 public import Mathlib.Analysis.Convex.Continuous
 public import Mathlib.Analysis.Convex.Measure
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
-public import TauCeti.Analysis.Convex.Prod
-public import TauCeti.Analysis.InnerProductSpace.Projection.Basic
-public import TauCeti.MeasureTheory.Measure.Lebesgue.BrunnMinkowski.Basic
-public import TauCeti.MeasureTheory.Measure.Lebesgue.OrthogonalSlices
+import TauCeti.Analysis.Convex.Prod
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import TauCeti.MeasureTheory.Measure.Lebesgue.BrunnMinkowski.Basic
+import TauCeti.MeasureTheory.Measure.Lebesgue.OrthogonalSlices
 
 /-!
 # Brunn's concavity principle

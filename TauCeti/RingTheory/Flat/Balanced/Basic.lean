@@ -8,10 +8,11 @@ module
 public import Mathlib.RingTheory.Flat.EquationalCriterion
 public import Mathlib.Algebra.Algebra.Subalgebra.Basic
 public import Mathlib.Order.Filter.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Unit
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Unit
 
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import Mathlib.Order.Filter.Finite
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Basic
 
 /-!
 # Flat modules over noncommutative rings

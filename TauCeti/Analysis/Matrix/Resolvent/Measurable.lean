@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Resolvent.SelfConsistency
-public import TauCeti.Analysis.Matrix.MeasurableSpace
+import TauCeti.Analysis.Matrix.MeasurableSpace
 
 /-!
 # Measurability of matrix minor resolvents

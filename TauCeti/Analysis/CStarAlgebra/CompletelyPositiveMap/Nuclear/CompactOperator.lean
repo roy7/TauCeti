@@ -6,16 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Nuclear
-public import TauCeti.Analysis.CStarAlgebra.Ideal
+import TauCeti.Analysis.CStarAlgebra.Ideal
 public import TauCeti.Analysis.Normed.Operator.Compact.Calkin
 import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Matrix
 import TauCeti.Analysis.CStarAlgebra.Matrix.EuclideanCLM
-import TauCeti.Analysis.InnerProductSpace.Adjoint
+public import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
 import TauCeti.Analysis.InnerProductSpace.Projection.Approximation
 import TauCeti.Analysis.Normed.Operator.Compact.HilbertAdjoint
 import TauCeti.Analysis.OperatorIdeal.Family.SymmetricGauge.Compact
 import TauCeti.LinearAlgebra.Basis.Basic
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # The compact operators form a nuclear C⋆-algebra

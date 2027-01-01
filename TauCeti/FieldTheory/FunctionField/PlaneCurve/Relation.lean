@@ -11,6 +11,11 @@ public import Mathlib.RingTheory.Algebraic.Defs
 import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
 import Mathlib.RingTheory.Polynomial.UniqueFactorization
 import TauCeti.FieldTheory.FunctionField.PlaneCurve.ConstantField
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Relations of bounded degree between a transcendental element and another

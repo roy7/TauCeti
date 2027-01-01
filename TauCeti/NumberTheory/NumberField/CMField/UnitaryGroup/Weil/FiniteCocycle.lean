@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicAction
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteVacuum.Haar
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Support
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicAction
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteVacuum.Haar
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Support
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.FiniteMultiplier
 import TauCeti.Algebra.Module.Lattice
 import TauCeti.Analysis.HeisenbergModel.WeilOperators
@@ -22,6 +22,9 @@ import TauCeti.NumberTheory.NumberField.CMField.ResidueField
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitPlace.Generation
 import TauCeti.NumberTheory.NumberField.Countable
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteVacuum
+import TauCeti.RingTheory.DedekindDomain.Countable
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The finite cocycle is a Gauss sum and is trivial

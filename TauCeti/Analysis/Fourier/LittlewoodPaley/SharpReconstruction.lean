@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Rectangle.Basic
-public import TauCeti.Analysis.Fourier.Multiplier.StrongConvergence
+import TauCeti.Analysis.Fourier.Multiplier.StrongConvergence
 public import TauCeti.MeasureTheory.Measure.Lebesgue.DyadicCube.Whitney
 import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Rectangle.LowFrequency
 import TauCeti.Analysis.SpecificLimits.ZPow
 import TauCeti.Topology.Algebra.Group.Telescoping
 import TauCeti.Analysis.Fourier.Multiplier.OperatorNorm
+import TauCeti.Analysis.Fourier.Continuous
+import TauCeti.MeasureTheory.Function.Lp.Basic
 
 /-!
 # Reconstruction by sharp cubic frequency shells

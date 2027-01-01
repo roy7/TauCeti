@@ -11,6 +11,8 @@ public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.PosDef
 import Mathlib.Algebra.Order.Star.Real
 import Mathlib.LinearAlgebra.Matrix.Swap
 import TauCeti.Analysis.Matrix.LDL
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Cholesky factors of positive-definite real matrices

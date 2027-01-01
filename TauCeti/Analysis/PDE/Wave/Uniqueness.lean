@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Wave.WeakSolution
+import TauCeti.Analysis.PDE.Wave.WeakSolution
 import TauCeti.Analysis.Calculus.Taylor.OrderOne
 import TauCeti.Analysis.Fourier.Laplacian.Resolvent
 import TauCeti.Analysis.PDE.HeatKernel.Core
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+public import TauCeti.Analysis.PDE.Wave.Duhamel.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Uniqueness of weak solutions of the wave equation

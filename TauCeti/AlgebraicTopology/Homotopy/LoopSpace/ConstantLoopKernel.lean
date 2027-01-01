@@ -5,16 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Aspherical
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Aspherical
 public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.FirstHomology
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.FreeLoop
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.FreeLoop
 public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Hurewicz
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ReducedHomology
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ReducedHomology
 public import TauCeti.AlgebraicTopology.Singular.Contractible
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
-public import TauCeti.Topology.MappingSpace.Sphere.Basic
+import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
+import TauCeti.Topology.MappingSpace.Sphere.Basic
 public import TauCeti.Topology.MappingSpace.Sphere.Moore.Basic
-public import TauCeti.Topology.PathSpace.Moore.From
+import TauCeti.Topology.PathSpace.Moore.From
+public import TauCeti.AlgebraicTopology.EilenbergMacLane.Basic
 
 /-!
 # The kernel of the inclusion of the constant loops on path spaces

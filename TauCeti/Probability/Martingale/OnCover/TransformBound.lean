@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.OnCover.OneSplitApproximation
+import TauCeti.Probability.Martingale.OnCover.OneSplitApproximation
 import TauCeti.MeasureTheory.Function.LpSeminorm.TriangleInequality
 import TauCeti.Topology.Instances.ENNReal
+public import TauCeti.MeasureTheory.MeasurableSpace.OneSplitPartitions
+public import TauCeti.Probability.Martingale.Transform.Basic
+public import TauCeti.Probability.Martingale.OnCover
 
 /-!
 # Transferring finite one-split transform bounds

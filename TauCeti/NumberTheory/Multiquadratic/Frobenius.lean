@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Frobenius
+import TauCeti.NumberTheory.NumberField.Frobenius
 public import TauCeti.NumberTheory.Multiquadratic.Galois.Group
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
+public import TauCeti.NumberTheory.NumberField.AutomorphismAction
+public import Mathlib.RingTheory.Frobenius
+public import Mathlib.NumberTheory.LegendreSymbol.Basic
 
 /-!
 # Frobenius actions on multiquadratic generators

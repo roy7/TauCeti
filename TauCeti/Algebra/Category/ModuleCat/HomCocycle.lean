@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Algebra.Module.HomCocycle.Range
 public import TauCeti.Algebra.Module.HomCocycle.Presentation
-public import TauCeti.Algebra.Homology.Ext.Presentation
+import TauCeti.Algebra.Homology.Ext.Presentation
 public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
 public import TauCeti.Algebra.Category.ModuleCat.Quotient
 public import Mathlib.RingTheory.FiniteLength
 import TauCeti.Algebra.Module.LinearMap.FiniteLength
 import TauCeti.LinearAlgebra.LinearMap.Range
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
 
 /-!
 # Hom cocycles compute Ext¹

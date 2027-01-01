@@ -7,9 +7,12 @@ module
 
 public import Mathlib.FieldTheory.LinearDisjoint
 public import Mathlib.RingTheory.Localization.BaseChange
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basis
-public import TauCeti.RingTheory.Localization.FractionRing
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basis
+import TauCeti.RingTheory.Localization.FractionRing
 import TauCeti.RingTheory.TensorProduct.FractionRing
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # A constant field extension as a tensor product

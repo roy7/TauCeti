@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Exact.Basic
+import TauCeti.Algebra.Exact.Basic
 public import Mathlib.CategoryTheory.Triangulated.Pretriangulated
+public import Mathlib.Algebra.Exact.Basic
 
 /-!
 # Exactness of `Hom` along distinguished triangles

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Torsion
 public import TauCeti.NumberTheory.ClassFieldTheory.Local.Symbol
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Graded.Comm
 
 /-!
 # Kummer-cup Brauer classes

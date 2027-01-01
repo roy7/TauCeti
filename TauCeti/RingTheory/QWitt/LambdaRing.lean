@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.LambdaRing.Arithmetic.TruncatedCoaction
 public import TauCeti.RingTheory.QWitt.Initial
 
 import TauCeti.Data.PNat.Basic
+import TauCeti.RingTheory.AdjoinRoot.Basic
 
 /-!
 # q-Witt vectors of a `Λ`-ring

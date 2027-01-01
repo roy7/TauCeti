@@ -7,12 +7,19 @@ module
 
 public import Mathlib.CategoryTheory.Discrete.Basic
 public import TauCeti.AlgebraicGeometry.LineBundle.RationallyFramed
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.EulerCharacteristic
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.EulerCharacteristic
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.FunctionField
 public import TauCeti.FieldTheory.FunctionField.Idele.Basic
 
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.ValuativeCriterion
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Picard
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.LineBundle
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.LocalTriviality
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Rationally framed line bundles are Weil divisors

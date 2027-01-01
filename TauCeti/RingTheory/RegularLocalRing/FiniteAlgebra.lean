@@ -13,6 +13,7 @@ import TauCeti.RingTheory.KrullDimension.Integral
 import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
 import TauCeti.RingTheory.RegularLocalRing.Descent
 import TauCeti.RingTheory.RegularLocalRing.MiracleFlatness
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 
 /-!
 # Regularity detected by a finite extension

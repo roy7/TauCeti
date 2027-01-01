@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Exponent
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.Homology
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Comparison
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Exponent
+import TauCeti.AlgebraicTopology.EilenbergMacLane.Homology
+import TauCeti.AlgebraicTopology.Singular.Fibration.Comparison
 import TauCeti.Algebra.Category.ModuleCat.Annihilated
 import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
 import TauCeti.AlgebraicTopology.ClassifyingSpace.Uniqueness
@@ -15,6 +15,12 @@ import TauCeti.AlgebraicTopology.EilenbergMacLane.LoopSpace
 import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 import TauCeti.Topology.Homotopy.MappingPath.Fiber
 import TauCeti.Topology.Homotopy.MappingPath.PathFibration
+public import TauCeti.AlgebraicTopology.SerreClass.PowerTorsion
+import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+public import TauCeti.AlgebraicTopology.EilenbergMacLane.Degree
+public import Mathlib.Topology.Homotopy.Equiv
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Eilenberg--Mac Lane spaces of groups killed by a power of `d`

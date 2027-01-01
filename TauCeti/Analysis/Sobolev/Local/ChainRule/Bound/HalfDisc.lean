@@ -13,6 +13,9 @@ import TauCeti.Analysis.Sobolev.Local.ChainRule.Bound.Supercritical
 import TauCeti.Analysis.Sobolev.Local.Multiplication.HalfDisc.Bound
 import TauCeti.Analysis.Sobolev.Local.Multiplication.HalfDisc.Bound.Supercritical
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Local bounds for composition on half-discs at every order

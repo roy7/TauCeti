@@ -9,6 +9,9 @@ public import TauCeti.Analysis.Distribution.TestFunction.FourierSeries
 import TauCeti.Algebra.Module.ZLattice.Summable
 import TauCeti.Algebra.Order.Ring.Basic
 import TauCeti.Analysis.Distribution.TestFunction.DominatedSeries
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weighted lattice series of modulated cutoffs

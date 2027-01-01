@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Analytic.Cone.RaySlice
-public import TauCeti.Geometry.Toric.Analytic.Fan.Boundary.NormalForm
+import TauCeti.Geometry.Toric.Analytic.Cone.RaySlice
+import TauCeti.Geometry.Toric.Analytic.Fan.Boundary.NormalForm
+public import TauCeti.Geometry.Toric.Analytic.Fan.Boundary.Basic
+public import TauCeti.Geometry.Toric.Analytic.Fan.Manifold
 
 /-!
 # Simple local equations for toric boundary components

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinC.Real
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Euclidean
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Euclidean
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Basic
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+public import TauCeti.Analysis.InnerProductSpace.SpecialOrthogonal
+public import TauCeti.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Compactness of `Spinᶜ(n)` and its rotations of `ℝⁿ`

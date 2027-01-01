@@ -7,7 +7,7 @@ module
 
 import TauCeti.Algebra.Order.Group.PositivePartHom
 public import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
-public import TauCeti.Topology.ContinuousMap.CompactlySupported
+import TauCeti.Topology.ContinuousMap.CompactlySupported
 
 /-!
 # The Riesz–Markov–Kakutani theorem for order-bounded functionals

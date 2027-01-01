@@ -7,9 +7,17 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs
 public import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
-public import TauCeti.Analysis.Normed.Field.UnitsBall
+import TauCeti.Analysis.Normed.Field.UnitsBall
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Congruence
 import TauCeti.Algebra.Polynomial.Eval.Nonarchimedean
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Analysis.Normed.Field.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Eigenvalues of matrices upper unitriangular modulo an ideal

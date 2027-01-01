@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Hodge.WeightOne.Uniformization
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.AbelianScheme.Lattice
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 
 /-!
 # The Hodge structures of a complex abelian scheme

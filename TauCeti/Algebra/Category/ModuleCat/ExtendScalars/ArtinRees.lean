@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Quotient
-public import TauCeti.RingTheory.Ideal.ArtinRees
+import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Quotient
+import TauCeti.RingTheory.Ideal.ArtinRees
+public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-!
 # Artin–Rees for kernels of a two-term complex modulo powers of an ideal

@@ -6,8 +6,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Operations
-public import TauCeti.Topology.OpenPartialHomeomorph.EMetric
-public import TauCeti.Analysis.Normed.Affine.Isometry.StrictConvex
+import TauCeti.Topology.OpenPartialHomeomorph.EMetric
+import TauCeti.Analysis.Normed.Affine.Isometry.StrictConvex
+public import Mathlib.Topology.OpenPartialHomeomorph.Composition
+public import Mathlib.Analysis.Convex.StrictConvexSpace
 
 /-!
 # Smooth isometries on open subsets

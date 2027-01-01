@@ -8,8 +8,10 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Tate
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Points
 public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Descent
-public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
-public import TauCeti.Algebra.HopfAlgebra.WeilRestriction
+import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
+import TauCeti.Algebra.HopfAlgebra.WeilRestriction
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The weight decomposition of a representation of the Deligne torus

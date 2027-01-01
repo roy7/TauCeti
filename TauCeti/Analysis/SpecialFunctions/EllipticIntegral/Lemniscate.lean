@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Beta
-public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.ImaginaryModulus
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.ImaginaryModulus
 import TauCeti.Analysis.SpecialFunctions.Integrals.Trigonometric.Basic
 import TauCeti.Analysis.SpecialFunctions.Beta.Basic
 import TauCeti.Analysis.SpecialFunctions.Gamma.Vertical.Values
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Gauss
+public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Legendre
+public import Mathlib.Analysis.SpecialFunctions.ArithmeticGeometricMean
 
 /-!
 # The lemniscate constant

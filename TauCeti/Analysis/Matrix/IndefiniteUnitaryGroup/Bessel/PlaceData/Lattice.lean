@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.PlaceData
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Congruence
-public import TauCeti.MeasureTheory.Measure.HermitianPlace.Finite
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Congruence
+import TauCeti.MeasureTheory.Measure.HermitianPlace.Finite
 public import TauCeti.RingTheory.Subring.ResidueClass
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.PlaceData.Lattice.TopFloor
 import TauCeti.MeasureTheory.Measure.Haar.ClosedSubgroup
@@ -15,6 +15,11 @@ import TauCeti.MeasureTheory.Measure.Haar.ResidueClass
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Bessel
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
 import TauCeti.Topology.Algebra.Ring.Subring.ResidueClass
+import TauCeti.MeasureTheory.Constructions.Polish.Units
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The place datum of a lattice at a finite place

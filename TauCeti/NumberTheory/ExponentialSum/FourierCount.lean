@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.Fourier.AddCircle
 public import TauCeti.NumberTheory.ExponentialSum.NearIntegerCount
 import TauCeti.Analysis.Fourier.Fejer
+public import TauCeti.NumberTheory.ExponentialSum.Interval
 
 /-!
 # Fourier bounds for near-integer counts

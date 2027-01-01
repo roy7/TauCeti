@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Matching.Forest
+import TauCeti.Combinatorics.SimpleGraph.Matching.Forest
 import TauCeti.Combinatorics.SimpleGraph.PathTree.MatchingPolynomial
 import TauCeti.Combinatorics.SimpleGraph.Finite
+public import TauCeti.Combinatorics.SimpleGraph.Matching.Polynomial
+public import TauCeti.Analysis.Polynomial.Interlacing.Basic
+public import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Analysis.Normed.Field.Basic
 
 /-!
 # Roots of the matching polynomial

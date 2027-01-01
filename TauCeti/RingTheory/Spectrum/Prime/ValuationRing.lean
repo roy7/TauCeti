@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Spectrum.Prime.Topology
 public import Mathlib.RingTheory.Valuation.ValuationRing
 import TauCeti.Topology.Compactness.Compact
-import TauCeti.RingTheory.Ideal.Chain
+public import TauCeti.RingTheory.Ideal.Chain
 
 /-!
 # The spectrum of a valuation ring

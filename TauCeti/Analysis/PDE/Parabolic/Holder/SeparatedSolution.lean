@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Solvability
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Bilinear
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Bilinear
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.SpaceIndependent
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.TimeIndependent
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Separated solutions in parabolic Hölder spaces

@@ -5,11 +5,12 @@ Authors: Jon Crall, GPT-6
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Projection.Basic
-public import TauCeti.Analysis.InnerProductSpace.BlockSum
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import TauCeti.Analysis.InnerProductSpace.BlockSum
 public import TauCeti.Analysis.InnerProductSpace.Projection.AngleOperator
-public import TauCeti.Analysis.InnerProductSpace.Projection.Block
+import TauCeti.Analysis.InnerProductSpace.Projection.Block
 public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Basic
+public import TauCeti.Analysis.InnerProductSpace.KyFan
 
 /-!
 # Unitarily invariant seminorms and orthogonal projections

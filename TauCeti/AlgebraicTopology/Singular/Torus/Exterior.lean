@@ -7,11 +7,17 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 public import Mathlib.LinearAlgebra.ExteriorPower.Basis
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
-public import TauCeti.AlgebraicTopology.Singular.Contractible
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+import TauCeti.AlgebraicTopology.Singular.Contractible
 public import TauCeti.AlgebraicTopology.Singular.Pontryagin.Exterior
-public import TauCeti.AlgebraicTopology.Singular.Torus.Basic
-public import TauCeti.Geometry.Sphere.Circle
+import TauCeti.AlgebraicTopology.Singular.Torus.Basic
+import TauCeti.Geometry.Sphere.Circle
+public import TauCeti.Topology.Category.TopCat.MonObj
+import TauCeti.AlgebraicTopology.Singular.Kunneth.Basic
+import TauCeti.AlgebraicTopology.Singular.Sphere
+import TauCeti.Analysis.Complex.Circle.Basic
+import TauCeti.Topology.PiCurry
+import Mathlib.Algebra.Category.ModuleCat.Projective
 
 /-!
 # The homology of a torus is the exterior algebra on its first homology

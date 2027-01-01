@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.DiagramAutomorphism.Length
-public import TauCeti.GroupTheory.Coxeter.Geometric.ParabolicLongest
+import TauCeti.GroupTheory.Coxeter.DiagramAutomorphism.Length
+import TauCeti.GroupTheory.Coxeter.Geometric.ParabolicLongest
 public import TauCeti.GroupTheory.FixedSubgroup
-public import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.GroupTheory.Perm.Basic
+public import TauCeti.GroupTheory.Coxeter.DiagramAutomorphism
+import TauCeti.GroupTheory.Coxeter.LongestElement
+public import TauCeti.GroupTheory.Coxeter.Parabolic.Basic
+public import Mathlib.GroupTheory.Perm.Cycle.Basic
 
 /-!
 # The elements of a Coxeter group fixed by a diagram automorphism

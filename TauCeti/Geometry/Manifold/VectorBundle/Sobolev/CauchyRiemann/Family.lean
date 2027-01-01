@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Fredholm
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Fredholm
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Incidence
 import TauCeti.Topology.UniformSpace.HeineCantor
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Continuous families of real Cauchy–Riemann operators

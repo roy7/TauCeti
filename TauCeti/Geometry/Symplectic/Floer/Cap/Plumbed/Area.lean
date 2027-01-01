@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.PairOfPants
+import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.PairOfPants
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.Sphere.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Reparametrization
 import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.Sphere.Halves
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Annulus
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.LoopLimit
+import TauCeti.Geometry.Symplectic.Floer.Cap.Smoothing
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The area of caps glued along the seamed four-holed sphere of a plumbed map

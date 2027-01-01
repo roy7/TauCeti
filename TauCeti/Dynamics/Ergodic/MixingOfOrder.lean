@@ -13,6 +13,12 @@ public import Mathlib.MeasureTheory.Measure.Real
 public import TauCeti.Dynamics.Ergodic.Action.Mixing
 
 import TauCeti.Data.Fin.PartialProd
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Mixing of higher order for a map

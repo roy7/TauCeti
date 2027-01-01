@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.Analysis.InnerProductSpace.Nondegenerate
+import TauCeti.Analysis.InnerProductSpace.Nondegenerate
 public import TauCeti.Geometry.Manifold.Lorentzian.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Holder
-public import TauCeti.LinearAlgebra.BilinearForm.ContinuousProd
+import TauCeti.LinearAlgebra.BilinearForm.ContinuousProd
 import TauCeti.Analysis.Holder.Jet.Bounds
 import TauCeti.Analysis.Holder.MeanValue
 import TauCeti.Analysis.Normed.Operator.Bilinear
@@ -21,6 +21,8 @@ import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.ModelSpace
 import TauCeti.LinearAlgebra.BilinearForm.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Signature
 import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hölder classes of metrics: checks

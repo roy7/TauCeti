@@ -12,6 +12,7 @@ import Mathlib.CategoryTheory.Sites.Subsheaf
 import TauCeti.AlgebraicGeometry.AlgebraicSpace.OfMono
 import TauCeti.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.CategoryTheory.Subfunctor.Pullback
+import TauCeti.CategoryTheory.MorphismProperty.Representable.Basic
 
 /-!
 # Open subspaces of an algebraic space

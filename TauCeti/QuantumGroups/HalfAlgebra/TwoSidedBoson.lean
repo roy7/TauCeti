@@ -7,6 +7,8 @@ module
 
 public import TauCeti.QuantumGroups.TwoSidedBoson.Basic
 public import TauCeti.QuantumGroups.HalfAlgebra.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The two-sided operators at a simple root on the half algebra

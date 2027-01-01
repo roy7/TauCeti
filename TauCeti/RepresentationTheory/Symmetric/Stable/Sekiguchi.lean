@@ -13,6 +13,11 @@ import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.BaseChange
 import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.SekiguchiDegeneration
 import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.Exp.Trunc
+import TauCeti.RingTheory.PowerSeries.Rescale
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.CharP.Algebra
 
 /-!
 # Sekiguchi's differential operators are self-adjoint for the `α`-scalar product

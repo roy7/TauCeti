@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Iwasawa.Elementary
+import TauCeti.RingTheory.Iwasawa.Elementary
 public import TauCeti.RingTheory.Iwasawa.LambdaInvariant
-public import TauCeti.RingTheory.Iwasawa.MuInvariant
+import TauCeti.RingTheory.Iwasawa.MuInvariant
 public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 public import Mathlib.RingTheory.QuotSMulTop
 
@@ -23,6 +23,8 @@ import TauCeti.RingTheory.Polynomial.Resultant.Basic
 import TauCeti.RingTheory.PowerSeries.Ideal
 import TauCeti.RingTheory.PowerSeries.Weierstrass.Norm
 import TauCeti.RingTheory.RegularLocalRing.PowerSeries
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Charpoly
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Euler quotient of an Iwasawa module at finite level

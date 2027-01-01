@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Polynomial.UniqueFactorization
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Invariants.AlgebraicIndependent
+import TauCeti.AlgebraicGeometry.EllipticCurve.Invariants.AlgebraicIndependent
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Weierstrass
+public import Mathlib.RingTheory.AlgebraicIndependent.Defs
+public import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-!
 # The presentation of `ℤ[c₄, c₆, Δ]`

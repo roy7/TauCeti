@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Calculus
-public import TauCeti.Analysis.Fredholm.ConstantNullity
-public import TauCeti.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.InnerProductSpace.RangeProjection
+import TauCeti.Analysis.Fredholm.ConstantNullity
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Analysis.InnerProductSpace.RangeProjection
 import TauCeti.Analysis.Calculus.FDeriv.SecondOrderIdentity
 import TauCeti.Analysis.Normed.Operator.ClosedRange
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Orthogonal kernel projections and right inverses of Fredholm families

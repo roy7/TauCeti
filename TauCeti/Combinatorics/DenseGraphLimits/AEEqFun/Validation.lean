@@ -10,6 +10,7 @@ public import Mathlib.MeasureTheory.Constructions.UnitInterval
 public import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.Basic
 public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Examples
 import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.FiniteGraph.Basic
+public import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Triangle
 
 /-!
 # Adversarial checks of strict graphon representatives

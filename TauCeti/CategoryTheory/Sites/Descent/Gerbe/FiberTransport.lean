@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.Descent.IsGerbe
-public import TauCeti.CategoryTheory.Sites.Descent.Transport
+import TauCeti.CategoryTheory.Sites.Descent.Transport
+public import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete.Transport
+import Mathlib.CategoryTheory.Bicategory.Adjunction.Basic
 
 /-!
 # Transporting a gerbe along equivalences of its fibres

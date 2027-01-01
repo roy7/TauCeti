@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Contact.Contactization
 public import TauCeti.Geometry.Symplectic.Liouville.Hypersurface.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Liouville hypersurfaces in a contactization

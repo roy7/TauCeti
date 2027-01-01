@@ -10,10 +10,11 @@ import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
 import Mathlib.CategoryTheory.Presentable.Presheaf
 import Mathlib.CategoryTheory.Presentable.Type
 import TauCeti.CategoryTheory.Presentable.AdjointFunctorTheorems
-public import TauCeti.CategoryTheory.Presentable.LocallyPresentable
+import TauCeti.CategoryTheory.Presentable.LocallyPresentable
 import TauCeti.CategoryTheory.Presentable.RestrictedYoneda
 import Mathlib.CategoryTheory.Limits.Yoneda
 import Mathlib.CategoryTheory.Monad.Limits
+public import Mathlib.CategoryTheory.Presentable.LocallyPresentable
 
 /-!
 # Accessible categories with limits are cocomplete

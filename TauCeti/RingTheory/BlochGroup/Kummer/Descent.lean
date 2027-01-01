@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Kummer.Exponent
-public import TauCeti.RingTheory.BlochGroup.Exterior
+import TauCeti.RingTheory.BlochGroup.Exterior
 public import TauCeti.RingTheory.BlochGroup.Kummer.Hom
 public import TauCeti.RingTheory.BlochGroup.ModifiedBloch.BoundaryDvd
 public import TauCeti.RingTheory.RootsOfUnity.Basic

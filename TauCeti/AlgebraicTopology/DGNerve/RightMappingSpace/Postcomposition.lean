@@ -8,7 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.DGNerve.RightMappingSpace.Basic
 public import TauCeti.AlgebraicTopology.DGNerve.Quasicategory
 public import TauCeti.AlgebraicTopology.Quasicategory.Postcomposition
-public import TauCeti.AlgebraicTopology.SimplicialSet.Join.Associator
+import TauCeti.AlgebraicTopology.SimplicialSet.Join.Associator
 import TauCeti.CategoryTheory.DG.Composition
 import TauCeti.Data.Finset.Basic
 import TauCeti.Order.Interval.Finset.Fin

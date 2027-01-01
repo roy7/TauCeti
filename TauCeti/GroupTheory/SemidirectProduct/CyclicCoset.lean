@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.GroupTheory.SemidirectProduct
 public import Mathlib.GroupTheory.OrderOfElement
 public import Mathlib.GroupTheory.Subgroup.Centralizer
 import TauCeti.GroupTheory.Complement.Conjugacy
 import TauCeti.GroupTheory.OrderOfElement.Commute
+public import Mathlib.GroupTheory.SemidirectProduct
 
 /-!
 # Conjugacy in the generator coset of a coprime cyclic action

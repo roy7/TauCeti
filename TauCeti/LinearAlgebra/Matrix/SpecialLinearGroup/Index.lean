@@ -8,10 +8,10 @@ module
 public import Mathlib.Algebra.CharP.Defs
 public import Mathlib.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup
 public import Mathlib.RingTheory.Ideal.Span
-public import TauCeti.GroupTheory.Index.Basic
+import TauCeti.GroupTheory.Index.Basic
 import Mathlib.GroupTheory.OrderOfElement
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Projective
-import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
 
 /-!
 # Finite-index subgroups of special linear groups

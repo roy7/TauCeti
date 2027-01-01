@@ -13,6 +13,8 @@ import TauCeti.Analysis.Fourier.RiemannLebesgue
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Eigenbasis
 import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Map
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
 
 /-!
 # Complex interpolation of the domains of the powers of a positive operator

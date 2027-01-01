@@ -8,11 +8,14 @@ module
 public import Mathlib.Algebra.Ring.Subring.Basic
 public import Mathlib.FieldTheory.IsSepClosed
 public import TauCeti.Algebra.SkewPolynomial.Expand
-public import TauCeti.FieldTheory.Finite.LinearOver
+import TauCeti.FieldTheory.Finite.LinearOver
 import TauCeti.Algebra.SkewPolynomial.Coeff
 import TauCeti.FieldTheory.Finite.Card
 import TauCeti.FieldTheory.Finite.LinearPow
 import TauCeti.SetTheory.Cardinal.Finite
+public import TauCeti.Algebra.Polynomial.LinearOver
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Twisted polynomials over a finite field and linear polynomials

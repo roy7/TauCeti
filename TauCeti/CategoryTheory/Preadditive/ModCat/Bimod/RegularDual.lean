@@ -7,6 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.Hom
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Proj.Dual
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The regular dual of modules over a preadditive category

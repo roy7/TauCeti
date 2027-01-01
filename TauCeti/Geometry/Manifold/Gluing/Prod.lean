@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Gluing.GlueData
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
-public import TauCeti.Topology.Category.TopCat.GlueData
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
+import TauCeti.Topology.Category.TopCat.GlueData
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 
 /-!
 # Products of glued manifold atlases

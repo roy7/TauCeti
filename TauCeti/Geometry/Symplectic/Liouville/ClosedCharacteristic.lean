@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.AlmostExistence
-public import TauCeti.Geometry.Symplectic.Liouville.CylindricalEnd
-public import TauCeti.Geometry.Symplectic.Liouville.VectorField.Basic
+import TauCeti.Geometry.Symplectic.Liouville.CylindricalEnd
+import TauCeti.Geometry.Symplectic.Liouville.VectorField.Basic
 import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
 import TauCeti.Geometry.Symplectic.Manifold.Rescale
 import TauCeti.Geometry.Symplectic.Liouville.Scaling
+public import TauCeti.Geometry.Symplectic.Liouville.LinearAtInfinity
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Closed characteristics swept by a Liouville flow

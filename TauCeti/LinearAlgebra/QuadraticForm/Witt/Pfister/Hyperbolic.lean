@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Quaternion.SplittingCriterion
-public import TauCeti.LinearAlgebra.QuadraticForm.Quaternary.Basic
+import TauCeti.Algebra.Quaternion.SplittingCriterion
+import TauCeti.LinearAlgebra.QuadraticForm.Quaternary.Basic
 public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Pfister.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Quaternion
+public import TauCeti.Algebra.Quaternion.NormForm
 
 /-!
 # Isotropic two-fold Pfister forms are hyperbolic

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Dynamics.HardSphere.PositionSpace.UnitTorus.Coordinates
 import Mathlib.Analysis.Normed.Group.AddCircle
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Norms on the unit flat torus

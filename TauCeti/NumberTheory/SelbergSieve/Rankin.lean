@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.SelbergSieve.Legendre
+import TauCeti.NumberTheory.SelbergSieve.Legendre
 public import TauCeti.NumberTheory.SieveDimension.Logarithmic
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.NumberTheory.SelbergSieve
 
 /-!
 # Rankin bounds for the sieve of Eratosthenes

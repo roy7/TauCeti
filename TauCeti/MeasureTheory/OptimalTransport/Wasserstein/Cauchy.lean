@@ -10,6 +10,10 @@ public import Mathlib.Probability.Distributions.Cauchy
 import TauCeti.Probability.Distributions.Cauchy.Quantile
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Convolution
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Rearrangement
+import TauCeti.Probability.Distributions.Cauchy.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Wasserstein distances between Cauchy laws

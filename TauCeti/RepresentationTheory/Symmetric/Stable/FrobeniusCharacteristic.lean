@@ -6,15 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
-public import TauCeti.RepresentationTheory.LinearCharacter.Basic
+import TauCeti.RepresentationTheory.LinearCharacter.Basic
 public import TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic
-public import TauCeti.RepresentationTheory.Symmetric.SignCharacter
-public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Generators
+import TauCeti.RepresentationTheory.Symmetric.SignCharacter
+import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Basic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Generators
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Monomial
 import TauCeti.RepresentationTheory.Induction.DoubleCosetPairing
 import TauCeti.RepresentationTheory.Symmetric.PermutationModule.PowerSum
 import TauCeti.RepresentationTheory.Symmetric.Specht.Extremes
+import TauCeti.RepresentationTheory.Symmetric.Specht.Basis
+import TauCeti.RepresentationTheory.FDRep.Basic
 
 /-!
 # The stable Frobenius characteristic

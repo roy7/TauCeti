@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Basic
-public import TauCeti.Geometry.Toric.Algebraic.Ray.Equiv
+import TauCeti.Geometry.Toric.Algebraic.Ray.Equiv
 import TauCeti.Data.Fin.Sum
+public import TauCeti.Geometry.Toric.Algebraic.Ray.Primitive
 
 /-!
 # Regular toric cones and regular fans

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Lipschitz.Filling.Volume
 import TauCeti.AlgebraicTopology.Singular.Lipschitz.Volume.Checks
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Degree-one filling volume

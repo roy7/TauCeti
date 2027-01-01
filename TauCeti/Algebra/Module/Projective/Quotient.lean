@@ -8,7 +8,8 @@ module
 public import Mathlib.LinearAlgebra.Quotient.Basic
 public import Mathlib.LinearAlgebra.Quotient.Defs
 public import Mathlib.RingTheory.Ideal.Maps
-public import TauCeti.Algebra.Module.Projective.Semilinear
+import TauCeti.Algebra.Module.Projective.Semilinear
+public import Mathlib.Algebra.Module.Projective
 
 /-!
 # Projectivity of a reduction along a surjective ring homomorphism

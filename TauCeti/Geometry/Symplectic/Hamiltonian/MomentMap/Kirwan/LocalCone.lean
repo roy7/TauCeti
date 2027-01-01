@@ -15,6 +15,21 @@ import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Principal
 import TauCeti.Geometry.Manifold.GroupAction.Slice.OrbitType.Principal.Connected
 import TauCeti.Topology.Connected.Clopen
 import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.LevelAction
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.ClosedChamber
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Face
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Wall
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.CrossSection
+import TauCeti.Geometry.Manifold.GroupAction.Slice.OrbitType.Principal
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+import TauCeti.Analysis.Convex.LocalToGlobal.Operations
+import TauCeti.Algebra.Lie.Coadjoint.Height.TangentModel
+import TauCeti.Geometry.Lie.Adjoint.InvariantForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+import TauCeti.Topology.Connected.Basic
+import TauCeti.Topology.Algebra.Module.Submodule
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The local cones of the Kirwan polytope

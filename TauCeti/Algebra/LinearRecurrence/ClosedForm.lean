@@ -8,11 +8,12 @@ module
 public import Mathlib.Algebra.Polynomial.Splits
 public import Mathlib.FieldTheory.Separable
 public import Mathlib.RingTheory.Polynomial.Basic
-public import TauCeti.Algebra.LinearRecurrence.Basic
-public import TauCeti.Algebra.LinearRecurrence.ExponentialPolynomial
+import TauCeti.Algebra.LinearRecurrence.Basic
+import TauCeti.Algebra.LinearRecurrence.ExponentialPolynomial
 import Mathlib.Data.Finsupp.Indicator
 import TauCeti.Algebra.LinearRecurrence.NatShift
 import TauCeti.LinearAlgebra.LinearIndependent.MonoidHom
+public import Mathlib.Algebra.LinearRecurrence
 
 /-!
 # Closed form of a linear recurrence

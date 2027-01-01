@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
-public import TauCeti.Analysis.InnerProductSpace.Positive.Superadditive
-public import TauCeti.Analysis.Matrix.FunctionalCalculus
+import TauCeti.Analysis.InnerProductSpace.Positive.Superadditive
+import TauCeti.Analysis.Matrix.FunctionalCalculus
 import Mathlib.Analysis.Convex.SpecificFunctions.Pow
+import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
+public import Mathlib.Analysis.Matrix.Order
 
 /-!
 # McCarthy's trace inequalities for positive semidefinite matrices

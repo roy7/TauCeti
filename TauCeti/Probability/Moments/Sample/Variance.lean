@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.FiniteMean
-public import TauCeti.Probability.Moments.Sample.Mean
-public import TauCeti.Probability.StrongLaw
+import TauCeti.Probability.Moments.Sample.Mean
+import TauCeti.Probability.StrongLaw
+public import Mathlib.Probability.IdentDistrib
 
 /-!
 # The sample variance: unbiasedness and strong consistency

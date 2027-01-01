@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.OrbitType
-public import TauCeti.Geometry.Manifold.GroupAction.Slice.OrbitType
+import TauCeti.Geometry.Manifold.GroupAction.Slice.OrbitType
 public import TauCeti.Topology.Algebra.GroupAction.PrincipalPoints
 
 import TauCeti.Geometry.Lie.Subgroup.Conjugate
 import TauCeti.Geometry.Lie.Subgroup.DescendingChain
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer.Compact
 import TauCeti.LinearAlgebra.Submodule.Transversality
+import TauCeti.Geometry.Manifold.GroupAction.Slice.Prescribed
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # Principal points of proper actions are open and dense

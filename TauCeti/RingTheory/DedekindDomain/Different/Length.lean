@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RingTheory.DedekindDomain.Different.Basic
 public import Mathlib.RingTheory.LocalRing.Length
-public import TauCeti.RingTheory.DiscreteValuationRing.Length
+import TauCeti.RingTheory.DiscreteValuationRing.Length
 
 /-!
 # Length of the complementary-module quotient

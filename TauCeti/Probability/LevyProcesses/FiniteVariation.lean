@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.EMetricSpace.BoundedVariation
 public import TauCeti.Analysis.SpecialFunctions.Exp.Negative
-public import TauCeti.Probability.LevyProcesses.Triplet
+import TauCeti.Probability.LevyProcesses.Triplet
 import Mathlib.Probability.Independence.Integration
 import TauCeti.Analysis.SpecialFunctions.Exp.ENNReal.ExpNegBounds
 import TauCeti.Analysis.SpecificLimits.Basic
@@ -17,6 +17,8 @@ import TauCeti.MeasureTheory.Integral.Lebesgue.ExpNeg
 import TauCeti.Probability.InfinitelyDivisible.FiniteVariation
 import TauCeti.Probability.LevyProcesses.SmallTime
 import TauCeti.Topology.EMetricSpace.BoundedVariation.RightContinuous
+public import TauCeti.Probability.LevyProcesses.Basic
+public import TauCeti.Probability.InfinitelyDivisible.Exponent
 
 /-!
 # Lévy processes with paths of finite variation

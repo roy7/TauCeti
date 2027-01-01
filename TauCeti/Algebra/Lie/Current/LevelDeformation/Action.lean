@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.DividedDifference
+import TauCeti.Algebra.Algebra.DividedDifference
 public import TauCeti.Algebra.Lie.Current.LevelDeformation.Basic
 public import TauCeti.Algebra.Lie.Derivation.InnerCorrection
 

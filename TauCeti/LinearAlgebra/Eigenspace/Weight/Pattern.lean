@@ -11,7 +11,7 @@ public import Mathlib.LinearAlgebra.Dual.Defs
 public import Mathlib.LinearAlgebra.GeneralLinearGroup.Basic
 public import Mathlib.LinearAlgebra.TensorProduct.Decomposition
 public import Mathlib.LinearAlgebra.Trace
-public import TauCeti.LinearAlgebra.Eigenspace.EigenPart.Basic
+import TauCeti.LinearAlgebra.Eigenspace.EigenPart.Basic
 import Mathlib.Algebra.DirectSum.LinearMap
 import TauCeti.LinearAlgebra.Charpoly.Dual
 import TauCeti.LinearAlgebra.Dimension.DirectSum
@@ -23,6 +23,7 @@ import TauCeti.LinearAlgebra.Eigenspace.TensorProduct.Basic
 import TauCeti.LinearAlgebra.Eigenspace.Transport
 import TauCeti.LinearAlgebra.Submodule.Prod.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Decomposition
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Weight patterns of endomorphisms

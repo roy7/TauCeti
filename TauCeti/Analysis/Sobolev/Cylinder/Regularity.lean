@@ -13,6 +13,7 @@ import TauCeti.Algebra.Order.Floor.Ring
 import TauCeti.Analysis.Calculus.PeriodicDeriv
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
+import TauCeti.Analysis.Sobolev.Strip.Operator
 
 /-!
 # Sections with integrable jets lie in `W^{1,p}` of the cylinder

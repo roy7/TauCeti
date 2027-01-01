@@ -15,6 +15,7 @@ import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Analysis.Calculus.LineDeriv.Basic
 import TauCeti.Topology.Algebra.Support
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
+import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 
 /-!
 # Integration by parts for directional derivatives

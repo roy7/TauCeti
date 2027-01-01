@@ -15,6 +15,15 @@ import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.MeasureTheory.Measure.Bool
 import TauCeti.Probability.MarkovChain.LogSobolev.TwoPoint
+public import TauCeti.Probability.MarkovChain.LogSobolev.Basic
+import TauCeti.MeasureTheory.Integral.Entropy.Finite.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.MeasureTheory.Integral.Entropy.Finite.LpNorm
+import TauCeti.Probability.Kernel.Matrix.Invariance
+import TauCeti.Probability.Kernel.Invariance
+import TauCeti.Analysis.Calculus.Taylor.Integral
+import TauCeti.Analysis.Calculus.Deriv.Second
+import TauCeti.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Gross's theorem for finite Markov chains

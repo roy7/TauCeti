@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Combinatorics.SimpleGraph.Cohomology.Holonomy
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Potential
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.VertexFixing
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.VertexFixing
 
 /-!
 # The cohomology class of a skew-zigzag parameter

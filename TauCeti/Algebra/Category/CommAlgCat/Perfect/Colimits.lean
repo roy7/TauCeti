@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.CommAlgCat.Monoidal
-public import TauCeti.Algebra.Category.CommAlgCat.ConnectedColimits
+import TauCeti.Algebra.Category.CommAlgCat.ConnectedColimits
 public import TauCeti.Algebra.Category.CommAlgCat.Perfect
 import Mathlib.CategoryTheory.ObjectProperty.ColimitsOfShape
 import TauCeti.Algebra.Category.Ring.Perfect
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Connected colimits and the initial object of perfect algebras

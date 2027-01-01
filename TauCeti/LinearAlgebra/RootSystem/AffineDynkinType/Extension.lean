@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.NormTwoShell.HighestRoot
+import TauCeti.LinearAlgebra.Matrix.NormTwoShell.HighestRoot
 public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Deletion
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
+public import TauCeti.LinearAlgebra.Matrix.NormTwoShell.Basic
 
 /-!
 # The marked extension of a simply-laced Dynkin diagram by its highest root

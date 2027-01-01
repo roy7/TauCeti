@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Projectivization.Cardinality
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 public import TauCeti.GroupTheory.BruhatTits.LatticeClass
-public import TauCeti.LinearAlgebra.Dimension.ProperSubspace
+import TauCeti.LinearAlgebra.Dimension.ProperSubspace
 import TauCeti.Algebra.Module.Lattice.ValuationRing
 public import TauCeti.RingTheory.LocalRing.CovBy
 import TauCeti.RingTheory.LocalRing.Module

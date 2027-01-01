@@ -8,12 +8,13 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
 public import TauCeti.Algebra.Category.ModuleCat.FullSubcategory
 public import TauCeti.CategoryTheory.Exact.QConstruction.RankFiltration
-public import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant.Picard
+import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant.Picard
 import TauCeti.Algebra.Category.ModuleCat.Finrank
 import TauCeti.Algebra.Module.Projective.Regular
 import TauCeti.LinearAlgebra.Dimension.Prod
 import TauCeti.RingTheory.DedekindDomain.Steinitz.Determinant
 import TauCeti.RingTheory.PicardGroup.RankOne
+public import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant
 
 /-!
 # The rank filtration for finitely generated projective modules

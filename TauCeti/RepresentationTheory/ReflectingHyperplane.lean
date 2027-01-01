@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Pseudoreflection
-public import TauCeti.LinearAlgebra.Dual.Lemmas
+import TauCeti.RepresentationTheory.Pseudoreflection
+import TauCeti.LinearAlgebra.Dual.Lemmas
+import TauCeti.LinearAlgebra.FixedSubmodule
+public import Mathlib.RepresentationTheory.Basic
+public import Mathlib.LinearAlgebra.FixedSubmodule
 
 /-!
 # The reflecting hyperplanes of a finite linear group

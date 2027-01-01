@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology.Complete
-public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology.JointContinuity
+import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology.Complete
+import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology.JointContinuity
 public import TauCeti.RepresentationTheory.GFinite
 import TauCeti.RepresentationTheory.Compact.LocallyConvex.GFiniteDensity
+public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology.Action
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `G`-finite vectors are dense in the smooth topology

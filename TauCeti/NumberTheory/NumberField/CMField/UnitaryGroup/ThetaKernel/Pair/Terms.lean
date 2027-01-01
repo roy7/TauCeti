@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Basic
-public import TauCeti.Data.Matrix.Countable
-public import TauCeti.NumberTheory.NumberField.Countable
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Basic
+import TauCeti.Data.Matrix.Countable
+import TauCeti.NumberTheory.NumberField.Countable
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FirstMinimum
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.RationalInvariance
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.Vacuum
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Basic
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Rational
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Terms of the theta kernel of a pair at rational matrices

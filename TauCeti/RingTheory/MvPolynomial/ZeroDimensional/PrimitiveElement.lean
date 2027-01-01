@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.ZeroLocus
+import TauCeti.RingTheory.MvPolynomial.ZeroLocus
 import TauCeti.Algebra.Module.Submodule.Union
 import TauCeti.FieldTheory.Minpoly.AlgHom
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
+public import TauCeti.RingTheory.MvPolynomial.LinearSubst
+public import Mathlib.RingTheory.Nullstellensatz
 
 /-!
 # A linear form generating a zero-dimensional quotient

@@ -9,6 +9,8 @@ public import TauCeti.Algebra.AlgebraicGroup.PureInnerTwist.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
 import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.DiagonalizableGroup
 import TauCeti.Algebra.AlgebraicGroup.PureInnerTwist.Cohomology
+import Mathlib.FieldTheory.Galois.IsGaloisGroup
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Split tori have no nontrivial pure inner twists

@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Clifford.Isomorphism
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Clifford.Isomorphism
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Clifford
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Lichnerowicz.Prod
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Curvature
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Lichnerowicz.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Curvature
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Metric
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Smooth
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SpinCConnection
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central.Circle
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Lichnerowicz
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.FieldTheory.PurelyInseparable.Basic
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # The twisting curvature of the spinor bundle of a `Spinᶜ` structure

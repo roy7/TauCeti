@@ -10,6 +10,8 @@ public import Mathlib.GroupTheory.FreeGroup.IsFreeGroup
 public import TauCeti.Analysis.VonNeumannAlgebra.Factor
 public import TauCeti.Analysis.VonNeumannAlgebra.Group.Basic
 import TauCeti.GroupTheory.FreeGroup.Conjugacy.Infinite
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The center of a group von Neumann algebra and the Murray–von Neumann ICC factor theorem

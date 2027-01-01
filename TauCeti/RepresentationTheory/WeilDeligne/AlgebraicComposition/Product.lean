@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Representation.Product
 public import TauCeti.RepresentationTheory.WeilDeligne.AlgebraicComposition
 import TauCeti.LinearAlgebra.Matrix.ToLin
+import TauCeti.RepresentationTheory.Intertwining
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Composition of Weil–Deligne parameters with an algebraic representation of `∏ᵢ GL(Vᵢ)`

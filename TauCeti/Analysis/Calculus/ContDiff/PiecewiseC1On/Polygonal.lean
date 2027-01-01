@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Calculus.ContDiff.PiecewiseC1On
 public import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Gluing
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Order.Interval.Set.Subdivision
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Polygonal curves are piecewise `C¹`

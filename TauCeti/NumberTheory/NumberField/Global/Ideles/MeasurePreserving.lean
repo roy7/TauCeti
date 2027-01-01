@@ -9,6 +9,10 @@ public import TauCeti.NumberTheory.NumberField.Global.Ideles.GaloisAction
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Haar
 import TauCeti.MeasureTheory.Measure.Haar.Iterate
 import TauCeti.NumberTheory.NumberField.Global.Ideles.LocallyCompact
+import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Field automorphisms preserve the Haar measures on the ideles

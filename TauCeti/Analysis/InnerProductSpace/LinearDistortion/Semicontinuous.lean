@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.LinearDistortion
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
 
 /-!
 # Semicontinuity and measurability of the linear distortions

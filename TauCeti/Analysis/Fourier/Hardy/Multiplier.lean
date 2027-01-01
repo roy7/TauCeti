@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Hardy.BrownHalmos
-public import TauCeti.Analysis.Fourier.Hardy.Hankel.Basic
+import TauCeti.Analysis.Fourier.Hardy.BrownHalmos
+import TauCeti.Analysis.Fourier.Hardy.Hankel.Basic
+public import TauCeti.Analysis.Fourier.Hardy.Toeplitz
+import TauCeti.Analysis.Fourier.AddCircle
 
 /-!
 # Bounded analytic multipliers of boundary Hardy space

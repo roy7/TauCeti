@@ -10,6 +10,8 @@ public import TauCeti.Probability.Distributions.Chi.Basic
 import TauCeti.Probability.Distributions.Chi.Gaussian
 import TauCeti.Probability.Distributions.Folding
 import TauCeti.Probability.HasLaw
+import TauCeti.Probability.ConditionalProbability
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Half-normal laws as one-sided truncated Gaussians

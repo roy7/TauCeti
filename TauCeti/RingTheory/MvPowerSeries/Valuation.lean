@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.PowerSeries.Inverse
 public import Mathlib.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
 public import TauCeti.RingTheory.MvPowerSeries.Equiv
-public import TauCeti.RingTheory.MvPowerSeries.Ideal.LocalOrder
+import TauCeti.RingTheory.MvPowerSeries.Ideal.LocalOrder
 public import TauCeti.RingTheory.MvPowerSeries.MonomialChart
 public import TauCeti.RingTheory.Valuation.Discrete.Normalize
 public import TauCeti.RingTheory.Valuation.ToAdditive
@@ -19,6 +19,7 @@ import TauCeti.Algebra.GCDMonoid.Finset
 import TauCeti.Data.ENat.Map
 import TauCeti.RingTheory.MvPowerSeries.Basic
 import TauCeti.RingTheory.MvPowerSeries.Order
+import TauCeti.RingTheory.MvPowerSeries.Ideal.Basic
 
 /-!
 # Monomial valuations on multivariate power series

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Character
-public import TauCeti.LinearAlgebra.End.FiniteOrder
+import TauCeti.LinearAlgebra.End.FiniteOrder
+public import Mathlib.Basic.Complex.Basic
+public import Mathlib.GroupTheory.Torsion
 
 /-!
 # The kernel of a complex character

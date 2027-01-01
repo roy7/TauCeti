@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.Derivation.TaylorExp
 import Mathlib.RingTheory.Nilpotent.Exp
 import Mathlib.Algebra.Module.LinearMap.Rat
+public import TauCeti.RingTheory.Derivation.Basic
 
 /-!
 # Polynomial flows of locally nilpotent derivations

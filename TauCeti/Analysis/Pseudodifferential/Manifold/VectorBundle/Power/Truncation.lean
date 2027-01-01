@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Truncation
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FiniteRank
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Truncation
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FiniteRank
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Cutoff
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
+public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Projection
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Spectral truncation of a classical operator on a vector bundle

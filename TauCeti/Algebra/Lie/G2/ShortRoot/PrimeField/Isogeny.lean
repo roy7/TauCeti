@@ -5,10 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Finite
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Smooth
-public import TauCeti.Algebra.AlgebraicGroup.Isogeny.Dominant
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Finite
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Isogeny.Dominant
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.SpecialIsogeny
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.Isogeny.Basic
 
 /-!
 # The exceptional G₂ endomorphism is an isogeny

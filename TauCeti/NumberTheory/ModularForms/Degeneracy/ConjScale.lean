@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 public import TauCeti.LinearAlgebra.Matrix.FixedDetMatrices
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 import Mathlib.LinearAlgebra.Matrix.Adjugate
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ModularGroup
+public import Mathlib.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # Scaling and `diag(d, 1)` conjugation for `SL(2, ℤ)` and `Γ₀(N)`

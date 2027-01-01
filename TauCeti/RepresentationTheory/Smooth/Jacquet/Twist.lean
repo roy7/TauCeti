@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Smooth.Jacquet.Basic
 public import TauCeti.RepresentationTheory.Smooth.Twist
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Twists and the Jacquet functor

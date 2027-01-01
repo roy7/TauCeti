@@ -5,7 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Normal
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Normal
+public import TauCeti.RepresentationTheory.Homological.GroupHomology.Conjugation
+public import Mathlib.RepresentationTheory.Coinduced
 
 /-!
 # The Hall-primary image of corestriction

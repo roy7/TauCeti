@@ -7,9 +7,9 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.MatrixMonoid.WordMonomial
 public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Basic
-public import TauCeti.RepresentationTheory.OfMulAction.Hecke.Basic
+import TauCeti.RepresentationTheory.OfMulAction.Hecke.Basic
 public import TauCeti.RepresentationTheory.OfMulAction.Hecke.OrbitBasis
-public import TauCeti.RepresentationTheory.AsAlgebraHom
+import TauCeti.RepresentationTheory.AsAlgebraHom
 
 /-!
 # The tensor-place centralizer as a permutation Hecke algebra and as the Schur algebra

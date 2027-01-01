@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.Module
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.RightDual.External
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.RightDual.External
 import TauCeti.LinearAlgebra.FreeModule.RegularRightModule
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.RightDual
 
 /-!
 # Right dual of the generating bimodule of a tensor product

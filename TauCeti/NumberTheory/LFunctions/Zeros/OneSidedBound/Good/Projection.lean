@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.AdmissibleData
-public import TauCeti.RepresentationTheory.GroupAlgebra.ScaledProjection.DoubleCoset
+import TauCeti.RepresentationTheory.GroupAlgebra.ScaledProjection.DoubleCoset
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.ProjectionBudget
+public import TauCeti.GroupTheory.DoubleCoset.ClassSum
+public import Mathlib.RepresentationTheory.Basic
 
 /-!
 # The archimedean cost of the good projection on theta lifts

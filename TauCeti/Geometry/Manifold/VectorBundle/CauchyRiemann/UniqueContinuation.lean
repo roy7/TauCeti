@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Chart.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Chart.Basic
 import TauCeti.Analysis.Complex.CauchyRiemann.UniqueContinuation.VariableStructure
 import TauCeti.Analysis.Normed.Operator.ComplexLinearPart
 import TauCeti.Topology.Connected.Basic
 import Mathlib.Analysis.Normed.Module.Connected
+public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.CovariantDerivative
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Unique continuation for real Cauchy–Riemann operators on a Riemann surface

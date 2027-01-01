@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Sheaves.Cech.FiniteFibers
-public import TauCeti.Topology.Sheaves.Cech.Invariants
-public import TauCeti.Topology.Sheaves.Cech.Equivariant
+import TauCeti.Topology.Sheaves.Cech.FiniteFibers
+import TauCeti.Topology.Sheaves.Cech.Invariants
+import TauCeti.Topology.Sheaves.Cech.Equivariant
 public import TauCeti.Topology.Sheaves.Cech.Supports.Equivariant
 public import TauCeti.Topology.Sheaves.Equivariant.Pullback
 import TauCeti.Topology.Category.TopCat.Action

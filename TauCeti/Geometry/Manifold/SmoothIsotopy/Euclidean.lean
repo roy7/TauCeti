@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothIsotopy.Linear
-public import TauCeti.Geometry.Manifold.SmoothIsotopy.Linearization
-public import TauCeti.Geometry.Manifold.SmoothIsotopy.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.SmoothIsotopy.Shrinking
-public import TauCeti.Geometry.Manifold.SmoothIsotopy.Trans
+import TauCeti.Geometry.Manifold.SmoothIsotopy.Linear
+import TauCeti.Geometry.Manifold.SmoothIsotopy.Linearization
+import TauCeti.Geometry.Manifold.SmoothIsotopy.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.SmoothIsotopy.Shrinking
+import TauCeti.Geometry.Manifold.SmoothIsotopy.Trans
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.RadialContraction
+public import TauCeti.Geometry.Manifold.SmoothIsotopy.Basic
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
+public import Mathlib.Analysis.InnerProductSpace.EuclideanDist
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Euclidean disc theorem

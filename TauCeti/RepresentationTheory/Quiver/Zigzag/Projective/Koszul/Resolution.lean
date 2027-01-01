@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.DirectSum
+import TauCeti.Algebra.Module.GradedModule.DirectSum
 public import TauCeti.Algebra.Module.GradedModule.Resolution
-public import TauCeti.Algebra.Module.GradedModule.Shift
+import TauCeti.Algebra.Module.GradedModule.Shift
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.CartanMap
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.Koszul.Complex
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.KoszulComplex
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Augmentation
+import TauCeti.Combinatorics.SimpleGraph.NeighborChoice
+import Mathlib.LinearAlgebra.FreeModule.PID
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Koszul resolution of a zigzag simple module

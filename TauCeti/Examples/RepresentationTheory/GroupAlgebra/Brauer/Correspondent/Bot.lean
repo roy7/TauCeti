@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Defect.Symmetric
-public import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.Correspondent
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Defect.Symmetric
+import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.Correspondent
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Examples: the Brauer correspondent at `D = 1`

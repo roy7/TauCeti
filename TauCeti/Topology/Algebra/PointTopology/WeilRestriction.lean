@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.HopfAlgebra.WeilRestriction
-public import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Topology.Algebra.PointTopology.Group
 public import Mathlib.Topology.Algebra.Module.ModuleTopology
-import TauCeti.Topology.Algebra.Module.TensorProduct
+public import TauCeti.Topology.Algebra.Module.TensorProduct
+public import TauCeti.Topology.Algebra.PointTopology.Basic
 
 /-!
 # The point topology and Weil restriction

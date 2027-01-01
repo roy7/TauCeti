@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.RealClosed.IntervalSignVariations
+import TauCeti.Algebra.Polynomial.RealClosed.IntervalSignVariations
 public import TauCeti.FieldTheory.RealClosure.Discs
 import Mathlib.FieldTheory.Perfect
 import TauCeti.Algebra.Order.Archimedean.Basic
@@ -14,6 +14,13 @@ import TauCeti.Algebra.QuadraticAlgebra.Separation
 import TauCeti.FieldTheory.RealClosure.Basic
 import TauCeti.FieldTheory.RealClosure.ThreeCircles
 import TauCeti.RingTheory.Algebraic.Basic
+import TauCeti.Algebra.Polynomial.Homogenize.Roots
+public import TauCeti.Algebra.Polynomial.Coeff.IntervalSignVariations
+import TauCeti.FieldTheory.RealClosure.AlgebraicClosed
+import Mathlib.Combinatorics.Matroid.Init
+public import TauCeti.Algebra.Ring.Semireal
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Algebra.Order.Archimedean.Defs
 
 /-!
 # The theorem of three circles and the termination of Descartes' method

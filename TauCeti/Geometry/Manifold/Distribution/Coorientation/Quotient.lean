@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Distribution.Coorientation
-public import TauCeti.LinearAlgebra.Orientation.Dual
+import TauCeti.LinearAlgebra.Orientation.Dual
 import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Topology.VectorBundle.Orientation.Comap
 import TauCeti.Topology.VectorBundle.Orientation.Dual
+public import TauCeti.Geometry.Manifold.Distribution.Quotient.Dual
 
 /-!
 # Coorientations as orientations of the quotient line

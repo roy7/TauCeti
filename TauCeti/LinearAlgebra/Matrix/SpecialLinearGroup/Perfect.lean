@@ -12,6 +12,8 @@ import TauCeti.Algebra.Ring.Card
 import TauCeti.FieldTheory.Finite.Card
 import TauCeti.GroupTheory.IsPerfect
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.FiniteQuotient
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Perfectness of special linear groups

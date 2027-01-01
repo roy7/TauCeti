@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Sphere.Meridian
+import TauCeti.Geometry.Manifold.Morse.Sphere.Meridian
 import TauCeti.Geometry.Manifold.Morse.Sphere.StableSet
 import TauCeti.Topology.Homeomorph.SetCongr
+public import TauCeti.Dynamics.Flow.Stable
+public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The descending discs of the poles of a function of the height

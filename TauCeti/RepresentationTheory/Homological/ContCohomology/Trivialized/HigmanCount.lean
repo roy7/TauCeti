@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Trivialized.Coboundary
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Trivialized.Coboundary
 public import TauCeti.RepresentationTheory.NormSplit.Symbols
 
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.Tactic.Ring
 import TauCeti.GroupTheory.GroupAction.Hom
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Trivialized
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Counting trivialised cocycles through symbols

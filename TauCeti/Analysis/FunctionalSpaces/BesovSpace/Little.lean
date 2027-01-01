@@ -5,19 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Conjugation
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Conjugation
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.DyadicPartition
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.One
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Schwartz
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Schwartz
 import Mathlib.Analysis.Distribution.SchwartzSpace.CompactSupport
 import Mathlib.Analysis.Normed.Module.HahnBanach
-import Mathlib.Topology.Algebra.Module.Equiv.Submodule
+public import Mathlib.Topology.Algebra.Module.Equiv.Submodule
 import Mathlib.Topology.Instances.RealVectorSpace
 import TauCeti.Analysis.Distribution.SchwartzSpace.Lp
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Delta
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.LowPass
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Restrict
+public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Multiplication
+public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.PartialSum
+public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Postcomp
+public import TauCeti.Analysis.Sobolev.BesselPotential.Besov
+public import TauCeti.Analysis.Distribution.TemperedDistribution.Conjugation
+import TauCeti.Analysis.Fourier.LittlewoodPaley.Kernel
+import TauCeti.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
 
 /-!
 # The little Besov spaces

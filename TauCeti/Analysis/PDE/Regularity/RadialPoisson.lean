@@ -17,6 +17,8 @@ import TauCeti.Analysis.Sobolev.W1p.VanishingBoundary
 import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Trace
 import TauCeti.Analysis.Sobolev.WeakDeriv.NormRpow
 import TauCeti.MeasureTheory.Integral.NormRpow
+import TauCeti.Analysis.Sobolev.FiniteMeasure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Poisson's equation with a radial power datum

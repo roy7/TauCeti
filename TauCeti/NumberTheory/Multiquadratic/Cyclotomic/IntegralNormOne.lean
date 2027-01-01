@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.IntegralNormOne
-public import TauCeti.NumberTheory.Multiquadratic.Cyclotomic.RootsOfUnity
+import TauCeti.NumberTheory.NumberField.CMField.IntegralNormOne
+import TauCeti.NumberTheory.Multiquadratic.Cyclotomic.RootsOfUnity
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
+public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Basic
+public import Mathlib.NumberTheory.NumberField.CMField
 
 /-!
 # Integral norm-one points in quadratic cyclotomic composita

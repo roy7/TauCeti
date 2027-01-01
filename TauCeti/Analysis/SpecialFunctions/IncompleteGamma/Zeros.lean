@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Tricomi
 import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Complementary
 import TauCeti.Analysis.SpecialFunctions.Gamma.Real
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Zeros of Tricomi's function in its parameter

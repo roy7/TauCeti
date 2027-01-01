@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.Classes
 public import Mathlib.Analysis.Normed.Operator.NormedSpace
-public import TauCeti.Analysis.Normed.Module.Essential
+import TauCeti.Analysis.Normed.Module.Essential
 import Mathlib.Analysis.CStarAlgebra.ApproximateUnit
 import TauCeti.Analysis.Normed.Module.CohenFactorization.Basic
+public import TauCeti.Topology.Algebra.Module.Essential
 
 /-!
 # Cohen–Hewitt factorization for Banach left modules over C⋆-algebras

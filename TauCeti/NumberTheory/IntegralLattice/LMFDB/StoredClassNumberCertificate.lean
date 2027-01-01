@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.IntegralLattice.LMFDB.StoredGenusCertificate
 public import TauCeti.NumberTheory.IntegralLattice.Mass
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Certificates for the class number column of an LMFDB lattice record

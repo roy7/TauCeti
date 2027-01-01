@@ -22,6 +22,11 @@ import TauCeti.AlgebraicTopology.UniversalCover.Action
 import TauCeti.Topology.CWComplex.Classical.Covering
 import TauCeti.Topology.CWComplex.Classical.DeltaGenerated
 import TauCeti.Topology.CWComplex.Classical.WedgeSum.Circles
+import TauCeti.Algebra.Category.ModuleCat.AB
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # One-dimensional CW complexes are aspherical

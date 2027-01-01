@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.GroupAlgebra
+import TauCeti.Algebra.TypeAHeckeAlgebra.GroupAlgebra
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Seminormal
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
 import TauCeti.Algebra.TypeAHeckeAlgebra.ReducedWord
 import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Irreducible
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.Tactic.Bound
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Young's seminormal form is the Specht module

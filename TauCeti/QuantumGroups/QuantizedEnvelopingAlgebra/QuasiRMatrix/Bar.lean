@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Bar.TensorProduct
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.QuasiRMatrix.Inverse
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.QuasiRMatrix.Inverse
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.QuasiRMatrix.Basic
 
 /-!
 # The bar involution and the quasi-R-matrix

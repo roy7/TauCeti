@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.DegenerateTriangle
-public import TauCeti.Analysis.Green.Polygonal.Fan
-public import TauCeti.Analysis.Green.Polygonal.Circulation
+import TauCeti.Analysis.Green.DegenerateTriangle
+import TauCeti.Analysis.Green.Polygonal.Fan
+import TauCeti.Analysis.Green.Polygonal.Circulation
 import Mathlib.Analysis.Convex.Measure
-import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Gluing
+public import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Gluing
+import TauCeti.Analysis.Green.AbsolutelyContinuous
+public import TauCeti.Analysis.Green.Basic
+public import TauCeti.Analysis.Green.WindingWeight.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Winding-weighted Green for polygonal cycles

@@ -6,13 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Group.AxB
-public import TauCeti.MeasureTheory.Group.QuotientMeasure.Discrete
-public import TauCeti.MeasureTheory.Group.QuotientMeasure.Stages
-public import TauCeti.MeasureTheory.Group.QuotientMeasure.Subgroup
+import TauCeti.MeasureTheory.Group.QuotientMeasure.Discrete
+import TauCeti.MeasureTheory.Group.QuotientMeasure.Stages
+import TauCeti.MeasureTheory.Group.QuotientMeasure.Subgroup
 public import Mathlib.Analysis.Normed.Module.Basic
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.GroupTheory.Coset.Basic
+public import TauCeti.MeasureTheory.Group.QuotientMeasure.Basic
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
+import TauCeti.MeasureTheory.Group.Action
+import TauCeti.MeasureTheory.Group.ModularCharacter
+import TauCeti.MeasureTheory.Measure.Count.Topology
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import TauCeti.Topology.Algebra.Group.Basic
 
 /-!
 # Checks for Weil's quotient measures

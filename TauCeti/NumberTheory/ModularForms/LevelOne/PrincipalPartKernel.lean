@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.WeakForm.PrincipalPart
-public import TauCeti.NumberTheory.ModularForms.PrincipalParts.BoundedCongruence
+import TauCeti.NumberTheory.ModularForms.PrincipalParts.BoundedCongruence
 public import Mathlib.NumberTheory.ModularForms.LevelOne.DimensionFormula
 import Mathlib.NumberTheory.ModularForms.BoundedAtCusp
+public import TauCeti.NumberTheory.ModularForms.PrincipalParts.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Growth
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The kernel of the level-one principal map is the space of cusp forms

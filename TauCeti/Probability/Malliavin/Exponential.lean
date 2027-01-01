@@ -14,6 +14,7 @@ import TauCeti.Probability.Distributions.Gaussian.PolynomialMemLp
 import TauCeti.Probability.Malliavin.Cylinder
 import TauCeti.Probability.Moments.Basic
 import TauCeti.Probability.Moments.LaplaceDeterminacy.InnerProduct
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Exponential functionals of an isonormal process are total

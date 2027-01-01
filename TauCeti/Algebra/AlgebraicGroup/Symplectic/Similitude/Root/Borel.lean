@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.Borel
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.Root.Groups
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.Tangent
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.RootSubgroup
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The maximal torus and the root subgroups in the Borel subgroup of `GSp₂ₘ`

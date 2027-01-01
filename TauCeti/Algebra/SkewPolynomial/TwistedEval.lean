@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.SkewPolynomial.Basic
-public import TauCeti.Algebra.Polynomial.AdditivePolynomial
+import TauCeti.Algebra.Polynomial.AdditivePolynomial
 import TauCeti.Algebra.CharP.Lemmas
+public import Mathlib.Algebra.Polynomial.Bivariate
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Twisted evaluation of skew polynomials

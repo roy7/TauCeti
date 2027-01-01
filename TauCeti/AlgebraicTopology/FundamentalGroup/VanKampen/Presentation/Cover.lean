@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.VanKampen.Cover
+import TauCeti.AlgebraicTopology.FundamentalGroup.VanKampen.Cover
 public import Mathlib.GroupTheory.QuotientGroup.Defs
+public import TauCeti.AlgebraicTopology.FundamentalGroup.VanKampen.Basic
 
 /-!
 # Van Kampen presentations with varying overlaps

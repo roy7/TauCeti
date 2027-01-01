@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.Category.FGModuleCat.Colimits
 public import Mathlib.Algebra.Category.FGModuleCat.Limits
-public import TauCeti.Algebra.Category.FGModuleCat.Basic
-public import TauCeti.CategoryTheory.Tannaka.Hull.Equivalence
+import TauCeti.Algebra.Category.FGModuleCat.Basic
+import TauCeti.CategoryTheory.Tannaka.Hull.Equivalence
 public import TauCeti.CategoryTheory.Tannaka.Reconstruction.Coalgebra
 
 /-!

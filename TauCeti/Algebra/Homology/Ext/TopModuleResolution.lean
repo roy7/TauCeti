@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
+import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
 public import TauCeti.Algebra.Homology.Ext.AcyclicResolution
 import TauCeti.LinearAlgebra.LinearMap.Ker
+public import Mathlib.Algebra.Category.ModuleCat.Topology.Homology
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Computing `Ext` linearly by a complex of topological modules

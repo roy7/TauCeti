@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.FinTwo
-public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Extension
+import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Extension
 public import TauCeti.NumberTheory.LocalField.Tame.Monodromy
 import Mathlib.Algebra.CharZero.Infinite
 import Mathlib.Topology.Algebra.Group.Matrix
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Topology
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # The unipotent tame parameter of `GL₂`

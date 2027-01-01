@@ -6,8 +6,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Zariski.DualNumber
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Restriction
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidified.Sheaf
+import TauCeti.AlgebraicGeometry.PicardFunctor.Restriction
+import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidified.Sheaf
+public import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidity
+public import TauCeti.AlgebraicGeometry.PicardFunctor.Fppf.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Infinitesimal points of the relative Picard sheaf

@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
-public import TauCeti.Analysis.Normed.Operator.PositiveDeterminant
-public import TauCeti.Geometry.Manifold.Diffeomorph.Perturbation
+import TauCeti.Analysis.Normed.Operator.PositiveDeterminant
+import TauCeti.Geometry.Manifold.Diffeomorph.Perturbation
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Calculus.ContDiff.Cutoff
 
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Calculus.FDeriv.Add
 import TauCeti.Analysis.Calculus.MeanValue
+public import Mathlib.Geometry.Manifold.Diffeomorph
 
 /-!
 # Germs of diffeomorphisms with small compact support

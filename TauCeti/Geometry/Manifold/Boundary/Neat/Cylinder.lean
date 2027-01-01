@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Manifold.Boundary.Collar.Cylinder
 public import TauCeti.Geometry.Manifold.Boundary.Neat.Collared
 import TauCeti.Geometry.Manifold.Boundary.Collar.Basic
 import TauCeti.Geometry.Manifold.Immersion.ModelChange
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Product cylinders are collared neat embeddings

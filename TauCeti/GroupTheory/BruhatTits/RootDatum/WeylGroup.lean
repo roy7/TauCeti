@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.BruhatTits.RootDatum
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.PositiveSystem
+import TauCeti.LinearAlgebra.RootSystem.Weyl.PositiveSystem
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The Weyl homomorphism of a root datum

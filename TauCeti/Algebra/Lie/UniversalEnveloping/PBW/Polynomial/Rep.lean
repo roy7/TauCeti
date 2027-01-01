@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.OfAssociative
-public import TauCeti.RingTheory.MvPolynomial.RestrictTotalDegree
+import TauCeti.RingTheory.MvPolynomial.RestrictTotalDegree
 import TauCeti.Algebra.LieRinehartAlgebra.PolynomialRep
 import TauCeti.Algebra.LieRinehartAlgebra.Trivial
+import TauCeti.Algebra.Lie.Abelian
+public import Mathlib.RingTheory.MvPolynomial.Basic
 
 /-!
 # The PBW representation of a Lie algebra on a polynomial algebra

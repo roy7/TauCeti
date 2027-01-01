@@ -5,8 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Homogeneous
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Equivariance
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Homogeneous
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Equivariance
+public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Scheme
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.FiniteLength
 
 /-!
 # Faithfully flat projective orbit morphisms

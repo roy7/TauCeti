@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Point
+import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Point
 public import Mathlib.AlgebraicGeometry.Morphisms.Separated
 public import TauCeti.AlgebraicGeometry.Morphisms.Unramified.Basic
 import TauCeti.Algebra.Group.Coprime
 import TauCeti.AlgebraicGeometry.Morphisms.FormallyUnramified.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Unramified.Connected
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-!
 # Torsion points of a group scheme with unramified multiplication

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.HalfSpace
-public import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.HalfSpace
+import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
 public import TauCeti.Geometry.Manifold.Boundary.InducedOrientation
-public import TauCeti.Geometry.Manifold.Boundary.Restriction
+import TauCeti.Geometry.Manifold.Boundary.Restriction
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.CompactSupport
+public import TauCeti.Geometry.Manifold.Boundary.Integration
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Stokes' theorem in boundary charts

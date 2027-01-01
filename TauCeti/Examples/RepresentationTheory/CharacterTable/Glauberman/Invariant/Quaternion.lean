@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.RepresentationTheory.CharacterTable.Automorphism
+import TauCeti.GroupTheory.SpecificGroups.Quaternion.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `C₃` permutes the nontrivial linear characters of `Q₈` cyclically

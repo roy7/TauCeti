@@ -5,8 +5,10 @@ Authors: Riccardo Brasca, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.GroupAction.ContactTimes
+import TauCeti.Topology.Algebra.GroupAction.ContactTimes
 public import TauCeti.Geometry.Euclidean.FirstContact.Graph
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # First contact for translates of a closed set

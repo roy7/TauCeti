@@ -10,6 +10,8 @@ public import Mathlib.RingTheory.SimpleModule.Isotypic
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.Isotypic
+import TauCeti.LinearAlgebra.Basis.SumCoords
+import TauCeti.Algebra.MonoidAlgebra.Basis
 
 /-!
 # The isotypic decomposition of the cube edge representation

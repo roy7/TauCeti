@@ -12,6 +12,7 @@ public import TauCeti.RingTheory.MvPolynomial.LinearSubst
 public import TauCeti.RingTheory.MvPolynomial.MultiHomogeneous.Basic
 import TauCeti.Data.Finsupp.Weight
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 
 /-!
 # Linear changes of variables within polynomial blocks

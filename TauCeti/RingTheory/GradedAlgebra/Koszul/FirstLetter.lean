@@ -7,8 +7,14 @@ module
 
 public import TauCeti.RingTheory.GradedAlgebra.Koszul.FirstPresentation
 public import TauCeti.RingTheory.GradedAlgebra.RightInduced.Projective
-public import TauCeti.Algebra.DirectSum.Component
+import TauCeti.Algebra.DirectSum.Component
 import TauCeti.RingTheory.GradedAlgebra.PositivePart
+import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Maps out of the first-letter module

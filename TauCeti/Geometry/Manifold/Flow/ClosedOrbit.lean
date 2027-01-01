@@ -9,6 +9,9 @@ public import TauCeti.Dynamics.Flow.ClosedOrbit
 public import TauCeti.Geometry.Manifold.Instances.AddCircle
 public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
 import TauCeti.Geometry.Manifold.Flow.Complete
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Circle parametrizations of periodic trajectories on manifolds

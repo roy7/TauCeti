@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Normed.Interpolation.KFunctional
 public import TauCeti.Analysis.Sobolev.GraphStep.WholeSpace
-public import TauCeti.MeasureTheory.Function.Lp.Translation
+import TauCeti.MeasureTheory.Function.Lp.Translation
 import TauCeti.Analysis.Calculus.BumpFunction.Normed
 import TauCeti.Analysis.Calculus.BumpFunction.Rescale
 import TauCeti.Analysis.Convolution.Derivative
@@ -15,6 +15,7 @@ import TauCeti.Analysis.Convolution.Oscillation
 import TauCeti.Analysis.Normed.Interpolation.RealMethod.Contraction
 import TauCeti.Analysis.Sobolev.GraphStep.Translation
 import TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The couple of `Lᵖ` and the first-order Sobolev space

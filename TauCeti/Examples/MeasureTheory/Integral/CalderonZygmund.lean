@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 public import Mathlib.MeasureTheory.Function.LpSpace.Indicator
-public import TauCeti.MeasureTheory.Function.LpSeminorm.Multiplier
+import TauCeti.MeasureTheory.Function.LpSeminorm.Multiplier
 public import TauCeti.MeasureTheory.Integral.CalderonZygmund.T1.Basic
 import TauCeti.MeasureTheory.Integral.CalderonZygmund.T1.Multiplication
 

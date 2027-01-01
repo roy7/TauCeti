@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Countable
 public import Mathlib.NumberTheory.NumberField.Basic
-public import TauCeti.RingTheory.DedekindDomain.Countable
+import TauCeti.RingTheory.DedekindDomain.Countable
 import Mathlib.Data.Rat.Encodable
 
 /-!

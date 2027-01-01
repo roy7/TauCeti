@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.MulAlphabet
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.PrincipalSpecialization
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The substitutions `f ↦ f[X(1 - t)]` and `f ↦ f[X/(1 - q)]`

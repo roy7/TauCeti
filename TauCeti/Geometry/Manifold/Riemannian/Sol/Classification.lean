@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Sol.SemidirectProduct
-public import TauCeti.Geometry.Manifold.Riemannian.Sol.Stabilizer
+import TauCeti.Geometry.Manifold.Riemannian.Sol.Stabilizer
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The full isometry group of Sol

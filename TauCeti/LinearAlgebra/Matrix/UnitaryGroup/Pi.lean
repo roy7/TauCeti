@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
 public import TauCeti.Algebra.Group.Subgroup.Pi
 import TauCeti.Data.Matrix.Basic
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # Unitary groups over a ring isomorphic to a product of rings

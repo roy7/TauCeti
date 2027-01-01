@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.Join.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.Op
+import TauCeti.AlgebraicTopology.SimplicialSet.Op
 
 /-!
 # The opposite of a join

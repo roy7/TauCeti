@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Order.Compact
-public import TauCeti.Algebra.Order.Archimedean.Subgroup
+import TauCeti.Algebra.Order.Archimedean.Subgroup
 import Mathlib.GroupTheory.ArchimedeanDensely
 import Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup
 import Mathlib.Topology.Algebra.Order.ArchimedeanDiscrete
+public import Mathlib.Algebra.Order.Archimedean.Defs
+public import Mathlib.Algebra.Group.Subgroup.Lattice
 
 /-!
 # Compact and discrete subgroups of Archimedean ordered groups

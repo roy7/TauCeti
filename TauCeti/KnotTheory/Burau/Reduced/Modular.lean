@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SpecificGroups.Braid.HalfTwist
-public import TauCeti.NumberTheory.Modular.Generators
+import TauCeti.NumberTheory.Modular.Generators
 import Mathlib.GroupTheory.GroupAction.FixedPoints
 import Mathlib.LinearAlgebra.Matrix.FixedDetMatrices
 import TauCeti.KnotTheory.Burau.Reduced.Basic
@@ -14,6 +14,8 @@ import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ConjJ.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ModularGroup
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
 import TauCeti.NumberTheory.Modular.Amalgam
+import TauCeti.NumberTheory.Modular.Relations
+public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
 
 /-!
 # Three-strand braid lifts of integral slopes

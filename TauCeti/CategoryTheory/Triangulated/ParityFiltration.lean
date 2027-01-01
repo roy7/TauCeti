@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
-public import TauCeti.CategoryTheory.Triangulated.HomologyShortExactSequence
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
+import TauCeti.CategoryTheory.Triangulated.HomologyShortExactSequence
 import TauCeti.Algebra.DirectSum.FiniteSupport
 import TauCeti.CategoryTheory.ObjectProperty.Extensions
 import TauCeti.Order.Fin.Induction
+public import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
+public import Mathlib.CategoryTheory.Triangulated.HomologicalFunctor
+public import Mathlib.CategoryTheory.ObjectProperty.Extensions
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Cohomology of an object filtered by pieces in degrees of one parity

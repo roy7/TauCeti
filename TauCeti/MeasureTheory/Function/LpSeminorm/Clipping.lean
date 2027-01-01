@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.L2Space
-public import TauCeti.Algebra.Order.Group.MinMax
-public import TauCeti.Algebra.Order.Field.Clipping
+import TauCeti.Algebra.Order.Group.MinMax
+import TauCeti.Algebra.Order.Field.Clipping
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
 
 /-!

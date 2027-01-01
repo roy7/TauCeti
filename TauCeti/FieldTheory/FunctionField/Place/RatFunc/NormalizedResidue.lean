@@ -11,6 +11,7 @@ import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.ChangeOfUniform
 import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.CoefficientField
 import TauCeti.FieldTheory.FunctionField.Place.Degree
 import TauCeti.FieldTheory.RatFunc.Specialization
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Normalized and differential residues of rational functions

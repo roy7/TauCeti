@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.OpenSubgroup.Quotient
+import TauCeti.MeasureTheory.Group.OpenSubgroup.Quotient
 import Mathlib.MeasureTheory.Group.Integral
 import TauCeti.GroupTheory.Coset.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Orbital integrals on open-subgroup quotients as Kloosterman-type sums

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.AutomorphyFactor.Map
-public import TauCeti.Algebra.Group.Subgroup.ZPowers
+import TauCeti.Algebra.Group.AutomorphyFactor.Map
+import TauCeti.Algebra.Group.Subgroup.ZPowers
 public import TauCeti.Analysis.Normed.Operator.Determinant
 public import TauCeti.Analysis.Normed.Operator.PiTranspose
-public import TauCeti.Topology.Algebra.Module.Equiv.Basic
+import TauCeti.Topology.Algebra.Module.Equiv.Basic
+public import TauCeti.Algebra.Group.AutomorphyFactor.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Operator-valued automorphy factors

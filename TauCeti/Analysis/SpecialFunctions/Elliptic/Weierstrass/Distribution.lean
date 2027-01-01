@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.ScalarMap
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Overlattice
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Overlattice
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.Algebra.Module.ZLattice.Basic
+import TauCeti.Analysis.SpecialFunctions.Elliptic.AdditionTheorem
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Distribution formulas for Weierstrass functions

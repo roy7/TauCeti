@@ -10,6 +10,7 @@ public import TauCeti.Probability.Process.SkorokhodSpace.Concat
 public import TauCeti.Probability.Process.StoppedProcessBefore
 import TauCeti.Probability.Process.StoppedValue.Basic
 import TauCeti.Topology.Order.LeftRightLim
+import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 
 /-!
 # Càdlàg paths stopped strictly before a time

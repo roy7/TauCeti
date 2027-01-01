@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Localization.Ideal
-public import TauCeti.Algebra.Module.Torsion.Basic
-public import TauCeti.RingTheory.Localization.Away.Quotient
+import TauCeti.Algebra.Module.Torsion.Basic
+import TauCeti.RingTheory.Localization.Away.Quotient
 public import TauCeti.RingTheory.Patching.ExactSquare
 import Mathlib.Tactic.LinearCombination
 

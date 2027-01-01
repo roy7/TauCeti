@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianVariety.End.Basic
+import TauCeti.AlgebraicGeometry.AbelianVariety.End.Basic
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Coefficient
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.TangentSpace
+import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.TangentSpace
 public import Mathlib.RingTheory.TensorProduct.Basic
 import TauCeti.LinearAlgebra.Dimension.DivisionRing
+public import TauCeti.AlgebraicGeometry.AbelianVariety.TangentSpace
 
 /-!
 # The action of endomorphisms on the tangent space

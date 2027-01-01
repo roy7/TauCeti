@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Quasiregular.Dilatation.ACL
+import TauCeti.Analysis.Quasiregular.Dilatation.ACL
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Examples.Analysis.Matrix.SpectralGradient
+public import TauCeti.Analysis.Quasiregular.Dilatation.Basic
+import TauCeti.Analysis.Quasiregular.ACL
+public import TauCeti.Analysis.Calculus.ACL.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Checks for the definition of Martio, Rickman and Väisälä

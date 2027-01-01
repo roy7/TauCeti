@@ -7,12 +7,14 @@ module
 
 public import Mathlib.LinearAlgebra.RootSystem.WeylGroup
 public import Mathlib.Algebra.Lie.Weights.Chain
-public import TauCeti.Algebra.Lie.Sl2.WeightMultiplicity
-public import TauCeti.Algebra.Lie.Submodule.Finrank
-public import TauCeti.Algebra.Lie.Weights.Diagonalizable
-public import TauCeti.Algebra.Lie.Weights.Integrality
-public import TauCeti.Algebra.Lie.Weights.Reflection
-public import TauCeti.LinearAlgebra.Eigenspace.Separation
+import TauCeti.Algebra.Lie.Sl2.WeightMultiplicity
+import TauCeti.Algebra.Lie.Submodule.Finrank
+import TauCeti.Algebra.Lie.Weights.Diagonalizable
+import TauCeti.Algebra.Lie.Weights.Integrality
+import TauCeti.Algebra.Lie.Weights.Reflection
+import TauCeti.LinearAlgebra.Eigenspace.Separation
+import TauCeti.Algebra.Lie.Sl2.Basic
+public import Mathlib.Algebra.Lie.Weights.RootSystem
 
 /-!
 # Weyl invariance of the weight multiplicities of a module

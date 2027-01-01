@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.AlgebraMap
-public import TauCeti.QuantumGroups.HalfAlgebra.Grading
+import TauCeti.QuantumGroups.HalfAlgebra.Grading
 public import TauCeti.QuantumGroups.HalfAlgebra.Normalization
 public import TauCeti.QuantumGroups.QuantumInteger.Factorial
 
 import Mathlib.Algebra.Algebra.Subalgebra.MulOpposite
 import Mathlib.RingTheory.Adjoin.Polynomial.Basic
+import TauCeti.QuantumGroups.HalfAlgebra.Quotient.Grading
 
 /-!
 # The reversal of Lusztig's half algebra

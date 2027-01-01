@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Analysis.Calculus.DifferentialForm.Poincare
 public import TauCeti.Analysis.Distribution.Support
-public import TauCeti.Analysis.Distribution.TestFunction.Homotopy
-public import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
+import TauCeti.Analysis.Distribution.TestFunction.Homotopy
+import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Convex.Topology
 import TauCeti.Analysis.Distribution.TestFunction.Basic
 import TauCeti.Analysis.Distribution.TestFunction.TopDegree
+public import TauCeti.Analysis.Distribution.Mass.Basic
 
 /-!
 # The cone over a current

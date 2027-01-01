@@ -6,15 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.TerminalVertex
-public import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Join
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Join
 public import TauCeti.AlgebraicTopology.SimplicialSet.Coslice
-public import TauCeti.AlgebraicTopology.SimplicialSet.Join.Pushout
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Op
-public import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
+import TauCeti.AlgebraicTopology.SimplicialSet.Join.Pushout
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Op
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
 public import TauCeti.AlgebraicTopology.SimplicialSet.WeaklyContractible
 import TauCeti.AlgebraicTopology.Quasicategory.Isom
 import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.Slice
 import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.TrivialFibration
+public import TauCeti.AlgebraicTopology.SimplicialSet.Horn
 
 /-!
 # Initial vertices of simplicial sets

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Basic
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.BaseChange.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
 
 /-!
 # The cokernel of the reduction modulo the potential

@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.SingularHomology.Basic
-public import TauCeti.GroupTheory.Perm.Fin
-public import TauCeti.Geometry.Convex.ConvexSpace.Barycenter
-public import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import TauCeti.GroupTheory.Perm.Fin
+import TauCeti.Geometry.Convex.ConvexSpace.Barycenter
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+public import TauCeti.Geometry.Convex.ConvexSpace.Topology
+public import Mathlib.Geometry.Convex.ConvexSpace.Barycenter
+import TauCeti.GroupTheory.Perm.Basic
+public import Mathlib.GroupTheory.Perm.Fin
 
 /-!
 # Barycentric subdivision of singular chains

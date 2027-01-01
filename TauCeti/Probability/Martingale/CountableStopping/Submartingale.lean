@@ -16,6 +16,8 @@ import TauCeti.MeasureTheory.Integral.Bochner.Fatou
 import TauCeti.Probability.Martingale.Basic
 import TauCeti.Probability.Martingale.OptionalSampling
 import TauCeti.Probability.Process.StoppedValue.Basic
+import TauCeti.Probability.Process.Stopping
+import TauCeti.Data.Set.Countable
 
 /-!
 # Optional sampling for submartingales at countable-range stopping times

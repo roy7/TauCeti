@@ -11,6 +11,8 @@ import TauCeti.Geometry.Manifold.ExtChartAt.ClosedBall
 import TauCeti.Geometry.Manifold.MFDeriv.Inner
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.ConcaveLevelSet.Stability
+import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Convexity functions near a strictly convex boundary point

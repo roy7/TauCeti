@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LegendreSymbol.ZModChar
-public import TauCeti.NumberTheory.LFunctions.Hecke.Nonvanishing
+import TauCeti.NumberTheory.LFunctions.Hecke.Nonvanishing
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Dirichlet
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
+public import TauCeti.NumberTheory.LFunctions.UnitaryCancelling
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Weight.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The quadratic ray class character modulo `(4)·∞` over `ℚ`

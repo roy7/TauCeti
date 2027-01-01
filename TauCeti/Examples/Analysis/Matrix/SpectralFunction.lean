@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.Analysis.Convex.SpectralFunction
-public import TauCeti.Analysis.Matrix.Eigenvalues.SpectralFunction.Basic
-public import TauCeti.Analysis.Matrix.MinkowskiDeterminant
-public import TauCeti.Data.Fin.Basic
+import TauCeti.Analysis.Convex.SpectralFunction
+import TauCeti.Analysis.Matrix.Eigenvalues.SpectralFunction.Basic
+import TauCeti.Analysis.Matrix.MinkowskiDeterminant
+import TauCeti.Data.Fin.Basic
+import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+public import Mathlib.Analysis.Matrix.Spectrum
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Values and concavity of spectral functions on `2 × 2` matrices

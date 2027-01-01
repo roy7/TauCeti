@@ -7,7 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.FiniteNorm.Galois
+import TauCeti.NumberTheory.NumberField.Global.Adeles.FiniteNorm.Galois
+import TauCeti.NumberTheory.NumberField.Global.Adeles.FiniteNorm
 
 /-!
 # The finite adelic norm and complex conjugation on a CM field

@@ -13,6 +13,20 @@ public import TauCeti.RingTheory.QCalculus.Framing.Connection
 public import TauCeti.RingTheory.QCalculus.Framing.Etale
 import Mathlib.RingTheory.PowerSeries.Inverse
 import TauCeti.RingTheory.PowerSeries.Adic.Module
+import TauCeti.RingTheory.AdicCompletion.Principal
+import TauCeti.Algebra.MonoidAlgebra.Units
+import TauCeti.Algebra.Group.UniqueProds.Submonoid
+import TauCeti.RingTheory.AdicCompletion.Pow
+import TauCeti.RingTheory.Localization.Defs
+import TauCeti.GroupTheory.MonoidLocalization.Basic
+import TauCeti.Algebra.Group.FreeAbelianCharacter
+import TauCeti.RingTheory.Kaehler.FormallyEtale
+import TauCeti.RingTheory.Kaehler.Polynomial
+import TauCeti.RingTheory.Derivation.TaylorExp
+import TauCeti.Algebra.MonoidAlgebra.CharacterTwist
+import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.RingTheory.Derivation.Basic
+import TauCeti.Algebra.Group.Submonoid.Units
 
 /-!
 # Flat `q`-connections on the completed torus

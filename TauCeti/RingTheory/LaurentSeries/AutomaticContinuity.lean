@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LaurentSeries.Convergence
+import TauCeti.RingTheory.LaurentSeries.Convergence
 import Mathlib.RingTheory.AdicCompletion.Completeness
 import TauCeti.RingTheory.Henselian.Basic
 import TauCeti.RingTheory.LaurentSeries.Basic
+public import Mathlib.RingTheory.LaurentSeries
 
 /-!
 # Automatic continuity of homomorphisms between Laurent series fields

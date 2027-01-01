@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.EnergyEstimate.Cokernel
+import TauCeti.Analysis.ODE.EnergyEstimate.Cokernel
+import TauCeti.Analysis.ODE.EnergyEstimate.Sobolev
+public import TauCeti.Analysis.ODE.TrajectoryOperator
+import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The nonzero Fourier modes of a cylinder operator

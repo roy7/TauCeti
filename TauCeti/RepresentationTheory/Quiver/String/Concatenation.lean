@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.String.Directed
+import TauCeti.RepresentationTheory.Quiver.String.Directed
 import TauCeti.Combinatorics.Quiver.Path.Cut
+public import TauCeti.RepresentationTheory.Quiver.String.Basic
+public import TauCeti.RepresentationTheory.Quiver.Symmetrify
+import TauCeti.Combinatorics.Quiver.Path.Weight
 
 /-!
 # Extending a string across a change of orientation

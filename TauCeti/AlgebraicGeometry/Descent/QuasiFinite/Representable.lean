@@ -5,15 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Over
-public import TauCeti.AlgebraicGeometry.Descent.Fppf
-public import TauCeti.AlgebraicGeometry.Descent.QuasiFinite.Basic
-public import TauCeti.CategoryTheory.Subfunctor.Pullback
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.Over
+import TauCeti.AlgebraicGeometry.Descent.Fppf
+import TauCeti.AlgebraicGeometry.Descent.QuasiFinite.Basic
+import TauCeti.CategoryTheory.Subfunctor.Pullback
 
 import TauCeti.AlgebraicGeometry.Sites.Big.Representability
 import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
 import TauCeti.CategoryTheory.EffectiveEpi.Representable
 import TauCeti.CategoryTheory.MorphismProperty.Representable.Over
+import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
+public import Mathlib.CategoryTheory.MorphismProperty.Representable
+public import Mathlib.CategoryTheory.MorphismProperty.Descent
+public import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+public import Mathlib.CategoryTheory.Sites.Over
 
 /-!
 # Fppf descent of sheaves representable by separated locally quasi-finite morphisms

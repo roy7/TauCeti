@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
-public import TauCeti.Algebra.AddCircle
-public import TauCeti.Topology.Algebra.Group.LocallyConstant
+import TauCeti.Algebra.AddCircle
+import TauCeti.Topology.Algebra.Group.LocallyConstant
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Topology.Instances.AddCircle.Defs
 
 /-!
 # The carry cocycle of a character

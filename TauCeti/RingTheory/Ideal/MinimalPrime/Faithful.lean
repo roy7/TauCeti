@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Ideal.MinimalPrime.Basic
-public import TauCeti.RingTheory.Ideal.MinimalPrime.Pi
+import TauCeti.RingTheory.Ideal.MinimalPrime.Basic
+import TauCeti.RingTheory.Ideal.MinimalPrime.Pi
+public import Mathlib.RingTheory.Localization.Defs
+public import Mathlib.RingTheory.Ideal.MinimalPrime.Basic
 
 /-!
 # Faithful actions detected on irreducible components

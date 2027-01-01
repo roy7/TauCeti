@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Fibration.CompactApproximation
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Colimit
+import TauCeti.AlgebraicTopology.Singular.Fibration.CompactApproximation
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Colimit
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Coherence
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Homology
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import TauCeti.Topology.Category.TopCat.Pullback
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The homology of a fibration over the free loop space from broken geodesics

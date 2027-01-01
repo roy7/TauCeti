@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.ProductFormula
-public import TauCeti.Algebra.BigOperators.Finprod
+import TauCeti.Algebra.BigOperators.Finprod
 
 import Mathlib.NumberTheory.NumberField.Units.Basic
 import TauCeti.NumberTheory.NumberField.FinitePlace.Basic

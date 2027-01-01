@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Order.Cadlag
-public import TauCeti.MeasureTheory.Measure.Stieltjes.Gaps
+import TauCeti.MeasureTheory.Measure.Stieltjes.Gaps
 public import TauCeti.MeasureTheory.VectorMeasure.BoundedVariation.Gaps
 import Mathlib.MeasureTheory.Integral.IntegrableOn
 import TauCeti.Analysis.Normed.Group.Bounded

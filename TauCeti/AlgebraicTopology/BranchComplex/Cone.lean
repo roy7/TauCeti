@@ -15,7 +15,7 @@ import Mathlib.CategoryTheory.Profunctor.Comp
 import TauCeti.Data.Fintype.Support
 import TauCeti.Logic.Function.Extend
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Data.Finset.Sort
+public import Mathlib.Data.Finset.Sort
 import Mathlib.Topology.Algebra.Monoid
 import TauCeti.Topology.Homeomorph.Sigma
 import TauCeti.CategoryTheory.FiniteInjection.WeightFunctor

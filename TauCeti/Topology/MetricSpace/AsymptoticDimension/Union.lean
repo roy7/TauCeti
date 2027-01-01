@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.AsymptoticDimension.CoarseEmbedding
+import TauCeti.Topology.MetricSpace.AsymptoticDimension.CoarseEmbedding
+public import TauCeti.Topology.MetricSpace.AsymptoticDimension.Basic
+public import Mathlib.Order.CompletePartialOrder
 
 /-!
 # The finite union theorem for asymptotic dimension

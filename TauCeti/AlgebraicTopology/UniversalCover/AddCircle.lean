@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Instances.AddCircle.Defs
-public import TauCeti.Algebra.Group.ZMultiples
-public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Basic
+import TauCeti.Algebra.Group.ZMultiples
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Basic
 public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Regular.Basic
 
 /-!

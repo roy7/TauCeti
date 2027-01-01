@@ -9,6 +9,8 @@ public import TauCeti.Combinatorics.SimpleGraph.LineGraph.Generalized
 public import TauCeti.Combinatorics.SimpleGraph.RootRepresentation
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.CoordinateRoots
 import TauCeti.Data.Matrix.DotProduct
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Root representations in `Dₙ` are generalized line graphs

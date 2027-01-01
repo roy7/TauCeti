@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Torsion.Structure
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.WeilPairing.Galois
-public import TauCeti.RingTheory.RootsOfUnity.ZMod
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Torsion.Structure
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.WeilPairing.Galois
+import TauCeti.RingTheory.RootsOfUnity.ZMod
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.WeilPairing.Bilinear
 import TauCeti.LinearAlgebra.BilinearForm.Basic
 import TauCeti.RingTheory.RootsOfUnity.Basic
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.WeilPairing.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.IsSepClosed
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Weil pairing takes primitive values

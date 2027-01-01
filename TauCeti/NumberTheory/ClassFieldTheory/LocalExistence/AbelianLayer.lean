@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.AbelianLayer
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.ArtinMap
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.AbelianLayer
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.ArtinMap
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Reciprocity
 public import TauCeti.NumberTheory.ClassFieldTheory.Local.ClassFormation
 public import TauCeti.NumberTheory.ClassFieldTheory.LocalExistence.NormSubgroup
 
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+public import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Norm subgroups of abelian local layers

@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumericalAnalysis.FiniteElement.Bubble.Basic
-public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Conformity
+import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Conformity
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.NumericalAnalysis.FiniteElement.BrokenPolynomial.Lp
+public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Space
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The space of cell bubbles of a simplicial mesh

@@ -14,6 +14,7 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRingMap
 public import Mathlib.RingTheory.RingHom.Flat
 -- Proof-only: the basis of a scalar extension `S ⊗_R M` induced by a basis of `M`.
 import Mathlib.RingTheory.TensorProduct.Free
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Scalar extension of an affine Weierstrass coordinate ring

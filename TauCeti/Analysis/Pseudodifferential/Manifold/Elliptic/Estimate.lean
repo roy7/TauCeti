@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Besov
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Elliptic.Interior
+import TauCeti.Analysis.Pseudodifferential.Manifold.Besov
+import TauCeti.Analysis.Pseudodifferential.Manifold.Elliptic.Interior
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.LocalizedChangeOfVariables
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.Parametrix
+import TauCeti.Analysis.Pseudodifferential.Besov
+import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.ChartPatching
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Elliptic.Basic
+public import TauCeti.Geometry.Manifold.Sobolev.Completion
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Schwartz
+public import TauCeti.Analysis.Sobolev.BesselPotential.Besov
 
 /-!
 # The elliptic estimate on a compact manifold

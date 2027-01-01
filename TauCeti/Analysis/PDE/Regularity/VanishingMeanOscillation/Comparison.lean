@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.FrozenCoefficient
-public import TauCeti.Analysis.PDE.Regularity.HigherIntegrability
+import TauCeti.Analysis.PDE.Regularity.FrozenCoefficient
+import TauCeti.Analysis.PDE.Regularity.HigherIntegrability
 import TauCeti.Analysis.PDE.Ellipticity.Contraction
 import TauCeti.Analysis.PDE.Regularity.HarmonicReplacement
 import TauCeti.Analysis.Sobolev.W1p.Extension
@@ -15,6 +15,12 @@ import TauCeti.MeasureTheory.Integral.Average
 import TauCeti.MeasureTheory.Integral.Average.Comparison
 import TauCeti.MeasureTheory.Integral.MeanInequalities
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import TauCeti.Analysis.PDE.DirichletProblem
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import TauCeti.MeasureTheory.Function.Holder
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Comparison with a frozen problem for coefficients of small mean oscillation

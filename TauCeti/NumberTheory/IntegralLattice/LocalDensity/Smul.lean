@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.IntegralLattice.LocalDensity.Basic
 import TauCeti.Data.Nat.Choose.Basic
 import TauCeti.Data.ZMod.MulCastHom
 import TauCeti.LinearAlgebra.Matrix.IsometryMatrices.Smul
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Star.Basic
 
 /-!
 # The local density of a rescaled lattice

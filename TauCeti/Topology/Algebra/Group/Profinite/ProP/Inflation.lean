@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Character
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Inflation
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.InvariantDual
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Character
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Inflation
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.InvariantDual
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Transgression
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialFp.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.ContinuousDual
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.MaximalProP
+import Mathlib.Topology.Separation.Connected
+import Mathlib.Topology.Algebra.Group.Torsor
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Inflation from the maximal pro-`p` quotient

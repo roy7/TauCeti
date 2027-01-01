@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Algebra.Homology.Embedding.CochainComplex
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
-public import TauCeti.Algebra.Module.PseudoCoherent.ProjectiveResolution
+import TauCeti.Algebra.Module.PseudoCoherent.ProjectiveResolution
 
 import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Module.PseudoCoherent.TwoOutOfThree
+public import TauCeti.Algebra.Module.PseudoCoherent.Basic
 
 /-!
 # Pseudocoherence of the cohomology of a complex of finite projective modules

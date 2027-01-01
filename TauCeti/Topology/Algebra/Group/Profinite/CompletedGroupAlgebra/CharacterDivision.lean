@@ -7,6 +7,12 @@ module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.PowerSeries
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.BinomialSeries
+public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Basic
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import TauCeti.Topology.Algebra.Group.Units
+public import Mathlib.Topology.Algebra.Group.Units
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Division in a completed group algebra along a character

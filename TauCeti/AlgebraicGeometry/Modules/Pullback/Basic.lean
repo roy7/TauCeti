@@ -7,21 +7,22 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.PullbackFree
 public import Mathlib.AlgebraicGeometry.Modules.Sheaf
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocalIsomorphism
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Refinement
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Pushforward
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocalIsomorphism
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Refinement
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Pushforward
 public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
-public import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
+import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
-public import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
-public import TauCeti.CategoryTheory.Adjunction.Mates
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+import TauCeti.CategoryTheory.Adjunction.Mates
 public import Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Pullback.Stalk
 
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.FinitePresentation
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Pullback.Composition
 import TauCeti.AlgebraicGeometry.Restrict
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # Pullback and restriction of modules on schemes

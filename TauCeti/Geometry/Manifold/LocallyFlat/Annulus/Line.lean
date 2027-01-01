@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.LocallyFlat.Annulus.Basic
 import TauCeti.AlgebraicTopology.Sphere.Zero
+import TauCeti.Analysis.Normed.Module.FilledHull
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The zero-dimensional annulus theorem (on a line)

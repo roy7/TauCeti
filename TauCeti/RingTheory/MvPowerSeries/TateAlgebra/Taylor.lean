@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.MvPowerSeries.HasseDeriv.GaussNorm
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.AnalyticSubst
+import TauCeti.RingTheory.MvPolynomial.HasseDeriv.Taylor
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
 
 /-!
 # Taylor expansion of restricted power series

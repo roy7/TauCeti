@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.ExceptionalImage
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Finiteness
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Finiteness
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.SelfIntersection
 public import TauCeti.Geometry.Symplectic.Manifold.Orientation
 import Mathlib.LinearAlgebra.Countable
@@ -14,6 +14,10 @@ import TauCeti.Geometry.Manifold.Morse.CWModel
 import TauCeti.Geometry.Symplectic.JHolomorphic.ConfigurationCount.Rigid
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Adjunction
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Positivity
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Genus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Embedded pseudoholomorphic curves of negative square are rigid

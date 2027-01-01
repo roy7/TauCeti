@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Distribution.TestFunction
 public import TauCeti.Analysis.Complex.ZeroMultiplicity
-public import TauCeti.Analysis.PDE.FundamentalSolution.Planar.DistributionalLaplacian
+import TauCeti.Analysis.PDE.FundamentalSolution.Planar.DistributionalLaplacian
 import Mathlib.Analysis.InnerProductSpace.Harmonic.Constructions
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.MeasureTheory.Group.Integral
@@ -18,6 +18,10 @@ import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.Sobolev.WeakDeriv.Laplacian
 import TauCeti.Analysis.SpecialFunctions.Integrability.Log
 import TauCeti.Analysis.SpecialFunctions.Log.NormSq
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The distributional Laplacian of `log |f|²` across the zeros of `f`

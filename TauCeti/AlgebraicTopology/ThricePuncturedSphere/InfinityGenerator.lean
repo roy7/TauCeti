@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.PuncturedStarConvex
+import TauCeti.AlgebraicTopology.FundamentalGroup.PuncturedStarConvex
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.LoopAtInfinity
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.PuncturedNeighborhoods
 import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
 import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
+public import TauCeti.Topology.Circle.Degree
+import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import TauCeti.Topology.Homotopy.Path
 
 /-!
 # The positive local generator at infinity

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplexCategory.Subinterval
-public import TauCeti.AlgebraicTopology.SimplicialSet.Join.StdSimplex
+import TauCeti.AlgebraicTopology.SimplexCategory.Subinterval
+import TauCeti.AlgebraicTopology.SimplicialSet.Join.StdSimplex
 public import TauCeti.AlgebraicTopology.SimplicialSet.Product
+public import TauCeti.AlgebraicTopology.SimplicialSet.Join.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
+public import TauCeti.AlgebraicTopology.SimplicialSet.BoundaryColimits
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Simplicial prisms on joins

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Integrable
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Independent Runge–Lenz integrals

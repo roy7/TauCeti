@@ -15,6 +15,7 @@ import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule.Weight
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.TwistedConj
 import TauCeti.RingTheory.Isocrystal.DecentBasis.LocalField
 import TauCeti.RingTheory.Isocrystal.TwistedConjClasses.Newton.Slopes
+import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
 
 /-!
 # Rational Newton representatives

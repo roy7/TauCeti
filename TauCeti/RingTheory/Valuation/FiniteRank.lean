@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.Ring.DirectedUnion
-public import TauCeti.RingTheory.Algebraic.Closure
-public import TauCeti.RingTheory.Valuation.Extension
+import TauCeti.RingTheory.Algebraic.Closure
+import TauCeti.RingTheory.Valuation.Extension
 
 import Mathlib.RingTheory.KrullDimension.PID
 import TauCeti.RingTheory.KrullDimension.Algebraic
+public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
+public import Mathlib.RingTheory.RingHom.FaithfullyFlat
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Finite-rank approximation of valuation domains

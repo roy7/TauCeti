@@ -8,6 +8,7 @@ module
 public import Mathlib.Dynamics.BirkhoffSum.Basic
 public import TauCeti.Algebra.Module.ZLattice.Family.LinearAction
 public import TauCeti.Algebra.Module.ZLattice.Family.Translation
+import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # Affine equivariant actions on families of tori

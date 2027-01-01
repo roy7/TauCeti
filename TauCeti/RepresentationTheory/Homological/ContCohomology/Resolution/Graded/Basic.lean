@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.CochainComplex.DirectSum
+import TauCeti.Algebra.Homology.CochainComplex.DirectSum
 public import TauCeti.Algebra.Module.GradedModule.Internal
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CompactDiscrete
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Contraction
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CompactDiscrete
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Contraction
 public import TauCeti.RepresentationTheory.Continuous.TopRep.Discrete
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Restriction
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The graded module of the coinduced resolution

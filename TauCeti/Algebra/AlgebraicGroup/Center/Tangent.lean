@@ -7,8 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Center.Basic
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Central
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Central
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The tangent space of the scheme-theoretic center

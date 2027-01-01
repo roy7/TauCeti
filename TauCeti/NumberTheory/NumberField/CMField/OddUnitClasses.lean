@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.Cyclotomic.CyclotomicCharacter
 public import Mathlib.NumberTheory.NumberField.CMField
-public import TauCeti.Algebra.Group.PowerClassGroup.QuotSMulTop
+import TauCeti.Algebra.Group.PowerClassGroup.QuotSMulTop
 public import TauCeti.NumberTheory.NumberField.Units.PowerClassAction
 import TauCeti.Algebra.Group.Coprime
 import TauCeti.NumberTheory.NumberField.CMField.Basic

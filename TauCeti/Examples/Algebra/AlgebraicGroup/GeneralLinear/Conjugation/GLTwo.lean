@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.FinTwo
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.Chevalley
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.FinTwo
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.Chevalley
+import TauCeti.LinearAlgebra.Matrix.Charpoly.FinTwo
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.Invariants
 
 /-!
 # The conjugation quotient of `GL₂`

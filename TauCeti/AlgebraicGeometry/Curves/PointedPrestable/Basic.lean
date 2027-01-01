@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.Prestable
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Section
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.PureRelativeDimension
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Section
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.PureRelativeDimension
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.SplitEpi
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Sum
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Relative.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Pointed prestable families of curves

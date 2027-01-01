@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree
-public import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Quotient
+import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Quotient
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Adjoint.Points
 import Mathlib.RingTheory.Finiteness.Finsupp
 import TauCeti.Algebra.AlgebraicGroup.Smooth.Points
 import TauCeti.Algebra.Coalgebra.Convolution
 import TauCeti.Algebra.Group.Hom.Lift.Cocycle
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.FinitelyGenerated
+public import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Basic
+public import Mathlib.RingTheory.Smooth.Basic
 
 /-!
 # Rigidity of homomorphisms with vanishing first adjoint cohomology

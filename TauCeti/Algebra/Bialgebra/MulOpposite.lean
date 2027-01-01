@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Algebra.Opposite
 public import Mathlib.LinearAlgebra.TensorProduct.Opposite
 public import Mathlib.RingTheory.Bialgebra.Basic
-public import TauCeti.Algebra.Coalgebra.MulOpposite
+import TauCeti.Algebra.Coalgebra.MulOpposite
+public import Mathlib.RingTheory.Coalgebra.MulOpposite
 
 /-!
 # Opposite bialgebras

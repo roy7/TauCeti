@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Wkp.Embedding
-public import TauCeti.Analysis.Sobolev.W1p.CompactMultiplication.Basic
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Wkp.Embedding
+import TauCeti.Analysis.Sobolev.W1p.CompactMultiplication.Basic
 import TauCeti.Data.ENNReal.Inv
+import TauCeti.Analysis.Sobolev.LipschitzDomain.SobolevEmbedding
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+import TauCeti.Analysis.Sobolev.W1p.SobolevEmbedding
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 
 /-!
 # Compact multiplication by Sobolev coefficients at every exponent

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.CharacterTable.CentralIdempotent
-public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Basis
-public import TauCeti.RepresentationTheory.CharacterTable.Completeness
-public import TauCeti.RingTheory.Idempotents.LinearIndependent
+import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Basis
+import TauCeti.RepresentationTheory.CharacterTable.Completeness
+import TauCeti.RingTheory.Idempotents.LinearIndependent
+import TauCeti.RepresentationTheory.CharacterTable.Independence
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.Idempotents
 
 /-!
 # The primitive central idempotents decompose the identity

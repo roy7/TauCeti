@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.DerivativeDecay
+import TauCeti.Analysis.PDE.Vortex.DerivativeDecay
 public import TauCeti.Analysis.PDE.Vortex.FieldSpace
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Basic
 import Mathlib.Analysis.Complex.OperatorNorm
@@ -14,6 +14,9 @@ import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Analysis.SpecialFunctions.Exp.Shift
+import TauCeti.Analysis.PDE.Vortex.Decay
+import TauCeti.Analysis.PDE.Vortex.ScalarEquation
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Plane vortices in the winding end trivialization

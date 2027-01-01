@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.Parabolic.Retraction
+import TauCeti.GroupTheory.Coxeter.Parabolic.Retraction
 public import TauCeti.GroupTheory.Coxeter.Reye.ExtraReflection
-public import TauCeti.GroupTheory.Coxeter.Restriction
+import TauCeti.GroupTheory.Coxeter.Restriction
 import TauCeti.GroupTheory.Coxeter.Geometric.Chamber
+public import TauCeti.GroupTheory.Coxeter.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The reflection group of the Reye lattice extended by the reflection in `r`

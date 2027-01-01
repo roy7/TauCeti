@@ -14,7 +14,7 @@ public import Mathlib.Data.Nat.Dist
 public import Mathlib.Logic.Equiv.Fin.Rotate
 public import Mathlib.Combinatorics.SimpleGraph.Trails
 public import TauCeti.Combinatorics.SimpleGraph.Transitive.Basic
-public import TauCeti.Data.Fin.Basic
+import TauCeti.Data.Fin.Basic
 import Mathlib.Combinatorics.SimpleGraph.Hamiltonian
 import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
 import TauCeti.Combinatorics.SimpleGraph.Degree

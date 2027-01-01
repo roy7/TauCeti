@@ -9,6 +9,9 @@ public import Mathlib.GroupTheory.SemidirectProduct
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Action
 
 import TauCeti.GroupTheory.SemidirectProduct
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Conjugacy classes in `ℤ² ⋊ G` for `G` acting through `SL(2, ℤ)`

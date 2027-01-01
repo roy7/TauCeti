@@ -7,6 +7,7 @@ module
 
 public import Mathlib.RingTheory.PowerSeries.Substitution
 import TauCeti.RingTheory.MvPowerSeries.Substitution
+import TauCeti.RingTheory.MvPowerSeries.Basic
 
 /-!
 # Integral multipliers for rescaled products

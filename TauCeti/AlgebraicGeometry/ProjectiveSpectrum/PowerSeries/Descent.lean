@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.FieldExtension
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.PowerSeries
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.PowerSeries
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 import Mathlib.RingTheory.MvPowerSeries.NoZeroDivisors
+import TauCeti.RingTheory.MvPowerSeries.HomogeneousRelations
+public import TauCeti.RingTheory.Huber.WeightedEval.Map
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.ZeroLocus
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Descent of the closed subscheme of a power-series image

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Ring.QInteger
-public import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.RingTheory.AdjoinRoot.Basic
 
 import TauCeti.Algebra.Ring.GeomSum
+public import Mathlib.RingTheory.AdjoinRoot
 
 /-!
 # Transfer maps between the rings `R[q] / (q ^ m - 1)`

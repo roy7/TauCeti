@@ -11,6 +11,10 @@ public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.SpinorNormImage
 import TauCeti.FieldTheory.SquareClassGroup.Multiplicative
 import TauCeti.FieldTheory.SquareClassGroup.Real
 import TauCeti.NumberTheory.LocalField.SquareClass
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.LowRank
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Algebra.Group.PowMonoidHom
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Ideles with local square classes in the spinor-norm images

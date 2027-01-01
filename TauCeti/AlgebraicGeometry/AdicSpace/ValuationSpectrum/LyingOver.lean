@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.ResidueField.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.ResidueField.Basic
 public import Mathlib.RingTheory.Valuation.ValuationSubring
 import Mathlib.RingTheory.Valuation.LocalSubring
 import TauCeti.RingTheory.Valuation.ValuationRing.Basic
+public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.Basic
 
 /-!
 # Lifting points of the valuation spectrum along a ring map

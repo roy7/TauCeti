@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation.Cover
-public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation.Isomorphism
-public import TauCeti.AlgebraicGeometry.LineBundle.HomogeneousCoordinates.Dense
-public import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Reduced
+import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation.Cover
+import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation.Isomorphism
+import TauCeti.AlgebraicGeometry.LineBundle.HomogeneousCoordinates.Dense
+import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Reduced
+public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Common zeros of sections with prescribed theta evaluation are stable under translation

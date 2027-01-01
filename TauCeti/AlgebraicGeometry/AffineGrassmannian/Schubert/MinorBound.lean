@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ProjectiveLattice.Determinant
+import TauCeti.Algebra.Module.ProjectiveLattice.Determinant
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Schubert.Basic
-public import TauCeti.RingTheory.LaurentSeries.Lattice
+import TauCeti.RingTheory.LaurentSeries.Lattice
 import TauCeti.Algebra.Order.BigOperators.Majorization.SubsetSum
 import TauCeti.LinearAlgebra.Determinant.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Lattices with bounded minors in the lattice functor of `GL_n`

@@ -11,6 +11,8 @@ import Mathlib.MeasureTheory.Integral.Average
 import TauCeti.Analysis.PDE.Incompressible.LerayExistence
 import TauCeti.Analysis.PDE.Incompressible.MildSolution.Strong
 import TauCeti.Analysis.PDE.Incompressible.WeakStrongUniqueness
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Eventual regularity of Leray–Hopf solutions

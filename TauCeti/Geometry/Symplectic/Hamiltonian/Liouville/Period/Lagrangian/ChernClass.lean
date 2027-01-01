@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Lagrangian.Connecting
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Lagrangian.Connecting
 public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne.ShortExact
 import TauCeti.Topology.Sets.OpenCover
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Lagrangian.CechClass
+import TauCeti.Topology.Sheaves.Cech.Cocycle.Class
+public import TauCeti.Topology.Sheaves.Cech.LongExactSequence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Algebra.Category.ModuleCat.Adjunctions
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Chern class of a regular Lagrangian torus fibration

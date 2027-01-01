@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
+import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
 public import TauCeti.AlgebraicTopology.Singular.BettiNumber
-public import TauCeti.AlgebraicTopology.Singular.Fibration.FiberInclusion
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Sphere.Basic
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
-public import TauCeti.AlgebraicTopology.Singular.Sphere
-public import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
-public import TauCeti.Topology.Algebra.Quaternion.Unitary
+import TauCeti.AlgebraicTopology.Singular.Fibration.FiberInclusion
+import TauCeti.AlgebraicTopology.Singular.Fibration.Sphere.Basic
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.Singular.Sphere
+import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
+import TauCeti.Topology.Algebra.Quaternion.Unitary
 public import TauCeti.Topology.Grassmannian.SphereBundle.SpecialUnitary
+import TauCeti.AlgebraicTopology.Singular.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The singular homology of `SU(2)` and `SU(3)`

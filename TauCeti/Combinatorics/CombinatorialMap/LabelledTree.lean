@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.CombinatorialMap.PlaneTree
+import TauCeti.Combinatorics.CombinatorialMap.PlaneTree
 public import TauCeti.Combinatorics.Tree.Plane.Labelling.Basic
+public import TauCeti.Combinatorics.CombinatorialMap.ContourMap
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Labelled tree maps

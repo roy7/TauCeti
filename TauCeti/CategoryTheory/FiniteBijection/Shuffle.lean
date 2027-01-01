@@ -9,7 +9,8 @@ public import Mathlib.CategoryTheory.Functor.KanExtension.Pointwise
 public import Mathlib.CategoryTheory.Limits.Final
 public import Mathlib.CategoryTheory.Monoidal.DayConvolution.DayFunctor
 public import TauCeti.CategoryTheory.FiniteBijection
-public import TauCeti.GroupTheory.Perm.Shuffle
+import TauCeti.GroupTheory.Perm.Shuffle
+public import Mathlib.Data.Finset.Sort
 
 /-!
 # Shuffles and the wedge formula for left Kan extensions along the block sum

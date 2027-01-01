@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Analysis.Calculus.Morse.FlowExistence
 public import TauCeti.Analysis.Calculus.Morse.LocalInvariantManifold
-public import TauCeti.Dynamics.Flow.Graph
+import TauCeti.Dynamics.Flow.Graph
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # From local invariant disks to global stable sets

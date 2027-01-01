@@ -8,7 +8,8 @@ module
 public import Mathlib.Topology.FiberBundle.Trivialization
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Homological
 public import TauCeti.Geometry.Manifold.Instances.EuclideanProd
-public import TauCeti.Topology.Homotopy.SerreFibration.TotalSpace
+import TauCeti.Topology.Homotopy.SerreFibration.TotalSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Charts on the total space of a locally trivial map

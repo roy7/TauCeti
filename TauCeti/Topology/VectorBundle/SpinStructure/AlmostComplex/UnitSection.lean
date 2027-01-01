@@ -8,6 +8,8 @@ module
 public import TauCeti.Topology.VectorBundle.SpinStructure.AlmostComplex.Basic
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.UnitSection
 import TauCeti.Geometry.Symplectic.Complex.SphereCentralizer
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The canonical `Spinᶜ` structure from a unit section

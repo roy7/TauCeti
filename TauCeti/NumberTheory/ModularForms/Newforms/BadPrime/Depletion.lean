@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LFunction.Depletion
-public import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.Classification
+import TauCeti.NumberTheory.ModularForms.LFunction.Depletion
+import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.Classification
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Depletion
+public import Mathlib.NumberTheory.ModularForms.LFunction
+public import TauCeti.NumberTheory.ModularForms.Newforms.Newform
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Trivial Euler factors of newforms

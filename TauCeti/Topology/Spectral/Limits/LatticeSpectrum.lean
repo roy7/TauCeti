@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Category.TopCat.Limits.Basic
-public import TauCeti.Order.Category.BddDistLat
+import TauCeti.Order.Category.BddDistLat
 public import TauCeti.Topology.Spectral.StoneDuality
+public import Mathlib.CategoryTheory.Filtered.Basic
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # The spectrum of a filtered colimit of lattices

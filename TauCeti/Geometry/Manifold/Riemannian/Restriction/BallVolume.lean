@@ -5,11 +5,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Restriction
-public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Distance
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Restriction
+import TauCeti.Geometry.Manifold.Riemannian.Restriction.Distance
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.BallVolume
 import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Distance
 import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Isometry
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
 
 /-!
 # Volume of balls contained in open Riemannian submanifolds

@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Shimura.ShimuraData.AdjointHom
 public import TauCeti.Geometry.Shimura.ShimuraData.Torus
 import TauCeti.Algebra.AlgebraicGroup.Center.Functoriality
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The adjoint datum of a pure Shimura datum

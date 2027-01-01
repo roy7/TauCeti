@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.ContravariantDual
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight.Simple
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.ContravariantDual
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Simple representations of `GLₙ` are contravariantly self-dual

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 public import TauCeti.Geometry.Symplectic.Standard.Compatible
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The area form of the plane as a smooth two-form

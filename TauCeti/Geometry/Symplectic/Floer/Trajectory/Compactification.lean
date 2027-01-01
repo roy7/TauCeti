@@ -13,6 +13,10 @@ import TauCeti.Data.Fin.Basic
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Contractible
 import TauCeti.Geometry.Symplectic.Hamiltonian.PeriodicOrbit
 import TauCeti.Order.Interval.Set.Infinite
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Compactified moduli spaces of Floer trajectories

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.PolynomialNilCoxeter.Basic
 public import TauCeti.GroupTheory.Coxeter.NilCoxeter.Grading
+import TauCeti.LinearAlgebra.DirectSum.Basis
 
 /-!
 # Crossing degrees in the polynomial–nilCoxeter model

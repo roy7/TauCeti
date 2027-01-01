@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MDP.FiniteHorizon
-public import TauCeti.Probability.MDP.Optimality
+import TauCeti.Probability.MDP.FiniteHorizon
+import TauCeti.Probability.MDP.Optimality
 public import TauCeti.Probability.MDP.StationaryKernel
-public import TauCeti.Probability.MarkovChain.StateAction
+import TauCeti.Probability.MarkovChain.StateAction
+public import TauCeti.Probability.MDP.Return
 
 /-!
 # Expected returns of stationary policies and optimality among all policies

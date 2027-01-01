@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.LongEdge
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.LongEdge
 import TauCeti.Geometry.Manifold.Morse.Gluing.FixedTime
 import TauCeti.Data.Set.Card
 import Mathlib.Geometry.Manifold.Metrizable
 import TauCeti.Geometry.Manifold.Boundary.LocalModels
 import TauCeti.Topology.Neighborhoods
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Basic
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Transverse
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Gluing metric flow trees along a long internal edge

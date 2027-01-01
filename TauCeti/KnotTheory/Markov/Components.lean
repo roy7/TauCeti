@@ -7,6 +7,8 @@ module
 
 public import TauCeti.KnotTheory.Markov.Basic
 import TauCeti.GroupTheory.Perm.Splice
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Transporting braid-closure components through Markov moves

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Arakelov.SectionDegree
+import TauCeti.NumberTheory.Arakelov.SectionDegree
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.Basic
 public import Mathlib.RingTheory.FractionalIdeal.Norm
 
@@ -15,6 +15,7 @@ import TauCeti.RingTheory.Ideal.Norm.AbsNorm
 import TauCeti.NumberTheory.NumberField.FractionalIdeal.Basic
 import TauCeti.RingTheory.FractionalIdeal.Norm
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
+import Mathlib.Algebra.Ring.IsFormallyReal
 
 /-!
 # The Arakelov degree of a hermitian line

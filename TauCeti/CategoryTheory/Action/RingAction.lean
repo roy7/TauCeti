@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
-public import TauCeti.CategoryTheory.Action.EssentialImage
+import TauCeti.CategoryTheory.Action.EssentialImage
 import TauCeti.CategoryTheory.Equivalence.FullSubcategory
+public import Mathlib.CategoryTheory.Action.Basic
 
 /-!
 # Objects with an action of a ring

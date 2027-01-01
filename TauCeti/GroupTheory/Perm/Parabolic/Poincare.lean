@@ -9,6 +9,7 @@ public import TauCeti.Data.Fin.Tuple.Standardize
 public import TauCeti.GroupTheory.Perm.Parabolic
 public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Basic
 import TauCeti.GroupTheory.Perm.Poincare
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Inversions of permutations read on two consecutive blocks

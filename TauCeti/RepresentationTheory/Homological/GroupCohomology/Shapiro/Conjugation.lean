@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Conjugation
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Shapiro.Basic
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Shapiro.Basic
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.InnerConjugation
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Shapiro
 
 /-!
 # Shapiro's isomorphism and conjugation

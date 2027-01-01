@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Excision
-public import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Compl
+import TauCeti.AlgebraicTopology.Cohomology.Excision
+import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Compl
+public import TauCeti.AlgebraicTopology.Cohomology.Relative
+public import TauCeti.AlgebraicTopology.Singular.Excision
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Relative classes supported on disjoint closed sets

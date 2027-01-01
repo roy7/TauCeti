@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.NoncrossingPartition.Catalan
+import TauCeti.Combinatorics.NoncrossingPartition.Catalan
 import Mathlib.Algebra.BigOperators.Ring.Finset
+public import TauCeti.Combinatorics.NoncrossingPartition.Basic
+public import TauCeti.Order.Partition.Pairing
+public import Mathlib.Algebra.Ring.Parity
 
 /-!
 # Weighted sums over noncrossing pairings

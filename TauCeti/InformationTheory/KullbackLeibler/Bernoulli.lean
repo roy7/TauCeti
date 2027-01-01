@@ -16,6 +16,7 @@ import TauCeti.InformationTheory.KullbackLeibler.Convex
 import TauCeti.InformationTheory.KullbackLeibler.Finite
 import TauCeti.MeasureTheory.Measure.MeasurableHull
 import TauCeti.Probability.Distributions.Bernoulli.Basic
+import TauCeti.MeasureTheory.Measure.AbsolutelyContinuous
 
 /-!
 # The binary Kullback–Leibler divergence

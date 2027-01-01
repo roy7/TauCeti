@@ -8,6 +8,7 @@ module
 import TauCeti.RingTheory.Perfectoid.Almost.Setup
 import TauCeti.RingTheory.Perfectoid.Padic
 import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Existence
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Examples of the almost setup of a perfectoid Tate ring

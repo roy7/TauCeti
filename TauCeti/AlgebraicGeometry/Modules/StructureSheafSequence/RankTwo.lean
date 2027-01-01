@@ -7,11 +7,19 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 public import TauCeti.AlgebraicGeometry.Modules.Skyscraper
-public import TauCeti.AlgebraicGeometry.Modules.StructureSheafSequence.Basic
+import TauCeti.AlgebraicGeometry.Modules.StructureSheafSequence.Basic
 import TauCeti.AlgebraicGeometry.Modules.Clopen
 import TauCeti.AlgebraicGeometry.Modules.StructureSheafSequence.BaseChange
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.Flat.Reduced
 import TauCeti.LinearAlgebra.Unimodular.Basis
+import TauCeti.AlgebraicGeometry.ResidueField
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import TauCeti.AlgebraicGeometry.Modules.Localization
+public import TauCeti.AlgebraicGeometry.Modules.Biprod
+public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.PullbackFree
 
 /-!
 # The structure-sheaf quotient of a double cover

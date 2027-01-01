@@ -8,12 +8,13 @@ module
 public import Mathlib.LinearAlgebra.Vandermonde
 public import Mathlib.MeasureTheory.Constructions.Pi
 public import Mathlib.Probability.Distributions.Gaussian.Real
-public import TauCeti.Probability.Distributions.BetaGas.Normalizability
+import TauCeti.Probability.Distributions.BetaGas.Normalizability
 import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 import Mathlib.MeasureTheory.Integral.Pi
 import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.Topology.Order.FiniteFamily
+public import TauCeti.Probability.Distributions.BetaGas.Basic
 
 /-!
 # The Hermite beta ensemble

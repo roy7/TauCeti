@@ -9,7 +9,8 @@ public import Mathlib.Data.Fin.VecNotation
 public import TauCeti.CategoryTheory.Bicategory.Functor.Pi
 public import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct
 public import TauCeti.CategoryTheory.Inserter.UniversalProperty
-import TauCeti.CategoryTheory.Functor.Basic
+public import TauCeti.CategoryTheory.Functor.Basic
+import Mathlib.Tactic.SetLike
 
 /-!
 # Iso-inserters of pseudofunctors

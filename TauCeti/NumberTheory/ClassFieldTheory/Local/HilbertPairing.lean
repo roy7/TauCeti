@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LocalField.Basic
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.CyclicClass
+import TauCeti.NumberTheory.ClassFieldTheory.Local.CyclicClass
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Defs
 import TauCeti.NumberTheory.ClassFieldTheory.Brauer.LocalH2Bound
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.Symbol
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Nondegeneracy of the local Hilbert pairing

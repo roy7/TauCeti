@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.WeightLineStabilizer
+import TauCeti.Algebra.AlgebraicGroup.Representation.WeightLineStabilizer
 public import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.Inclusion
 public import TauCeti.Algebra.Coalgebra.Comodule.GroupLike
 public import Mathlib.RingTheory.Smooth.Basic
 import TauCeti.Algebra.MonoidAlgebra.MapDomain
 import TauCeti.Algebra.MonoidAlgebra.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Stabilizer
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # `μ_n` as the stabilizer of a point of the projective line

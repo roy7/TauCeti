@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MennickeSymbol.Kubota
+import TauCeti.RingTheory.MennickeSymbol.Kubota
 public import TauCeti.RingTheory.MennickeSymbol.RelativeK1.Equiv
 import TauCeti.RingTheory.StableRange.Commutative
 

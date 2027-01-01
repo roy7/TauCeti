@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.HopfAlgebra.Form.BaseChange
-public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.BaseChange
+import TauCeti.Algebra.HopfAlgebra.Form.BaseChange
+import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.BaseChange
 
 import TauCeti.Algebra.Algebra.Hom
+public import TauCeti.RingTheory.TensorProduct.BaseChange.TensorPower
+public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Grading
+public import TauCeti.Algebra.TensorProduct.Subalgebra
+public import Mathlib.RingTheory.GradedAlgebra.TensorProduct
 
 /-!
 # Descent of braided coproducts to subalgebras

@@ -10,6 +10,12 @@ public import TauCeti.MeasureTheory.Function.PreciseRepresentative
 public import TauCeti.NumericalAnalysis.FiniteElement.Mesh
 import TauCeti.Analysis.Sobolev.Wkp.ContinuousRepresentative.Boundary
 import TauCeti.NumericalAnalysis.FiniteElement.BoundaryFacet
+import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import TauCeti.Analysis.Sobolev.Wkp.ContinuousRepresentative.Evaluation
+import TauCeti.Analysis.Sobolev.Wkp.PreciseRepresentative
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity up to the boundary on a mesh with connected stars

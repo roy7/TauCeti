@@ -12,6 +12,11 @@ import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Smooth
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Extension
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Isomorphism
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Reductive.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Extensions of reductive groups

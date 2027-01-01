@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.RatFunc.Laurent.Regular
+import TauCeti.FieldTheory.RatFunc.Laurent.Regular
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.BarBasis
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Crystal.Operators
 public import TauCeti.RepresentationTheory.Crystal.Basis.Basic
 import TauCeti.FieldTheory.RatFunc.Laurent.Regular.Infinity
+public import TauCeti.Algebra.Polynomial.Laurent.RatFunc
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+public import TauCeti.FieldTheory.RatFunc.Mobius
 
 /-!
 # Based modules over a quantized enveloping algebra

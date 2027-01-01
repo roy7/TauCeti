@@ -6,15 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Order
-public import TauCeti.Algebra.TypeAHeckeAlgebra.AtomicModel.Block
-public import TauCeti.Algebra.TypeAHeckeAlgebra.AtomicModel.CycleWord
-public import TauCeti.Algebra.TypeAHeckeAlgebra.AtomicModel.Positive
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Cocenter.Limit
+import TauCeti.Algebra.TypeAHeckeAlgebra.AtomicModel.Block
+import TauCeti.Algebra.TypeAHeckeAlgebra.AtomicModel.CycleWord
+import TauCeti.Algebra.TypeAHeckeAlgebra.AtomicModel.Positive
+import TauCeti.Algebra.TypeAHeckeAlgebra.Cocenter.Limit
 import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.RingTheory.PowerSeries.Inverse
 import Mathlib.Topology.Algebra.Polynomial
 import TauCeti.Algebra.TypeAHeckeAlgebra.OcneanuTrace.Polynomial
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.Algebra.TypeAHeckeAlgebra.OcneanuTrace.Basic
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Star.Basic
+public import TauCeti.Algebra.TypeAHeckeAlgebra.CycleWord
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Positivity of the Ocneanu traces on Wenzl's interval

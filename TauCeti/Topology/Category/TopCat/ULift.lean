@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Category.TopCat.ULift
-public import TauCeti.Topology.Homeomorph.ULift
+import TauCeti.Topology.Homeomorph.ULift
 
 /-!
 # Lifting continuous maps between universes

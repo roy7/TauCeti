@@ -11,6 +11,7 @@ public import TauCeti.Geometry.Manifold.LocallyFlat.Basic
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Complex.Conformal.Jordan.Schoenflies
 import TauCeti.Geometry.Manifold.LocallyFlat.Linear
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cones over Jordan curves in the 2-sphere are locally flat

@@ -8,8 +8,8 @@ module
 public import Mathlib.FieldTheory.IsSepClosed
 public import Mathlib.FieldTheory.Perfect
 public import Mathlib.RingTheory.Nullstellensatz
-public import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Radical
-public import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Shape
+import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Radical
+import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Shape
 import Mathlib.Algebra.DualNumber
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.FieldTheory.KummerPolynomial
@@ -18,6 +18,10 @@ import TauCeti.RingTheory.MvPolynomial.Ideal
 import TauCeti.RingTheory.MvPolynomial.Quotient.OneVariable
 import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.PointCount
 import TauCeti.RingTheory.MvPolynomial.ZeroLocus
+public import TauCeti.RingTheory.MvPolynomial.Groebner.Reduced
+import TauCeti.Algebra.MvPolynomial.Equiv
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity
 
 /-!
 # Zero-dimensional ideals over an imperfect field

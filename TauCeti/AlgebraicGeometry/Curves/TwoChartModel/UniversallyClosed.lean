@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ValuativeCriterion
+import TauCeti.AlgebraicGeometry.ValuativeCriterion
 public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Basic
 import TauCeti.FieldTheory.FunctionField.AffineModel.IntegralClosure
+import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Localization
+public import Mathlib.AlgebraicGeometry.ValuativeCriterion
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The two-chart model of a function field is universally closed

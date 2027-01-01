@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.Frontier
-public import TauCeti.Topology.Category.TopCat.Pushout
-public import TauCeti.Topology.ContinuousMap.Glue.ClosedEmbeddings
+import TauCeti.LowDimTopology.Heegaard.Frontier
+import TauCeti.Topology.Category.TopCat.Pushout
+import TauCeti.Topology.ContinuousMap.Glue.ClosedEmbeddings
 import TauCeti.Topology.Category.TopCat.ClosedEmbedding
+public import TauCeti.LowDimTopology.Heegaard.Splitting
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
+public import Mathlib.Topology.Category.TopCat.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
 
 /-!
 # Heegaard splittings from gluing maps

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.BrownianMotion.Integral.Energy.Bound
-public import TauCeti.Probability.Finance.SimpleStrategy.Energy
-public import TauCeti.MeasureTheory.Measure.NNReal
+import TauCeti.Probability.Finance.SimpleStrategy.Energy
+import TauCeti.MeasureTheory.Measure.NNReal
 import TauCeti.Analysis.Normed.Group.Real
 
 /-!

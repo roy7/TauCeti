@@ -10,6 +10,12 @@ public import TauCeti.NumberTheory.Padics.Distribution.Dual
 public import TauCeti.NumberTheory.Padics.Distribution.StageConvolution
 public import TauCeti.NumberTheory.Padics.Distribution.Translation
 import TauCeti.NumberTheory.Padics.Measure.Pushforward
+public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Bilinear.Discrete
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Topology.MetricSpace.Ultra.TotallySeparated
+import Mathlib.RingTheory.Henselian
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Point masses and additive convolution of locally analytic distributions on `ℤ_p`

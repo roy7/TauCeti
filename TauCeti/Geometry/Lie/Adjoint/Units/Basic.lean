@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
+import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
 import TauCeti.Analysis.SpecialFunctions.Exponential
 import TauCeti.Geometry.Lie.Adjoint.Infinitesimal
 public import TauCeti.Geometry.Lie.Adjoint.OperatorExponential
 public import TauCeti.Geometry.Lie.Exponential.Units.Compatibility
+public import TauCeti.Geometry.Lie.Adjoint.Derivation
+import TauCeti.Geometry.Lie.Exponential.OneParameter
 
 /-!
 # The adjoint action on units of a normed algebra

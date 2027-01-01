@@ -7,9 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 public import Mathlib.RingTheory.Polynomial.Chebyshev
-public import TauCeti.RingTheory.Polynomial.Hermite.Derivative
+import TauCeti.RingTheory.Polynomial.Hermite.Derivative
 import TauCeti.LinearAlgebra.Matrix.CornerMinor
 import TauCeti.LinearAlgebra.Matrix.Hessenberg.LeftEigenvector
+public import Mathlib.RingTheory.Polynomial.Hermite.Basic
 
 /-!
 # Polynomials of a three-term recurrence

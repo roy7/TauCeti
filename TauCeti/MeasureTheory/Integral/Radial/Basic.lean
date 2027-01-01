@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Uniform.Sphere.Moments
-public import TauCeti.MeasureTheory.Group.Integral
+import TauCeti.Probability.Distributions.Uniform.Sphere.Moments
+import TauCeti.MeasureTheory.Group.Integral
 import TauCeti.Analysis.Normed.MulAction
+import TauCeti.MeasureTheory.Constructions.HaarToSphere
+public import Mathlib.MeasureTheory.Constructions.HaarToSphere
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Quadratic forms against radial weights

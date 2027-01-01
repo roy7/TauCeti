@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Gluing
+import TauCeti.Geometry.Symplectic.Floer.Gluing
 public import TauCeti.Geometry.Symplectic.Floer.Pregluing.NeckConstraint
 import TauCeti.Analysis.Normed.Group.Pointwise
 import TauCeti.Analysis.Normed.Operator.BallBound
 import TauCeti.Analysis.Normed.Operator.Splitting.Basic
 import TauCeti.Topology.ContinuousMap.Bounded.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Linearization
 
 /-!
 # The one-parameter family of Floer cylinders glued from a broken trajectory

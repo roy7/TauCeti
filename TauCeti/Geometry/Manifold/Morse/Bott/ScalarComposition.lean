@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Basic
-public import TauCeti.Geometry.Manifold.Morse.ScalarComposition
-public import TauCeti.Geometry.Manifold.RegularValue
+import TauCeti.Geometry.Manifold.Morse.ScalarComposition
+import TauCeti.Geometry.Manifold.RegularValue
 import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Level
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Morse–Bott levels of a scalar reparametrization

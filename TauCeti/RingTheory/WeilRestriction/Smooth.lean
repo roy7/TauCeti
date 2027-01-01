@@ -14,6 +14,9 @@ import Mathlib.RingTheory.Smooth.Flat
 import TauCeti.Algebra.TensorProduct.Ideal
 import TauCeti.RingTheory.Henselian.FiniteDecomposition
 import TauCeti.RingTheory.Spectrum.Prime.Point
+import TauCeti.RingTheory.LocalRing.ResidueField.Instances
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Smoothness of Weil restrictions

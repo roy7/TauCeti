@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Genus.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.Cohomology.Genus.GeometricallyIntegral
 public import TauCeti.AlgebraicGeometry.LineBundle.Class
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Basic
+public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
+public import Mathlib.AlgebraicGeometry.Geometrically.Integral
 
 /-!
 # K3 surfaces over a field

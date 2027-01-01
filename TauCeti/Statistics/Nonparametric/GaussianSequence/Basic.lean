@@ -11,6 +11,7 @@ public import Mathlib.Probability.Kernel.Composition.CompNotation
 public import Mathlib.Probability.ProductMeasure
 import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Distributions.Gaussian.Moments
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Gaussian sequence model

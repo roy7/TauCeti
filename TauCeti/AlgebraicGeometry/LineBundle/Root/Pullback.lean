@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Root.Basic
-public import TauCeti.CategoryTheory.Core
+import TauCeti.CategoryTheory.Core
 public import Mathlib.CategoryTheory.Bicategory.Functor.LocallyDiscrete
 public import Mathlib.CategoryTheory.Category.Cat
 

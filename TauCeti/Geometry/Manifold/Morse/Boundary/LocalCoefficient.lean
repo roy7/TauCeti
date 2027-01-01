@@ -7,10 +7,13 @@ module
 
 public import TauCeti.Algebra.DirectSum.Component
 public import TauCeti.Algebra.DirectSum.PiDegree
-public import TauCeti.Algebra.Module.GradedModule.Internal
+import TauCeti.Algebra.Module.GradedModule.Internal
 public import TauCeti.AlgebraicTopology.LocalCoefficient
-public import TauCeti.Dynamics.Flow.ConnectingOrbit
+import TauCeti.Dynamics.Flow.ConnectingOrbit
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Broken.Sign
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import TauCeti.LinearAlgebra.Graded.LinearMap
 
 /-!
 # The Morse boundary with coefficients in a local system

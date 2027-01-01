@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.RootSubgroup.Generation
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.RootSubgroup.Generation
 public import TauCeti.LinearAlgebra.Matrix.UnitaryTransvection
 import TauCeti.Data.Matrix.Basis
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.RootSubgroup.Index
+public import TauCeti.LinearAlgebra.Matrix.OneSubVecMulVec
 
 /-!
 # Symplectic transvections

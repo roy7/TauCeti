@@ -10,6 +10,8 @@ public import TauCeti.Algebra.AlgebraicGroup.UpperUnitriangular.Scheme
 public import TauCeti.Algebra.Coalgebra.Subcoalgebra.GroupLike
 import TauCeti.Algebra.Bialgebra.Hom.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Triangular
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.ClosedImmersion
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Representations with upper-unitriangular coefficient matrices

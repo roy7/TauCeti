@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Basic
 public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Basic
 import TauCeti.Algebra.Group.Subgroup.Closure
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Weights of the split torus as characters

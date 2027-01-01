@@ -6,16 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Cyclotomic.Tower
-public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
+import TauCeti.NumberTheory.Padics.Complex.GaloisAction
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 
 import TauCeti.FieldTheory.Galois.OpenSubgroup
 import TauCeti.FieldTheory.KrullTopology
 import TauCeti.GroupTheory.GroupAction.FixedPoints
 import TauCeti.NumberTheory.Cyclotomic.PadicTower.TraceOne
-import TauCeti.NumberTheory.Padics.AlgebraicClosure.Basic
+public import TauCeti.NumberTheory.Padics.AlgebraicClosure.Basic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.TraceCriterion
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+public import TauCeti.FieldTheory.Galois.IsometricAction
+public import TauCeti.Topology.Algebra.UniformMulAction
+public import TauCeti.Topology.MetricSpace.IsometricSMul
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 
 /-!
 # Tate's vanishing of `H¹(Gal(Ω / F), ℂ_p)` for `F ⊇ ℚ_p(μ_{p^∞})` and `Ω = PadicAlgCl p`

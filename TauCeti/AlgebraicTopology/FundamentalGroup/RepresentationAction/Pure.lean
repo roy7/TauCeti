@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.FundamentalGroup.RepresentationAction
-public import TauCeti.GroupTheory.GroupAction.Orbit.Card
+import TauCeti.GroupTheory.GroupAction.Orbit.Card
 public import TauCeti.Topology.Homotopy.Isotopy.FinitePunctures
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finite orbits of representation classes under pure mapping classes

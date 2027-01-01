@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.HyperbolicSet.Closed
+import TauCeti.Dynamics.HyperbolicSet.Closed
 import TauCeti.Topology.VectorBundle.Riemannian.ComplementBound
+public import TauCeti.Dynamics.HyperbolicSet.Basic
 
 /-!
 # Uniformly bounded projections of a hyperbolic splitting

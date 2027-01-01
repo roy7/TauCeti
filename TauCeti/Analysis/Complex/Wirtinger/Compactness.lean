@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.Holder
-public import TauCeti.Analysis.Complex.Wirtinger.InteriorEstimate
+import TauCeti.Analysis.Complex.Wirtinger.InteriorEstimate
 import TauCeti.Analysis.Complex.Wirtinger.Precompact
 import TauCeti.Analysis.Sobolev.Morrey.Basic
 import TauCeti.Topology.ContinuousMap.Ascoli
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Hölder bounds and compactness from `Lᵖ` bounds on `\bar∂`, `p > 2`

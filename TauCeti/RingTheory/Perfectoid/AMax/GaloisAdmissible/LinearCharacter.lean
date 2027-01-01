@@ -7,11 +7,12 @@ module
 
 public import TauCeti.RingTheory.Perfectoid.AMax.GaloisAdmissible.LinearFrobenius
 public import TauCeti.NumberTheory.Padics.AlgebraicClosure.Galois
-public import TauCeti.NumberTheory.Padics.Complex.CharacterPeriod.Basic
-public import TauCeti.RepresentationTheory.PeriodRing.ScalarCharacter
-public import TauCeti.RepresentationTheory.RestrictScalars
+import TauCeti.NumberTheory.Padics.Complex.CharacterPeriod.Basic
+import TauCeti.RepresentationTheory.PeriodRing.ScalarCharacter
+import TauCeti.RepresentationTheory.RestrictScalars
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
-public import TauCeti.RingTheory.TensorProduct.MulRight
+import TauCeti.RingTheory.TensorProduct.MulRight
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # `B_max`-admissibility of characters trivial on inertia

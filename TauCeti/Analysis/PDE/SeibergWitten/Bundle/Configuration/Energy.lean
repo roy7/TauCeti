@@ -9,6 +9,9 @@ public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Configuration.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Basic
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm.TwoVector
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Energy
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The energy bound for Seiberg–Witten configurations

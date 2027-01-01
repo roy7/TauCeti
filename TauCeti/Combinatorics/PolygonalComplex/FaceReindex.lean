@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.PolygonalComplex.Iso
+public import TauCeti.Logic.Equiv.Fin.Rotate
 
 /-!
 # Changing the starting points and the orientations of the faces of a polygonal complex

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.MovingEnds
-public import TauCeti.Topology.Separation.Hausdorff
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.MovingEnds
+import TauCeti.Topology.Separation.Hausdorff
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # A path of moving-end configurations between the two associativity compositions

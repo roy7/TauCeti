@@ -7,9 +7,11 @@ module
 
 import TauCeti.Data.ZMod.Four
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialFp.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Character
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Character
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
-public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+public import Mathlib.Topology.Algebra.Group.TopologicalAbelianization
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Cup squares of classes of `H¹(G, 𝔽₂)` that lift to `ℤ/4`

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Coeff.SignVariations
+import TauCeti.Algebra.Polynomial.Coeff.SignVariations
 public import TauCeti.Algebra.Polynomial.Homogenize.Substitution
+public import Mathlib.Algebra.Polynomial.RuleOfSigns
 
 /-!
 # Sign variations of homogeneous substitutions

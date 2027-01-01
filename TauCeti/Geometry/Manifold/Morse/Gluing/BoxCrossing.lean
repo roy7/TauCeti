@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Passage
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Passage
 import TauCeti.Algebra.Order.Ring.Basic
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Flow
+public import TauCeti.Analysis.Calculus.Morse.Passage
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Orbits near a broken trajectory cross a Morse box once

@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PositiveDefinite.PontryaginMeasure
-public import TauCeti.Analysis.Fourier.Pontryagin.Continuity
-public import TauCeti.Analysis.Fourier.Pontryagin.Uniqueness
-public import TauCeti.Topology.Algebra.PontryaginDual
+import TauCeti.Analysis.PositiveDefinite.PontryaginMeasure
+import TauCeti.Analysis.Fourier.Pontryagin.Continuity
+import TauCeti.Analysis.Fourier.Pontryagin.Uniqueness
+import TauCeti.Topology.Algebra.PontryaginDual
 import TauCeti.Analysis.Fourier.Pontryagin.StronglyContinuous
 import TauCeti.Analysis.PositiveDefinite.Function.GNS
+public import TauCeti.Analysis.Fourier.Pontryagin.Measure
+public import TauCeti.Analysis.PositiveDefinite.AddGroup
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Bochner's theorem on locally compact abelian groups

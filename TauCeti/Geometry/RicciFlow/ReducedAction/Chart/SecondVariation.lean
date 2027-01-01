@@ -5,8 +5,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.ReducedAction.Chart.Action
+import TauCeti.Geometry.RicciFlow.ReducedAction.Chart.Action
 public import TauCeti.Analysis.Calculus.Variational.QuadraticAction.SecondVariation
+public import TauCeti.Geometry.RicciFlow.ReducedAction.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.ReducedPhase.SquareTime
 
 /-!
 # Coordinate second variation of the reduced action

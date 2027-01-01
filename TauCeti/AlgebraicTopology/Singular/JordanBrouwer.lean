@@ -11,6 +11,11 @@ public import Mathlib.Algebra.Category.ModuleCat.Products
 public import Mathlib.Algebra.Field.ULift
 public import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.Geometry.Manifold.Instances.Sphere
+import TauCeti.AlgebraicTopology.Singular.Sphere
+import TauCeti.AlgebraicTopology.Sphere.Zero
+public import TauCeti.AlgebraicTopology.Singular.Reduced
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # The complement of an embedded sphere and the Jordan–Brouwer separation theorem

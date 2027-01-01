@@ -7,6 +7,8 @@ module
 
 import TauCeti.RepresentationTheory.WeilDeligne.AlgebraicComposition
 import TauCeti.RepresentationTheory.WeilDeligne.Special
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Checks for composition with an algebraic representation

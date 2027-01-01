@@ -7,9 +7,10 @@ module
 
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.BaseChange.Basic
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Polynomial.Basic
-public import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.RingTheory.AdjoinRoot.Basic
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Adjunction
-public import TauCeti.Algebra.Homology.Periodic.ModuleCat
+import TauCeti.Algebra.Homology.Periodic.ModuleCat
+public import Mathlib.RingTheory.AdjoinRoot
 
 /-!
 # Polynomial matrix factorizations modulo their potential

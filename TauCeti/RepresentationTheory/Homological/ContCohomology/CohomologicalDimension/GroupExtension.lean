@@ -10,6 +10,9 @@ import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
 import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClosedSubgroup
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Torsion
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Acyclic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.DimensionShifting.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Invariants
+import TauCeti.Topology.Algebra.GroupAction.FixedPoints
 
 /-!
 # Cohomological dimension of an extension of profinite groups

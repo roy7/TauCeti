@@ -12,6 +12,7 @@ public import TauCeti.AlgebraicGeometry.CartierDivisor.Pullback
 import TauCeti.AlgebraicGeometry.AlgebraicCycle.OverField
 import TauCeti.AlgebraicGeometry.AlgebraicCycle.Principal.GenericFiber
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Over
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The projection formula for Cartier divisors

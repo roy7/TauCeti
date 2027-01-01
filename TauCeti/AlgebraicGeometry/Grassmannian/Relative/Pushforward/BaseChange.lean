@@ -11,6 +11,7 @@ public import TauCeti.AlgebraicGeometry.Modules.Algebra.Pushforward.BaseChange
 
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
+import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
 
 /-!
 # Base change of the universal quotient closed subscheme of an affine morphism

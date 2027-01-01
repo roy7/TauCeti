@@ -7,9 +7,11 @@ module
 
 import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.SetTheory.Cardinal.Finite
-public import TauCeti.RepresentationTheory.BaseChange
+import TauCeti.RepresentationTheory.BaseChange
 public import TauCeti.RepresentationTheory.CharacterTable.CentralCharacter
 public import TauCeti.RepresentationTheory.Irreducible.Absolute.Orthogonality
+import TauCeti.RepresentationTheory.Character.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The primitive central idempotents of a group algebra

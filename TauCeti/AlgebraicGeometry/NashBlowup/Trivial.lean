@@ -10,6 +10,9 @@ public import TauCeti.AlgebraicGeometry.NashBlowup.Iterate
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
 import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFreeQuotient.CharZero
 import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFreeQuotient.PerfectField
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # When the Nash blowup is trivial

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.ENat.Lattice
 public import TauCeti.Analysis.Approximation.QuasiENorm.Basic
-public import TauCeti.Data.ENat.LeastBound
+import TauCeti.Data.ENat.LeastBound
 
 /-!
 # Approximation schemes

@@ -18,6 +18,7 @@ import TauCeti.LinearAlgebra.Basis.Triangular
 import TauCeti.LinearAlgebra.ExtensionBasis
 import TauCeti.LinearAlgebra.Matrix.Triangular.OrderedProduct
 import TauCeti.RepresentationTheory.WeightSpace
+public import Mathlib.RepresentationTheory.Basic
 
 /-!
 # Determinant-ordinary equations and ordered flags

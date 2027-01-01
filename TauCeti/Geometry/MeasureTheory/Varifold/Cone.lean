@@ -9,6 +9,8 @@ public import TauCeti.Geometry.MeasureTheory.ApproximateTangentSpace
 public import TauCeti.Geometry.MeasureTheory.Varifold.Stationary
 import TauCeti.Geometry.MeasureTheory.DilationInvariant
 import TauCeti.Geometry.MeasureTheory.Varifold.FirstVariation.Radial
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The weight of a stationary cone

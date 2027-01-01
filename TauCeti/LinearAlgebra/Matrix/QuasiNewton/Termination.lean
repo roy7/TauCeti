@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.QuasiNewton.PosDef
+import TauCeti.LinearAlgebra.Matrix.QuasiNewton.PosDef
 import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.Matrix.BilinearForm
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+public import TauCeti.LinearAlgebra.Matrix.QuasiNewton.Broyden
+public import Mathlib.LinearAlgebra.Matrix.PosDef
 
 /-!
 # Quadratic termination of Broyden's class

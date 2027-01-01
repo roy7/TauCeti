@@ -5,8 +5,9 @@ Authors: Wentao Li
 -/
 module
 
-public import TauCeti.CategoryTheory.DG.Functor.Basic
+import TauCeti.CategoryTheory.DG.Functor.Basic
 public import Mathlib.Algebra.Module.TransferInstance
+public import TauCeti.CategoryTheory.DG.ClosedCategory
 
 /-!
 # Additive structure on the closed category of a DG category

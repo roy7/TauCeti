@@ -11,7 +11,7 @@ public import Mathlib.RingTheory.Flat.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Abelian
 public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Functor
-public import TauCeti.Algebra.Homology.Linear
+import TauCeti.Algebra.Homology.Linear
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 
 /-!

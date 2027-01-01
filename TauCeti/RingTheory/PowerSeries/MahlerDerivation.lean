@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerSeries.Log
-public import TauCeti.RingTheory.PowerSeries.Derivative
-public import TauCeti.RingTheory.PowerSeries.Substitution
+import TauCeti.RingTheory.PowerSeries.Derivative
+import TauCeti.RingTheory.PowerSeries.Substitution
 import TauCeti.RingTheory.PowerSeries.PiTopology
+public import Mathlib.RingTheory.PowerSeries.Binomial
 
 /-!
 # The Mahler derivation of power series

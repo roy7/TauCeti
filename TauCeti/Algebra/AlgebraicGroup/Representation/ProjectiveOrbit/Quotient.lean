@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Fibers
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Lifting
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.LineFibers
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Fibers
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Lifting
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.LineFibers
 public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Basic
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
 import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Points
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Stabilizer
+public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Scheme
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Projective orbits represent homogeneous quotients

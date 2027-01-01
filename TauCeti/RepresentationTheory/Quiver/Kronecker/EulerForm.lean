@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.Kronecker.Basic
 public import TauCeti.RepresentationTheory.Quiver.EulerForm
-public import TauCeti.RepresentationTheory.Quiver.Reflection.EulerForm
+import TauCeti.RepresentationTheory.Quiver.Reflection.EulerForm
 import Mathlib.Tactic.Linarith
 
 /-!

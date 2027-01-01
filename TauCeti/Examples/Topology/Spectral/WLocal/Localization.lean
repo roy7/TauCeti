@@ -16,6 +16,7 @@ import Mathlib.RingTheory.Spectrum.Prime.Noetherian
 import Mathlib.Topology.NoetherianSpace
 import Mathlib.Topology.Order.UpperLowerSetTopology
 import Mathlib.Topology.WithTopology
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples of w-localization

@@ -7,12 +7,17 @@ module
 
 public import Mathlib.RepresentationTheory.Semisimple
 public import TauCeti.RepresentationTheory.AsModule
-public import TauCeti.RepresentationTheory.Charpoly
-public import TauCeti.RepresentationTheory.OfModule
-public import TauCeti.RingTheory.CompositionSeries.Semisimplification.Charpoly
+import TauCeti.RepresentationTheory.Charpoly
+import TauCeti.RepresentationTheory.OfModule
+import TauCeti.RingTheory.CompositionSeries.Semisimplification.Charpoly
 import Mathlib.LinearAlgebra.Eigenspace.Zero
 import TauCeti.RepresentationTheory.Subrepresentation.Quotient
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+public import TauCeti.RingTheory.CompositionSeries.Semisimplification.Basic
+public import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+public import Mathlib.RepresentationTheory.Character
+import TauCeti.LinearAlgebra.Charpoly.Trace
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The semisimplification of a representation

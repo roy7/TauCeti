@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.ThetaProduct.Conjugation
-public import TauCeti.RingTheory.MvPolynomial.JetPairing.Rename
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.ThetaProduct.Conjugation
+import TauCeti.RingTheory.MvPolynomial.JetPairing.Rename
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Galois
+public import TauCeti.RingTheory.MvPolynomial.JetPairing.Basic
+public import Mathlib.RingTheory.PowerSeries.Substitution
 
 /-!
 # Conjugation of jets of cyclotomic Taylor products

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold
-public import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Cofinite
+import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Cofinite
 import TauCeti.Geometry.Manifold.Complex.Analytic
+import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Basic
+public import TauCeti.Analysis.Complex.Fuchsian.Covolume
 
 /-!
 # Cusp-free compactification and cocompact Fuchsian groups

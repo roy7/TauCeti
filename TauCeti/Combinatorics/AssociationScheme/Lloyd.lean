@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.AssociationScheme.Inequalities
+import TauCeti.Combinatorics.AssociationScheme.Inequalities
 public import TauCeti.Combinatorics.AssociationScheme.PerfectSet
+public import TauCeti.Combinatorics.AssociationScheme.Eigenmatrices
+public import TauCeti.Combinatorics.AssociationScheme.InnerDistribution
 
 /-!
 # Lloyd's theorem for perfect sets in an association scheme

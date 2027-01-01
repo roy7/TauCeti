@@ -11,6 +11,8 @@ import TauCeti.RingTheory.AdicCompletion.Finite
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Naturality
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Injective
 import TauCeti.RingTheory.RootsOfUnity.CyclotomicUnits
+import Mathlib.Algebra.Order.Floor.Semifield
+public import Mathlib.Data.Rat.Init
 
 /-!
 # Checks for the Taylor expansions at all primitive roots of unity

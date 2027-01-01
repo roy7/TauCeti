@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.BrownianMotion.Integral.L2
-public import TauCeti.Probability.BrownianMotion.Martingale
+import TauCeti.Probability.BrownianMotion.Martingale
 import TauCeti.Probability.Process.ElementaryDensity
 import TauCeti.Probability.Martingale.Basic
 

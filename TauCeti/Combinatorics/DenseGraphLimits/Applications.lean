@@ -5,11 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.SmallGraphs
+import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.SmallGraphs
 import Mathlib.Probability.Moments.Variance
 import TauCeti.Combinatorics.DenseGraphLimits.AEEqFun.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.CauchySchwarz
 import TauCeti.MeasureTheory.Integral.PiSystem
+public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Basic
+public import Mathlib.Combinatorics.SimpleGraph.CycleGraph
 
 /-!
 # Extremal inequalities for graphons

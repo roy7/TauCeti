@@ -13,7 +13,7 @@ public import Mathlib.RingTheory.Localization.Away.Basic
 public import Mathlib.RingTheory.Spectrum.Prime.Topology
 public import Mathlib.RingTheory.Valuation.ValuationSubring
 public import Mathlib.Topology.ContinuousMap.LocallyConstant
-public import TauCeti.Algebra.Group.Submonoid.Defs
+import TauCeti.Algebra.Group.Submonoid.Defs
 public import TauCeti.CategoryTheory.Preorder.MayerVietoris
 public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
 

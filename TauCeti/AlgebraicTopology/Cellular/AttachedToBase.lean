@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.Boundary
-public import TauCeti.AlgebraicTopology.Cellular.Comparison
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Basic
+import TauCeti.AlgebraicTopology.Cellular.Boundary
+import TauCeti.AlgebraicTopology.Cellular.Comparison
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Basic
+public import TauCeti.AlgebraicTopology.Cellular.Chains
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+public import TauCeti.Topology.CWComplex.Classical.Skeleton.CellMap
+import TauCeti.Algebra.Category.ModuleCat.AB
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
 
 /-!
 # Relative CW complexes with all cells attached along the base

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocalBasis
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Flat
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Flat
 import Mathlib.RingTheory.TensorProduct.Free
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Stalk
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Pullback of finite locally free sheaves of modules

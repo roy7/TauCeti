@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Group.TransferInstance
 public import Mathlib.CategoryTheory.Monoidal.Skeleton
-public import TauCeti.CategoryTheory.Sites.Limits
+import TauCeti.CategoryTheory.Sites.Limits
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.ContractedProduct
 
 /-!

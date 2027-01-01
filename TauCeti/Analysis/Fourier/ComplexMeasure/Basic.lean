@@ -8,6 +8,8 @@ module
 public import Mathlib.Analysis.Fourier.FourierTransform
 public import TauCeti.MeasureTheory.VectorMeasure.Decomposition.RadonNikodym
 import TauCeti.Analysis.PositiveDefinite.FourierAtom
+import TauCeti.MeasureTheory.VectorMeasure.Integral
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Fourier transforms of finite complex measures

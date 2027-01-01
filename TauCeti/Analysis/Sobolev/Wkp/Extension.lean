@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Wkp.Zero
-public import TauCeti.Analysis.Sobolev.Wkp.Restriction
+import TauCeti.Analysis.Sobolev.Wkp.Restriction
 public import TauCeti.MeasureTheory.Function.Lp.ExtendByZero
 import TauCeti.Analysis.Sobolev.CompactSupport
 import TauCeti.Analysis.Sobolev.W1p.Extension
 import TauCeti.Analysis.Sobolev.W1p.Localization
 import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
 import Mathlib.Analysis.Normed.Operator.Extend
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Zero extension of arbitrary-order Sobolev functions with zero boundary values

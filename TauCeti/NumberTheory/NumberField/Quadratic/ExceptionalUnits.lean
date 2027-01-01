@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.QuadraticAlgebra.Basic
-public import TauCeti.NumberTheory.NumberField.Quadratic.Model
+import TauCeti.NumberTheory.NumberField.Quadratic.Model
 import TauCeti.Algebra.QuadraticAlgebra.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exceptional unit groups in the Gaussian and Eisenstein coordinate rings

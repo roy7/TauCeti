@@ -13,6 +13,8 @@ import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Casimir.Operator
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.CategoryO.HighestWeight
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.CategoryO.Multiplicity
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.HighestWeight.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Expansion of highest-weight characters in characters of Verma modules

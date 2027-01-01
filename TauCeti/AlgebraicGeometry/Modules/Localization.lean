@@ -7,8 +7,8 @@ module
 
 public import Mathlib.AlgebraicGeometry.Modules.Tilde
 public import Mathlib.Topology.QuasiSeparated
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Restriction
-public import TauCeti.AlgebraicGeometry.Scheme.Opens
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Restriction
+import TauCeti.AlgebraicGeometry.Scheme.Opens
 import TauCeti.AlgebraicGeometry.Modules.Sections
 import TauCeti.Algebra.Group.Action.Pow
 import TauCeti.Algebra.Module.LocalizedModule.Away.Basic

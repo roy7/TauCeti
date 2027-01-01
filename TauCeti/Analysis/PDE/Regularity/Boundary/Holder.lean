@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyForm.HyperplaneReflection
-public import TauCeti.Analysis.PDE.Regularity.HolderContinuity
+import TauCeti.Analysis.PDE.EnergyForm.HyperplaneReflection
+import TauCeti.Analysis.PDE.Regularity.HolderContinuity
 import TauCeti.Analysis.PDE.Regularity.InverseCoercive.LowerOrder
+import TauCeti.Analysis.PDE.Regularity.Inhomogeneous
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.W1p.HyperplaneReflection
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # De Giorgi's Hölder estimate up to a flat boundary

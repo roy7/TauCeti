@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.Polynomial
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.Polynomial
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Transpose
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.LeftTranslation
 public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.MulLeft

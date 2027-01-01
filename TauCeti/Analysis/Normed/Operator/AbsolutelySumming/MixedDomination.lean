@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ContinuousMap.WeakLpNorm
+import TauCeti.Topology.ContinuousMap.WeakLpNorm
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import TauCeti.Analysis.Normed.Lp.Weak.Basic
+public import Mathlib.Topology.ContinuousMap.Compact
 
 /-!
 # Mixed domination implies a summing bound

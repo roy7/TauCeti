@@ -8,6 +8,9 @@ module
 public import TauCeti.RepresentationTheory.CharacterTable.Table
 import TauCeti.RepresentationTheory.Character.Basic
 import TauCeti.RepresentationTheory.GroupAlgebra.Split
+import TauCeti.RepresentationTheory.CharacterTable.Degree.Basic
+public import TauCeti.RepresentationTheory.Irreducible.Absolute
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
 
 /-!
 # The exponent of a prime in a character degree

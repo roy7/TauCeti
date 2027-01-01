@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LaurentSeries.Basic
+import TauCeti.RingTheory.LaurentSeries.Basic
 public import Mathlib.RingTheory.Algebraic.Defs
 -- Proof-only: power series without constant term are transcendental.
 import TauCeti.RingTheory.PowerSeries.Substitution
+public import Mathlib.RingTheory.LaurentSeries
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # Laurent series of nonzero order are transcendental

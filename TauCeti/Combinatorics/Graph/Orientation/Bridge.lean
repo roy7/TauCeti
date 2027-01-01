@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Graph.Connectivity.Bridge.Basic
 public import TauCeti.Combinatorics.Graph.Orientation.Harmonic
+import TauCeti.Combinatorics.Graph.Connectivity.EdgeCut.Basic
 
 /-!
 # Harmonic cochains carry no current through bridges

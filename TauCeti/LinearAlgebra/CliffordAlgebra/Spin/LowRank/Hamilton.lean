@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Three
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Range
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Range
 import Mathlib.Tactic.NormNum.IsSquare
 import TauCeti.Algebra.Group.Units.Basic
-import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Kernel
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Kernel
 import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Quaternion
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Basic
 
 /-!
 # Norm-one quaternions, the spinor kernel, and the sum of three squares

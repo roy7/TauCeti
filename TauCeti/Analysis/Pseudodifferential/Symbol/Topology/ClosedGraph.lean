@@ -14,6 +14,8 @@ import TauCeti.Analysis.Pseudodifferential.Quantization.Continuity
 import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Complete
 import TauCeti.Analysis.Pseudodifferential.Symbol.Topology.Complete
 import TauCeti.Topology.Algebra.OpenMapping.FSpace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Automatic continuity of linear maps into spaces of symbols

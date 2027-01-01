@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Prod
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Gauge
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Gauge
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.LogDeriv
+import TauCeti.Geometry.Manifold.VectorBundle.Prod
 
 /-!
 # The `Spinᶜ` connection on the spinor bundle `W = W⁺ ⊕ W⁻`

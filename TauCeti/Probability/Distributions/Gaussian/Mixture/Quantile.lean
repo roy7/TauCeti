@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Gaussian.Mixture.Basic
-public import TauCeti.Probability.Distributions.Mixture.Quantile
+import TauCeti.Probability.Distributions.Mixture.Quantile
 import TauCeti.Probability.Distributions.Gaussian.Cdf
+public import TauCeti.Probability.Quantile
+import TauCeti.Probability.Cdf
 
 /-!
 # Cdfs and quantiles of Gaussian mixtures

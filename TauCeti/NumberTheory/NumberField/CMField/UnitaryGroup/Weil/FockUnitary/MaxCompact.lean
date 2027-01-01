@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.MaxCompact
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.FockUnitary
 public import TauCeti.RepresentationTheory.DiscreteSeries.MaximalCompact
+import TauCeti.Topology.Algebra.Star.Unitary
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
 
 /-!
 # The maximal compact subgroup of `G_∞(s)` in the Fock model

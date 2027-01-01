@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Analysis.Normed.Module.Bases
 public import TauCeti.Analysis.Normed.Module.Bases.Orthonormal
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `t`-orthogonal families and bases of nonarchimedean normed modules

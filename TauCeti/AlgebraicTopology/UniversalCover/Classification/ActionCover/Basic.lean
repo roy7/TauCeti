@@ -8,7 +8,8 @@ module
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Topology.Covering.BalancedProduct.Basic
 public import TauCeti.Topology.Covering.Category
-public import TauCeti.Topology.Homotopy.Monodromy.Functoriality
+import TauCeti.Topology.Homotopy.Monodromy.Functoriality
+public import TauCeti.Logic.Function.Fiber
 
 /-!
 # The covering space attached to a fundamental-group set

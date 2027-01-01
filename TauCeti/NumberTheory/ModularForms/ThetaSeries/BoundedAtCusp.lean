@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.SlashSpan
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Cusp
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.SlashSpan
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Cusp
 public import Mathlib.NumberTheory.ModularForms.BoundedAtCusp
+public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Basic
+public import TauCeti.Algebra.Module.ZLattice.Integral
 
 /-!
 # Boundedness of lattice theta series at rational cusps

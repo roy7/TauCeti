@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Continuation.HoferNorm
-public import TauCeti.Geometry.Symplectic.Floer.Continuation.Normalization
-public import TauCeti.Geometry.Symplectic.Floer.Stationary
+import TauCeti.Geometry.Symplectic.Floer.Continuation.HoferNorm
+import TauCeti.Geometry.Symplectic.Floer.Continuation.Normalization
+import TauCeti.Geometry.Symplectic.Floer.Stationary
+public import TauCeti.Geometry.Symplectic.Hamiltonian.HoferNorm
+public import TauCeti.Geometry.Symplectic.Floer.Continuation
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Action.Basic
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Stationary continuation cylinders and the sharpness of the action estimates

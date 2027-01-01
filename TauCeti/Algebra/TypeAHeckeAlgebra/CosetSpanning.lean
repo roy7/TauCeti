@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Finite
 public import Mathlib.RingTheory.Finiteness.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Last-strand coset words in the finite Hecke algebra

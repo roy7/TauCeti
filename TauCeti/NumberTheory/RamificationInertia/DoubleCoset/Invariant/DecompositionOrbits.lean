@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.RamificationInertia.DoubleCoset.Invariant.Basic
-public import TauCeti.NumberTheory.RamificationInertia.HilbertTheory.IntermediateRing
-import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+import TauCeti.NumberTheory.RamificationInertia.DoubleCoset.Invariant.Basic
+import TauCeti.NumberTheory.RamificationInertia.HilbertTheory.IntermediateRing
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 import TauCeti.Data.Multiset.Fintype
 import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.RingTheory.Ideal.Pointwise
+import TauCeti.RingTheory.Invariant.Basic
+public import Mathlib.FieldTheory.Galois.IsGaloisGroup
+public import Mathlib.RingTheory.RamificationInertia.Inertia
+public import Mathlib.RingTheory.RamificationInertia.Ramification
 
 /-!
 # Decomposition-group orbits on cosets and the primes of an invariant ring

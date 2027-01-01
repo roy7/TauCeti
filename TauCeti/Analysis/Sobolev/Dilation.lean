@@ -8,7 +8,7 @@ module
 -- `TauCeti.MeasureTheory.Function.Lp.Dilation` is imported publicly:
 -- `MeasureTheory.Measure.eLpNorm_comp_inv_smul` is the companion of the statement below, and
 -- supplies the `eLpNorm` and Haar measure API appearing in its signature.
-public import TauCeti.MeasureTheory.Function.Lp.Dilation
+import TauCeti.MeasureTheory.Function.Lp.Dilation
 public import Mathlib.Analysis.Calculus.FDeriv.Basic
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 -- `Mathlib.Analysis.Calculus.FDeriv.Equiv` is imported privately: its `fderiv_comp_smul` is used
@@ -20,6 +20,9 @@ import Mathlib.Analysis.Calculus.ContDiff.Operations
 -- `Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm` is imported privately: its `toReal_eLpNorm`
 -- is used only inside a proof.
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Dilation scaling of the Sobolev seminorms

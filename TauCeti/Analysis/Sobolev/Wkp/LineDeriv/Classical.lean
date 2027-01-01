@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.Classical
-public import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Contraction
+import TauCeti.Analysis.Sobolev.Wkp.Classical
+import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Contraction
+public import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Iterated
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Classical `ContDiffOn` comparison lemmas for iterated directional derivatives

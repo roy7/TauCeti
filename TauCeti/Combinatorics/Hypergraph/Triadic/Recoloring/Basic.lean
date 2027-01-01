@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Hypergraph.Colored.EditDiscrepancy
+import TauCeti.Combinatorics.Hypergraph.Colored.EditDiscrepancy
 public import TauCeti.Combinatorics.Hypergraph.Triadic.StrongTopRegularization
 
 import Mathlib.GroupTheory.GroupAction.Defs
@@ -20,6 +20,9 @@ import TauCeti.Combinatorics.Hypergraph.Polyad.Perm
 import TauCeti.Combinatorics.Hypergraph.Triadic.Coarsening
 import TauCeti.Data.Fintype.EmbeddingFiber
 import TauCeti.LinearAlgebra.Matrix.Stochastic
+import TauCeti.Combinatorics.Hypergraph.Polyad.Energy.Gap
+import TauCeti.Data.Set.PowersetCard
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Coupled triple recoloring and strong top-regular approximation

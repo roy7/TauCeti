@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LegendreSymbol.KroneckerSymbol
+import TauCeti.NumberTheory.LegendreSymbol.KroneckerSymbol
 public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 import TauCeti.NumberTheory.DirichletCharacter.Basic
 import TauCeti.NumberTheory.DirichletCharacter.Quadratic
+import TauCeti.NumberTheory.MulChar.Basic
+public import Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol
 
 /-!
 # Imprimitive odd quadratic twists

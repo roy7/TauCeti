@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Triangulated.HomologicalFunctor
-public import TauCeti.CategoryTheory.GrothendieckGroup.EulerCharacteristic
+import TauCeti.CategoryTheory.GrothendieckGroup.EulerCharacteristic
+public import TauCeti.CategoryTheory.GrothendieckGroup.Abelian
 
 /-!
 # Alternating classes of a homological functor

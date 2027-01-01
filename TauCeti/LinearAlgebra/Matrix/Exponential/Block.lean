@@ -9,6 +9,9 @@ public import Mathlib.Data.Matrix.Block
 public import TauCeti.RingTheory.Nilpotent.Log
 import TauCeti.Data.Matrix.Block
 import TauCeti.RingTheory.Nilpotent.Pi
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finite exponential and logarithm of block-diagonal matrices

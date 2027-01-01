@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Constructions.ReducedSuspension
-public import TauCeti.Topology.CWComplex.Classical.Cylinder
-public import TauCeti.Topology.CWComplex.Classical.FiniteCWType
+import TauCeti.Topology.CWComplex.Classical.Cylinder
+import TauCeti.Topology.CWComplex.Classical.FiniteCWType
 public import TauCeti.Topology.CWComplex.Classical.Normal
-public import TauCeti.Topology.CWComplex.Classical.Pushout
-public import TauCeti.Topology.CWComplex.Classical.Subcomplex
-public import TauCeti.Topology.CWComplex.Classical.Zero
+import TauCeti.Topology.CWComplex.Classical.Pushout
+import TauCeti.Topology.CWComplex.Classical.Subcomplex
+import TauCeti.Topology.CWComplex.Classical.Zero
+public import Mathlib.Topology.CWComplex.Classical.Finite
 
 /-!
 # The CW structure on the reduced suspension

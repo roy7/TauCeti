@@ -7,15 +7,17 @@ module
 
 public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Translation
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.InvariantDerivation
+import TauCeti.Algebra.AlgebraicGroup.Tangent.InvariantDerivation
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Comodule
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Convolution
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Convolution
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Comodule
 import TauCeti.Algebra.Coalgebra.Comodule.Convolution.BaseChange
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.BaseChange
 import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
 import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Locally nilpotent actions of a unipotent group

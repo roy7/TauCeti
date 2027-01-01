@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.PDCode.Kauffman
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The circles of a smoothed PD-code

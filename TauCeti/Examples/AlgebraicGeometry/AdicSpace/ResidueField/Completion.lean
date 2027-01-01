@@ -10,6 +10,72 @@ public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.MinimalPlus
 public import TauCeti.RingTheory.Huber.Padic.Field
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.PadicInt
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Data.Nat.Notation
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.DiscreteValuationRing
+import TauCeti.RingTheory.Huber.Padic.Basic
+import TauCeti.RingTheory.Huber.Restricted.OneVariable
+import TauCeti.RingTheory.Huber.Continuous.Coarsen
+import TauCeti.RingTheory.Huber.Adic
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Monomial
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PowerBounded
+import TauCeti.RingTheory.Huber.WeightedEval.Continuous
+import TauCeti.RingTheory.Huber.WeightedEval.Mul
+import TauCeti.Order.Filter.ZeroAndBoundedAtFilter
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.CompletedHomeomorph
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Completion.Basic
+import TauCeti.RingTheory.Valuation.ResidueField
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Spectral
+import TauCeti.AlgebraicGeometry.AdicSpace.Cont.OfIdeal
+import TauCeti.AlgebraicGeometry.AdicSpace.PatchPresentation
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Homeomorph
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Surjective
+import TauCeti.RingTheory.Huber.LocalizationTopology.Restriction
+import TauCeti.RingTheory.Huber.LocalizationTopology.Valuation
+import TauCeti.RingTheory.Huber.LocalizationTopology.UniversalProperty
+import TauCeti.RingTheory.Localization.Completion
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Integral
+import TauCeti.RingTheory.Huber.Continuous.OfCofinal
+import TauCeti.RingTheory.Huber.Continuous.Valuation
+import TauCeti.RingTheory.Valuation.ValuativeRel.Comap
+import TauCeti.RingTheory.Valuation.ValuativeRel.Localization
+import TauCeti.RingTheory.Huber.Pair.Normed
+import TauCeti.RingTheory.Huber.OpenIdeal
+import TauCeti.RingTheory.PowerSeries.GaussNorm.Valuation
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
+import TauCeti.RingTheory.PowerSeries.Restricted
+import TauCeti.RingTheory.Valuation.Integral.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+import TauCeti.RingTheory.IntegralClosure.PowRelation
+import TauCeti.RingTheory.AdicCompletion.Topology
+import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Huber.RingOfDefinition
+import TauCeti.Algebra.Ring.Submonoid
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.RingTheory.MvPowerSeries.NormCoeff
+import TauCeti.Analysis.Asymptotics.Lemmas
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+import TauCeti.Algebra.Order.Group.Subgroup
+import TauCeti.RingTheory.Valuation.LtAddSubgroup
+import TauCeti.RingTheory.AdicCompletion.Pow
+import TauCeti.Algebra.CharP.LocalRing
+import TauCeti.Topology.Algebra.Group.DenseRange
+import TauCeti.Topology.Sets.Opens
+import TauCeti.Algebra.Group.Submonoid.Defs
+import TauCeti.RingTheory.Valuation.ValueGroupTransport
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.RingTheory.MvPowerSeries.Rename
+import TauCeti.RingTheory.MvPowerSeries.Basic
+import TauCeti.Topology.Spectral.ConstructibleTopology
+import TauCeti.Topology.Spectral.Prespectral
+import TauCeti.Topology.Spectral.SpectralMap
+import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.Algebra.Module.Submodule.Pointwise
 
 /-!
 # Completed residue pairs on the p-adic disc

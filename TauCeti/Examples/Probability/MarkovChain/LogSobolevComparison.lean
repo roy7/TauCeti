@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.Probability.MarkovChain.EigenvalueComparison
-public import TauCeti.Probability.MarkovChain.LogSobolev.Comparison
-public import TauCeti.Probability.MarkovChain.LogSobolev.TwoPoint
+import TauCeti.Examples.Probability.MarkovChain.EigenvalueComparison
+import TauCeti.Probability.MarkovChain.LogSobolev.Comparison
+import TauCeti.Probability.MarkovChain.LogSobolev.TwoPoint
 public import Mathlib.Probability.UniformOn
 import Mathlib.Tactic.NormNum
 import TauCeti.MeasureTheory.Integral.Entropy.Finite.Basic
@@ -16,6 +16,13 @@ import TauCeti.MeasureTheory.Measure.AbsolutelyContinuous
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.Probability.Kernel.OfFunOfCountable
 import TauCeti.Probability.Moments.Variance
+public import TauCeti.Probability.MarkovChain.LogSobolev.Basic
+public import TauCeti.Examples.Probability.MarkovChain.Dobrushin
+public import TauCeti.Probability.MarkovChain.Examples.TwoState
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Examples: comparing the logarithmic Sobolev constants of two chains

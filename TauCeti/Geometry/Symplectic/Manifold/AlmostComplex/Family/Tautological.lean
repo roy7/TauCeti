@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Instances.CayleySlice
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ContMDiff.EndomorphismField
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Endomorphism.Evaluation
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The tautological family over a space of almost complex structures

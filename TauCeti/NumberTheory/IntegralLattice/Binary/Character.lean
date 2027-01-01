@@ -12,6 +12,89 @@ public import TauCeti.NumberTheory.IntegralLattice.Binary.Order
 public import TauCeti.NumberTheory.IntegralLattice.LocalDensity.EulerProduct
 public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Realization
 public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Values
+public import TauCeti.NumberTheory.IntegralLattice.LocalDensity.Basic
+public import TauCeti.NumberTheory.IntegralLattice.Genus
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import TauCeti.NumberTheory.DirichletCharacter.EulerProduct
+import TauCeti.LinearAlgebra.Matrix.IsometryMatrices.FiniteField
+import TauCeti.LinearAlgebra.Matrix.IsometryMatrices.Field
+import TauCeti.NumberTheory.IntegralLattice.Localization.Operations
+import TauCeti.NumberTheory.IntegralLattice.Localization.Unimodular
+import TauCeti.LinearAlgebra.BilinearForm.Henselian
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Henselian
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Chain.Basic
+import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.Conductor
+import TauCeti.NumberTheory.QuadraticOrder.Field
+import TauCeti.NumberTheory.QuadraticOrder.Split.Basic
+import TauCeti.NumberTheory.DirichletCharacter.PrimeValues
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Factorization
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.Discriminant
+import TauCeti.NumberTheory.NumberField.Quadratic.RingOfIntegers
+import TauCeti.NumberTheory.NumberField.Discriminant.OfIntegralBasis
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.QuadraticAlgebra
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+import TauCeti.FieldTheory.Trace
+import TauCeti.NumberTheory.NumberField.Internal.QuadraticIntegralBasis
+import TauCeti.NumberTheory.DirichletCharacter.Quadratic
+import TauCeti.NumberTheory.DirichletCharacter.Conductor
+import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Even
+import TauCeti.RingTheory.Flat.Annihilator
+import TauCeti.RingTheory.Localization.Away.CommonIdeal
+import TauCeti.RingTheory.Henselian.BinaryForm
+import TauCeti.NumberTheory.DirichletCharacter.Basic
+import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Basic
+import TauCeti.NumberTheory.MulChar.Basic
+import TauCeti.Algebra.Group.Subgroup.TwoTorsionClosure
+import TauCeti.Algebra.BigOperators.Finset.SymmDiff
+import TauCeti.NumberTheory.Padics.RatCast
+import TauCeti.Algebra.Order.Ring.Square
+import TauCeti.LinearAlgebra.IntegralLattice.OrthogonalGroup
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
+import TauCeti.LinearAlgebra.Submodule.Primitive
+import TauCeti.Algebra.QuadraticAlgebra.Etale
+import TauCeti.RingTheory.Etale.Discriminant
+import TauCeti.RingTheory.Discriminant.BaseChange
+import TauCeti.RingTheory.Trace.Form
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.Submodule.Prod.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+import TauCeti.LinearAlgebra.Matrix.Alternating.Basic
+import TauCeti.LinearAlgebra.Matrix.IdealEntries
+import TauCeti.RingTheory.NormTrace.Pi
+import TauCeti.RingTheory.NormTrace.BaseChange
+import TauCeti.RingTheory.Ideal.TensorProduct
+import TauCeti.Algebra.Module.Submodule.LinearMap.Basic
+import TauCeti.RingTheory.Localization.Away.Basic
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+import TauCeti.LinearAlgebra.PerfectPairing.Prod
+import TauCeti.LinearAlgebra.QuadraticForm.PosDef
+import TauCeti.LinearAlgebra.BilinearForm.PosSemidef
+import TauCeti.LinearAlgebra.TensorProduct.Torsion
+import TauCeti.LinearAlgebra.TensorProduct.Kernel
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import TauCeti.RingTheory.Localization.Annihilator
+import TauCeti.RingTheory.TensorProduct.Quotient
+import TauCeti.RingTheory.TensorProduct.MvPolynomial
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice
+import TauCeti.Algebra.Module.LocalizedModule.Submodule
+import TauCeti.LinearAlgebra.ExtendByZero
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import TauCeti.Algebra.TensorProduct.BaseChange
+import TauCeti.Algebra.Ring.Invertible
+import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.LinearAlgebra.Trace.Pi
+import TauCeti.Algebra.Group.Equiv.Pi
+import TauCeti.Data.Finset.Pi
+import TauCeti.Logic.Function.Extend
+import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.Logic.Equiv.Pi
+import TauCeti.LinearAlgebra.BilinearForm.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Basic
+import TauCeti.Algebra.Squarefree
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # The field discriminant and the quadratic character of a binary lattice

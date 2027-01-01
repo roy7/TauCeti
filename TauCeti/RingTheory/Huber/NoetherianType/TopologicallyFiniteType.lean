@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RingHom.FinitePresentation
-public import TauCeti.RingTheory.Huber.NoetherianType.Quotient
-public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Complete
-public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Discrete
+import TauCeti.RingTheory.Huber.NoetherianType.Quotient
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Complete
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Discrete
 
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Noetherian
+public import TauCeti.RingTheory.Huber.NoetherianType.HuberStandard
+public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Basic
 
 /-!
 # Noetherian type and Huber's standing class ascend along homomorphisms topologically of finite type

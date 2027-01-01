@@ -9,7 +9,7 @@ public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.LinearAlgebra.Trace
 public import Mathlib.RingTheory.Noetherian.Defs
 public import TauCeti.RepresentationTheory.HeckeOperator.Basic
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation
 public import TauCeti.RepresentationTheory.Subrepresentation.NonzeroTrace
 
 /-!

@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.Flat.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
 import TauCeti.RingTheory.Ideal.AssociatedPrime.Basic
 import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
+import TauCeti.RingTheory.Ideal.Colon
 
 /-!
 # Ideals saturated with respect to the variables

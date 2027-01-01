@@ -11,6 +11,8 @@ public import TauCeti.Algebra.Order.BigOperators.Majorization
 import TauCeti.Algebra.Order.BigOperators.Majorization.RobinHood
 import TauCeti.Data.Fin.PartialProd
 import TauCeti.Data.Fintype.Fiber.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Chains of lattices with bounded elementary divisors

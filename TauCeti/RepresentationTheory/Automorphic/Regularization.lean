@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Complex.ImaginaryAxis
-public import TauCeti.RepresentationTheory.Automorphic.AdjacentWall
-public import TauCeti.RepresentationTheory.Automorphic.ArthurFamily
+import TauCeti.RepresentationTheory.Automorphic.AdjacentWall
+import TauCeti.RepresentationTheory.Automorphic.ArthurFamily
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.LinearAlgebra.Projectivization.Independence
 import TauCeti.Analysis.LocallyConvex.SeparatingDual
+public import TauCeti.RepresentationTheory.Automorphic.CorootDenominator
+public import TauCeti.LinearAlgebra.Basis.NonnegRepr.Facet
+public import Mathlib.LinearAlgebra.Projectivization.Basic
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 
 /-!
 # Regularizing Arthur families from simple coroot bases

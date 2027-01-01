@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.MinimumCut.Noncrossing
-public import TauCeti.Combinatorics.Network.CutSubmodular
+import TauCeti.Combinatorics.Network.MinimumCut.Noncrossing
+import TauCeti.Combinatorics.Network.CutSubmodular
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
+public import TauCeti.Combinatorics.Network.MinimumCut.Basic
+public import TauCeti.Combinatorics.Network.Excess
 
 /-!
 # A directed counterexample to minimum-cut uncrossing

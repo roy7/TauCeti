@@ -8,6 +8,13 @@ module
 import TauCeti.Algebra.TemperleyLieb.Positivity
 import TauCeti.Algebra.TemperleyLieb.Trace.Radical
 import Mathlib.RingTheory.Jacobson.Ideal
+import TauCeti.RingTheory.TraceFunctional.Positive
+import TauCeti.QuantumGroups.QuantumInteger.Real
+import TauCeti.QuantumGroups.QuantumInteger.Order
+import TauCeti.Algebra.TemperleyLieb.QuantumDimension
+import TauCeti.Algebra.TemperleyLieb.Tower
+import TauCeti.RingTheory.Polynomial.Chebyshev.Divisibility
+import TauCeti.Logic.Function.Update
 
 /-!
 # Regression examples: Temperley–Lieb trace positivity and boundary regimes

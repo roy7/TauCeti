@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.JetScale.Admissible
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Jet.Cost
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.JetScale.Admissible
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Jet.Cost
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.JetSize
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.PrimeSum
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.JetScale
 
 /-!
 # Jet costs on admissible theta-lift data

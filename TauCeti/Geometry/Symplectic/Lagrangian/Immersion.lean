@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
-public import TauCeti.Geometry.Symplectic.Lagrangian.Opens
+import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
+import TauCeti.Geometry.Symplectic.Lagrangian.Opens
+public import TauCeti.Geometry.Symplectic.Manifold.Opens
+public import TauCeti.Geometry.Symplectic.Lagrangian.Manifold
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.Sets.OpenCover
 
 /-!
 # Transport and localization of Lagrangian immersions

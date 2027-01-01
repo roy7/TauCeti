@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Module.TensorProduct
 import TauCeti.Data.Rat.ZMultiples
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # The tensor comparison for completed polynomial modules: checks

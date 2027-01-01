@@ -8,13 +8,22 @@ module
 public import Mathlib.Analysis.Convex.Strong.Basic
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 public import Mathlib.MeasureTheory.Measure.Typeclasses.NullSingletonClass
-public import TauCeti.Analysis.PDE.HopfLax.Minimizer
+import TauCeti.Analysis.PDE.HopfLax.Minimizer
 import Mathlib.Analysis.Convex.Deriv
 import Mathlib.Topology.Baire.CompleteMetrizable
 import Mathlib.Topology.Order.Monotone
 import TauCeti.Analysis.Convex.FourPoint
 import TauCeti.Analysis.Convex.Legendre.Regularity
 import TauCeti.Analysis.Convex.Legendre.Strong
+import TauCeti.Analysis.PDE.HopfLax.Lipschitz
+public import TauCeti.Analysis.PDE.HopfLax.Basic
+import TauCeti.Analysis.Convex.Legendre.Basic
+import TauCeti.Analysis.Convex.Superlinear
+public import TauCeti.Analysis.Convex.Conjugate.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Ordered Hopf–Lax minimizers on the line

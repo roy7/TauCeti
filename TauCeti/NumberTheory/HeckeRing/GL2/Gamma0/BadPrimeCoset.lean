@@ -9,8 +9,10 @@ import TauCeti.Data.Int.LinearCongruence
 -- `mem_Gamma0_iff_dvd`, used only inside a proof.
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 import TauCeti.Data.ZMod.Units
-public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.DoubleCoset
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.DoubleCoset
 public import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Basic
+public import TauCeti.NumberTheory.HeckeRing.GL2.Delta0
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
 
 /-!
 # The `N`-supported determinant case of `Δ₀(N)`

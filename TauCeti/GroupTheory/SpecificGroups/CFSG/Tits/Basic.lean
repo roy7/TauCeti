@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.QuotientSpecialIsogeny
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Tits.Carrier
 public import TauCeti.GroupTheory.FixedPointCandidate
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The Tits Steinberg map and candidate group

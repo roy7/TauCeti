@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.PadicIntegers
-public import TauCeti.Topology.Algebra.GroupAction.ConnectedComponents
+import TauCeti.Topology.Algebra.GroupAction.ConnectedComponents
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+public import TauCeti.Topology.ConnectedComponents
+public import Mathlib.Dynamics.Minimal
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A connected orbit space whose group is not transitive on components

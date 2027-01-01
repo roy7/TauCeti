@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Jump
+import TauCeti.NumberTheory.Padics.Complex.GaloisAction
 
 /-!
 # Period-twisting of Hodge–Tate maps and jumps

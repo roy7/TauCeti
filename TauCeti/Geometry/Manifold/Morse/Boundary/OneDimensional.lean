@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedAugmentation
 import TauCeti.Geometry.Manifold.Morse.Stable.Manifold
 import TauCeti.Geometry.Manifold.Morse.Stable.OneDimensional
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Morse boundary on a one-dimensional manifold

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Lagrangian.Relation
-public import TauCeti.Geometry.Symplectic.Lagrangian.TwistedProd
+import TauCeti.Geometry.Symplectic.Lagrangian.Relation
+import TauCeti.Geometry.Symplectic.Lagrangian.TwistedProd
 import TauCeti.Geometry.Manifold.MFDeriv.Graph
+public import TauCeti.Geometry.Symplectic.Manifold.TwistedProd
+public import TauCeti.Geometry.Symplectic.Lagrangian.Manifold
+import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Composition of Lagrangian correspondences

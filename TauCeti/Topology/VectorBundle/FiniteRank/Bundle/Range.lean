@@ -10,6 +10,7 @@ public import TauCeti.Topology.VectorBundle.FiniteRank.Bundle.Basic
 public import TauCeti.Topology.VectorBundle.IdempotentRange
 
 import TauCeti.Topology.LocallyConstant.Fiber
+public import TauCeti.Analysis.Normed.Operator.IdempotentRange
 
 /-!
 # The bundle of ranges of a continuous family of idempotents

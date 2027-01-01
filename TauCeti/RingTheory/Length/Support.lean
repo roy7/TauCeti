@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Algebra.Module.LocalizedModule.AtPrime
 public import Mathlib.RingTheory.Length
-public import TauCeti.RingTheory.KrullDimension.Module
+import TauCeti.RingTheory.KrullDimension.Module
 import Mathlib.RingTheory.Ideal.Quotient.Noetherian
 import Mathlib.RingTheory.Localization.Finiteness
 import TauCeti.RingTheory.Artinian.FiniteLength
+public import Mathlib.RingTheory.KrullDimension.Module
 
 /-!
 # Finite length on the support of a module

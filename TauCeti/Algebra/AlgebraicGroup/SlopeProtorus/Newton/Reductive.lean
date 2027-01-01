@@ -10,6 +10,8 @@ public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Newton.BasicClass
 public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Newton.MorphismCentralizer
 import TauCeti.Algebra.AlgebraicGroup.Reductive.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Centralizer
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # The centralizer of the Newton morphism of a reductive group

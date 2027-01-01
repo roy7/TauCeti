@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Section
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Integral
-public import TauCeti.AlgebraicGeometry.LineBundle.Degree
-public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus.Pushforward
+import TauCeti.AlgebraicGeometry.LineBundle.Degree
+import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus.Pushforward
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.PositiveDegree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Line bundles of fibre degree one on an elliptic curve

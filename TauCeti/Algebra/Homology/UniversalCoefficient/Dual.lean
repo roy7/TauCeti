@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Embedding.Neg
-public import TauCeti.Algebra.Homology.Embedding.Restriction.Surjective
-public import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.Embedding.Neg
+import TauCeti.Algebra.Homology.Embedding.Restriction.Surjective
+import TauCeti.Algebra.Homology.Ext.Basic
 public import TauCeti.Algebra.Homology.ModuleCat.Dual
-public import TauCeti.Algebra.Homology.UniversalCoefficient.Basic
+import TauCeti.Algebra.Homology.UniversalCoefficient.Basic
 import TauCeti.LinearAlgebra.Quotient.Lift
+public import TauCeti.Algebra.Homology.Boundaries
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.ExtClass
+public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # The universal coefficient sequence for the dual of a cochain complex

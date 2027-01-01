@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Limits.Affine.OpensDiagram
+import TauCeti.AlgebraicGeometry.Limits.Affine.OpensDiagram
 public import TauCeti.AlgebraicGeometry.LineBundle.Ample
-public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
+import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
 public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Class
-public import TauCeti.AlgebraicGeometry.LineBundle.Pullback
-public import TauCeti.AlgebraicGeometry.VectorBundle.Limit
+import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+import TauCeti.AlgebraicGeometry.VectorBundle.Limit
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Limit.Descent
 import TauCeti.AlgebraicGeometry.Limits.SpreadingOut
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Limit.Sections

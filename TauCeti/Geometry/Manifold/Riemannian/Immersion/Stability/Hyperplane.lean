@@ -14,6 +14,9 @@ import TauCeti.Geometry.Manifold.Riemannian.Immersion.Stability.Reduction
 import TauCeti.Geometry.Manifold.Riemannian.Immersion.Stability.TotallyGeodesic
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Strict stability of linear subspaces with the radial weight

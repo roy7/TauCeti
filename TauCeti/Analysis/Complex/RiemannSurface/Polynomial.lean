@@ -6,16 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Polynomial.CriticalValues
-public import TauCeti.Algebra.Polynomial.Degree.Operations
-public import TauCeti.Algebra.Polynomial.Reverse
+import TauCeti.Algebra.Polynomial.Degree.Operations
+import TauCeti.Algebra.Polynomial.Reverse
 public import TauCeti.Analysis.Complex.RiemannSurface.Branch.Values
-public import TauCeti.Analysis.Polynomial.Order
+import TauCeti.Analysis.Polynomial.Order
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
-public import TauCeti.Topology.Compactification.OnePoint.Map
+import TauCeti.Topology.Compactification.OnePoint.Map
 public import Mathlib.Algebra.Polynomial.FieldDivision
 public import Mathlib.Analysis.Calculus.Deriv.Polynomial
 public import Mathlib.Topology.Algebra.Polynomial
 import TauCeti.Analysis.Complex.RiemannSurface.CriticalPoint
+import Mathlib.Analysis.Calculus.MeanValue
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Polynomial maps of the Riemann sphere

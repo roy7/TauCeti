@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
 public import Mathlib.RingTheory.DedekindDomain.Basic
 public import Mathlib.RingTheory.FinitePresentation
 public import Mathlib.RingTheory.Flat.Basic
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.SchematicClosure
 import TauCeti.Algebra.AlgebraicGroup.Representation.Embedding
+public import Mathlib.Algebra.Category.CommHopfAlgCat
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Flat models of affine algebraic groups over a Dedekind domain

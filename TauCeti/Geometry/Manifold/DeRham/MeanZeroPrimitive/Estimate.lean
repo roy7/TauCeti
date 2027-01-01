@@ -15,6 +15,7 @@ import TauCeti.Geometry.Manifold.Riemannian.MetricBridge
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.Geometry.Manifold.DifferentialForm.FiniteAtlas
 import TauCeti.Topology.VectorBundle.Riemannian.Existence
+import TauCeti.Geometry.Manifold.Topology
 
 /-!
 # Estimates for mean-zero primitives

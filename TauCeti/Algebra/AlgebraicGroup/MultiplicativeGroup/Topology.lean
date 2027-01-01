@@ -8,10 +8,12 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Exp
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
-public import TauCeti.Algebra.Polynomial.Laurent.Polynomial
+import TauCeti.Algebra.Polynomial.Laurent.Polynomial
 public import TauCeti.Topology.Algebra.PointTopology.Localization
 import TauCeti.Analysis.Normed.Field.ZPowers
 import TauCeti.Topology.Algebra.Group.Subgroup
+import Mathlib.Topology.Connected.PathConnected
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The point topology on the multiplicative group

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.UltraweakTopology
-public import TauCeti.Analysis.VonNeumannAlgebra.Bicommutant
+import TauCeti.Analysis.VonNeumannAlgebra.Bicommutant
+import TauCeti.Analysis.LocallyConvex.WeakOperatorTopology
+public import TauCeti.Analysis.VonNeumannAlgebra.Adjoin
+import TauCeti.Analysis.InnerProductSpace.HilbertSum
 
 /-!
 # The bicommutant theorem for the ultraweak and ultrastrong topologies

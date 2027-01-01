@@ -11,6 +11,8 @@ import Mathlib.Data.Fintype.Perm
 import Mathlib.NumberTheory.Padics.ProperSpace
 import Mathlib.Topology.Instances.Real.Lemmas
 import Mathlib.Topology.MetricSpace.Ultra.TotallySeparated
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
+import TauCeti.Topology.Algebra.MulAction.Discrete
 
 /-!
 # Examples of compact open subgroups

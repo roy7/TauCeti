@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.LocalCohomology.DegreeZero
+import TauCeti.Algebra.Homology.LocalCohomology.DegreeZero
 public import TauCeti.RingTheory.CohenMacaulay.Basic
 import TauCeti.Algebra.Homology.LocalCohomology.Basic
 import TauCeti.Algebra.Module.Torsion.PrimaryComponent
 import TauCeti.RingTheory.Depth.LocalCohomology
+public import Mathlib.Algebra.Homology.LocalCohomology
+public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # The product of the annihilators of the local cohomology modules

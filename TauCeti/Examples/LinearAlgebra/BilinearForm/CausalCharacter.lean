@@ -7,8 +7,10 @@ module
 
 import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
-public import TauCeti.LinearAlgebra.BilinearForm.CausalCharacter
+import TauCeti.LinearAlgebra.BilinearForm.CausalCharacter
 import TauCeti.LinearAlgebra.QuadraticForm.Signature
+public import Mathlib.Basic.Real.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Signatures and causal characters: checks

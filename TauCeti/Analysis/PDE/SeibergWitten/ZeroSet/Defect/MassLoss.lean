@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.CurvatureComparison
-public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.Limit
-public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.FlatChart
+import TauCeti.Analysis.PDE.SeibergWitten.CurvatureComparison
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.Limit
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.FlatChart
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import TauCeti.Analysis.Calculus.BumpFunction.Normed
 import TauCeti.Analysis.Calculus.DifferentialForm.Integral
@@ -15,6 +15,14 @@ import TauCeti.Analysis.Calculus.DifferentialForm.Regularity
 import TauCeti.Analysis.Calculus.DifferentialForm.Wedge
 import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Mass
 import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Wedge
+public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.Energy
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
+public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
+public import Mathlib.Topology.ContinuousMap.CompactlySupported
+public import TauCeti.Topology.Sets.KuratowskiLimit
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Limits of large-parameter solutions losing the mass of their cutoff currents

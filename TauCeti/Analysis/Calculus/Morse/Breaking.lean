@@ -5,17 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Basic
-public import TauCeti.Analysis.Calculus.Morse.Convergence
-public import TauCeti.Analysis.Calculus.Morse.FlowExistence
-public import TauCeti.Analysis.Calculus.Morse.Index
+import TauCeti.Analysis.Calculus.Morse.Basic
+import TauCeti.Analysis.Calculus.Morse.Convergence
+import TauCeti.Analysis.Calculus.Morse.FlowExistence
+import TauCeti.Analysis.Calculus.Morse.Index
 public import TauCeti.Analysis.Calculus.Morse.MorseSmale.Basic
-public import TauCeti.Dynamics.Flow.Breaking
+import TauCeti.Dynamics.Flow.Breaking
 public import Mathlib.Data.List.Chain
 -- Private: used only to compare the gradient with the differential.
 import TauCeti.Analysis.Calculus.Gradient
 -- Private: used for index drop and discreteness of trajectory slices.
 import TauCeti.Analysis.Calculus.Morse.TrajectorySpace
+import TauCeti.Analysis.Calculus.Morse.Stable
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Negative gradient trajectories break at nondegenerate critical points

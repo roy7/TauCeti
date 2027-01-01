@@ -8,6 +8,10 @@ module
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.NormOne
 public import TauCeti.RepresentationTheory.Automorphic.Kernel
 import TauCeti.MeasureTheory.Group.FundamentalDomain.Discrete
+import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Discrete
+import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
+import TauCeti.Topology.Algebra.PointTopology.Separation
+import TauCeti.Topology.Algebra.PointTopology.Group
 
 /-!
 # The rational sum for the norm-one adelic convolution kernel

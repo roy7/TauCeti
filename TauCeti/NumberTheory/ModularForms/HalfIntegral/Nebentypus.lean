@@ -8,6 +8,10 @@ module
 public import TauCeti.NumberTheory.ModularForms.HalfIntegral.CuspForm.Basic
 public import TauCeti.NumberTheory.ModularForms.HalfIntegral.MulModularForm
 import TauCeti.NumberTheory.DirichletCharacter.Basic
+import Mathlib.NumberTheory.ModularForms.NormTrace
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Tactic.NormNum.Parity
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Cusp forms with nebentypus and multiplication by `θ` in half-integral weight

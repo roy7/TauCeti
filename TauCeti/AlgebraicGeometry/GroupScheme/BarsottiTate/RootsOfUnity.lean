@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.GroupScheme.BarsottiTate.Hom
 public import TauCeti.AlgebraicGeometry.GroupScheme.RootsOfUnity.FiniteFlat
 import TauCeti.CategoryTheory.EqToHom
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The `p`-divisible group `μ_{p^∞}`

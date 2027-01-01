@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.Lie.E7.Minuscule.Carrier
 public import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.AlternatingForm
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.ConstantForm
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.ConstantForm
 public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The invariant alternating form of the full-weight type-E7 minuscule carrier

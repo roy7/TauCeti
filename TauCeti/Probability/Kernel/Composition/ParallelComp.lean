@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.Kernel.Composition.Lemmas
 public import Mathlib.Probability.Kernel.Invariance
-public import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.Probability.Kernel.Composition.Power
 
 /-!
 # Powers and invariant measures of parallel kernels

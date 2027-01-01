@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.GradedIntegral
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedDifferential
-public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
-public import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
-public import TauCeti.Algebra.Homology.ModuleCat.Finrank
+import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
+import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
+import TauCeti.Algebra.Homology.ModuleCat.Finrank
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The integral Morse chain complex

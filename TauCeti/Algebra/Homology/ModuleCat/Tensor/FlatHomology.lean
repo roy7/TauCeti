@@ -11,6 +11,7 @@ import Mathlib.CategoryTheory.Monoidal.Limits.Preserves
 import TauCeti.Algebra.Category.ModuleCat.Flat.TensorKernel
 import TauCeti.Algebra.Homology.ModuleCat.Exact
 import TauCeti.Algebra.Homology.ModuleCat.FlatCycles
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # Homology with arbitrary coefficients and flat higher homology

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Descent
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Shift
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Descent
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Shift
 public import TauCeti.CategoryTheory.Exact.Graded.FullSubcategory
 public import TauCeti.CategoryTheory.GrothendieckGroup.Laurent.Basic
-public import TauCeti.LinearAlgebra.SesquilinearForm.LaurentSpecialization
+import TauCeti.LinearAlgebra.SesquilinearForm.LaurentSpecialization
 public import Mathlib.LinearAlgebra.BilinearMap
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Basic
 
 /-!
 # The q-Euler form on graded Grothendieck groups

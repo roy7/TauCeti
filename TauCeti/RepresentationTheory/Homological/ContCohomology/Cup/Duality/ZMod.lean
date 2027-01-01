@@ -8,8 +8,12 @@ module
 public import Mathlib.Topology.Instances.ZMod
 public import TauCeti.Algebra.GroupAction.Trivial
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.H2ZMod
+import TauCeti.RepresentationTheory.Homological.ContCohomology.H2ZMod
 import Mathlib.LinearAlgebra.Dimension.Free
+public import TauCeti.Topology.Algebra.ConstMulAction.ZMod
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree.Module
+public import TauCeti.Algebra.Module.ZMod.SMulCommClass
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Evaluation duality with cyclic coefficients

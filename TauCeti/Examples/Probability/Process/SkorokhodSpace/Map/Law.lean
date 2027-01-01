@@ -11,6 +11,7 @@ import TauCeti.Probability.Process.SkorokhodSpace.Evaluation
 import TauCeti.Probability.Process.SkorokhodSpace.Map.Law
 import TauCeti.Topology.Compactification.OnePoint.Nhds
 import TauCeti.Topology.MetricSpace.Polish.LocallyCompact
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks: càdlàg paths in the one-point compactification

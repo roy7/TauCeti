@@ -14,6 +14,7 @@ import Mathlib.Topology.Instances.EReal.Lemmas
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
 import TauCeti.Order.Interval.Set.RealGrid
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 /-!
 # Dirichlet length and kinetic energy

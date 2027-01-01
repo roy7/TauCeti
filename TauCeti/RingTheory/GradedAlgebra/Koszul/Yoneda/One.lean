@@ -6,7 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.GradedAlgebra.Koszul.FirstLetter
-public import TauCeti.Algebra.Homology.Ext.ProjectivePresentation.Basic
+import TauCeti.Algebra.Homology.Ext.ProjectivePresentation.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
+public import TauCeti.Algebra.Homology.Ext.Presentation
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Degree-one right Yoneda classes

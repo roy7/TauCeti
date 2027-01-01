@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Basic
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Basic
 import Mathlib.Tactic.NormNum.Prime
+public import Mathlib.NumberTheory.FundamentalDiscriminant
 
 /-!
 # Worked examples of fundamental discriminants

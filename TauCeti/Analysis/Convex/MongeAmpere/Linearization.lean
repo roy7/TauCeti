@@ -7,12 +7,14 @@ module
 
 public import Mathlib.LinearAlgebra.Trace
 public import Mathlib.Topology.Algebra.Module.Determinant
-public import TauCeti.Analysis.Calculus.Gradient
+import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
 import TauCeti.Analysis.Calculus.Morse.Linearization
 import TauCeti.LinearAlgebra.Matrix.Trace.NonsingularInverse
 import TauCeti.LinearAlgebra.Trace.Basic
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # First variation of the classical Monge–Ampère equation

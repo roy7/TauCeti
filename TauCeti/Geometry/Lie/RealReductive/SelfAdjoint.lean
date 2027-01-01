@@ -9,9 +9,10 @@ public import TauCeti.Geometry.Lie.RealReductive.Polar
 public import TauCeti.Geometry.Lie.RealReductive.TraceForm
 public import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.Basic
 public import TauCeti.Geometry.Lie.Subgroup.Units.Inclusion
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
 import TauCeti.Geometry.Lie.Adjoint.Units.StarInverse
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 
 /-!
 # Self-adjoint linear groups are real reductive

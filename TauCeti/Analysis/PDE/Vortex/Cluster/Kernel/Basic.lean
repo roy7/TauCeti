@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Gauge.Fixed
+import TauCeti.Analysis.PDE.Vortex.Gauge.Fixed
 public import TauCeti.Analysis.PDE.Vortex.Product
 public import TauCeti.Analysis.PDE.Vortex.WeakKernel
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
@@ -13,6 +13,10 @@ import TauCeti.Analysis.PDE.Vortex.Kernel.Coercivity
 import TauCeti.Analysis.PDE.Vortex.Kernel.Decay
 import TauCeti.Analysis.PDE.Vortex.ModulusBound
 import TauCeti.Topology.MetricSpace.HausdorffDistance
+import TauCeti.Analysis.PDE.Vortex.Kernel.Dimension
+import TauCeti.Analysis.PDE.Vortex.SpectralGap
+import TauCeti.Analysis.PDE.Vortex.ScalarEquation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Kernel elements of a cluster in a split plane vortex

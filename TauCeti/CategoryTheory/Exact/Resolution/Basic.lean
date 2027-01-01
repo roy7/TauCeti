@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.BaseChange
+import TauCeti.CategoryTheory.Exact.BaseChange
 public import TauCeti.CategoryTheory.Exact.Biproduct
 public import TauCeti.CategoryTheory.Exact.Functor
-public import TauCeti.CategoryTheory.Exact.Split
+import TauCeti.CategoryTheory.Exact.Split
 public import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
 public import Mathlib.CategoryTheory.ObjectProperty.ContainsZero
 public import Mathlib.CategoryTheory.ObjectProperty.FiniteProducts
 public import Mathlib.CategoryTheory.ObjectProperty.Small
 import Mathlib.CategoryTheory.ObjectProperty.ColimitsClosure
+public import Mathlib.Order.CompletePartialOrder
+import Mathlib.Order.Lattice.Nat
 
 /-!
 # Finite resolutions in an exact category

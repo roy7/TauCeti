@@ -8,8 +8,10 @@ module
 public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Finite
 public import Mathlib.LinearAlgebra.Basis.Prod
 public import Mathlib.RingTheory.Finiteness.Prod
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Basis
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Decomposition
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Basis
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Decomposition
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Basic
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 
 /-!
 # Dimension of the componentwise zigzag algebra

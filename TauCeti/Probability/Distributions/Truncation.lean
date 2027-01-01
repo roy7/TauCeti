@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.ConditionalProbability
 public import TauCeti.Probability.Quantile
-public import TauCeti.MeasureTheory.Measure.LowerSet
+import TauCeti.MeasureTheory.Measure.LowerSet
 
 /-!
 # Interval truncation of real probability laws

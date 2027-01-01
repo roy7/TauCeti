@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.W1p
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.W1p
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Calculus.FDeriv.Congr
 import TauCeti.Analysis.Complex.EquivRealProd
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Sobolev
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
 
 /-!
 # Cutting maps on the capped surface off at the capped point

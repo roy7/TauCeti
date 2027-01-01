@@ -14,6 +14,7 @@ import TauCeti.AlgebraicTopology.Cohomology.ProdThomPair.Isomorphism
 import TauCeti.Topology.VectorBundle.MayerVietoris.Basic
 import TauCeti.Topology.VectorBundle.ModelFiber
 import TauCeti.Topology.VectorBundle.Thom.Class
+import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # The Thom isomorphism in cohomology

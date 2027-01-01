@@ -7,9 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.LogCanonical
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
-public import TauCeti.AlgebraicGeometry.LineBundle.Power.Sections
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
-public import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import TauCeti.AlgebraicGeometry.LineBundle.Power.Sections
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
+import TauCeti.AlgebraicGeometry.Modules.Sheaf
+public import TauCeti.AlgebraicGeometry.LineBundle.Power
 
 /-!
 # Pluriforms with poles along an effective Cartier divisor

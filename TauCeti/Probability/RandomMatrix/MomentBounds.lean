@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.TraceWord.Counting
-public import TauCeti.Data.Fintype.SmallRange
-public import TauCeti.MeasureTheory.Integral.MeanInequalities
-public import TauCeti.Probability.RandomMatrix.Wigner.Trace.Word
+import TauCeti.Combinatorics.TraceWord.Counting
+import TauCeti.Data.Fintype.SmallRange
+import TauCeti.MeasureTheory.Integral.MeanInequalities
+import TauCeti.Probability.RandomMatrix.Wigner.Trace.Word
+public import TauCeti.Probability.RandomMatrix.Wigner.Basic
 
 /-!
 # Bounds for nonleading Wigner trace words

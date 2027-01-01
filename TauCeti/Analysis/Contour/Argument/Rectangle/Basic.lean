@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Argument.Cycle
+import TauCeti.Analysis.Contour.Argument.Cycle
 public import TauCeti.Analysis.Contour.Curve.Rectangle
 import TauCeti.Analysis.Calculus.ContDiff.PiecewiseC1On.AbsolutelyContinuous
 import TauCeti.Analysis.Contour.Winding.Number.Rectangle
+import TauCeti.Analysis.Complex.Rectangle
+public import Mathlib.Analysis.Meromorphic.Order
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The argument principle on a rectangle

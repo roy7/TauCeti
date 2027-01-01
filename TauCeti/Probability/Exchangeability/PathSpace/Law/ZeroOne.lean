@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.PathSpace.HewittSavage
-public import TauCeti.Probability.DeFinetti.BlockFactorization
-public import TauCeti.Probability.Exchangeability.MixedIID.Mixture
+import TauCeti.Probability.Exchangeability.PathSpace.HewittSavage
+import TauCeti.Probability.DeFinetti.BlockFactorization
+import TauCeti.Probability.Exchangeability.MixedIID.Mixture
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Ext
 import TauCeti.Probability.Exchangeability.PathSpace.Exchangeable.ToContractable
+public import TauCeti.Probability.Exchangeability.PathSpace.Exchangeable.Sigma
+import TauCeti.Probability.Exchangeability.PathSpace.Law.Bridge
+import TauCeti.Probability.Exchangeability.Contractability
+public import TauCeti.Probability.Exchangeability.PathSpace.Law.Basic
+import TauCeti.MeasureTheory.Measure.ProductKernel
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The zero-one characterization of product laws

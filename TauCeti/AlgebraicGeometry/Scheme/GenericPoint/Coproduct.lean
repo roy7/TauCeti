@@ -11,12 +11,13 @@ public import Mathlib.AlgebraicGeometry.Morphisms.QuasiCompact
 public import Mathlib.AlgebraicGeometry.Noetherian
 public import Mathlib.AlgebraicGeometry.ResidueField
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
-public import TauCeti.Topology.NoetherianSpace.Decomposition
+import TauCeti.Topology.NoetherianSpace.Decomposition
 
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyInjective
 import Mathlib.AlgebraicGeometry.Properties
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 import TauCeti.Topology.Sober
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The scheme of generic points

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.TrajectoryOperator.ParametricSection
-public import TauCeti.Analysis.ODE.TrajectoryOperator.VectorFieldVariation
+import TauCeti.Analysis.ODE.TrajectoryOperator.ParametricSection
+import TauCeti.Analysis.ODE.TrajectoryOperator.VectorFieldVariation
+public import TauCeti.Analysis.ODE.TrajectoryOperator
+public import TauCeti.Analysis.Sobolev.GraphStep.ZeroAtInfty
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import Mathlib.Analysis.ODE.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Local parametric transversality of trajectories of a fixed-base lift

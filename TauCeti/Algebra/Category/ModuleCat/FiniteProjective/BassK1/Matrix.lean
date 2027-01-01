@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.BassK1
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Free.Matrix
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Free.Matrix
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MoritaK1
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Matrix
 
 /-!
 # The Morita isomorphism of `K₁` comes from the Morita equivalence

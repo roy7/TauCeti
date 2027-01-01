@@ -6,9 +6,10 @@ Authors: Fedor K. Popov, jcguu95
 -- Prepared by jcguu95@gmail.com, aided by Muse Spark, Codex, Claude.
 module
 
-public import TauCeti.Algebra.Vertex.Module.Hom
+import TauCeti.Algebra.Vertex.Module.Hom
 public import TauCeti.Algebra.Vertex.Module.Restrict
 public import TauCeti.Algebra.Vertex.Quotient
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Quotients of weak modules

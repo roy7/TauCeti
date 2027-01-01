@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Localized.Detection
+import TauCeti.Geometry.Symplectic.Hamiltonian.Localized.Manifold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hamiltonian coefficient directions of the intrinsic Floer operator

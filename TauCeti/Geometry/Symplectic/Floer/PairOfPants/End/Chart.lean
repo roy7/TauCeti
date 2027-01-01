@@ -15,6 +15,7 @@ import TauCeti.Analysis.Complex.RealChart
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
 import Mathlib.Analysis.Normed.Module.Connected
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The pair of pants and its end charts in real coordinates

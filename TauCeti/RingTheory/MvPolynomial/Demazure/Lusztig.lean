@@ -7,6 +7,11 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Demazure.Basic
 import Mathlib.Tactic.LinearCombination
+import TauCeti.RingTheory.MvPolynomial.Prime
+public import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Demazure–Lusztig operators on polynomials

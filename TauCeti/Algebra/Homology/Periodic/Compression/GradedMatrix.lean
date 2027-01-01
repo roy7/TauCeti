@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ModuleCat.GradedMatrix
-public import TauCeti.Algebra.Homology.Periodic.Compression.Homology
+import TauCeti.Algebra.Homology.Periodic.Compression.Homology
+public import TauCeti.Algebra.Homology.Periodic.Compression.Basic
+import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
+public import Mathlib.Algebra.Category.ModuleCat.Biproducts
+public import Mathlib.Data.Int.Interval
 
 /-!
 # Compression of complexes of graded matrices

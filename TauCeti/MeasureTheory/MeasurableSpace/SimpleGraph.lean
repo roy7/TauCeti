@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 public import Mathlib.MeasureTheory.Constructions.SimpleGraph
-public import TauCeti.MeasureTheory.MeasurableSpace.Relation
+import TauCeti.MeasureTheory.MeasurableSpace.Relation
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 
 /-!

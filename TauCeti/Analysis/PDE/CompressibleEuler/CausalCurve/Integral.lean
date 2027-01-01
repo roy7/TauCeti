@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
-public import TauCeti.Analysis.PDE.CompressibleEuler.CausalCurve.Basic
+import TauCeti.Analysis.PDE.CompressibleEuler.CausalCurve.Basic
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import TauCeti.Analysis.Calculus.Rademacher
 import TauCeti.Analysis.Convex.Measure
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.IncrementBound
+public import TauCeti.Analysis.PDE.CompressibleEuler.DomainOfDependence.Basic
 
 /-!
 # The integral characterisation of causal curves

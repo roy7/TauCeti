@@ -11,7 +11,27 @@ public import TauCeti.RingTheory.MvPolynomial.LinearSubst
 
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Algebra.MvPolynomial.Funext
-import TauCeti.RingTheory.MvPolynomial.Block.Subst
+public import TauCeti.RingTheory.MvPolynomial.Block.Subst
+import TauCeti.RingTheory.MvPolynomial.HasseDeriv.Taylor
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Basic.ENNReal.Real
+import TauCeti.Data.Finsupp.ENNReal
+import TauCeti.RingTheory.MvPolynomial.HasseDeriv.WeightedHomogeneous
+import TauCeti.Algebra.MvPolynomial.Equiv
+import TauCeti.RingTheory.MvPowerSeries.Derivative
+import TauCeti.RingTheory.MvPowerSeries.Order
+import TauCeti.RingTheory.MvPowerSeries.Basic
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.Algebra.MvPolynomial.PDeriv
+import TauCeti.Data.Finsupp.Choose
+import TauCeti.Data.Finsupp.Interval
+import TauCeti.Algebra.MvPolynomial.Monomial
+import TauCeti.Data.Finsupp.Weight
+import TauCeti.Data.Finsupp.Order
+import TauCeti.Data.Finsupp.MapDomain
 
 /-!
 # Hyperplane derivative characterization of the index along linear forms

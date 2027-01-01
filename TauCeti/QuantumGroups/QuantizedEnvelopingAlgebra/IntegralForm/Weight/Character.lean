@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.End.DiagonalAction
+import TauCeti.LinearAlgebra.End.DiagonalAction
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Torus.BaseChange
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Weight.Space
 import TauCeti.Algebra.Polynomial.Laurent.Units
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Graded
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The characters of the toral part attached to the weights

@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Process.Tail.Basic
-public import TauCeti.Probability.RandomWalk.Group.FreeGroup.FirstLetter
+import TauCeti.Probability.RandomWalk.Group.FreeGroup.FirstLetter
 import TauCeti.Probability.Process.Tail.ShiftInvariant
+public import TauCeti.Probability.RandomWalk.Group.FreeGroup.Speed
+public import TauCeti.Probability.MarkovChain.RandomWalk
+public import Mathlib.GroupTheory.FreeGroup.Orbit
+public import Mathlib.SetTheory.Cardinal.Free
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # A nontrivial tail event of the simple random walk on the free group of rank two

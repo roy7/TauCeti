@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NewtonPolygon.Multiplicity
-public import TauCeti.NumberTheory.NewtonPolygon.Weierstrass
+import TauCeti.NumberTheory.NewtonPolygon.Weierstrass
 public import TauCeti.RingTheory.PowerSeries.Entire.Preparation
+import TauCeti.NumberTheory.NewtonPolygon.Entire
+import TauCeti.NumberTheory.NewtonPolygon.GaussNorm
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.EuclideanDomain.Field
 
 /-!
 # Slopes of normalised entire preparations

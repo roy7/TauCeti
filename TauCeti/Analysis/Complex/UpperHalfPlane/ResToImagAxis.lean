@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Complex.UpperHalfPlane.FunctionsBoundedAtInfty
 public import Mathlib.Analysis.Complex.UpperHalfPlane.Manifold
 public import Mathlib.Geometry.Manifold.Notation
-public import TauCeti.Analysis.Asymptotics.MvPolynomial
+import TauCeti.Analysis.Asymptotics.MvPolynomial
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 
 /-!

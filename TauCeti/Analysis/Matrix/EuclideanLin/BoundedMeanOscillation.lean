@@ -10,6 +10,7 @@ public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Analysis.Matrix.EuclideanLin.Measurable
 import TauCeti.MeasureTheory.Function.BoundedMeanOscillation.Adjoint
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Mean oscillation of the conjugate transpose and of multiples of a matrix field

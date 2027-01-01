@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.TwistModulus
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.LiftWeightCompatibility
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.LiftWeightCompatibility
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.Grid.Parameter.Basic
-public import TauCeti.NumberTheory.ModularForms.ThetaLift.Target.LowestKType
+import TauCeti.NumberTheory.ModularForms.ThetaLift.Target.LowestKType
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Edge
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.RankBounds
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Weight.Admissible
+public import TauCeti.RepresentationTheory.DiscreteSeries.LowestKType.Steep
 
 /-!
 # The grids of spaces of admissible data

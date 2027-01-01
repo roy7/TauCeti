@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Order.Group.Units
 public import Mathlib.Algebra.Order.Monoid.Submonoid
 public import Mathlib.RingTheory.Valuation.Basic
-public import TauCeti.RingTheory.Valuation.ValueGroupTransport
+import TauCeti.RingTheory.Valuation.ValueGroupTransport
 public import TauCeti.Algebra.Order.Group.ConvexSubgroup.Basic
 
 /-!

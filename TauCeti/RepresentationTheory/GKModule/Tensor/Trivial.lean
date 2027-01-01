@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.TensorProduct.LieModule
+import TauCeti.Algebra.Lie.TensorProduct.LieModule
 public import TauCeti.RepresentationTheory.GKModule.Tensor.Basic
 public import TauCeti.RepresentationTheory.GKModule.Trivial
 import Mathlib.Algebra.Module.Projective

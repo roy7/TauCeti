@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Pow
+import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Pow
 public import TauCeti.Topology.Algebra.Module.Multilinear.Symmetric
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Symmetric
 import TauCeti.Analysis.Calculus.Jet.Realization
 import TauCeti.Geometry.Manifold.ContMDiffMap.ExtChartAt
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+public import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Basic
+public import TauCeti.RingTheory.Derivation.DifferentialOperator
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 
 /-!
 # The top jet quotient of the vanishing ideal

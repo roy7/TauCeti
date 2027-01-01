@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.FreeGroup.Basic
-public import TauCeti.GroupTheory.Automorphism.Outer.Lift
+import TauCeti.GroupTheory.Automorphism.Outer.Lift
+public import TauCeti.GroupTheory.Automorphism.Outer.Basic
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Check: the outer action on `Rep(F₂, S₃)` lifts to `Hom(F₂, S₃)` as an action on sets

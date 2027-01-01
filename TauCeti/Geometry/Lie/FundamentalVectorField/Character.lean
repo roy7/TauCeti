@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.AutomaticSmoothness
+import TauCeti.Geometry.Lie.AutomaticSmoothness
 public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Character
 public import TauCeti.Geometry.Lie.FundamentalVectorField.Circle
 public import TauCeti.Topology.VectorBundle.Associated.Circle.Character
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The infinitesimal action on the line of a character

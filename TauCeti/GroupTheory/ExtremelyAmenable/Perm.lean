@@ -8,6 +8,9 @@ module
 public import TauCeti.GroupTheory.ExtremelyAmenable.Basic
 public import TauCeti.Topology.Algebra.Group.Perm
 import TauCeti.ModelTheory.RelationalConfiguration.BinRel
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Full permutation groups are not extremely amenable

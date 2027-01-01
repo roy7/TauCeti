@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Grassmannian.BaseChange
+import TauCeti.AlgebraicGeometry.Grassmannian.BaseChange
 public import TauCeti.AlgebraicGeometry.LocalModel.Naive.Basic
 
 import TauCeti.Algebra.Algebra.Tower
 import TauCeti.AlgebraicGeometry.Scheme.LiftEquiv
 import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
 
 /-!
 # Base change of naive local models

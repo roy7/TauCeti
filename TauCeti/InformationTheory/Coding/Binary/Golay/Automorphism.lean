@@ -6,8 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.GroupAction.Stabilizer.Chain
-public import TauCeti.InformationTheory.Coding.Binary.Automorphism
+import TauCeti.InformationTheory.Coding.Binary.Automorphism
 public import TauCeti.InformationTheory.Coding.Binary.Golay.Basic
+public import TauCeti.InformationTheory.Coding.Additive.Equivalence
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Permutation automorphisms and octad rigidity of the extended binary Golay code

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.OrientationLine.Basic
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedChainComplex
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Morse chain complex on orientation lines

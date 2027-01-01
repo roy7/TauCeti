@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
-public import TauCeti.RepresentationTheory.LinearCharacter.Basic
-public import TauCeti.RepresentationTheory.Pi.External
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.BasicInvariants.Permutation
+import TauCeti.RepresentationTheory.LinearCharacter.Basic
+import TauCeti.RepresentationTheory.Pi.External
+import TauCeti.RepresentationTheory.SymmetricAlgebra.BasicInvariants.Permutation
 import TauCeti.RepresentationTheory.SymmetricAlgebra.BasicInvariants.Diagonal
 import TauCeti.RepresentationTheory.SymmetricAlgebra.BasicInvariants.SignChanges
 

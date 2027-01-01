@@ -14,6 +14,8 @@ import TauCeti.Analysis.Complex.Poisson.Basic
 import TauCeti.Analysis.Complex.Poisson.InverseSquare
 import TauCeti.MeasureTheory.Integral.Circle.Prod
 import TauCeti.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Herglotz representations of analytic logarithms and logarithmic derivatives

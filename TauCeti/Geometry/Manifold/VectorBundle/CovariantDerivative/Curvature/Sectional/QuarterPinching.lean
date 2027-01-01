@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.QuarterPinching
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.FourTensor.Regularity
+import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.QuarterPinching
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.FourTensor.Regularity
 import TauCeti.Geometry.Manifold.IsManifold.Basic
+public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Isotropic.Basic
+public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Sectional
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.FourTensor.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # Pointwise quarter-pinched sectional curvature and the PIC2 cone on Riemannian manifolds

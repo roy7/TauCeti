@@ -9,9 +9,11 @@ public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import Mathlib.RepresentationTheory.Basic
 public import TauCeti.LinearAlgebra.CliffordAlgebra.HalfSpinor
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.EvenUnitary
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Kernel
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.EvenUnitary
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Kernel
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinC.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Basic
 
 /-!
 # The half-spin representations of `Spin(4)` and `Spinᶜ(4)`

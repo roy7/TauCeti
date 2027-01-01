@@ -14,6 +14,7 @@ import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import TauCeti.Analysis.InnerProductSpace.NormPow
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.MeasureTheory.Integral.Bochner.Convergence
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The coordinate ADM flux

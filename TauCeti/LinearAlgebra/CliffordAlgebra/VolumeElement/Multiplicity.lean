@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Eigenspace
-public import TauCeti.RingTheory.Morita.CentralIdempotent
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Eigenspace
+import TauCeti.RingTheory.Morita.CentralIdempotent
 -- Private: scalar-eigenvalue transport, center of `Module.End`, nondegeneracy of `-‖·‖²`,
 -- simplicity of the Clifford algebra and its even subalgebra, odd-even algebra splitting,
 -- zero-dimensional Clifford algebra equivalences, finite-dimensionality from surjective actions
@@ -23,6 +23,12 @@ import TauCeti.LinearAlgebra.CliffordAlgebra.Zero
 import TauCeti.LinearAlgebra.Dual.Lemmas
 import TauCeti.LinearAlgebra.Eigenspace.Anticommute
 import TauCeti.RingTheory.SimpleModule.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Complex
+public import TauCeti.RingTheory.Morita.ModuleEnd
+public import TauCeti.RingTheory.Idempotents.SquareRootOne
+import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
+import Mathlib.RingTheory.PicardGroup
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The two multiplicity spaces and two-factor evaluation of an odd-dimensional Clifford module

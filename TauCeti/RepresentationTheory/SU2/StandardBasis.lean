@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Lie.Orthogonal.CrossProduct
 public import TauCeti.Geometry.Lie.Subgroup.SpecialUnitary
 public import TauCeti.RepresentationTheory.SU2.Adjoint
+import Mathlib.Analysis.Normed.Algebra.MatrixExponential
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The Lie algebra of `SU(2)` in the basis `-iσₐ/2`

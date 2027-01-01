@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Projection
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Projection
 public import TauCeti.CategoryTheory.CosetPresheaf
 public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Basic
 
 /-!
 # The fppf quotient projection as a torsor

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.LinearEquiv
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Submersion
-public import TauCeti.Analysis.InnerProductSpace.ProdL2
+import TauCeti.Analysis.Distribution.LinearEquiv
+import TauCeti.Analysis.Distribution.WaveFrontSet.Submersion
+import TauCeti.Analysis.InnerProductSpace.ProdL2
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+public import TauCeti.Analysis.Distribution.Submersion
+public import TauCeti.Analysis.Distribution.WaveFrontSet.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pullback of distributions along the projection of a Euclidean product

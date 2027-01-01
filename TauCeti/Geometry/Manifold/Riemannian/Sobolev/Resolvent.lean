@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Variational.Spectrum
+import TauCeti.Analysis.InnerProductSpace.Variational.Spectrum
 public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Eigenspace
 import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Regularity.Basic
 

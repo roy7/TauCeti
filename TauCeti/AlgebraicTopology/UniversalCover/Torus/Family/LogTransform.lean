@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Algebra.Module.ZLattice.Family.LogGauge.DeformationRetract
 public import TauCeti.Algebra.Module.ZLattice.Family.PuncturedLoop
-public import TauCeti.AlgebraicTopology.FundamentalGroup.HomotopyEquiv
+import TauCeti.AlgebraicTopology.FundamentalGroup.HomotopyEquiv
 public import TauCeti.AlgebraicTopology.UniversalCover.Torus.Lattice
 import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+public import Mathlib.Analysis.Convex.Contractible
+public import TauCeti.Topology.Algebra.Module.Submodule
 
 /-!
 # The fundamental group of the cyclic quotient of a logarithmic transform

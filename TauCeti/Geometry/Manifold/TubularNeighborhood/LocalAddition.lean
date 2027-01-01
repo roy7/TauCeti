@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.FDeriv.NormalizeAtZero
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.LocalAddition
+import TauCeti.Analysis.Calculus.FDeriv.NormalizeAtZero
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.LocalAddition
 public import TauCeti.Geometry.Manifold.TubularNeighborhood.Euclidean
 import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 import TauCeti.Geometry.Manifold.TubularNeighborhood.NormalFrame
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The local addition adapted to a submanifold of a Euclidean space

@@ -5,10 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Separated
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.SerreDuality
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
-public import TauCeti.FieldTheory.FunctionField.Consequences.HighDegree
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.SerreDuality
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+import TauCeti.FieldTheory.FunctionField.Consequences.HighDegree
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Picard
+import TauCeti.FieldTheory.FunctionField.Differential.Dimension
+import TauCeti.AlgebraicGeometry.Scheme.FunctionField
+public import TauCeti.FieldTheory.FunctionField.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
+public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Cohomology of line bundles of high degree

@@ -11,6 +11,9 @@ public import Mathlib.RepresentationTheory.Basic
 public import Mathlib.Topology.Algebra.Group.Subgroup
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
 
 /-!
 # Matrix coefficients on subgroups of finite index

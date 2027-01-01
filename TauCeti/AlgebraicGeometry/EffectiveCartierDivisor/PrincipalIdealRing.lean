@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
 import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Effective Cartier divisors on the spectrum of a principal ideal domain

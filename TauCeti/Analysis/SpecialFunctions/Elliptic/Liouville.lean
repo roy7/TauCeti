@@ -7,13 +7,16 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Function
 public import Mathlib.Analysis.Meromorphic.Divisor
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Parallelogram.Boundary
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Parallelogram.Boundary
 import Mathlib.Analysis.Complex.Liouville
 import Mathlib.Analysis.Meromorphic.IsolatedZeros
 import Mathlib.Analysis.Meromorphic.RCLike
 import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
 import TauCeti.Analysis.Contour.Residue.ChangeOfVariables
 import TauCeti.Analysis.Meromorphic.NormalForm
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Parallelogram.Basic
+public import TauCeti.Analysis.Contour.Residue.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Liouville's first and second theorems for elliptic functions

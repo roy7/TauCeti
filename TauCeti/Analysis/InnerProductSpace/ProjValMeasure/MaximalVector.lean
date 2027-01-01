@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralSubspace
-public import TauCeti.MeasureTheory.Measure.Support.EssentialClosure
+import TauCeti.MeasureTheory.Measure.Support.EssentialClosure
 import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralType
+public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Null
 
 /-!
 # Maximal spectral vectors

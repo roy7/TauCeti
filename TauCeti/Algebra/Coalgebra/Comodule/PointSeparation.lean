@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Regular
-public import TauCeti.Algebra.Coalgebra.Subcoalgebra.Finite
-public import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Regular
+import TauCeti.Algebra.Coalgebra.Subcoalgebra.Finite
+import TauCeti.LinearAlgebra.TensorProduct.Basis
 import TauCeti.LinearAlgebra.Submodule.EqOn
+public import TauCeti.Algebra.Coalgebra.Subcoalgebra.RegularSubcomodule
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Adjoin
+public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
+public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
 
 /-!
 # Comodule actions separate points

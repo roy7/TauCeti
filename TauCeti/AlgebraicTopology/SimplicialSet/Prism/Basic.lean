@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.Monoidal
-public import TauCeti.AlgebraicTopology.SimplicialSet.Horn.Boundary
+import TauCeti.AlgebraicTopology.SimplicialSet.Horn.Boundary
 import TauCeti.CategoryTheory.Monoidal.Mono
 import TauCeti.CategoryTheory.Subfunctor.Pushout
+public import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
 
 /-!
 # Prisms

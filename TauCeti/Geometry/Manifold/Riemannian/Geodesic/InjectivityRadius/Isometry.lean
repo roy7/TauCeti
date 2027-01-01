@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Rescale
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Rescale
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
-public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Isometry
+import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Isometry
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Exponential
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Behavior of the injectivity radius under isometries and metric rescaling

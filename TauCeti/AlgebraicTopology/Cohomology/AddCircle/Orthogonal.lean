@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.AddCircle.Loop
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.CupPairing
+import TauCeti.AlgebraicTopology.Cohomology.AddCircle.Loop
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.CupPairing
 import TauCeti.AlgebraicTopology.Cohomology.AddCircle.Cap
+import TauCeti.AlgebraicTopology.Cohomology.AddCircle
+public import TauCeti.AlgebraicTopology.Singular.AddCircle
+public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
 
 /-!
 # Classes of `(ℝ / pℤ) × Y` detected by cup products with classes of `Y`

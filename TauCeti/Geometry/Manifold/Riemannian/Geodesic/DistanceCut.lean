@@ -9,8 +9,8 @@ public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 public import TauCeti.Geometry.Manifold.IsManifold.Pi
 public import TauCeti.Geometry.Manifold.RegularValue
 public import TauCeti.Geometry.Manifold.Corners.TransverseCut
-public import TauCeti.Geometry.Manifold.PullbackGroupoid
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Segment.Basic
+import TauCeti.Geometry.Manifold.PullbackGroupoid
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Segment.Basic
 public import TauCeti.Topology.MetricSpace.CyclicDistanceCut
 import TauCeti.Algebra.BigOperators.Finset.PartialSum
 import TauCeti.Analysis.InnerProductSpace.NormPow
@@ -19,6 +19,9 @@ import TauCeti.Geometry.Manifold.Measure.Differentiable
 import TauCeti.Geometry.Manifold.Sard.Basic
 import TauCeti.MeasureTheory.Measure.Haar.Disintegration
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Pi.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Generic cut-offs of the distance cut

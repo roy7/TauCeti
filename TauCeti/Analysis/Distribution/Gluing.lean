@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Distribution.Distribution
 public import TauCeti.Analysis.Distribution.Restriction
-public import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
+import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Distribution.TestFunction.Basic
 import TauCeti.Analysis.Distribution.TestFunction.Compact

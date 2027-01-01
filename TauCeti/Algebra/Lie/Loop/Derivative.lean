@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Lie.Loop.HahnModule
 public import TauCeti.RingTheory.LaurentSeries.HahnModuleDerivative
 -- Proof-only: the loop residue pairing on modes.
 import TauCeti.Algebra.Lie.Loop.Cocycle
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The derivative and residue pairing of the formal loop algebra

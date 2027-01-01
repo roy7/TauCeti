@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.ObjectProperty.Rejective
 import TauCeti.CategoryTheory.ObjectProperty.Approximation.FullSubcategory
 import TauCeti.CategoryTheory.ObjectProperty.Equivalence
+import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 
 /-!
 # Transport and restriction of rejective subcategories

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.TypeB.Root.Space
+import TauCeti.Algebra.Lie.Orthogonal.TypeB.Root.Space
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.Root.SumGenerators
 
 /-!

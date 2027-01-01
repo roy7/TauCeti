@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Serre.Circuit
+import TauCeti.Combinatorics.Graph.Serre.Circuit
 public import TauCeti.Combinatorics.Graph.Serre.CyclicallyReduced
 public import TauCeti.Combinatorics.PolygonalComplex.SurfaceModel
-public import TauCeti.Combinatorics.Quiver.StronglyConnectedComponent
+import TauCeti.Combinatorics.Quiver.StronglyConnectedComponent
 
 import Mathlib.Data.List.NodupEquivFin
 import TauCeti.Combinatorics.Graph.Serre.Card

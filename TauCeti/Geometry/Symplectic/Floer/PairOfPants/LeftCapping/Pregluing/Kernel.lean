@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.Kernel
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Pregluing.Coefficient
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Pregluing.Coefficient
 import TauCeti.Analysis.Fredholm.Criteria
 import TauCeti.Analysis.Normed.Operator.Surjective
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Gluing
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Kernel
 import TauCeti.Geometry.Symplectic.Floer.Translation.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Cylinder
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Coefficient
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.Index
 
 /-!
 # The kernel of the linearized operator on the capped surface pre-glued at its input end

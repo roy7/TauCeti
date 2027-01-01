@@ -5,7 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Incidence.EdgeSets
+import TauCeti.Combinatorics.Graph.Incidence.EdgeSets
+public import TauCeti.Combinatorics.Graph.Union
+public import TauCeti.Combinatorics.Graph.Incidence.Basic
 
 /-!
 # Counting internal and incident edges across a union

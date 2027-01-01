@@ -7,6 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.PiTensorProduct.Contraction
 public import TauCeti.RepresentationTheory.ClassicalGroups.BrauerGenerators.Symplectic.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Symplectic harmonic tensors

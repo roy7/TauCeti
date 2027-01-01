@@ -8,6 +8,9 @@ module
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
 import TauCeti.Combinatorics.Quiver.Path.OfFn
 import TauCeti.Combinatorics.SimpleGraph.CycleGraph
+import TauCeti.Data.Fin.Basic
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The cyclic orientation of a cycle graph

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AlgebraicSpace.OfPullback
-public import TauCeti.AlgebraicGeometry.Stack.Representable.Equivalence
-public import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe.Base
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.OfPullback
+import TauCeti.AlgebraicGeometry.Stack.Representable.Equivalence
+import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe.Base
+public import TauCeti.AlgebraicGeometry.Stack.Representable
+import TauCeti.CategoryTheory.Sites.Descent.Discrete.TwoFiberProduct
 
 /-!
 # Composites of morphisms representable by algebraic spaces

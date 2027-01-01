@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Filtered.Final
 public import Mathlib.CategoryTheory.Presentable.IsCardinalFiltered
 public import TauCeti.Order.Northcott.Comparison
-public import TauCeti.Order.Northcott.Prod
+import TauCeti.Order.Northcott.Prod
 
 import Mathlib.Data.Set.Countable
 import Mathlib.Logic.Encodable.Basic

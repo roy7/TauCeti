@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Bounds
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Bounds
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.NumberTheory.LSeries.Nonvanishing
 import TauCeti.Analysis.SpecialFunctions.ImproperIntegrals
@@ -14,6 +14,9 @@ import TauCeti.Analysis.SpecialFunctions.Pow.Deriv
 import TauCeti.NumberTheory.DirichletCharacter.Basic
 import TauCeti.NumberTheory.DirichletCharacter.IntervalSum
 import TauCeti.NumberTheory.Harmonic.Bounds
+import TauCeti.NumberTheory.DirichletCharacter.PartialSum
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
+import TauCeti.NumberTheory.LSeries.SumCoeff
 
 /-!
 # Derivative representations and near-one bounds for continued Dirichlet L-functions

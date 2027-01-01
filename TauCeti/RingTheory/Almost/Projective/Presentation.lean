@@ -11,6 +11,9 @@ import TauCeti.RingTheory.Almost.Finiteness.Presentation
 import TauCeti.Algebra.Module.Projective.Schanuel
 import TauCeti.RingTheory.Ideal.Idempotent.FG
 import TauCeti.RingTheory.Ideal.Operations
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Almost finite presentation of almost finite projective modules

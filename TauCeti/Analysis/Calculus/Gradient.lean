@@ -10,7 +10,7 @@ public import Mathlib.Analysis.Calculus.ContDiff.Comp
 public import Mathlib.Analysis.Calculus.FDeriv.Measurable
 public import Mathlib.Analysis.InnerProductSpace.Symmetric
 public import Mathlib.MeasureTheory.Function.LpSpace.Indicator
-public import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Topology.MetricSpace.Holder
 -- Private: the derivative sum and scalar rules, the symmetry of second derivatives, the norm of
 -- iterated gradients, the local Lipschitz property of `C¹` maps, the `PiLp` projection norm
 -- bounds and the `Lᵖ` postcomposition bounds are used only inside the proofs below.
@@ -28,6 +28,7 @@ import TauCeti.Analysis.Calculus.IteratedGradient.Multilinear
 import TauCeti.Analysis.Calculus.MeanValue.PolynomialGrowth
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+public import Mathlib.Topology.MetricSpace.Holder
 
 /-!
 # The gradient is an isometric conjugate-linear image of the Fréchet derivative

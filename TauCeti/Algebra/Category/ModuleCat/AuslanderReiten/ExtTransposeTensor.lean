@@ -8,9 +8,10 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
 public import Mathlib.Algebra.Category.ModuleCat.Projective
 public import TauCeti.Algebra.Category.ModuleCat.Algebra
-public import TauCeti.Algebra.Homology.Ext.Presentation
+import TauCeti.Algebra.Homology.Ext.Presentation
 public import TauCeti.Algebra.Module.AuslanderReiten.TensorCokernel
 import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Defect.Basic
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
 
 /-!
 # `Ext¹` as a tensor product with the transpose

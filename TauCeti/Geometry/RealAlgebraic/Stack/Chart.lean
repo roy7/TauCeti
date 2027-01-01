@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Stack.Invariant
+import TauCeti.Geometry.RealAlgebraic.Stack.Invariant
 public import TauCeti.Analysis.Analytic.Submanifold.Basic
+public import TauCeti.Geometry.RealAlgebraic.Stack.Delineation
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Global delineations from analytic chart coordinates

@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.SmallGrid.Homology
-public import TauCeti.KnotTheory.Grid.Stabilization.FullyBlocked.Homology
+import TauCeti.KnotTheory.Grid.SmallGrid.Homology
+import TauCeti.KnotTheory.Grid.Stabilization.FullyBlocked.Homology
+public import TauCeti.KnotTheory.Grid.SmallGrid.Gradings
+public import TauCeti.KnotTheory.Grid.Stabilization.Grading
+public import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.Bigraded
+public import TauCeti.Algebra.Bigraded.Stabilization
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The bigraded stabilization factor on small grids

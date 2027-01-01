@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Kernel.Span
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Prescription
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Kernel.Span
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Prescription
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.Prescription
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CrossedHom
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.ExponentSumKernel
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.DegreeOneForm
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.GradedClass
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The span statement and the graded functionals at `x₁² (x₁, x₂) x₃^{2^f} (x₃, x₄) ⋯`

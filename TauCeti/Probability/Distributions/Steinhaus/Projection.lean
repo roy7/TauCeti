@@ -9,6 +9,10 @@ public import TauCeti.Probability.Distributions.Steinhaus.PhaseLaw
 import TauCeti.MeasureTheory.Group.InvariantProbabilityMeasure
 import TauCeti.Probability.Distributions.Uniform.Sphere.AbsInner
 import TauCeti.Probability.Distributions.Uniform.Sphere.Circle
+import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Mean absolute projections of uniform phases

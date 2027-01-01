@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Subrepresentation
-public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
 -- Proof-only: the map from the representation induced from a stable submodule.
 import TauCeti.RepresentationTheory.Induction.Imprimitivity
+public import Mathlib.RepresentationTheory.Induced
+public import Mathlib.GroupTheory.Index
 
 /-!
 # Recognising a finite-dimensional induced representation

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Basic
 public import Mathlib.Analysis.Fourier.FourierTransform
 import TauCeti.Probability.Distributions.Cauchy.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Fourier multiplier of the upper half-plane Poisson kernel

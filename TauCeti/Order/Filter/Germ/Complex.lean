@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Filter.Germ.MvPolynomial
+import TauCeti.Order.Filter.Germ.MvPolynomial
 import TauCeti.Order.Filter.Germ.RingHom
 public import Mathlib.Analysis.Complex.Basic
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.RingTheory.Algebraic.Integral
 import Mathlib.RingTheory.Polynomial.IsIntegral
+import TauCeti.Order.Filter.Germ.Polynomial
+public import Mathlib.Order.Filter.Germ.Basic
+public import Mathlib.RingTheory.Algebraic.Defs
+public import Mathlib.Algebra.MvPolynomial.Eval
 
 /-!
 # Real polynomial relations for complex-valued germs

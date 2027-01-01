@@ -12,8 +12,13 @@ public import TauCeti.NumberTheory.LocalField.Units.Haar.Basic
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.BorelSpace
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Topology
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Topology
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Units
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
+public import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+public import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The normalized Haar measure on the finite ideles

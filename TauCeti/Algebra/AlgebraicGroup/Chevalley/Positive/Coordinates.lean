@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Positive.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.OrderedProduct
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.OrderedProduct
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.Collection.Basic
 import Mathlib.SetTheory.Cardinal.Finite
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Positive-root coordinates in Chevalley groups

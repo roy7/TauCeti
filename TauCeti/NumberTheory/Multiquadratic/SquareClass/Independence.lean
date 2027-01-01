@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Degree
+import TauCeti.NumberTheory.Multiquadratic.Degree
 public import TauCeti.FieldTheory.SquareClassGroup.Basic
 import TauCeti.Algebra.Group.Units.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Square-class independence as `ZMod 2`-linear independence

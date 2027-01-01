@@ -5,14 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
-public import TauCeti.Algebra.Coalgebra.Comodule.Transport
-public import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Basic
-public import TauCeti.LinearAlgebra.LinearMap.BaseChange
+import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
+import TauCeti.Algebra.Coalgebra.Comodule.Transport
+import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Basic
+import TauCeti.LinearAlgebra.LinearMap.BaseChange
 -- Non-public: `LinearMap.isBaseChange_baseChangeHom` and `IsBaseChange.liftBaseChange_injective`
 -- make the scalar-extension comparison on linear Hom injective, inside a proof.
 import TauCeti.LinearAlgebra.TensorProduct.Hom
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+public import TauCeti.Algebra.Coalgebra.Comodule.Dual
+public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
+import TauCeti.RingTheory.TensorProduct.Maps
 
 /-!
 # Linear Hom comodules

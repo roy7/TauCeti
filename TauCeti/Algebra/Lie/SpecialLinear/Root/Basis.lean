@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.GeneralLinear.Finrank
+import TauCeti.Algebra.Lie.GeneralLinear.Finrank
 public import TauCeti.Algebra.Lie.SpecialLinear.Diagonal
 public import Mathlib.Data.Nat.Dist
 public import Mathlib.LinearAlgebra.Pi
+import TauCeti.LinearAlgebra.Fin.PartialSums
 
 /-!
 # Signed root coordinates for the special linear Lie algebra

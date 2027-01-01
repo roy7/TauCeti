@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Basis
-public import TauCeti.Algebra.Lie.HighestWeight.FiniteDimensional
+import TauCeti.Algebra.Lie.HighestWeight.Basis
+import TauCeti.Algebra.Lie.HighestWeight.FiniteDimensional
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.HighestWeight
 public import Mathlib.Algebra.Module.Lattice.Full
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Orbit.HighestWeight
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Orbit.Weight
 import TauCeti.Algebra.Lie.UniversalEnveloping.Module
+public import TauCeti.Algebra.Lie.HighestWeight.Verma
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Basis
+public import Mathlib.Algebra.Lie.Basis.Base
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Integral lattices in rational highest-weight modules

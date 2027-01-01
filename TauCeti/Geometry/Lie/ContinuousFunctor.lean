@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.AutomaticSmoothness
-public import TauCeti.Geometry.Lie.Faithfulness
+import TauCeti.Geometry.Lie.Faithfulness
 import TauCeti.Geometry.Lie.Exponential.Generation
+public import TauCeti.Geometry.Lie.Functor
+import TauCeti.Geometry.Lie.Exponential.Classification
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Lie functor on continuous homomorphisms

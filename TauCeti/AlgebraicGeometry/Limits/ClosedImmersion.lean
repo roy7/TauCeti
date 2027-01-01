@@ -5,8 +5,8 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Limits.Finite.Basic
-public import TauCeti.AlgebraicGeometry.Limits.Finite.Presentation
+import TauCeti.AlgebraicGeometry.Limits.Finite.Basic
+import TauCeti.AlgebraicGeometry.Limits.Finite.Presentation
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Section
 
 import TauCeti.CategoryTheory.MorphismProperty.Limits
@@ -14,6 +14,12 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 import TauCeti.AlgebraicGeometry.Limits.Descent
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.FinitePresentation
 import TauCeti.AlgebraicGeometry.Pullback.Over
+import TauCeti.AlgebraicGeometry.Limits.BaseChange
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
+public import TauCeti.CategoryTheory.Comma.Over.Pullback
+public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Closed immersions at a finite stage

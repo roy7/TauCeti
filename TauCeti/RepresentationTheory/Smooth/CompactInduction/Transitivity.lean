@@ -9,8 +9,9 @@ public import Mathlib.Topology.Algebra.IsUniformGroup.DiscreteSubgroup
 public import TauCeti.RepresentationTheory.Coinduced.Precomp
 public import TauCeti.RepresentationTheory.Induction.Transitivity
 public import TauCeti.RepresentationTheory.Smooth.CompactInduction.AlgebraicInduction
-public import TauCeti.RepresentationTheory.Smooth.Res
+import TauCeti.RepresentationTheory.Smooth.Res
 import TauCeti.Topology.Algebra.Group.Quotient.SubgroupOf
+public import TauCeti.RepresentationTheory.Stabilizer
 
 /-!
 # Transitivity of compact induction

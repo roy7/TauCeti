@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.BackAndForth.Presentation
+import TauCeti.ModelTheory.BackAndForth.Presentation
 public import TauCeti.ModelTheory.Infinitary.QuantifierRank
 
 import TauCeti.ModelTheory.BackAndForth.Countable
 import TauCeti.ModelTheory.Syntax
+public import TauCeti.ModelTheory.BackAndForth.PotentialIso
+public import TauCeti.ModelTheory.BackAndForth.TupleSystem
 
 /-!
 # Infinitary equivalence and Karp's theorem

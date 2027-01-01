@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Fractional.Domain
-public import TauCeti.Analysis.Sobolev.Fractional.RealInterpolation
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.GlobalExtension
-public import TauCeti.Analysis.Sobolev.Trace.Extension
+import TauCeti.Analysis.Sobolev.Fractional.RealInterpolation
+import TauCeti.Analysis.Sobolev.LipschitzDomain.GlobalExtension
+import TauCeti.Analysis.Sobolev.Trace.Extension
 
 import TauCeti.Analysis.Sobolev.GraphStep.Coordinates
 import TauCeti.MeasureTheory.Measure.Restrict
+public import TauCeti.Analysis.Normed.Interpolation.RealMethod.Basic
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # `W^{1,p}` functions have fractional Sobolev regularity

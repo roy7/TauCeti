@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.CombinatorialMap.Rooted.InsertEdge
-public import TauCeti.Examples.Combinatorics.CombinatorialMap.SmallMaps
+import TauCeti.Combinatorics.CombinatorialMap.Rooted.InsertEdge
+import TauCeti.Examples.Combinatorics.CombinatorialMap.SmallMaps
 
 /-!
 # Examples of the insertion of an edge

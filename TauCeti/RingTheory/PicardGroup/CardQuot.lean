@@ -10,8 +10,8 @@ public import Mathlib.LinearAlgebra.TensorProduct.Quotient
 public import Mathlib.RingTheory.Flat.Basic
 public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 public import Mathlib.RingTheory.PicardGroup
-public import TauCeti.RingTheory.Finiteness.Cardinality
-public import TauCeti.RingTheory.Ideal.Norm.AbsNorm
+import TauCeti.RingTheory.Finiteness.Cardinality
+import TauCeti.RingTheory.Ideal.Norm.AbsNorm
 
 /-!
 # Lattice indices and tensor products with invertible modules

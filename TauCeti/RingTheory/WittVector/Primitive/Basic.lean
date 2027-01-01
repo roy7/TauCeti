@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Topology
-public import TauCeti.RingTheory.WittVector.Complete
-public import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
-public import TauCeti.RingTheory.WittVector.Units
+import TauCeti.RingTheory.AdicCompletion.Topology
+import TauCeti.RingTheory.WittVector.Complete
+import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
+import TauCeti.RingTheory.WittVector.Units
 
 import Mathlib.RingTheory.Ideal.Quotient.Nilpotent
 import TauCeti.RingTheory.Ideal.Span.Basic
+public import Mathlib.RingTheory.WittVector.Teichmuller
+public import Mathlib.RingTheory.WittVector.Domain
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+public import Mathlib.RingTheory.AdicCompletion.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Primitive and distinguished Witt vectors

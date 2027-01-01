@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Exact.Basic
+import TauCeti.Algebra.Exact.Basic
 public import TauCeti.FieldTheory.RatFunc.BalancedTriple.Basic
 import Mathlib.Algebra.FiveLemma
 import TauCeti.Algebra.Module.LocalizedModule.Submodule

@@ -9,6 +9,16 @@ public import TauCeti.AlgebraicTopology.Spectra.SmashPow
 public import TauCeti.CategoryTheory.Monoidal.DayConvolution.Module
 public import TauCeti.CategoryTheory.Monoidal.Mod.Closed
 public import TauCeti.CategoryTheory.Monoidal.Mod.Symmetric
+public import Mathlib.CategoryTheory.Monoidal.Mod
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import TauCeti.CategoryTheory.FiniteBijection.Shuffle
+import TauCeti.GroupTheory.Perm.Shuffle
+import TauCeti.CategoryTheory.Monoidal.DayConvolution.Closed
+import TauCeti.CategoryTheory.Monoidal.DayConvolution.Colimits
+import TauCeti.CategoryTheory.Monoidal.ExternalProduct.Colimits
+import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.Data.Int.Cast.Basic
 
 /-!
 # The sphere symmetric sequence and symmetric spectra

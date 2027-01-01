@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Pro.Const.Hom
+import TauCeti.CategoryTheory.Pro.Const.Hom
 public import TauCeti.CategoryTheory.Pro.Map
+import TauCeti.CategoryTheory.Pro.Hom
 
 /-!
 # Pro-objects of an under category

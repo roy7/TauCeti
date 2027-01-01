@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Broken.Comparison
+import TauCeti.Geometry.Manifold.Morse.Boundary.Broken.Comparison
 public import TauCeti.Geometry.Manifold.Morse.Boundary.TrajectoryOrientation
-public import TauCeti.LinearAlgebra.Orientation.Breaking
+import TauCeti.LinearAlgebra.Orientation.Breaking
 import TauCeti.Analysis.Normed.Module.Orientation
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The orientation of the spaces of trajectories near a broken trajectory

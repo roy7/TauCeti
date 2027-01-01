@@ -19,6 +19,8 @@ import TauCeti.Analysis.RCLike.OperatorNorm
 import TauCeti.Analysis.InnerProductSpace.Harmonic.Decay
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Potential
+import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # The interior gradient estimate for Poisson's equation in the plane

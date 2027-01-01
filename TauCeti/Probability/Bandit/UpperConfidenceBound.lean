@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Bandit.PrefixSum
+import TauCeti.Probability.Bandit.PrefixSum
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Probability.Moments.SubGamma
+public import TauCeti.Probability.Bandit.Stochastic
+public import Mathlib.Probability.Moments.SubGaussian
 
 /-!
 # The upper confidence bound policy

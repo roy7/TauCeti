@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.SmoothGoodCover.CircleBundle
-public import TauCeti.Topology.VectorBundle.Associated.Circle.FirstChernClass
+import TauCeti.Topology.VectorBundle.Associated.Circle.FirstChernClass
 import TauCeti.Topology.VectorBundle.Associated.Circle.Character
 import TauCeti.Topology.VectorBundle.Associated.Circle.Direction
 import TauCeti.Topology.VectorBundle.Orientation.Gysin
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.Topology.VectorBundle.Associated.Basic
+import TauCeti.Topology.VectorBundle.RestrictScalars
+public import TauCeti.Analysis.Complex.Circle.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Circle bundles over a compact manifold are classified by the first Chern class of their line

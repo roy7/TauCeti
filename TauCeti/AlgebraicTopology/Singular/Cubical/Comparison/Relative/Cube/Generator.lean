@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Face
-public import TauCeti.AlgebraicTopology.Disk.CubeBoundary
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.MayerVietoris
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Face
+import TauCeti.AlgebraicTopology.Disk.CubeBoundary
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.MayerVietoris
 import Mathlib.Tactic.NormNum
 import TauCeti.Algebra.Category.ModuleCat.Basic
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Pair
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # Calibrating the identity cube against the selected relative generator

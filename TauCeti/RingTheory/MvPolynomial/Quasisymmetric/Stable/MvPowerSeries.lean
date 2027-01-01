@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Algebra
-public import TauCeti.RingTheory.MvPowerSeries.Quasisymmetric
+import TauCeti.RingTheory.MvPowerSeries.Quasisymmetric
 import TauCeti.Data.Finsupp.Fin
 import TauCeti.RingTheory.MvPolynomial.OrderAt
 import TauCeti.RingTheory.MvPowerSeries.InitialSegment
 import TauCeti.RingTheory.MvPowerSeries.Rename
+import TauCeti.RingTheory.MvPowerSeries.Order
 
 /-!
 # The quasisymmetric functions as quasisymmetric power series

@@ -12,6 +12,8 @@ import Mathlib.Topology.Compactness.LocallyCompact
 import Mathlib.Topology.DenseEmbedding
 import TauCeti.Topology.Continuum
 import TauCeti.Topology.ConnectedComponents
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Extension across finite punctures

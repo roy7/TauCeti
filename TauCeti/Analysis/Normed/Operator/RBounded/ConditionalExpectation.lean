@@ -13,6 +13,9 @@ import TauCeti.Analysis.Normed.Module.RademacherSum.Embedding
 import TauCeti.Analysis.Normed.Module.UMD.Randomized.Stein
 import TauCeti.Order.Fin.Clamp
 import TauCeti.Probability.Process.Filtration.Comp
+import TauCeti.Probability.Distributions.Rademacher.Realization
+import TauCeti.Probability.RandomSums.Norm.Index
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # R-bounds of conditional expectations

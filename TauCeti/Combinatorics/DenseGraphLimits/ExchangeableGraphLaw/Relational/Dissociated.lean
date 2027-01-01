@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.DissociatedRepresentation
+import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.DissociatedRepresentation
 public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Relational.Basic
+public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Sampling
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # Dissociated exchangeable graph laws as dissociated relational laws

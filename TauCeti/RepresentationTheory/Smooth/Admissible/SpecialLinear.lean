@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Group.Matrix
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
 public import TauCeti.RepresentationTheory.Smooth.Admissible
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SpecialLinear
 import TauCeti.NumberTheory.LocalField.PowerSubgroup.Open
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Scalar
+public import Mathlib.NumberTheory.LocalField.Basic
 
 /-!
 # Restricting admissible representations from `GL n` to `SL n`

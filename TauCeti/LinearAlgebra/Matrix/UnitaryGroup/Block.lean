@@ -9,13 +9,14 @@ public import Mathlib.Data.Matrix.Block
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 public import Mathlib.LinearAlgebra.UnitaryGroup
 public import Mathlib.Logic.Equiv.Fin.Basic
-public import TauCeti.Algebra.Star.PartialIsometry
+import TauCeti.Algebra.Star.PartialIsometry
 public import TauCeti.Data.Fin.Sum
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
 import TauCeti.Data.Fin.Basic
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+public import Mathlib.Algebra.Star.PartialIsometry
 
 /-!
 # Block-diagonal embeddings of unitary, special unitary and special orthogonal groups

@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Lie.Subgroup.Torus
 public import TauCeti.Geometry.Lie.Subgroup.Weyl.Group
 import TauCeti.Geometry.Lie.Subgroup.Torus.Centralizer
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Faithful Weyl group actions

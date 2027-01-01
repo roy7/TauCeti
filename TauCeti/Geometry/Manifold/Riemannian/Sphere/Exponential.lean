@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Geodesic
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Polar.ConstantCurvature
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Geodesic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Polar.ConstantCurvature
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Compact
 import TauCeti.Geometry.Manifold.Riemannian.Sphere.Curvature
 import TauCeti.Analysis.InnerProductSpace.NormPow
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Polar.Jacobian
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The differential of the exponential map of the round sphere

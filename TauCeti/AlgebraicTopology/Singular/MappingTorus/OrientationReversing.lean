@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Data.ZMod.QuotientRing
 public import TauCeti.AlgebraicTopology.Singular.MappingTorus.BaseCircle
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # First homology of a mapping torus with monodromy acting by negation

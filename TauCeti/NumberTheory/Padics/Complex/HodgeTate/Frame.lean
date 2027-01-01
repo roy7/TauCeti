@@ -12,6 +12,9 @@ import Mathlib.LinearAlgebra.Dual.Basis
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 import TauCeti.LinearAlgebra.Basis.Semilinear
 import TauCeti.LinearAlgebra.PerfectPairing.Basis
+public import TauCeti.NumberTheory.Padics.AlgebraicClosure.Basic
+public import TauCeti.Topology.Algebra.UniformMulAction
+public import TauCeti.Topology.MetricSpace.IsometricSMul
 
 /-!
 # Hodge–Tate row and column frames and twisted dual pairings

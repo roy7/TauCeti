@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Conformal.Poincare.Geodesic
-public import TauCeti.Analysis.Convex.Segment.Basic
+import TauCeti.Analysis.Convex.Segment.Basic
+import TauCeti.Analysis.SpecialFunctions.Artanh
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Betweenness in the Poincaré disc: the hyperbolic geodesic is unique

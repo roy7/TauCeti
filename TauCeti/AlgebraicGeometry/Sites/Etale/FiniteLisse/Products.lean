@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Basic
 public import TauCeti.AlgebraicGeometry.Sites.Etale.ModuleSheaf
-public import TauCeti.CategoryTheory.Sites.LocallyConstant.FiniteProducts
+import TauCeti.CategoryTheory.Sites.LocallyConstant.FiniteProducts
+import TauCeti.CategoryTheory.Sites.Limits
 
 /-!
 # Finite products of finite lisse sheaves

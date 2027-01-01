@@ -8,13 +8,15 @@ module
 public import Mathlib.LinearAlgebra.Projectivization.Cardinality
 public import Mathlib.Topology.CWComplex.Classical.Finite
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
-public import TauCeti.Analysis.Normed.Module.Ball.Action
+import TauCeti.Analysis.Normed.Module.Ball.Action
 public import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
-public import TauCeti.Data.Fin.PartialProd
+import TauCeti.Data.Fin.PartialProd
 public import TauCeti.Topology.ComplexProjectiveSpace.Projectivization
 public import TauCeti.Topology.CWComplex.Classical.FiniteCWType
-public import TauCeti.Topology.CWComplex.Classical.Product
-public import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
+import TauCeti.Topology.CWComplex.Classical.Product
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
+import TauCeti.Topology.Algebra.Projectivization
+public import Mathlib.LinearAlgebra.Projectivization.Subspace
 
 /-!
 # The CW structure on complex projective space

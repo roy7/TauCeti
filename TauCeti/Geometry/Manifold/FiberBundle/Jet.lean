@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Jet.Equivalence
+import TauCeti.Analysis.Calculus.Jet.Equivalence
 public import TauCeti.Analysis.Calculus.Jet.Symmetric
-public import TauCeti.Geometry.Manifold.FiberBundle.Core
+import TauCeti.Geometry.Manifold.FiberBundle.Core
 public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Basic
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import TauCeti.Geometry.Manifold.FiberBundle.CoordChange
 import TauCeti.Topology.FiberBundle.Trivialization
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The bundle of `r`-jets of a fibre bundle

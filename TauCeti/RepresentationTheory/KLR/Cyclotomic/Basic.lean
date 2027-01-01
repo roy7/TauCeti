@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.KLR.Presentation
 public import Mathlib.RingTheory.TwoSidedIdeal.Operations
 public import Mathlib.RingTheory.TwoSidedIdeal.Kernel
 public import Mathlib.RingTheory.Congruence.Hom
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Cyclotomic quiver Hecke algebras

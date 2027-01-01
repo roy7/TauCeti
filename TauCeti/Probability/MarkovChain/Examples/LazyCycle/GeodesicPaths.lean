@@ -7,10 +7,13 @@ module
 
 public import TauCeti.Probability.MarkovChain.Comparison
 public import TauCeti.Probability.MarkovChain.Examples.LazyCycle
-public import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.Data.ZMod.Basic
 import TauCeti.Data.ZMod.FinEquiv
+import TauCeti.Data.List.Zip
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Geodesic paths on the lazy walk on the cycle

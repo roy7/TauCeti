@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.FreeAlgebra
+import TauCeti.LinearAlgebra.FreeAlgebra
 import Mathlib.Algebra.Algebra.Subalgebra.Lattice
 import TauCeti.Algebra.FreeAlgebra
+public import Mathlib.LinearAlgebra.FreeAlgebra
 
 /-!
 # Joint algebraic distributions

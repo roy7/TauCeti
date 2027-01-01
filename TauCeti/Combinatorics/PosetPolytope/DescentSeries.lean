@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.PPartition.OrderPolynomial
-public import TauCeti.Combinatorics.PosetPolytope.LatticePoints
+import TauCeti.Combinatorics.Enumerative.PPartition.OrderPolynomial
+import TauCeti.Combinatorics.PosetPolytope.LatticePoints
+public import TauCeti.Combinatorics.PosetPolytope.Basic
+public import TauCeti.Combinatorics.Enumerative.LinearExtension.Basic
+public import TauCeti.Combinatorics.Enumerative.Descent
+public import Mathlib.RingTheory.PowerSeries.Basic
+public import Mathlib.Tactic.Continuity
+public import Mathlib.Data.Set.Card
+public import Mathlib.Data.Fintype.Perm
 
 /-!
 # The descent series of the order and chain polytopes

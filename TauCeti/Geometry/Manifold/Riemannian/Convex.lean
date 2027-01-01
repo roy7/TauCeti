@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiff.Subtype
-public import TauCeti.Geometry.Manifold.Riemannian.PathELength
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import TauCeti.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
+public import TauCeti.Analysis.Convex.Segment.Basic
 
 /-!
 # The Riemannian distance on inner product spaces and their convex open subsets

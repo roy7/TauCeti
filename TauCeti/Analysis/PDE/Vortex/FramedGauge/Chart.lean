@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.IsManifold.Basic
-public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Exponential
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.Exponential
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Topology
 public import TauCeti.Analysis.Sobolev.BesselPotential.Real
 

@@ -8,6 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Polynomial.SchubertClosure
 public import TauCeti.RingTheory.AffineGrassmannian.Polynomial.RestrictScalars
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.WeilRestriction.GrassmannianOrbit
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Restriction of scalars for polynomial Schubert closures

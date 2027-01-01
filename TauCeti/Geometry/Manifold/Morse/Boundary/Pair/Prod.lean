@@ -7,8 +7,13 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Sign
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Prod.Integral
-public import TauCeti.Geometry.Manifold.Morse.Stable.Pair.Prod
+import TauCeti.Geometry.Manifold.Morse.Stable.Pair.Prod
 import TauCeti.Algebra.BigOperators.Finprod
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.LinearAlgebra.DirectSum.Finsupp
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Signed pair counts of a product manifold

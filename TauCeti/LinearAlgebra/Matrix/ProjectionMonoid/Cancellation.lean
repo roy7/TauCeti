@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.KZero
+public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Basic
+public import Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup
 
 /-!
 # Projection cancellation

@@ -11,6 +11,8 @@ public import Mathlib.Probability.Moments.Variance
 import TauCeti.Analysis.Matrix.PartialCorrelation.Powers
 import TauCeti.Probability.Distributions.Beta.Symmetric
 import Mathlib.MeasureTheory.Integral.Pi
+import TauCeti.Probability.Distributions.Beta.Square
+import TauCeti.Probability.Distributions.Beta.Basic
 
 /-!
 # Entry variances in the independent partial-correlation construction

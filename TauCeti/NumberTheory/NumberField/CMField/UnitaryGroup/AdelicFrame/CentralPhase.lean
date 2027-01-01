@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.RationalMatrices
+import TauCeti.NumberTheory.NumberField.Global.Adeles.RationalMatrices
 import TauCeti.Data.Matrix.Basic
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The central character of a rational frame

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Colimit.DirectLimit
-public import TauCeti.Algebra.Colimit.CommonStage
+import TauCeti.Algebra.Colimit.CommonStage
 public import Mathlib.Algebra.Ring.Idempotent
 import Mathlib.Data.Fintype.Order
 

@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Basic
 public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.On
 public import Mathlib.Topology.LocallyConstant.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The homology class of a continuous family of loops is locally constant

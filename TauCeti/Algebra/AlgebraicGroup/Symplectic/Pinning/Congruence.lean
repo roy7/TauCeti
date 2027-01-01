@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Congruence.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Pinning.Isomorphism
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Pinning.Basic
+import TauCeti.Algebra.AlgebraicGroup.Pinning.Isomorphism
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.Pinning.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.Over
+public import TauCeti.Algebra.AlgebraicGroup.Pinning.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The symplectic group of another Gram matrix

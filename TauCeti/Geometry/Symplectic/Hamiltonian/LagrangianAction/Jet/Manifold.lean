@@ -5,11 +5,14 @@ Authors: Bora Basa
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.LagrangianAction.Jet.Covariance
+import TauCeti.Geometry.Symplectic.Hamiltonian.LagrangianAction.Jet.Covariance
 public import TauCeti.Geometry.Symplectic.Hamiltonian.LagrangianAction.LocalLagrangian
 public import TauCeti.Geometry.Symplectic.Hamiltonian.LagrangianAction.FirstVariation
 import TauCeti.Analysis.Calculus.ContDiff.Differentiable
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
+public import TauCeti.Geometry.Symplectic.Hamiltonian.LagrangianAction.Jet.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Reading the Euler covector in a smooth chart

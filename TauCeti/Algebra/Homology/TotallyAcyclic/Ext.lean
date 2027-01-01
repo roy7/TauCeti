@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.TotallyAcyclic.Projective
-public import TauCeti.Algebra.Homology.Ext.Presentation
+import TauCeti.Algebra.Homology.TotallyAcyclic.Projective
+import TauCeti.Algebra.Homology.Ext.Presentation
+public import TauCeti.Algebra.Homology.TotallyAcyclic.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Gorenstein-projective modules have no higher extensions by projectives

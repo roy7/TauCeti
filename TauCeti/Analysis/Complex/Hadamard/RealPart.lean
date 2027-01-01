@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Hadamard.OrderOne
+import TauCeti.Analysis.Complex.Hadamard.OrderOne
 
 import TauCeti.Analysis.Calculus.LogDeriv.Symmetry
 import TauCeti.Analysis.Complex.Basic
 import TauCeti.Analysis.Meromorphic.Conj
 import TauCeti.Analysis.Complex.GrowthOrder.Zero.Summability
 import TauCeti.Analysis.Meromorphic.Divisor
+public import TauCeti.Analysis.Complex.GrowthOrder
+public import Mathlib.Analysis.Meromorphic.Divisor
+import Mathlib.Analysis.Convex.Contractible
 
 /-!
 # Real-part cancellation in Hadamard expansions under functional symmetry

@@ -5,12 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Levi.Reductive
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Levi.Kernel
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Unipotent.Geometry
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Unipotent.Pointwise
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Levi.Reductive
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Levi.Kernel
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Unipotent.Geometry
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Unipotent.Pointwise
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.UnipotentRadical
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Reductive.Quotient
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Reductive.Quotient
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Normal
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Unipotent radicals of weight parabolics

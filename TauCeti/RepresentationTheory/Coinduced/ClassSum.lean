@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Basic
 public import TauCeti.GroupTheory.DoubleCoset.ClassSum
-public import TauCeti.RepresentationTheory.Coinduced.Level
+import TauCeti.RepresentationTheory.Coinduced.Level
 public import TauCeti.RepresentationTheory.InvariantForm.Hermitian
 import TauCeti.RepresentationTheory.Coinduced.Pairing
+import TauCeti.RepresentationTheory.Coinduced
+public import TauCeti.RepresentationTheory.WeightSpace
+public import Mathlib.RepresentationTheory.Coinduced
 
 /-!
 # The class-sum inner product on coinduced character levels

@@ -7,10 +7,11 @@ module
 
 import TauCeti.Analysis.InnerProductSpace.Reflection
 public import TauCeti.Geometry.Diffeomorphism.Sphere
-public import TauCeti.Geometry.Manifold.Instances.Sphere.IntUnitsAction
+import TauCeti.Geometry.Manifold.Instances.Sphere.IntUnitsAction
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+public import TauCeti.Analysis.Normed.Module.Ball.IntUnitsAction
 
 /-!
 # Riemannian isometries of the round sphere

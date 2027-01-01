@@ -16,6 +16,7 @@ import TauCeti.Data.Finsupp.MonomialOrder.Basic
 import TauCeti.LinearAlgebra.Eigenspace.Lmul
 import TauCeti.LinearAlgebra.QuadraticForm.Signature
 import TauCeti.RingTheory.MvPolynomial.ZeroLocus
+import TauCeti.RingTheory.MvPolynomial.MonomialOrder
 
 /-!
 # Ideals with infinite-dimensional quotient

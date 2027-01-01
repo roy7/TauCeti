@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Topology.LocallyConstant.Distribution.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Smooth.LocallyConstant
+public import Mathlib.Topology.Spectral.Prespectral
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Smooth locally constant distributions

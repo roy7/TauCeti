@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Sobolev.BesselPotential
+import TauCeti.Geometry.Manifold.Sobolev.BesselPotential
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Chart readings of sections in `H^{σ,p}` and the `L²` Sobolev space of a bundle

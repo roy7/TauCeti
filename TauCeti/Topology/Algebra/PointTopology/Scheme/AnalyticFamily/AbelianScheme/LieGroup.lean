@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.AbelianScheme.Tangent.Comparison
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Uniformization.LieGroup
+import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Uniformization.LieGroup
+public import TauCeti.Geometry.Manifold.Algebra.Quotient
 
 /-!
 # The complex Lie group of a complex abelian scheme

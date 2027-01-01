@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Topology.Algebra.RestrictedProduct.Away.Decomposition
 public import TauCeti.Topology.Algebra.RestrictedProduct.Sum
-public import TauCeti.Topology.Algebra.RestrictedProduct.TopologicalSpace
+import TauCeti.Topology.Algebra.RestrictedProduct.TopologicalSpace
 public import Mathlib.NumberTheory.Real.Irrational
 public import Mathlib.Topology.Instances.Rat
 

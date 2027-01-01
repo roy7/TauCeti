@@ -7,8 +7,10 @@ module
 
 public import Mathlib.CategoryTheory.Idempotents.Basic
 public import Mathlib.CategoryTheory.Preadditive.Biproducts
-public import TauCeti.CategoryTheory.AlmostSplit.Irreducible.Basic
+import TauCeti.CategoryTheory.AlmostSplit.Irreducible.Basic
 import TauCeti.CategoryTheory.Idempotents.Split
+public import TauCeti.CategoryTheory.AlmostSplit.Basic
+public import TauCeti.CategoryTheory.Minimal
 
 /-!
 # Irreducible morphisms as components of minimal almost split morphisms

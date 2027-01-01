@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.MongeAmpere.Dirichlet.Envelope
+import TauCeti.Analysis.Convex.MongeAmpere.Dirichlet.Envelope
 import TauCeti.Analysis.Convex.Continuous
 import TauCeti.Analysis.Convex.Gauge.Basic
 import TauCeti.Analysis.Convex.Gauge.Translate
@@ -18,6 +18,9 @@ import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric.FiniteNet
 import TauCeti.Topology.ContinuousMap.Ascoli
 import TauCeti.Topology.MetricSpace.Bounded
+public import TauCeti.Analysis.Convex.MongeAmpere.Basic
+import TauCeti.Analysis.Convex.Function.Topology
+import TauCeti.Topology.Algebra.Group.Neighborhood
 
 /-!
 # Existence for the Monge–Ampère Dirichlet problem

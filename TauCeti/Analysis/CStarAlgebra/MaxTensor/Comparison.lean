@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.MaxTensor.Norm
-public import TauCeti.Analysis.CStarAlgebra.Completion
-public import TauCeti.Analysis.Normed.Ring.Completion
+import TauCeti.Analysis.CStarAlgebra.Completion
+import TauCeti.Analysis.Normed.Ring.Completion
 import TauCeti.Analysis.CStarAlgebra.MaxTensor.Map
+import TauCeti.Analysis.CStarAlgebra.Representation.GNS
+import Mathlib.Analysis.CStarAlgebra.Hom
 
 /-!
 # C*-norms on the tensor product of unital C*-algebras are bounded by the maximal norm

@@ -12,6 +12,8 @@ public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Basic
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The weight-`k` automorphy sheaf on the compactified quotient

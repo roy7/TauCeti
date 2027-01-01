@@ -11,6 +11,7 @@ public import TauCeti.Analysis.PDE.HeatKernel.Basic
 import TauCeti.Analysis.Normed.Group.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 
 /-!
 # Gaussian bounds for the heat kernel and its derivatives

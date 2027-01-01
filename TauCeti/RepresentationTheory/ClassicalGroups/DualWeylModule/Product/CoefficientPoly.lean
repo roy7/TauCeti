@@ -9,7 +9,7 @@ public import Mathlib.LinearAlgebra.Matrix.SesquilinearForm
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Rep
 public import TauCeti.RingTheory.MvPolynomial.JetPairing.Basic
 public import TauCeti.RingTheory.MvPolynomial.LinearSubst
-public import TauCeti.RingTheory.MvPolynomial.Rescale
+import TauCeti.RingTheory.MvPolynomial.Rescale
 import TauCeti.Data.Finsupp.Weight
 
 /-!

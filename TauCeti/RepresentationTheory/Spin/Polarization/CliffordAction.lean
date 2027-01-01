@@ -11,6 +11,7 @@ import TauCeti.LinearAlgebra.CliffordAlgebra.Contraction
 import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The spinor module of a polarized quadratic space

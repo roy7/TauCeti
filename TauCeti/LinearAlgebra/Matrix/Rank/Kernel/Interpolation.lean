@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Rank.Kernel.Row
+import TauCeti.LinearAlgebra.Matrix.Rank.Kernel.Row
 import TauCeti.LinearAlgebra.LinearMap.Fiber
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.Data.Matrix.Mul
+public import Mathlib.LinearAlgebra.Quotient.Defs
 
 /-!
 # Interpolation subject to linear constraints

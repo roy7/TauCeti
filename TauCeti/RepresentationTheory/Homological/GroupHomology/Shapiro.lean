@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RepresentationTheory.Homological.GroupHomology.Functoriality
 public import Mathlib.RepresentationTheory.Homological.GroupHomology.Shapiro
-public import TauCeti.RepresentationTheory.Homological.Resolution
+import TauCeti.RepresentationTheory.Homological.Resolution
 
 /-!
 # The inverse of Shapiro's isomorphism in homology is the corestriction of the unit

@@ -10,6 +10,9 @@ import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.OptimalTransport.Brenier
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Pushforward
+import TauCeti.MeasureTheory.OptimalTransport.Cost.Quadratic
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The strong Wasserstein subdifferential

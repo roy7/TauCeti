@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.AdicCompletion.DerivedComplete
 public import TauCeti.RingTheory.Prismatic.Flat.Basic
 import TauCeti.RingTheory.AdicCompletion.DerivedComplete.CompletelyFlat
 import TauCeti.RingTheory.Prismatic.Bounded
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Flat maps out of bounded prisms

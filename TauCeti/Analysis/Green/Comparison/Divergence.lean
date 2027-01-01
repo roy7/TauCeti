@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.RectangleComparison
-public import TauCeti.LinearAlgebra.Trace.Complex
+import TauCeti.Analysis.Green.RectangleComparison
+import TauCeti.LinearAlgebra.Trace.Complex
+public import TauCeti.Analysis.Green.Division.Rectangle
+import Mathlib.Analysis.Calculus.ContDiff.Comp
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # Rectangle flux and the existing Euclidean divergence theorem

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.ApproximateUnitaryEquivalence.Sequential
-public import TauCeti.Analysis.CStarAlgebra.PointNorm
+import TauCeti.Analysis.CStarAlgebra.ApproximateUnitaryEquivalence.Sequential
+import TauCeti.Analysis.CStarAlgebra.PointNorm
+public import TauCeti.Analysis.CStarAlgebra.ApproximateUnitaryEquivalence.Basic
+public import TauCeti.Topology.Algebra.PointwiseTopology.StarAlgHom
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Unitary orbits in the point-norm topology

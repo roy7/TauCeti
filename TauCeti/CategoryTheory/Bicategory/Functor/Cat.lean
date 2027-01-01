@@ -8,8 +8,9 @@ module
 public import Mathlib.CategoryTheory.Bicategory.Functor.Cat
 public import Mathlib.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
 public import Mathlib.CategoryTheory.Bicategory.Strict.Pseudofunctor
-public import TauCeti.CategoryTheory.Center.Basic
+import TauCeti.CategoryTheory.Center.Basic
 import TauCeti.CategoryTheory.Iso.HEq
+public import Mathlib.CategoryTheory.Center.Basic
 
 /-!
 # Components of the comparison isomorphisms of `Cat`-valued pseudofunctors

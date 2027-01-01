@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Stable.Embedding
+import TauCeti.Geometry.Manifold.Morse.Stable.Embedding
 public import TauCeti.Geometry.Manifold.Morse.Stable.Frame
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Local.Basic
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The parametrization of the unstable manifold by the negative coordinates

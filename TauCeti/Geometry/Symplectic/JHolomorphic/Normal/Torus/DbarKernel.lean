@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Operator
 import TauCeti.Analysis.Complex.QuasiPeriodic.Basic
 import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The kernels of the twisted `∂bar`-operators of a torus

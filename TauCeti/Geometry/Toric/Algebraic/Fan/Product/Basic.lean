@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Product
+import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Product
 public import TauCeti.Geometry.Toric.Algebraic.Regular
+public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Basic
 
 /-!
 # Products of finite toric fans

@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Analysis.PDE.Incompressible.Density
 public import TauCeti.Analysis.PDE.Incompressible.LerayRegularization.Basic
-public import TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic
+import TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic
 import TauCeti.MeasureTheory.Function.Lp.Holder
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Convergence of Leray's regularized convective term

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CommutativeAlgebra.MatrixFactorization.BaseChange.Projective
-public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Stable
+import TauCeti.CommutativeAlgebra.MatrixFactorization.BaseChange.Projective
+import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Stable
 public import TauCeti.Algebra.Homology.GorensteinProjective.Frobenius
 public import TauCeti.Algebra.Homology.Periodic.Unfold
+import TauCeti.CommutativeAlgebra.MatrixFactorization.BaseChange.Homotopy
+public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Basic
+public import TauCeti.CommutativeAlgebra.MatrixFactorization.BaseChange.Basic
+public import TauCeti.CategoryTheory.Exact.Stable.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
 
 /-!
 # Cokernels of matrix factorizations are Gorenstein-projective

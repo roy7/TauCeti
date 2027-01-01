@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
+import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
 public import TauCeti.Topology.VectorBundle.SphereBundle.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The sphere bundle below the rank

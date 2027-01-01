@@ -9,6 +9,10 @@ import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.ExternalTensor
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.ExternalTensor
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.RecoverTensorCoaction
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Corestrict
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Natural tensor coactions are corestricted external tensor products

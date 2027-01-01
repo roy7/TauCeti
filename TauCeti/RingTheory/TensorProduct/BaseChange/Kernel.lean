@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
 import TauCeti.LinearAlgebra.TensorProduct.Kernel
+public import Mathlib.RingTheory.IsTensorProduct
 
 /-!
 # Kernels of base changes of a surjection

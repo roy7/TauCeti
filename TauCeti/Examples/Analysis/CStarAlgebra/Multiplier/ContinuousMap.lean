@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Multiplier.ZeroAtInfty.ContinuousMap
-public import TauCeti.Topology.Maps.IsEmpty
-public import TauCeti.Topology.Order.Interval.LocallyCompact
+import TauCeti.Topology.Maps.IsEmpty
+import TauCeti.Topology.Order.Interval.LocallyCompact
 
 /-!
 # Multiplier morphisms induced by continuous maps

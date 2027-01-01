@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.LinearMap
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
-public import TauCeti.Analysis.Calculus.GraphFlattening.Direction
+import TauCeti.Analysis.Calculus.GraphFlattening.Direction
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Calculus.FDeriv.Hyperplane
 import TauCeti.Analysis.Sobolev.Trace.Reflection.HalfSpace
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Differentiability and extension up to a graph

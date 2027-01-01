@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.MinimumCut.Graph
+import TauCeti.Combinatorics.Network.MinimumCut.Graph
+public import TauCeti.Combinatorics.Network.MinimumCut.CutTree
+import TauCeti.Combinatorics.Graph.Connectivity.Menger.CutValue
+public import TauCeti.Combinatorics.SimpleGraph.Connectivity.PairCutCapacity
 
 /-!
 # Cut trees for finite simple graphs

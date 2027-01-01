@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Laguerre.Rodrigues
+import TauCeti.Analysis.SpecialFunctions.Laguerre.Rodrigues
 import TauCeti.Analysis.SpecialFunctions.PolynomialExp
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 import Mathlib.Topology.Algebra.Polynomial
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Boundary terms in the Laguerre Rodrigues formula

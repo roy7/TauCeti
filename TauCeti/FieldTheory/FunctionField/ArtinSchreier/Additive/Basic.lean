@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.ArtinSchreier.Additive
+import TauCeti.FieldTheory.ArtinSchreier.Additive
 public import TauCeti.FieldTheory.FunctionField.Basic
 public import TauCeti.FieldTheory.FunctionField.Place.Basic
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Unramified
 import TauCeti.FieldTheory.FunctionField.Place.Extension.ArtinSchreier.Additive
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
+public import TauCeti.Algebra.Polynomial.AdditivePolynomial
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Elementary abelian Artin–Schreier extensions of function fields

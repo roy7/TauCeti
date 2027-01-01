@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.ResidueDegree
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.ResidueDegree
 public import TauCeti.NumberTheory.Chebotarev.PrimeCounting.VonMangoldt
+public import TauCeti.NumberTheory.NumberField.ResidueDegree
 
 /-!
 # Negligible terms in Frobenius prime counting

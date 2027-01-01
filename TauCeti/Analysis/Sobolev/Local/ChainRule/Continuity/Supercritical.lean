@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Sobolev.Local.Norm
 import TauCeti.Analysis.Sobolev.Local.ChainRule.Bound.Supercritical
 import TauCeti.Analysis.Sobolev.Local.SobolevEmbedding
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # Continuity of composition in the supercritical Sobolev range

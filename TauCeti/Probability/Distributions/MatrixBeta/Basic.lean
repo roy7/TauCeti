@@ -8,6 +8,7 @@ module
 public import Mathlib.Probability.HasLaw
 public import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.Beta
 import TauCeti.MeasureTheory.Measure.Prod.Map
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The matrix Beta law of the ratio of two matrix Gamma variables

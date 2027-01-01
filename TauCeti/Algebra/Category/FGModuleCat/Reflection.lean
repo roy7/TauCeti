@@ -10,6 +10,8 @@ public import TauCeti.CategoryTheory.Comma.Reflection.Adjunction
 public import TauCeti.CategoryTheory.Preadditive.Indecomposable
 import TauCeti.CategoryTheory.Skeletal.Option
 import Mathlib.Logic.Equiv.Option
+import TauCeti.CategoryTheory.Skeletal
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Reflection on all indecomposable classes

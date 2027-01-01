@@ -9,8 +9,8 @@ import Mathlib.Algebra.Category.ModuleCat.Presheaf.EpiMono
 import TauCeti.AlgebraicGeometry.Modules.GenericSections
 import TauCeti.AlgebraicGeometry.Modules.Sections
 public import TauCeti.AlgebraicGeometry.LineBundle.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.LocalTriviality
-public import TauCeti.AlgebraicGeometry.Modules.RationalFunctions
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.LocalTriviality
+import TauCeti.AlgebraicGeometry.Modules.RationalFunctions
 public import TauCeti.AlgebraicGeometry.Modules.RationalFunctions.GenericStalk
 
 /-!

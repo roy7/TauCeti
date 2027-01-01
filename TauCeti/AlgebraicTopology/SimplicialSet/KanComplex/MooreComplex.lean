@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ModuleCat.Basic
-public import TauCeti.AlgebraicTopology.DoldKan.ModuleCat
+import TauCeti.AlgebraicTopology.DoldKan.ModuleCat
 public import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex.HomotopyGroup
 public import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex.SimplicialGroup.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.ProdStdSimplex.One
+public import Mathlib.AlgebraicTopology.AlternatingFaceMapComplex
 
 /-!
 # Homotopy groups of simplicial modules

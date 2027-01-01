@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Complex
-public import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Positivity
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Complex
-public import TauCeti.LinearAlgebra.Matrix.SesquilinearForm
+import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Positivity
+import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Complex
+import TauCeti.LinearAlgebra.Matrix.SesquilinearForm
 import TauCeti.LinearAlgebra.CliffordAlgebra.OrthonormalBasis
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalBasis
+public import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Basic
 
 /-!
 # Spinor traces and the Hilbert–Schmidt pairing

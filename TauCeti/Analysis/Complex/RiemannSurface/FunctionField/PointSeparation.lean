@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.RiemannRoch
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Generator
+import TauCeti.Analysis.Complex.RiemannSurface.Divisor.RiemannRoch
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Generator
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Order
 public import TauCeti.FieldTheory.FunctionField.Basic
 import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Meromorphic
@@ -14,6 +14,9 @@ import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Divisor
 import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Separation
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Transcendental
 import TauCeti.FieldTheory.RatFunc.Transcendental
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Degree
+public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Comap
+public import TauCeti.Analysis.Complex.RiemannSurface.RationalFunction
 
 /-!
 # Meromorphic functions with a single pole, and point separation

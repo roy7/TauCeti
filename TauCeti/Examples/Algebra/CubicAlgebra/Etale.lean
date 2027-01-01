@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.FieldTheory.RatFunc.AsPolynomial
-public import TauCeti.Algebra.CubicAlgebra.Etale
+import TauCeti.Algebra.CubicAlgebra.Etale
 import TauCeti.Algebra.CubicAlgebra.Domain
 import TauCeti.Algebra.Polynomial.Cubic.BinaryForm
 import TauCeti.FieldTheory.RatFunc.Valuation
+public import TauCeti.Algebra.CubicAlgebra.Basic
+public import Mathlib.RingTheory.Etale.Basic
 
 /-!
 # Checks for the étale criterion for cubic algebras

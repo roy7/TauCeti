@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.CharP.Lemmas
-public import TauCeti.FieldTheory.Kummer.Character
-public import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Basic
-public import TauCeti.NumberTheory.LocalField.Uniformizer
-public import TauCeti.NumberTheory.LocalField.Units.Decomposition
+import TauCeti.FieldTheory.Kummer.Character
+import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Basic
+import TauCeti.NumberTheory.LocalField.Uniformizer
+import TauCeti.NumberTheory.LocalField.Units.Decomposition
 public import TauCeti.NumberTheory.LocalField.WildInertia.Basic
 public import TauCeti.RingTheory.RootsOfUnity.TateModule
 import TauCeti.NumberTheory.LocalField.RootsOfUnity.AlgebraicClosure
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+public import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The tame character of the inertia group

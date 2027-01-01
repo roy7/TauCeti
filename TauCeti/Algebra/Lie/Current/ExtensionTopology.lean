@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Current.CentralExtension
-public import TauCeti.Algebra.Lie.Current.ContinuousCohomology
+import TauCeti.Algebra.Lie.Current.CentralExtension
+import TauCeti.Algebra.Lie.Current.ContinuousCohomology
 public import TauCeti.Algebra.Lie.Current.CoordinateAction
-public import TauCeti.Algebra.Lie.Extension.Topology
+import TauCeti.Algebra.Lie.Extension.Topology
 
 /-!
 # The residue central extension as a topological Lie algebra

@@ -9,6 +9,7 @@ public import TauCeti.Probability.Determinantal.PointProcess
 public import TauCeti.Probability.RandomMeasure.FactorialMoment
 import TauCeti.Analysis.Matrix.MeasurableSpace
 import TauCeti.MeasureTheory.Measure.PointMeasure.Factorial
+import TauCeti.Probability.Determinantal.Kernel.Integral
 
 /-!
 # Determinantal point processes through their correlation functions

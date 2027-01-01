@@ -8,6 +8,8 @@ module
 public import Mathlib.Algebra.Module.LinearMap.Defs
 public import TauCeti.Algebra.Polynomial.AdditivePolynomial
 import TauCeti.FieldTheory.Finite.Card
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Polynomials that are linear over a ring of scalars

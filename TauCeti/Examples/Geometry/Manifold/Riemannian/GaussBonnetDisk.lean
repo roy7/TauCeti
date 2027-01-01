@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Curve.GeodesicCurvature.Euclidean
+import TauCeti.Geometry.Manifold.Riemannian.Curve.GeodesicCurvature.Euclidean
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.VectorSpace
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.VectorSpace
+public import TauCeti.Geometry.Manifold.Riemannian.Curve.GeodesicCurvature
+import TauCeti.Geometry.Manifold.MFDeriv.Curve.Circle
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
 
 /-!
 # Gauss–Bonnet for disks in the Euclidean plane

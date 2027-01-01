@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Billiard.ConvexTable.NegCosCoordinates
-public import TauCeti.Dynamics.Billiard.ConvexTable.Exit
+import TauCeti.Dynamics.Billiard.ConvexTable.Exit
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.InverseDeriv
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.NegCos
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The billiard map in the coordinates `(s, y)`: checks

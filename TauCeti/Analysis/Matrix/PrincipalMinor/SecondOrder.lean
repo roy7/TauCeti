@@ -13,6 +13,7 @@ import Mathlib.Tactic.NoncommRing
 import TauCeti.Analysis.Matrix.Frobenius
 import TauCeti.Analysis.Matrix.Logarithm
 import TauCeti.Analysis.Normed.Algebra.Exponential
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
 
 /-!
 # Second-order expansion of a projected minor near the identity

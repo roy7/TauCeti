@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Subgradient.Image
-public import TauCeti.Analysis.Convex.Differentiability
+import TauCeti.Analysis.Convex.Subgradient.Image
+import TauCeti.Analysis.Convex.Differentiability
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.Analysis.Convex.Strong.InnerProductSpace
 import TauCeti.Analysis.Convex.Function.Minimizer
 import TauCeti.Analysis.Convex.Function.Uniform
+public import TauCeti.Analysis.Convex.Subdifferential.Basic
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+import Mathlib.Analysis.Convex.Continuous
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Conjugates of superlinear convex functions

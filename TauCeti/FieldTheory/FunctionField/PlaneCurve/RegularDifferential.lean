@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Differential.Comparison
-public import TauCeti.FieldTheory.FunctionField.PlaneCurve.Genus
+import TauCeti.FieldTheory.FunctionField.PlaneCurve.Genus
 -- Proof-only: powers of a function lie in the multiples of its pole divisor.
 import TauCeti.FieldTheory.FunctionField.RiemannRoch.Principal
 -- Proof-only: the number of monomials of degree at most `n - 3`.
 import TauCeti.Data.Finset.NatAntidiagonal
+import TauCeti.FieldTheory.FunctionField.Different.PlaneCurve
+public import TauCeti.Algebra.MvPolynomial.Fin.Two
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The canonical divisor and the regular differentials of a smooth plane curve

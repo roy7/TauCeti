@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Character
+import TauCeti.Algebra.Lie.HighestWeight.Character
 public import TauCeti.Algebra.Lie.HighestWeight.Verma
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.WeightOrbitSum
+public import TauCeti.Algebra.Lie.Weights.FormalCharacter
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The orbit-sum expansion of the character of a highest weight module

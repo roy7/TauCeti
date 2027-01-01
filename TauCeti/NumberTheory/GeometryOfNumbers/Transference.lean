@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Module.ZLattice.Dual
 import Mathlib.Algebra.Order.Round
+import TauCeti.Algebra.Module.ZLattice.Basic
 
 /-!
 # Short vectors in Euclidean transference

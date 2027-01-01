@@ -11,6 +11,9 @@ import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
 import TauCeti.Geometry.Manifold.DifferentialOperator.WaveFrontSet
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Rellich.BesselPotential
 import TauCeti.Topology.Algebra.OpenMapping.FSpace
+public import TauCeti.Topology.Algebra.Module.Submodule
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Differential operators on the Sobolev spaces of distributional sections

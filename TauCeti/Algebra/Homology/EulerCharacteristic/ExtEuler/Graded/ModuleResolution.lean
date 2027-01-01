@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Basic
-public import TauCeti.Algebra.Category.GradedModuleCat.HomLaurentSupport
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Resolution
+import TauCeti.Algebra.Category.GradedModuleCat.HomLaurentSupport
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Resolution
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.Shift
+public import Mathlib.RingTheory.GradedAlgebra.Basic
 
 /-!
 # Graded module resolutions supply q-Euler admissibility

@@ -11,6 +11,7 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import TauCeti.Data.Fin.VecNotation
 import TauCeti.LinearAlgebra.Multilinear.CurvatureDimThree
+import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Dimension
 
 /-!
 # Orthogonal Ricci–Weyl decomposition of algebraic curvature tensors

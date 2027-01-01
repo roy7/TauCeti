@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.QWitt.LambdaRing
 
 import TauCeti.Algebra.Group.Basic
 import TauCeti.Data.PNat.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Relative q-Witt vectors

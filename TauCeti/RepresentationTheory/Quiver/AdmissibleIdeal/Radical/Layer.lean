@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Radical.Basic
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Grading
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The first radical layer of a bound quiver algebra

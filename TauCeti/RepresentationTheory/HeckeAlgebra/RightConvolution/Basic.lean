@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.HeckeAlgebra.FiniteConvolution
 public import TauCeti.RepresentationTheory.HeckeAlgebra.Level
+import TauCeti.GroupTheory.Coset.Card
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Right convolution on the finite coset permutation representation

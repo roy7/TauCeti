@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.PolynomialLaw.Determinant.Mul
-public import TauCeti.Data.Matrix.Block
+import TauCeti.Data.Matrix.Block
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-!

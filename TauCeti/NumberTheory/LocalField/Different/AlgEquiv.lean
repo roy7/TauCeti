@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Different.Basic
-public import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
 import TauCeti.NumberTheory.LocalField.Monogenic
 import TauCeti.RingTheory.DedekindDomain.Different.Monogenic
+public import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Basic
 
 /-!
 # The different under isomorphism

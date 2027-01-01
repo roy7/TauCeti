@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.ProperAction
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Stabilizer
+import TauCeti.Analysis.Complex.Fuchsian.ProperAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.Stabilizer
 import TauCeti.Topology.Algebra.ConstMulAction
+public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
+public import Mathlib.Topology.Algebra.Group.Matrix
 
 /-!
 # Point stabilizers of Fuchsian groups

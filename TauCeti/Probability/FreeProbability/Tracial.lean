@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.Classes
 public import Mathlib.Analysis.CStarAlgebra.PositiveLinearMap
-public import TauCeti.Algebra.Star.Subalgebra
-public import TauCeti.Probability.FreeProbability.Topology
+import TauCeti.Algebra.Star.Subalgebra
+import TauCeti.Probability.FreeProbability.Topology
+public import TauCeti.Probability.FreeProbability.Independence
 
 /-!
 # Traciality of free product states

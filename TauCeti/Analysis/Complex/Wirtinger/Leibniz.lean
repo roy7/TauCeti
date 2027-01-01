@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.Regularity
+import TauCeti.Analysis.Complex.Wirtinger.Regularity
 import TauCeti.Analysis.Sobolev.WeakDeriv.Bilinear.Holder
+public import TauCeti.Analysis.Complex.Wirtinger.Weak
+public import TauCeti.MeasureTheory.Function.MemLpLoc
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Leibniz rule for the weak conjugate Wirtinger derivative

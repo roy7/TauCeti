@@ -8,7 +8,7 @@ module
 public import Mathlib.Topology.Algebra.Nonarchimedean.TotallyDisconnected
 public import TauCeti.NumberTheory.LocalField.UnitFiltration.ProP
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicPow
-public import TauCeti.Topology.Algebra.Nonarchimedean.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.Basic
 
 /-!
 # The p-adic module of principal units

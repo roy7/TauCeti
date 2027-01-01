@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.Adjunction
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.Adjunction
 import TauCeti.Data.Sym.Sym2.Card
 import TauCeti.Geometry.Manifold.MFDeriv.DoublePoints
 import TauCeti.Geometry.Symplectic.JHolomorphic.IntersectionPositivity.Transverse
+public import TauCeti.Geometry.Symplectic.JHolomorphic.ChernNumber
+public import TauCeti.Geometry.Symplectic.Manifold.Orientation
+public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntersectionForm
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The adjunction formula for immersed curves with transverse double points

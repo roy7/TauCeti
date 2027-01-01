@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.Resolution
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.KoszulComplex
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.GraphOrientation
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.Koszul.Resolution
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.KoszulComplex
+import TauCeti.RepresentationTheory.Quiver.Preprojective.GraphOrientation
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.Koszul.Resolution
 import Mathlib.Combinatorics.SimpleGraph.Acyclic
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.CartanMap
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+public import TauCeti.Algebra.Module.GradedModule.Resolution
 
 /-!
 # Koszul resolutions of zigzag simples from the preprojective Koszul complex

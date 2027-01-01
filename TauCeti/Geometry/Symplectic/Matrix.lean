@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.AlmostComplex
 public import TauCeti.RepresentationTheory.ClassicalGroups.Symplectic
 import TauCeti.LinearAlgebra.SymplecticGroup
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The symplectic form of the symplectic matrices

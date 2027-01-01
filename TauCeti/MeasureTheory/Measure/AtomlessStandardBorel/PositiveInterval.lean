@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.AtomlessStandardBorel
+import TauCeti.MeasureTheory.Measure.AtomlessStandardBorel
 import TauCeti.MeasureTheory.Function.DecreasingRearrangement.Band.Gluing
 import Mathlib.MeasureTheory.Function.L1Space.Integrable
+public import TauCeti.MeasureTheory.Measure.Mod0MeasureIso
 
 /-!
 # The Lebesgue interval model of an atomless standard Borel measure

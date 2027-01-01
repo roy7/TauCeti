@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.NoncrossingPartition.Catalan
-public import TauCeti.Probability.FreeProbability.Cumulant.Free
+import TauCeti.Combinatorics.NoncrossingPartition.Catalan
+import TauCeti.Probability.FreeProbability.Cumulant.Free
+import TauCeti.Probability.FreeProbability.Cumulant.Product
+public import TauCeti.Probability.FreeProbability.Cumulant.Basic
+public import TauCeti.Probability.FreeProbability.Variables
+public import Mathlib.Combinatorics.Enumerative.Catalan.Basic
 
 /-!
 # Semicircular elements

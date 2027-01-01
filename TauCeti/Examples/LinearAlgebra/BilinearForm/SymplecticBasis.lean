@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis.Unimodular
+import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis.Unimodular
+public import Mathlib.LinearAlgebra.PerfectPairing.Basic
+public import Mathlib.LinearAlgebra.SymplecticGroup
+public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 
 /-!
 # Integral symplectic bases: a nondegenerate form without one

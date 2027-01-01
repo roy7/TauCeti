@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.SoundCone
+import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.SoundCone
 import TauCeti.Analysis.InnerProductSpace.Dual.InnerSL
+public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Acoustical
+public import TauCeti.Analysis.InnerProductSpace.Nondegenerate
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples for the acoustical form

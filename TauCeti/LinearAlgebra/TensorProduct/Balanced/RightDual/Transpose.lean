@@ -7,8 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.DualHom
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Uncurry
-import TauCeti.LinearAlgebra.Dual.Opposite.Basic
-import TauCeti.LinearAlgebra.TensorProduct.Balanced.Basis
+public import TauCeti.LinearAlgebra.Dual.Opposite.Basic
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Basis
 
 /-!
 # Transposition along the right dual of a bimodule

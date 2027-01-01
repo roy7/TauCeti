@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Contractible
-public import TauCeti.AlgebraicTopology.Singular.Fibration.CellFiber
-public import TauCeti.AlgebraicTopology.Singular.ReducedRelative
+import TauCeti.AlgebraicTopology.Singular.Contractible
+import TauCeti.AlgebraicTopology.Singular.Fibration.CellFiber
+import TauCeti.AlgebraicTopology.Singular.ReducedRelative
 public import TauCeti.Topology.CWComplex.Classical.Sphere.Basic
-public import TauCeti.Topology.CWComplex.Comparison
+import TauCeti.Topology.CWComplex.Comparison
+public import TauCeti.AlgebraicTopology.Singular.Fibration.Cells
+import TauCeti.AlgebraicTopology.Singular.Fibration.Skeleton
+public import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.AlgebraicTopology.Singular.Basic
 
 /-!
 # Serre fibrations over a sphere

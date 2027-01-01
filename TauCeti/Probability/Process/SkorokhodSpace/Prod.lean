@@ -11,6 +11,9 @@ import TauCeti.Probability.Process.SkorokhodSpace.Evaluation
 import TauCeti.Probability.Process.SkorokhodSpace.LogSlope.Interpolation
 import TauCeti.Topology.Order.Cadlag.Jumps
 import TauCeti.Topology.Order.LeftRightLim
+import TauCeti.Probability.Process.SkorokhodSpace.LogConvergence
+import TauCeti.Probability.Process.SkorokhodSpace.LogSlope.Limit
+import TauCeti.Topology.Order.Cadlag
 
 /-!
 # Pairs and sums of càdlàg paths

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Affine
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.OfAeMem
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.Affine
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.OfAeMem
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Transfer
 import TauCeti.Analysis.Complex.RealChart.Mul

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Circle.NonlinearODE
-public import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator
+import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 import TauCeti.Topology.Instances.AddCircle.Coe
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+import TauCeti.Analysis.Calculus.FDeriv.Prod
 
 /-!
 # The loop operator of an orbit as a linearization

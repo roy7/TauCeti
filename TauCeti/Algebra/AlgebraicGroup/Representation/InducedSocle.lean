@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Comodule
-public import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Induced.BigCell
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
+import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Induced.BigCell
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
+import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
 import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Module
 import TauCeti.Algebra.Coalgebra.Subcomodule.Comap
+public import TauCeti.Algebra.Coalgebra.Comodule.Induced.GroupLike
+import Mathlib.Topology.Sheaves.Presheaf
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The simple socle of an induced module

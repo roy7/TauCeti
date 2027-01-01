@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Relative.Family
 public import TauCeti.Algebra.Lie.Current.AdjointLift.BaseChange.Completion
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The family of affine character fibers over coefficient algebras

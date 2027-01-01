@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.ConditionalProbability
-public import TauCeti.MeasureTheory.Measure.Real
+import TauCeti.Probability.ConditionalProbability
+import TauCeti.MeasureTheory.Measure.Real
 public import Mathlib.Probability.HasLaw
-public import TauCeti.Probability.Distributions.Gaussian.Quantile
-public import TauCeti.Probability.Distributions.Truncation
+import TauCeti.Probability.Distributions.Gaussian.Quantile
+import TauCeti.Probability.Distributions.Truncation
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+public import Mathlib.Probability.Distributions.Gaussian.Real
+public import TauCeti.Probability.Quantile
+import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
 
 /-!
 # The truncated normal distribution

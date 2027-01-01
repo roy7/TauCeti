@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.KloostermanSum.Angle
-public import TauCeti.NumberTheory.KloostermanSum.Integrality
+import TauCeti.NumberTheory.KloostermanSum.Angle
+import TauCeti.NumberTheory.KloostermanSum.Integrality
 import TauCeti.Algebra.BigOperators.GroupWithZero.Units
 import TauCeti.FieldTheory.Finite.Irreducible
 import TauCeti.NumberTheory.LSeries.ClosedPoint
 import TauCeti.NumberTheory.LucasSequence.Specializations
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
+public import TauCeti.NumberTheory.KloostermanSum.Series
+import TauCeti.RingTheory.PowerSeries.Log.Basic
+import TauCeti.RingTheory.AdjoinRoot.Basic
 
 /-!
 # Integral coefficients of the Kloosterman moment series

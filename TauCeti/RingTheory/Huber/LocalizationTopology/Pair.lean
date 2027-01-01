@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Plus
-public import TauCeti.RingTheory.Huber.LocalizationTopology.UniversalProperty
+import TauCeti.RingTheory.Huber.LocalizationTopology.UniversalProperty
 
 /-!
 # Rational localisations as Huber pairs

@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.Generators
 public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Basic
 public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.RootBivectors
+import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Realization
 
 /-!
 # Type-D root generators in the quadratic Clifford model

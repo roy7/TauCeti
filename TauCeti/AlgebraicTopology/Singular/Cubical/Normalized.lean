@@ -9,6 +9,7 @@ public import Mathlib.LinearAlgebra.Quotient.Basic
 public import Mathlib.LinearAlgebra.Finsupp.Supported
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Chains
 import Mathlib.Topology.CompactOpen
+import Mathlib.Algebra.BigOperators.Fin
 
 /-!
 # Normalized cubical chains

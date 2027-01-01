@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
 public import TauCeti.Geometry.Manifold.RegularValue
 public import Mathlib.Analysis.Normed.Module.Normalize
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Unit
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Gradients at regular points and regular values

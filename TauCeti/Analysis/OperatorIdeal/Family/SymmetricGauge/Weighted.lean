@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.Family.Carrier
+import TauCeti.Analysis.OperatorIdeal.Family.Carrier
 public import TauCeti.Analysis.OperatorIdeal.Family.SymmetricGauge
 public import TauCeti.Analysis.OperatorIdeal.SymmetricGauge.Weighted
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Operator ideals of weighted symmetric gauges

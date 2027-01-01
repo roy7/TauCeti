@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.SmoothSingular.Period
 public import TauCeti.Geometry.Manifold.DeRham.Circle
 public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The period of the angular form on the standard loop of the circle

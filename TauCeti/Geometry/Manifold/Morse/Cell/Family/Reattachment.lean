@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Cell.CharacteristicHomotopy
+import TauCeti.Geometry.Manifold.Morse.Cell.CharacteristicHomotopy
 public import TauCeti.Topology.CWComplex.Abstract.FiberwiseCell.Reattachment.Inv
+public import TauCeti.Geometry.Manifold.Morse.Cell.Map
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Restricting the reattachment data of families of Morse charts

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.LocalPolynomial.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.LocalPolynomial.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Singular
 
 /-!
 # Tate's algorithm: the singular point at the origin

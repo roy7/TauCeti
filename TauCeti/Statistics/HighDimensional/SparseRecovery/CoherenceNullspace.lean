@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Matrix.Coherence
 public import TauCeti.Statistics.HighDimensional.SparseRecovery.StableNullspace
+import TauCeti.Analysis.Matrix.EuclideanLin
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Basis pursuit under the coherence condition

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Differential
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Differential
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
-public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.ClosedRootSubgroup
+import TauCeti.Algebra.Lie.E6.DoubledMinuscule.ClosedRootSubgroup
 public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.IntegralMatrix
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.Tangent
+public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Tangent
 
 /-!
 # Integral root differentials of the doubled minuscule E₆ carrier

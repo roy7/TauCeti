@@ -5,10 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.SIdeles
-public import TauCeti.NumberTheory.NumberField.Discriminant.RamifiedSupport.Basic
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.DirectedUnion
-import TauCeti.Data.DFinsupp.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.Global.SIdeles
+import TauCeti.NumberTheory.NumberField.Discriminant.RamifiedSupport.Basic
+import TauCeti.RepresentationTheory.Homological.TateCohomology.DirectedUnion
+public import TauCeti.Data.DFinsupp.Basic
+public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.FiniteAdele
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Semilocal.Units
+public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.InfiniteAdele
+public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.InfiniteGaloisAction
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Pi
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.SIdeles
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Linear
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The cohomology of the ideles, place by place

@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Sequence
+import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Sequence
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.LocalEquation
 import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.ClosedImmersion
 import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus.Pullback
+import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Vanishing
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Product
+public import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
 
 /-!
 # Sections of a line bundle vanishing along a closed subscheme

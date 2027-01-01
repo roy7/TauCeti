@@ -8,11 +8,14 @@ module
 public import Mathlib.RingTheory.AlgebraicIndependent.Basic
 public import Mathlib.RingTheory.Ideal.Height
 public import Mathlib.RingTheory.LocalRing.LocalSubring
-public import TauCeti.RingTheory.Valuation.Dominates.RationalRank
+import TauCeti.RingTheory.Valuation.Dominates.RationalRank
 import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
 import Mathlib.RingTheory.Localization.LocalizationLocalization
 import TauCeti.RingTheory.KrullDimension.DimensionInequality
 import TauCeti.RingTheory.LocalRing.ResidueField.Ideal
+public import TauCeti.RingTheory.Valuation.Center
+public import Mathlib.RingTheory.Valuation.LocalSubring
+public import Mathlib.Algebra.Order.Archimedean.Defs
 
 /-!
 # Algebraically independent residues and the Abhyankar inequality for real valuations

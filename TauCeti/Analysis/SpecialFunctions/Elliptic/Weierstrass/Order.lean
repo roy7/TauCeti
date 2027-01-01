@@ -11,6 +11,7 @@ public import Mathlib.Analysis.SpecialFunctions.Elliptic.Weierstrass
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Order
 import Mathlib.Analysis.Analytic.Polynomial
 import TauCeti.Analysis.Meromorphic.Polynomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The orders of `℘'` and of polynomials in `℘`

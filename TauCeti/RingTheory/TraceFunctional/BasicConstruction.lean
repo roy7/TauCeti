@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.Subalgebra.Lattice
+import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 public import TauCeti.Algebra.Algebra.Subalgebra.LmulCentralizer
-public import TauCeti.RingTheory.SimpleModule.DualBasis
+import TauCeti.RingTheory.SimpleModule.DualBasis
 public import TauCeti.RingTheory.TraceFunctional.Expectation
 
 /-!

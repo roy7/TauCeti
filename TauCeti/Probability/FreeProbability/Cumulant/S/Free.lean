@@ -9,6 +9,8 @@ public import TauCeti.Probability.FreeProbability.Cumulant.S.Basic
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.Data.Finset.Sort
 import TauCeti.RingTheory.PowerSeries.Substitution
+import TauCeti.Probability.FreeProbability.Cumulant.Free
+import TauCeti.Combinatorics.NoncrossingPartition.Catalan
 
 /-!
 # The S-series of a product of free elements

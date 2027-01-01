@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Hom
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Lattice
 
 import Mathlib.LinearAlgebra.LinearIndependent.BaseChange
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Cartan data from realizations

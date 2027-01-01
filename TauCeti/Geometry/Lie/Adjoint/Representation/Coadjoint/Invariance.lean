@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
 public import TauCeti.Geometry.Symplectic.Coadjoint
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Adjoint invariance of the Kirillov–Kostant–Souriau form

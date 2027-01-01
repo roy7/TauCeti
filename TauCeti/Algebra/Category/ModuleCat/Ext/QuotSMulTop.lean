@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
 public import Mathlib.Algebra.Category.ModuleCat.Projective
-public import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
-public import TauCeti.Algebra.Homology.Ext.Presentation
-public import TauCeti.RingTheory.Regular.Category
+import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
+import TauCeti.Algebra.Homology.Ext.Presentation
+import TauCeti.RingTheory.Regular.Category
+public import Mathlib.RingTheory.Regular.Category
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
+public import Mathlib.RingTheory.QuotSMulTop
 
 /-!
 # `Ext` out of the quotient by a regular element

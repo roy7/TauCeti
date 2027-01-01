@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import TauCeti.Topology.Algebra.Module.ComplexSmulI
-public import TauCeti.Topology.VectorBundle.Hom
-public import TauCeti.Topology.VectorBundle.RestrictScalars
-public import TauCeti.Topology.VectorBundle.Smul
+import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import TauCeti.Topology.VectorBundle.Smul
+public import Mathlib.Topology.VectorBundle.Hom
 
 /-!
 # Complex structures and multiplication by `i` on topological vector bundles

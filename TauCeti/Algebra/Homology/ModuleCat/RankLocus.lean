@@ -5,11 +5,15 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.Algebra.Homology.EulerCharacteristic.Fiber
-public import TauCeti.Algebra.Homology.ModuleCat.FiberVanishing
+import TauCeti.Algebra.Homology.EulerCharacteristic.Fiber
+import TauCeti.Algebra.Homology.ModuleCat.FiberVanishing
 public import TauCeti.Algebra.Homology.ModuleCat.Semicontinuity
 import Mathlib.Topology.Semicontinuity.Basic
 public import TauCeti.Algebra.Homology.Split
+public import TauCeti.Algebra.Homology.ModuleCat.BaseChange.Canonical
+import TauCeti.Algebra.Homology.EulerCharacteristic.Basic
+public import Mathlib.Algebra.Homology.EulerCharacteristic
+import TauCeti.Algebra.Homology.Embedding.CochainComplex
 
 /-!
 # Single-degree homology rank loci

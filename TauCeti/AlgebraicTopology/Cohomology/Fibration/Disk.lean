@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.SubspaceCompl
-public import TauCeti.AlgebraicTopology.Cohomology.Triple
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Disk
+import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.SubspaceCompl
+import TauCeti.AlgebraicTopology.Cohomology.Triple
+import TauCeti.AlgebraicTopology.Singular.Fibration.Disk
+public import TauCeti.AlgebraicTopology.Cohomology.Relative
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
 
 /-!
 # Cohomology of a Serre fibration over a disk, relative to the boundary sphere

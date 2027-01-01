@@ -12,6 +12,10 @@ import TauCeti.Analysis.CStarAlgebra.Projection.ProjectiveModule
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent.IdempotentLoop.Splitting
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent
+import TauCeti.RingTheory.GrothendieckRing
+import TauCeti.GroupTheory.MonoidLocalization.GrothendieckGroup
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Bott periodicity

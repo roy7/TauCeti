@@ -7,14 +7,18 @@ module
 
 public import Mathlib.RepresentationTheory.Invariants
 public import Mathlib.RepresentationTheory.Semisimple
-public import TauCeti.Algebra.Lie.Prod
-public import TauCeti.Algebra.Lie.Solvable.Basic
+import TauCeti.Algebra.Lie.Prod
+import TauCeti.Algebra.Lie.Solvable.Basic
 public import TauCeti.Algebra.Lie.Subalgebra.Fixed.Basic
 import TauCeti.Algebra.Lie.Reductive.Basic
 import TauCeti.Algebra.Lie.Reductive.Decomposition
 import TauCeti.Algebra.Lie.TraceForm
 import TauCeti.LinearAlgebra.FixedSubmodule
 import TauCeti.RepresentationTheory.InvariantForm.Invariants
+public import Mathlib.Algebra.Lie.Prod
+public import Mathlib.Algebra.Lie.Semisimple.Defs
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Central and derived parts of fixed reductive Lie algebras

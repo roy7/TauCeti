@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Points
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Points
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Presented points of the full-weight type-B spin carrier

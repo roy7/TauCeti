@@ -25,6 +25,9 @@ import TauCeti.Probability.Distributions.Gaussian.Continuity
 import TauCeti.Probability.Distributions.Gaussian.ContinuousMap
 import TauCeti.Probability.Process.Kolmogorov.Chentsov
 import TauCeti.Topology.Instances.NNReal.Dyadic.Grid
+import TauCeti.Probability.Moments.Covariance.Basic
+import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Wiener measure on continuous path space

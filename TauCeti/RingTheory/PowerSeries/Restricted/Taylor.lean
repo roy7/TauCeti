@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.HasseDeriv.Eval
+import TauCeti.RingTheory.PowerSeries.HasseDeriv.Eval
 public import TauCeti.RingTheory.PowerSeries.Taylor
 import TauCeti.Analysis.Normed.Ring.Basic
 import TauCeti.RingTheory.PowerSeries.GaussNorm
 import TauCeti.RingTheory.PowerSeries.Restricted
+import TauCeti.RingTheory.PowerSeries.HasseDeriv.GaussNorm
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Taylor translation of restricted power series

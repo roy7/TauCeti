@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Chart
-public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Combine
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Combine
 public import TauCeti.Topology.VectorBundle.FiniteRank.CoordinateFunctor
 import TauCeti.Topology.Algebra.Module.Equiv.Fin
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Continuous coordinate functors on variable-rank bundle atlases

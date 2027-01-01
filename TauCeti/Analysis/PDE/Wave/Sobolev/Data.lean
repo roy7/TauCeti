@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Strichartz.HomogeneousSobolev
+import TauCeti.Analysis.PDE.Strichartz.HomogeneousSobolev
 public import TauCeti.Analysis.PDE.Wave.Propagator
 import TauCeti.Analysis.Fourier.Bernstein
 import TauCeti.Analysis.PDE.Strichartz.HomogeneousBesov
 import TauCeti.Analysis.PDE.Wave.MixedNorm
 import TauCeti.Analysis.PDE.Wave.Sobolev.Strichartz
 import TauCeti.Analysis.PDE.Wave.TimeExponentTwo
+import TauCeti.Analysis.PDE.Strichartz.LittlewoodPaley
+public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Homogeneous.Basic
 
 /-!
 # Wave evolutions of data in homogeneous Sobolev spaces

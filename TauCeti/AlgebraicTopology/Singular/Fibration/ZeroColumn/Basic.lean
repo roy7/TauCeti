@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Fibration.FirstPage
+import TauCeti.AlgebraicTopology.Singular.Fibration.FirstPage
 public import TauCeti.AlgebraicTopology.Singular.Fibration.SerreLocalSystem
-public import TauCeti.AlgebraicTopology.Singular.Additivity
-public import TauCeti.AlgebraicTopology.Singular.Empty
+import TauCeti.AlgebraicTopology.Singular.Additivity
+import TauCeti.AlgebraicTopology.Singular.Empty
 import TauCeti.Analysis.Convex.Contractible
+import TauCeti.Topology.Homotopy.TopCat.Path
+public import TauCeti.AlgebraicTopology.Singular.Fibration.Convergence
+public import TauCeti.AlgebraicTopology.Singular.Fibration.CellFiber
+import TauCeti.Algebra.Category.ModuleCat.AB
+public import TauCeti.Topology.UnitInterval
 
 /-!
 # The column `p = 0` of the second page of the Serre spectral sequence

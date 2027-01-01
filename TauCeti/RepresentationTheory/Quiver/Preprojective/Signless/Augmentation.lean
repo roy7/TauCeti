@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Quiver.Star
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Augmentation
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.PathsInto
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Augmentation
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.PathsInto
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Grading
+public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.TrivialCoeff
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The augmentation endpoint of the signless preprojective Koszul complex

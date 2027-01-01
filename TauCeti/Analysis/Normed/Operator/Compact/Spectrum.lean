@@ -11,6 +11,7 @@ import Mathlib.Analysis.Normed.Operator.Banach
 import TauCeti.Analysis.Normed.Operator.Compact.RieszTheory
 import TauCeti.LinearAlgebra.Eigenspace.KernelChain
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Intertwining
+import TauCeti.Analysis.Normed.Operator.Compact.Basic
 
 /-!
 # Eigenvalue thresholds for compact operators

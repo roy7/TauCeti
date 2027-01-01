@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalHomeomorph
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocallyRepresented
-public import TauCeti.CategoryTheory.Preadditive.NSMul
+import TauCeti.CategoryTheory.Preadditive.NSMul
 public import TauCeti.Topology.Homeomorph.Action
 public import TauCeti.Topology.ImplicitAtlas.Basic
 

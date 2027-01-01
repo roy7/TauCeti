@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Smooth.Induction.Exact
-public import TauCeti.RepresentationTheory.Smooth.Induction.Inflation
-public import TauCeti.RepresentationTheory.Smooth.Induction.Transitivity
+import TauCeti.RepresentationTheory.Smooth.Induction.Exact
+import TauCeti.RepresentationTheory.Smooth.Induction.Inflation
+import TauCeti.RepresentationTheory.Smooth.Induction.Transitivity
 public import TauCeti.RepresentationTheory.Smooth.Res.Exact
 import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+public import TauCeti.RepresentationTheory.Smooth.Induction
 
 /-!
 # Unnormalised smooth parabolic induction

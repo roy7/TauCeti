@@ -9,6 +9,7 @@ public import TauCeti.Examples.RepresentationTheory.Continuous.OneParameter.Smoo
 public import TauCeti.Geometry.Lie.Exponential.RealLine
 public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Enveloping
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import TauCeti.RepresentationTheory.Continuous.OneParameter.Smooth
 
 /-!
 # Derived actions of characters of the real line: checks

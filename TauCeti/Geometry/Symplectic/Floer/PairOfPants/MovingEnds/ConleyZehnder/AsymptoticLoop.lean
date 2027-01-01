@@ -18,6 +18,8 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.UnitTangent
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.BandChart.AsymptoticLoop
 import TauCeti.Analysis.Sobolev.Conformal.Compact
 import TauCeti.MeasureTheory.Function.Lp.Linfty.Basic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Quadratic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of a Cauchy–Riemann operator on a sphere with moving input ends

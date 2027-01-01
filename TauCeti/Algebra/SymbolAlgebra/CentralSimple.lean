@@ -13,6 +13,7 @@ import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 import TauCeti.Algebra.Algebra.Hom
 import TauCeti.Algebra.BrauerGroup.Trivial
 import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
+import TauCeti.LinearAlgebra.Basis.Basic
 
 /-!
 # Cyclic algebras are central simple

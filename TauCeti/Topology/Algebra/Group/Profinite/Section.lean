@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Complement
-public import TauCeti.Topology.Algebra.Group.Quotient.Section
+import TauCeti.Topology.Algebra.Group.Quotient.Section
 
 import Mathlib.Topology.Algebra.ProperAction.Basic
 import Mathlib.Topology.Homeomorph.Lemmas
 import Mathlib.Topology.Separation.Connected
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
 import TauCeti.Topology.Algebra.GroupAction.Orbit.ProfiniteSection
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Topology.Algebra.Group.Quotient
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Continuous sections of profinite quotients

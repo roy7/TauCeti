@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.NumberTheory.LSeries.Positivity
-public import TauCeti.Analysis.Fourier.Decay
-public import TauCeti.NumberTheory.LSeries.Summable
-public import TauCeti.NumberTheory.LSeries.WienerIkehara.Asymptotic
+import TauCeti.Analysis.Fourier.Decay
+import TauCeti.NumberTheory.LSeries.Summable
+import TauCeti.NumberTheory.LSeries.WienerIkehara.Asymptotic
+public import Mathlib.NumberTheory.LSeries.Basic
+public import Mathlib.Analysis.Fourier.FourierTransform
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # A growth bound for nonnegative coefficients, and the summability it supplies

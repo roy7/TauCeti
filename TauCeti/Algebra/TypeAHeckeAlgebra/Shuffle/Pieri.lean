@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.BaseChange
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.Character
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.Seminormal
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Character
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Decomposition
+import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.BaseChange
+import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.Character
+import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.Seminormal
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Character
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Decomposition
 import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.OneRow
 import TauCeti.RepresentationTheory.Symmetric.Specht.Pieri
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.Regular.Projector
+public import TauCeti.Combinatorics.Young.Interlacing
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.RCLike.Lemmas
 
 /-!
 # The positive-real parabolic Pieri rule for seminormal shuffles

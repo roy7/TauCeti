@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.Pair
-public import TauCeti.RingTheory.Ideal.CompatibleRoots
-public import TauCeti.RingTheory.Ideal.Flat
-public import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
-public import TauCeti.RingTheory.Subring.Basic
+import TauCeti.RingTheory.Ideal.CompatibleRoots
+import TauCeti.RingTheory.Ideal.Flat
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.RingTheory.Subring.Basic
 public import Mathlib.RingTheory.Perfection
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Topologically nilpotent elements and compatible roots

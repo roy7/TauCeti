@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete
-public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
-public import TauCeti.CategoryTheory.IsomorphismClasses
+import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete
+import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
+import TauCeti.CategoryTheory.IsomorphismClasses
+public import Mathlib.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
+public import Mathlib.CategoryTheory.Bicategory.LocallyDiscrete
+public import Mathlib.CategoryTheory.IsomorphismClasses
+import Mathlib.Tactic.SetLike
 
 /-!
 # The functor of fibre isomorphism classes

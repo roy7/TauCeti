@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MvPolynomial.Laurent.Polynomial
-public import TauCeti.LinearAlgebra.LinearIndependent.MonoidHom
+import TauCeti.Algebra.MvPolynomial.Laurent.Polynomial
+import TauCeti.LinearAlgebra.LinearIndependent.MonoidHom
+public import TauCeti.Algebra.MvPolynomial.Laurent.Basic
+public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 
 /-!
 # Independence of Laurent renaming operators

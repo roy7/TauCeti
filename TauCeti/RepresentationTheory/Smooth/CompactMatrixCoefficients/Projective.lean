@@ -7,13 +7,18 @@ module
 
 public import Mathlib.Algebra.Order.Star.Basic
 public import TauCeti.RepresentationTheory.Smooth.CompactMatrixCoefficients
-public import TauCeti.RepresentationTheory.Smooth.Projective
+import TauCeti.RepresentationTheory.Smooth.Projective
 import TauCeti.LinearAlgebra.SesquilinearForm.Separating
 import TauCeti.RepresentationTheory.OfMulAction.SesquilinearForm
 import TauCeti.RepresentationTheory.Smooth.Dual.Annihilator
 import TauCeti.RepresentationTheory.Smooth.Dual.Biduality
 import TauCeti.RepresentationTheory.Smooth.Dual.Exact
 import TauCeti.RepresentationTheory.Smooth.Dual.SesquilinearForm
+public import TauCeti.RepresentationTheory.Smooth.Category
+public import TauCeti.RepresentationTheory.OfMulAction.Coset.Lift
+public import Mathlib.RepresentationTheory.Coinduced
+import TauCeti.RepresentationTheory.Irreducible
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Irreducible compact representations are projective and injective

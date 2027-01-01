@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Decomposition
-public import TauCeti.RepresentationTheory.Rep.DirectSum.Basic
-public import TauCeti.RepresentationTheory.Tensor.External
+import TauCeti.RepresentationTheory.Rep.DirectSum.Basic
+import TauCeti.RepresentationTheory.Tensor.External
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The paired Schur–Weyl decomposition

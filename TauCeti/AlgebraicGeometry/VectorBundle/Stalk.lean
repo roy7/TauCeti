@@ -11,6 +11,7 @@ public import TauCeti.AlgebraicGeometry.VectorBundle.Rank
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocalBasis
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Stalk
 import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
+import TauCeti.AlgebraicGeometry.Modules.Localization
 
 /-!
 # Stalks of finite locally free sheaves

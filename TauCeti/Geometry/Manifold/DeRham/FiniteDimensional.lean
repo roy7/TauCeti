@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.HomologyPeriod
-public import TauCeti.Geometry.Manifold.Morse.CWModel
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
-public import TauCeti.LinearAlgebra.Dual.Lemmas
+import TauCeti.Geometry.Manifold.Morse.CWModel
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+import TauCeti.LinearAlgebra.Dual.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Period coordinates on the first de Rham cohomology

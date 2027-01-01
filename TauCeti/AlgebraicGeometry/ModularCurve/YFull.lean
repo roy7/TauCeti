@@ -12,6 +12,8 @@ import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Basic
 import TauCeti.AlgebraicGeometry.ModularCurve.YOne.BaseChange
 import TauCeti.AlgebraicGeometry.ModularCurve.YOne.Smooth
 import TauCeti.AlgebraicGeometry.Scheme.CoefficientInvertibility
+import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
+import TauCeti.AlgebraicGeometry.ResidueField
 
 /-!
 # The fine moduli scheme `Y_full(N)` of naive `[Γ(N)]`-structures

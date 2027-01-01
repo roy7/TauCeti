@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.TorusCharacter
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.TorusCharacter
 import TauCeti.Analysis.Complex.Circle.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.HalfSpin
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Rotation
+public import TauCeti.LinearAlgebra.CliffordAlgebra.OrthonormalBasis
 
 /-!
 # The `Spinᶜ` lift of the rotations of an oriented plane

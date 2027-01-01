@@ -12,6 +12,7 @@ import TauCeti.Algebra.Polynomial.HasseDeriv
 import TauCeti.LinearAlgebra.Eigenspace.Aeval
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
 import TauCeti.LinearAlgebra.Eigenspace.Minpoly
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The jet formula for the primary matrix function

@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Meridian
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Relations
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Vertex.Ideal
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Vertex.Ideal
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.ParabolicCycle
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Ideal
 
 /-!
 # Positive cusp generators from polygon cycles

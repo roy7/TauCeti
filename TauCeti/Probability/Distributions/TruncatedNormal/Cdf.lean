@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.TruncatedNormal.Basic
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+import TauCeti.Probability.Cdf
 
 /-!
 # Regularity of truncated normal cumulative distribution functions

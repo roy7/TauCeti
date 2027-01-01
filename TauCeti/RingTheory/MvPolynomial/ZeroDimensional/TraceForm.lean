@@ -7,8 +7,10 @@ module
 
 public import Mathlib.FieldTheory.IsRealClosed.Real
 public import Mathlib.RingTheory.Nullstellensatz
-public import TauCeti.RingTheory.Trace.RealAlgebra
+import TauCeti.RingTheory.Trace.RealAlgebra
 import TauCeti.RingTheory.MvPolynomial.ZeroLocus
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+public import Mathlib.RingTheory.Trace.Defs
 
 /-!
 # Counting real solutions with a trace form

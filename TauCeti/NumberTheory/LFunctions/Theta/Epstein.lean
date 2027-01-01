@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.LFunctions.Theta.Gaussian
 import Mathlib.Algebra.Module.ZLattice.Summable
 import Mathlib.NumberTheory.LSeries.MellinEqDirichlet
 import Mathlib.LinearAlgebra.Countable
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The radial Mellin transform and Epstein zeta

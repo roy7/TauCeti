@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Probability.Distributions.Hyperexponential.Basic
 import TauCeti.Analysis.Bochner.CharFun.Basic
+import TauCeti.Probability.Distributions.Exponential.Basic
+public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
+public import Mathlib.Probability.Moments.Basic
+public import Mathlib.Probability.Moments.IntegrableExpMul
 
 /-!
 # Transforms of hyperexponential distributions

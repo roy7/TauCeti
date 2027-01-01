@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LocalRing
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Pullback
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LocalRing
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Pullback
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.MeromorphicGerm
+public import TauCeti.Analysis.Meromorphic.Pullback
 
 /-!
 # Regular meromorphic germs and their value at the centre

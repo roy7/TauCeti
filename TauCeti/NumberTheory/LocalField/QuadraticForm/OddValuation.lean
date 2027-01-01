@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HilbertSymbol.Norm.Subgroup
+import TauCeti.NumberTheory.HilbertSymbol.Norm.Subgroup
 public import TauCeti.NumberTheory.LocalField.NormalizedValuation
 
 import TauCeti.NumberTheory.LocalField.QuadraticForm.UnramifiedClass
+public import TauCeti.NumberTheory.HilbertSymbol.Basic
 
 /-!
 # Quadratic norms for a radicand of odd valuation

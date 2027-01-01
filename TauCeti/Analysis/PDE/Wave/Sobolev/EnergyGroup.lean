@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Sobolev.Homogeneous.PhaseGroup
 public import TauCeti.Analysis.PDE.Wave.Propagator
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The free wave group on `\dot H^1(E) × L²(E)`

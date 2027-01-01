@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Lie.Prod
 public import Mathlib.Algebra.Lie.Semisimple.Defs
 public import Mathlib.LinearAlgebra.Pi
 public import Mathlib.LinearAlgebra.Prod
-public import TauCeti.Algebra.Lie.Basic
+import TauCeti.Algebra.Lie.Basic
 public import TauCeti.Algebra.Lie.Hom
 
 import Mathlib.LinearAlgebra.Projection

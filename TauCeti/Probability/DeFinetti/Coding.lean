@@ -6,16 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 -- Public: the uniform coding map and its mixture identities occur in the representation.
-public import TauCeti.Probability.Process.IIDMixture.Coding
+import TauCeti.Probability.Process.IIDMixture.Coding
 -- Public: mixing-law existence and barycenter exchangeability are used by coding consumers.
-public import TauCeti.Probability.DeFinetti.Barycenter
+import TauCeti.Probability.DeFinetti.Barycenter
 -- Public: `jointPathLaw` and `iidMixtureLaw` appear in the joint statements.
-public import TauCeti.Probability.Exchangeability.ConditionallyIID.PathDisintegration
+import TauCeti.Probability.Exchangeability.ConditionallyIID.PathDisintegration
 -- Non-public: de Finetti's theorem, via its subsequence form, is used only inside proofs.
 import TauCeti.Probability.Exchangeability.PathSpace.Law.Bridge
 import TauCeti.Probability.DeFinetti.Subsequence
 import TauCeti.Probability.Independence.InfinitePi
 import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
+import TauCeti.Probability.DeFinetti.Theorem
+public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
+public import TauCeti.Probability.Process.PathLaw.Joint
+public import TauCeti.Probability.Exchangeability.PathSpace.Law.Basic
+public import TauCeti.Probability.Exchangeability.Basic
+public import TauCeti.Probability.Kernel.Randomization
 
 /-!
 # The coding representation of an exchangeable sequence

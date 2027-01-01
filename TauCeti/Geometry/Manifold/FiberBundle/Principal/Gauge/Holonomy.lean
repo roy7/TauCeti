@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.FlatModuli
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Comparison
+import TauCeti.Algebra.Group.Action.Opposite
 
 /-!
 # Connections with conjugate holonomies are gauge equivalent

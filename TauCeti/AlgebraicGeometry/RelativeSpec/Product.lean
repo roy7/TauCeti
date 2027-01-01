@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
-public import TauCeti.AlgebraicGeometry.Morphisms.Separated
-public import TauCeti.AlgebraicGeometry.RelativeSpec.Equivalence
+import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import TauCeti.AlgebraicGeometry.RelativeSpec.Equivalence
 public import TauCeti.CategoryTheory.Monoidal.CommMon
 public import Mathlib.CategoryTheory.Limits.Constructions.Over.Products
 public import Mathlib.CategoryTheory.Limits.MorphismProperty
 public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.BinaryProducts
+public import TauCeti.AlgebraicGeometry.RelativeSpec.Functor
 
 /-!
 # Relative spectra of tensor products

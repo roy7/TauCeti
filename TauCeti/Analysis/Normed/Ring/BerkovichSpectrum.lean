@@ -12,9 +12,10 @@ public import Mathlib.Topology.ContinuousMap.Basic
 -- Supplies metrizability of the second countable spectrum of a separable ring.
 public import Mathlib.Topology.Metrizable.Urysohn
 public import Mathlib.Topology.Order.Compact
-public import TauCeti.Analysis.Normed.Ring.Completion
+import TauCeti.Analysis.Normed.Ring.Completion
 
 import TauCeti.Analysis.Normed.Group.Seminorm
+public import Mathlib.Analysis.Normed.Module.Completion
 
 /-!
 # The Berkovich spectrum of a seminormed ring

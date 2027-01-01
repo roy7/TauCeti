@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.CyclicClass
+import TauCeti.NumberTheory.ClassFieldTheory.Local.CyclicClass
 public import TauCeti.NumberTheory.ClassFieldTheory.Local.Reciprocity
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.Symbol
+import TauCeti.FieldTheory.Kummer.Cyclic
 
 /-!
 # The local Artin map of a quadratic extension

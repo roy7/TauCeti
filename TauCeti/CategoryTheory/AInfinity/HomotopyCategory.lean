@@ -8,6 +8,10 @@ module
 public import TauCeti.CategoryTheory.AInfinity.Basic
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Cohomology
 public import Mathlib.CategoryTheory.Linear.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The homotopy category of an A-infinity category

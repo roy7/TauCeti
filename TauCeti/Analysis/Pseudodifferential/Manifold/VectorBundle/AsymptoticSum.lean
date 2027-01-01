@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Basic
 import Mathlib.Algebra.Ring.GeomSum
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PatchedQuantization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Asymptotic summation of pseudodifferential operators between vector bundles

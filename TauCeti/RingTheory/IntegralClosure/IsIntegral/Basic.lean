@@ -23,6 +23,7 @@ import TauCeti.Algebra.Module.Submodule.MultiplierRing
 import TauCeti.Data.Nat.Factorization.Basic
 import TauCeti.LinearAlgebra.End.Aeval
 import TauCeti.RingTheory.Polynomial.IsIntegral
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Integrality and clearing denominators

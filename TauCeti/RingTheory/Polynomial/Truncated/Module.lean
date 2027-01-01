@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.KrullSchmidt.DirectSum
-public import TauCeti.RingTheory.AdjoinRoot.Basic
-public import TauCeti.RingTheory.Polynomial.Truncated.Basic
+import TauCeti.RingTheory.KrullSchmidt.DirectSum
+import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.RingTheory.Polynomial.Truncated.Basic
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Indecomposable
+public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
+import TauCeti.RingTheory.LocalRing.Basic
+public import Mathlib.RingTheory.AdjoinRoot
 
 /-!
 # The indecomposable modules over `k[X]/(Xⁿ)`

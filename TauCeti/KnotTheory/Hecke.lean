@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Hecke.Trace
-public import TauCeti.KnotTheory.Markov.Skein
+import TauCeti.KnotTheory.Markov.Skein
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Skein characterization of normalized Hecke traces

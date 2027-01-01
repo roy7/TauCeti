@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Continued.Edges
+import TauCeti.NumberTheory.LFunctions.Continued.Edges
 public import TauCeti.NumberTheory.LFunctions.Continued.PoleCleared
 import Mathlib.Analysis.Analytic.Polynomial
 import TauCeti.Analysis.Complex.PhragmenLindelof.Polynomial
 import TauCeti.Analysis.Polynomial.AtInfinity
+import TauCeti.NumberTheory.LFunctions.Continued.FunctionalEquation
+public import TauCeti.NumberTheory.LFunctions.Data.AnalyticConductor.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The convexity bound for continued L-functions

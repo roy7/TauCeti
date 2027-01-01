@@ -14,6 +14,7 @@ import TauCeti.Analysis.Complex.ReImTopology
 import TauCeti.Analysis.InnerProductSpace.LinearIsometry
 import TauCeti.Analysis.Sobolev.Local.ChainRule.Bound.HalfDisc
 import TauCeti.Data.ENNReal.Holder
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniform nonlinear Cauchy–Riemann estimates up to the real axis

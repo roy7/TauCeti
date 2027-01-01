@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Analysis.Analytic.Order
 public import Mathlib.Analysis.Meromorphic.Divisor
-public import TauCeti.Analysis.Analytic.ZeroCount
-public import TauCeti.Analysis.Contour.Argument.Cycle
-public import TauCeti.Analysis.Contour.Argument.Divisor
+import TauCeti.Analysis.Analytic.ZeroCount
+import TauCeti.Analysis.Contour.Argument.Cycle
+import TauCeti.Analysis.Contour.Argument.Divisor
 import Mathlib.Analysis.Calculus.LogDeriv
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 import Mathlib.MeasureTheory.Integral.CircleIntegral
@@ -18,6 +18,10 @@ import Mathlib.Analysis.SpecialFunctions.NonIntegrable
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.Analysis.Complex.SlitPlane
 import TauCeti.Analysis.Meromorphic.Divisor
+import TauCeti.Analysis.Contour.LogDerivFTC
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Rouché's theorem

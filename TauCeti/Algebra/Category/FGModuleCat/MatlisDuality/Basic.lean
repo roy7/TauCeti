@@ -16,6 +16,8 @@ public import TauCeti.RingTheory.MatlisDuality.ArtinAlgebra
 
 import TauCeti.Algebra.Category.FGModuleCat.Generator.Basic
 import TauCeti.Algebra.Category.FGModuleCat.Projective
+public import TauCeti.RingTheory.MatlisDuality.Semilocal
+import Mathlib.CategoryTheory.Limits.Shapes.Opposites.Products
 
 /-!
 # The Matlis duality between left and right modules over an Artin algebra

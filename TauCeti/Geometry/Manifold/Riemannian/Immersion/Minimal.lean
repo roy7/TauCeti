@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.AmbientIsometry
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.FirstVariation.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Laplacian
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.SourceIsometry
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.AmbientIsometry
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.FirstVariation.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Laplacian
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.SourceIsometry
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Restriction
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Volume
+public import TauCeti.Geometry.Manifold.MFDeriv.FamilyVariation
+public import TauCeti.Geometry.Manifold.Riemannian.Immersion.MeanCurvature
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Minimal immersions

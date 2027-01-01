@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.AddCircle
-public import TauCeti.Analysis.Fourier.Uniqueness
-public import TauCeti.Probability.Distributions.Gaussian.Complexification.Conjugation
+import TauCeti.Analysis.Fourier.AddCircle
+import TauCeti.Analysis.Fourier.Uniqueness
+import TauCeti.Probability.Distributions.Gaussian.Complexification.Conjugation
+public import TauCeti.Probability.Distributions.Gaussian.Complexification.Space
+public import Mathlib.Analysis.Fourier.AddCircle
+public import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
 
 /-!
 # Real restrictions of periodic Fourier multipliers

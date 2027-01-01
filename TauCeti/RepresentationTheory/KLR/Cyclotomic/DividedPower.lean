@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Concatenation.Basic
 public import TauCeti.RepresentationTheory.KLR.DividedPower.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Divided powers on the final strands of a cyclotomic quotient

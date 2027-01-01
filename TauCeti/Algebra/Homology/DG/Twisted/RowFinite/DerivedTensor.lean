@@ -7,9 +7,10 @@ module
 
 public import Mathlib.CategoryTheory.Localization.LocalizerMorphism
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Equivalence
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Lifting
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.QuasiIso
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Lifting
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.QuasiIso
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Resolution
+public import TauCeti.Algebra.Homology.DG.Module.Right.QuasiIso
 
 /-!
 # The derived tensor product of DG modules

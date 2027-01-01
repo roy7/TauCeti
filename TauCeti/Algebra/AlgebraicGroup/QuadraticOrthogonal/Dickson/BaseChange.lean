@@ -10,6 +10,8 @@ public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Dickson.Special
 public import TauCeti.LinearAlgebra.QuadraticForm.FppfNormalForm
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.BaseChange
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Coordinate
+import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.ZModTwo
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Base change of the Dickson invariant and of the special orthogonal group scheme

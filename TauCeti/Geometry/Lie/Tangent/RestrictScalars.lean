@@ -6,15 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Geometry.Symplectic.Complex.Module.Lie
-public import TauCeti.Geometry.Lie.RestrictScalars
+import TauCeti.Geometry.Symplectic.Complex.Module.Lie
+import TauCeti.Geometry.Lie.RestrictScalars
 public import TauCeti.Geometry.Lie.Adjoint.Derivation
 public import TauCeti.Geometry.Lie.Functor
-public import TauCeti.Geometry.Lie.Tangent.Differential
-public import TauCeti.Geometry.Lie.Tangent.LieEquiv
-public import TauCeti.Geometry.Manifold.MFDeriv.RestrictScalars
-public import TauCeti.Geometry.Manifold.VectorField.RestrictScalars
+import TauCeti.Geometry.Lie.Tangent.Differential
+import TauCeti.Geometry.Lie.Tangent.LieEquiv
+import TauCeti.Geometry.Manifold.MFDeriv.RestrictScalars
+import TauCeti.Geometry.Manifold.VectorField.RestrictScalars
 import TauCeti.Geometry.Symplectic.Complex.Module.Hom
+public import TauCeti.Geometry.Manifold.ModelWithCorners.RestrictScalars.Tangent.Space
+public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+public import TauCeti.Geometry.Symplectic.Transport
+public import TauCeti.Algebra.Lie.BaseChange.Complex
+import TauCeti.Algebra.Lie.BaseChange.Basic
 
 /-!
 # Scalar restriction of tangent Lie algebras

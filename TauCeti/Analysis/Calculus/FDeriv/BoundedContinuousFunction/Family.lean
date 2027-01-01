@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.FDeriv.BoundedContinuousFunction
+import TauCeti.Analysis.Calculus.FDeriv.BoundedContinuousFunction
+public import TauCeti.Analysis.Calculus.ContDiff.UniformOn
+public import TauCeti.Topology.ContinuousMap.Bounded.Normed
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Superposition by a family of maps on bounded continuous functions

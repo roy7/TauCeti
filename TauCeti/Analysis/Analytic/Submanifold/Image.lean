@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.Submanifold.Immersion
+import TauCeti.Analysis.Analytic.Submanifold.Immersion
 import Mathlib.Analysis.Calculus.FDeriv.Comp
 import Mathlib.Analysis.Calculus.FDeriv.Analytic
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+public import TauCeti.Analysis.Analytic.Submanifold.Basic
 
 /-!
 # Images of analytic submanifolds under analytic embeddings

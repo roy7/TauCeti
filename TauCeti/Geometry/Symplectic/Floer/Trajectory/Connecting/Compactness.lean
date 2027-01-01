@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
 import TauCeti.Algebra.Order.BigOperators.Fin
 import TauCeti.Algebra.Order.Floor.Ring
 import TauCeti.Geometry.Symplectic.Floer.Compactness.NoBubbling
@@ -16,6 +16,10 @@ import TauCeti.Geometry.Symplectic.Floer.Pregluing.ThinNeck
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Convergence
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Limit
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Limit
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Compactness of connecting trajectories

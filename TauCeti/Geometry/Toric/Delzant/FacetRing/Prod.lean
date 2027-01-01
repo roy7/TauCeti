@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Toric.Delzant.FacetRing.PointClass
 public import TauCeti.Geometry.Toric.Delzant.Prod
-public import TauCeti.RingTheory.TensorProduct.Quotient
+import TauCeti.RingTheory.TensorProduct.Quotient
 
 /-!
 # The facet presentation ring of a product of polytopes

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Cartesian
+public import Mathlib.CategoryTheory.Elementwise
 
 /-!
 # Restrictions and extensions along tight arrows

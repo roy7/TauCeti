@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Geometry.Lie.RealReductive.Model
 public import TauCeti.GroupTheory.FixedSubgroup
-public import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Topology.Algebra.Group.Connected
 import TauCeti.Algebra.Lie.Reductive.Basic
 import TauCeti.Geometry.Lie.Adjoint.LieMap
 import TauCeti.Geometry.Lie.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cartan involutions of Lie groups and real reductive groups

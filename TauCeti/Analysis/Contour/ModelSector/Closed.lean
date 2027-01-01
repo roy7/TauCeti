@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Analysis.Contour.ModelSector.Corner
 public import TauCeti.Analysis.Calculus.ContDiff.PiecewiseC1On
-public import TauCeti.Analysis.Contour.Winding.Number.Circle.Basic
-public import TauCeti.Analysis.Contour.Winding.Number.Concat
-public import TauCeti.Analysis.Contour.Winding.Number.Reparam
+import TauCeti.Analysis.Contour.Winding.Number.Circle.Basic
+import TauCeti.Analysis.Contour.Winding.Number.Concat
+import TauCeti.Analysis.Contour.Winding.Number.Reparam
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
 
 /-!
 # The Hungerbühler–Wasem model sector

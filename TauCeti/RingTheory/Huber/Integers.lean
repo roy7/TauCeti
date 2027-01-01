@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Field.IntermediateField
-public import TauCeti.FieldTheory.IntermediateField.FilteredColimit
+import TauCeti.FieldTheory.IntermediateField.FilteredColimit
 public import TauCeti.RingTheory.Huber.Normed
 import TauCeti.CategoryTheory.Limits.ConcreteCategory.Basic
 

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Algebra
+import TauCeti.Algebra.Category.ModuleCat.Algebra
 public import TauCeti.Algebra.Category.EquivariantModuleCat.Abelian
 
 /-!

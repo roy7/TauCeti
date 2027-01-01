@@ -13,6 +13,8 @@ import TauCeti.Algebra.Ring.Parity
 import TauCeti.Geometry.Manifold.DeRham.DegreeZero
 import TauCeti.Geometry.Manifold.DifferentialForm.Squared
 import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Divergence.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Support
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The codifferential and the Hodge Laplacian of an oriented Riemannian manifold

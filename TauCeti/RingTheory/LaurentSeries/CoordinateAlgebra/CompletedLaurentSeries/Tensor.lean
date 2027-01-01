@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.LaurentSeries.CoordinateAlgebra.CompletedLauren
 public import TauCeti.Topology.Algebra.Module.LinearTopology.ShriekTensorCompletion.Basic
 import TauCeti.Algebra.Lie.Current.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import TauCeti.Topology.Algebra.LinearMapCompletion
 
 /-!
 # Completed Laurent series as a completed tensor product

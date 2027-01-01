@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.LinearTangent.Basic
-public import TauCeti.Algebra.Algebra.Unipotent
+import TauCeti.Algebra.Algebra.Unipotent
 import TauCeti.Algebra.Lie.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Tangent spaces of conjugate subgroups

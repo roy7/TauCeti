@@ -7,6 +7,10 @@ module
 
 public import TauCeti.CategoryTheory.AInfinity.FullSubcategory.Basic
 public import TauCeti.CategoryTheory.AInfinity.HomotopyCategory
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homotopy-level properties of full A-infinity subcategories

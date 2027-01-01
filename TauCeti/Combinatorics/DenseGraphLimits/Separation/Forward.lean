@@ -5,7 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.Counting
+import TauCeti.Combinatorics.DenseGraphLimits.Counting
+public import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Distance
+public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Basic
 
 /-!
 # Forward separation of graphons by homomorphism densities

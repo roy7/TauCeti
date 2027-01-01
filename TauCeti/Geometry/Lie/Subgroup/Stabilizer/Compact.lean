@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.OrbitType
-public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
 
 import TauCeti.Geometry.Lie.Subgroup.Conjugate
 import TauCeti.Geometry.Lie.Subgroup.DescendingChain
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
 
 /-!
 # Compact stabilizers of actions of Lie groups

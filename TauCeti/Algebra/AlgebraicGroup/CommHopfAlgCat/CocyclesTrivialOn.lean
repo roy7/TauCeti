@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CrossedCocycle
 public import TauCeti.Algebra.AlgebraicGroup.IdentityLocus
-public import TauCeti.GroupTheory.CrossedCocycle.FinitePresentation
+import TauCeti.GroupTheory.CrossedCocycle.FinitePresentation
 public import TauCeti.GroupTheory.CrossedCocycle.TrivialOn
+public import Mathlib.GroupTheory.FinitelyPresentedGroup
+public import TauCeti.Algebra.Category.CommAlgCat.Quotient
 
 /-!
 # The scheme of crossed cocycles trivial on a subgroup

@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Algebra.Subalgebra.Lattice
 public import Mathlib.Analysis.Normed.Group.Ultra
 public import Mathlib.Analysis.Normed.Ring.Lemmas
-public import TauCeti.Topology.Algebra.InfiniteSum.ConvolutionRing
+import TauCeti.Topology.Algebra.InfiniteSum.ConvolutionRing
 public import TauCeti.Topology.Algebra.InfiniteSum.ConvolutionRing.Integer
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.Analysis.SpecificLimits.Basic
@@ -23,6 +23,7 @@ import TauCeti.Analysis.Normed.Group.Pi
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Analysis.SpecificLimits.DoublingGrowth
 import TauCeti.Topology.Order.OrderClosed
+public import TauCeti.Topology.Algebra.Valued.Integer
 
 /-!
 # The Robba ring and its annular coefficient algebras

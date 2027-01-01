@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Character.Basic
-public import TauCeti.RepresentationTheory.CharacterTable.CentralIdempotent
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.CharacterTable.CentralIdempotent
 import TauCeti.RepresentationTheory.Maschke
+public import Mathlib.RepresentationTheory.Character
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # Twisted character sums

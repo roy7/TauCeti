@@ -6,14 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
-public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
-public import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
-public import TauCeti.Algebra.Category.GradedModuleCat.Coproducts.Basic
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Head
+import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
+import TauCeti.Algebra.Category.GradedModuleCat.Coproducts.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Head
 public import TauCeti.Algebra.Category.GradedModuleCat.Resolution
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.GradedProjective
-public import TauCeti.Algebra.Module.LinearMap.SMul
+import TauCeti.Algebra.Module.LinearMap.SMul
 public import TauCeti.RepresentationTheory.Quiver.Representation.VertexSimpleModule
+public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.TrivialCoeff
+public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.Head
+import TauCeti.Algebra.Category.GradedModuleCat.Projective
+import TauCeti.Algebra.DirectSum.FiniteSupport
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Graded vertex simples of a path algebra and their first-arrow resolution

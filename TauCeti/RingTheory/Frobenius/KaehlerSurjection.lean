@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Frobenius.PMonomial
-public import TauCeti.RingTheory.Kaehler.Coordinates
+import TauCeti.RingTheory.Frobenius.PMonomial
+import TauCeti.RingTheory.Kaehler.Coordinates
 public import TauCeti.RingTheory.RingHom.Free
 import Mathlib.Algebra.CharP.Algebra
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.RingTheory.Derivation.Localization
+public import Mathlib.RingTheory.Kaehler.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+public import Mathlib.FieldTheory.Perfect
 
 /-!
 # Free Frobenius from a quotient of the differentials

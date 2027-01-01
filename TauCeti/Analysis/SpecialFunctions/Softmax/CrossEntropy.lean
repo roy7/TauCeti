@@ -5,7 +5,7 @@ Authors: the Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Softmax.Basic
+import TauCeti.Analysis.SpecialFunctions.Softmax.Basic
 public import TauCeti.Analysis.SpecialFunctions.Softmax.Lipschitz
 public import Mathlib.Analysis.Calculus.Gradient.Basic
 public import TauCeti.Topology.Algebra.Module.Matrix

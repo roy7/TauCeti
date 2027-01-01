@@ -12,6 +12,7 @@ public import TauCeti.Combinatorics.SimpleGraph.Spectrum
 import TauCeti.Analysis.Fourier.ZMod.Matrix
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
 import TauCeti.Data.ZMod.FinEquiv
+public import Mathlib.Analysis.Fourier.ZMod
 
 /-!
 # The adjacency spectrum of the cycle

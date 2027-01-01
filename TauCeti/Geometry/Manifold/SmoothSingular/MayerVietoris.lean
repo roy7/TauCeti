@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.Subcomplex
+import TauCeti.AlgebraicTopology.SimplicialSet.Subcomplex
 public import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Basic
-public import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Subcomplex
-public import TauCeti.Geometry.Manifold.SmoothSingular.Subdivision
+import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Subcomplex
+import TauCeti.Geometry.Manifold.SmoothSingular.Subdivision
+public import TauCeti.Geometry.Manifold.SmoothSingular.Basic
+import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Equiv
+import TauCeti.AlgebraicTopology.Singular.Subspace
+import TauCeti.Topology.Sets.FinTwo
+import TauCeti.Algebra.Homology.HomologicalComplex.Biprod
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Data.Set.Lattice
 
 /-!
 # The Mayer–Vietoris sequence of smooth singular chains

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.Resolution.OfConflations
+import TauCeti.CategoryTheory.Exact.Resolution.OfConflations
+public import TauCeti.CategoryTheory.Exact.Resolution.ChainComplex
 
 /-!
 # Finite resolutions as bounded complexes spliced from conflations

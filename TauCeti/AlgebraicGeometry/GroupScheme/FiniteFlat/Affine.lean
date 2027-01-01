@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.FiniteFlat
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.FiniteLocallyFree
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finite locally free group schemes over an affine base

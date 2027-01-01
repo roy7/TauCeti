@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
+import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
 import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
+public import Mathlib.Analysis.InnerProductSpace.NormDet
 
 /-!
 # Norm determinants on a sum of two subspaces

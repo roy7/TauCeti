@@ -13,6 +13,8 @@ import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.NumberTheory.NumberField.Global.Adeles.InfinitePlace
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Basic
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Archimedean coordinates in a framed hermitian space

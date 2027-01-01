@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Basic
-public import TauCeti.Data.Finsupp.RowSymmetric
+import TauCeti.Data.Finsupp.RowSymmetric
 import TauCeti.Algebra.Lie.Basic
 import TauCeti.Algebra.Lie.Sl2.TripleOrZero.EigenspaceMap
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Finrank
 import TauCeti.LinearAlgebra.Eigenspace.Separation
 import TauCeti.LinearAlgebra.Eigenspace.Split
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Hyperbolic shifts of an `sl₂` triple and their weight multiplicities

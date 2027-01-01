@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.Ring.Units
-public import TauCeti.RepresentationTheory.Augmentation.Basic
-public import TauCeti.RepresentationTheory.NormSplit.Permutation
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Universal
+import TauCeti.Algebra.Order.Ring.Units
+import TauCeti.RepresentationTheory.Augmentation.Basic
+import TauCeti.RepresentationTheory.NormSplit.Permutation
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Universal
 public import TauCeti.RingTheory.CompositionSeries.MultiplicativeFunctions
-public import TauCeti.RepresentationTheory.Induction.Artin.Spanning
+import TauCeti.RepresentationTheory.Induction.Artin.Spanning
+public import TauCeti.RepresentationTheory.NormSplit.Higman
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Projection
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Restriction
+import TauCeti.GroupTheory.SpecificGroups.Cyclic.CoprimePart
+import TauCeti.RepresentationTheory.FDRep.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Algebra.Order.Algebra
 
 
 /-!

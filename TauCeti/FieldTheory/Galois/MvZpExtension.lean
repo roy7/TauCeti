@@ -8,10 +8,14 @@ module
 import Mathlib.Algebra.CharZero.Infinite
 public import TauCeti.FieldTheory.Galois.ZpExtension
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Product
-public import TauCeti.Topology.Algebra.Group.ClosedSubgroup
+import TauCeti.Topology.Algebra.Group.ClosedSubgroup
 import TauCeti.FieldTheory.Galois.FixedField
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import Mathlib.Topology.Algebra.Module.Equiv.Pi
+import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import TauCeti.FieldTheory.KrullTopology
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Multivariate `ℤ_p`-extensions and uniform layers

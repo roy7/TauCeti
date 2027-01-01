@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Local.Congruence
-public import TauCeti.Probability.Process.LocalProperty
-public import TauCeti.Probability.Process.Predictable.Basic
+import TauCeti.Probability.Martingale.Local.Congruence
+import TauCeti.Probability.Process.LocalProperty
+import TauCeti.Probability.Process.Predictable.Basic
 import Mathlib.Topology.Metrizable.Urysohn
+public import Mathlib.Probability.Process.LocalProperty
+public import Mathlib.Probability.Martingale.Basic
+public import Mathlib.Probability.Process.Indistinguishable
 
 /-!
 # Predictable versions of local martingales

@@ -19,6 +19,8 @@ import TauCeti.RingTheory.Localization.Ideal
 import TauCeti.RingTheory.Localization.Module.TensorProduct
 import TauCeti.RingTheory.Localization.Away.Basic
 import TauCeti.RingTheory.QuotSMulTop
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Fibrewise regularity and flat principal quotients

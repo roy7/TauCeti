@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.SDE.OrnsteinUhlenbeck
+import TauCeti.Probability.SDE.OrnsteinUhlenbeck
 import TauCeti.Probability.Distributions.Gaussian.MeanVariance
+public import TauCeti.Probability.SDE.StrongSolution.Basic
 
 /-!
 # Checks for the Ornstein–Uhlenbeck equation

@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.Lazard.RealRoots
-public import TauCeti.Analysis.Analytic.Submanifold.Basic
-public import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.Local
+import TauCeti.Analysis.MvPolynomial.Lazard.RealRoots
+import TauCeti.Analysis.Analytic.Submanifold.Basic
+import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.Local
 import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.Coordinate
 import TauCeti.RingTheory.Polynomial.Resultant.Product
+public import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.Basic
+import TauCeti.Algebra.MvPolynomial.Equiv
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Analytic Lazard lifting for one polynomial

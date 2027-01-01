@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Compression.Normal
+import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Compression.Normal
 public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Defect
-public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.HilbertSchmidt
+import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.HilbertSchmidt
 import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Order
 import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Isometry
 import TauCeti.Analysis.InnerProductSpace.RankOne
 import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.PowersStormer
 import TauCeti.Data.Fin.Basic
+public import TauCeti.Analysis.VonNeumannAlgebra.NormalFunctional
+public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace
+public import Mathlib.Analysis.InnerProductSpace.StarOrder
+public import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 
 /-!
 # Compressions with multiplicity and Ozawa's lemma

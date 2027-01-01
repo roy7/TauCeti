@@ -7,11 +7,13 @@ module
 
 public import Mathlib.CategoryTheory.ObjectProperty.Local
 public import TauCeti.Condensed.Light.NullSequence.Basic
-public import TauCeti.Condensed.Light.NullSequence.Sections
+import TauCeti.Condensed.Light.NullSequence.Sections
 public import TauCeti.Condensed.Light.InternalHom.Basic
 
 import TauCeti.CategoryTheory.Monoidal.Closed.Preadditive
 import TauCeti.Condensed.Light.Basic
+import TauCeti.CategoryTheory.Sites.Monoidal.Exact
+import TauCeti.CategoryTheory.Sites.Limits
 
 /-!
 # Light solid modules

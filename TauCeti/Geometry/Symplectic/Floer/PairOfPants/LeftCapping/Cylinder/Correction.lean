@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Cylinder
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.LocalPerturbation
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Cylinder
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.LocalPerturbation
 import TauCeti.Geometry.Symplectic.Floer.Linearization.LinearHamiltonian
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Sobolev
 
 /-!
 # The capped surface read as a cylinder, along maps solving the Floer equation off a compact set

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.BranchPoints
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.Edges
-public import TauCeti.Analysis.Convex.Topology
+import TauCeti.Analysis.Convex.Topology
 public import TauCeti.Combinatorics.RibbonGraph.OfPermutationTriple
 
 /-!

@@ -19,6 +19,7 @@ import TauCeti.NumberTheory.Multiquadratic.Quadratic.Character
 import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
 import TauCeti.NumberTheory.NumberField.Quadratic.DedekindZeta
 import TauCeti.NumberTheory.NumberField.Quadratic.Model
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
 
 /-!
 # An imaginary quadratic field in which `2` splits and a given odd prime is inert

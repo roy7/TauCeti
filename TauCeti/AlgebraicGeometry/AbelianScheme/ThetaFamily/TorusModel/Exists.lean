@@ -10,6 +10,7 @@ import TauCeti.AlgebraicGeometry.LineBundle.Theta.Uniformization
 import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.AbelianScheme
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Denominator
 import TauCeti.NumberTheory.NumberField.Global.Adeles.WeilMatrix
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Complex objects with full level structure are modelled on theta tori

@@ -13,6 +13,7 @@ import TauCeti.Analysis.Holder.Jet.Bounds
 import TauCeti.Geometry.Manifold.ContMDiff.Holder.ChartRange
 import TauCeti.Geometry.Manifold.ContMDiff.Holder.Opens
 import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local Hölder classes of nondegenerate metrics

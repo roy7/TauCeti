@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Hopf
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Hopf
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Verma
 import TauCeti.Algebra.Algebra.Basic
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.RankOneString
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Triangular.Decomposition
 import TauCeti.RingTheory.Ideal.Quotient.Defs
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.HighestWeight.Basic
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.GradedAction
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The highest-weight modules `V(λ)`

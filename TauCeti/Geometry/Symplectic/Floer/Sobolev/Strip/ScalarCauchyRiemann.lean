@@ -11,6 +11,9 @@ public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
 import TauCeti.Geometry.Symplectic.Complex.Line
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip.WeightCrossing
 import TauCeti.LinearAlgebra.TotallyReal.Complex
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The operator `∂s + i ∂t - λ(s)` on complex functions with real boundary values

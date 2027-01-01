@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.Constructions
+import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.Constructions
 public import TauCeti.Examples.Analysis.InnerProductSpace.Variational.DiagForm
 public import Mathlib.Analysis.InnerProductSpace.l2Space
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Dimension
 import Mathlib.Analysis.Normed.Operator.Compact.FiniteDimension
+public import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.Basic
 
 /-!
 # Checks for compact form pairs and the restricted Euler–Lagrange equation

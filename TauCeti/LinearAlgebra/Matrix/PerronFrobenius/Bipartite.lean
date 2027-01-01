@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.CStarAlgebra.Spectrum
-public import TauCeti.Analysis.Matrix.L2OpNorm
-public import TauCeti.Analysis.Matrix.Resolvent.HermitianDilation
-public import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Irreducible
+import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Analysis.Matrix.Resolvent.HermitianDilation
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Irreducible
+public import Mathlib.LinearAlgebra.Matrix.Irreducible.Defs
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Positive
+import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Perron–Frobenius theory of bipartite graphs and Markov weights

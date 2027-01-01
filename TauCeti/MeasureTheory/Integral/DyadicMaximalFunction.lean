@@ -7,6 +7,7 @@ module
 
 public import TauCeti.MeasureTheory.Integral.CalderonZygmund.Decomposition
 public import TauCeti.MeasureTheory.Integral.MaximalFunction
+import TauCeti.MeasureTheory.Integral.Average
 
 /-!
 # The dyadic maximal function

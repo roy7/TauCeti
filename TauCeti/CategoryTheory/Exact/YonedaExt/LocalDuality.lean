@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
-public import TauCeti.CategoryTheory.Exact.YonedaExt.AlmostSplit
-public import TauCeti.CategoryTheory.Exact.YonedaExt.BaerSum
+import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
+import TauCeti.CategoryTheory.Exact.YonedaExt.AlmostSplit
+import TauCeti.CategoryTheory.Exact.YonedaExt.BaerSum
 public import TauCeti.CategoryTheory.Exact.YonedaExt.TrivialIdeal
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Linear
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Linear
 import TauCeti.CategoryTheory.Preadditive.Radical.TopDual
+public import TauCeti.CategoryTheory.AlmostSplit.Sequence
+public import Mathlib.RingTheory.Length
+public import Mathlib.Algebra.Module.Injective
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The local Auslander–Reiten duality of an exact category

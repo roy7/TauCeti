@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Cylinder.Fredholm
+import TauCeti.Analysis.Sobolev.Cylinder.Fredholm
 public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
 import TauCeti.Analysis.Calculus.ContDiff.Prod
@@ -16,6 +16,11 @@ import TauCeti.Geometry.Symplectic.Floer.Sobolev.Parametrix
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Stationary
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.UnitaryFrame
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
+public import TauCeti.Geometry.Symplectic.Floer.Continuation.Path
+import TauCeti.Geometry.Symplectic.Floer.EndLinearization
+import TauCeti.Analysis.Sobolev.Strip.Operator
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import TauCeti.Analysis.Calculus.FDeriv.Prod
 
 /-!
 # The index of the linearized Floer operator depends only on the asymptotic data

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.FieldCoordinates
+import TauCeti.GroupTheory.SpecificGroups.CFSG.FieldCoordinates
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.GeneratorInclusion
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.MatrixEquations
 
 /-!
 # Descent of Suzuki fixed points to the finite field

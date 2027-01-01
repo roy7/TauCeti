@@ -14,6 +14,8 @@ import TauCeti.Algebra.MvPolynomial.Degrees
 import TauCeti.Algebra.Polynomial.Degree.Comp
 import TauCeti.RingTheory.MvPolynomial.Automorphism.Basic
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The affine subgroup of the automorphism group of a polynomial ring

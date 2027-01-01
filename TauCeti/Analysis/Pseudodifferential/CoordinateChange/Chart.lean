@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.CoordinateChange.Expansion
-public import TauCeti.Analysis.Pseudodifferential.OffDiagonalKernel
-public import TauCeti.Analysis.Pseudodifferential.SmoothKernel
+import TauCeti.Analysis.Pseudodifferential.OffDiagonalKernel
+import TauCeti.Analysis.Pseudodifferential.SmoothKernel
 import TauCeti.Analysis.Calculus.ApproximatesLinearOn.Extension
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.SmulLeft
 import TauCeti.Topology.Algebra.Support
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Changes of coordinates between open sets

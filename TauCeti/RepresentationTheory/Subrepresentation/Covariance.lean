@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation
 import TauCeti.Algebra.Regular.SMul
+public import Mathlib.RepresentationTheory.Subrepresentation
 
 /-!
 # Covariant functions and subrepresentations

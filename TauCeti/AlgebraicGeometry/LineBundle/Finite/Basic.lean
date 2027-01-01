@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
 import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Semilocal
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Local triviality of line bundles over finite morphisms

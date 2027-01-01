@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.Matroid.CharacteristicPolynomial.Basic
 public import TauCeti.Combinatorics.Matroid.TuttePolynomial
 import TauCeti.Combinatorics.Matroid.Rank.ENat
 import Mathlib.Tactic.Ring
+import TauCeti.Combinatorics.Matroid.Minor.Rank
 
 /-!
 # The characteristic polynomial as a Tutte evaluation

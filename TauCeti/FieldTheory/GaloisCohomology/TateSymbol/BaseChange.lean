@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.GaloisCohomology.TateSymbol.Basic
-public import TauCeti.RingTheory.MilnorK.Transfer.Splits
+import TauCeti.RingTheory.MilnorK.Transfer.Splits
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
 import TauCeti.FieldTheory.GaloisCohomology.EmbeddingIndependence
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Defs
@@ -14,6 +14,7 @@ import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Naturality
 import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree.Module
+public import TauCeti.RingTheory.MilnorK.Transfer
 
 /-!
 # The adic Tate symbol under change of field

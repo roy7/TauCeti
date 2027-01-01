@@ -12,7 +12,10 @@ import TauCeti.Logic.Small.Opposite
 import TauCeti.RingTheory.Artinian.FiniteLength
 import TauCeti.RingTheory.MatlisDuality.Cogenerator
 public import TauCeti.RingTheory.MatlisDuality.Basic
-public import TauCeti.RingTheory.MatlisDuality.Semilocal
+import TauCeti.RingTheory.MatlisDuality.Semilocal
+import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
+import TauCeti.Algebra.Module.Injective.Envelope.Existence
+public import TauCeti.Algebra.Module.Injective.Envelope.Basic
 
 /-!
 # Matlis duality for Artin algebras

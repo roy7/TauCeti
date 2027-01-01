@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.Integral.Ito.Isometry
+import TauCeti.Probability.BrownianMotion.Integral.Ito.Isometry
 public import TauCeti.Probability.BrownianMotion.Vector.Filtered
 import Mathlib.Probability.Independence.Integration
 import TauCeti.Probability.Independence.Filtration
 import TauCeti.Probability.Independence.Sup
 import TauCeti.Probability.Process.ElementaryDensity
+public import TauCeti.Probability.BrownianMotion.Integral.Ito.Basic
+public import TauCeti.Probability.BrownianMotion.Integral.L2
+import TauCeti.Probability.BrownianMotion.Integral.Elementary
 
 /-!
 # The cross-isometry of Itô integrals against the coordinates of a vector Brownian motion

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.TensorAlgebra.Relative.Basic
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.OfArrows
-public import TauCeti.RingTheory.Idempotents.Combination
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.OfArrows
+import TauCeti.RingTheory.Idempotents.Combination
 import TauCeti.Algebra.Group.Pi.Lemmas
+public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Basic
 
 /-
 Adapted from stages 09 and 12 of the unpublished DGAInfinity-11.1-remaining-milestones

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Martingale.Basic
-public import TauCeti.Probability.Process.Predictable.Basic
+import TauCeti.Probability.Process.Predictable.Basic
 public import TauCeti.Probability.Process.TendstoUcp
 import TauCeti.Probability.Martingale.Uniform.Limit
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence.Order

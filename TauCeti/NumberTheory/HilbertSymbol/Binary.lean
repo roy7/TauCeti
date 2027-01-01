@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Quaternion.Binary
+import TauCeti.Algebra.Quaternion.Binary
 public import TauCeti.NumberTheory.HilbertSymbol.Basic
-public import TauCeti.LinearAlgebra.QuadraticForm.Binary.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Binary.Basic
 import TauCeti.NumberTheory.HilbertSymbol.Norm.Subgroup
+public import Mathlib.LinearAlgebra.QuadraticForm.IsometryEquiv
 
 /-!
 # Hilbert symbols of binary forms

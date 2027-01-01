@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Classification
 public import Mathlib.GroupTheory.SpecificGroups.Alternating.Simple
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Finiteness and simplicity of the cyclic and alternating groups on the classification list

@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Probability.Moments.Variance
 public import TauCeti.Combinatorics.SimpleGraph.Clique.Triangle.Count
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
 import TauCeti.Data.Finset.Powerset
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Clique
 import TauCeti.Probability.Moments.Covariance.Basic
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # The triangle count of the binomial random graph

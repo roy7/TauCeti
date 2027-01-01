@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.NormPow
+import TauCeti.Analysis.InnerProductSpace.NormPow
 import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+public import Mathlib.Topology.MetricSpace.Holder
 
 /-!
 # The Hölder exponent of the Schauder estimate is sharp

@@ -10,6 +10,7 @@ public import TauCeti.KnotTheory.PDCode.Basic
 public import TauCeti.RingTheory.FittingIdeal.Basic
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Alexander module and the elementary ideals of an oriented PD-code

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.Basic
 public import TauCeti.AlgebraicTopology.UniversalCover.Classification.NumberedFiber
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
 public import TauCeti.Topology.Covering.LocalPower
 
 import TauCeti.AlgebraicTopology.ThricePuncturedSphere.RestrictOver
@@ -15,6 +15,8 @@ import TauCeti.Analysis.Normed.Module.Connected
 import TauCeti.Topology.ClusterSet
 import TauCeti.Topology.OpenPartialHomeomorph.Continuity
 import TauCeti.Topology.ConnectedComponents
+import TauCeti.Topology.IsLocalHomeomorph.Basic
+public import Mathlib.Combinatorics.Enumerative.Partition.Basic
 
 /-!
 # Topological branched covers of the sphere with branch values in `{0, 1, ∞}`

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Complex
-public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Holomorphic
+import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Holomorphic
 import TauCeti.Geometry.Manifold.Complex.Compact
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Functoriality and degree zero of Dolbeault cohomology

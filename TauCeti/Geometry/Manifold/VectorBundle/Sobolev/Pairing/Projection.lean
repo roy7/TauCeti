@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.Complement
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.BesselPotential
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.BesselPotential
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Pairing
 import TauCeti.Analysis.Fredholm.Compatibility
 import TauCeti.Analysis.Normed.Module.FiniteDimension.EquivalentNorms
+import TauCeti.Geometry.Manifold.Sobolev.BesselPotential
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `L²` projection onto a finite-dimensional space of smooth sections on the Sobolev scale

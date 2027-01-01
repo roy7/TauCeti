@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Determinant
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitPlace.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Star
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.CM
 
 /-!
 # The determinant of an element supported at a split place

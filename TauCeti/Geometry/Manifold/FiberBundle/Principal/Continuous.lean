@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Equivariant
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Equivariant
 public import TauCeti.Topology.FiberBundle.Principal.Equiv
+public import TauCeti.Topology.FiberBundle.Principal.Basic
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
 
 /-!
 # Topological principal bundles as `C^0` principal bundles

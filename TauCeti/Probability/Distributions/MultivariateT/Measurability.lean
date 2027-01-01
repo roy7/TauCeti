@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Distributions.MultivariateT.Basic
 import TauCeti.MeasureTheory.Measure.Measurability
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Parameter measurability of multivariate t laws

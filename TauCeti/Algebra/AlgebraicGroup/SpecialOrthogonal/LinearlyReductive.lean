@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.CompleteReducibility
+import TauCeti.Algebra.AlgebraicGroup.Representation.CompleteReducibility
 public import TauCeti.Algebra.AlgebraicGroup.SpecialOrthogonal.Basic
 public import Mathlib.Algebra.Lie.Killing
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.LinearlyReductive
@@ -15,6 +15,15 @@ import TauCeti.Algebra.AlgebraicGroup.SpecialOrthogonal.LowRank
 import TauCeti.Algebra.AlgebraicGroup.SpecialOrthogonal.Tangent
 import TauCeti.Algebra.AlgebraicGroup.SpecialOrthogonal.Torus
 import TauCeti.Algebra.Lie.Orthogonal.Killing
+import Mathlib.RingTheory.RegularLocalRing.Defs
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Basic
+public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Complete reducibility for special orthogonal groups in characteristic zero

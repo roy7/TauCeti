@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Green
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Green
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Adjoint.Difference
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.PartitionOfUnity
@@ -19,8 +19,14 @@ import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.ExtendByZero
 import TauCeti.Analysis.Normed.Module.Annihilator
 import TauCeti.Analysis.Normed.Module.Dual.Adjoint
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Precomp
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Cokernel
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Pairing
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Adjoint.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Basic
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Duality for smooth real Cauchy–Riemann operators on closed surfaces

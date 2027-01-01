@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.MarkedEvaluation.Continuation
+import TauCeti.AlgebraicTopology.DGLocalSystem.MarkedEvaluation.Continuation
 public import TauCeti.Geometry.Manifold.Morse.DG.Sublevel.Region.DirectMap
 public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
-public import TauCeti.Geometry.Manifold.Morse.Stable.SublevelRegion.ContinuationPath
+import TauCeti.Geometry.Manifold.Morse.Stable.SublevelRegion.ContinuationPath
 import TauCeti.Geometry.Manifold.Morse.DG.Continuation.Representing
+public import TauCeti.Topology.Homotopy.Homotopic.Homotopy
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Independence of the direct map between saturated regions from the choices

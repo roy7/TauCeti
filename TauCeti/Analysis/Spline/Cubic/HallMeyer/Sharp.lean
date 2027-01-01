@@ -16,6 +16,7 @@ import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import TauCeti.Analysis.Calculus.Deriv.Parity
 import TauCeti.Analysis.Calculus.IteratedDeriv.Basic
 import TauCeti.Analysis.Calculus.PeriodicDeriv
+import Mathlib.Analysis.Calculus.Deriv.Pow
 
 /-!
 # Sharpness of the constants of Hall and Meyer

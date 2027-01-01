@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors, PDEAtlas Team
 -/
 module
 
-public import TauCeti.Analysis.Convex.Legendre.Basic
-public import TauCeti.Analysis.Convex.Superlinear
+import TauCeti.Analysis.Convex.Legendre.Basic
+import TauCeti.Analysis.Convex.Superlinear
 import TauCeti.Analysis.Convex.Cocoercive
 import TauCeti.Analysis.Convex.Conjugate.Strong
 import TauCeti.Analysis.Convex.Strong
 import TauCeti.Analysis.Convex.Subdifferential.Strong.ConvexMinimizer
 import TauCeti.Analysis.InnerProductSpace.Young
+public import TauCeti.Analysis.Convex.Conjugate.Basic
+public import Mathlib.Analysis.Convex.Strong.Basic
+import Mathlib.Analysis.Convex.Continuous
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Semiconcavity of the Legendre transform and finite-dimensional gradient estimates

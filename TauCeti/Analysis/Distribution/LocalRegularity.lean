@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.ChangeOfVariables
-public import TauCeti.Analysis.Distribution.SmulLeft
+import TauCeti.Analysis.Distribution.SmulLeft
 
 /-!
 # Notions of local regularity of distributions

@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Group.Ends.Basic
 import TauCeti.Combinatorics.SimpleGraph.Cayley.FreeGroup
 import TauCeti.GroupTheory.FreeGroup.Basis
 import TauCeti.GroupTheory.FreeGroup.Reduce
+import TauCeti.Combinatorics.SimpleGraph.Cayley.Basic
 
 /-!
 # Ends of free groups

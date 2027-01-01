@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Algebra
+import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Algebra
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Fundamental
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The reversal of the quasisymmetric functions

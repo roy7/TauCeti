@@ -8,13 +8,14 @@ module
 public import Mathlib.Algebra.Category.FGModuleCat.Abelian
 public import Mathlib.CategoryTheory.Abelian.Subcategory
 public import Mathlib.LinearAlgebra.Dimension.FreeAndStrongRankCondition
-public import TauCeti.Algebra.Category.FGModuleCat.Zero
+import TauCeti.Algebra.Category.FGModuleCat.Zero
 public import TauCeti.CategoryTheory.GradedObject.FiniteSupport.Basic
-public import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.CategoryTheory.Linear.Endomorphism
 public import TauCeti.CategoryTheory.Linear.SplitSimpleFamily
 public import TauCeti.CategoryTheory.Semisimple.Basic
 public import TauCeti.CategoryTheory.Simple.Classes
 import TauCeti.CategoryTheory.Simple.Biproduct
+import TauCeti.CategoryTheory.Linear.Biproduct
 /-!
 # Split simple families over a field and finite semisimple categories
 

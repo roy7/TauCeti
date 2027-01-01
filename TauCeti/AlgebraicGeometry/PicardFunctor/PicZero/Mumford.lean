@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Kernel
+import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Kernel
 public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.MonoidScheme
+public import TauCeti.AlgebraicGeometry.PicardFunctor.Mumford
 
 /-!
 # The Mumford map into `Pic⁰`

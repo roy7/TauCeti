@@ -7,10 +7,15 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.KanComplex
 public import Mathlib.AlgebraicTopology.SingularSet
-public import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Codiscrete
-public import TauCeti.AlgebraicTopology.SimplicialSet.PiZero
+import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Codiscrete
+import TauCeti.AlgebraicTopology.SimplicialSet.PiZero
 public import TauCeti.AlgebraicTopology.SimplicialSet.ULift
+public import Mathlib.CategoryTheory.CodiscreteCategory
+public import Mathlib.Combinatorics.Quiver.ReflQuiver
+import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
+public import Mathlib.AlgebraicTopology.SimplicialSet.Homotopy
+public import Mathlib.AlgebraicTopology.SimplicialSet.PiZero
 
 /-!
 # Small models of simplicial homotopy types

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.HardSphere.Configurations.Packing
+import TauCeti.Dynamics.HardSphere.Configurations.Packing
 public import TauCeti.Dynamics.HardSphere.Configurations.Contact.Normal
-public import TauCeti.Dynamics.HardSphere.PositionSpace.UnitTorus.Norm
+import TauCeti.Dynamics.HardSphere.PositionSpace.UnitTorus.Norm
 import TauCeti.Analysis.InnerProductSpace.PiL2
-import TauCeti.Geometry.Euclidean.Volume.UnitBall
+public import TauCeti.Geometry.Euclidean.Volume.UnitBall
+public import TauCeti.Dynamics.HardSphere.PositionSpace.UnitTorus
+public import TauCeti.Dynamics.HardSphere.Configurations
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples: hard-core sets, contacts and packing on the unit torus

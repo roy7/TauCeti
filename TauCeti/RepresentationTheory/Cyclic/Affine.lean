@@ -14,6 +14,7 @@ public import Mathlib.Logic.Function.Iterate
 public import TauCeti.RepresentationTheory.Cyclic.Automorphism
 import Mathlib.Data.Nat.Prime.Basic
 import Mathlib.Tactic.Abel
+import TauCeti.Data.ZMod.MonoidHomEquiv
 
 /-!
 # Affine automorphisms of an additive commutative group

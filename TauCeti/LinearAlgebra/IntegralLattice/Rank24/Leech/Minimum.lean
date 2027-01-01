@@ -7,6 +7,11 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Minimum
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.BigOperators.Field
 
 /-!
 # The congruence model of the Leech lattice and its minimum

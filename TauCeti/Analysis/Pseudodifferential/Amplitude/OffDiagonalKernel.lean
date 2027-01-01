@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Pseudodifferential.Amplitude.Expansion
 public import TauCeti.Analysis.Pseudodifferential.OffDiagonalKernel
 public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Basic
+import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The kernel of the quantization of an amplitude off the diagonal

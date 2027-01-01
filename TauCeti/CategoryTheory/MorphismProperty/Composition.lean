@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.MorphismProperty.Composition
-public import TauCeti.CategoryTheory.Endomorphism.Power.Basic
+import TauCeti.CategoryTheory.Endomorphism.Power.Basic
+public import Mathlib.CategoryTheory.Endomorphism
 
 /-!
 # Powers of endomorphisms and multiplicative morphism properties

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Belyi.FieldOfModuli
-public import TauCeti.FieldTheory.FunctionField.Belyi.Polynomial.GaloisAction
+import TauCeti.FieldTheory.FunctionField.Belyi.Polynomial.GaloisAction
 import TauCeti.FieldTheory.IsAlgClosed.Automorphism
+public import TauCeti.FieldTheory.FunctionField.Belyi.Polynomial.Bundled
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Fields of moduli of polynomial Belyi pairs with rational coefficients

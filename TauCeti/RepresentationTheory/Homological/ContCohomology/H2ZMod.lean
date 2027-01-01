@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Module.ZMod
 public import TauCeti.Algebra.Module.ZMod.SMulCommClass
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree.Module
 public import TauCeti.Topology.Algebra.ConstMulAction.ZMod
+import Mathlib.Data.EReal.Inv
 
 /-!
 # `H²(G, M)` as a `ZMod n`-module

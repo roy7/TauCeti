@@ -8,11 +8,12 @@ module
 public import Mathlib.GroupTheory.IsPerfect
 public import TauCeti.AlgebraicTopology.Homotopy.Relative.Exact
 public import TauCeti.Topology.Homotopy.Cube.Concatenation
-public import TauCeti.Topology.Homotopy.Homotopic.With
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Homotopy
+import TauCeti.Topology.Homotopy.Homotopic.With
+import TauCeti.Topology.Homotopy.HomotopyGroup.Homotopy
 import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 import TauCeti.GroupTheory.IsPerfect
 import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import TauCeti.Topology.Homotopy.GenLoop.Homotopic
 
 /-!
 # The group structure on relative homotopy groups

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.Attached.Basic
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.Conjugation
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.Conjugation
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+public import TauCeti.FieldTheory.KrullTopology
 
 /-!
 # Attachment under conjugation

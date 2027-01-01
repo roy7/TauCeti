@@ -8,6 +8,10 @@ module
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Fundamental
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Skew.Ribbon
 import TauCeti.RingTheory.NoncommSymmetricFunction.Pairing
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The fundamental coordinates of a symmetric function are ribbon coefficients

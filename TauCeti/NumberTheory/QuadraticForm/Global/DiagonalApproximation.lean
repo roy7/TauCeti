@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.QuadraticForm.Global.Discriminant
+import TauCeti.NumberTheory.QuadraticForm.Global.Discriminant
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.SquareClass
 import TauCeti.NumberTheory.NumberField.Global.Approximation.SquareClass
+public import TauCeti.NumberTheory.QuadraticForm.Global.Localization
+public import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
 
 /-!
 # Approximating local quadratic forms with a fixed discriminant

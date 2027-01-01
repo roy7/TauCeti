@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Graded.Multilinear.Basic
-public import TauCeti.Algebra.Module.GradedModule.Multilinear.Suspension
+import TauCeti.Algebra.Module.GradedModule.Multilinear.Suspension
 public import Mathlib.Algebra.Module.Submodule.Equiv
+import TauCeti.Algebra.Module.GradedModule.Multilinear.Basic
+public import TauCeti.Algebra.Ring.NegOnePow
 
 /-!
 # Suspension of operations on composable paths

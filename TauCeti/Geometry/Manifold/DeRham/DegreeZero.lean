@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Basic
+import TauCeti.Geometry.Manifold.DeRham.Basic
 public import TauCeti.Geometry.Manifold.DeRham.CompactSupport
 public import Mathlib.Topology.LocallyConstant.Algebra
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
@@ -13,6 +13,8 @@ import TauCeti.Geometry.Manifold.MFDeriv.Constancy
 import TauCeti.Geometry.Manifold.Topology
 import TauCeti.Topology.Connected.TotallyDisconnected
 import TauCeti.Topology.LocallyConstant.ConnectedComponents
+import TauCeti.Geometry.Manifold.DifferentialForm.Support
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # De Rham cohomology in degree zero

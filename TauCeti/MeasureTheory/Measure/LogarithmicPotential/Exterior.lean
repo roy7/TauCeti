@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Comparison
+import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Comparison
 public import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
 import Mathlib.Analysis.InnerProductSpace.Harmonic.Constructions
 import TauCeti.Analysis.InnerProductSpace.Laplacian.ParametricIntegral
 import TauCeti.Analysis.SpecialFunctions.Log.MulLog
 import TauCeti.Analysis.SpecialFunctions.Integrability.Log
+public import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Potential
+public import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Logarithmic potentials outside a compact carrier

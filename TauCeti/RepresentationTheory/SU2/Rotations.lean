@@ -11,6 +11,8 @@ public import Mathlib.Logic.Equiv.Fin.Rotate
 import Mathlib.Data.Matrix.Reflection
 import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Basic
 public import TauCeti.RepresentationTheory.SU2.RotationTorus
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Coordinate rotations in three dimensions

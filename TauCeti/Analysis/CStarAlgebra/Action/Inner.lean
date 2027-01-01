@@ -7,8 +7,11 @@ module
 
 public import Mathlib.Algebra.Star.UnitaryStarAlgAut
 public import TauCeti.Analysis.CStarAlgebra.Action.Analytic
-public import TauCeti.Analysis.CStarAlgebra.Exponential
+import TauCeti.Analysis.CStarAlgebra.Exponential
 import TauCeti.Analysis.SpecialFunctions.Exponential
+public import Mathlib.Analysis.CStarAlgebra.Exponential
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Inner dynamics of a self-adjoint element

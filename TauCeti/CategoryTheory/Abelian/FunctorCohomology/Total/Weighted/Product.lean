@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Total.Weighted.Basic
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Total.Binomial
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Total.ExternalProduct
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Total.Binomial
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Total.ExternalProduct
 
 /-!
 # The product rule for weighted comparison maps

@@ -8,6 +8,10 @@ module
 import TauCeti.Topology.Compactification.OnePoint.Basic
 import TauCeti.Topology.Spectral.LocallyProConstructible
 import TauCeti.Topology.Spectral.PatchCriterion
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.Topology.Spectral.ConstructibleTopology
+import TauCeti.Topology.Spectral.Prespectral
+import TauCeti.Topology.Spectral.SpectralMap
 
 /-!
 # Checks for locally pro-constructible images

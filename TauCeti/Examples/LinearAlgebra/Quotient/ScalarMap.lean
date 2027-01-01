@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.ZMod.LocalRing
-public import TauCeti.Data.ZMod.LocalRing
-public import TauCeti.Data.ZMod.Nilpotent
-public import TauCeti.LinearAlgebra.Quotient.ScalarMap
-public import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
+import TauCeti.Data.ZMod.LocalRing
+import TauCeti.Data.ZMod.Nilpotent
+import TauCeti.LinearAlgebra.Quotient.ScalarMap
+import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
 
 /-!
 # Checks for multiplication by a scalar between quotients by ideals

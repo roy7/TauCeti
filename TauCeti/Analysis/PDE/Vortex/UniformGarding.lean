@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Energy
+import TauCeti.Analysis.PDE.Vortex.Energy
 public import TauCeti.Analysis.PDE.Vortex.Garding
-public import TauCeti.Analysis.PDE.Vortex.WeightedEstimate
+import TauCeti.Analysis.PDE.Vortex.WeightedEstimate
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Calculus.FDeriv.Norm
@@ -20,6 +20,11 @@ import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.Bochner.CauchySchwarz
 import TauCeti.MeasureTheory.Integral.MeanInequalities
+public import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.SoftMin
+import TauCeti.Analysis.PDE.Vortex.Decay
+public import TauCeti.Analysis.Complex.ZeroMultiplicity
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Gårding inequality at a plane vortex, uniformly over the moduli space

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Basic
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Dimension
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Dimension
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Left strong stratification

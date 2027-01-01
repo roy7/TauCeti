@@ -9,6 +9,8 @@ public import TauCeti.Combinatorics.ElectricalNetwork.Infinite.Tree.Biased
 public import TauCeti.Combinatorics.ElectricalNetwork.RandomWalk
 public import TauCeti.Probability.MarkovChain.Recurrence
 import TauCeti.Combinatorics.ElectricalNetwork.Infinite.Transience
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Lyons's theorem on biased random walks on trees

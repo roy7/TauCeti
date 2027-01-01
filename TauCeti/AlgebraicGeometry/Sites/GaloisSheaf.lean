@@ -7,6 +7,7 @@ module
 
 public import Mathlib.FieldTheory.AbsoluteGaloisGroup
 public import TauCeti.CategoryTheory.Sites.ContinuousMap
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Galois-valued sections on the v-site

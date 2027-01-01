@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.ExcursionFamily.Condensed
 public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.TorsionFreeQuotient
-public import TauCeti.RingTheory.Ideal.ScalarTorsion.Points
+import TauCeti.RingTheory.Ideal.ScalarTorsion.Points
 import TauCeti.Algebra.Module.Torsion.Localization
 
 /-!

@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Wirtinger.Forms
-public import TauCeti.Analysis.Complex.Wirtinger.Potential
+import TauCeti.Analysis.Complex.Wirtinger.Potential
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Complex.PowerSeries.Polydisc
 import TauCeti.Analysis.Complex.UniformLimit
 import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
 import TauCeti.Topology.MetricSpace.Pseudo.Pi
+import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
 
 /-!
 # The `bar∂`-Poincaré lemma on polydiscs

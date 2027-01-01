@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Hom
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
+import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Hom
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SMul
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SectionChartData.FiberMap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sobolev sections of a fibrewise product bundle

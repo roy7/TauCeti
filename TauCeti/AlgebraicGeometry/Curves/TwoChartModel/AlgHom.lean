@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Birational.AlgHom
+import TauCeti.AlgebraicGeometry.Birational.AlgHom
 public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Map
-public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Proper
+import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Proper
 
 -- Proof-only: a morphism over `k` of schemes locally of finite type over `k` is locally of finite
 -- type.
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Over
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Morphisms of two-chart models are embeddings of function fields

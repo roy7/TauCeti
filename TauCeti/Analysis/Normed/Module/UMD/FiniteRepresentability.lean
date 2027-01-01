@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.UMD.Basic
-public import TauCeti.Probability.Martingale.PaleyWalsh.FiniteRepresentability
+import TauCeti.Probability.Martingale.PaleyWalsh.FiniteRepresentability
+public import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Basic
 
 /-!
 # Optimal UMD bounds and finite representability

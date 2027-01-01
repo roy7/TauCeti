@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.WeightFiltration
 import TauCeti.LinearAlgebra.Eigenspace.Transport
 public import Mathlib.Algebra.Exact.Basic
+import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Spectrum
 
 /-!
 # Exactness of the weight filtration

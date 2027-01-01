@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Flow.Basic
+import TauCeti.Dynamics.Flow.Basic
 public import TauCeti.Dynamics.TopologicalEntropy.DynamicalDistance
 public import TauCeti.Dynamics.TopologicalEntropy.Flow
 import Mathlib.Dynamics.TopologicalEntropy.Subset

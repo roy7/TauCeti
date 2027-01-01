@@ -7,10 +7,14 @@ module
 
 public import Mathlib.RingTheory.Smooth.Local
 public import Mathlib.RingTheory.Smooth.StandardSmooth
-public import TauCeti.RingTheory.LocalRing.Coordinates
+import TauCeti.RingTheory.LocalRing.Coordinates
 import Mathlib.RingTheory.LocalRing.Module
 import TauCeti.RingTheory.Kaehler.Conormal
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import TauCeti.RingTheory.LocalRing.Module
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.Dimension.OrzechProperty
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Smoothness after inverting a Jacobian minor

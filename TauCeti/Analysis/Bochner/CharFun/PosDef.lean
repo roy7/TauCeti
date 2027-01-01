@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Bochner.CharFun.Basic
+import TauCeti.Analysis.Bochner.CharFun.Basic
 public import Mathlib.MeasureTheory.Integral.BoundedContinuousFunction
 public import Mathlib.LinearAlgebra.Matrix.PosDef
 public import Mathlib.Analysis.Complex.Order
+public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
 
 /-!
 # A measure's characteristic function is positive definite

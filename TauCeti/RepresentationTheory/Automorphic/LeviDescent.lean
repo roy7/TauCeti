@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Automorphic.ChamberExpansion
-public import TauCeti.RepresentationTheory.Automorphic.PartialRegularization
+import TauCeti.RepresentationTheory.Automorphic.PartialRegularization
 import TauCeti.RepresentationTheory.Automorphic.FaceCoefficient
 import TauCeti.Topology.Algebra.Module.Baire
+public import TauCeti.RepresentationTheory.Automorphic.Regularization
+import TauCeti.Algebra.Module.ZLattice.Haar
 
 /-!
 # Summing the parabolic coefficients for a fixed Levi

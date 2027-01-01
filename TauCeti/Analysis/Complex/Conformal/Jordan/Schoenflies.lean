@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Compactification.OnePoint.Sphere
-public import TauCeti.Analysis.Complex.Conformal.Jordan.Complement
+import TauCeti.Analysis.Complex.Conformal.Jordan.Complement
 import TauCeti.AlgebraicTopology.Sphere.CircleEmbedding
 import TauCeti.Analysis.Complex.PlaneSeparation.JordanCurve
 import TauCeti.Analysis.InnerProductSpace.Sphere.Stereographic
@@ -14,6 +14,9 @@ import TauCeti.Analysis.Normed.Module.Ball.Radial.Cone
 import TauCeti.Logic.Equiv.Set
 import TauCeti.Topology.Homeomorph.Piecewise
 import TauCeti.Topology.Homeomorph.SetCongr
+public import TauCeti.Topology.FilledHull
+public import TauCeti.Topology.JordanCurve.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Schoenflies theorem

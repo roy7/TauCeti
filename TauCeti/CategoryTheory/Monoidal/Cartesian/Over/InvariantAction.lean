@@ -7,7 +7,9 @@ module
 
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Mod
 public import TauCeti.CategoryTheory.Comma.Over
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
+public import Mathlib.Algebra.Group.End
 
 /-!
 # The action over the target of an invariant morphism

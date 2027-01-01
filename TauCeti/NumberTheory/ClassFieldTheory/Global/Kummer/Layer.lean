@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.KummerLayer
-public import TauCeti.NumberTheory.NumberField.Units.SUnit.Basic
+import TauCeti.NumberTheory.NumberField.Units.SUnit.Basic
 public import Mathlib.NumberTheory.NumberField.ClassNumber
+public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
+public import TauCeti.RingTheory.DedekindDomain.SInteger.Rank
+public import TauCeti.FieldTheory.IsSepClosed
 
 /-!
 # The Kummer layer of the `S`-units

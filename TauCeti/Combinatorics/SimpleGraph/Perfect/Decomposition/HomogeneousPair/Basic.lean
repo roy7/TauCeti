@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Perfect.Antitwins
-public import TauCeti.Combinatorics.SimpleGraph.Perfect.StarCutset
+import TauCeti.Combinatorics.SimpleGraph.Perfect.Antitwins
+import TauCeti.Combinatorics.SimpleGraph.Perfect.StarCutset
+public import TauCeti.Combinatorics.SimpleGraph.Perfect.MinimalImperfect
 
 /-!
 # Homogeneous pairs

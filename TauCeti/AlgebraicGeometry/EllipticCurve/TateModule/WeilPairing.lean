@@ -11,6 +11,11 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.WeilPairi
 import TauCeti.Algebra.Algebra.Units.Action
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.WeilPairing.Compatibility
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.WeilPairing.Galois
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The ℓ-adic Weil pairing

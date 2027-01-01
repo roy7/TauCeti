@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.EssentialImage
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Basic
-public import TauCeti.Algebra.Bialgebra.GroupLike.Map
-public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Comap
-public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Kernel
+import TauCeti.Algebra.Bialgebra.GroupLike.Map
+import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Comap
+import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Kernel
 import TauCeti.Algebra.Bialgebra.GroupLike.Evaluation
 import TauCeti.Algebra.Coalgebra.Comodule.Weight.Regular
+import Mathlib.RingTheory.HopfAlgebra.GroupLike
 
 /-!
 # Closed subgroups of diagonalizable affine groups

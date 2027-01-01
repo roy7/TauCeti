@@ -10,9 +10,10 @@ import TauCeti.Topology.Algebra.Group.Generation.Basic
 
 import TauCeti.GroupTheory.GroupExtension.FactorSetOfSection
 public import TauCeti.GroupTheory.GroupExtension.Of.Surjective
-public import TauCeti.GroupTheory.GroupExtension.Pullback
+import TauCeti.GroupTheory.GroupExtension.Pullback
 public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Basic
 public import TauCeti.Topology.Algebra.GroupExtension.Profinite
+public import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # The pullback extension of a finite embedding problem

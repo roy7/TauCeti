@@ -11,6 +11,8 @@ import TauCeti.Analysis.CStarAlgebra.Category.Idempotent
 import TauCeti.Analysis.CStarAlgebra.Category.Simple
 import TauCeti.Analysis.CStarAlgebra.Category.Standard.Biproduct
 import TauCeti.Analysis.CStarAlgebra.Category.Trace.Biproduct
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Existence of standard solutions of the conjugate equations

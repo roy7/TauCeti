@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ACL.OfWeakDeriv
+import TauCeti.Analysis.Calculus.ACL.OfWeakDeriv
 public import TauCeti.Analysis.Quasiregular.Euclidean
 import TauCeti.MeasureTheory.Function.MemLpLoc
+import TauCeti.Analysis.Calculus.ACL.WeakDeriv
+public import TauCeti.Analysis.Calculus.ACL.Basic
 
 /-!
 # Quasiregular maps are the `ACLⁿ` maps of Martio, Rickman and Väisälä

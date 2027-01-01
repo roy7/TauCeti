@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Combinatorics.SimpleGraph.MinSpanningForest.Minimax
 import Mathlib.Combinatorics.SimpleGraph.Star
+public import Mathlib.Data.Sym.Sym2
+import TauCeti.Combinatorics.SimpleGraph.MinSpanningForest.Optimality
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.EdgeSide
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 
 /-!
 # Examples of minimum spanning forests

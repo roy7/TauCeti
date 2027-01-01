@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Convexity
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Convexity
 import TauCeti.Analysis.Convex.Polyhedron.FreeDirection
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Geometry.Symplectic.Coadjoint.RationalNormal
 import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.LevelAction
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Polytope
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+import TauCeti.RepresentationTheory.ReflectingHyperplane.FundamentalDomain
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Kirwan's theorem: the moment polytope is rational

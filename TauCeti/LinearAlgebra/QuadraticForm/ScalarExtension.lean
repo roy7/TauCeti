@@ -8,13 +8,15 @@ module
 public import Mathlib.LinearAlgebra.QuadraticForm.Basis
 public import Mathlib.LinearAlgebra.QuadraticForm.Radical
 public import Mathlib.LinearAlgebra.QuadraticForm.TensorProduct
-public import TauCeti.LinearAlgebra.BilinearForm.BaseChange
-public import TauCeti.LinearAlgebra.PerfectPairing.BaseChange
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+import TauCeti.LinearAlgebra.PerfectPairing.BaseChange
 public import TauCeti.LinearAlgebra.QuadraticForm.TotallyIsotropic
 import TauCeti.LinearAlgebra.QuadraticForm.BaseChange
 import TauCeti.LinearAlgebra.TensorProduct.Kernel
 import TauCeti.LinearAlgebra.TensorProduct.Range
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 
 /-!
 # Scalar extension of quadratic forms without inverting two

@@ -15,8 +15,8 @@ public import Mathlib.Data.Set.Card
 public import Mathlib.SetTheory.Cardinal.Finite
 public import Mathlib.Data.Finsupp.Lex
 public import Mathlib.Algebra.Order.Ring.Int
-public import TauCeti.Data.Finsupp.Order
-public import TauCeti.Data.Finsupp.MapDomain
+import TauCeti.Data.Finsupp.Order
+import TauCeti.Data.Finsupp.MapDomain
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.BigOperators.Finsupp.Fin
 import Mathlib.Algebra.Module.BigOperators

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Optimization.FISTA.Proximal
+import TauCeti.Analysis.Optimization.FISTA.Proximal
 import TauCeti.Analysis.Optimization.LeastSquares
 import TauCeti.Analysis.InnerProductSpace.Euclidean.Sparsity
+public import TauCeti.Analysis.Optimization.FISTA.Basic
+public import TauCeti.Analysis.Optimization.ProximalMap.Basic
 
 /-!
 # FISTA for least squares with an ℓ¹ penalty

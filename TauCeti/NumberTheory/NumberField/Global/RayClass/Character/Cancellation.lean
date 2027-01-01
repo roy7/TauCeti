@@ -10,6 +10,9 @@ public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Sum
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Weight.Basic
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Cancellation.DegreeOne
 import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.PartialSums
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Cancellation for the ideal weight of a ray class character

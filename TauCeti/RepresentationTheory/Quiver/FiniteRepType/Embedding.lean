@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Basic
-public import TauCeti.RepresentationTheory.Quiver.Representation.ExtendByZero
+import TauCeti.RepresentationTheory.Quiver.Representation.ExtendByZero
+public import TauCeti.Combinatorics.Quiver.Embedding
+import TauCeti.CategoryTheory.Skeletal
 
 /-!
 # Finite representation type passes to subquivers

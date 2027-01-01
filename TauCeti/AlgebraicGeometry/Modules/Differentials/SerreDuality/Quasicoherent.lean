@@ -5,9 +5,15 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.SerreDuality.Coherent
+import TauCeti.AlgebraicGeometry.Modules.Differentials.SerreDuality.Coherent
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FilteredColimit
 import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Noetherian
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.SerreDuality.Basic
+import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.FinitePresentation
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Serre duality through the residue trace for quasi-coherent sheaves

@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.PowerTorsion
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ConstantLoopKernel
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.SerreClass
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.PowerTorsion
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ConstantLoopKernel
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.SerreClass
 import TauCeti.AlgebraicTopology.PathComponent
+public import TauCeti.Topology.MappingSpace.Sphere.Moore.Basic
+public import TauCeti.AlgebraicTopology.SerreClass.PowerTorsion
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ReducedHomology
+public import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.Topology.Homotopy.HomotopyGroup.PathComponent
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
+import Mathlib.CategoryTheory.Limits.Lattice
 
 /-!
 # Homotopy groups annihilated by a power of `d`, from the double loop space

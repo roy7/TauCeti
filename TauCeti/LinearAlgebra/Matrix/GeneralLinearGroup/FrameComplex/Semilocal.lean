@@ -15,6 +15,7 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UnimodularFrame.Semilocal
 import TauCeti.LinearAlgebra.Unimodular
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.StableRange.Semilocal
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The frame complex over semilocal rings

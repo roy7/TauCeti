@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Adjoint.Uniform.Continuity
-public import TauCeti.Analysis.Pseudodifferential.Lp.BesselPotentialSpace
+import TauCeti.Analysis.Pseudodifferential.Lp.BesselPotentialSpace
 import TauCeti.Analysis.Pseudodifferential.Lp.SymbolContinuity
+public import TauCeti.Analysis.Sobolev.BesselPotential.Schwartz
 
 /-!
 # The truncated adjoint expansion on `H^{s,p}`

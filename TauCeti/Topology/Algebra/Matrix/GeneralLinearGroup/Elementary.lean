@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Topology.Algebra.Group.Matrix
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
-public import TauCeti.Topology.Homotopy.HomotopyClassGroup.Basic
+import TauCeti.Topology.Homotopy.HomotopyClassGroup.Basic
 import TauCeti.Topology.Instances.Matrix
+public import Mathlib.Topology.Homotopy.Basic
+public import Mathlib.Topology.ContinuousMap.Algebra
 
 /-!
 # Elementary matrices of continuous functions are nullhomotopic

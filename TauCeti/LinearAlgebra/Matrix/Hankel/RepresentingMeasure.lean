@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Rank
-public import TauCeti.LinearAlgebra.Matrix.Hankel.PosSemidef
+import TauCeti.LinearAlgebra.Matrix.Hankel.PosSemidef
 public import TauCeti.Probability.Distributions.Rademacher.Basic
 import Mathlib.Algebra.Order.Star.Real
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
@@ -20,6 +20,7 @@ import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.MeasureTheory.Measure.Support
 import TauCeti.Probability.Moments.CompactDeterminacy
 import TauCeti.Probability.Moments.Determinacy
+public import TauCeti.LinearAlgebra.Matrix.Hankel
 
 /-!
 # Representing measures, rank, and singular moment sections

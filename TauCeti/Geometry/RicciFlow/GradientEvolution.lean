@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Variation
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
 import TauCeti.Geometry.RicciFlow.ConnectionVariation
 import TauCeti.Topology.Algebra.Module.BilinearForm
+public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Family
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Gradient-energy evolution under Ricci flow

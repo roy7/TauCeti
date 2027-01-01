@@ -8,8 +8,8 @@ module
 public import Mathlib.LinearAlgebra.DFinsupp
 public import Mathlib.RingTheory.Noetherian.Basic
 public import Mathlib.RingTheory.SimpleModule.Basic
-public import TauCeti.Algebra.Module.Submodule.Finite
-public import TauCeti.RingTheory.Finiteness.Basic
+import TauCeti.Algebra.Module.Submodule.Finite
+import TauCeti.RingTheory.Finiteness.Basic
 
 /-!
 # Locally finite modules over an algebra

@@ -18,6 +18,8 @@ import TauCeti.MeasureTheory.MeasurableSpace.Embedding
 import TauCeti.NumberTheory.NumberField.Discriminant.Basic
 import TauCeti.Topology.Algebra.Support
 import TauCeti.Topology.LocallyConstant.Algebra
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CosetExpansion
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.CosetDecomposition
 
 /-!
 # Schwartz–Bruhat functions on `𝔸_K^ι` and their Fourier transform

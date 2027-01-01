@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteVacuum
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Haar.PiIntegralAdeles
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Haar.PiIntegralAdeles
 import TauCeti.NumberTheory.NumberField.Countable
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Haar
+import TauCeti.RingTheory.DedekindDomain.Countable
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The finite vacuum for the normalized product Haar measure

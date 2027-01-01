@@ -27,6 +27,7 @@ import Mathlib.Analysis.Normed.Module.Completion
 import Mathlib.Analysis.Normed.Module.Convex
 import TauCeti.Analysis.Analytic.Basic
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
+public import TauCeti.Analysis.Calculus.FormalMultilinearSeries
 
 /-!
 # Restrictions to lines and iterated derivatives of analytic functions

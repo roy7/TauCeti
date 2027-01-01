@@ -5,19 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.RealProjective.Homology
-public import TauCeti.AlgebraicTopology.Cellular.RealProjective.Orientation
-public import TauCeti.AlgebraicTopology.Singular.Sphere
-public import TauCeti.AlgebraicTopology.Singular.Transfer.LivesOver
+import TauCeti.AlgebraicTopology.Cellular.RealProjective.Homology
+import TauCeti.AlgebraicTopology.Cellular.RealProjective.Orientation
+import TauCeti.AlgebraicTopology.Singular.Sphere
+import TauCeti.AlgebraicTopology.Singular.Transfer.LivesOver
 public import TauCeti.AlgebraicTopology.Singular.Transfer.Sign
 public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Deck
 public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Projectivization
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalHomeomorph
 import TauCeti.AlgebraicTopology.LocalCoefficient.Sign.Character
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.TopHomology
-import TauCeti.AlgebraicTopology.Singular.Twisted.HomotopyInvariance.Basic
+public import TauCeti.AlgebraicTopology.Singular.Twisted.HomotopyInvariance.Basic
 import TauCeti.CategoryTheory.Groupoid.ConnectedFunctor
 import TauCeti.Geometry.Sphere.Connected
+public import TauCeti.AlgebraicTopology.Singular.Twisted.LivesOver
+public import TauCeti.Geometry.Manifold.Instances.Projectivization
+import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
+import Mathlib.Geometry.Manifold.Instances.Sphere
+import TauCeti.Algebra.Module.Equiv.SpanSingleton
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
 
 /-!
 # Top homology of even-dimensional real projective space with twisted coefficients

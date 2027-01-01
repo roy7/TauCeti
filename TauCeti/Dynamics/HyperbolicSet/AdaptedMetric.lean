@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.HyperbolicSet.Closed
+import TauCeti.Dynamics.HyperbolicSet.Closed
 public import Mathlib.Topology.Compactness.SigmaCompact
 import TauCeti.Algebra.Order.BigOperators.Ring.Finset
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
@@ -16,6 +16,8 @@ import TauCeti.Topology.VectorBundle.Bilinear
 import TauCeti.Topology.VectorBundle.Riemannian.Basic
 import TauCeti.Topology.VectorBundle.Section.Basic
 import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
+public import TauCeti.Dynamics.HyperbolicSet.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Adapted metrics for hyperbolic sets of diffeomorphisms

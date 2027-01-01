@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Generators
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Sum
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Sum
 import Mathlib.Algebra.CharP.Lemmas
 import Mathlib.RingTheory.MvPolynomial.Tower
 import Mathlib.RingTheory.Polynomial.Basic
@@ -18,6 +18,10 @@ import TauCeti.Data.Fintype.Fiber.Basic
 import TauCeti.RingTheory.MvPolynomial.Symmetric.NewtonIdentities
 import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.Generic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import TauCeti.RingTheory.PowerSeries.Rescale
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+public import Mathlib.RingTheory.PowerSeries.Basic
 
 /-!
 # The universal polynomials of λ-rings

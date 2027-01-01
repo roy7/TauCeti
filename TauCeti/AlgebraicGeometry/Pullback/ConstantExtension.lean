@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.Ring.Constructions
-public import TauCeti.AlgebraicGeometry.Pullback.FunctionField
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Parameter
+import TauCeti.AlgebraicGeometry.Pullback.FunctionField
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Parameter
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.FractionField
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basic
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+public import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 
 /-!
 # Extending the constants of a morphism

@@ -8,6 +8,10 @@ module
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeG2.Unipotent
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeG2.Weyl
 import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Positive.Borel.Candidate
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.DiagonalFactor
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.TorusCentralizer
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The Borel subgroup of the Ree G₂ fixed-point group

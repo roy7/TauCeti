@@ -8,6 +8,8 @@ module
 public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Fubini
 public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Module
 public import TauCeti.RepresentationTheory.Smooth.CompactSupport
+import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Integral
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Convolution against a Haar measure with values in a ring

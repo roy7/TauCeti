@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Statistics.Bayes.Leapfrog.Derivative
+import TauCeti.Statistics.Bayes.Leapfrog.Derivative
 import Mathlib.Analysis.Complex.OperatorNorm
 import Mathlib.Analysis.InnerProductSpace.Basic
 import Mathlib.LinearAlgebra.Matrix.ToLin
+public import TauCeti.Statistics.Bayes.Leapfrog.Basic
+public import TauCeti.Geometry.Symplectic.Standard.Compatible
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.Topology.Algebra.Module.Determinant
 
 /-!
 # Examples: the derivative of the leapfrog step

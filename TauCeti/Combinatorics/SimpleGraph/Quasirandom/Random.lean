@@ -5,8 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Quasirandom.Convergence
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.HomDensity
+import TauCeti.Combinatorics.SimpleGraph.Quasirandom.Convergence
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.HomDensity
+public import TauCeti.Combinatorics.SimpleGraph.Quasirandom.Basic
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Binomial random graphs are almost surely quasirandom

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Basic
-public import TauCeti.Geometry.Lie.Subgroup.Unitary.TangentSpace
-public import TauCeti.Geometry.Lie.Tangent.Bracket
-public import TauCeti.Geometry.Lie.Tangent.Commutator
+import TauCeti.Geometry.Lie.Adjoint.Basic
+import TauCeti.Geometry.Lie.Subgroup.Unitary.TangentSpace
+import TauCeti.Geometry.Lie.Tangent.Bracket
+import TauCeti.Geometry.Lie.Tangent.Commutator
+public import TauCeti.Geometry.Lie.Subgroup.Unitary.Matrix
 
 /-!
 # The tangent Lie algebra of a closed subgroup of `U(n)`

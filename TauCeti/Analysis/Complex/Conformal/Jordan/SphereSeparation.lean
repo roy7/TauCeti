@@ -10,6 +10,7 @@ public import TauCeti.Topology.JordanCurve.Sides
 import TauCeti.AlgebraicTopology.Sphere.CircleEmbedding
 import TauCeti.Analysis.Complex.Conformal.Jordan.Schoenflies
 import TauCeti.Analysis.InnerProductSpace.Hemisphere.Sides
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The 2-sphere has Jordan separation

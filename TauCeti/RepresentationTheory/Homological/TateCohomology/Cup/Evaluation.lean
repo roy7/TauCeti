@@ -9,6 +9,8 @@ public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Produc
 public import TauCeti.RepresentationTheory.Rep.Ihom
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Connecting.Evaluation
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Delta
+import TauCeti.Algebra.Ring.NegOnePow
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Tate cup product followed by evaluation

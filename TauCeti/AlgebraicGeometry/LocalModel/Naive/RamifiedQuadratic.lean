@@ -12,6 +12,12 @@ import TauCeti.Algebra.Module.Equiv.Basic
 import TauCeti.Algebra.Polynomial.Reverse
 import TauCeti.AlgebraicGeometry.Fibers.SchematicDensity
 import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
+import Mathlib.LinearAlgebra.ExteriorPower.Basis
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import Mathlib.RingTheory.MvPolynomial
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.LinearAlgebra.TensorProduct.Prod
 
 /-!
 # The naive local model of a ramified quadratic extension is not flat

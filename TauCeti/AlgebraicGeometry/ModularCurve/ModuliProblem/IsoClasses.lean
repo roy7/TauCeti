@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Sheaf
-public import TauCeti.AlgebraicGeometry.Sites.Fpqc
+import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Sheaf
+import TauCeti.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.AlgebraicGeometry.ModularCurve.Ell.Descent
+public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Restrict
+public import TauCeti.AlgebraicGeometry.Morphisms.FpqcCover
+public import Mathlib.CategoryTheory.Sites.Over
+public import Mathlib.CategoryTheory.RepresentedBy
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The presheaf of isomorphism classes of a moduli problem

@@ -7,11 +7,14 @@ module
 
 public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Invariance
 public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Trim.Inclusion
-public import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
+import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
 public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Unitary
 public import TauCeti.MeasureTheory.Function.RnDerivL2Isometry
 import TauCeti.Analysis.InnerProductSpace.L2.Product
 import TauCeti.MeasureTheory.Measure.Prod
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.Pullback
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Kernels under a change of measure, an isomorphism, and a sub-σ-algebra

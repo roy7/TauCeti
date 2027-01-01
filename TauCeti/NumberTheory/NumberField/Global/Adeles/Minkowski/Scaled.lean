@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Minkowski.Second
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Minkowski.Second
 import Mathlib.LinearAlgebra.Complex.Determinant
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import Mathlib.RingTheory.Complex
@@ -13,6 +13,11 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Prod
 import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.MeasurePi
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Haar.Prod
 import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.TotallyComplex
+public import Mathlib.NumberTheory.NumberField.FiniteAdeleRing
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Covolumes of rescaled lattices of rational vectors

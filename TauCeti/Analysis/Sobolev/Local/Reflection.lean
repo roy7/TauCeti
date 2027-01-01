@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.Basic
+import TauCeti.Analysis.Sobolev.Local.Basic
 public import TauCeti.Analysis.Complex.ImDilation
-public import TauCeti.Analysis.Complex.ReImTopology
+import TauCeti.Analysis.Complex.ReImTopology
 public import TauCeti.Analysis.Sobolev.Trace.Reflection.Higher
 public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Analysis.Sobolev.Trace.Reflection.Basic
@@ -18,6 +18,10 @@ import Mathlib.LinearAlgebra.Complex.Module
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+import TauCeti.MeasureTheory.Function.Lp.Dilation
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Higher-order reflection of half-disc Sobolev maps

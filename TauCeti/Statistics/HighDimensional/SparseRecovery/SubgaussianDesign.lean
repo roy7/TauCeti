@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Statistics.HighDimensional.SparseRecovery.RestrictedIsometry
+import TauCeti.Statistics.HighDimensional.SparseRecovery.RestrictedIsometry
 public import Mathlib.Probability.Moments.SubGaussian
 import Mathlib.Analysis.Complex.Exponential
 import TauCeti.Analysis.SpecialFunctions.Log.Bounds
 import TauCeti.Probability.Moments.SubGaussian.IsotropicRows
+public import TauCeti.Analysis.Matrix.RestrictedIsometry
+public import TauCeti.Statistics.HighDimensional.SparseRecovery.Nullspace
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Restricted isometry and exact recovery for sub-Gaussian designs

@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.CompactSet
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.CompactCore
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Global
+import TauCeti.Geometry.Symplectic.Floer.Compactness.CompactSet
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.CompactCore
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Global
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.CompactCore
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CompactCore
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Compactness of pairs of pants with core perturbations in a closed manifold

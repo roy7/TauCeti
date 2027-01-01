@@ -7,7 +7,11 @@ module
 
 public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
 public import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
-public import TauCeti.RingTheory.Perfectoid.PreTilt.FrobeniusResidue
+import TauCeti.RingTheory.Perfectoid.PreTilt.FrobeniusResidue
+public import TauCeti.RingTheory.Perfectoid.PreTilt.Residue
+public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Triviality of `φ ^ n ∘ g` on the Witt residue specialization for `𝓞_ℂ_[p]`

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Prime
-public import TauCeti.RepresentationTheory.CharacterTable.FiniteField
+import TauCeti.RepresentationTheory.CharacterTable.FiniteField
+import Mathlib.Algebra.Group.ConjFinite
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The good-prime structure theorem

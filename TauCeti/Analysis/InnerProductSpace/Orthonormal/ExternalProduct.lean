@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
-public import TauCeti.Analysis.InnerProductSpace.Comass
+import TauCeti.Analysis.InnerProductSpace.Comass
 public import TauCeti.Analysis.InnerProductSpace.Orthonormal.CalibratedFrame
 public import TauCeti.Analysis.Normed.Module.Alternating.Wedge.ExternalProduct
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Extension
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Prod
 import TauCeti.Analysis.Normed.Module.Multilinear.Basic
 import TauCeti.LinearAlgebra.Basis.Basic
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Alternating
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Data.Fin.Basic
 
 /-!
 # External products of forms on orthogonal direct sums

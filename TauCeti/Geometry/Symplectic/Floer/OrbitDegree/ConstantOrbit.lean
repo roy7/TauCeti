@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Complex.ImInner.ConstantOrbit
+import TauCeti.Geometry.Symplectic.Complex.ImInner.ConstantOrbit
 public import TauCeti.Geometry.Symplectic.Floer.OrbitDegree
+public import TauCeti.Analysis.Calculus.Morse.Index
 
 /-!
 # The Floer degree of a constant orbit at a critical point

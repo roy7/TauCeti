@@ -9,9 +9,14 @@ public import Mathlib.Data.ZMod.Defs
 public import TauCeti.Geometry.Symplectic.Floer.NovikovRing
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Count.Basic
 public import TauCeti.RingTheory.NovikovModule.Grading
-public import TauCeti.RingTheory.NovikovModule.KernelMap
+import TauCeti.RingTheory.NovikovModule.KernelMap
 public import TauCeti.RingTheory.NovikovModule.Topology
 import TauCeti.Geometry.Symplectic.Hamiltonian.PeriodicOrbit
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.Algebra.BigOperators.Finprod
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The mod-two Floer differential in a closed symplectic manifold

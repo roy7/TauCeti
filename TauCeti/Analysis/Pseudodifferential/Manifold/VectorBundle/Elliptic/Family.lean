@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.HomogeneousSymbol.Topology
-public import TauCeti.Analysis.Pseudodifferential.Manifold.SymbolQuantization
+import TauCeti.Analysis.Pseudodifferential.Manifold.SymbolQuantization
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Reading
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Symbol.Quantization
 import TauCeti.Analysis.Pseudodifferential.LocalSymbol.Elliptic
@@ -14,6 +14,7 @@ import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.UnitFrequ
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Ellipticity along continuous families of principal symbols

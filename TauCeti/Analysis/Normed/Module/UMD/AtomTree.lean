@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Tangent
+import TauCeti.Analysis.Normed.Module.UMD.Tangent
 public import TauCeti.Probability.Martingale.AtomTree
 import TauCeti.Analysis.Normed.Group.InfiniteSum
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
 
 /-!
 # Decoupling on a tree of atoms

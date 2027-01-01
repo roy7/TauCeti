@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UnitDisc.Basic
+import TauCeti.Analysis.Complex.UnitDisc.Basic
 public import Mathlib.Topology.ContinuousMap.Basic
 import Mathlib.Analysis.Normed.Module.RCLike.Real
 import TauCeti.Topology.Compactness.Compact
+public import Mathlib.Analysis.Complex.UnitDisc.Basic
 
 /-!
 # Round subdiscs of the open unit disc

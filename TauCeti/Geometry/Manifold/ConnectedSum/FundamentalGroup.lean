@@ -8,7 +8,7 @@ module
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 public import Mathlib.GroupTheory.Coprod.Basic
 public import Mathlib.LinearAlgebra.Dimension.Basic
-public import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 public import TauCeti.Geometry.Manifold.ConnectedSum.Basic
 
 import TauCeti.AlgebraicTopology.FundamentalGroup.ComplSingleton
@@ -16,6 +16,10 @@ import TauCeti.AlgebraicTopology.FundamentalGroup.PuncturedStarConvex
 import TauCeti.Geometry.Manifold.ConnectedSum.Topology
 import TauCeti.GroupTheory.Coprod.Basic
 import TauCeti.Topology.OpenPartialHomeomorph.SimplyConnected
+import TauCeti.AlgebraicTopology.FundamentalGroup.VanKampen.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The fundamental group of a connected sum

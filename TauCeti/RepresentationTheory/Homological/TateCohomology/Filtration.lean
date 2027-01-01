@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Coinvariants
+import TauCeti.RepresentationTheory.Coinvariants
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.HerbrandQuotient
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Periodic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Tate cohomology of a complete filtered representation

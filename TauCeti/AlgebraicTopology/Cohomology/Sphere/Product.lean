@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Cup.Prod
-public import TauCeti.AlgebraicTopology.Cohomology.Manifold
-public import TauCeti.AlgebraicTopology.Cohomology.Slant
+import TauCeti.AlgebraicTopology.Cohomology.Cup.Prod
+import TauCeti.AlgebraicTopology.Cohomology.Manifold
+import TauCeti.AlgebraicTopology.Cohomology.Slant
 public import TauCeti.AlgebraicTopology.Cohomology.Sphere.Basic
-public import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.AlgebraicTopology.Singular.Reduced
 import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+import TauCeti.AlgebraicTopology.Cohomology.GradedCommutativity
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+public import Mathlib.Geometry.Manifold.ChartedSpace
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
 /-!
 # The cohomology of `Sᵈ⁺¹ × Y`

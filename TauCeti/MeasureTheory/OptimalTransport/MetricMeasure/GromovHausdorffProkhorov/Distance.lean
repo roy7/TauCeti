@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Realization
+import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Realization
 public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.MeasuredIsometric
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
 import TauCeti.MeasureTheory.MeasurableSpace.Selection.MetricCoupling
 import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric
 import TauCeti.Topology.MetricSpace.GromovHausdorff.MetricCoupling.Distance
+public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Cost
+import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovProkhorov
+import TauCeti.Topology.MetricSpace.GromovHausdorff.MetricCoupling
 
 /-!
 # The Gromov–Hausdorff–Prokhorov distance

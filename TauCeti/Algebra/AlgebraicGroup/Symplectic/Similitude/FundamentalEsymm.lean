@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.ExteriorCharacter
-public import TauCeti.Algebra.MvPolynomial.Variables
+import TauCeti.Algebra.MvPolynomial.Variables
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The fundamental characters of `GSp₂g` in the elementary symmetric functions of the pair sums

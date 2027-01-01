@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Endomorphism.Field
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Evaluation
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+import Mathlib.Analysis.Calculus.Deriv.Add
+import Mathlib.Analysis.Calculus.Deriv.Mul
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Tangent endomorphism fields in a chart

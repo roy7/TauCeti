@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Modulus.UpperTriangular
+import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Modulus.UpperTriangular
+public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Modulus.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Basic
 
 /-!
 # Examples of the adelic modulus

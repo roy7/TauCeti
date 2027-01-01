@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ShortComplex.Basic
-public import TauCeti.CategoryTheory.Exact.Bicartesian
+import TauCeti.Algebra.Homology.ShortComplex.Basic
+import TauCeti.CategoryTheory.Exact.Bicartesian
+import TauCeti.CategoryTheory.Exact.BaseChange
+import TauCeti.CategoryTheory.Exact.Split
+public import TauCeti.CategoryTheory.Exact.ExactStructure
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # The `3 × 3` lemma for exact categories

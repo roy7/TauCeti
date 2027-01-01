@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Abelian
+import TauCeti.Algebra.Coalgebra.Comodule.Abelian
 import TauCeti.Algebra.Coalgebra.Comodule.Inverse
 import TauCeti.Algebra.Coalgebra.Subcomodule.Comap
 import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
 import TauCeti.Algebra.Coalgebra.Subcomodule.Noetherian
+import TauCeti.Algebra.Coalgebra.Comodule.Zero
+public import TauCeti.Algebra.Coalgebra.Comodule.Cat
+public import Mathlib.CategoryTheory.Preadditive.Injective.Basic
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Injectivity of a comodule is tested on finitely generated comodules

@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.LinearAlgebra.Dimension.End
-public import TauCeti.RepresentationTheory.GrothendieckGroup.EulerDuality
-public import TauCeti.RepresentationTheory.GrothendieckGroup.Semisimple
+import TauCeti.LinearAlgebra.Dimension.End
+import TauCeti.RepresentationTheory.GrothendieckGroup.EulerDuality
+import TauCeti.RepresentationTheory.GrothendieckGroup.Semisimple
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Matrix
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.ModuleResolution
+public import TauCeti.Algebra.Category.ModuleCat.CartanMap.ExtEuler
+public import TauCeti.RepresentationTheory.GrothendieckGroup.Cartan.Basic
+public import Mathlib.LinearAlgebra.FreeModule.PID
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Cartan and Euler matrices of a finite field extension

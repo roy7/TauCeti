@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.SingleObj.Central
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.SingleObj.Tensor
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Morita
-public import TauCeti.RingTheory.Morita.SingleObj
+import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.SingleObj.Central
+import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.SingleObj.Tensor
+import TauCeti.CategoryTheory.Preadditive.ModCat.Morita
+import TauCeti.RingTheory.Morita.SingleObj
+public import Mathlib.RingTheory.Morita.Basic
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Actions
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Morita equivalence of algebras through invertible bimodules

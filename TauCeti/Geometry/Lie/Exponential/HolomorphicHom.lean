@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.Smoothness
-public import TauCeti.Geometry.Lie.RestrictScalars
-public import TauCeti.Geometry.Manifold.Algebra.Monoid
+import TauCeti.Geometry.Lie.Exponential.Smoothness
+import TauCeti.Geometry.Lie.RestrictScalars
+import TauCeti.Geometry.Manifold.Algebra.Monoid
 import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
 import TauCeti.Geometry.Lie.Functor
 import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
 import TauCeti.Geometry.Manifold.MFDeriv.RestrictScalars
+public import TauCeti.Geometry.Lie.Exponential.Basic
 
 /-!
 # Holomorphic homomorphisms and the exponential

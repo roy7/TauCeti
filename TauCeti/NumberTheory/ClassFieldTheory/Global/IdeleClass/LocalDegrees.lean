@@ -10,6 +10,9 @@ import TauCeti.GroupTheory.SpecificGroups.Cyclic.Range
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.SumFormula
 import TauCeti.NumberTheory.ClassFieldTheory.Global.ClassFormation
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Semilocal.Brauer
+import TauCeti.NumberTheory.ClassFieldTheory.Global.RelativeBrauerLocalization
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The image of `H²` of the ideles in `H²` of the idele classes

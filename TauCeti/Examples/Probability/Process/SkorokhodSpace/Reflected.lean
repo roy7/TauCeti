@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Probability.Process.SkorokhodSpace.Aldous
-public import TauCeti.Probability.Process.SkorokhodSpace.Continuous
+import TauCeti.Probability.Process.SkorokhodSpace.Continuous
 public import TauCeti.Probability.Process.SkorokhodSpace.Reflected
 import TauCeti.Examples.Probability.Process.SkorokhodSpace.Extrema
 import TauCeti.MeasureTheory.MeasurableSpace.Comap
 import TauCeti.Probability.Independence.Process.HasIndepIncrements
+public import TauCeti.Probability.Process.SkorokhodSpace.Filtration
 
 /-!
 # Examples: first passage below a level, reflection and running infimum of explicit paths

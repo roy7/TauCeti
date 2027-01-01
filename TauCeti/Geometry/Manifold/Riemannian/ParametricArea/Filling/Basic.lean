@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Lipschitz
-public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Rescale
-public import TauCeti.Geometry.Manifold.Riemannian.LipschitzFilling
+import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Lipschitz
+import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Rescale
+import TauCeti.Geometry.Manifold.Riemannian.LipschitzFilling
 import TauCeti.Analysis.Normed.Module.Ball.AnnulusGluing
+public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
+import TauCeti.Topology.Homotopy.Extension.Ball
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.Homotopy.Contractible
 
 /-!
 # Filling area

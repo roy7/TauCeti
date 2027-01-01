@@ -11,6 +11,7 @@ public import TauCeti.RepresentationTheory.Coboundary
 import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 import TauCeti.LinearAlgebra.Basis.Semilinear
 import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Finite
+import TauCeti.NumberTheory.Padics.Complex.GaloisAction
 
 /-!
 # Coboundary injectivity and cyclotomic vanishing for Hodge–Tate representations

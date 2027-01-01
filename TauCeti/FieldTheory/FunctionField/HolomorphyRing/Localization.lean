@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.AffineModel.Prime
+import TauCeti.FieldTheory.FunctionField.AffineModel.Prime
 public import TauCeti.RingTheory.Localization.AsSubring
-public import TauCeti.RingTheory.Localization.Subalgebra.Membership
+import TauCeti.RingTheory.Localization.Subalgebra.Membership
+public import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Basic
+public import TauCeti.FieldTheory.FunctionField.AffineModel.Place
+public import TauCeti.FieldTheory.FunctionField.Place.Adic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The localization of a holomorphy ring away from a function

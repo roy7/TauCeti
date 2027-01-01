@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
-public import TauCeti.Combinatorics.DenseGraphLimits.AEEqFun.Basic
+import TauCeti.Combinatorics.DenseGraphLimits.AEEqFun.Basic
 import TauCeti.MeasureTheory.Function.Lp.Complete
+public import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Distance
 
 /-!
 # Limits of L¹-Cauchy graphon sequences

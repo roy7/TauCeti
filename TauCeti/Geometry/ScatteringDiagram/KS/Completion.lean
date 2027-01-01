@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Graded.CompletedBCHGroup
-public import TauCeti.Geometry.ScatteringDiagram.KS.Equivalence
+import TauCeti.Geometry.ScatteringDiagram.KS.Equivalence
 public import TauCeti.Geometry.ScatteringDiagram.KS.Path
 public import TauCeti.Geometry.ScatteringDiagram.Path.Common
 import TauCeti.Combinatorics.Quiver.Symmetric
 import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Perturbation
+public import TauCeti.Geometry.ScatteringDiagram.FiniteWallDiagram.Equivalence
 
 /-!
 # Completed Kontsevich–Soibelman diagrams

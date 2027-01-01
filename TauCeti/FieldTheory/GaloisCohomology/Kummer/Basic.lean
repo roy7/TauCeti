@@ -7,18 +7,23 @@ module
 
 public import TauCeti.Algebra.Group.PowerClassGroup.Basic
 public import TauCeti.Algebra.GroupWithZero.Units.Basic
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Norm
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
-public import TauCeti.FieldTheory.GaloisCohomology.Hilbert90
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Norm
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
+import TauCeti.FieldTheory.GaloisCohomology.Hilbert90
 public import TauCeti.FieldTheory.GaloisCohomology.Units.CoeffMap
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ConnectingMapComparison
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.DeltaNaturality
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ConnectingMapComparison
+import TauCeti.RepresentationTheory.Homological.ContCohomology.DeltaNaturality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
 public import TauCeti.RingTheory.Norm.Units
 public import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.RingTheory.RootsOfUnity.AlgebraicallyClosed
-import TauCeti.RingTheory.RootsOfUnity.Basic
+public import TauCeti.RingTheory.RootsOfUnity.Basic
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.ContinuousCohomologyIso
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The Kummer map `Kˣ → H¹(G_K, μₙ)` and the Kummer isomorphism

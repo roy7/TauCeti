@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Composite
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Composite
 public import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
 public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 import TauCeti.LinearAlgebra.PerfectPairing.EndSubalgebra
 import TauCeti.NumberTheory.ModularForms.QExpansion.Positive
 import TauCeti.NumberTheory.ModularForms.SturmBound
+public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.Composite
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Action
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.AtkinLehner
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The first-coefficient pairing between the Hecke algebra and the cusp forms

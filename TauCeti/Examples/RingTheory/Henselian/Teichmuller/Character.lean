@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Rational
-public import TauCeti.NumberTheory.Padics.RingHoms
-public import TauCeti.RingTheory.Henselian.Basic
-public import TauCeti.RingTheory.Henselian.Teichmuller.Character
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Rational
+import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.RingTheory.Henselian.Teichmuller.Character
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
 
 /-!
 # Checks for Teichmüller lifts of residual characters

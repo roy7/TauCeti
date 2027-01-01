@@ -11,6 +11,7 @@ import TauCeti.Analysis.Complex.Basic
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Archimedean
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Basic
 import TauCeti.NumberTheory.NumberField.PlacesOver.InfinitePlace.Basic
+import TauCeti.Analysis.AbsoluteValue.Completion
 
 /-!
 # Infinite places and archimedean places

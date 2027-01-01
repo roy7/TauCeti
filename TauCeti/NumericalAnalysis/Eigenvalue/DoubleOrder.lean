@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.Eigenvalue.SolutionOperatorConvergence
-public import TauCeti.Analysis.InnerProductSpace.Variational.RitzGalerkin
+import TauCeti.NumericalAnalysis.Eigenvalue.SolutionOperatorConvergence
+import TauCeti.Analysis.InnerProductSpace.Variational.RitzGalerkin
 public import TauCeti.Analysis.Normed.Module.Submodule.DistanceGap
 import TauCeti.NumericalAnalysis.Eigenvalue.RayleighQuotientError
 import TauCeti.NumericalAnalysis.Galerkin.QuasiOptimality
 import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.SuccessiveMinima
+public import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.SolutionMap
+public import TauCeti.Analysis.InnerProductSpace.Variational.CourantFischer
 
 /-!
 # The double order of convergence of Galerkin eigenvalues

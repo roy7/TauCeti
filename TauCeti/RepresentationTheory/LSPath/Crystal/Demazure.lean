@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Demazure.LongestElement
-public import TauCeti.RepresentationTheory.LSPath.Crystal.Character
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Demazure.LongestElement
+import TauCeti.RepresentationTheory.LSPath.Crystal.Character
+public import TauCeti.RepresentationTheory.LSPath.Crystal.Normal
+public import TauCeti.RepresentationTheory.Crystal.Character
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Demazure.Basic
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The character of `B(λ)` is the longest Demazure character

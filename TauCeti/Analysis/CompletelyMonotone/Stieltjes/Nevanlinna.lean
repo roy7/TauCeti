@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.Pick.Nevanlinna
 public import TauCeti.Analysis.CompletelyMonotone.Stieltjes.CompleteBernstein
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Complete Bernstein functions from a Nevanlinna representation off the positive half-axis

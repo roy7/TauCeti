@@ -10,6 +10,9 @@ public import TauCeti.Algebra.TypeAHeckeAlgebra.Star.Basic
 import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.BaseChange
 import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Reverse
 import TauCeti.Algebra.TypeAHeckeAlgebra.Star.Reverse
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Self-adjoint seminormal idempotents

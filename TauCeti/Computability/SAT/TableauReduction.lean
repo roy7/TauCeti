@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Computability.SAT.ComputationTableau
 public import TauCeti.Computability.SAT.Language
-public import TauCeti.Computability.TuringMachine.BitPrinter.Encoding
+import TauCeti.Computability.TuringMachine.BitPrinter.Encoding
 import Mathlib.Basic.Finite.Sigma
 import Mathlib.Basic.Finite.Sum
 import TauCeti.Algebra.Polynomial.Eval.Monotone
+import TauCeti.Computability.BinaryNumeral
 
 /-!
 # SAT formulas for polynomial-time verifiers

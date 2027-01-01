@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Bernoulli
-public import TauCeti.MeasureTheory.Integral.EReal.Jensen
+import TauCeti.MeasureTheory.Integral.EReal.Jensen
 import Mathlib.Analysis.Convex.SpecificFunctions.Basic
 import Mathlib.Analysis.SpecialFunctions.Log.ENNRealLogExp
 import TauCeti.Probability.Distributions.Bernoulli.Basic
 import TauCeti.Topology.UnitInterval.Half
+public import TauCeti.MeasureTheory.Integral.EReal.Basic
+public import Mathlib.Analysis.SpecialFunctions.Log.ENNRealLog
 
 /-!
 # Examples: randomization, data processing and iterated extended integrals

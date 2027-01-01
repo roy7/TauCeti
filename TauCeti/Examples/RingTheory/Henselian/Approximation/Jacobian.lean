@@ -5,7 +5,7 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Henselian.Approximation.Jacobian
+import TauCeti.RingTheory.Henselian.Approximation.Jacobian
 public import Mathlib.Algebra.Field.ZMod
 import Mathlib.Tactic.NormNum
 

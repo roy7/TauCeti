@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Diffeomorph.Prod
 public import TauCeti.Geometry.Symplectic.Manifold.Prod
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Twisted products of smooth symplectic forms

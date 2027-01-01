@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Lie.Solvable
 public import TauCeti.Algebra.Lie.Basic
-public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.HyperbolicShift.Existence
+import TauCeti.Algebra.Lie.Sl2.TripleOrZero.HyperbolicShift.Existence
 import TauCeti.Algebra.Lie.InvariantForm.Basic
 import TauCeti.Algebra.Lie.SkewAdjoint
 import TauCeti.Algebra.Lie.Solvable.Basic
@@ -18,6 +18,15 @@ import TauCeti.LinearAlgebra.BilinearForm.Flip
 import TauCeti.LinearAlgebra.BilinearForm.Lagrangian.Symmetric
 import TauCeti.LinearAlgebra.BilinearForm.Null.Pair
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.InvariantForm
+public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.HyperbolicShift.Basic
+import Mathlib.Algebra.Order.Star.Int
+public import Mathlib.FieldTheory.IsSepClosed
+import Mathlib.LinearAlgebra.Eigenspace.Minpoly
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # Classification of small integral shifts in orthogonal and symplectic Lie algebras

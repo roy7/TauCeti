@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.HyperbolicSet.Flow.TimeChange
-public import TauCeti.Dynamics.HyperbolicSet.Flow.Uniqueness
+import TauCeti.Dynamics.HyperbolicSet.Flow.Uniqueness
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 
 /-!

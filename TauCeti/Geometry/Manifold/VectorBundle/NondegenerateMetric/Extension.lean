@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.SmoothEmbedding.LocalDiffeomorph
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Restriction
-public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Signature
-public import TauCeti.Topology.Bases
+import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Signature
+import TauCeti.Topology.Bases
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Extensions and inextendibility of nondegenerate metrics

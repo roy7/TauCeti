@@ -14,6 +14,7 @@ import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Analysis.SpecificLimits.Cesaro.Basic
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.Probability.Martingale.Difference.Hilbert
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The noise term of the averaged stochastic approximation iterate

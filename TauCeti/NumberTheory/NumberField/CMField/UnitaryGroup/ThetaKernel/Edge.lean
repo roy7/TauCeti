@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.CMField
-public import TauCeti.RepresentationTheory.DiscreteSeries.BlockRule
+import TauCeti.RepresentationTheory.DiscreteSeries.BlockRule
 public import TauCeti.RepresentationTheory.DiscreteSeries.JointHarmonic.Basic
 
 /-!

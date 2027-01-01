@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.FullColumns.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.FullColumns.Basic
 
 import TauCeti.Algebra.MvPolynomial.Coeff
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.FullColumns.Basis
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Integrality
 import TauCeti.RingTheory.MvPowerSeries.Rename
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Basis
 
 /-!
 # Multi-place integer dual functionals and additive-subgroup integrality

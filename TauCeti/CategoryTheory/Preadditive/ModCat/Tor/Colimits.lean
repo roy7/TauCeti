@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Limits.Preserves.Filtered
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Balance
+import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Balance
 
 import Mathlib.Algebra.Category.Grp.AB
 import TauCeti.Algebra.Homology.ShortComplex.Colimit
 import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Adjunction
 import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.LongExact
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Basic
 
 /-!
 # Tor and colimits

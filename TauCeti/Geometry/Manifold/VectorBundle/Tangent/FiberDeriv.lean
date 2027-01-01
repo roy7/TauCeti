@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 public import Mathlib.Geometry.Manifold.VectorBundle.Tangent
-public import TauCeti.Geometry.Manifold.MFDeriv.Curve.Lift
+import TauCeti.Geometry.Manifold.MFDeriv.Curve.Lift
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+public import TauCeti.Geometry.Manifold.MFDeriv.Curve
 
 /-!
 # Derivatives along the fibres of the tangent bundle, read in charts

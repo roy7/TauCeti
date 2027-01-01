@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Ring.Ultra
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.TorsionNorm
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.TorsionNorm
 import TauCeti.Analysis.Polynomial.PairedInterpolation
 import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.NormalForm
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.CubicSection
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.WeierstrassModel
+public import TauCeti.Analysis.Complex.AppellHumbert.Torsion.Value
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Integral coefficients of theta functions with integral torsion values

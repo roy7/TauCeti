@@ -11,6 +11,8 @@ public import TauCeti.LinearAlgebra.Projection
 import TauCeti.Algebra.Lie.Dual.Transpose
 import TauCeti.Algebra.Lie.Faithful
 import TauCeti.LinearAlgebra.Submodule.EqOn
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Contravariant duals of Kac–Moody modules

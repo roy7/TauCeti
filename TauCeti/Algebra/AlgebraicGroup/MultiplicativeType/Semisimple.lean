@@ -5,9 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Semisimple
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Semisimple
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Semisimple
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Semisimple
+public import TauCeti.Algebra.AlgebraicGroup.Representation.GeometricSemisimplePoint
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Semisimple points and closed subgroups of groups of multiplicative type

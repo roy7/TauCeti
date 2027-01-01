@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Combinatorics.SimpleGraph.Arborescence
 public import Mathlib.Logic.Function.DependsOn
-public import TauCeti.MeasureTheory.Constructions.Cylinder.Events
+import TauCeti.MeasureTheory.Constructions.Cylinder.Events
+public import Mathlib.MeasureTheory.MeasurableSpace.Constructions
 
 /-!
 # Histories of growing recursive trees

@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.Ring.Units
-public import TauCeti.GroupTheory.Index.Basic
+import TauCeti.Algebra.Order.Ring.Units
+import TauCeti.GroupTheory.Index.Basic
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
 public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 public import Mathlib.Algebra.Module.Submodule.Pointwise
 public import Mathlib.RingTheory.DedekindDomain.Different
 import TauCeti.NumberTheory.NumberField.Embeddings
@@ -18,6 +18,7 @@ import TauCeti.NumberTheory.NumberField.InfinitePlace.Trace
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 import TauCeti.NumberTheory.NumberField.Global.Places.Semilocal
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Norm
+public import Mathlib.Algebra.Group.Subgroup.Even
 
 /-!
 # Totally positive elements of a number field

@@ -8,6 +8,7 @@ module
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 public import TauCeti.Analysis.Sobolev.GraphStep.Basic
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The bounded first-order trajectory operator

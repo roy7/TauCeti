@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.TopologicalSimplex
+import TauCeti.AlgebraicTopology.TopologicalSimplex
 public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
 public import TauCeti.Topology.Homotopy.SerreFibration.Basic
 public import TauCeti.Topology.MappingSpace.Lifts
 import TauCeti.Topology.Homotopy.SerreFibration.Simplex
 import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
 import TauCeti.Topology.MappingSpace.Contractible
+public import Mathlib.AlgebraicTopology.TopologicalSimplex
 
 /-!
 # Mapping spaces of a Serre fibration out of a simplex

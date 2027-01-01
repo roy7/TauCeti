@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Distributions.NoncentralChi.Basic
 public import TauCeti.Probability.Distributions.NoncentralChiSquared.PDF
 import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.MeasureTheory.Measure.Dirac
 
 /-!
 # Densities and support of noncentral chi laws

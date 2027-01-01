@@ -10,6 +10,7 @@ public import TauCeti.GroupTheory.GroupAlgGeom.Domain
 public import Mathlib.Topology.Irreducible
 public import Mathlib.Topology.Separation.Basic
 import Mathlib.GroupTheory.Commutator.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Zariski topology of equations over groups

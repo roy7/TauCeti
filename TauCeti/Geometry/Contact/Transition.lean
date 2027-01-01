@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Proportional
+import TauCeti.Geometry.Manifold.DifferentialForm.Proportional
 import Mathlib.Geometry.Manifold.Algebra.Structures
 import TauCeti.Geometry.Manifold.MFDeriv.Constancy
 import TauCeti.Topology.LocallyConstant.Sign
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Transition functions for contact forms

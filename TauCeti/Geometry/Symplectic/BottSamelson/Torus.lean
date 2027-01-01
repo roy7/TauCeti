@@ -7,12 +7,17 @@ module
 
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.AngleTorus
 public import TauCeti.Geometry.Symplectic.BottSamelson.Restriction
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.DiagonalCircle
-public import TauCeti.Topology.ComplexProjectiveSpace.Projectivization.Unitary
+import TauCeti.Topology.ComplexProjectiveSpace.Projectivization.Unitary
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Restrict
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
+public import TauCeti.Geometry.Manifold.Algebra.Pi
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Pullback
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The torus action on the word `121` Bott–Samelson variety and its moment map

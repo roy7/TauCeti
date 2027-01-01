@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Classification
+import TauCeti.LinearAlgebra.CliffordAlgebra.Classification
+public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.Basic
 
 /-!
 # The orthonormal coordinate model of the negative-definite Clifford form

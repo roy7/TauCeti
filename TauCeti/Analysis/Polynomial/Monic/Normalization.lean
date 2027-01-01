@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Analytic.Constructions
-public import TauCeti.RingTheory.Polynomial.Monic.Normalization
+import TauCeti.RingTheory.Polynomial.Monic.Normalization
+import Mathlib.RingTheory.LocalRing.Basic
+public import Mathlib.RingTheory.Polynomial.IntegralNormalization
 
 /-!
 # Analytic monic normalization across degree drops

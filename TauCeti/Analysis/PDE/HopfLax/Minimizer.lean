@@ -7,13 +7,16 @@ module
 
 public import Mathlib.Analysis.Calculus.Gradient.Basic
 public import TauCeti.Analysis.Calculus.FrechetSubdifferential
-public import TauCeti.Analysis.PDE.HopfLax.Lipschitz
+import TauCeti.Analysis.PDE.HopfLax.Lipschitz
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import Mathlib.Analysis.Convex.Continuous
 import Mathlib.Topology.Baire.CompleteMetrizable
 import TauCeti.Analysis.Convex.FenchelMoreau
 import TauCeti.Analysis.Convex.Legendre.Basic
 import TauCeti.Analysis.Convex.Superlinear
+public import TauCeti.Analysis.PDE.HopfLax.Basic
+import TauCeti.Analysis.Convex.Differentiability
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Spatial derivatives and minimizers of the Hopf–Lax formula

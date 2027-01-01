@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.HilbertLowerBound
+import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.HilbertLowerBound
+import TauCeti.Analysis.Fourier.Multiplier.LowerSemicontinuity
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+public import TauCeti.Analysis.Fourier.Multiplier.Basic
+public import TauCeti.Analysis.Sobolev.BesselPotential.Schwartz
 
 /-!
 # Sobolev estimates of even order bound products of two Riesz transforms

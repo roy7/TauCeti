@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
-public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic
+import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic
 public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Bilinear
 import Mathlib.MeasureTheory.Function.LpSeminorm.Monotonicity
 import Mathlib.MeasureTheory.Function.LpSeminorm.SMul
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The pointwise Hilbert–Schmidt norm of an `Lᵖ` operator field

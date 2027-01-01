@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.LineBundle.AlgebraicEquivalence.Basic
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Algebraically trivial line bundles on geometric fibres

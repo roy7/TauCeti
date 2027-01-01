@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Base
 public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Section
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.ParameterMap
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Changing the parameter algebra of projective space

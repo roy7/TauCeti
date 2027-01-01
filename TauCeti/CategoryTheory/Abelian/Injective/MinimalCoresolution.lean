@@ -7,7 +7,9 @@ module
 
 public import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
 public import TauCeti.CategoryTheory.Abelian.Coresolution
-public import TauCeti.CategoryTheory.Abelian.Injective.Envelope
+import TauCeti.CategoryTheory.Abelian.Injective.Envelope
+public import TauCeti.CategoryTheory.Injective.Envelope
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Minimal injective coresolutions

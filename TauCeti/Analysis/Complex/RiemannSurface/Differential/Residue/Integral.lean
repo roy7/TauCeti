@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Basic
-public import TauCeti.Analysis.Contour.Residue.Cutoff
+import TauCeti.Analysis.Contour.Residue.Cutoff
+public import TauCeti.Analysis.Calculus.DifferentialForm.Complex
+import TauCeti.Analysis.Contour.Residue.Theorem
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The residue of a `1`-form as an integral in a chart

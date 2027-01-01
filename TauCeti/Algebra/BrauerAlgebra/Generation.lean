@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Algebra.Subalgebra.Lattice
 public import TauCeti.Algebra.BrauerAlgebra.Basic
-public import TauCeti.Combinatorics.Brauer.Generation
+import TauCeti.Combinatorics.Brauer.Generation
 
 /-!
 # Generators of the Brauer algebra

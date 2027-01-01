@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Probability.Distributions.Stable.PDF
 public import TauCeti.Probability.Distributions.Stable.Sum
-public import TauCeti.Probability.Distributions.Levy.CharFun
+import TauCeti.Probability.Distributions.Levy.CharFun
 import TauCeti.MeasureTheory.Measure.WithDensity
+public import TauCeti.Probability.Distributions.Levy.Basic
 
 /-!
 # Lévy specializations of scalar stable laws

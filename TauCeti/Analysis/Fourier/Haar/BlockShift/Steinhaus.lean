@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Haar.BlockShift
-public import TauCeti.Probability.Distributions.Steinhaus.Product
+import TauCeti.Probability.Distributions.Steinhaus.Product
+public import TauCeti.Probability.Distributions.Steinhaus.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Steinhaus contraction for Haar block shifts

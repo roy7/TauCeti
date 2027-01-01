@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.CommAlgCat.Perfect.AffineLine
-public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Demazure.BaseChange
+import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Demazure.BaseChange
 public import TauCeti.RingTheory.Spectrum.Prime.LocallyConstant.FilteredColimit
 import Mathlib.RingTheory.WittVector.DiscreteValuationRing
 import Mathlib.RingTheory.WittVector.Teichmuller
@@ -17,6 +17,9 @@ import TauCeti.LinearAlgebra.End.SquareZero
 import TauCeti.LinearAlgebra.TensorProduct.Tower
 import TauCeti.RingTheory.Perfect.PerfectClosure
 import TauCeti.RingTheory.Spectrum.Prime.LocallyConstant.AlgHom
+import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Demazure.Fiber
+public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Demazure.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Regular functions and connectedness of the Demazure functor of a Witt vector module

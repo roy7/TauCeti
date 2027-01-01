@@ -7,7 +7,8 @@ module
 
 public import Mathlib.RingTheory.Morita.Basic
 public import TauCeti.RingTheory.Idempotents.Module
-public import TauCeti.RingTheory.TwoSidedIdeal.Span
+import TauCeti.RingTheory.TwoSidedIdeal.Span
+public import Mathlib.RingTheory.TwoSidedIdeal.Operations
 
 /-!
 # Morita equivalence with the corner ring of a full idempotent

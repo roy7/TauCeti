@@ -11,6 +11,13 @@ import TauCeti.Computability.SingleOracle.Domain
 import TauCeti.Computability.Partrec.Domain
 import TauCeti.Computability.Enumeration.Range
 import TauCeti.Computability.RE
+import TauCeti.Computability.Partrec.Code
+import TauCeti.Computability.Hierarchy.One
+import TauCeti.Computability.Partrec.FiniteSet
+import TauCeti.Computability.RecursiveIn
+import TauCeti.Computability.Enumeration.Domain
+import TauCeti.Computability.Primrec.FiniteSet
+import TauCeti.Computability.Primrec.Bitwise
 
 /-!
 # Regression examples: relative enumerations, stage comparisons, and index closure

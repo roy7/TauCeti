@@ -5,10 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.LinearlyReductive.Basic
-public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive.AdditiveSubgroup
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.LinearlyReductive.Basic
+import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive.AdditiveSubgroup
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.HopfAlgebra
+public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Linear reductivity of general linear groups detects characteristic zero

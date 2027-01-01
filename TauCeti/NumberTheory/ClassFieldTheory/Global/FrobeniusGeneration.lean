@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FirstInequality
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Surjective
-import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FirstInequality
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Surjective
+public import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.RingTheory.Frobenius
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+public import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Frobenius elements generate the Galois group of a solvable extension

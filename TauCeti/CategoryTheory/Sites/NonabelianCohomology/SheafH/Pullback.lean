@@ -9,6 +9,7 @@ public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.Pullback
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Pullback
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.SheafH.Basic
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Pullback
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Torsor classes, `H¹` and pullback along a morphism of sites

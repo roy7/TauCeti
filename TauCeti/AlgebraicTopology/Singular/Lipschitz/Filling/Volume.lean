@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Lipschitz.Mass
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Filling volumes of Lipschitz singular chains

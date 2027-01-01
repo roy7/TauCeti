@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Generated.Preserves
-public import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.Generators
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Generated.Preserves
+import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.Generators
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PointsFunctor
+public import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.Basic
+public import TauCeti.Algebra.AlgebraicGroup.ConstantMultiplication.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Tensor invariance for the short-root type-G2 carrier over the prime field

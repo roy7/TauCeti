@@ -8,6 +8,7 @@ module
 public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Euclidean
 public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Real
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Extension
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
 
 /-!
 # Spin and `Spinᶜ` structures on real vector bundles with fibre inner products

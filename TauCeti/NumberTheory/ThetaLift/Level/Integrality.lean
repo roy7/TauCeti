@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.ThetaLift.UpOperator
 public import TauCeti.RepresentationTheory.Coinduced.Integral.At
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.Tactic.Continuity
 
 /-!
 # The level operator on shifted integral source forms

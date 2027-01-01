@@ -19,6 +19,12 @@ import TauCeti.Algebra.AlgebraicGroup.Torus.SmoothConnected
 import TauCeti.Algebra.AlgebraicGroup.Torus.Splitting
 import TauCeti.FieldTheory.GaloisCohomology.AlgClosedResidue
 import TauCeti.RingTheory.DiscreteValuationRing.AlgClosedResidue
+import TauCeti.Algebra.AlgebraicGroup.Torus.Characterization
+import TauCeti.Algebra.Bialgebra.GroupLike.Torsion
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Vanishing of the first Galois cohomology of a torus over a field with surjective norms

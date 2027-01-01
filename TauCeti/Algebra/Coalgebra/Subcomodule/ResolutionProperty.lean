@@ -8,13 +8,14 @@ module
 public import Mathlib.RingTheory.Coalgebra.GroupLike
 public import Mathlib.RingTheory.Coalgebra.MonoidAlgebra
 public import Mathlib.RingTheory.SimpleModule.Basic
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
+import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
 
 import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
 import Mathlib.RingTheory.SimpleModule.InjectiveProjective
 import TauCeti.Algebra.Coalgebra.Subcoalgebra.GroupLike
 import TauCeti.Algebra.Coalgebra.Subcoalgebra.RegularSubcomodule
 import TauCeti.RingTheory.Flat.FiniteSubset
+public import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
 
 /-!
 # The resolution property of a coalgebra

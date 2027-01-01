@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.FullCover.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Pin.Norm
+import TauCeti.LinearAlgebra.CliffordAlgebra.Pin.Norm
 
 /-!
 # The Pin group in the normalized full Clifford cover

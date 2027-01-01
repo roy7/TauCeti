@@ -6,7 +6,9 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Basic
-public import TauCeti.AlgebraicGeometry.Cohomology.QuasiSeparated
+import TauCeti.AlgebraicGeometry.Cohomology.QuasiSeparated
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Higher direct image base change above the vanishing bound

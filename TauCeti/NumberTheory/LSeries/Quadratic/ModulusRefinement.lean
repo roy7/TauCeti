@@ -8,11 +8,13 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 public import Mathlib.Data.ZMod.Units
 public import Mathlib.NumberTheory.PrimeCounting
-public import TauCeti.Data.Nat.GCD
+import TauCeti.Data.Nat.GCD
 import TauCeti.Analysis.SpecialFunctions.Log.NatCastAdd
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Data.Nat.Prime.Finset
 import TauCeti.Data.ZMod.ReductionFiber
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Refining the modulus in prime twist selection

@@ -8,8 +8,11 @@ module
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Corestriction
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.GroundNorm
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Basic
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.NegativeCorestriction
+import TauCeti.RepresentationTheory.Homological.TateCohomology.NegativeCorestriction
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.GaloisMaps
+import TauCeti.RepresentationTheory.Coset
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Corestriction of finite-layer Tate cohomology

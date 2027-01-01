@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.GrowthOrder
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
+import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-!
 # Centered global bounds for entire functions of order at most one

@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DiscreteValuationRing.NormalizedChar
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.DiscSlash
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.DiscSlash
+public import TauCeti.LinearAlgebra.Matrix.Sigma0.Disc
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Affine
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.WeightCharacter
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The determinant character of an analytic weight

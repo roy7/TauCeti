@@ -9,7 +9,8 @@ public import Mathlib.Algebra.Category.FGModuleCat.Abelian
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.RepresentationTheory.FDRep
 public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.Intertwining
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The reduction of a `G`-module as a finitely generated representation

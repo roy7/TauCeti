@@ -10,12 +10,14 @@ public import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
 public import TauCeti.NumberTheory.HeckeRing.GL2.CosetDecomposition
 public import TauCeti.NumberTheory.HeckeRing.GL2.Delta0
 public import TauCeti.NumberTheory.HeckeRing.GLn.OfIntMatrix
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ConjJ.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ConjJ.Basic
 
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 public import TauCeti.NumberTheory.ModularForms.SlashActionRat
 
 import Mathlib.Data.ZMod.Units
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The monoid `Σ₀(N)` of integral matrices

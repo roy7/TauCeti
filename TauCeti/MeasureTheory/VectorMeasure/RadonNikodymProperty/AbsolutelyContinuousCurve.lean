@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Universal
-public import TauCeti.MeasureTheory.Function.MetricDerivative.StieltjesMeasure
+import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Universal
+import TauCeti.MeasureTheory.Function.MetricDerivative.StieltjesMeasure
 public import TauCeti.Analysis.Sobolev.Local.FirstOrder
-public import TauCeti.Analysis.Sobolev.WeakDeriv.AbsolutelyContinuous
+import TauCeti.Analysis.Sobolev.WeakDeriv.AbsolutelyContinuous
 import TauCeti.MeasureTheory.Function.MetricDerivative.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
+public import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Basic
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Basic
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Absolutely continuous curves in spaces with the Radon–Nikodým property

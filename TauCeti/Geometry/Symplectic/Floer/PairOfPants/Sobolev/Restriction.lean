@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.AreaMeasure
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.AreaMeasure
 public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Translate
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Transfer
 import TauCeti.Analysis.Calculus.PeriodicDeriv
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
 
 /-!
 # The end chart of the pair of pants as a band chart for restriction

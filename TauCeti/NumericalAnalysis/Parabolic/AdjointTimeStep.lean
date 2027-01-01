@@ -13,6 +13,8 @@ import TauCeti.MeasureTheory.Integral.Bochner.CauchySchwarz
 import TauCeti.MeasureTheory.Integral.MeanInequalities
 import TauCeti.RingTheory.Polynomial.DegreeLT
 import TauCeti.RingTheory.PowerSeries.Exp.Trunc
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The discrete adjoint of a scalar discontinuous Galerkin step

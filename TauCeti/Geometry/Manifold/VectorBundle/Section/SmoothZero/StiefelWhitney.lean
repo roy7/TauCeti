@@ -13,6 +13,8 @@ public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
 import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization.Continuous
 import TauCeti.Topology.VectorBundle.Projectivization.StiefelWhitney.Exact.Pullback
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The second Stiefel–Whitney class of the zero set of a section of a complex bundle

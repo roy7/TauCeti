@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.BaseChange.Hom
+import TauCeti.Algebra.Lie.BaseChange.Hom
 public import TauCeti.Algebra.Lie.RestrictScalars
 public import TauCeti.Algebra.Lie.SpecialLinear.TraceForm
-public import TauCeti.Algebra.Matrix.BaseChange
+import TauCeti.Algebra.Matrix.BaseChange
 
 /-!
 # Extension of scalars of the special linear Lie algebra

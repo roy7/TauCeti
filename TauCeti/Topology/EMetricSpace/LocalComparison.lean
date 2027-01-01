@@ -6,7 +6,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import Mathlib.Topology.EMetricSpace.Basic
-public import TauCeti.Topology.UniformSpace.Complete
+import TauCeti.Topology.UniformSpace.Complete
 
 /-!
 # Completeness from local comparison of extended metrics

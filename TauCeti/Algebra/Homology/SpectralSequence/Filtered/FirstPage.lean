@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.SpectralObject
-public import TauCeti.Algebra.Homology.HomotopyCategory.ShortExact
+import TauCeti.Algebra.Homology.HomotopyCategory.ShortExact
 public import TauCeti.CategoryTheory.Subobject.Cokernel
+public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # The first differential of the spectral sequence of a filtered complex

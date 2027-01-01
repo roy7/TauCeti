@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Examples.Analysis.Sobolev.Wkp.Interval.SquareBoundaryValues
 import TauCeti.Analysis.Normed.Module.Quotient
+import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 /-!
 # Best affine approximation to the square on the unit interval

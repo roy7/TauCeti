@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Basic
-public import TauCeti.RingTheory.Huber.LocalizationTopology.Valuation
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Basic
+import TauCeti.RingTheory.Huber.LocalizationTopology.Valuation
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basic
+public import TauCeti.RingTheory.Valuation.ExtendToLocalization
 
 /-!
 # The adic spectrum of a rational localisation covers the rational subset

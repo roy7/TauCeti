@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.ComplexLinear
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.ComplexLinear
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.ExternalTensor.BundleDistribution
 public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.RealToComplex
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.ComplexLinear
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.BundleMap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # External tensor products of distributional sections of complex vector bundles

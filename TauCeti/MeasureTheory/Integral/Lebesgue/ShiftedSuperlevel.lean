@@ -8,6 +8,8 @@ module
 public import TauCeti.MeasureTheory.Function.Lorentz
 import Mathlib.Analysis.Convex.SpecificFunctions.Basic
 import TauCeti.MeasureTheory.Integral.Marcinkiewicz.TruncationMoments
+import TauCeti.Analysis.SpecialFunctions.Beta.Basic
+import TauCeti.Analysis.SpecialFunctions.Pow.Integral
 
 /-!
 # `Lᵖ` bounds from shifted superlevel estimates between two measures

@@ -8,7 +8,9 @@ module
 public import TauCeti.Analysis.Matrix.Polar.SpecialLinear
 public import TauCeti.RepresentationTheory.SU2.Adjoint
 public import TauCeti.Topology.Algebra.Group.ClosedSubgroup
-public import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # `PSU(2) ≅ SO(3)`, and `PSL(2, ℂ)` is homotopy equivalent to `SO(3)`

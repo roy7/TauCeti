@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.RepresentationNumber
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.RepresentationNumber
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.Dynkin
-public import TauCeti.LinearAlgebra.Matrix.NormTwoShell.Basic
-public import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.SimplyLaced
+import TauCeti.LinearAlgebra.Matrix.NormTwoShell.Basic
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.SimplyLaced
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.SimplyLaced
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Assembly
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The norm-two vectors of a root lattice are its roots

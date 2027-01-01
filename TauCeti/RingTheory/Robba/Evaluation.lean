@@ -7,9 +7,9 @@ module
 
 public import Mathlib.RingTheory.LaurentSeries
 public import Mathlib.Topology.Algebra.Valued.NormedValued
-public import TauCeti.RingTheory.PowerSeries.EvalAt
+import TauCeti.RingTheory.PowerSeries.EvalAt
 public import TauCeti.RingTheory.Robba.LaurentOn
-public import TauCeti.Topology.Algebra.Valued.ResidueField
+import TauCeti.Topology.Algebra.Valued.ResidueField
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import TauCeti.Analysis.Normed.Module.InfiniteSum
 import TauCeti.RingTheory.Polynomial.Gauss.Valuation.ResidueField

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Derivation.LogDeriv
-public import TauCeti.RingTheory.LaurentSeries.Basic
+import TauCeti.RingTheory.LaurentSeries.Basic
 public import TauCeti.RingTheory.LaurentSeries.Derivative
 import TauCeti.RingTheory.LaurentSeries.SimplePole
 import TauCeti.RingTheory.PowerSeries.Log.Basic
 import TauCeti.RingTheory.PowerSeries.Primitive
+import TauCeti.RingTheory.PowerSeries.Exp.Subst
 
 /-!
 # Logarithmic derivatives of Laurent series

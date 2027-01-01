@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.ShortWeierstrass
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Supersingular
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Supersingular
 
 import TauCeti.Algebra.GroupWithZero.Units.Finite
 import TauCeti.Algebra.Ring.Card
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Supersingular
+public import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Point counts for `y² = x³ + D`

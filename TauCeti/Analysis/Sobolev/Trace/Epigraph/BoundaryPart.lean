@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Trace.Epigraph.Basic
-public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart.ChangeOfVariables
+import TauCeti.Analysis.Sobolev.W1p.BoundaryPart.ChangeOfVariables
+public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Flattening boundary parts of the region above a Lipschitz graph

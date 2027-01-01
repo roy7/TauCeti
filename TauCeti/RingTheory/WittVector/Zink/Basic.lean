@@ -9,6 +9,11 @@ public import TauCeti.RingTheory.WittVector.Ideal.Decaying
 public import TauCeti.RingTheory.WittVector.ResidueSection
 import TauCeti.Algebra.CharP.RingHom
 import TauCeti.RingTheory.WittVector.MapEquiv
+import TauCeti.RingTheory.WittVector.Frobenius.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Zink's coefficient ring

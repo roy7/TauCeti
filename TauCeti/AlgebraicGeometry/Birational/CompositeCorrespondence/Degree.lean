@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Birational.CompositeCorrespondence.Basic
-public import TauCeti.AlgebraicGeometry.Birational.Graph.Degree
+import TauCeti.AlgebraicGeometry.Birational.Graph.Degree
+import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Birationality
+public import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Basic
+public import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
 
 /-!
 # The topological degree of `(q_Y, q_Z)`

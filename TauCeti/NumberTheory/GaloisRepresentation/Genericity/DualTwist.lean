@@ -8,7 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.CharTwist
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
 public import TauCeti.NumberTheory.GaloisRepresentation.Genericity.DecomposedGeneric
-public import TauCeti.NumberTheory.GaloisRepresentation.Genericity.StrongGenericPrimes
+import TauCeti.NumberTheory.GaloisRepresentation.Genericity.StrongGenericPrimes
 public import TauCeti.NumberTheory.NumberField.RamifiedPrimes
 import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
 import TauCeti.NumberTheory.RamificationInertia.Galois

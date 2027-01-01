@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Scaling
-public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Scaling
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Curvature
 public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Operator
 public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
 public import TauCeti.Geometry.RicciFlow.Equation
 public import Mathlib.Analysis.Calculus.Deriv.Mul
 import TauCeti.Geometry.Manifold.Riemannian.Curvature.Operator.Rescale
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
 
 /-!
 # Einstein metrics as explicit Ricci flows

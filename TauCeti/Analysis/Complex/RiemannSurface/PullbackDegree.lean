@@ -10,6 +10,8 @@ public import TauCeti.Analysis.Complex.RiemannSurface.Degree
 public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.EulerClass
 import TauCeti.Analysis.Complex.RiemannSurface.FundamentalClass
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The degree of a line bundle pulled back along a finite holomorphic map

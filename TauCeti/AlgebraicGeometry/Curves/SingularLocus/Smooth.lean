@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.SingularLocus.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
-public import TauCeti.RingTheory.Syntomic.FittingIdeal
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
+import TauCeti.RingTheory.Syntomic.FittingIdeal
 
 /-!
 # The singular subscheme detects nonsmooth points

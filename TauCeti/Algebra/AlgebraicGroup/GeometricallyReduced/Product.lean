@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.FiniteType.Product
-public import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
-public import TauCeti.Algebra.AlgebraicGroup.Smooth.Product
+import TauCeti.Algebra.AlgebraicGroup.FiniteType.Product
+import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
+import TauCeti.Algebra.AlgebraicGroup.Smooth.Product
+public import TauCeti.Algebra.AlgebraicGroup.GeometricallyReduced.CommHopfAlgCat
+public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
 
 /-!
 # Geometric reducedness of products of affine groups

@@ -12,6 +12,7 @@ import TauCeti.Algebra.Polynomial.HermiteMatrix
 import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.RingTheory.Polynomial.DegreeLT
 import TauCeti.RingTheory.Polynomial.DegreeLT.MulMod
+import TauCeti.Algebra.Polynomial.DivX
 
 /-!
 # The rank of the Bézout matrix

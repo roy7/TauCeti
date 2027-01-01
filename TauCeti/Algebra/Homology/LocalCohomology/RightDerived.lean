@@ -8,12 +8,13 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.EnoughInjectives
 public import Mathlib.Algebra.Homology.LocalCohomology
 public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
-public import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Category.ModuleCat.AB
 public import TauCeti.Algebra.Homology.LocalCohomology.Basic
 public import TauCeti.CategoryTheory.Abelian.Injective.Ext
-public import TauCeti.CategoryTheory.Abelian.RightDerived.Colimit
+import TauCeti.CategoryTheory.Abelian.RightDerived.Colimit
 import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
 import TauCeti.Algebra.Module.Torsion.QuotientLinearMap
+import TauCeti.CategoryTheory.Abelian.RightDerived
 
 /-!
 # Local cohomology is the right derived functor of `J`-power torsion

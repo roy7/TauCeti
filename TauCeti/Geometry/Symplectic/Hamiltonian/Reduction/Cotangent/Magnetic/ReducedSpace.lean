@@ -12,6 +12,12 @@ public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
 import TauCeti.Geometry.Manifold.GroupAction.Quotient.Submersion
 import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Naturality
+import TauCeti.Geometry.Manifold.GroupAction.Quotient.Form
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LevelShift
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Lift
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The magnetic cotangent reduced space at a coadjoint-fixed value

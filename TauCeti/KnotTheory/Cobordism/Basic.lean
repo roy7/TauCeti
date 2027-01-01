@@ -14,6 +14,10 @@ import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 import TauCeti.AlgebraicTopology.Singular.Sphere
 import TauCeti.Geometry.Sphere.Circle
 import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import TauCeti.Geometry.Manifold.Immersion.Differential
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import TauCeti.Analysis.Complex.Circle.Basic
+public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 
 /-!
 # Knot cobordisms and the cobordism distance

@@ -23,7 +23,7 @@ import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.Analysis.InnerProductSpace.Dual
 -- This import is public: directional derivatives of test functions vanish off their support
 -- (`TauCeti.lineDeriv_of_notMem_tsupport`), which the files building on this one also use.
-public import TauCeti.Analysis.Calculus.LineDeriv.Basic
+import TauCeti.Analysis.Calculus.LineDeriv.Basic
 -- This import is public: `Gradient` supplies the `∇` of the weak derivative of a test function
 -- below, together with the Riesz correspondence `innerSL` in which that statement is phrased.
 public import Mathlib.Analysis.Calculus.Gradient.Basic

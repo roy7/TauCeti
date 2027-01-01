@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Determinant
+import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Determinant
+public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Hyperbolic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Regression examples: Gram determinants of hyperbolic and diagonal spaces

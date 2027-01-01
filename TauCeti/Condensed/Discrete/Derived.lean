@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Condensed.Discrete.Characterization
-public import TauCeti.Algebra.Homology.DerivedCategory.Adjunction
+import TauCeti.Algebra.Homology.DerivedCategory.Adjunction
 public import TauCeti.Condensed.Discrete.Exact
+public import Mathlib.Algebra.Homology.DerivedCategory.ExactFunctor
+public import Mathlib.Algebra.Homology.DerivedCategory.HomologySequence
 
 /-!
 # Discrete objects in the derived category of condensed modules

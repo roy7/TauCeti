@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.StrictHenselization.IndEtale
-public import TauCeti.RingTheory.StrictHenselization.MaximalIdeal
+import TauCeti.RingTheory.StrictHenselization.IndEtale
+import TauCeti.RingTheory.StrictHenselization.MaximalIdeal
 import TauCeti.RingTheory.AdicCompletion.Algebra
 import TauCeti.RingTheory.AdicCompletion.Flat.Basic
 import TauCeti.RingTheory.AdicCompletion.Noetherian
@@ -16,6 +16,7 @@ import TauCeti.RingTheory.Flat.Noetherian
 import TauCeti.RingTheory.LocalRing.Localization
 import TauCeti.RingTheory.StrictHenselization.Completion
 import TauCeti.RingTheory.StrictHenselization.Map
+public import TauCeti.RingTheory.StrictHenselization.Algebra
 
 /-!
 # Noetherianity of the strict henselization

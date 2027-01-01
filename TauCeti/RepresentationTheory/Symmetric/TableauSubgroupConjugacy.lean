@@ -10,6 +10,8 @@ public import TauCeti.Combinatorics.Young.StandardTableau.Reading
 public import TauCeti.GroupTheory.Perm.Parabolic
 public import TauCeti.RepresentationTheory.Symmetric.RowColumnSubgroup
 public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.Basic.Rel
 
 /-!
 # Tableau row groups and Young subgroups

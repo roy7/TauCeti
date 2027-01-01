@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Algebra.Module.ZLattice.OrthSum
 public import TauCeti.Algebra.Module.ZLattice.RealModel
-public import TauCeti.Algebra.Module.ZLattice.Scaling
+import TauCeti.Algebra.Module.ZLattice.Scaling
 public import TauCeti.LinearAlgebra.IntegralLattice.Level
-public import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import Mathlib.GroupTheory.Schreier
+import TauCeti.Algebra.Module.ZLattice.Basic
+public import TauCeti.Algebra.AddCircle
 
 /-!
 # The level of a lattice

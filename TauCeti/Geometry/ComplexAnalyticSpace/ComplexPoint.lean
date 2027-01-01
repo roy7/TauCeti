@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.ComplexAnalyticSpace.Point
-public import TauCeti.Geometry.ComplexAnalyticSpace.Affine.Scheme
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
+import TauCeti.Geometry.ComplexAnalyticSpace.Affine.Scheme
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
 public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 public import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
@@ -20,6 +20,7 @@ import TauCeti.FieldTheory.IsAlgClosed.ULift
 import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
 
 /-!
 # Complex analytic spaces over a scheme and its complex points

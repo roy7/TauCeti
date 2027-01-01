@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MDP.Evaluation
-public import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.Probability.MDP.Evaluation
+import TauCeti.Probability.Kernel.Composition.Power
 import TauCeti.Analysis.Matrix.Stochastic
+public import TauCeti.Probability.MDP.Return
+public import TauCeti.Probability.MDP.StationaryKernel
+import TauCeti.MeasureTheory.Integral.BoundedFn
+import TauCeti.Probability.ProbabilityMassFunction.Finite
 
 /-!
 # The discounted occupancy measure and the performance difference lemma

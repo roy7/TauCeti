@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Semigroups.Generation.LimitSemigroup
-public import TauCeti.Analysis.Semigroups.Generation.Yosida.Generator
-public import TauCeti.Analysis.Semigroups.Dissipative.Duality
-public import TauCeti.Analysis.Semigroups.Dissipative.Closure
+import TauCeti.Analysis.Semigroups.Generation.Yosida.Generator
+import TauCeti.Analysis.Semigroups.Dissipative.Duality
+import TauCeti.Analysis.Semigroups.Dissipative.Closure
+import TauCeti.Analysis.Semigroups.Generation.Yosida.Basic
+public import TauCeti.Analysis.Normed.Module.DualitySet
+public import Mathlib.Topology.Algebra.Module.LinearPMap
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Lumer--Phillips generation theorem

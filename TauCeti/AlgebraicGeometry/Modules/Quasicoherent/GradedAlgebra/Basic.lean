@@ -10,6 +10,8 @@ public import Mathlib.CategoryTheory.Limits.Preserves.Finite
 public import Mathlib.CategoryTheory.Monoidal.CommMon_
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Basic
 public import TauCeti.CategoryTheory.GradedObject.MonObj
+import Mathlib.CategoryTheory.ExtremalEpi
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Monoidal
 
 /-!
 # Nonnegatively graded quasicoherent algebras

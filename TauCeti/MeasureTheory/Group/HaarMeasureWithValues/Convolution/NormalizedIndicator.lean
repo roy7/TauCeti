@@ -8,6 +8,7 @@ module
 public import Mathlib.RingTheory.Idempotents
 public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution
 public import TauCeti.Topology.Algebra.Group.LocallyConstant.CompactSupport.Involution
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Normalized compact open Hecke idempotents

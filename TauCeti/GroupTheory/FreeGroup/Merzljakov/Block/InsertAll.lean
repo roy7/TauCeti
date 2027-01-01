@@ -10,6 +10,8 @@ public import TauCeti.GroupTheory.FreeGroup.Merzljakov.Block.Insertion
 import Mathlib.Algebra.Order.BigOperators.Group.List
 import Mathlib.Tactic.Group
 import TauCeti.GroupTheory.FreeGroup.Basic
+import TauCeti.GroupTheory.FreeGroup.Reduce
+import TauCeti.Data.List.Infix
 
 /-!
 # Inserting several variables into the blocks of a word

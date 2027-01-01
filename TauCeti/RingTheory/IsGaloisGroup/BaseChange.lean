@@ -7,7 +7,8 @@ module
 
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 public import Mathlib.RingTheory.IsGaloisGroup.Defs
-public import TauCeti.RingTheory.Invariant.BaseChange
+import TauCeti.RingTheory.Invariant.BaseChange
+public import TauCeti.Algebra.TensorProduct.BaseChange
 
 /-!
 # Galois groups under faithfully flat base change

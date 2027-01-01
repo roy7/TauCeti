@@ -7,11 +7,13 @@ module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Map
-public import TauCeti.Analysis.Complex.Fuchsian.Conj
+import TauCeti.Analysis.Complex.Fuchsian.Conj
 public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Conj
-public import TauCeti.Geometry.Manifold.Complex.Chart
+import TauCeti.Geometry.Manifold.Complex.Chart
 public import TauCeti.Topology.Algebra.Group.Subgroup
 import TauCeti.Geometry.Manifold.Complex.Analytic
+public import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Compactified quotients of conjugate Fuchsian groups

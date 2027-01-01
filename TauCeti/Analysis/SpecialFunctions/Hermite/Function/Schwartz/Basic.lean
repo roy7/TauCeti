@@ -9,8 +9,9 @@ public import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv
 import Mathlib.Analysis.SpecialFunctions.Gaussian.PoissonSummation
 import Mathlib.RingTheory.Polynomial.Hermite.Gaussian
 import TauCeti.Analysis.Distribution.TemperateGrowth
-public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Ladder
-public import TauCeti.RingTheory.Polynomial.Hermite.Real
+import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Ladder
+import TauCeti.RingTheory.Polynomial.Hermite.Real
+public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Basic
 
 /-!
 # Hermite functions in Schwartz space

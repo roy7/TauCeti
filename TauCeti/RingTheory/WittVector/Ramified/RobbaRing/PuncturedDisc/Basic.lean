@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.WittVector.Ramified.IntervalRing.Injective
+import TauCeti.RingTheory.WittVector.Ramified.IntervalRing.Injective
 
 import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.Topology.InverseSystem
+public import TauCeti.RingTheory.WittVector.Ramified.IntervalRing.Map
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The ring of functions on a punctured relative period disc

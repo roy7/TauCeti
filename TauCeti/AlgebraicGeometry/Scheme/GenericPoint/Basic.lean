@@ -8,10 +8,10 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.QuasiCompact
 public import Mathlib.AlgebraicGeometry.Morphisms.Separated
 public import Mathlib.RingTheory.Valuation.ValuationRing
-public import TauCeti.AlgebraicGeometry.Morphisms.Dominant
-public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Defs
+import TauCeti.AlgebraicGeometry.Morphisms.Dominant
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Defs
 public import TauCeti.AlgebraicGeometry.Scheme.LocalSpectrum
-public import TauCeti.Topology.NoetherianSpace.ClosedPoints
+import TauCeti.Topology.NoetherianSpace.ClosedPoints
 
 import Mathlib.Topology.JacobsonSpace
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic

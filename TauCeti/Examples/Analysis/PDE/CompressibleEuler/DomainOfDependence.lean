@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.CompressibleEuler.DomainOfDependence.Galilean
+import TauCeti.Analysis.PDE.CompressibleEuler.DomainOfDependence.Galilean
 import Mathlib.Analysis.Normed.Module.Normalize
 import TauCeti.Analysis.PDE.CompressibleEuler.CausalCurve.CausalPast
 import TauCeti.Analysis.PDE.CompressibleEuler.DomainOfDependence.Monotone
+public import TauCeti.Analysis.PDE.CompressibleEuler.DomainOfDependence.Basic
 
 /-!
 # The domain of dependence of a ball for a constant cone field

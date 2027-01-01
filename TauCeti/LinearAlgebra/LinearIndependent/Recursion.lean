@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
-public import TauCeti.Order.WellFounded.Basic
+import TauCeti.Order.WellFounded.Basic
 
 /-!
 # Choosing new vectors along a well-ordered index type

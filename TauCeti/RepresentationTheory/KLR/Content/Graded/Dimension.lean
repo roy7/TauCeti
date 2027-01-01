@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Content.Basis
-public import TauCeti.RepresentationTheory.KLR.Content.Graded.Finite
-public import TauCeti.RepresentationTheory.KLR.Graded.Dimension
+import TauCeti.RepresentationTheory.KLR.Content.Graded.Finite
+import TauCeti.RepresentationTheory.KLR.Graded.Dimension
 import TauCeti.Algebra.Module.GradedModule.Basis
+public import TauCeti.RepresentationTheory.KLR.Content.Grading
+public import TauCeti.LinearAlgebra.GradedDimension.Series
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Graded dimensions of fixed-content quiver Hecke algebras

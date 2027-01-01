@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.LinearTwist
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.LinearTwist
 
 import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.RepresentationTheory.GaloisDescent.InvariantBasis
+public import TauCeti.Algebra.Module.LinearMap.Semilinear.Conj
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Hilbert's Theorem 90 for general linear groups, in nonabelian cohomology

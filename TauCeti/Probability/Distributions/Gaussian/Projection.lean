@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Chi.Gaussian
+import TauCeti.Probability.Distributions.Chi.Gaussian
 public import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Independence
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.InnerProductSpace.Projection.Basic
@@ -13,6 +13,9 @@ import TauCeti.Analysis.InnerProductSpace.Projection.Perturbed
 import TauCeti.Statistics.LinearModel.ResidualVariance
 import Mathlib.Probability.Distributions.Gaussian.Fernique
 import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Basic
+public import TauCeti.Probability.Distributions.ChiSquared.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Orthogonal projections of standard Gaussian vectors

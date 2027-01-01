@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.HochschildClass
+import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.HochschildClass
 import TauCeti.Data.List.ProdOfFn
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.Loop.Basic
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Trace
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
+public import TauCeti.Algebra.Homology.AInfinity.Algebra.Obstruction
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Trace pairings detecting Hochschild classes of zigzag algebras in every arity

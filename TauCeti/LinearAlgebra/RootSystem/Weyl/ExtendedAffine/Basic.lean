@@ -9,6 +9,7 @@ public import Mathlib.GroupTheory.SemidirectProduct
 public import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
 public import TauCeti.LinearAlgebra.RootSystem.CoweightLattice
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The extended affine Weyl group

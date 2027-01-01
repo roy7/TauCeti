@@ -8,9 +8,9 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import Mathlib.Analysis.InnerProductSpace.Completion
 public import Mathlib.Topology.Algebra.LinearMapCompletion
-public import TauCeti.Analysis.InnerProductSpace.Conjugation
+import TauCeti.Analysis.InnerProductSpace.Conjugation
 import TauCeti.Analysis.InnerProductSpace.Dual
-import TauCeti.Analysis.Normed.Operator.Completion
+public import TauCeti.Analysis.Normed.Operator.Completion
 
 /-!
 # The dual Hilbert space

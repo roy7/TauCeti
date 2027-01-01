@@ -9,10 +9,11 @@ public import TauCeti.Geometry.Manifold.Instances.Comap.Basic
 public import TauCeti.Geometry.Manifold.Instances.Projectivization
 public import TauCeti.Geometry.Manifold.Instances.SpecialLinearGroup
 public import TauCeti.Topology.Algebra.Matrix.Flatten
-public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup.Projectivization
-public import TauCeti.Topology.Algebra.Projectivization
+import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup.Projectivization
+import TauCeti.Topology.Algebra.Projectivization
 import TauCeti.Analysis.Calculus.ContDiff.Matrix
 import TauCeti.Geometry.Lie.RestrictScalars
+public import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.Projectivization
 
 /-!
 # The complex Lie group `PSL(n, ℂ)`

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.Index
-public import TauCeti.Geometry.Symplectic.Complex.ImInner.ConstantOrbit
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Fredholm
+import TauCeti.Geometry.Symplectic.Complex.ImInner.ConstantOrbit
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Fredholm
 import TauCeti.Analysis.SpecialFunctions.SmoothSegmentPath
 import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.TrajectoryIndex
@@ -15,6 +15,11 @@ import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.Index
 import TauCeti.Geometry.Symplectic.Hamiltonian.ConstantOrbit
 import TauCeti.Geometry.Symplectic.Hamiltonian.Hessian
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of the linearized Floer operator between critical points

@@ -8,9 +8,17 @@ module
 public import Mathlib.Algebra.Lie.Classical
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Naturality
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Naturality
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
-public import TauCeti.Algebra.Lie.Sl2.Basic
+import TauCeti.Algebra.Lie.Sl2.Basic
+public import Mathlib.Algebra.Lie.Sl2
+import Mathlib.Topology.Sheaves.Init
+public import TauCeti.Algebra.Lie.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The tangent Lie algebra of the special linear group

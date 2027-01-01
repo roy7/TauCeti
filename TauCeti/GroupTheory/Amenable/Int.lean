@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Amenable.Average
-public import TauCeti.MeasureTheory.Group.Foelner.Int
+import TauCeti.GroupTheory.Amenable.Average
+import TauCeti.MeasureTheory.Group.Foelner.Int
+public import TauCeti.GroupTheory.Amenable.Foelner
+public import TauCeti.GroupTheory.Amenable.Basic
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Amenability of the integers

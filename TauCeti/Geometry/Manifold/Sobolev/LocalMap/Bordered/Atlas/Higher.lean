@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Sobolev.LocalMap.Bordered.Atlas
+import TauCeti.Geometry.Manifold.Sobolev.LocalMap.Bordered.Atlas
 -- Reuse its chart gluing proofs, parameterized by the planar calculus, privately.
 import all TauCeti.Geometry.Manifold.Sobolev.LocalMap.Atlas
 import TauCeti.Analysis.Sobolev.Local.ChainRule.HalfDisc
 import TauCeti.Geometry.Manifold.Complex.ClosedUpperHalfPlane
 import TauCeti.Geometry.Manifold.Sobolev.ChartTransition
+public import TauCeti.Geometry.Manifold.Sobolev.LocalMap.Bordered
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # Chart calculus up to the boundary for local Sobolev maps of every order

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.QuadraticExtension
+import TauCeti.LinearAlgebra.QuadraticForm.Transfer.QuadraticExtension
 public import TauCeti.NumberTheory.LocalField.WorkedExamples.DyadicSqrt.Five.Basic
+public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Basic
+import TauCeti.RingTheory.Norm.Quadratic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # A table of twisted trace forms over `ℚ₂(√5)`

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.LFunction.Nonvanishing
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Isogeny
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Isogeny
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.VariableChange
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Isogeny invariance of the L-function

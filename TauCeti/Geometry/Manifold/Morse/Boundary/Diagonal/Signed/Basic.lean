@@ -7,11 +7,14 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Basic
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Sign
-public import TauCeti.LinearAlgebra.Finsupp.SignReversal
-public import TauCeti.LinearAlgebra.Orientation.Prod
+import TauCeti.LinearAlgebra.Finsupp.SignReversal
+import TauCeti.LinearAlgebra.Orientation.Prod
 import TauCeti.Data.Set.Card
 import TauCeti.LinearAlgebra.DirectSum.Finsupp
 import TauCeti.LinearAlgebra.Finsupp.IntMatrixMap
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Signs of Y-flow lines and the integral Morse diagonal

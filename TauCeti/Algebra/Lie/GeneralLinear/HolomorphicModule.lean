@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.GeneralLinear.LowerBlockTriangular
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Induced.Complement
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Induced.FrobeniusReciprocity
+import TauCeti.Algebra.Lie.UniversalEnveloping.Induced.Complement
+import TauCeti.Algebra.Lie.UniversalEnveloping.Induced.FrobeniusReciprocity
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
 
 /-!
 # The holomorphic modules of `gl (m ⊕ n)` induced from `𝔨`-modules

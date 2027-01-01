@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Bochner.CharFun.Inversion
-public import TauCeti.Probability.Distributions.Cauchy.Basic
+import TauCeti.Probability.Distributions.Cauchy.Basic
+public import Mathlib.Probability.Distributions.Cauchy
+import TauCeti.MeasureTheory.Integral.Exp.Decay
 
 /-!
 # Fourier inversion for the Cauchy law

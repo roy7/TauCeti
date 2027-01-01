@@ -6,10 +6,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 import Mathlib.Analysis.Calculus.AddTorsor.AffineMap
-public import TauCeti.Analysis.SpecialFunctions.SmoothSegmentPath
-public import TauCeti.Analysis.SpecialFunctions.SmoothTransition
+import TauCeti.Analysis.SpecialFunctions.SmoothSegmentPath
+import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.DistLEIntegral
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.DerivIntegrable
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Local smoothing of a curve join

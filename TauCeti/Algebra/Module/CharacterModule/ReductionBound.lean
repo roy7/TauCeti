@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.Torsion.Basic
-public import TauCeti.Algebra.Module.CharacterModule
+import TauCeti.Algebra.Module.CharacterModule
 import TauCeti.Algebra.BigOperators.Pi
 import TauCeti.Algebra.Module.CharacterModule.Torsion
 import TauCeti.Algebra.Module.Torsion.Basic
 import TauCeti.Algebra.Module.Torsion.EulerQuotient
 import TauCeti.GroupTheory.Divisible.Extension
 import TauCeti.LinearAlgebra.Pi
+import TauCeti.Algebra.Module.Torsion.Map
+public import Mathlib.Algebra.Module.CharacterModule
 
 /-!
 # Torsion counting bounds for reductions of character-valued relations

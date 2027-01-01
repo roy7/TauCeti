@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Pseudodifferential.CompactOperator
 import TauCeti.Geometry.Manifold.BumpFunction
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Compact pseudodifferential operators between vector bundles on a compact manifold

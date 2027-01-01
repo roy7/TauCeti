@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.Basic
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
-public import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
+import TauCeti.Probability.Process.PathLaw.Shift
 public import Mathlib.Probability.ProductMeasure
 public import Mathlib.Dynamics.SymbolicDynamics.Basic
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.Shift
@@ -15,6 +15,7 @@ import TauCeti.Dynamics.SymbolicDynamics.Shift
 import TauCeti.Probability.Ergodic.Bernoulli.Shift
 import TauCeti.Probability.ProductMeasure
 import Mathlib.Probability.Independence.InfinitePi
+public import TauCeti.Probability.Process.PathLaw.Basic
 
 /-!
 # Worked example: entropy of the fair Bernoulli shift

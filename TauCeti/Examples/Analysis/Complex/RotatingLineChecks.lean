@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UnitDisc.RotatingLine.Isomorphism
-public import TauCeti.Analysis.Complex.Wirtinger.ConstantForcing
+import TauCeti.Analysis.Complex.Wirtinger.ConstantForcing
 
 /-!
 # Checks for the normalized disc problem with rotating-line boundary values

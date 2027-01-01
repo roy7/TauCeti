@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.BaseChange
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.FiniteLocallyFree
-public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.HopfIdeal
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.HopfIdeal
 public import TauCeti.AlgebraicGeometry.Grassmannian.UniversalSubgroup
 public import TauCeti.AlgebraicGeometry.GroupScheme.ClosedSubgroup.BaseChange
 
@@ -19,6 +19,8 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Lift
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.Pullback
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.MonHom
+import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
 
 /-!
 # The universal subgroup over the Hopf-ideal locus of a relative Grassmannian

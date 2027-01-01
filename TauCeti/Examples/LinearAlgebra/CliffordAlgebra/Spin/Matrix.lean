@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Matrix
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Matrix
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Kernel
 public import Mathlib.Analysis.Real.Sqrt
+public import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.QuadraticForm
 
 /-!
 # Orthogonal matrices and the Spin projection: worked examples

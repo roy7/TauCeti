@@ -5,7 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.OrderStatistic.Basic
+import TauCeti.Probability.Distributions.OrderStatistic.Basic
+import TauCeti.Probability.Distributions.OrderStatistic.Independent
+public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Basic
+public import TauCeti.Data.Fin.Tuple.OrderStatistic
+public import TauCeti.Probability.Quantile
+public import Mathlib.Probability.HasLaw
 
 /-!
 # Quantiles of iid order statistics

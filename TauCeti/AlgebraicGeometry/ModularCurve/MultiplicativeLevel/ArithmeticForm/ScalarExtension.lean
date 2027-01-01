@@ -11,6 +11,7 @@ import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
 import Mathlib.RingTheory.Finiteness.Descent
 import TauCeti.LinearAlgebra.TensorProduct.Kernel
 import TauCeti.RingTheory.TensorProduct.Reduced
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # Arithmetic modular forms and extension of the base field

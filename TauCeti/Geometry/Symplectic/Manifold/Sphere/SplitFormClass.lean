@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.RiemannSphereProd
-public import TauCeti.Geometry.Symplectic.Manifold.Prod.Area
+import TauCeti.Geometry.Symplectic.Manifold.Prod.Area
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.RiemannSphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.FubiniStudy
+public import TauCeti.Geometry.Symplectic.Manifold.Prod
+public import TauCeti.Geometry.Manifold.Degree.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The de Rham class of the split form on `S² × S²`

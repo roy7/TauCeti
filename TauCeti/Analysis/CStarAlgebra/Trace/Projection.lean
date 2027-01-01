@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Contraction
+import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Contraction
 public import TauCeti.Analysis.CStarAlgebra.Trace.Domain
-public import TauCeti.Analysis.CStarAlgebra.Trace.LowerSemicontinuous
+import TauCeti.Analysis.CStarAlgebra.Trace.LowerSemicontinuous
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Projections have finite trace under a densely defined trace

@@ -5,16 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Rank
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.Decomposition
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.Relations
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.SmallRelations
+import TauCeti.GroupTheory.Rank
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Decomposition
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.Relations
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.SmallRelations
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.GaussSum
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.Primary.Component
 import TauCeti.Algebra.Group.Primary.Basic
 import TauCeti.Algebra.Group.Primary.Generators
 import TauCeti.GroupTheory.PGroup.Basic
 import TauCeti.GroupTheory.Torsion.Basic
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.Summand
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.OddCyclic.Basic
+public import TauCeti.LinearAlgebra.QuadraticForm.Prod
 
 /-!
 # Generator decompositions of finite quadratic modules

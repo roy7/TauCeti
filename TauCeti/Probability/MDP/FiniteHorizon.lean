@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.MDP.Bellman
 public import TauCeti.Probability.MDP.Return
 import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+import TauCeti.Probability.ProbabilityMassFunction.Finite
 
 /-!
 # Finite-horizon dynamic programming by backward induction

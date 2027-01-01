@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Presentation
-public import TauCeti.RepresentationTheory.KLR.CrossingDegree
+import TauCeti.RepresentationTheory.KLR.CrossingDegree
 public import TauCeti.RepresentationTheory.KLR.Filtered
 public import Mathlib.RingTheory.FilteredAlgebra.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The degree filtration of a quiver Hecke algebra

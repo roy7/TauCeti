@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Area
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Area
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Normal.ThomClass
-public import TauCeti.Geometry.Symplectic.Manifold.LimitZeroCharge.FirstChernClass
+import TauCeti.Geometry.Symplectic.Manifold.LimitZeroCharge.FirstChernClass
 import TauCeti.Geometry.Symplectic.Manifold.LimitZeroCharge.RelativeChernClass
 import TauCeti.Topology.LocallyFinite.Basic
+public import TauCeti.Geometry.Symplectic.Manifold.LimitZeroCharge
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The limit cycle of a line bundle on an almost complex four-manifold

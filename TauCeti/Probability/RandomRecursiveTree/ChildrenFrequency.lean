@@ -10,6 +10,8 @@ public import TauCeti.Probability.RandomRecursiveTree.LimitFrequency
 import TauCeti.Analysis.SpecificLimits.Averaging
 import TauCeti.MeasureTheory.Integral.Scheffe
 import TauCeti.Probability.RandomRecursiveTree.StrongLaw
+import TauCeti.MeasureTheory.Constructions.Cylinder.Events
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The empirical out-degree distribution of random recursive trees

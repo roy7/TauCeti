@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.GeometricDegree
-public import TauCeti.FieldTheory.FunctionField.ConstantField
+import TauCeti.FieldTheory.FunctionField.ConstantField
 public import Mathlib.FieldTheory.Normal.Basic
 public import Mathlib.FieldTheory.PurelyInseparable.Basic
 import TauCeti.FieldTheory.IntermediateField.Adjoin.BaseChange
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 import TauCeti.FieldTheory.RatFunc.Transcendental
+import TauCeti.FieldTheory.Minpoly.IsIntegrallyClosedIn
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
 
 /-!
 # Finite extensions of the constant field

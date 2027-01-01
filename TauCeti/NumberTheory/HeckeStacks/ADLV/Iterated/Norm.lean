@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Group.Hom.TwistedNorm.Cyclic.TwistedConj
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.Iterated.Basic
 import TauCeti.CategoryTheory.Subfunctor.Image
 import TauCeti.Data.Fin.Tuple.Basic
+import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.RelativePosition.Locus
 
 /-!
 # The unramified norm and iterated spherical affine Deligne–Lusztig loci

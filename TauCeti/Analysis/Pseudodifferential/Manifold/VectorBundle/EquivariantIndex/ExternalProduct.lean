@@ -6,18 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex.Average
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex.ContinuousHomotopy
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex.Average
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex.ContinuousHomotopy
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PolarDecomposition
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.ExternalProduct.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.ExternalProduct.Basic
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.ExternalProduct.Uncut
-public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Hermitian
+import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Hermitian
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.ExternalProduct.Segment
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.JointContinuity
 public import TauCeti.MeasureTheory.Function.LpSection.Action.ContMDiff
 import TauCeti.Geometry.Diffeomorphism.Action
 import TauCeti.Geometry.Manifold.VectorBundle.EuclideanProd
 import TauCeti.LinearAlgebra.LinearMap.Segment
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The equivariant index of a quantization of the cut-off external product

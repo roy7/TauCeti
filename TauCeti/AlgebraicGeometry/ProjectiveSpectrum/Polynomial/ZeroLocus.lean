@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ZeroLocus
 public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Relations
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Projective points of tuples and their homogeneous equations

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.BoundaryFlow.Basic
-public import TauCeti.Geometry.Manifold.IntegralCurve.Extension
+import TauCeti.Geometry.Manifold.Boundary.BoundaryFlow.Basic
+import TauCeti.Geometry.Manifold.IntegralCurve.Extension
 public import TauCeti.Geometry.Manifold.IntegralCurve.Forward
+import TauCeti.Geometry.Manifold.Boundary.InwardFlow
+public import TauCeti.Geometry.Manifold.Boundary.Orientation
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The inward flow of a compact manifold with boundary for all positive times

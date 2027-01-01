@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact
-public import TauCeti.AlgebraicGeometry.Morphisms.Separated
-public import TauCeti.AlgebraicGeometry.Scheme.LocallyDirected
+import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import TauCeti.AlgebraicGeometry.Scheme.LocallyDirected
 public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
-public import TauCeti.AlgebraicGeometry.ValuativeCriterion
+import TauCeti.AlgebraicGeometry.ValuativeCriterion
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Lift
+public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyClosed
+public import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-!
 # Separated gluing along a common open

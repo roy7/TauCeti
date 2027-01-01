@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.IdealSheaf.Module
 public import TauCeti.AlgebraicGeometry.Morphisms.Thickening
 public import TauCeti.RingTheory.DividedPowers.DPMorphism
 import TauCeti.RingTheory.DividedPowers.Extension
+public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 
 /-!
 # Divided power schemes

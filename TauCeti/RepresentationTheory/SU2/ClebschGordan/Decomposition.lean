@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SU2.ClebschGordan.Intertwining
+import TauCeti.RepresentationTheory.SU2.ClebschGordan.Intertwining
 public import TauCeti.RepresentationTheory.Continuous.Unitary.HilbertSum
+public import TauCeti.RepresentationTheory.SU2.ClebschGordan.Coupling
+public import TauCeti.RepresentationTheory.SU2.UnitaryModel
+public import TauCeti.RepresentationTheory.Continuous.TensorProduct
 
 /-!
 # The unitary Clebsch–Gordan decomposition of SU(2)

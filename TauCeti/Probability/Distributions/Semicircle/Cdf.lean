@@ -9,6 +9,9 @@ public import TauCeti.Probability.Distributions.Semicircle.PDF
 import TauCeti.Probability.Cdf.Density
 import TauCeti.Probability.Distributions.Beta.Cdf
 import TauCeti.Analysis.SpecialFunctions.Integrals.Sqrt.Semicircle
+import TauCeti.Probability.Distributions.Affine
+import TauCeti.Probability.Cdf
+public import Mathlib.Probability.CDF
 
 /-!
 # Cumulative distribution function of the semicircle law

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Constructions.Polish.Analytic
-public import TauCeti.SetTheory.Cardinal.Continuum
-public import TauCeti.SetTheory.Descriptive.CantorScheme
-public import TauCeti.Topology.MetricSpace.Perfect
+import TauCeti.MeasureTheory.Constructions.Polish.Analytic
+import TauCeti.SetTheory.Cardinal.Continuum
+import TauCeti.SetTheory.Descriptive.CantorScheme
+import TauCeti.Topology.MetricSpace.Perfect
+public import TauCeti.SetTheory.Descriptive.Antichain
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 /-!
 # The perfect set theorem for analytic sets

@@ -6,10 +6,14 @@ Authors: OpenAI Codex
 module
 
 public import TauCeti.NumberTheory.LFunctions.Dirichlet.Basic
-public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Basic
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Basic
 public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Basic
 
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Primitive
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.Basic
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
+import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Entire completions of primitive Dirichlet records

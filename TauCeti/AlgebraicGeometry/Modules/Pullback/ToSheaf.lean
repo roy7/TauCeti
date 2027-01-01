@@ -7,11 +7,11 @@ module
 
 public import Mathlib.AlgebraicGeometry.Modules.Sheaf
 public import Mathlib.CategoryTheory.Adjunction.Mates
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
 public import TauCeti.AlgebraicGeometry.Modules.Sheaf
 public import TauCeti.CategoryTheory.Sites.Pullback
-public import TauCeti.Topology.Sheaves.Functors
+import TauCeti.Topology.Sheaves.Functors
 
 /-!
 # Pullback of modules and inverse image of the underlying abelian sheaves

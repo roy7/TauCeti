@@ -8,12 +8,13 @@ module
 public import Mathlib.Analysis.Complex.RemovableSingularity
 public import Mathlib.Analysis.Meromorphic.Order
 public import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
-public import TauCeti.Analysis.Analytic.Order
-public import TauCeti.Analysis.Complex.RootsOfUnity.Quotient
+import TauCeti.Analysis.Analytic.Order
+import TauCeti.Analysis.Complex.RootsOfUnity.Quotient
 public import Mathlib.Geometry.Manifold.MFDeriv.Basic
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 import Mathlib.Geometry.Manifold.MFDeriv.FDeriv
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
+import TauCeti.RingTheory.RootsOfUnity.PowFiber
 
 /-!
 # Descent of rotation-invariant functions through `u ↦ u ^ m`

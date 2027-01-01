@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Prod
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pullback
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pullback
 
 /-!
 # Lifting a pair of connections along a map into a fibre product

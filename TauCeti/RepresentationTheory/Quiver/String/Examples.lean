@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.String.Truncation
+import TauCeti.RepresentationTheory.Quiver.String.Truncation
 public import TauCeti.RepresentationTheory.Quiver.OneLoop.Basic
+public import TauCeti.RepresentationTheory.Quiver.String.Basic
+public import TauCeti.RepresentationTheory.Quiver.Radical
 
 /-!
 # Strings in the cubic truncation of the one-loop quiver

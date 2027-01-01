@@ -10,6 +10,10 @@ public import TauCeti.AlgebraicGeometry.Sites.Etale.Rigid.Cover
 import TauCeti.AlgebraicGeometry.AffineSpace.Basic
 import TauCeti.AlgebraicGeometry.Geometrically.Connected
 import TauCeti.FieldTheory.IsSepClosed
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Rigid pullback to the affine line

@@ -10,12 +10,13 @@ public import Mathlib.CategoryTheory.Limits.Cones
 public import Mathlib.Topology.Category.TopCat.Basic
 public import Mathlib.Topology.Homotopy.Basic
 public import Mathlib.Topology.Homotopy.Path
-public import TauCeti.Topology.Category.TopCat.Compact
+import TauCeti.Topology.Category.TopCat.Compact
 public import TauCeti.Topology.Category.TopCat.Fiber
-public import TauCeti.Topology.Homotopy.Homotopic.PathComponent
-public import TauCeti.Topology.PathComponent
+import TauCeti.Topology.Homotopy.Homotopic.PathComponent
+import TauCeti.Topology.PathComponent
 import Mathlib.AlgebraicTopology.FundamentalGroupoid.InducedMaps
 import TauCeti.Topology.Homotopy.Path
+public import Mathlib.CategoryTheory.Limits.IsLimit
 
 /-!
 # Homotopy classes of maps into a space approximated on compact sets

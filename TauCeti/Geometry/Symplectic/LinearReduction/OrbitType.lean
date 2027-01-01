@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Symplectic.LinearReduction
 
 import TauCeti.Geometry.Symplectic.Invariants
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Linear reduction along orbit-type subspaces

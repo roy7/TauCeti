@@ -11,6 +11,10 @@ import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.SumFormula
 import TauCeti.NumberTheory.ClassFieldTheory.Global.ClassFormation
 import TauCeti.NumberTheory.ClassFieldTheory.Global.LiftIndependence
 import TauCeti.NumberTheory.ClassFieldTheory.Global.PrescribedInvariant
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Exactness of the global Brauer sequence at the local Brauer groups

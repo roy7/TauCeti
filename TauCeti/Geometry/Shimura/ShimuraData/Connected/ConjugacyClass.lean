@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Shimura.ShimuraData.ConjugacyClass
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
 import TauCeti.Topology.Algebra.Group.Connected
+public import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Data.Setoid.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Conjugacy classes under the identity component of the real points

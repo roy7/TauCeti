@@ -8,10 +8,12 @@ module
 public import Mathlib.Algebra.Homology.Embedding.CochainComplex
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import TauCeti.Algebra.Homology.CyclesComplex
-public import TauCeti.RingTheory.Flat.Extensions
+import TauCeti.RingTheory.Flat.Extensions
 import TauCeti.Algebra.Homology.ModuleCat.Exact
 import TauCeti.CategoryTheory.Exact.HomologicalComplex
 import TauCeti.LinearAlgebra.Exact
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Flat cycles in complexes of modules

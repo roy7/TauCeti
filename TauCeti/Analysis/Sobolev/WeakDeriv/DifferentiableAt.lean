@@ -12,6 +12,7 @@ import TauCeti.Analysis.Sobolev.WeakDeriv.Lipschitz
 import Mathlib.MeasureTheory.Function.Jacobian
 import Mathlib.MeasureTheory.Function.AEEqOfIntegral
 import Mathlib.Tactic.TypeStar
+import Mathlib.Analysis.Calculus.Rademacher
 
 /-!
 # Weak derivatives at classical differentiability points

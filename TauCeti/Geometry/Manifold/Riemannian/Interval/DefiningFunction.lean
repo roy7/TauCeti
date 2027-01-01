@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.DefiningFunction.Examples
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Interval.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.InwardUnitNormal
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The boundary defining function of a closed interval

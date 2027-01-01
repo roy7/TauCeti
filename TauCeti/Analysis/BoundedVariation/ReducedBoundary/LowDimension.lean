@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.OneDimensional.EssentialBoundary
+import TauCeti.Analysis.BoundedVariation.OneDimensional.EssentialBoundary
 public import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic
 public import Mathlib.Geometry.Euclidean.Volume.Measure
 import TauCeti.Analysis.BoundedVariation.Coarea
@@ -16,6 +16,8 @@ import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.MeasureTheory.Covering.EssentialBoundary.Map
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+import TauCeti.MeasureTheory.Covering.EssentialBoundary.Real
+public import TauCeti.MeasureTheory.Covering.EssentialBoundary.Basic
 
 /-!
 # The reduced boundary in dimension at most one

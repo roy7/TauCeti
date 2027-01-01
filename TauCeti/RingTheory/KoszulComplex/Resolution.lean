@@ -8,11 +8,12 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 public import Mathlib.Algebra.Category.ModuleCat.Projective
 public import Mathlib.CategoryTheory.Monoidal.Tor
-public import TauCeti.Algebra.Homology.Ext.Projective.Resolution
-public import TauCeti.CategoryTheory.Abelian.LeftDerived
+import TauCeti.Algebra.Homology.Ext.Projective.Resolution
+import TauCeti.CategoryTheory.Abelian.LeftDerived
 public import TauCeti.CategoryTheory.Abelian.Projective.Resolution
-public import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 public import TauCeti.RingTheory.KoszulComplex.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Ext
 
 /-!
 # Koszul resolutions, and the `Tor` and `Ext` modules they compute

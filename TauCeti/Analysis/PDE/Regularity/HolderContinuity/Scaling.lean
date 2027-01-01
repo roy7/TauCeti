@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.HolderContinuity
+import TauCeti.Analysis.PDE.Regularity.HolderContinuity
 import TauCeti.Analysis.PDE.Regularity.Classical
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Analysis.Calculus.Gradient
 
 /-!
 # The scaling of De Giorgi's Hölder estimate is forced

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Unitary.UnitaryGroup
+import TauCeti.Geometry.Lie.Subgroup.Unitary.UnitaryGroup
 public import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.EulerCharacteristic
 public import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.RootPlane
-public import TauCeti.RepresentationTheory.InvariantForm
+import TauCeti.RepresentationTheory.InvariantForm
 import TauCeti.Algebra.Lie.Unitary.Adjoint
+public import TauCeti.Geometry.Symplectic.Coadjoint.Height.Weyl
+import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.Stabilizer
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The root-plane decomposition of the Lie algebra of the Lie group `U(n)`

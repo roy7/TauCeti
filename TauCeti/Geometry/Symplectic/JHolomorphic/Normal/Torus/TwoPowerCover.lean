@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.DoubleCover
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.DoubleCover
 public import TauCeti.Geometry.Symplectic.JHolomorphic.SignCharacter.Cover
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.GroupTheory.Index.DomRestrict
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.TwistSign
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The determinant signs of the covers of a torus of degree a power of two

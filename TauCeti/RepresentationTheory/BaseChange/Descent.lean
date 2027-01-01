@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Semisimple
-public import TauCeti.RepresentationTheory.BaseChange.DefinedOver
+import TauCeti.RepresentationTheory.BaseChange.DefinedOver
 public import TauCeti.RepresentationTheory.Irreducible.Absolute
 import TauCeti.RepresentationTheory.GFinite
 import TauCeti.RepresentationTheory.Intertwining
@@ -15,6 +15,8 @@ import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.Irreducible.Absolute.BaseChange
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+public import TauCeti.RepresentationTheory.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Representations defined over a splitting field

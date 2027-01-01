@@ -14,6 +14,11 @@ import TauCeti.Algebra.Polynomial.Roots
 import TauCeti.GroupTheory.Perm.Cycle.Enumeration
 import TauCeti.GroupTheory.Perm.Cycle.RootsOfUnity
 import TauCeti.LinearAlgebra.Pi.CycleCoordinates
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Lifted characteristic roots of a weighted coordinate permutation

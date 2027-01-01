@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Combinatorics.PermutationTriple.Examples
 public import TauCeti.Combinatorics.RibbonGraph.Genus
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Examples of dessins d'enfants

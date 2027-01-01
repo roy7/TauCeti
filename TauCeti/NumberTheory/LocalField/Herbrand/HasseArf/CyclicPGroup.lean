@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Norm.Conductor
+import TauCeti.NumberTheory.LocalField.Norm.Conductor
 import TauCeti.FieldTheory.Galois.Hilbert90
 import TauCeti.GroupTheory.PGroup.Basic
 import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
@@ -13,6 +13,12 @@ import TauCeti.NumberTheory.LocalField.Herbrand.UpperQuotient
 import TauCeti.NumberTheory.LocalField.UnitFiltration.GaloisAction
 import TauCeti.NumberTheory.LocalField.Units.Decomposition
 import TauCeti.RingTheory.Norm.Equiv
+import TauCeti.NumberTheory.LocalField.Herbrand.HasseArf.PrimeDegree
+import TauCeti.NumberTheory.LocalField.Norm.Surjectivity
+import TauCeti.NumberTheory.LocalField.Norm.Index
+public import TauCeti.NumberTheory.LocalField.Herbrand.Jump
+import TauCeti.NumberTheory.LocalField.Norm.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Hasse--Arf for cyclic extensions of prime-power degree

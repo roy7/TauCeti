@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Operator
-public import TauCeti.Algebra.Module.SignTwisted
+import TauCeti.Algebra.Module.SignTwisted
 import Mathlib.FieldTheory.IsRealClosed.Real
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The realizations of the normal operator of a torus on its finite covers

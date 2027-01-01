@@ -7,13 +7,19 @@ module
 
 public import Mathlib.Probability.IdentDistrib
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
-public import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.SpectralIntegration
+import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.SpectralIntegration
 public import TauCeti.Probability.RandomMatrices.BetaEnsemble.Determinantal
 public import TauCeti.Probability.RandomMatrices.BetaEnsemble.Hermite.Normalization
-public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Density
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Density
 import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.Probability.Independence.InfinitePi
 import TauCeti.Probability.RandomMatrix.Eigenvalues
+public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Measure
+public import TauCeti.Probability.Determinantal.Count
+import TauCeti.Analysis.Matrix.Eigenvalues.Continuous
+public import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+public import TauCeti.RepresentationTheory.Compact.Haar
+public import TauCeti.Topology.Algebra.UnitaryGroup
 
 /-!
 # Eigenvalue laws of the Gaussian orthogonal and unitary ensembles

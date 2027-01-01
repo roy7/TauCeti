@@ -7,13 +7,17 @@ module
 
 public import Mathlib.Analysis.Normed.Module.Normalize
 public import Mathlib.Topology.Covering.Basic
-public import TauCeti.Topology.Homotopy.HurewiczFibration.LocallyTrivial
-public import TauCeti.Topology.Homotopy.SerreFibration.Connected
+import TauCeti.Topology.Homotopy.HurewiczFibration.LocallyTrivial
+import TauCeti.Topology.Homotopy.SerreFibration.Connected
 public import TauCeti.Topology.VectorBundle.SphereBundle.Basic
 import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
 import TauCeti.AlgebraicTopology.Sphere.Zero
 import TauCeti.Topology.Homotopy.SerreFibration.TotalSpace
 import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
+public import TauCeti.Topology.Homotopy.HurewiczFibration.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+public import Mathlib.Topology.Compactness.Paracompact
 
 /-!
 # Sphere bundles are locally trivial

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.IterativeMethods.MinimalResidual
-public import TauCeti.LinearAlgebra.Matrix.Arnoldi.EnergyNorm
+import TauCeti.LinearAlgebra.Matrix.Arnoldi.EnergyNorm
+public import TauCeti.LinearAlgebra.Matrix.Arnoldi
+public import TauCeti.Analysis.Matrix.EnergyNorm
 
 /-!
 # GMRES as a Hessenberg least-squares problem

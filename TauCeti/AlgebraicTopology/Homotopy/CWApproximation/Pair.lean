@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.CWApproximation.Sigma
-public import TauCeti.Topology.CWComplex.Abstract.AttachCells
-public import TauCeti.Topology.CWComplex.Classical.Trans
-public import TauCeti.Topology.Homeomorph.Sigma
+import TauCeti.AlgebraicTopology.Homotopy.CWApproximation.Sigma
+import TauCeti.Topology.CWComplex.Abstract.AttachCells
+import TauCeti.Topology.CWComplex.Classical.Trans
+import TauCeti.Topology.Homeomorph.Sigma
+import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence.Sigma
+import TauCeti.Topology.CWComplex.Classical.Image
+import TauCeti.Topology.CWComplex.Abstract.ClosedEmbedding
+public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
+import TauCeti.Topology.ContinuousMap.Sigma
+public import Mathlib.Topology.CWComplex.Classical.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # CW approximation of pairs

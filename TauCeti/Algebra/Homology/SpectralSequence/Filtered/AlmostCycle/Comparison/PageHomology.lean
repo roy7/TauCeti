@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.AlmostCycle.Comparison
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Page.Homology
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Page.Homology
 
 /-!
 # The next page of the spectral sequence of a filtration by submodules, on almost cycles

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.Seed.PairExchange.Local
-public import TauCeti.Algebra.Cluster.Seed.UpperBound.Basic
+import TauCeti.Algebra.Cluster.Seed.PairExchange.Local
+import TauCeti.Algebra.Cluster.Seed.UpperBound.Basic
 
 import TauCeti.Algebra.Cluster.ExchangeMatrix.Word.Rank
 import TauCeti.Data.Fin.VecNotation
 import TauCeti.LinearAlgebra.Matrix.Rank
+public import TauCeti.Algebra.Cluster.Seed.PairExchange.Commuting
 
 /-!
 # Upper-bound invariance for cluster seeds over a division ring

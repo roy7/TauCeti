@@ -12,6 +12,8 @@ import TauCeti.NumberTheory.ModularForms.DirectSum
 import TauCeti.NumberTheory.ModularForms.Integral.BoundedDenominators
 import TauCeti.NumberTheory.ModularForms.Integral.Span
 import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Weak forms on `Γ(N)` with rational coefficients

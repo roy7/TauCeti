@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Adjoint
+import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Adjoint
 public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.CommutingProjection
 import TauCeti.Analysis.InnerProductSpace.Projection.Inner
 import TauCeti.Analysis.InnerProductSpace.Projection.Moments
 import TauCeti.Analysis.Sobolev.Poincare.W1p0
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pressure reconstruction for commuting Raviart–Thomas projections

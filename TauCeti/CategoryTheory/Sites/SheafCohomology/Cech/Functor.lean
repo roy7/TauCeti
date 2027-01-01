@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Basic
-import TauCeti.CategoryTheory.Limits.Preserves.Shapes.Products
+public import TauCeti.CategoryTheory.Limits.Preserves.Shapes.Products
 
 /-!
 # Čech complexes along a functor preserving products

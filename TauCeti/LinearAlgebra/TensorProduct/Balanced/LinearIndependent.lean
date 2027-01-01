@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Pi
 public import Mathlib.LinearAlgebra.LinearIndependent.Defs
-import Mathlib.LinearAlgebra.StdBasis
+public import Mathlib.LinearAlgebra.StdBasis
 
 /-!
 # Detecting maps by a single tensor

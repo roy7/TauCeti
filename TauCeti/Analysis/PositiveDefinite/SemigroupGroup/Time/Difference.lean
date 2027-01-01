@@ -8,6 +8,18 @@ module
 public import TauCeti.Analysis.PositiveDefinite.Function.Difference
 public import TauCeti.Analysis.PositiveDefinite.Kernel.Shift
 public import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Algebra.Group.ForwardDiff.Basic
+public import Mathlib.Algebra.Group.ForwardDiff
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.Analysis.PositiveDefinite.Continuity
+import TauCeti.Analysis.PositiveDefinite.Function.Closure
+import TauCeti.Analysis.PositiveDefinite.Limits
+import TauCeti.Analysis.PositiveDefinite.Normalize
+import TauCeti.Analysis.PositiveDefinite.Function.Kernel
+import TauCeti.Analysis.Matrix.PosSemidef.Basic
+import TauCeti.LinearAlgebra.Matrix.PosSemidef
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # Time differences of bounded semigroup-group positive-definite functions

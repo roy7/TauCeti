@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.RelationalConfiguration.OrderClass
-public import TauCeti.SetTheory.Cardinal.AlephOne
+import TauCeti.SetTheory.Cardinal.AlephOne
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Examples: coded linear orders and coded trees

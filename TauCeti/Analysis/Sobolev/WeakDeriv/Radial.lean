@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
-public import TauCeti.Geometry.Euclidean.Volume.Polar
+import TauCeti.Geometry.Euclidean.Volume.Polar
 import Mathlib.MeasureTheory.Constructions.HaarToSphere
 import Mathlib.MeasureTheory.Function.ContinuousMapDense
 import TauCeti.Analysis.Calculus.LineDeriv.Basic
@@ -22,6 +22,10 @@ import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.Topology.Algebra.Support
 import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Trace
 import TauCeti.MeasureTheory.Measure.OpenPos
+import TauCeti.MeasureTheory.Constructions.HaarToSphere
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.MeasureTheory.Integral.Average
 
 /-!
 # Weak derivatives of radial functions

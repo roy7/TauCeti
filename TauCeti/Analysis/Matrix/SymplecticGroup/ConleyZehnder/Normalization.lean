@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder
-public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Localization
+import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Localization
 public import TauCeti.LinearAlgebra.Matrix.Signature
 import TauCeti.Algebra.Lie.Symplectic.Basic
 import TauCeti.Analysis.Matrix.Exponential.Spectrum
@@ -18,6 +18,8 @@ import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Crossing
 import TauCeti.Geometry.Lie.Subgroup.Symplectic
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
 import TauCeti.LinearAlgebra.SymplecticGroup
+import TauCeti.Geometry.Lie.Exponential.Matrix.Symplectic
+import TauCeti.LinearAlgebra.Matrix.OfReal
 
 /-!
 # The normalization of the Conley–Zehnder index

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Filtration.LocalCoefficient
 public import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient.Cochain
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Band duality for Morse cochains with values in a local system

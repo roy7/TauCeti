@@ -6,16 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
-public import TauCeti.Topology.Covering.LoopSpace
-public import TauCeti.Topology.Covering.Pi
-public import TauCeti.Topology.Covering.Quotient
-public import TauCeti.Topology.Homotopy.GenLoop.Contractible
-public import TauCeti.Topology.Homotopy.GenLoop.Covering
-public import TauCeti.Topology.Homotopy.GenLoop.Loop
-public import TauCeti.Topology.Path.Segment
-public import TauCeti.Topology.PathSpace.Moore.Covering
-public import TauCeti.Topology.PathSpace.Moore.Homotopy
+import TauCeti.Topology.Covering.LoopSpace
+import TauCeti.Topology.Covering.Pi
+import TauCeti.Topology.Covering.Quotient
+import TauCeti.Topology.Homotopy.GenLoop.Contractible
+import TauCeti.Topology.Homotopy.GenLoop.Covering
+import TauCeti.Topology.Homotopy.GenLoop.Loop
+import TauCeti.Topology.Path.Segment
+import TauCeti.Topology.PathSpace.Moore.Covering
+import TauCeti.Topology.PathSpace.Moore.Homotopy
 public import Mathlib.Topology.Homotopy.Affine
+public import TauCeti.Topology.PathSpace.Moore
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+public import Mathlib.Topology.Homotopy.Contractible
 
 /-!
 # Contractible loop spaces of tori: `Ω₀Tⁿ`, `Ω^ N Tⁿ` and `Ω²Tⁿ`

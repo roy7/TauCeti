@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.Period
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Bijection
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Bijection
 public import TauCeti.AlgebraicTopology.UniversalCover.Classification.DeckGroup
-public import TauCeti.Geometry.Manifold.Topology
+import TauCeti.Geometry.Manifold.Topology
 public import TauCeti.Geometry.Manifold.Instances.UniversalCover
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.RecoveredSubgroup
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.Topology.SeparatedMap
 
 /-!
 # The period-kernel cover of a closed one-form

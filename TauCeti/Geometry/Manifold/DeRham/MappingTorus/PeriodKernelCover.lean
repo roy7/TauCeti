@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Group.Subgroup.ZPowers.Lemmas
-public import TauCeti.Geometry.Manifold.DeRham.MappingTorus.TimeClass
+import TauCeti.Geometry.Manifold.DeRham.MappingTorus.TimeClass
 public import TauCeti.Geometry.Manifold.DeRham.PrimitiveSpace
+public import TauCeti.Geometry.Manifold.DifferentialForm.MappingTorus
 
 /-!
 # The periods of the time form of a mapping torus and its period-kernel cover

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.Arakelov.Comparison
+import TauCeti.NumberTheory.Height.Arakelov.Comparison
 public import TauCeti.NumberTheory.Height.Subspace.Basic
+public import TauCeti.NumberTheory.Height.Arakelov.Basic
 
 /-!
 # The Arakelov height of a subspace

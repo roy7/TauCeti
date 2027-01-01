@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Circle.Precomp
+import TauCeti.Analysis.Sobolev.Circle.Precomp
 
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Analysis.Fourier.Monomial
 import TauCeti.Analysis.SpecialFunctions.Pow.Integral
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 import TauCeti.MeasureTheory.Measure.AddCircle
+public import TauCeti.Analysis.Sobolev.Circle.Rotation
+public import TauCeti.Analysis.Sobolev.Circle.Lp
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Gagliardo–Slobodeckij characterization of the circle Sobolev spaces

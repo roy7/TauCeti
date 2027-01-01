@@ -5,8 +5,10 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.QuotientSheaf.Represented
-public import TauCeti.CategoryTheory.Sites.Subsheaf
+import TauCeti.CategoryTheory.Sites.QuotientSheaf.Represented
+import TauCeti.CategoryTheory.Sites.Subsheaf
+public import TauCeti.CategoryTheory.Sites.QuotientSheaf
+import TauCeti.CategoryTheory.Sites.KernelPair
 
 /-!
 # Quotient sheaves as images of sheafified maps

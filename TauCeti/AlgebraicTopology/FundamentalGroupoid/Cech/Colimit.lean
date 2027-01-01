@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.FundamentalGroupoid.Cech.Diagram
-public import TauCeti.AlgebraicTopology.FundamentalGroupoid.Glue
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Glue
 
 /-!
 # The groupoid van Kampen theorem

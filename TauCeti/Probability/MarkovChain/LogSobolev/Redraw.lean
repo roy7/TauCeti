@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.Probability.MarkovChain.LogSobolev.Comparison
 import TauCeti.Probability.Moments.Basic
 import TauCeti.Probability.Moments.Variance
+import TauCeti.MeasureTheory.Integral.Entropy.Finite.Basic
 
 /-!
 # The logarithmic Sobolev constant of the redrawing chain

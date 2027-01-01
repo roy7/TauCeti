@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Rectangle.Basic
-public import TauCeti.Analysis.Fourier.Multiplier.Randomized
+import TauCeti.Analysis.Fourier.Multiplier.Randomized
 import TauCeti.Analysis.Fourier.FinsetSum
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+import TauCeti.Analysis.Fourier.Multiplier.AffineChangeOfVariables
+public import Mathlib.MeasureTheory.Group.Circle
+import TauCeti.Analysis.Fourier.Continuous
 
 /-!
 # Randomized rectangular frequency projections

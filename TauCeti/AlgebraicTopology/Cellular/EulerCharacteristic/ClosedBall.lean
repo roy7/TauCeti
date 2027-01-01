@@ -8,6 +8,10 @@ module
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
 public import TauCeti.Analysis.Complex.UnitDisc.Basic
 public import TauCeti.Topology.CWComplex.Classical.ClosedBall
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The Euler characteristic of a closed ball

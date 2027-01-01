@@ -7,11 +7,14 @@ module
 
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.ChartDiagram
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Demazure.Basic
-public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Projective
+import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Projective
 
 import TauCeti.AlgebraicGeometry.Morphisms.Proper
 import TauCeti.AlgebraicGeometry.Scheme.OverPoints
 import TauCeti.Order.Fin.Clamp
+public import TauCeti.RingTheory.AffineGrassmannian.Lattice.Demazure
+import Mathlib.LinearAlgebra.ExteriorPower.Basis
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The Demazure resolution as a projective scheme

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Harmonic.Weyl
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Weyl
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
@@ -14,6 +14,10 @@ import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Projection
 import TauCeti.Analysis.SpecialFunctions.Log.MulLog
 import TauCeti.Analysis.Sobolev.WeakDeriv.Laplacian
+public import Mathlib.Analysis.Distribution.TestFunction
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Bounded data do not give `C^{1,1}` solutions of Poisson's equation

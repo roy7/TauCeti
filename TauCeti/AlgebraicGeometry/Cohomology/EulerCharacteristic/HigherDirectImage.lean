@@ -21,6 +21,13 @@ import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
 import TauCeti.AlgebraicGeometry.Morphisms.Proper
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.RingTheory.Artinian.FiniteLength
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Quasicoherent
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Euler characteristics and higher direct images

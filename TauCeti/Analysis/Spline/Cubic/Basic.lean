@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Algebra.Polynomial.Derivative
 public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
-public import TauCeti.Analysis.Calculus.IteratedDeriv.Within
-public import TauCeti.Analysis.Calculus.Deriv.Polynomial
-public import TauCeti.Order.Fin.Basic
+import TauCeti.Analysis.Calculus.IteratedDeriv.Within
+import TauCeti.Analysis.Calculus.Deriv.Polynomial
+import TauCeti.Order.Fin.Basic
 public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun

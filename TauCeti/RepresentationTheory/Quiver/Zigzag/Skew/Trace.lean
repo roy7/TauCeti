@@ -7,7 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.Basis.SMul
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Trace
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.Multiplication
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.Multiplication
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.Basis
 
 /-!
 # The Frobenius trace of a skew-zigzag algebra

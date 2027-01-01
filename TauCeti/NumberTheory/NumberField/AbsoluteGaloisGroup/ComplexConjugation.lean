@@ -8,9 +8,11 @@ module
 public import Mathlib.FieldTheory.AbsoluteGaloisGroup
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Ramification
 public import TauCeti.NumberTheory.NumberField.ComplexConjugation.AlgebraicClosure
-public import TauCeti.NumberTheory.NumberField.ComplexConjugation.Cyclotomic
+import TauCeti.NumberTheory.NumberField.ComplexConjugation.Cyclotomic
 import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Archimedean.ClassFormation
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
+public import Mathlib.NumberTheory.NumberField.Completion.InfinitePlace
 
 /-!
 # Complex conjugations in the absolute Galois group

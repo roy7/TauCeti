@@ -8,11 +8,11 @@ module
 public import Mathlib.CategoryTheory.Subobject.ArtinianObject
 public import Mathlib.CategoryTheory.Subobject.Limits
 public import Mathlib.Order.SuccPred.Nat
-public import TauCeti.CategoryTheory.Functor.InverseSystem
+import TauCeti.CategoryTheory.Functor.InverseSystem
 public import TauCeti.CategoryTheory.Functor.ProZero
-public import TauCeti.CategoryTheory.Limits.Constructions.EventuallyConstant
-public import TauCeti.CategoryTheory.Subobject.Image
-public import TauCeti.CategoryTheory.Subobject.Limits
+import TauCeti.CategoryTheory.Limits.Constructions.EventuallyConstant
+import TauCeti.CategoryTheory.Subobject.Image
+import TauCeti.CategoryTheory.Subobject.Limits
 
 /-!
 # The Mittag–Leffler condition for towers in a category with images

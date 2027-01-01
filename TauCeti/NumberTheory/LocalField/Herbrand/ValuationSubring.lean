@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.LocalField.Herbrand.AbsoluteFiltration
 public import TauCeti.RingTheory.LocalRing.Herbrand.AbsoluteGaloisGroup
+import TauCeti.RingTheory.Valuation.ValuationSubring
 
 /-!
 # The absolute upper filtration of a local field relative to a valuation subring

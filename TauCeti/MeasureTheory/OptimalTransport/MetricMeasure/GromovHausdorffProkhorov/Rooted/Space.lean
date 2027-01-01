@@ -9,6 +9,8 @@ public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdor
 public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Space
 import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Rooted.Separation
+import TauCeti.Topology.MetricSpace.Kuratowski
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The rooted Gromov–Hausdorff–Prokhorov space

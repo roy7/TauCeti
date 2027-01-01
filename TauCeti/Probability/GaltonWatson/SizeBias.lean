@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.Convolution.Weighted
-public import TauCeti.Probability.GaltonWatson.Extinction
+import TauCeti.MeasureTheory.Group.Convolution.Weighted
+import TauCeti.Probability.GaltonWatson.Extinction
 public import TauCeti.Probability.GaltonWatson.Immigration
-public import TauCeti.Probability.Process.PathLaw.Filtration
+import TauCeti.Probability.Process.PathLaw.Filtration
 import TauCeti.Probability.MarkovChain.Reachability
 import TauCeti.Probability.Moments.Variance.SecondMoment
+public import TauCeti.MeasureTheory.Measure.Weighted
 
 /-!
 # Size-biased offspring sums and the size-biased Galton–Watson process

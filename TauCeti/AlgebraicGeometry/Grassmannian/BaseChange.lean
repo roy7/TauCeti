@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Grassmannian.Points
+import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
+import TauCeti.AlgebraicGeometry.Cover.Open
 
 /-!
 # Base change of the Grassmannian scheme

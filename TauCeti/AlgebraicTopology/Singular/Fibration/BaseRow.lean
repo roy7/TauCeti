@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralSequence.Comparison
+import TauCeti.Algebra.Homology.SpectralSequence.Comparison
 public import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Comparison
-public import TauCeti.AlgebraicTopology.Singular.Fibration.FirstPage
+import TauCeti.AlgebraicTopology.Singular.Fibration.Comparison
+import TauCeti.AlgebraicTopology.Singular.Fibration.FirstPage
 public import TauCeti.AlgebraicTopology.Singular.Fibration.Naturality
 import TauCeti.AlgebraicTopology.Singular.Reduced
 import TauCeti.CategoryTheory.ObjectProperty.ColimitsOfShape
+import TauCeti.CategoryTheory.Abelian.SerreClass.MorphismProperty
+import TauCeti.AlgebraicTopology.Cellular.Homology
 
 /-!
 # The base row of the second page of the Serre spectral sequence

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Deriv.Inv
-public import TauCeti.Analysis.Analytic.Order
+import TauCeti.Analysis.Analytic.Order
+public import Mathlib.Analysis.Analytic.Order
 
 /-!
 # Dividing an analytic function by prescribed zeros

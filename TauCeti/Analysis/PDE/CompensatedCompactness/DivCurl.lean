@@ -14,6 +14,8 @@ import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.CriticalSobolev
 import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Leibniz
 import TauCeti.Basic.Real.ConjExponents
 import TauCeti.MeasureTheory.Measure.OpenPos
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Coifman–Lions–Meyer–Semmes div–curl lemma

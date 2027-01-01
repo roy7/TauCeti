@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.Sphere
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.Concordance
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.SmoothAmbientIsotopy.Sphere
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Concordance
+import TauCeti.Geometry.Manifold.SmoothEmbedding.SmoothAmbientIsotopy.Sphere
 public import TauCeti.KnotTheory.Cobordism.Basic
 public import TauCeti.KnotTheory.Slice.TopologicalGenus
+public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import TauCeti.Analysis.InnerProductSpace.Reflection
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The mirror image of a knot

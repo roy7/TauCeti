@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Combinatorics.SimpleGraph.IsolatedCount
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
 public import Mathlib.Probability.Distributions.Gaussian.Real
 public import Mathlib.Probability.Moments.Variance
 import Mathlib.Analysis.Real.Pi.Bounds
@@ -22,6 +22,8 @@ import TauCeti.Probability.Distributions.Gaussian.Stein.SizeBias
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.Probability.Independence.CondExp
 import TauCeti.Probability.Moments.Covariance.Sum
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # Normal approximation of the number of isolated vertices of `G(n, p)`

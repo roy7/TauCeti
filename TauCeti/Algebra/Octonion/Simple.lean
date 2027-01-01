@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Basis.Root
+import TauCeti.Algebra.Lie.Basis.Root
 public import TauCeti.Algebra.Octonion.Serre
 public import Mathlib.LinearAlgebra.Matrix.IsDiag
 import TauCeti.Algebra.Lie.SpecialLinear.Diagonal
 import TauCeti.Algebra.Lie.Weights.Eigenvector
+public import Mathlib.Algebra.Lie.Basis.Basic
+public import Mathlib.Algebra.Lie.Killing
 
 /-!
 # The derivation algebra of the split octonions is simple

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.StrictHenselization.Noetherian
-public import TauCeti.RingTheory.RegularLocalRing.Descent
-public import TauCeti.RingTheory.RegularLocalRing.Flat
+import TauCeti.RingTheory.StrictHenselization.Noetherian
+import TauCeti.RingTheory.RegularLocalRing.Descent
+import TauCeti.RingTheory.RegularLocalRing.Flat
+import TauCeti.RingTheory.StrictHenselization.IndEtale
+import TauCeti.RingTheory.StrictHenselization.MaximalIdeal
+public import TauCeti.RingTheory.StrictHenselization.Algebra
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Regularity of strict henselizations

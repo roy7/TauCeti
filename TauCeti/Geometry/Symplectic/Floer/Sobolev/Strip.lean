@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Strip.W1p
+import TauCeti.Analysis.Sobolev.Strip.W1p
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Section
 
 /-!

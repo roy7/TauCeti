@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Torsor
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Torsor
 
 import TauCeti.AlgebraicGeometry.Descent.Morphism
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
@@ -13,6 +13,9 @@ import TauCeti.AlgebraicGeometry.Morphisms.FpqcCover
 import TauCeti.AlgebraicGeometry.Morphisms.Unramified.Basic
 import TauCeti.AlgebraicGeometry.ResidueField
 import TauCeti.CategoryTheory.CommSq
+public import TauCeti.AlgebraicGeometry.Quotient.Affine
+public import TauCeti.RingTheory.Etale.Torsor.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-!
 # Galois descent of morphisms of schemes

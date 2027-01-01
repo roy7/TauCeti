@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.Parabolic
+import TauCeti.GroupTheory.Perm.Parabolic
 public import TauCeti.RepresentationTheory.KLR.Concatenation.Basic
 public import TauCeti.RepresentationTheory.KLR.Content.Basic
-public import TauCeti.RingTheory.Idempotents.TensorProduct
+import TauCeti.RingTheory.Idempotents.TensorProduct
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Content projections placed on a block

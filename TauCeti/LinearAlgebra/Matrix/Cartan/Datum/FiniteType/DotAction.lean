@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Dot.Action
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.FiniteType.Weyl
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.DotAction.Lattice
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The dot action of a Cartan datum of finite type and of its root pairing

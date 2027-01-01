@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 public import TauCeti.RingTheory.Deformation.Complete.StrictClass
 public import TauCeti.RingTheory.Deformation.Framed.Lift
 

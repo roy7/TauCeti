@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.SetTheory.Descriptive.MeagreReduction
-public import TauCeti.SetTheory.Descriptive.Silver
+import TauCeti.SetTheory.Descriptive.MeagreReduction
+import TauCeti.SetTheory.Descriptive.Silver
 import TauCeti.SetTheory.Descriptive.LocalColoring
 import TauCeti.SetTheory.Descriptive.LocalGZero.Dichotomy
+public import TauCeti.SetTheory.Descriptive.HJGraph
 
 /-!
 # The Glimm–Effros dichotomy

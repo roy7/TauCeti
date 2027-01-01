@@ -5,11 +5,14 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.FiniteFamily.WindowedLandau
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.FiniteFamily.WindowedLandau
 public import TauCeti.NumberTheory.DirichletCharacter.LFunction.GRH
 public import TauCeti.NumberTheory.DirichletCharacter.Primitive.CyclicFamily.Basic
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.ZeroFree
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.ZeroReflection
+public import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz
+public import TauCeti.Analysis.SpecialFunctions.Pow.Windows
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Zero-freeness from cyclic-family Riesz windows

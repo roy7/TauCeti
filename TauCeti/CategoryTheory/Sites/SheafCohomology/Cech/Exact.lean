@@ -9,8 +9,10 @@ import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
 
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Basic
 public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
-public import TauCeti.Algebra.Homology.Functor.Resolution
-public import TauCeti.Algebra.Homology.HomologySequenceLemmas
+import TauCeti.Algebra.Homology.Functor.Resolution
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Short exact coefficient sequences and Čech acyclicity

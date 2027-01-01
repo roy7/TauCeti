@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-public import TauCeti.Probability.RandomField.GaussianField.Basic
+import TauCeti.Probability.RandomField.GaussianField.Basic
 import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Basic
 import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Distributions.Gaussian.MeanVariance
 import TauCeti.Probability.RandomField.Basic
+public import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Def
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian field laws on path space

@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Algebra.Lie.Killing.DualBasis
 public import TauCeti.Algebra.Lie.Weights.Borel
-public import TauCeti.Algebra.Lie.Weights.Diagonalizable
-public import TauCeti.Algebra.Lie.Weights.Killing
+import TauCeti.Algebra.Lie.Weights.Diagonalizable
+import TauCeti.Algebra.Lie.Weights.Killing
 import TauCeti.LinearAlgebra.Projection
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The projections attached to the weight-space decomposition

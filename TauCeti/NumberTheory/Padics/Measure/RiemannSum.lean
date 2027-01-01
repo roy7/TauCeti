@@ -7,12 +7,15 @@ module
 
 public import Mathlib.NumberTheory.Padics.ProperSpace
 public import Mathlib.Topology.ContinuousMap.Compact
-public import TauCeti.Analysis.Normed.Operator.RingOpNorm
+import TauCeti.Analysis.Normed.Operator.RingOpNorm
 public import TauCeti.NumberTheory.Padics.Measure.FiniteProjection
 public import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.Data.ZMod.Count
 import TauCeti.NumberTheory.Padics.Measure.Residue
 import TauCeti.NumberTheory.Padics.PadicInt.Truncation
+public import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Measures on `ℤ_p` from their masses on residue classes

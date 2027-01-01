@@ -12,6 +12,10 @@ public import TauCeti.RingTheory.PowerSeries.EvalAt
 import Mathlib.Analysis.SpecificLimits.Normed
 import TauCeti.Analysis.Normed.Algebra.Logarithm.Basic
 import TauCeti.NumberTheory.Padics.Exp.Disc
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The `p`-adic exponential and logarithm as integral series on `ℤ_p`

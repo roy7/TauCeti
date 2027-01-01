@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.FiniteType
 public import TauCeti.RingTheory.MvPolynomial.Diagram.Division
 public import TauCeti.RingTheory.MvPolynomial.Finrank
 import TauCeti.Data.Finsupp.Weight
+import TauCeti.RingTheory.MvPolynomial.RestrictSupport
 
 /-!
 # Homogeneous diagram division endomorphisms and finite-jet cutoff determinants

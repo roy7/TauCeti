@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Grassmannian.SphereBundle.Basic
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
+import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
 public import TauCeti.Topology.Homotopy.SerreFibration.Exact
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.HomotopyGroup
+public import TauCeti.Topology.Grassmannian.FrameQuotient
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The exact homotopy sequence of `SO(n) → SO(1 + n) → Sⁿ`

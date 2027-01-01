@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Dynamics.Minimal
 public import Mathlib.GroupTheory.GroupAction.SubMulAction
-public import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # Orbit closures

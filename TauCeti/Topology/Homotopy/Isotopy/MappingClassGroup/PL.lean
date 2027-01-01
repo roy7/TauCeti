@@ -8,6 +8,8 @@ module
 public import TauCeti.Topology.Homotopy.Isotopy.MappingClassGroup
 public import TauCeti.Topology.PL.Structure
 import TauCeti.Topology.PL.Product
+import TauCeti.Topology.Homotopy.Isotopy.Comp
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The PL mapping class group

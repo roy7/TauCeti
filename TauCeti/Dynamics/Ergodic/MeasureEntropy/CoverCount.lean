@@ -9,6 +9,7 @@ public import Mathlib.Dynamics.TopologicalEntropy.CoverEntropy
 public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
 public import TauCeti.InformationTheory.PartitionEntropy.RestrictLabel
 import TauCeti.InformationTheory.PartitionEntropy.Finite
+import TauCeti.MeasureTheory.MeasurableSpace.Sum
 
 /-!
 # Counting itineraries along dynamical covers

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Rat.SquarefreePart
-public import TauCeti.NumberTheory.DirichletCharacter.PrimeValues
-public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Values
+import TauCeti.Data.Rat.SquarefreePart
+import TauCeti.NumberTheory.DirichletCharacter.PrimeValues
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Values
 import TauCeti.Data.Nat.Factorization.Basic
 import TauCeti.NumberTheory.MulChar.Basic
 import TauCeti.NumberTheory.Padics.PadicVal.Rat
+public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Character
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Algebra.Squarefree
 
 /-!
 # The primitive quadratic character of a rational square class

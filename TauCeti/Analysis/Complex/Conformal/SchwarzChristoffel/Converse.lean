@@ -8,6 +8,7 @@ module
 import Mathlib.Analysis.Complex.Convex
 import TauCeti.Analysis.Complex.Conformal.PreSchwarzian
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Primitive
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Integrating the Schwarz--Christoffel differential equation

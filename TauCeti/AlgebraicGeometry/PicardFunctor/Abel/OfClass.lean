@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.CurveDifference
 import TauCeti.CategoryTheory.Limits.Shapes.IsTerminal
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Abel–Jacobi morphism normalized by a global class of degree `d`

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.AdjointAction.Regular
-public import TauCeti.Algebra.Lie.Coadjoint
+import TauCeti.Algebra.Lie.Coadjoint
 import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
+public import Mathlib.Algebra.Lie.InvariantForm
+public import TauCeti.Algebra.Lie.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Coadjoint tangent spaces and adjoint images have even dimension

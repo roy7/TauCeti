@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Cohomology.CartanThreeForm
-public import TauCeti.Geometry.Lie.LeftInvariantForm
+import TauCeti.Algebra.Lie.Cohomology.CartanThreeForm
+import TauCeti.Geometry.Lie.LeftInvariantForm
 public import TauCeti.Geometry.Lie.Functor
-public import TauCeti.Geometry.Manifold.DeRham.Integration.Homotopy
+import TauCeti.Geometry.Manifold.DeRham.Integration.Homotopy
 import TauCeti.Geometry.Lie.Adjoint.Compact
 import TauCeti.Geometry.Lie.Interior
+public import TauCeti.Algebra.Lie.Cohomology.FiniteDimensional
+public import Mathlib.Topology.Homotopy.Contractible
 
 /-!
 # Homomorphisms detected by the Cartan three-form

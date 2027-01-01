@@ -9,8 +9,14 @@ public import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Transverse
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diffeomorph
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Commutation
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.ExtremeIndex
-public import TauCeti.Geometry.Manifold.Morse.Boundary.PullbackSign
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.ExtremeIndex
+import TauCeti.Geometry.Manifold.Morse.Boundary.PullbackSign
+import TauCeti.Geometry.Manifold.Morse.Stable.Diffeomorph
+public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedAugmentation
+import TauCeti.LinearAlgebra.Finsupp.IntMatrixMap
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The integral continuation map

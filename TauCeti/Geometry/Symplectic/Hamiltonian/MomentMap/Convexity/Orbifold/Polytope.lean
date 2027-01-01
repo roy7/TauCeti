@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Character
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Convexity.Orbifold
-public import TauCeti.Geometry.Toric.Delzant.VertexCone
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Convexity.Orbifold
+import TauCeti.Geometry.Toric.Delzant.VertexCone
 import TauCeti.Analysis.Convex.DualHull
 import TauCeti.Analysis.Convex.LocalToGlobal.ExtremePoints
 import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.TangentLattice
@@ -17,6 +17,12 @@ import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.AffineSpan
 import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Chart
 import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Corner
 import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.NormalForm
+public import TauCeti.Geometry.Toric.Delzant.Labeled.Basic
+public import TauCeti.Geometry.Manifold.Etale.Proper.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The moment image of a symplectic toric orbifold is a rational simple polytope

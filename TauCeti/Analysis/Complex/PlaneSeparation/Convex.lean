@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.PlaneSeparation.Isoperimetric
-public import TauCeti.Analysis.Complex.Rectangle
+import TauCeti.Analysis.Complex.PlaneSeparation.Isoperimetric
+import TauCeti.Analysis.Complex.Rectangle
 import TauCeti.Analysis.Complex.PlaneSeparation.Inside
 import Mathlib.Analysis.Convex.Measure
+import TauCeti.Analysis.Normed.Module.FilledHull
+public import TauCeti.Topology.FilledHull
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The isoperimetric inequality for planar convex sets

@@ -7,11 +7,14 @@ module
 
 public import TauCeti.LinearAlgebra.Dual.CompRingHom
 public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.ApproxProd
-public import TauCeti.NumberTheory.Height.NumberField
+import TauCeti.NumberTheory.Height.NumberField
 public import TauCeti.NumberTheory.NumberField.PlacesOver.Galois
-public import TauCeti.NumberTheory.NumberField.PlacesOver.Relative
+import TauCeti.NumberTheory.NumberField.PlacesOver.Relative
 
 import TauCeti.LinearAlgebra.Submodule.CoordinateRestriction
+public import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
+public import Mathlib.NumberTheory.Height.NumberField
+import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
 
 /-!
 # The approximation product over a Galois extension

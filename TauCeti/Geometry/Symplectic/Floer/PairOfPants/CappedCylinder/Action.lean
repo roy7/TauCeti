@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CappedCylinder
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CappedCylinder.Energy
 import TauCeti.MeasureTheory.Integral.Lebesgue.ReProdIm
 import TauCeti.MeasureTheory.Integral.Lebesgue.Strip
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capping.Perturbation
+import TauCeti.Geometry.Manifold.ContMDiff.Prod
 
 /-!
 # The energy of the pair of pants capped at `1` in terms of Hamiltonian actions

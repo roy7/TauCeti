@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Ring.NonZeroDivisors
-public import TauCeti.Algebra.GroupWithZero.NonZeroDivisors
+import TauCeti.Algebra.GroupWithZero.NonZeroDivisors
 
 /-!
 # Divisibility of powers by nonzerodivisors in commutative rings

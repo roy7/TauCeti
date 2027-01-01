@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.Ladder.Relations
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.Detection
-public import TauCeti.NumberTheory.LcmUpto
+import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.Detection
+import TauCeti.NumberTheory.LcmUpto
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FinitePoint
 import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.StageTwo.Product
 import TauCeti.Data.Int.Round
+import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.StageTwo.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
+public import Mathlib.NumberTheory.Chebyshev
+import TauCeti.Data.ZMod.GCD
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Stage-1 and stage-2 factor detection from Montgomery ladder derivations

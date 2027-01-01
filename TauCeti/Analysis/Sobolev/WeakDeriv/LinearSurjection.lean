@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
-public import TauCeti.MeasureTheory.Measure.Haar.Disintegration
+import TauCeti.MeasureTheory.Measure.Haar.Disintegration
 import TauCeti.Analysis.Calculus.FDeriv.Integral
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Distribution.SchwartzKernel.Operations

@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Defs
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.ScalarChange
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Basic
 public import TauCeti.RingTheory.Patching.Projective
+import TauCeti.Algebra.Ring.Opposite
 
 /-!
 # Patching triples and the patching functor of a fibre product of rings

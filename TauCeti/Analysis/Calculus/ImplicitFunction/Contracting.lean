@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.ParametricFDeriv
-public import TauCeti.Analysis.Normed.Operator.Spectrum
+import TauCeti.Analysis.Normed.Operator.Spectrum
 public import TauCeti.Topology.MetricSpace.Contracting
 import TauCeti.Analysis.Calculus.FDeriv.Prod
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 
 /-!
 # Differentiating the fixed point of a family of contractions

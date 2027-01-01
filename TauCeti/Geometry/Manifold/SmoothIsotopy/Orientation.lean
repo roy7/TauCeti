@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothIsotopy.DiscTheorem
+import TauCeti.Geometry.Manifold.SmoothIsotopy.DiscTheorem
 public import TauCeti.Geometry.Manifold.Orientation.Preserving
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Homogeneity
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Orientation
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Extend
-public import TauCeti.Geometry.Manifold.Orientation.OpenSubset
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Homogeneity
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Orientation
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Extend
+import TauCeti.Geometry.Manifold.Orientation.OpenSubset
+public import TauCeti.Geometry.Manifold.SmoothIsotopy.Basic
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
+import TauCeti.Geometry.Manifold.SmoothEmbedding.LocalDiffeomorph
+public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import TauCeti.LinearAlgebra.Orientation.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The disc theorem for oriented embeddings

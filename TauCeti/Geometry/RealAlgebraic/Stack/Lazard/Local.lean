@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.Basic
 import TauCeti.Analysis.Polynomial.RealRoots.Common
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.LocallyConstant.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Gluing local Lazard delineations

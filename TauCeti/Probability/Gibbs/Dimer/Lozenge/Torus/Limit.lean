@@ -10,6 +10,21 @@ public import TauCeti.Probability.Gibbs.Dimer.Lozenge.LocalLimit
 public import TauCeti.Combinatorics.Tiling.Lozenge.Torus.Boltzmann
 public import Mathlib.MeasureTheory.Measure.Prokhorov
 import TauCeti.Combinatorics.Tiling.Lozenge.Torus.Window
+public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Slope.Basic
+import Mathlib.Probability.Moments.Variance
+import TauCeti.Probability.Gibbs.Dimer.Lozenge.Compact
+import TauCeti.Probability.Gibbs.Dimer.Specification
+import TauCeti.Probability.Gibbs.Closed
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cylinder
+import TauCeti.MeasureTheory.Constructions.Cylinder.FullShift
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Action
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Dirac
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Basic
+import TauCeti.Probability.Kernel.Invariance
+import TauCeti.MeasureTheory.Group.Action
+import TauCeti.Data.Set.BoolIndicator
+import TauCeti.Data.Setoid.Basic
+import TauCeti.Data.Finset.Update
 
 /-!
 # Torus limits are translation-invariant Gibbs measures

@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.ZMod.Periodic
-public import TauCeti.NumberTheory.Padics.Measure.Residue
-public import TauCeti.NumberTheory.Padics.Measure.Smoothing.Moments
-public import TauCeti.NumberTheory.Padics.Measure.Translation
+import TauCeti.Data.ZMod.Periodic
+import TauCeti.NumberTheory.Padics.Measure.Residue
+import TauCeti.NumberTheory.Padics.Measure.Smoothing.Moments
+import TauCeti.NumberTheory.Padics.Measure.Translation
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Data.ZMod.FinEquiv
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.NumberTheory.Padics.Measure.Moments
+public import TauCeti.NumberTheory.Padics.Measure.FiniteProjection
+public import Mathlib.NumberTheory.Padics.Measure.AmiceTransform
+public import TauCeti.RingTheory.PowerSeries.CyclotomicSeries
+public import TauCeti.NumberTheory.Padics.RingHoms
 
 /-!
 # The residue masses of the smoothed Bernoulli measure

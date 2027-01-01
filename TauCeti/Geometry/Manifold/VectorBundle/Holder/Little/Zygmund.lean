@@ -8,12 +8,13 @@ module
 public import Mathlib.Topology.Algebra.Module.Equiv.Submodule
 public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Little.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Zygmund
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.LittleBesov
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.BaseSetChart
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.LocalRep
 import TauCeti.Geometry.Manifold.VectorBundle.Holder.Little.Characterization
 import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalBesov.OfSection
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The little Hölder–Zygmund spaces of sections are the little Hölder spaces

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
 import Mathlib.Algebra.Field.ULift
 import Mathlib.RingTheory.Flat.Basic
 import TauCeti.RingTheory.TensorProduct.Reduced
+public import Mathlib.Algebra.Category.CommHopfAlgCat
 
 /-!
 # Geometric reducedness of commutative Hopf algebras

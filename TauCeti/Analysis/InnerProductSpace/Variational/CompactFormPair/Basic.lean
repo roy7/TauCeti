@@ -11,7 +11,7 @@ public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 public import TauCeti.Analysis.Variational.BoundedSublevels
 public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
-public import TauCeti.Topology.Semicontinuity.Sequences
+import TauCeti.Topology.Semicontinuity.Sequences
 import TauCeti.Analysis.Convex.Uniform.Basic
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedForm.Basic
 import TauCeti.Analysis.LocallyConvex.WeakSpace.Basic

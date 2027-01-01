@@ -10,6 +10,10 @@ public import TauCeti.NumberTheory.NumberField.CMField.NeighborSteps
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Support
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.RingTheory.Valuation.Integers
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Neighbour vectors of a finite adelic unitary lattice

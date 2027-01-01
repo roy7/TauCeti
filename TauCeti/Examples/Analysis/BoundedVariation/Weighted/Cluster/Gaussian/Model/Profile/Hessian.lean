@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.Profile.Hessian
+import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.Profile.Hessian
 import TauCeti.Examples.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.MeasureMap.ThreeCells
 import TauCeti.Examples.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.ThreeCells
 import TauCeti.Examples.Analysis.InnerProductSpace.Euclidean.InterfaceOperator
+public import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.Profile
+public import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.MeasureMap.Diffeomorph
+import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.TwoCells
 
 /-!
 # Checks: the gradient and the Hessian of the Gaussian model profile

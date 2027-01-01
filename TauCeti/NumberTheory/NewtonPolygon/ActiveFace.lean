@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NewtonPolygon.GaussNorm
-public import TauCeti.Analysis.Convex.Sequence.Derivative
-public import TauCeti.Analysis.Convex.Sequence.Vertex
+import TauCeti.NumberTheory.NewtonPolygon.GaussNorm
+import TauCeti.Analysis.Convex.Sequence.Derivative
+import TauCeti.Analysis.Convex.Sequence.Vertex
+public import TauCeti.NumberTheory.NewtonPolygon.Basic
+public import TauCeti.RingTheory.PowerSeries.GaussNorm
+import TauCeti.RingTheory.PowerSeries.Restricted
+public import TauCeti.Analysis.Convex.Sequence.Face
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Active coefficients and finite Newton faces

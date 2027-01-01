@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DividedPowers.NormalOrdering
+import TauCeti.RingTheory.DividedPowers.NormalOrdering
 import TauCeti.Algebra.Ring.Subgroup
 import Mathlib.Tactic.NoncommRing
+public import TauCeti.RingTheory.DividedPowers.Associative
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Integral ordered products for a class-two root system

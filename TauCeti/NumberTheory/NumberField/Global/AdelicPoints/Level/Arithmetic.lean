@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Commensurable
-public import TauCeti.GroupTheory.DoubleCoset.Orbits
+import TauCeti.GroupTheory.DoubleCoset.Orbits
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Basic
 import Mathlib.Tactic.Group
 import TauCeti.Algebra.Group.Subgroup.Pointwise

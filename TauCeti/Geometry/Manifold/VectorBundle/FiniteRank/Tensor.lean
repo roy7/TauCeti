@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.FiniteRank.Tensor
-public import TauCeti.Geometry.Manifold.ContMDiff.Kronecker
-public import TauCeti.Geometry.Manifold.VectorBundle.CoordinateHom
-public import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct
+import TauCeti.Geometry.Manifold.ContMDiff.Kronecker
+import TauCeti.Geometry.Manifold.VectorBundle.CoordinateHom
+import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct
+public import Mathlib.Geometry.Manifold.Diffeomorph
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Smooth and holomorphic tensor-product cores

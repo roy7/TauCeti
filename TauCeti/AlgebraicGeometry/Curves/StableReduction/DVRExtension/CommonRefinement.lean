@@ -8,9 +8,9 @@ module
 public import Mathlib.CategoryTheory.Limits.Shapes.BinaryProducts.BinaryFan
 public import Mathlib.FieldTheory.IsSepClosed
 public import Mathlib.NumberTheory.RamificationInertia.Galois
-public import TauCeti.Algebra.Algebra.Tower
+import TauCeti.Algebra.Algebra.Tower
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.DVRExtension.Tower
-public import TauCeti.RingTheory.IntegralClosure.Map
+import TauCeti.RingTheory.IntegralClosure.Map
 
 /-!
 # Common refinements of chosen finite DVR extensions

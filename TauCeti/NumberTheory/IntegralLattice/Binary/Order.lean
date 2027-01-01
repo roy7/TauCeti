@@ -6,10 +6,17 @@ Authors: Wentao Li
 module
 
 public import TauCeti.NumberTheory.IntegralLattice.Binary.NormForm
-public import TauCeti.NumberTheory.QuadraticOrder.Field
-public import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.Conductor
-public import TauCeti.NumberTheory.QuadraticOrder.Split.Basic
-public import TauCeti.Algebra.QuadraticAlgebra.Etale
+import TauCeti.NumberTheory.QuadraticOrder.Field
+import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.Conductor
+import TauCeti.NumberTheory.QuadraticOrder.Split.Basic
+import TauCeti.Algebra.QuadraticAlgebra.Etale
+public import TauCeti.NumberTheory.NumberField.Global.Orders.Discriminant
+public import TauCeti.NumberTheory.QuadraticOrder.Basic
+public import TauCeti.NumberTheory.QuadraticOrder.Product
+public import TauCeti.NumberTheory.NumberField.QuadraticAlgebra
+public import Mathlib.RingTheory.Etale.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The quadratic order of a binary integral lattice

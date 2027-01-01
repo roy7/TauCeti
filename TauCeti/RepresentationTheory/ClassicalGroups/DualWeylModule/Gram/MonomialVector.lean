@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.JetInverse
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.OneRowPairing
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.JetInverse
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.OneRowPairing
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Rep
 import TauCeti.Data.Finsupp.Factorial
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.JetPairing.Basic
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Product.Poly
 
 /-!
 # Monomial-coefficient vectors in Weyl modules and their Schur invariance

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.BraidOperator.Inverse
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Triangular.VanishingCriterion
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.BraidOperator.Inverse
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Triangular.VanishingCriterion
 
 import TauCeti.QuantumGroups.HalfAlgebra.Serre
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.BraidOperator.Image
 
 /-!
 # The quantum Serre relations among the braid images

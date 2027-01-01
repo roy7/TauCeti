@@ -7,8 +7,9 @@ module
 
 public import Mathlib.GroupTheory.RegularWreathProduct
 public import Mathlib.GroupTheory.SpecificGroups.Dihedral
-public import TauCeti.Algebra.GroupAction.Trivial
-public import TauCeti.GroupTheory.GroupExtension.FactorSetOfSection
+import TauCeti.Algebra.GroupAction.Trivial
+import TauCeti.GroupTheory.GroupExtension.FactorSetOfSection
+public import Mathlib.GroupTheory.GroupExtension.Defs
 
 /-!
 # The wreath product `C₂ ≀ C₂` and the extension `1 → C₂ → D₁₆ → C₂ ≀ C₂ → 1`

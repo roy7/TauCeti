@@ -13,6 +13,7 @@ public import Mathlib.Analysis.RCLike.Basic
 import TauCeti.Topology.LocallyConstant.Fiber
 import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Sigma
 import TauCeti.Topology.VectorBundle.FiniteRank.Complement
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Variable-rank bundles over a compact normal base are summands of trivial bundles

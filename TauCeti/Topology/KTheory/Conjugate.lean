@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.KTheory.Complexification
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Conjugate
+import TauCeti.Topology.KTheory.CoordinateFunctor.Ring
 
 /-!
 # Conjugation on complex topological `K⁰`

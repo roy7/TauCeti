@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Cokernel
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Cokernel
 public import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
 public import Mathlib.NumberTheory.Padics.PadicNumbers
-public import TauCeti.NumberTheory.LocalField.MaximalPrime
+import TauCeti.NumberTheory.LocalField.MaximalPrime
 -- Proof-only: the index of `n E(F_u)` and good-reduction isogeny index over `F_u`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.NSmul
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Isogeny.Basic
@@ -24,6 +24,10 @@ import TauCeti.GroupTheory.Index.NSmul
 import TauCeti.Algebra.Group.Subgroup.Ker
 -- Proof-only: `#(𝒪[ℚ_p] ⧸ n 𝒪[ℚ_p]) = p ^ v_p(n)`.
 import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.NumberTheory.LocalField.Basic
+import Mathlib.Tactic.ArithMult.Init
 
 /-!
 # The index of `n E(K)` over a nonarchimedean local field

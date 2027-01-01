@@ -9,6 +9,9 @@ public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic
 
 import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Isometry
 import TauCeti.Analysis.InnerProductSpace.Projection.RankOne
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Pythagoras for Hilbert–Schmidt energy

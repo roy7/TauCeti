@@ -8,10 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.BaseChange
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Iso
 public import TauCeti.AlgebraicGeometry.Cohomology.Genus
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Jacobi.Morphism
+import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Jacobi.Morphism
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Representability
-public import TauCeti.AlgebraicGeometry.PicardFunctor.FinitePresentation
-public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.ComponentBaseChange
+import TauCeti.AlgebraicGeometry.PicardFunctor.FinitePresentation
+import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.ComponentBaseChange
 import Mathlib.FieldTheory.SeparableClosure
 import TauCeti.AlgebraicGeometry.AbelianVariety.Dimension.Zero
 import TauCeti.AlgebraicGeometry.Curves.Genus.BaseChange
@@ -20,6 +20,18 @@ import TauCeti.AlgebraicGeometry.Morphisms.Smooth.PureRelativeDimension
 import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Nonspecial.PicardScheme
 import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Curve
 import TauCeti.AlgebraicGeometry.PicardFunctor.GenusZero.Basic
+public import TauCeti.AlgebraicGeometry.PicardFunctor.ComponentTorsor.BaseChange
+import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Geometry
+public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Represented
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.GroupScheme.Torsor
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
+import TauCeti.AlgebraicGeometry.Geometrically.Irreducible
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Jacobian of a curve over a field

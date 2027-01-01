@@ -5,17 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Ring.CompactMonoid
-public import TauCeti.NumberTheory.Padics.Basic
-public import TauCeti.NumberTheory.Padics.Measure.CompletedGroupAlgebra.ContinuousLift
+import TauCeti.Analysis.Normed.Ring.CompactMonoid
+import TauCeti.NumberTheory.Padics.Basic
+import TauCeti.NumberTheory.Padics.Measure.CompletedGroupAlgebra.ContinuousLift
 public import TauCeti.NumberTheory.Padics.Measure.ExtendCoefficients.Algebra
-public import TauCeti.NumberTheory.Padics.Measure.Units.Moments
-public import TauCeti.NumberTheory.Padics.WeightSpace.Basic
+import TauCeti.NumberTheory.Padics.Measure.Units.Moments
+import TauCeti.NumberTheory.Padics.WeightSpace.Basic
 public import TauCeti.NumberTheory.Padics.WeightSpace.Specialization
 public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Units
 import Mathlib.NumberTheory.Padics.Complex
 import TauCeti.NumberTheory.Padics.Complex.PadicIntAlgebra
 import TauCeti.NumberTheory.Padics.FractionField
+public import TauCeti.NumberTheory.Padics.Measure.CompletedGroupAlgebra.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.NumberTheory.Padics.PadicInt.Basic
+public import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
+import Mathlib.RingTheory.Henselian
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Integrating weights against measures on `ℤ_pˣ`

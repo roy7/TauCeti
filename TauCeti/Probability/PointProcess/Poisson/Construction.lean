@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.PointProcess.Poisson.Finite
-public import TauCeti.Probability.RandomMeasure.Superposition
-public import TauCeti.MeasureTheory.Measure.Measurability
+import TauCeti.Probability.RandomMeasure.Superposition
+import TauCeti.MeasureTheory.Measure.Measurability
 public import TauCeti.Probability.PointProcess.Poisson.Basic
 import TauCeti.Probability.PointProcess.Poisson.LaplaceCharacterization
 import TauCeti.Probability.PointProcess.Poisson.Law

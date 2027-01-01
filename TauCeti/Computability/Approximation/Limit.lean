@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Approximation.Instability
+import TauCeti.Computability.Approximation.Instability
 public import TauCeti.Computability.Jump.Basic
 import TauCeti.Computability.RecursiveIn
+public import TauCeti.Computability.Approximation.Modulus
 
 /-!
 # Limits of uniformly computable sequences are computable in the jump

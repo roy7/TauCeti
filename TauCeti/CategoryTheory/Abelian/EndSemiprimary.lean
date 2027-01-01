@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.Fitting
+import TauCeti.CategoryTheory.Abelian.Fitting
 import TauCeti.CategoryTheory.Abelian.HaradaSai
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+public import TauCeti.CategoryTheory.Subobject.Length
+public import Mathlib.RingTheory.Jacobson.Semiprimary
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Endomorphism rings of objects of finite length are semiprimary

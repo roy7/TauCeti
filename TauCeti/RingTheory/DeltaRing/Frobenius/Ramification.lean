@@ -12,6 +12,11 @@ public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 public import TauCeti.RingTheory.DeltaRing.Basic
 import TauCeti.Algebra.CharP.LocalRing
 import TauCeti.RingTheory.DeltaRing.PerfectComplete
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Frobenius lifts and ramification

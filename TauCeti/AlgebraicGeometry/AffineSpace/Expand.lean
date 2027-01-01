@@ -7,9 +7,10 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 public import Mathlib.AlgebraicGeometry.Morphisms.UnderlyingMap
-public import TauCeti.RingTheory.MvPolynomial.Expand
+import TauCeti.RingTheory.MvPolynomial.Expand
 import TauCeti.RingTheory.Polynomial.ExpandBasis
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+public import Mathlib.Algebra.MvPolynomial.Expand
 
 /-!
 # The power map of affine space

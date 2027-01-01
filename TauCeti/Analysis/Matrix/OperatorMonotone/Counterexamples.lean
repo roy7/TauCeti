@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Matrix.OperatorMonotone.Basic
 import TauCeti.Algebra.Algebra.Spectrum
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+public import Mathlib.LinearAlgebra.Matrix.Permutation
 
 /-!
 # Functions that are not matrix convex

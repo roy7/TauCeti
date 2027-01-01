@@ -7,17 +7,22 @@ module
 
 public import TauCeti.Geometry.Contact.Symplectization.Basic
 import TauCeti.Geometry.Manifold.Flow.Prod
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
-public import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
-public import TauCeti.Geometry.Manifold.VectorField.Constant
-public import TauCeti.Geometry.Symplectic.Liouville.Collar.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.VectorField.Constant
+import TauCeti.Geometry.Symplectic.Liouville.Collar.Basic
 public import TauCeti.Geometry.Symplectic.Liouville.Completion
-public import TauCeti.Geometry.Symplectic.Liouville.Flow.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.Flat
-public import TauCeti.Geometry.Symplectic.Manifold.Gluing
+import TauCeti.Geometry.Symplectic.Liouville.Flow.Basic
+import TauCeti.Geometry.Symplectic.Manifold.Flat
+import TauCeti.Geometry.Symplectic.Manifold.Gluing
 import TauCeti.Geometry.Manifold.VectorField.LocalDiffeomorph
+public import TauCeti.Geometry.Manifold.DifferentialForm.Gluing
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The completion of a Liouville domain glued along its Liouville collar

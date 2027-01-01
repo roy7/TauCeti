@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.DilationGap
-public import TauCeti.Analysis.Normed.Order.DisjointSumWeakNull
+import TauCeti.Analysis.Normed.Order.DisjointSumWeakNull
 public import TauCeti.MeasureTheory.Function.FunctionNorm.Marcinkiewicz.Basic
 import TauCeti.Analysis.Convex.Deriv
+public import TauCeti.Analysis.Normed.Order.DualOrderContinuity
 
 /-!
 # Disjoint sums in Marcinkiewicz spaces

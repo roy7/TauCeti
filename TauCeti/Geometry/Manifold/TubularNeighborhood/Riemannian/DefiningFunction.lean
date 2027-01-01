@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.DefiningFunction
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Noncompact
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.DefiningFunction
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Noncompact
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Sphere
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Metric
+public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Basic
+import Mathlib.Geometry.Manifold.Metrizable
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Global defining functions for tubular neighbourhoods

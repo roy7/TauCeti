@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Stabilization
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Stabilizer
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Stabilizer
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinC.Real
 
 /-!

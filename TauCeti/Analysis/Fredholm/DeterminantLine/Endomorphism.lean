@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Fredholm.DeterminantLine.Transport
 public import TauCeti.LinearAlgebra.Determinant.Endomorphism
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 import TauCeti.LinearAlgebra.Dimension.Submodule
+import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # Determinant lines of families of endomorphisms

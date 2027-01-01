@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Family.Action
-public import TauCeti.Algebra.Module.ZLattice.Family.DiffeomorphProd
-public import TauCeti.Geometry.Manifold.Quotient.Descent
-public import TauCeti.Geometry.Manifold.Quotient.Trivialization
-public import TauCeti.Topology.FiberBundle.Trivialization
+import TauCeti.Algebra.Module.ZLattice.Family.Action
+import TauCeti.Algebra.Module.ZLattice.Family.DiffeomorphProd
+import TauCeti.Geometry.Manifold.Quotient.Descent
+import TauCeti.Geometry.Manifold.Quotient.Trivialization
+import TauCeti.Topology.FiberBundle.Trivialization
+public import TauCeti.Algebra.Module.ZLattice.Family.AffineAction
+public import TauCeti.Algebra.Module.ZLattice.Family.Manifold
+import TauCeti.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Descent of a family of tori through a free action on the base

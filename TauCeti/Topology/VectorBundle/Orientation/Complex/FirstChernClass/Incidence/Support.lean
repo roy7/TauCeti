@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Cup.Relative
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Slant
-public import TauCeti.Topology.VectorBundle.ZeroSection
+import TauCeti.AlgebraicTopology.Cohomology.Cup.Relative
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Slant
+import TauCeti.Topology.VectorBundle.ZeroSection
 import TauCeti.Topology.Compactness.Compact
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.AlgebraicTopology.Cohomology.Slant
+import TauCeti.Topology.VectorBundle.RestrictScalars
+public import TauCeti.CategoryTheory.Linear.Int
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Point and loop slants of a first Chern class are supported on incidence loci

@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Orthonormal
+import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Orthonormal
 public import TauCeti.RingTheory.Polynomial.ThreeTermRecurrence
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Ladder
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Oscillator
+import TauCeti.Analysis.SpecialFunctions.Hermite.Function.MemLp
+public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Dilated Hermite functions

@@ -14,6 +14,8 @@ import TauCeti.RepresentationTheory.HeckeAlgebra.Spherical.Basic
 import TauCeti.RepresentationTheory.Invariants
 import TauCeti.RepresentationTheory.OfMulAction.Coset.Lift
 import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.RepresentationTheory.OfMulAction
+import TauCeti.RepresentationTheory.Intertwining
 
 /-!
 # Group-algebra operators away from the level

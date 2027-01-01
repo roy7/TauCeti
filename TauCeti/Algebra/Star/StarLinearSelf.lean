@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Algebra.Hom.Rat
 public import Mathlib.Algebra.Star.StarRingHom
 public import Mathlib.LinearAlgebra.QuadraticForm.IsometryEquiv
 public import Mathlib.RingTheory.Trace.Basic
-public import TauCeti.LinearAlgebra.Basis.Semilinear
+import TauCeti.LinearAlgebra.Basis.Semilinear
 
 /-!
 # Conjugate-linear self-maps of a commutative star ring

@@ -7,6 +7,19 @@ module
 
 public import TauCeti.Algebra.Lie.IndefiniteUnitary.RankOne
 import TauCeti.Algebra.Lie.IndefiniteUnitary.RealRank
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Data.Nat.Notation
+import TauCeti.Algebra.Lie.Orthogonal.Cartan
+import TauCeti.Algebra.Lie.IndefiniteUnitary.Cartan
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Split
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.WeightSpace
+import TauCeti.Algebra.Lie.CartanInvolution.Matrix
+import TauCeti.LinearAlgebra.Complex.Module
+import TauCeti.Algebra.Lie.Weights.Eigenvector
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Invariant
+import TauCeti.LinearAlgebra.Quotient.Prod
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # Check: the restricted roots of `𝔰𝔲(n, 1)`

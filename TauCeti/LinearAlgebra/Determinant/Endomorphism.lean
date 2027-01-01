@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Sign.Defs
-public import TauCeti.LinearAlgebra.Determinant.Bijective
+import TauCeti.LinearAlgebra.Determinant.Bijective
 import TauCeti.Data.SignType.Basic
 import TauCeti.RingTheory.PicardGroup.Contraction
+public import TauCeti.LinearAlgebra.Determinant.Exact
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # The determinant line of an endomorphism

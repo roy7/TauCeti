@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Coxeter.Geometric.Basic
-public import TauCeti.LinearAlgebra.Matrix.PosDef.Sylvester
+import TauCeti.LinearAlgebra.Matrix.PosDef.Sylvester
 import Mathlib.Algebra.Order.Star.Real
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
 import TauCeti.LinearAlgebra.Matrix.Determinant.FinFour
 import TauCeti.LinearAlgebra.Matrix.FinsuppBilinForm
+public import TauCeti.LinearAlgebra.Matrix.LU
+public import Mathlib.LinearAlgebra.Matrix.PosDef
 
 /-!
 # Gram matrix of the geometric representation

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.Mass.Compactness
-public import TauCeti.Analysis.Distribution.Mass.FormCurrent
+import TauCeti.Analysis.Distribution.Mass.Compactness
+import TauCeti.Analysis.Distribution.Mass.FormCurrent
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import TauCeti.Analysis.Calculus.DifferentialForm.Regularity
 import TauCeti.Analysis.PDE.SeibergWitten.CoarseBounds
+public import TauCeti.Analysis.Distribution.TestFunction.FormCurrent
+public import TauCeti.Analysis.Distribution.Mass.Basic
 
 /-!
 # Mass bounds for the curvature current at large parameter

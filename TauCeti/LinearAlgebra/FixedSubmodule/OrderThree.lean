@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.FixedSubmodule
+import TauCeti.LinearAlgebra.FixedSubmodule
 public import TauCeti.LinearAlgebra.FixedSubmodule.BaseChange
 public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
@@ -15,6 +15,7 @@ public import Mathlib.GroupTheory.OrderOfElement
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
+public import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # An order-three Cartan action and specialization of its fixed module

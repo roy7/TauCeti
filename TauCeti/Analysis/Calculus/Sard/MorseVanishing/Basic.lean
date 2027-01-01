@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Sard.MorseVanishing.Chart
+import TauCeti.Analysis.Calculus.Sard.MorseVanishing.Chart
 import TauCeti.Analysis.Calculus.ContDiff.FinInsertNth
-public import TauCeti.Analysis.Calculus.Sard.MorseVanishing.Disk
+import TauCeti.Analysis.Calculus.Sard.MorseVanishing.Disk
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-! # The Morse vanishing lemma
 

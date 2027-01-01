@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Operator
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Operator
 import TauCeti.Analysis.Complex.Wirtinger.FlatTorus.Vanishing
 import TauCeti.Analysis.Normed.Operator.Banach
 import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain.Spectrum
@@ -13,6 +13,9 @@ import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.ComplexReference
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Index
 import TauCeti.LinearAlgebra.Complex.Determinant
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.TwistedKernel
+public import TauCeti.Geometry.Manifold.Algebra.Quotient
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Adding a constant to the conjugate-linear term of a normal operator of a torus

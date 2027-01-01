@@ -9,6 +9,7 @@ public import Mathlib.LinearAlgebra.Trace
 public import TauCeti.RingTheory.CompositionSeries.Multiplicity
 import TauCeti.Data.Fin.PartialProd
 import TauCeti.LinearAlgebra.Trace.Exact
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Additive functions on the submodules of a module of finite length

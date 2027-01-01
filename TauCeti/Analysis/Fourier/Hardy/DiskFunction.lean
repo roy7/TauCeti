@@ -8,8 +8,12 @@ module
 public import Mathlib.Analysis.Analytic.OfScalars
 public import Mathlib.Analysis.Normed.Group.Tannery
 public import TauCeti.Analysis.Fourier.Hardy.Basic
-public import TauCeti.MeasureTheory.Integral.Circle.Haar
-public import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.MeasureTheory.Integral.Circle.Haar
+import TauCeti.MeasureTheory.Function.Lp.Norm
+public import Mathlib.MeasureTheory.Integral.CircleAverage
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The holomorphic disk function of a Hardy function

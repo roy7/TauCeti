@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.Fiber
-public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Twist
-public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Twist.Free
+import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.Fiber
+import TauCeti.Topology.VectorBundle.OrthonormalFrame.Twist
+import TauCeti.Topology.VectorBundle.OrthonormalFrame.Twist.Free
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Twist.Tensor
 public import TauCeti.Topology.VectorBundle.SpinStructure.Basic
+public import TauCeti.Topology.FiberBundle.Principal.Trivialization.Basic
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Basic
 
 /-!
 # Twisting a `Spinᶜ` structure by a principal `U(1)`-bundle

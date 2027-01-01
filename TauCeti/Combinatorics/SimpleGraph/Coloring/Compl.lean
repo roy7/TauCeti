@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Coloring.IndepNum
+import TauCeti.Combinatorics.SimpleGraph.Coloring.IndepNum
 
 import TauCeti.Combinatorics.SimpleGraph.Degree
+public import Mathlib.Combinatorics.SimpleGraph.Coloring.Vertex
 
 /-!
 # The chromatic numbers of a graph and its complement

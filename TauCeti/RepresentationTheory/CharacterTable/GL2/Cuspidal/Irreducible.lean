@@ -7,7 +7,7 @@ module
 
 -- `TauCeti.GL2CuspidalVirtualCharacter` and its four values are the subject of this file.
 public import TauCeti.RepresentationTheory.CharacterTable.GL2.Cuspidal.Basic
-public import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.RepresentationTheory.Simple.Basic
 public import Mathlib.NumberTheory.LegendreSymbol.Complex
 -- Non-public: nontriviality of the canonical primitive complex additive character of `F`.
 import TauCeti.NumberTheory.LegendreSymbol.AddCharacter
@@ -27,6 +27,7 @@ import Mathlib.RingTheory.IntegralDomain
 -- Non-public: the fundamental theorem of algebra supplies the `IsAlgClosed ℂ` instance of the
 -- norm-`1` classification of virtual characters.
 import Mathlib.Analysis.Complex.Polynomial.Basic
+import TauCeti.RepresentationTheory.Induction.Character
 
 /-!
 # The cuspidal characters of `GL₂(𝔽_q)` are irreducible

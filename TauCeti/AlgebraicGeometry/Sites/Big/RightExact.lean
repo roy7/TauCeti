@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Sheaf
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.RightExact
-public import TauCeti.AlgebraicGeometry.Sites.Big.LocallySurjective
+import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import TauCeti.AlgebraicGeometry.Modules.Pullback.RightExact
+import TauCeti.AlgebraicGeometry.Sites.Big.LocallySurjective
+public import TauCeti.AlgebraicGeometry.Sites.Big.Module
+import TauCeti.CategoryTheory.Sites.Over.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Exactness in the middle of big-site modules, locally

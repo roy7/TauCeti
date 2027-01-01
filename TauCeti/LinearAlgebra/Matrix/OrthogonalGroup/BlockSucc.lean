@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.UnitaryGroup
 public import TauCeti.LinearAlgebra.Matrix.BlockSucc
-public import TauCeti.LinearAlgebra.Pi
+import TauCeti.LinearAlgebra.Pi
 
 /-!
 # The upper-left block embedding of an orthogonal group in the next one

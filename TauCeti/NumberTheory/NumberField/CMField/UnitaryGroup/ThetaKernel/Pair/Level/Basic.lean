@@ -7,7 +7,9 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.NamedData
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.NamedData
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Laws
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The integral level of the kernel modulo an ideal

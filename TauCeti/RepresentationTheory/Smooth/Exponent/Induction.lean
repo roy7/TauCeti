@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Smooth.Exponent.Jacquet
-public import TauCeti.RepresentationTheory.Smooth.Induction.Coinvariants
+import TauCeti.RepresentationTheory.Smooth.Exponent.Jacquet
+import TauCeti.RepresentationTheory.Smooth.Induction.Coinvariants
+public import TauCeti.RepresentationTheory.Smooth.Exponent
+public import TauCeti.RepresentationTheory.Smooth.UOperator.Basic
+public import TauCeti.RepresentationTheory.Smooth.Induction
 
 /-!
 # Comparison between exponents and maps into smooth parabolic induction

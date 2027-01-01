@@ -11,6 +11,8 @@ import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Pi.Lp
 import TauCeti.Analysis.Calculus.ParametricFDeriv
 import TauCeti.LinearAlgebra.Complex.Module
+import TauCeti.Analysis.Distribution.SchwartzSpace.Deriv
+import TauCeti.Analysis.Calculus.FDeriv.Prod
 
 /-!
 # The smooth plane vortex equation and its deformation complex

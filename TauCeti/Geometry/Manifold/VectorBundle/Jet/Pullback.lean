@@ -9,9 +9,10 @@ public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Pullback
 public import TauCeti.Geometry.Manifold.VectorBundle.Jet.FirstJet
 public import TauCeti.Geometry.Manifold.VectorBundle.Jet.OpenRestriction
-public import TauCeti.Geometry.Manifold.VectorBundle.Jet.Symbol
+import TauCeti.Geometry.Manifold.VectorBundle.Jet.Symbol
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.LocalInverse
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import TauCeti.Geometry.Manifold.ExtChartAt
 
 /-!
 # Pullback of jets of every order

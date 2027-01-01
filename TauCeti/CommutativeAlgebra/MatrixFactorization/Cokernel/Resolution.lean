@@ -7,10 +7,13 @@ module
 
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.GorensteinProjective
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.BaseChange
-public import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
 public import Mathlib.Algebra.Module.FinitePresentation
-public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
+import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 import TauCeti.RingTheory.Ideal.Quotient.Operations
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+import TauCeti.Algebra.Category.FGModuleCat.Basic
+public import TauCeti.LinearAlgebra.Exact
 
 /-!
 # Matrix factorizations from projective resolutions of length one

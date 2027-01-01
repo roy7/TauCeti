@@ -12,10 +12,11 @@ public import Mathlib.Order.Filter.AtTopBot.Finset
 public import Mathlib.Topology.Separation.Hausdorff
 public import Mathlib.Topology.Sets.Opens
 public import TauCeti.Data.Finset.Pi
-public import TauCeti.Data.Finset.Update
+import TauCeti.Data.Finset.Update
 import Mathlib.Basic.Finite.Prod
 import Mathlib.Basic.Finite.Sigma
 import TauCeti.Logic.Function.Extend
+public import Mathlib.Data.Finset.Update
 
 /-!
 # Shrinking open sets into dense open sets of finite products

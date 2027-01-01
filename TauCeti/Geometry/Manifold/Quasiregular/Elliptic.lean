@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.Quasiregular.Basic
 public import Mathlib.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.Quasiregular.Constant
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.InnerProductSpace
+import TauCeti.Geometry.Manifold.Riemannian.Basic
 
 /-!
 # Quasiregularly elliptic manifolds

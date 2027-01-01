@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OptimalControl.HamiltonJacobiBellman
-public import TauCeti.Analysis.PDE.HamiltonJacobi.Comparison.StateDependent
+import TauCeti.Analysis.OptimalControl.HamiltonJacobiBellman
+import TauCeti.Analysis.PDE.HamiltonJacobi.Comparison.StateDependent
+public import TauCeti.Analysis.OptimalControl.Hamiltonian
+public import TauCeti.Analysis.OptimalControl.ValueFunction
+public import TauCeti.Analysis.PDE.HamiltonJacobi.Viscosity
 
 /-!
 # Uniqueness of the value function

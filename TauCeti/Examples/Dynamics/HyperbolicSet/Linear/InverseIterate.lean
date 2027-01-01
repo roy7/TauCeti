@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.HyperbolicSet.Inverse
-public import TauCeti.Dynamics.HyperbolicSet.Linear
+import TauCeti.Dynamics.HyperbolicSet.Linear
 public import TauCeti.Examples.Dynamics.HyperbolicSet.Linear.Splitting
 public import Mathlib.NumberTheory.Real.GoldenRatio
 import TauCeti.Algebra.Module.Submodule.Map
 import TauCeti.Analysis.Normed.Module.EigenlineIterate
 import TauCeti.Dynamics.CatMap
+public import TauCeti.Dynamics.HyperbolicSet.Uniqueness
 
 /-!
 # Inverses and iterates of hyperbolic linear fixed points

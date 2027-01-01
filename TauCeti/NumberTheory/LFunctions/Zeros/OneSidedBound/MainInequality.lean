@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.Height.IndexOverPairs
 public import TauCeti.NumberTheory.Height.LatticeOverPairs.Covolume
 import TauCeti.LinearAlgebra.Basis.MappedFamilies
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Covolume
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The main inequality from short spanning images

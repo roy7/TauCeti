@@ -6,14 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Adjunction.Additive
-public import TauCeti.CategoryTheory.Linear.LinearFunctor
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.Assoc
+import TauCeti.CategoryTheory.Linear.LinearFunctor
+import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.Assoc
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.Central
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Presentable
+import TauCeti.CategoryTheory.Preadditive.ModCat.Presentable
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Restriction
 import Mathlib.Algebra.Category.Grp.Biproducts
 import TauCeti.CategoryTheory.Idempotents.AdditiveFunctor
 import TauCeti.CategoryTheory.Idempotents.Karoubi
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Proj
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Grothendieck
+public import Mathlib.CategoryTheory.Presentable.Finite
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Module categories and finitely generated projectives

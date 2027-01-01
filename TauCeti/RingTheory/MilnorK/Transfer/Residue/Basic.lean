@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MilnorK.Residue
+import TauCeti.RingTheory.MilnorK.Residue
 public import TauCeti.RingTheory.MilnorK.Transfer.Tower
 import TauCeti.FieldTheory.MilnorK.SymbolGenerators
 import TauCeti.RingTheory.MilnorK.Ramification
@@ -13,6 +13,7 @@ import TauCeti.RingTheory.Valuation.Discrete.Extension
 import TauCeti.RingTheory.Valuation.Discrete.Norm
 import TauCeti.RingTheory.Valuation.Discrete.TameSymbol.Norm
 import TauCeti.RingTheory.Valuation.Ramification.FundamentalEquality
+import TauCeti.RingTheory.Valuation.Discrete.HasExtension
 
 /-!
 # Residues of transfers of symbols with one entry outside the base field

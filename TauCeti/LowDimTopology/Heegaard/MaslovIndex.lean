@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Field.Rat
 public import Mathlib.InformationTheory.Hamming
-public import TauCeti.LowDimTopology.Heegaard.CrossingPairing
+import TauCeti.LowDimTopology.Heegaard.CrossingPairing
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.LinearCombination
@@ -15,6 +15,8 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 import TauCeti.Data.Int.MulPred
+public import TauCeti.LowDimTopology.Heegaard.Domain
+import TauCeti.GroupTheory.Perm.Basic
 
 /-!
 # The combinatorial Maslov index of a domain

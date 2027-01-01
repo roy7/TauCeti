@@ -7,6 +7,18 @@ module
 
 public import TauCeti.Probability.MarkovChain.TimeAverage
 import TauCeti.Probability.Moments.Variance
+import TauCeti.Probability.Kernel.Composition.TotalVariation
+import TauCeti.Probability.Kernel.Matrix.Invariance
+import TauCeti.Probability.Kernel.Invariance
+import TauCeti.Probability.Kernel.IonescuTulcea.Traj
+import TauCeti.Probability.Process.PathLaw.FiniteMarginals
+import TauCeti.Probability.Kernel.IonescuTulcea.Maps
+import TauCeti.Probability.Kernel.Composition.MeasureCompProd
+import TauCeti.MeasureTheory.Integral.Lebesgue.SetOfEqZero
+import TauCeti.Probability.Moments.Mixture
+import TauCeti.MeasureTheory.Integral.Bind
+import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
+import TauCeti.MeasureTheory.Function.Lp.Norm
 
 /-!
 # Examples: the error of time averages

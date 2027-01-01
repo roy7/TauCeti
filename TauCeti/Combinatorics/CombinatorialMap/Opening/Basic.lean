@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.CombinatorialMap.Bipartite
-public import TauCeti.Dynamics.Ergodic.InducedMap.PeriodicPts
+import TauCeti.Dynamics.Ergodic.InducedMap.PeriodicPts
 import TauCeti.Logic.Equiv.Prod
 import TauCeti.Logic.Equiv.Set
+public import TauCeti.Dynamics.Ergodic.InducedMap
 
 /-!
 # The opening of a labelled quadrangulation

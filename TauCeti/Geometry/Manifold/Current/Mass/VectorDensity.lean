@@ -15,6 +15,8 @@ import TauCeti.Geometry.Manifold.Current.Mass.Compactness
 import TauCeti.Geometry.Manifold.Current.Mass.Domination
 import TauCeti.Geometry.Manifold.Current.SmulLeft
 import TauCeti.MeasureTheory.Function.AEAdditiveFamily
+public import TauCeti.Geometry.Manifold.DifferentialForm.Comass
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Currents given by a measure and a field of `k`-vectors

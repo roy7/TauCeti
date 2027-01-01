@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Homology.HatBigrading
-public import TauCeti.KnotTheory.Grid.Homology.Series.FullyBlocked
-public import TauCeti.KnotTheory.Grid.SmallGrid.SimplyBlocked.Series
+import TauCeti.KnotTheory.Grid.Homology.HatBigrading
+import TauCeti.KnotTheory.Grid.Homology.Series.FullyBlocked
+import TauCeti.KnotTheory.Grid.SmallGrid.SimplyBlocked.Series
 public import TauCeti.LowDimTopology.Heegaard.Grid.SimplyBlocked.Basic
+public import TauCeti.LowDimTopology.Heegaard.Grid.Hat.Homology
+import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.Invariance
+public import TauCeti.KnotTheory.Grid.Move.Unknot
+public import TauCeti.KnotTheory.Grid.Homology.Series.SimplyBlocked
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The bigrading of the simply blocked comparison for the Heegaard diagram of a grid

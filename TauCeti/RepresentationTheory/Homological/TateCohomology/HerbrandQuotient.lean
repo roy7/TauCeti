@@ -5,8 +5,8 @@ Authors: Codex, Claude
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Periodic
+import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Periodic
 public import Mathlib.RepresentationTheory.Coinduced
 import TauCeti.LinearAlgebra.LinearMap.Cardinality
 import TauCeti.SetTheory.Cardinal.Finite
@@ -16,6 +16,7 @@ import TauCeti.RepresentationTheory.Homological.TateCohomology.Finite
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
 import TauCeti.RepresentationTheory.Homological.TateCohomology.HomologySequence
 import TauCeti.RepresentationTheory.Invariants
+public import Mathlib.RepresentationTheory.Homological.TateCohomology.Basic
 
 /-!
 # Herbrand quotients of finite cyclic group representations

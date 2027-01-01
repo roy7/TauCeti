@@ -12,6 +12,7 @@ public import TauCeti.CategoryTheory.Monoidal.Rigid.Subcategory
 public import TauCeti.CategoryTheory.Monoidal.Subcategory
 import Mathlib.RingTheory.LocalRing.Module
 import TauCeti.Algebra.Category.FGModuleCat.Basic
+import TauCeti.CategoryTheory.ObjectProperty.Retract
 
 /-!
 # Full subcategories of linearized Frobenius modules

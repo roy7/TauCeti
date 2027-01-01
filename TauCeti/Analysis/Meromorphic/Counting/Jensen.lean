@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.JensenFormula
+import TauCeti.Analysis.Complex.JensenFormula
 public import TauCeti.Analysis.Meromorphic.Counting.Basic
+public import Mathlib.Analysis.Meromorphic.TrailingCoefficient
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Jensen's bound for zero counts

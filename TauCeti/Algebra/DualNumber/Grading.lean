@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.DualNumber
 public import Mathlib.RingTheory.GradedAlgebra.Basic
 public import TauCeti.Algebra.Module.GradedModule.Coarsen
-public import TauCeti.Algebra.TrivSqZeroExt.Grading
-public import TauCeti.LinearAlgebra.Graded.ExtendByZero
+import TauCeti.Algebra.TrivSqZeroExt.Grading
+import TauCeti.LinearAlgebra.Graded.ExtendByZero
 
 /-!
 # The degree-two grading on the dual numbers

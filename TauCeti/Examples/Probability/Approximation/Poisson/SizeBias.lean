@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Approximation.Poisson.SizeBias
+import TauCeti.Probability.Approximation.Poisson.SizeBias
 public import Mathlib.Probability.Distributions.Bernoulli
 import TauCeti.Probability.Approximation.Poisson.LeCam
 import TauCeti.Probability.Distributions.Bernoulli.Basic

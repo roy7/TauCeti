@@ -8,6 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Iterate
 public import TauCeti.AlgebraicGeometry.DifferenceConnection.Composition
 import TauCeti.AlgebraicGeometry.DifferenceConnection.Functoriality
+public import TauCeti.CategoryTheory.Endomorphism.Power.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Iteration of relative difference connections

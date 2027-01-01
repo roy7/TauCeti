@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.STFT.Weyl.Basic
-public import TauCeti.MeasureTheory.Function.Lp.Translation
-public import TauCeti.MeasureTheory.Measure.Haar.Prod.Basic
+import TauCeti.MeasureTheory.Function.Lp.Translation
+import TauCeti.MeasureTheory.Measure.Haar.Prod.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Covariance of Weyl quantization

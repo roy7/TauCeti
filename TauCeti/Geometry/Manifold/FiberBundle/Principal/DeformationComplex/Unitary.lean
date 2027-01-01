@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Unitary.Center
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.Pushforward
+import TauCeti.Geometry.Lie.Subgroup.Unitary.Center
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.Pushforward
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex.Center
-public import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Betti
+import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Betti
 import TauCeti.Analysis.Matrix.UnitaryGroup.Connected
 import TauCeti.Geometry.Lie.Subgroup.Center
 import TauCeti.Geometry.Manifold.DeRham.Integration.Bijective
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pushforward
+public import TauCeti.Geometry.Manifold.Morse.CWModel
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+public import TauCeti.Topology.Algebra.UnitaryGroup
+public import TauCeti.Analysis.Matrix.UnitaryGroup.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The deformation complex of a unitary bundle and its determinant

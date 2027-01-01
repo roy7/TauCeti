@@ -7,6 +7,11 @@ module
 
 public import TauCeti.AlgebraicGeometry.VectorBundle.ModificationChain.Basic
 import TauCeti.AlgebraicGeometry.Descent.FiniteLocallyFreeSheaf.Opens
+import TauCeti.AlgebraicGeometry.VectorBundle.DenseOpen
+import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Isomorphisms of chains of modifications over an open

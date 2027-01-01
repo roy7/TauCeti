@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Conj
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Holomorphic
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Comap
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Holomorphic
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Comap
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Holomorphic
 import TauCeti.Analysis.Complex.Fuchsian.Compactification.Meromorphic
 import TauCeti.Analysis.Complex.Fuchsian.Covolume
 import TauCeti.Analysis.Complex.RiemannSurface.LocalNormalForm
+public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Order
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import TauCeti.Data.Setoid.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Pulling meromorphic functions back along maps of compactified quotients

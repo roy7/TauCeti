@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.Topology
-public import TauCeti.RingTheory.HahnSeries.TensorProduct
+import TauCeti.RingTheory.HahnSeries.TensorProduct
 public import TauCeti.RingTheory.LaurentSeries.Lattice
 
 import Mathlib.Topology.UniformSpace.CompleteSeparated

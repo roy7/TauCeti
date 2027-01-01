@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Flat
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Flat
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Rational.Basic
+public import TauCeti.RingTheory.Huber.StronglyNoetherian
+import TauCeti.RingTheory.Huber.OpenIdeal
 
 /-!
 # Restriction maps of the structure presheaf between rational opens are flat

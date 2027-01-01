@@ -7,7 +7,8 @@ module
 
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
-public import TauCeti.Combinatorics.WeightedGraph.DiffusionDistance
+import TauCeti.Combinatorics.WeightedGraph.DiffusionDistance
+public import TauCeti.Combinatorics.WeightedGraph.RandomWalk
 
 /-!
 # Examples of random walks and diffusion distances

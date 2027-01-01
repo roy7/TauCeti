@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.Curves.PointedPrestable.Basic
 
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.SplitEpi
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Prestable maps

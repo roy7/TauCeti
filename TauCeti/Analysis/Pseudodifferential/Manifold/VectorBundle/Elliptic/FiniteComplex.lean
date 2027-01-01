@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.GradedComplex
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HermitianPi
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.GradedComplex
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HermitianPi
 import TauCeti.Algebra.BigOperators.Finset.Range
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Pi
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The folded operator and the index of a finite elliptic complex

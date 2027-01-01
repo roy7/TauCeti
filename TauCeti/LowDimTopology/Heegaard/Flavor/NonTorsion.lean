@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.Flavor.EpsilonTower
+import TauCeti.LowDimTopology.Heegaard.Flavor.EpsilonTower
 import Mathlib.Algebra.Order.Archimedean.Basic
 import Mathlib.Tactic.Linarith
+public import TauCeti.LowDimTopology.Heegaard.Flavor.Summand
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The bottom of the tower and the non-torsion degrees of `HF⁻`

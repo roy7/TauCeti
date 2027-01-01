@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Torus.Basic
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.Torus.Basic
 public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.RiemannRoch
 import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Duality
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+public import Mathlib.Algebra.Module.ZLattice.Basic
+import Mathlib.Geometry.Manifold.VectorField.Pullback
+public import TauCeti.Topology.Algebra.ConstMulAction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The analytic genus of a complex torus

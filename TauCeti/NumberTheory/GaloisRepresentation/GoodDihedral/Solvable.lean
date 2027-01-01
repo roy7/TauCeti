@@ -6,13 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Solvable
-public import TauCeti.NumberTheory.GaloisRepresentation.GoodDihedral.Image
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Solvable
+import TauCeti.NumberTheory.GaloisRepresentation.GoodDihedral.Image
 import TauCeti.Algebra.Group.Subgroup.Ker
 import TauCeti.GroupTheory.Solvable.Basic
 import TauCeti.GroupTheory.SpecificGroups.Alternating.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.RepresentationTheory.Irreducible.Absolute.OfGL
+public import TauCeti.NumberTheory.GaloisRepresentation.GoodDihedral.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.ProjectiveImage
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InvariantLine
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normalizer
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+public import Mathlib.GroupTheory.Solvable
 
 /-!
 # Solvable image at a good-dihedral prime

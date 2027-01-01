@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.BoundaryValue.WeightCrossing
+import TauCeti.Analysis.ODE.BoundaryValue.WeightCrossing
 public import TauCeti.Analysis.ODE.TrajectoryOperator.FreeEndpoint
 import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.FreeEndpoint.Basic
+public import TauCeti.Analysis.ODE.BoundaryValue.SpectralFlow
+public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
+import TauCeti.Analysis.ODE.BoundaryValue.Rellich
+import TauCeti.Analysis.ODE.BoundaryValue.Symmetric
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Free endpoint variables on the trivial strip over a chord

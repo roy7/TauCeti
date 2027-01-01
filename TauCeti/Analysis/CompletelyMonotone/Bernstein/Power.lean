@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CompletelyMonotone.Composition
-public import TauCeti.Analysis.CompletelyMonotone.Power
+import TauCeti.Analysis.CompletelyMonotone.Composition
+import TauCeti.Analysis.CompletelyMonotone.Power
 -- Proof-only: the derivative and the continuity of a real power with a constant exponent.
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
+public import TauCeti.Analysis.CompletelyMonotone.Bernstein.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Fractional powers are Bernstein functions

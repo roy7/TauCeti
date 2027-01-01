@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Isometry
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Isometry
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Splitting
+public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Sum
+public import TauCeti.LinearAlgebra.IntegralLattice.Rationalization
+import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
+public import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Splitting off a vector of unit norm

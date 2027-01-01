@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfectoid.BDeRham.Logarithm
-public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.PadicComplex
+import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.PadicComplex
 public import TauCeti.RingTheory.Perfectoid.Integral.AbsolutelyIntegrallyClosed
+public import TauCeti.RingTheory.Perfectoid.Cyclotomic.RootSystem
+public import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
+public import TauCeti.NumberTheory.Padics.Complex.Basic
 
 /-!
 # The logarithmic uniformizer over the integers of `ℂ_p`

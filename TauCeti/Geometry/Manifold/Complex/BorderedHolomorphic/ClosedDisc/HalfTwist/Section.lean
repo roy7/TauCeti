@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.ClosedDisc.HalfTwist
 public import TauCeti.Topology.VectorBundle.FiniteRank.DoubleAlong.Section
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Sections of the half-twisted bundle pairs with real boundary values

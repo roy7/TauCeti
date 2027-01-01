@@ -18,6 +18,7 @@ import TauCeti.NumberTheory.Height.Affine
 import TauCeti.NumberTheory.Height.GeneralizedGlobalField.Extension.NormalizedHeight
 import TauCeti.NumberTheory.Height.GeneralizedGlobalField.IntegralEquation
 import TauCeti.RingTheory.MvPolynomial.Abv.IntegralEquation
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Heights for finitely many sections of a line bundle

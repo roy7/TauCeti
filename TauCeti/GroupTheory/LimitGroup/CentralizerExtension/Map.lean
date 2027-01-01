@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Basic
-public import TauCeti.GroupTheory.PushoutI.Map
+import TauCeti.GroupTheory.PushoutI.Map
 import Mathlib.Order.Filter.Map
-import TauCeti.GroupTheory.Subgroup.Centralizer
+public import TauCeti.GroupTheory.Subgroup.Centralizer
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.Order.Filter.Defs
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Extensions of centralizers along an embedding of the base group

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Diagonal
+import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Diagonal
 import TauCeti.Analysis.PSeries
 import TauCeti.Analysis.PSeries.Shifted
+public import TauCeti.Analysis.Normed.Lp.Diagonal.Basic
+public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The diagonal operator `diag(1 / (n + 1))` in the Schatten scale

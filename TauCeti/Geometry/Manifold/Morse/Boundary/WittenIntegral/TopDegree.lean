@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.Witten
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.NullSet
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.NullSet
 public import TauCeti.Geometry.Manifold.Morse.Boundary.FundamentalChain
-public import TauCeti.Geometry.Manifold.Morse.Boundary.TopDegree
+import TauCeti.Geometry.Manifold.Morse.Boundary.TopDegree
 import TauCeti.Geometry.Manifold.DeRham.Integration.Bijective
 import TauCeti.Geometry.Manifold.DeRham.Integration.Surjective
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
 import TauCeti.Geometry.Manifold.Morse.Stable.Disc
+public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedCochainComplex
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Witten integration map in top degree

@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.CoaugmentedBar
 public import TauCeti.Algebra.Homology.AInfinity.Curved.Algebra
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Insertion
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.OddSquare
+import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.OddSquare
 
 /-!
 # The bar coderivation of a curved `A∞` algebra

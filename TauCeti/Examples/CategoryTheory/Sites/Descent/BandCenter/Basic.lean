@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.Descent.BandFixtures.Component.Center
-public import TauCeti.Examples.CategoryTheory.Sites.Descent.BandFixtures.Constant
+import TauCeti.Examples.CategoryTheory.Sites.Descent.BandFixtures.Constant
+public import TauCeti.CategoryTheory.Sites.Descent.BandFixtures.Constant
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 # Checks for the evaluation of intrinsic central sections

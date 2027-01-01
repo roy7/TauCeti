@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Demazure.LongestElement
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Tensor multiplicities for a root datum

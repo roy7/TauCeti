@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
 -- Proof-only: a change of variables is an isogeny.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.VariableChange
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
 
 /-!
 # Isogenies between minimal equations

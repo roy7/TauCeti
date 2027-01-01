@@ -11,6 +11,7 @@ import TauCeti.Analysis.Sobolev.W1p.Extension
 import TauCeti.Analysis.Sobolev.W1p.VanishingBoundary
 import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # `W^{1,p}_0` on a bounded interval

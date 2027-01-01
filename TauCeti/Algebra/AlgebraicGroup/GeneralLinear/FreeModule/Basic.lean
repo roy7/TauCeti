@@ -5,18 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.ScalarExtension
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Scheme
 public import TauCeti.Algebra.Module.Equiv.AutCongr
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Basic
-public import TauCeti.LinearAlgebra.Basis.MatrixLinearEquiv
-public import TauCeti.LinearAlgebra.FreeModule.Basic
+import TauCeti.LinearAlgebra.Basis.MatrixLinearEquiv
+import TauCeti.LinearAlgebra.FreeModule.Basic
 import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Points.Iso
 import TauCeti.LinearAlgebra.End.ScalarExtension.Equiv
+public import TauCeti.LinearAlgebra.Matrix.ToLin
+import TauCeti.LinearAlgebra.TensorProduct.Tower
 
 /-!
 # The general linear group scheme of a finite free module

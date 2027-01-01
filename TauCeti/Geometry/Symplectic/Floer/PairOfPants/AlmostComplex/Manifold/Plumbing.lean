@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Basic
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Plumbing
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Plumbed pair-of-pants almost complex data on a manifold

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.Centralizer
+import TauCeti.GroupTheory.FreeGroup.Centralizer
 public import TauCeti.GroupTheory.FreeGroup.EqIneqSystem.Basic
 import TauCeti.GroupTheory.FreeGroup.ProperPower.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Obstructions to solvability over a free group

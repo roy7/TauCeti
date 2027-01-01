@@ -14,6 +14,7 @@ import TauCeti.Data.Int.Sign
 import TauCeti.Data.Nat.Factorization.GcdSplit
 import TauCeti.NumberTheory.DirichletCharacter.Basic
 import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol
+import TauCeti.NumberTheory.LegendreSymbol.ZModChar
 
 /-!
 # The Kronecker symbol

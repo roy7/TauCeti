@@ -9,6 +9,7 @@ public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Antiunitary
 import TauCeti.Analysis.InnerProductSpace.Isometry
 import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Intertwining
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
 
 /-!
 # The spectral measure of an antiunitarily equivalent operator

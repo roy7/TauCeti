@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AlgebraicCycle.Pullback
-public import TauCeti.AlgebraicGeometry.AlgebraicCycle.OverField
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.OverField
 public import TauCeti.AlgebraicGeometry.Fibers.BaseChange
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
 public import TauCeti.AlgebraicGeometry.Morphisms.PureRelativeDimension
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.AlgebraicGeometry.Fibers.Composition
@@ -19,6 +19,9 @@ import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Over
 import TauCeti.AlgebraicGeometry.ResidueDegree
 import TauCeti.AlgebraicGeometry.Scheme.ClosedPoint
 import TauCeti.RingTheory.Length
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.Basic
+import TauCeti.AlgebraicGeometry.Scheme.LocalDimension
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 
 /-!
 # Base change for pushforward and pullback of algebraic cycles

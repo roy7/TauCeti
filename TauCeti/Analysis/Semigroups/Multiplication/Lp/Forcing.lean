@@ -16,6 +16,7 @@ import TauCeti.Analysis.Normed.Group.Real
 import TauCeti.Analysis.Normed.Lp.Basic
 import Mathlib.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Maximal regularity of forced diagonal heat in ℓ²

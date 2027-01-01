@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 import Mathlib.RingTheory.RingHom.Flat
 import TauCeti.RingTheory.Flat.Noetherian
+public import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Descent of regularity along flat local homomorphisms

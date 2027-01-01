@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coset.Recognition
+import TauCeti.GroupTheory.Coset.Recognition
 public import TauCeti.GroupTheory.Coset.Conjugacy.Basic
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.GroupTheory.Perm.Sign

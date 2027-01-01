@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.GaloisRepresentation.Selmer.Datum
-public import TauCeti.LinearAlgebra.Dual.RelationLength
+import TauCeti.LinearAlgebra.Dual.RelationLength
+public import TauCeti.LinearAlgebra.Finsupp.LinearCombination.RelationSolutions
 
 /-!
 # The local conditions of a Selmer datum as relations

@@ -8,8 +8,13 @@ module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Basis
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Serre.PositiveSimpleRootSpan
-public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.ForkWeights
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.ForkWeights
 public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Representation
+public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.KostantLattice
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.RootGenerators
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Positive simple-root data for the type-D spin representation

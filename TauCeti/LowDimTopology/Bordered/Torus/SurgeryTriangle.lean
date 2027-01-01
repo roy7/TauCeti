@@ -8,6 +8,8 @@ module
 public import TauCeti.LowDimTopology.Bordered.Torus.TypeD
 import TauCeti.Algebra.CharP.Two
 import TauCeti.Data.Fin.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The surgery exact triangle of the solid-torus type `D` structures

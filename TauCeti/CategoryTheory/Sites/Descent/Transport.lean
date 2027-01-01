@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete.Transport
-public import TauCeti.CategoryTheory.Category.Cat
-public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
-public import TauCeti.CategoryTheory.Sites.Descent.StrongTrans
-public import TauCeti.CategoryTheory.Sites.Descent.ULift
+import TauCeti.CategoryTheory.Category.Cat
+import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
+import TauCeti.CategoryTheory.Sites.Descent.StrongTrans
+import TauCeti.CategoryTheory.Sites.Descent.ULift
+public import Mathlib.CategoryTheory.Sites.Descent.IsStack
 
 /-!
 # Stacks transported along equivalences of their fibres

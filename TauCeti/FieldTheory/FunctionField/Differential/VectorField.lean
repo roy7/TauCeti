@@ -8,6 +8,14 @@ module
 public import Mathlib.RingTheory.Derivation.Basic
 public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
 import TauCeti.FieldTheory.FunctionField.Differential.Independence
+import TauCeti.FieldTheory.FunctionField.Frobenius
+import TauCeti.FieldTheory.FunctionField.SeparablyGenerated
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import TauCeti.FieldTheory.FunctionField.Place.Approximation
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Regular vector fields on a function field

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.TestFunction.Adelic.FiniteConvolution
+import TauCeti.Geometry.Lie.TestFunction.Adelic.FiniteConvolution
 public import TauCeti.Geometry.Lie.TestFunction.Adelic.Involution
 public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution.NormalizedIndicator
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
 
 /-!
 # Finite idempotents acting on adelic test functions

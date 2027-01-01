@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Kaehler.Basic
 public import TauCeti.Algebra.MvPolynomial.Laurent.EulerDerivation
 public import TauCeti.RingTheory.Derivation.LogDeriv
-public import TauCeti.RingTheory.KoszulComplex.ExteriorAlgebra
+import TauCeti.RingTheory.KoszulComplex.ExteriorAlgebra
 
 import TauCeti.RingTheory.Derivation.Pi
 

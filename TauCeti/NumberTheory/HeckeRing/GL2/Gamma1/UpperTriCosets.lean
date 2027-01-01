@@ -8,9 +8,14 @@ module
 import TauCeti.Data.Int.LinearCongruence
 import TauCeti.RingTheory.Coprime.Lemmas
 public import TauCeti.NumberTheory.HeckeRing.GL2.CosetDecomposition
-public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.Coset
-public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.Basic
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.Coset
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+public import TauCeti.NumberTheory.HeckeRing.GL2.Delta0
+public import TauCeti.NumberTheory.HeckeRing.Basic
+import TauCeti.GroupTheory.DoubleCoset.RightCoset
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The double coset `Γ₁(N) · diag(1, p) · Γ₁(N)` at an index supported on the level

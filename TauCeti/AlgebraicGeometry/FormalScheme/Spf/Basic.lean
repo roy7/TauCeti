@@ -8,7 +8,8 @@ module
 public import Mathlib.CategoryTheory.Filtered.Final
 public import Mathlib.Geometry.RingedSpace.LocallyRingedSpace.ResidueField
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.CompletedNeighbourhood
-public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.IdealIndependence
+import TauCeti.AlgebraicGeometry.FormalScheme.Spf.IdealIndependence
+public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.StructureSheaf
 
 /-!
 # The formal spectrum as a locally ringed space

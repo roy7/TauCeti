@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Complex.UpperHalfPlane.Outer.Basic
 import Mathlib.Analysis.Complex.AbsMax
 import Mathlib.Analysis.Complex.Convex
 import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Limit
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Boundedness, uniqueness and symmetry of outer functions on the upper half-plane

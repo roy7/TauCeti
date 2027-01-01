@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Sphere
-public import TauCeti.Geometry.Manifold.PoincareConjecture
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Sphere
+import TauCeti.Geometry.Manifold.PoincareConjecture
 import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
 import TauCeti.Topology.CWComplex.Classical.ULift
+public import Mathlib.Geometry.Manifold.PoincareConjecture
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Exotic spheres

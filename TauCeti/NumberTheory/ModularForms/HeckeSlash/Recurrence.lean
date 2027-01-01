@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Diagonal.QExpansion
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Prime
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.QExpansion
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Diagonal.QExpansion
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Prime
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.QExpansion
 public import TauCeti.NumberTheory.ModularForms.QExpansion.FormalHecke
 
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.UpperTriCosets
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Gamma1
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Holomorphic
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Infty
+public import TauCeti.NumberTheory.ModularForms.DiamondOperators
 
 /-!
 # The Fourier-coefficient recurrence for `Tₚ`, at every prime

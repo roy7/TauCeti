@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Perfect
-public import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.RingTheory.Henselian.Basic
 public import TauCeti.RingTheory.Ideal.PrincipalUnitGroup
 public import Mathlib.Topology.Algebra.Group.Units
-public import TauCeti.Topology.Algebra.LinearTopology
+import TauCeti.Topology.Algebra.LinearTopology
 import TauCeti.RingTheory.LocalRing.UnitFiltration
+public import Mathlib.RingTheory.Henselian
+public import Mathlib.Topology.Algebra.LinearTopology
 
 /-!
 # Roots of principal-unit characters

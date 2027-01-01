@@ -5,12 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Gram.Distance
-public import TauCeti.Analysis.InnerProductSpace.SingularValues
-public import TauCeti.Analysis.Matrix.Resolvent.Basic
+import TauCeti.Analysis.InnerProductSpace.Gram.Distance
+import TauCeti.Analysis.InnerProductSpace.SingularValues
+import TauCeti.Analysis.Matrix.Resolvent.Basic
 
 import TauCeti.Analysis.Matrix.Eigenvalues.Gram
 import TauCeti.Analysis.Matrix.Spectrum
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # The negative second-moment identity

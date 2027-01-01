@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperStandard.Head
+import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperStandard.Head
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperStandard.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Composition multiplicities of proper standards

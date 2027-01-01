@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.Poisson.Regularization
+import TauCeti.Probability.Process.Poisson.Regularization
 import TauCeti.Probability.Distributions.Poisson.Basic
 import TauCeti.Probability.Distributions.Poisson.Tail
 import TauCeti.Probability.Process.HittingTime.Monotone
+public import TauCeti.Probability.Process.Poisson.Filtered
+public import Mathlib.Dynamics.HittingTime
 
 /-!
 # Joint arrival probabilities of a filtered Poisson process

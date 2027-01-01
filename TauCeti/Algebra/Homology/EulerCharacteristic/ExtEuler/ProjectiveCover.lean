@@ -8,7 +8,10 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Algebra
 public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Basic
-public import TauCeti.Algebra.Module.ProjectiveCover.Multiplicity
+import TauCeti.Algebra.Module.ProjectiveCover.Multiplicity
+public import TauCeti.Algebra.Module.ProjectiveCover.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Ext-Euler characteristics of projective covers against simple modules

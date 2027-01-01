@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Convex.ConvexSpace.Defs
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.IntervalBondGcd
+import TauCeti.LinearAlgebra.RootSystem.Weyl.IntervalBondGcd
 public import TauCeti.RepresentationTheory.LSPath.Linked
-public import TauCeti.RepresentationTheory.LSPath.Realization.Faithful
+import TauCeti.RepresentationTheory.LSPath.Realization.Faithful
 
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Order.Interval.Set.Nat
 import TauCeti.Data.Rat.NumDenDvd
 import TauCeti.LinearAlgebra.RootSystem.Reduced
+import TauCeti.RepresentationTheory.LSPath.Distinguished
 
 /-!
 # Fixed-chain simplices of Lakshmibai–Seshadri paths

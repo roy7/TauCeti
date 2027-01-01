@@ -21,6 +21,8 @@ import TauCeti.CategoryTheory.CofilteredSystem
 import TauCeti.CategoryTheory.Limits.Types.SectionOfCone
 import TauCeti.CategoryTheory.Preadditive.Injective.FunctorCategory
 import TauCeti.CategoryTheory.Sites.ExactImageSieve
+import TauCeti.Algebra.Homology.HomologicalComplex.FunctorCategory
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
 
 /-!
 # Cohomology of an inverse limit of abelian sheaves

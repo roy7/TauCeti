@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Orientation.Cover
+import TauCeti.Topology.VectorBundle.Orientation.Cover
 public import TauCeti.Topology.VectorBundle.Orientation.Cover.Fiberwise
 public import TauCeti.Topology.VectorBundle.Thom.QuotientCovering.Basic
+public import TauCeti.Topology.FiberBundle.Pullback
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The orientation double cover as a quotient by `ℤˣ`

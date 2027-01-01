@@ -12,6 +12,7 @@ import Mathlib.LinearAlgebra.Dimension.Finrank
 
 import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 import TauCeti.Data.Fin.SuccAbove
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # North-east stabilization of one-variable-specialization homology

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Lichnerowicz
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Prod
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.Prod
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.Prod
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Lichnerowicz formula of a graded Clifford module

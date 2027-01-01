@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Cluster.UnitaryGauge
+import TauCeti.Analysis.PDE.Vortex.Cluster.UnitaryGauge
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.Analysis.PDE.Regularity.PlanarGradientEstimate
 import TauCeti.Analysis.SpecialFunctions.Exp.Deriv
+import TauCeti.Analysis.PDE.Vortex.Cluster
+public import TauCeti.Analysis.PDE.Vortex.Product
+import TauCeti.Analysis.PDE.Vortex.Flux.Basic
+public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Second derivatives of a split plane vortex in the unitary gauge of its clusters

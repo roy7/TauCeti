@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.Charts
-public import TauCeti.Geometry.Manifold.Boundary.InwardFlow
+import TauCeti.Geometry.Manifold.Boundary.InwardFlow
 import TauCeti.Geometry.Manifold.Boundary.Derivative
 import TauCeti.Geometry.Manifold.IntegralCurve.Interval
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Boundary
+public import TauCeti.Geometry.Manifold.Boundary.Orientation
+import Mathlib.CategoryTheory.Category.Basic
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The flow-out of the boundary is a local diffeomorphism

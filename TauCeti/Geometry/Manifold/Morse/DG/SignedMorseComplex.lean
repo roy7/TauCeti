@@ -9,6 +9,9 @@ public import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedMatrix
 public import TauCeti.Geometry.Manifold.Morse.DG.TrivialFibration
 public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Slice
+import TauCeti.Geometry.Manifold.Morse.DG.DegreeZero
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The augmented Barraud–Cornea complex is the integral Morse complex

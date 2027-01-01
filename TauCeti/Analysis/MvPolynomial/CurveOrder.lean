@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.DirectionalOrder
-public import TauCeti.Analysis.Analytic.Order
+import TauCeti.Analysis.MvPolynomial.DirectionalOrder
+import TauCeti.Analysis.Analytic.Order
+public import Mathlib.Analysis.Analytic.Order
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+import Mathlib.Analysis.Analytic.Polynomial
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Ambient polynomial order along analytic curves

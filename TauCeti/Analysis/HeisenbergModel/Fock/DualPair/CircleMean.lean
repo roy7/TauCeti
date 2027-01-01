@@ -14,6 +14,9 @@ import TauCeti.Analysis.HeisenbergModel.Fock.Fischer
 import TauCeti.Analysis.MvPolynomial.CircleAverage
 import TauCeti.LinearAlgebra.Matrix.Block
 import TauCeti.RepresentationTheory.ClassicalGroups.Unitary.HaarAverage
+import TauCeti.Algebra.Star.Unitary.Basic
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+import Mathlib.Algebra.MvPolynomial.Monad
 
 /-!
 # Circle means of functionals invariant under a compact unitary group

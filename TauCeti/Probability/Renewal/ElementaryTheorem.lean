@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.DeLaValleePoussin
+import TauCeti.MeasureTheory.Function.DeLaValleePoussin
 public import TauCeti.Probability.Renewal.Measure
-public import TauCeti.Probability.Renewal.StrongLaw
+import TauCeti.Probability.Renewal.StrongLaw
 import TauCeti.Probability.Independence.InfinitePi
+import TauCeti.Probability.Renewal.Moments
 
 /-!
 # The elementary renewal theorem

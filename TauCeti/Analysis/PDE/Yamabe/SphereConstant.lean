@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Euclidean.Volume.Sphere
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Yamabe constant of the sphere

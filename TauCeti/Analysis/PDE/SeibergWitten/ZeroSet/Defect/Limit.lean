@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.Energy
-public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Density
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Density
 public import TauCeti.Topology.Sets.KuratowskiLimit
 import TauCeti.MeasureTheory.Measure.Prokhorov
 import TauCeti.Topology.MetricSpace.Closeds
+public import Mathlib.Topology.ContinuousMap.CompactlySupported
+public import Mathlib.MeasureTheory.Measure.Hausdorff
 
 /-!
 # The limit of the defect measures along a sequence of large-parameter solutions

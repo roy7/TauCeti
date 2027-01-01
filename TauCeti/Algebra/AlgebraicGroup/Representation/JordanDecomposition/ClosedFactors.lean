@@ -6,14 +6,28 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.UnipotentMorphism
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.Idempotent
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.Smooth
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.Idempotent
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.Smooth
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Commutative
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Reduced
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Commutative
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Reduced
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.ClosedSubgroup
 import TauCeti.Algebra.AlgebraicGroup.Smooth.PerfectField
 import TauCeti.Algebra.Coalgebra.Cocommutative
+import TauCeti.Algebra.AlgebraicGroup.Torus.Characterization
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.Properties
+public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.Basic
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Naturality
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Closed Jordan factors of commutative affine groups

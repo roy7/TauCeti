@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.CMField
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Different
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Different
 import TauCeti.NumberTheory.Cyclotomic.Adjoin
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Ramification
 import TauCeti.RingTheory.Coprime.Lemmas
 import TauCeti.RingTheory.DedekindDomain.Different.Basic
 import TauCeti.RingTheory.FractionalIdeal.ConjugateFactor
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
+public import Mathlib.RingTheory.DedekindDomain.Different
 
 /-!
 # Scaled trace-dual vectors for the Weil lattice

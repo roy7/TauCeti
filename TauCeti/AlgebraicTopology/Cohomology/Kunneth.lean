@@ -7,8 +7,15 @@ module
 
 public import Mathlib.LinearAlgebra.Contraction
 public import TauCeti.AlgebraicTopology.Cohomology.Cross.Product
-public import TauCeti.AlgebraicTopology.Cohomology.Slant
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.AlgebraicTopology.Cohomology.Slant
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Künneth theorem for singular cohomology

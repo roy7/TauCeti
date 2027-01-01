@@ -10,6 +10,7 @@ public import Mathlib.Topology.Sion
 public import TauCeti.MeasureTheory.OptimalTransport.MultiMarginal.Finite.Basic
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 import TauCeti.Analysis.Convex.AffineOn
+import TauCeti.Probability.ProbabilityMassFunction.Finite
 
 /-!
 # Finite multi-marginal duality and complementary slackness

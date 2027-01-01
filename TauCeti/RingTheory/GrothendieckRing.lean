@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Ring.Hom.Defs
 public import Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup
 public import Mathlib.GroupTheory.MonoidLocalization.Lemmas
 public import Mathlib.Tactic.Abel
-public import TauCeti.GroupTheory.MonoidLocalization.GrothendieckGroup
+import TauCeti.GroupTheory.MonoidLocalization.GrothendieckGroup
 
 /-!
 # The Grothendieck ring of a semiring

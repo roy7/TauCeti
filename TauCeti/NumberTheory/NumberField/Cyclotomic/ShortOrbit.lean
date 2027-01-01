@@ -8,6 +8,8 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.Real.Subfield
 import TauCeti.NumberTheory.Harmonic.Progressions
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Logarithmic prime weight of short signed Frobenius orbits

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.RealSmooth
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.RealSmooth
 public import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Basic
+import TauCeti.Topology.VectorBundle.RestrictScalars
+public import TauCeti.Topology.VectorBundle.Coordinates
+import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
 
 /-!
 # Functoriality and cancellation of point twists

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerSeries.Derivative
-public import TauCeti.RingTheory.Derivation.Matrix.Basic
+import TauCeti.RingTheory.Derivation.Matrix.Basic
 import TauCeti.RingTheory.PowerSeries.Derivative
+public import Mathlib.Data.Matrix.Mul
 
 /-!
 # The entrywise derivative of a matrix of power series

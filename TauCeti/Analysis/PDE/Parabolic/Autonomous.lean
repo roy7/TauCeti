@@ -14,6 +14,10 @@ import TauCeti.Analysis.Semigroups.Generator.Invariance
 import TauCeti.Analysis.Semigroups.Generator.OrbitDerivative
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import Mathlib.Analysis.Calculus.Deriv.Shift
+public import TauCeti.Analysis.Semigroups.ExponentialShift
+public import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Semigroup orbits are weak solutions of autonomous parabolic equations

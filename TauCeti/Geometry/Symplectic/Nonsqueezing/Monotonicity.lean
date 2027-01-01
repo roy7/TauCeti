@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.RiemannSphere
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
-public import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.RiemannSphere
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 import Mathlib.Analysis.Complex.Conformal
 import Mathlib.Analysis.Complex.Liouville
@@ -17,10 +17,14 @@ import TauCeti.Geometry.Manifold.Degree.Global
 import TauCeti.Geometry.Symplectic.Manifold.CurvePairing
 import TauCeti.Geometry.Symplectic.Manifold.Energy.Sphere
 import TauCeti.Analysis.Complex.AreaMonotonicity
-import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
 import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Pseudoholomorphic spheres through a standard ball have area at least `π r²`

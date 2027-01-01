@@ -7,9 +7,12 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Plane.Basic
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.ScaledJ.Basic
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Compactified
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Compactified
 import TauCeti.FieldTheory.IntermediateField.FieldRange
 import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.Degree
+import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.FunctionField
+public import TauCeti.NumberTheory.ModularForms.LevelOne.FunctionField
+import Mathlib.RingTheory.Radical.NatInt
 
 /-!
 # The modular equation and the full meromorphic function field of X₀(n)

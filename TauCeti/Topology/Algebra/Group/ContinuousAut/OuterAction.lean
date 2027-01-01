@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.Congruence
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.ConjClasses
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The outer action of an extension

@@ -9,11 +9,11 @@ public import Mathlib.Analysis.Complex.OpenMapping
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.RingTheory.RootsOfUnity.Complex
 public import Mathlib.Topology.LocalAtTarget
-public import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
-public import TauCeti.RingTheory.RootsOfUnity.PowFiber
+import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
+import TauCeti.RingTheory.RootsOfUnity.PowFiber
 public import TauCeti.Topology.Algebra.GroupAction.FreeLocus
-public import TauCeti.Topology.Homeomorph.Quotient
-public import TauCeti.Topology.Homeomorph.SetCongr
+import TauCeti.Topology.Homeomorph.Quotient
+import TauCeti.Topology.Homeomorph.SetCongr
 import TauCeti.RingTheory.RootsOfUnity.Complex.Exp
 
 /-!

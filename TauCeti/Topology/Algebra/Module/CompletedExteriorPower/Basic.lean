@@ -20,6 +20,9 @@ import TauCeti.Topology.Algebra.Group.LocallyConstant
 import TauCeti.Topology.Algebra.Module.LinearTopology.CompactTarget
 import TauCeti.Topology.Algebra.Module.Multilinear.OpenSubmodule
 import TauCeti.Topology.Algebra.Module.Quotient
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Topology.Metrizable.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Completed exterior powers of a linearly topologized module

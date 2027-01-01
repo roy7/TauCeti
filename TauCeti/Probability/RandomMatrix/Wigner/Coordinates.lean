@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Analysis.Matrix.L2OpNorm
 public import TauCeti.Probability.RandomMatrix.Wigner.Basic
 import TauCeti.Algebra.BigOperators.Finset.Pairs.Diagonal
 import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.Data.Matrix.Basis
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # A Wigner matrix as a sum over its coordinates

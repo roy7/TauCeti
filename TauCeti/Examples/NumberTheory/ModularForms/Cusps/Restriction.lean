@@ -7,6 +7,34 @@ module
 
 import TauCeti.NumberTheory.ModularForms.Cusps.ConstantTerm
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.NumberTheory.ModularForms.LevelOne.ValenceFormula
+import TauCeti.NumberTheory.ModularForms.Order.OrbitReduction
+import TauCeti.NumberTheory.ModularForms.Norm.Order
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Units
+import TauCeti.NumberTheory.ModularForms.Norm.Trace
+import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.NumberTheory.Modular.Orbits
+import TauCeti.NumberTheory.ModularForms.ProperlyDiscontinuous
+import TauCeti.NumberTheory.ModularForms.QExpansion.Order
+import TauCeti.Analysis.Complex.UpperHalfPlane.QExpansion.Order
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import TauCeti.Analysis.Complex.Periodic.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Manifold
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DoubleCoset
+import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+import TauCeti.Analysis.Normed.Field.AtInfinity
+import TauCeti.Analysis.Analytic.Order
+import TauCeti.Topology.Algebra.Module.LocalFactorization
+import TauCeti.Analysis.Calculus.DSlope.Basic
+import TauCeti.GroupTheory.DoubleCoset.Fiber
+import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.FinTwo
+import TauCeti.GroupTheory.GroupAction.Burnside
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Lift
+import TauCeti.Data.Setoid.Basic
+import TauCeti.Algebra.Group.Subgroup.Map
 
 /-!
 # Checks: expansions under restriction from `Γ(2)` to `Γ(4)`

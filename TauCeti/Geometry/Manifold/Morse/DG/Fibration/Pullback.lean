@@ -7,7 +7,10 @@ module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Pullback
 public import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.RowFinite
-public import TauCeti.Geometry.Manifold.Morse.DG.Fibration.Homology
+import TauCeti.Geometry.Manifold.Morse.DG.Fibration.Homology
+public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Representing
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # DG Morse homology with coefficients pulled back from a fibration

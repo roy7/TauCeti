@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.SpecialOrthogonal.Stabilizer
+import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 
 /-!
 # The lower-rank subgroup of a compact real Spin group

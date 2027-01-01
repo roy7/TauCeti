@@ -7,6 +7,13 @@ module
 
 public import TauCeti.Computability.Priority.Preservation
 public import TauCeti.Computability.SingleOracle.Stage
+public import TauCeti.Computability.Priority.Injury.Basic
+import Mathlib.Order.Filter.Defs
+public import Mathlib.Order.Interval.Finset.Nat
+import TauCeti.Computability.SingleOracle.Limit
+import TauCeti.Computability.Enumeration.Converges
+import TauCeti.Computability.Primrec.FiniteSet
+import TauCeti.Computability.Primrec.Bitwise
 
 /-!
 # Regression examples: what absence of injury preserves, and what it does not

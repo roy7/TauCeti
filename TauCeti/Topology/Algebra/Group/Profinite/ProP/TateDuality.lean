@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Trace.ShortExact
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.FourLemma
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.H2ZMod
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Coeffaceable
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Devissage
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Trace.ShortExact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.FourLemma
+import TauCeti.RepresentationTheory.Homological.ContCohomology.H2ZMod
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Coeffaceable
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Devissage
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.Basic
+public import TauCeti.Topology.Algebra.ConstMulAction.ZMod
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree.Module
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Discrete
+public import TauCeti.Algebra.Module.ZMod.SMulCommClass
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Dévissage of Tate's duality maps for a pro-`p` group

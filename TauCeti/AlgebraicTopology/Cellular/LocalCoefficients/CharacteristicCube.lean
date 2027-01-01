@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.CharacteristicCube
-public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Coproduct
+import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Coproduct
 public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Edge.Incidence
-public import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Comparison.Cube
-public import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Zero.Comparison
+import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Comparison.Cube
+import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Zero.Comparison
 import TauCeti.CategoryTheory.ConcreteCategory.Basic
 import TauCeti.CategoryTheory.EqToHom
+public import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Relative.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # The characteristic cube of a cell with a coefficient

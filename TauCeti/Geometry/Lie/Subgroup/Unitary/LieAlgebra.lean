@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.SkewAdjoint.Star
-public import TauCeti.Geometry.Lie.Subgroup.Unitary.Basic
+import TauCeti.Geometry.Lie.Subgroup.Unitary.Basic
 public import TauCeti.Geometry.Manifold.Instances.Unitary
-public import TauCeti.Geometry.Lie.Tangent.Commutator
+import TauCeti.Geometry.Lie.Tangent.Commutator
 import TauCeti.Algebra.Star.Basic
 
 /-!

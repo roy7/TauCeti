@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Finance.DiscreteTime.MartingaleMeasure
-public import TauCeti.Geometry.Convex.Cone.Alternative
-public import TauCeti.MeasureTheory.Integral.Bochner.Dirac
+import TauCeti.Geometry.Convex.Cone.Alternative
+import TauCeti.MeasureTheory.Integral.Bochner.Dirac
 import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.MeasureTheory.Function.L1Space.Finite
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The first fundamental theorem of asset pricing in discrete time

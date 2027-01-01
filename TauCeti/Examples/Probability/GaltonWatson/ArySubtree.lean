@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.GaltonWatson.ArySubtree
+import TauCeti.Probability.GaltonWatson.ArySubtree
 import TauCeti.Probability.GaltonWatson.GenerationSize
+public import TauCeti.Probability.GaltonWatson.Thinning
 
 /-!
 # Examples: `d`-ary subtrees of the Bienaymé–Galton–Watson tree

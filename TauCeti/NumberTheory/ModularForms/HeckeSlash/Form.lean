@@ -5,7 +5,10 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Invariance
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Invariance
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The slash sum as an operator on slash-invariant forms

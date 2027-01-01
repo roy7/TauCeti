@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Extension
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Extension
 public import TauCeti.LinearAlgebra.IntegralLattice.SquareZeroCycle.Quotient
+public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.OrthogonalGroup
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Extending isometries of the orthogonal complement of a projected cycle

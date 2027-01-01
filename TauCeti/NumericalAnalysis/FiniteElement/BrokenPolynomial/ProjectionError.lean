@@ -9,6 +9,12 @@ public import TauCeti.NumericalAnalysis.FiniteElement.BrokenPolynomial.Lp
 public import TauCeti.Analysis.Sobolev.Wkp.Seminorm
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Interpolation
 import TauCeti.NumericalAnalysis.FiniteElement.SobolevSeminorm
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Approximation by the broken L² projection

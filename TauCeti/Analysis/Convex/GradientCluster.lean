@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Differentiability
-public import TauCeti.Analysis.Convex.Measure
-public import TauCeti.Analysis.Convex.Subgradient.Image
+import TauCeti.Analysis.Convex.Differentiability
+import TauCeti.Analysis.Convex.Measure
+import TauCeti.Analysis.Convex.Subgradient.Image
 public import TauCeti.Topology.ClusterSet
 import Mathlib.Analysis.LocallyConvex.Separation
 import TauCeti.Analysis.Convex.Caratheodory
 import TauCeti.MeasureTheory.Measure.OpenPos
+public import TauCeti.Analysis.Convex.Subdifferential.Basic
+import TauCeti.Analysis.Calculus.Rademacher
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # Subdifferentials as convex hulls of gradient cluster sets

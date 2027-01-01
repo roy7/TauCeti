@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.Cohomology
+import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.Cohomology
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
 import TauCeti.FieldTheory.GaloisCohomology.SpecialLinearHilbert90
+import TauCeti.FieldTheory.GaloisCohomology.GeneralLinearHilbert90
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.Basic
 
 /-!
 # Hilbert 90 for the group schemes `GLₙ` and `SLₙ`

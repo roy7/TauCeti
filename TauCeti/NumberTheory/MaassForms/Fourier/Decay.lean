@@ -10,6 +10,10 @@ import Mathlib.NumberTheory.ModularForms.Bounds
 import TauCeti.Analysis.SpecialFunctions.Bessel.LargeArgument.K
 import TauCeti.Analysis.SpecialFunctions.Exp.LatticeSum
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Character
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Fuchsian
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Decay of Maass forms at the cusps, and the trivial bound for the coefficients

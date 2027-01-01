@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.Classification
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.RankTwo.Classification
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.Orthogonal.Splitting
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.Classification
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.RankTwo.Classification
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Orthogonal.Splitting
 import TauCeti.LinearAlgebra.QuadraticForm.Prod
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.Cyclic
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.RankTwo.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Dyadic summands of finite quadratic modules

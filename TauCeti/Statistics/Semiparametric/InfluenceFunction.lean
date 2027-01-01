@@ -11,6 +11,9 @@ public import TauCeti.Statistics.Semiparametric.ModelPaths
 import Mathlib.Analysis.Calculus.TangentCone.Real
 import TauCeti.Analysis.InnerProductSpace.Projection.Inner
 import TauCeti.MeasureTheory.Function.L2Space.Integral
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Calculus.Deriv.Comp
+import Mathlib.Analysis.Calculus.FDeriv.Linear
 
 /-!
 # Pathwise derivatives and efficient influence functions

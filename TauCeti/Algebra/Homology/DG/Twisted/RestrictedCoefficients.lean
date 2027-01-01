@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Module.Right.Restriction.Functor
-public import TauCeti.Algebra.Homology.DG.Twisted.Functor
+import TauCeti.Algebra.Homology.DG.Twisted.Functor
 public import TauCeti.Algebra.Homology.DG.Twisted.Map
+public import TauCeti.Algebra.Homology.DG.Twisted.Coefficients
 
 /-!
 # Twisted complexes with coefficients restricted along a morphism of DG algebras

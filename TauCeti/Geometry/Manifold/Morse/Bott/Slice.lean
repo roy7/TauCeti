@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Basic
+import TauCeti.Topology.Algebra.Module.BilinearForm
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # A function along a transverse slice of a critical submanifold

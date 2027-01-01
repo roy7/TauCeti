@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.Pair.Homotopy
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Pair.Homotopy
+public import TauCeti.AlgebraicTopology.Homotopy.Relative.BasepointChange
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Disk
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Compression
+import TauCeti.Topology.Category.TopPair
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The relative homotopy class of a map of pairs

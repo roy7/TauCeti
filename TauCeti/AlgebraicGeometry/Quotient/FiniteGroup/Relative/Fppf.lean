@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Fppf
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Fppf
 public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Relative.Basic
 import TauCeti.CategoryTheory.Extensive
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Free
+import TauCeti.CategoryTheory.Sites.KernelPair
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-!
 # Free relative invariant quotients by finite groups are fppf quotients

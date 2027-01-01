@@ -11,6 +11,7 @@ import TauCeti.Analysis.Matrix.PosSemidef.Kronecker
 import TauCeti.Combinatorics.Young.OfRowLens
 import TauCeti.LinearAlgebra.Matrix.Kronecker.LeftInverse
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Multiplication.Gram
+import TauCeti.LinearAlgebra.Matrix.Module
 
 /-!
 # Multi-place weights and squared norms of products of bideterminant combinations

@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Projection
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Projection
+public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Congruence
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Nebentypus from Eisenstein boundary values

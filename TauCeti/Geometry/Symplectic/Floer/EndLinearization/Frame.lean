@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.FrameCoeff
-public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.UnitaryFrame
+import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.UnitaryFrame
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Continuity
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
 import TauCeti.Topology.VectorBundle.Tendsto
+public import TauCeti.Analysis.ODE.FrameTrivialization
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The linearized Floer operator on a cylindrical end of a manifold, in a frame

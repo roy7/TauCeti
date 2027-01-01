@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Multiplicity
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Multiplicity
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Semilocal
-public import TauCeti.RingTheory.DedekindDomain.Different.Discriminant
+import TauCeti.RingTheory.DedekindDomain.Different.Discriminant
 public import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
 import Mathlib.RingTheory.Flat.EquationalCriterion
 import TauCeti.RingTheory.DedekindDomain.Different.DualFamily
 import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.NormTrace.BaseChange
+import TauCeti.RingTheory.DedekindDomain.Different.Length
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+public import Mathlib.RingTheory.DedekindDomain.Different
+public import Mathlib.RingTheory.Henselian
+public import Mathlib.RingTheory.OrderOfVanishing.Basic
 
 /-!
 # The trace-dual different under adic completion

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Comparison
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.RestrictScalars
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Comparison
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.RestrictScalars
 import TauCeti.RepresentationTheory.Continuous.TopRep.EqToHom
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Cohomology
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The cup product does not see the scalars

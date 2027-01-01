@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.RestrictedProduct.ContinuousRng
+import TauCeti.Topology.Algebra.RestrictedProduct.ContinuousRng
+public import Mathlib.Topology.Algebra.RestrictedProduct.TopologicalSpace
 
 /-!
 # Reindexing a restricted product along an equivalence of index types

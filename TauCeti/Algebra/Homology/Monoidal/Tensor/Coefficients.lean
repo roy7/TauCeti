@@ -10,8 +10,9 @@ public import Mathlib.Algebra.Homology.Linear
 public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 public import Mathlib.CategoryTheory.Monoidal.Braided.Basic
 public import Mathlib.CategoryTheory.Monoidal.Linear
-public import TauCeti.Algebra.Homology.Functor.AsFunctor
-public import TauCeti.Algebra.Homology.Linear
+import TauCeti.Algebra.Homology.Functor.AsFunctor
+import TauCeti.Algebra.Homology.Linear
+public import Mathlib.Algebra.Homology.Functor
 
 /-!
 # Tensoring a complex with an object of coefficients

@@ -15,6 +15,7 @@ public import Mathlib.LinearAlgebra.Matrix.Trace
 import Mathlib.Algebra.CharP.Two
 import TauCeti.LinearAlgebra.Matrix.Adjugate.FinTwo
 import TauCeti.LinearAlgebra.Matrix.Charpoly.FinTwo
+import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 
 /-!
 # Trace identities for `2 × 2` matrices

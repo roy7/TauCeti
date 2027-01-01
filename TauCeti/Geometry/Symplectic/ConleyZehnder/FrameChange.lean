@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.Contractible
-public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.FrameChange
+import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.FrameChange
 public import TauCeti.Geometry.Symplectic.ConleyZehnder
 public import TauCeti.Topology.Circle.Loop
 
 import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
+import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Naturality
 
 /-!
 # The Maslov index of loops of linear symplectic maps and change of frame

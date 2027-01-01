@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
-public import TauCeti.Analysis.Distribution.SchwartzSpace.Slice
+import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
+import TauCeti.Analysis.Distribution.SchwartzSpace.Slice
 public import TauCeti.Analysis.Distribution.SchwartzSpace.Slice.WithLp
 public import TauCeti.Analysis.Fourier.Prod
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
+import Mathlib.Analysis.Calculus.ContDiff.Bounds
 
 /-!
 # Partial Fourier transforms of Schwartz functions

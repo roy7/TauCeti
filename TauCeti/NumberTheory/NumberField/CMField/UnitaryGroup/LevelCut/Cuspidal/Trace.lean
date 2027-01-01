@@ -19,6 +19,9 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitPlace.Auxiliar
 import TauCeti.RepresentationTheory.Invariants
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Basic
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.LineParahoric
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.LevelCut
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Traces for cuspidal test functions from traces with simple zeros at a split place

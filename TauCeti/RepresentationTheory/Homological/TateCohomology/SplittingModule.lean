@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.SplittingModule
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Augmentation
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.TrivialityCriterion
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Augmentation
+import TauCeti.RepresentationTheory.Homological.TateCohomology.TrivialityCriterion
 import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
+public import Mathlib.RepresentationTheory.Homological.TateCohomology.Basic
+public import Mathlib.RepresentationTheory.Coinduced
+import Mathlib.Tactic.Continuity.Init
+public import Mathlib.GroupTheory.PGroup
 
 /-!
 # Cohomological triviality of the splitting module

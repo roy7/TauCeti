@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.CochainComplex.DirectSum
+import TauCeti.Algebra.Homology.CochainComplex.DirectSum
 public import TauCeti.Algebra.Homology.DG.Module.Right.SingleObj
-public import TauCeti.Algebra.Module.GradedModule.GradedObject
-public import TauCeti.CategoryTheory.DG.CochainComplex.HomotopyCategory
+import TauCeti.Algebra.Module.GradedModule.GradedObject
+import TauCeti.CategoryTheory.DG.CochainComplex.HomotopyCategory
 
 /-!
 # Right DG modules are equivalent to DG modules over the one-object DG category

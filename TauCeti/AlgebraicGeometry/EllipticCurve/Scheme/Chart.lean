@@ -12,6 +12,7 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.ProjModel
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.Prime
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SchemeTheoreticallyDominant
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
 
 /-!
 # Charts of the projective Weierstrass model

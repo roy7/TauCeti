@@ -9,6 +9,8 @@ public import Mathlib.RingTheory.Derivation.Basic
 public import Mathlib.RingTheory.Ideal.Pointwise
 import TauCeti.RingTheory.Derivation.Localization
 import TauCeti.RingTheory.Invariant.Etale
+import TauCeti.Algebra.Ring.Action.Invariant
+public import TauCeti.RingTheory.Derivation.Basic
 
 /-!
 # Derivations vanish over the invariants away from the inertia

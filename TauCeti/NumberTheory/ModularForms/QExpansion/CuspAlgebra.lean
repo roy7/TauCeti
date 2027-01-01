@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.QExpansion.PolynomialRelation
+import TauCeti.NumberTheory.ModularForms.QExpansion.PolynomialRelation
 public import TauCeti.RingTheory.LaurentSeries.Norm
 import TauCeti.Analysis.Complex.Periodic.Basic
 import TauCeti.NumberTheory.ModularForms.QExpansion.CoeffBound
 import TauCeti.NumberTheory.ModularForms.QExpansion.SeriesDerivative
 import TauCeti.RingTheory.PowerSeries.Expand
+public import TauCeti.NumberTheory.ModularForms.QExpansion.Laurent
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import TauCeti.RingTheory.LaurentSeries.Convergence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The algebra of periodic holomorphic functions with meromorphic cusp function

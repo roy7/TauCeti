@@ -8,6 +8,7 @@ module
 public import Mathlib.Topology.Algebra.ConstMulAction
 public import Mathlib.Topology.MetricSpace.IsometricSMul
 public import TauCeti.Topology.MetricSpace.Hyperbolic.Boundary.Topology
+import TauCeti.Topology.MetricSpace.GromovProduct
 
 /-!
 # Isometries and the Gromov boundary

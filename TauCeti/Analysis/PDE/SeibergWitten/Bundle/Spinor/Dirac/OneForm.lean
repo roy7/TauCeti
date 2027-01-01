@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
+import TauCeti.Analysis.InnerProductSpace.AlternatingForm
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.QuadraticTwoForm
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
@@ -16,6 +16,12 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.VectorFi
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Prod
 import TauCeti.LinearAlgebra.CliffordAlgebra.OrthonormalBasis
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SpinCConnection
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Metric
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Algebra.Star.Basic
 
 /-!
 # The `Spinᶜ` Dirac operator and Clifford multiplication by a one-form

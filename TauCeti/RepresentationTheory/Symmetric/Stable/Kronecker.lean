@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Symmetric.Stable.FrobeniusCharacteristic
-public import TauCeti.RepresentationTheory.Symmetric.Stable.HallInner
+import TauCeti.RepresentationTheory.Symmetric.Stable.HallInner
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Kronecker
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.SelfDual
 
 /-!
 # The symmetry of the internal product, its unit and the Kronecker coefficients

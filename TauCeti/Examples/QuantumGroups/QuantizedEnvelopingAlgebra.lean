@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Constructions
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Antipode.Involutive
+import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Constructions
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Antipode.Involutive
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Hopf
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Serre.Sum
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Torus
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Triangular.Decomposition
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Torus
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Triangular.Decomposition
 
 import Mathlib.Tactic
 

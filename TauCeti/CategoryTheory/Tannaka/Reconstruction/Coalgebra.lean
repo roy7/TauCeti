@@ -7,11 +7,12 @@ module
 
 public import Mathlib.CategoryTheory.EssentiallySmall
 public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.DualCoalgebra
-public import TauCeti.Algebra.Coalgebra.Comodule.DirectLimit
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Preadditive
+import TauCeti.Algebra.Coalgebra.Comodule.DirectLimit
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Preadditive
 public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Adjoin
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Corestrict
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Corestrict
 public import TauCeti.CategoryTheory.Tannaka.Hull.Algebra
+public import TauCeti.Algebra.Coalgebra.DirectLimit
 
 /-!
 # The coalgebra of a fibre functor

@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
 import TauCeti.Analysis.Complex.RealChart
 import TauCeti.Analysis.Complex.ThricePuncturedSphere.Exchange
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The positive end charts under the exchange of the inputs

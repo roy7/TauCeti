@@ -7,12 +7,19 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Action
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Equalizer
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Equalizer
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
 public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
 public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.FixedPoint
-public import TauCeti.RingTheory.Smooth.FixedPointIdeal
+import TauCeti.RingTheory.Smooth.FixedPointIdeal
+public import TauCeti.RingTheory.Ideal.FixedPoint
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Equalizer
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Fixed-point Hopf ideals of affine group-scheme endomorphisms and Edixhoven's theorem

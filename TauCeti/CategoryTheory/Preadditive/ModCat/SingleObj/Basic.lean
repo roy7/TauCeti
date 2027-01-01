@@ -12,7 +12,7 @@ public import Mathlib.CategoryTheory.Subobject.NoetherianObject
 public import Mathlib.RingTheory.Artinian.Defs
 public import Mathlib.RingTheory.Noetherian.Defs
 public import TauCeti.CategoryTheory.Preadditive.Endomorphism
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Basic
+import TauCeti.CategoryTheory.Preadditive.ModCat.Basic
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Linear
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Restriction
 public import TauCeti.CategoryTheory.Preadditive.SingleObj
@@ -24,6 +24,7 @@ import TauCeti.Algebra.Category.ModuleCat.Biproducts
 import TauCeti.Algebra.Category.ModuleCat.Artinian
 import TauCeti.Algebra.Category.ModuleCat.Noetherian
 import TauCeti.CategoryTheory.Subobject.Equivalence
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 
 /-!
 # Rings as preadditive categories with one object

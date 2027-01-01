@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.CoprimeCosets
-public import TauCeti.NumberTheory.HeckeRing.GLn.LowerTriCosets
-public import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Residue
+import TauCeti.NumberTheory.HeckeRing.GLn.LowerTriCosets
+import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Residue
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.GeneralLinearGroup
@@ -18,6 +18,10 @@ import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 import TauCeti.NumberTheory.HeckeRing.GLn.AdicCompletion
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel.Local.Factor
+public import TauCeti.NumberTheory.HeckeRing.GLn.FractionRing
+public import TauCeti.NumberTheory.HeckeRing.CosetSystem.Basic
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+public import TauCeti.NumberTheory.Padics.HeightOneSpectrum
 
 /-!
 # Rational representatives for the Hecke double coset at a prime

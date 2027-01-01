@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Tree.Plane.Lukasiewicz
 public import Mathlib.Combinatorics.Enumerative.Catalan.Basic
-public import TauCeti.Combinatorics.Enumerative.StarsAndBars
+import TauCeti.Combinatorics.Enumerative.StarsAndBars
 public import Mathlib.Data.Nat.Choose.Multinomial
 public import Mathlib.Algebra.BigOperators.Finprod
 

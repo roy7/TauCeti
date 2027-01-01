@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Abelian
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Central.Defect
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Fiber
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Central.Defect
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Fiber
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.ExactSequence
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Twist
+import TauCeti.GroupTheory.Subgroup.Center
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The action of `H¹(G, Z)` on `H¹(G, B)` for a central subgroup `Z`

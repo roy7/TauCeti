@@ -11,6 +11,7 @@ public import TauCeti.CategoryTheory.Monoidal.Pivotal.Functor.Basic
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Torsor
 import TauCeti.CategoryTheory.Monoidal.Pivotal.Functor.Torsor
 import TauCeti.CategoryTheory.Monoidal.Rigid.Functor.Monoidal
+import TauCeti.CategoryTheory.Monoidal.Epi
 
 /-!
 # Pivotal functors out of the Temperley–Lieb category

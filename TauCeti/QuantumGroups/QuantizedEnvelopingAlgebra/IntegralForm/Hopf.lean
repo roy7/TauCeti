@@ -9,11 +9,12 @@ public import Mathlib.RingTheory.Coalgebra.GroupLike
 public import Mathlib.RingTheory.DedekindDomain.Basic
 public import TauCeti.Algebra.HopfAlgebra.Form.BaseChange
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Coproduct
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Specialization
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Specialization
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Torus.Specialization
 import TauCeti.Algebra.HopfAlgebra.Form.LaurentPolynomial
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.BaseChange
 import TauCeti.RingTheory.Flat.TorsionFree
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.ToralBinomial.Coproduct
 
 /-!
 # The Hopf algebra structure on the specialized integral form

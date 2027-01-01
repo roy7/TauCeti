@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Complex.ImInner.QuadraticHamiltonian
+import TauCeti.Geometry.Symplectic.Complex.ImInner.QuadraticHamiltonian
 public import TauCeti.Geometry.Symplectic.Floer.OrbitDegree
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Floer degree of the origin for quadratic Hamiltonians

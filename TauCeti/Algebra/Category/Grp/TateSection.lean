@@ -7,9 +7,9 @@ module
 
 public import Mathlib.RingTheory.Localization.AtPrime.Basic
 public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
-public import TauCeti.Algebra.Category.Grp.FunctorTensor
+import TauCeti.Algebra.Category.Grp.FunctorTensor
 public import TauCeti.Algebra.Category.Grp.KummerSequence
-public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
+import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
 
 import Mathlib.Algebra.Module.ZMod
 import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed.RootsOfUnity

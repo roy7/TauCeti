@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Haar.LocalField
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Manifold.TangentSpace
+import TauCeti.Geometry.Lie.Haar.LocalField
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Manifold.TangentSpace
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.TopologicalGroup
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Manifold.Group
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Manifold.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.MulEquivHaarChar
+public import TauCeti.Geometry.Lie.Tangent.Differential
+public import TauCeti.NumberTheory.LocalField.NormalizedValuation
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent
 
 /-!
 # Haar measure on the points of a smooth group scheme over a local field

@@ -9,6 +9,9 @@ import Mathlib.Analysis.Normed.Module.Connected
 import TauCeti.Logic.Equiv.PartialEquiv
 import TauCeti.Topology.OpenPartialHomeomorph.Continuity
 public import TauCeti.Analysis.Complex.RiemannSurface.LocalMultiplicity
+import TauCeti.Geometry.Manifold.Complex.Chart
+import TauCeti.Analysis.Complex.Conformal.LocalDegree
+import TauCeti.Analysis.Analytic.ZeroCount
 
 /-!
 # The local fibre count of a holomorphic map between Riemann surfaces

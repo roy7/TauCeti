@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.UnitSignature
-public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.NarrowClassGroup
+import TauCeti.NumberTheory.NumberField.NarrowClassGroup.UnitSignature
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.NarrowClassGroup
+public import TauCeti.NumberTheory.NumberField.Units.Signature.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Real quadratic fields whose units miss a sign pattern

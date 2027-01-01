@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Analytic.Examples.ProjectiveLine.Atlas
-public import TauCeti.Geometry.Toric.Analytic.Examples.ProjectiveLine.Basic
+import TauCeti.Geometry.Toric.Analytic.Examples.ProjectiveLine.Basic
 public import Mathlib.Topology.Compactification.OnePoint.Basic
+import TauCeti.Geometry.Toric.Analytic.Fan.Topology
 
 /-!
 # The toric projective line as the one-point compactification of the complex line

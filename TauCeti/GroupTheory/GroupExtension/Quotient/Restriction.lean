@@ -8,10 +8,15 @@ module
 public import Mathlib.GroupTheory.Sylow
 public import TauCeti.GroupTheory.Complement.Local
 public import TauCeti.GroupTheory.QuotientGroup.KerEquiv
-public import TauCeti.GroupTheory.GroupExtension.Quotient.Cohomology
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestriction
+import TauCeti.GroupTheory.GroupExtension.Quotient.Cohomology
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestriction
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Sylow
+public import Mathlib.RepresentationTheory.Coinduced
+public import TauCeti.GroupTheory.GroupExtension.Cohomology
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
+public import TauCeti.GroupTheory.GroupExtension.Quotient.Action
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Restricting the class of a quotient extension and the cohomological Gaschütz proof

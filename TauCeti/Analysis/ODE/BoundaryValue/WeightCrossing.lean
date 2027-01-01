@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Spectral.CommonDomain.Shift
-public import TauCeti.Analysis.ODE.BoundaryValue.SpectralFlow
-public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.WeightCrossing
+import TauCeti.Analysis.Fredholm.Spectral.CommonDomain.Shift
+import TauCeti.Analysis.ODE.BoundaryValue.SpectralFlow
+import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.WeightCrossing
 import TauCeti.Analysis.InnerProductSpace.SkewSymmetric.Basic
 import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain.Spectrum
 import TauCeti.MeasureTheory.Function.Lp.Const
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
+import TauCeti.Analysis.ODE.BoundaryValue.Rellich
+import TauCeti.Analysis.ODE.BoundaryValue.Symmetric
+public import TauCeti.Analysis.ODE.BoundaryValue.Sobolev
+public import TauCeti.Analysis.Fredholm.Spectral.CommonDomain
+public import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exponential weights on the trivial strip over a chord

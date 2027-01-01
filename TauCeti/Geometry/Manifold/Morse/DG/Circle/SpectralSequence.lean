@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Morse.DG.Circle.Fibration
 public import TauCeti.Geometry.Manifold.Morse.DG.SpectralSequence
 public import TauCeti.Topology.CWComplex.Classical.Circle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The index spectral sequence of the height function of the circle

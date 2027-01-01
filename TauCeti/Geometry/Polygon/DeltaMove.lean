@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Analysis.Convex.Combination
 public import Mathlib.Logic.Relation
-public import TauCeti.Analysis.Convex.Between
-public import TauCeti.Analysis.Convex.Combination
+import TauCeti.Analysis.Convex.Between
+import TauCeti.Analysis.Convex.Combination
 public import TauCeti.Geometry.Polygon.Simple
-public import TauCeti.LinearAlgebra.AffineSpace.Basic
+import TauCeti.LinearAlgebra.AffineSpace.Basic
 public import TauCeti.LinearAlgebra.AffineSpace.Triangle.Chart
+import TauCeti.Logic.Equiv.Fin.Rotate
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Δ-moves and combinatorial equivalence of polygons

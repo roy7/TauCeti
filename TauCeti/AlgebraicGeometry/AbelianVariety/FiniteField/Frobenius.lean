@@ -13,6 +13,8 @@ public import TauCeti.FieldTheory.Finite.Card
 import TauCeti.AlgebraicGeometry.Frobenius.FiniteField
 import TauCeti.AlgebraicGeometry.Frobenius.Smooth
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
+import TauCeti.AlgebraicGeometry.Frobenius.UniversalHomeomorphism
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
 
 /-!
 # Frobenius endomorphisms of abelian varieties

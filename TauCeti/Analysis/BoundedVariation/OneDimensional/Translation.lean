@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.BoundedVariation
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.Topology.EMetricSpace.BoundedVariation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Translation of functions of bounded variation on the line

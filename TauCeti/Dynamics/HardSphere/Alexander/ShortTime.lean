@@ -10,6 +10,7 @@ public import TauCeti.Dynamics.HardSphere.Configurations.SignedContact
 public import TauCeti.Dynamics.HardSphere.TwoBody.Grazing
 import TauCeti.Dynamics.HardSphere.Configurations.CollisionNull
 import TauCeti.Dynamics.HardSphere.PositionSpace.RelativeState
+import TauCeti.Dynamics.HardSphere.PositionSpace.Measure
 
 /-!
 # Configurations whose motion is pairwise for a short time

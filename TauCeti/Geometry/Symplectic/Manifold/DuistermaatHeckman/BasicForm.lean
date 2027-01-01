@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.FundamentalVectorField
-public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Variation
+import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Variation
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import Mathlib.Geometry.Manifold.Instances.Real
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Duistermaat–Heckman variation in basic forms on the level

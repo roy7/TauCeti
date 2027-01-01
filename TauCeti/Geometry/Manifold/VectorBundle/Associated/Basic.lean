@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Associated.Basic
-public import TauCeti.Geometry.Manifold.FiberBundle.Associated.Basic
+import TauCeti.Geometry.Manifold.FiberBundle.Associated.Basic
 public import TauCeti.Topology.FiberBundle.Associated.Section
 import TauCeti.Geometry.Manifold.ContMDiff.FiniteDimension
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
+public import Mathlib.Geometry.Manifold.Algebra.SMul
 
 /-!
 # Smooth associated vector bundles

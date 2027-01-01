@@ -14,6 +14,9 @@ import TauCeti.NumberTheory.HeckeStacks.ADLV.Chart.Bijective
 import TauCeti.NumberTheory.HeckeStacks.ADLV.StratumNonempty
 import TauCeti.RingTheory.Perfect.PerfectClosure
 import TauCeti.RingTheory.WittVector.Frobenius.Basic
+import TauCeti.CategoryTheory.Subfunctor.Image
+import TauCeti.RingTheory.Valuation.AddValuation
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The chart of a stratum of superbasic lattices as a morphism

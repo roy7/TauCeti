@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.TestFunctionLp.Basic
+import TauCeti.Analysis.Sobolev.TestFunctionLp.Basic
 import TauCeti.Analysis.Normed.Lp.ProdLp
 public import TauCeti.MeasureTheory.Function.Lp.Exponent
 import TauCeti.MeasureTheory.Function.Lp.Norm
@@ -20,6 +20,8 @@ import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Measure.Restrict
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # First-order weak Sobolev spaces

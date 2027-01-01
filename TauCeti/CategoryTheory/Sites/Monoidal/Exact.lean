@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Linear
-public import TauCeti.CategoryTheory.Monoidal.FunctorCategory
-public import TauCeti.CategoryTheory.Sites.Limits
-public import TauCeti.CategoryTheory.Sites.Linear
-public import TauCeti.CategoryTheory.Sites.Monoidal
-public import TauCeti.CategoryTheory.Sites.Preadditive
+import TauCeti.CategoryTheory.Monoidal.FunctorCategory
+import TauCeti.CategoryTheory.Sites.Limits
+import TauCeti.CategoryTheory.Sites.Linear
+import TauCeti.CategoryTheory.Sites.Monoidal
+import TauCeti.CategoryTheory.Sites.Preadditive
+public import Mathlib.CategoryTheory.Sites.Monoidal
+public import Mathlib.CategoryTheory.Linear.FunctorCategory
 
 /-!
 # Exactness and additivity of the tensor product of sheaves

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Stein.DependencyGraph
+import TauCeti.Probability.Distributions.Gaussian.Stein.DependencyGraph
 public import TauCeti.Probability.Distributions.Rademacher.Basic
 import Mathlib.Probability.Independence.Integration
 import TauCeti.Analysis.Real.Sqrt.DecimalBounds
@@ -17,6 +17,9 @@ import TauCeti.Probability.Independence.DisjointBlocks
 import TauCeti.Probability.Independence.InfinitePi
 import TauCeti.Probability.Moments.Variance
 import TauCeti.Probability.RandomSums.Symmetry
+public import TauCeti.Probability.Independence.DependencyGraph
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Independence outside each neighbourhood does not give the dependency-graph bound

@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Geometry.Symplectic.AlmostComplex
 import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
-public import TauCeti.LinearAlgebra.Complex.LinearPart
+import TauCeti.LinearAlgebra.Complex.LinearPart
 public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Inner
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Hilbert–Schmidt pairing of complex-antilinear parts

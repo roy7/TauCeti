@@ -7,8 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicThickeningSystem.Basic
 public import Mathlib.RingTheory.AdicCompletion.LocalRing
-public import TauCeti.RingTheory.AdicCompletion.Algebra
+import TauCeti.RingTheory.AdicCompletion.Algebra
 public import TauCeti.RingTheory.AdicCompletion.Limit
+public import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
 
 /-!
 # Adic rings and the level-preserving formal spectrum

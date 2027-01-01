@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.Orientation
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
 import TauCeti.Analysis.Green.Comparison.Area.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Integrating top forms on a Riemann surface in a chart

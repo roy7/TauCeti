@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.LiftingGerbe.Local
+public import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Local lifts along a homomorphism with a right inverse

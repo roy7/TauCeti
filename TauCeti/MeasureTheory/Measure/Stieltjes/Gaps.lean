@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Measure.GiryMonad
 public import Mathlib.MeasureTheory.Measure.Stieltjes
-public import TauCeti.MeasureTheory.Measure.Interval
+import TauCeti.MeasureTheory.Measure.Interval
 import TauCeti.Algebra.Order.Group.Indicator
 import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
 import TauCeti.Topology.Order.Cadlag

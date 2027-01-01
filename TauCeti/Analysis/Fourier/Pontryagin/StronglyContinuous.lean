@@ -12,6 +12,8 @@ import TauCeti.MeasureTheory.Measure.Regular
 import TauCeti.RepresentationTheory.Continuous.Integrated.Algebra
 import TauCeti.RepresentationTheory.Continuous.Pontryagin.Continuity
 import Mathlib.MeasureTheory.Measure.Haar.Unique
+import TauCeti.Analysis.Fourier.Pontryagin.DualEval
+public import Mathlib.MeasureTheory.Measure.Haar.Basic
 
 /-!
 # Matrix coefficients of strongly continuous unitary representations

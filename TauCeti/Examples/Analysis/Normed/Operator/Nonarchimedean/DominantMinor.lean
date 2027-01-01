@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.DominantMinor
-public import TauCeti.Analysis.Normed.Operator.RowCompact.Diagonal
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.DominantMinor
+import TauCeti.Analysis.Normed.Operator.RowCompact.Diagonal
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Diagonal
 public import TauCeti.RingTheory.Valuation.NormNormalization
 import TauCeti.Analysis.Normed.Group.Basic
+public import TauCeti.NumberTheory.NewtonPolygon.Multiplicity
+public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exact Fredholm slopes of diagonal operators

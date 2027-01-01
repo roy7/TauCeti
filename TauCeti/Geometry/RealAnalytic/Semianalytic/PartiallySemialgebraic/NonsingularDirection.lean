@@ -9,6 +9,9 @@ public import TauCeti.Geometry.RealAnalytic.Semianalytic.NonsingularDirection
 public import TauCeti.Geometry.RealAnalytic.Semianalytic.PartiallySemialgebraic
 import TauCeti.Analysis.Analytic.Complexification.Weierstrass
 import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Topology
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Sets with a nonsingular vertical direction are partially semialgebraic

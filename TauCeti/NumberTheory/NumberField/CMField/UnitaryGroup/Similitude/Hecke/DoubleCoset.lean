@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Similitude.H
 public import TauCeti.NumberTheory.HeckeRing.InvariantsAction
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitPlace.Similitude
 import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Similitude.Hecke.SplitPlace
+import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.ResidueKernel
 
 /-!
 # The double coset of `τ_{w,j}`

@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.Continuous.MatrixCoefficient.Basic
 public import Mathlib.Analysis.InnerProductSpace.l2Space
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Projection
 import TauCeti.Analysis.InnerProductSpace.Parseval
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
 
 /-!
 # Matrix elements of a representation in a Hilbert basis

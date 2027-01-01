@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NewtonPolygon.Irreducible
-public import TauCeti.NumberTheory.NewtonPolygon.Roots
-public import TauCeti.NumberTheory.NewtonPolygon.Weierstrass
+import TauCeti.NumberTheory.NewtonPolygon.Irreducible
+import TauCeti.NumberTheory.NewtonPolygon.Roots
+import TauCeti.NumberTheory.NewtonPolygon.Weierstrass
 public import TauCeti.RingTheory.PowerSeries.EvalAt
 import TauCeti.RingTheory.PowerSeries.Weierstrass.Quotient
+import TauCeti.NumberTheory.NewtonPolygon.Mul
+public import TauCeti.NumberTheory.NewtonPolygon.Slopes
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
+public import Mathlib.Algebra.Polynomial.Splits
 
 /-!
 # Pure slope factorisations of polynomials and restricted power series

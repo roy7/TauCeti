@@ -8,9 +8,12 @@ module
 public import Mathlib.Analysis.Normed.Group.Quotient
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Quotient
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
-public import TauCeti.Analysis.Sobolev.Wkp.Kernel
+import TauCeti.Analysis.Sobolev.Wkp.Kernel
 public import TauCeti.Analysis.Sobolev.Wkp.Seminorm
 import TauCeti.LinearAlgebra.AffineSpace.AffineMap
+public import TauCeti.Analysis.MvPolynomial.PolynomialSpace
+import TauCeti.Analysis.Sobolev.Wkp.Classical
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Polynomial classes in `W^{k,p}(Ω)` and the quotient by them

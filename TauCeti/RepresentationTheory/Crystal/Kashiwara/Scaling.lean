@@ -7,11 +7,12 @@ module
 
 public import TauCeti.RepresentationTheory.Crystal.Kashiwara.List
 public import TauCeti.RepresentationTheory.Crystal.Kashiwara.Normal
-public import TauCeti.RepresentationTheory.Crystal.Kashiwara.Word
+import TauCeti.RepresentationTheory.Crystal.Kashiwara.Word
 public import TauCeti.RepresentationTheory.Crystal.Similarity
 import Mathlib.Order.SuccPred.Int
 import TauCeti.Algebra.Order.SuccPred.WithBot
 import TauCeti.RepresentationTheory.Crystal.Kashiwara.Tensor.String
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Scaling maps of Kashiwara crystals

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Two
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Two
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Valuation
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.LocalIndex
 -- Proof-only: centring a node, lifting its tangent directions, and `a₆` associated to `Δ` there.
@@ -36,6 +36,11 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Reduction.Type
 import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Basic
 -- Proof-only: membership in the principal maximal ideal.
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.NonsingularReduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The point-group index reported by Tate's algorithm

@@ -5,10 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.RandomSums.OptimalComparison.Upper
+import TauCeti.Probability.RandomSums.OptimalComparison.Upper
 import TauCeti.Probability.RandomSums.Norm.Realification
 import TauCeti.Probability.RandomSums.Norm.Map
 import TauCeti.Probability.RandomSums.Norm.EssentialSupremum
+public import TauCeti.Probability.RandomSums.Norm
+public import TauCeti.Probability.RandomSums.Symmetry
+public import TauCeti.Probability.Distributions.Rademacher.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Optimal upper comparison of circular coefficients with signs

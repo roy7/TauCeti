@@ -10,6 +10,9 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.BaseChange
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Basic
 -- Proof-only: the action of a morphism on points as an additive homomorphism.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Isogenies and quadratic relations of a field endomorphism

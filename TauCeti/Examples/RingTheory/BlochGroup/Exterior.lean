@@ -8,7 +8,8 @@ module
 import Mathlib.FieldTheory.IsAlgClosed.Basic
 import Mathlib.NumberTheory.Padics.PadicVal.Basic
 import Mathlib.RingTheory.ZMod.UnitsCyclic
-public import TauCeti.RingTheory.BlochGroup.ModifiedBloch.Exterior
+import TauCeti.RingTheory.BlochGroup.ModifiedBloch.Exterior
+public import TauCeti.RingTheory.BlochGroup.Exterior
 
 /-!
 # Checks for the exterior Bloch group

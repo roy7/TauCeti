@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.PiZero
-public import TauCeti.AlgebraicTopology.Quasicategory.Core
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Component
+import TauCeti.AlgebraicTopology.Quasicategory.Core
+import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Component
+public import Mathlib.Combinatorics.Quiver.ReflQuiver
+public import TauCeti.AlgebraicTopology.SimplicialSet.InternalHom.Basic
 
 /-!
 # Connected components of simplicial sets

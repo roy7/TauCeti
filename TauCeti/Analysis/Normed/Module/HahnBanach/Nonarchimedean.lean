@@ -8,10 +8,13 @@ module
 public import Mathlib.Analysis.Normed.Module.DoubleDual
 public import Mathlib.Topology.Algebra.Module.Complement
 public import Mathlib.Topology.MetricSpace.HausdorffDistance
-public import TauCeti.Analysis.LocallyConvex.HahnBanach.Nonarchimedean
+import TauCeti.Analysis.LocallyConvex.HahnBanach.Nonarchimedean
 import Mathlib.Analysis.Normed.Group.Ultra
 import TauCeti.Analysis.Normed.Module.Bases.Orthogonal
 import TauCeti.Analysis.Normed.Module.Seminorm.Nonarchimedean
+public import TauCeti.Topology.MetricSpace.SphericallyComplete
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Nonarchimedean Hahn–Banach theorem for normed spaces

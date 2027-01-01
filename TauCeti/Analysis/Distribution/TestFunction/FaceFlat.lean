@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.TestFunction.SynthesisCarrier
+import TauCeti.Analysis.Distribution.TestFunction.SynthesisCarrier
 public import TauCeti.Analysis.Distribution.TestFunction.WeightedENorm
 public import TauCeti.Analysis.Normed.Module.Exhaustion
+public import TauCeti.Analysis.LocallyConvex.WeightedSynthesis
+public import TauCeti.Analysis.Distribution.TestFunction.Separable
+public import TauCeti.Analysis.Distribution.TestFunction.Frechet
 
 /-!
 # Face-flat separable Banach carriers of smooth functions

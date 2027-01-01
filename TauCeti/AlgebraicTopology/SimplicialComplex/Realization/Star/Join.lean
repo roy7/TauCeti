@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Star
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Star
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.Basic
+public import TauCeti.Data.Finset.Partition
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.LinkStar
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Basic
+import TauCeti.Topology.Homeomorph.SetCongr
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Geometric join coordinates on closed face stars

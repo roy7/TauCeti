@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Noncompact
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Noncompact
+public import TauCeti.AlgebraicTopology.Singular.Cubical.ChainComplex
+public import Mathlib.Geometry.Manifold.ChartedSpace
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Cubical homology of a manifold vanishes above its dimension

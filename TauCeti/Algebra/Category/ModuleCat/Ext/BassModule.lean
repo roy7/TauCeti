@@ -8,10 +8,13 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
-public import TauCeti.Algebra.Homology.Ext.Presentation
-public import TauCeti.Algebra.Module.BassModule.Telescope
+import TauCeti.Algebra.Homology.Ext.Presentation
+import TauCeti.Algebra.Module.BassModule.Telescope
 import TauCeti.Algebra.Category.ModuleCat.Algebra
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
+public import TauCeti.LinearAlgebra.Pi.Telescope
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
+public import TauCeti.Algebra.Module.BassModule
 
 /-!
 # `Ext` out of a telescope presentation

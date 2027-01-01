@@ -14,6 +14,7 @@ import TauCeti.LinearAlgebra.ExteriorAlgebra.Dimension
 import TauCeti.LinearAlgebra.Trace.AlgHom
 import TauCeti.RepresentationTheory.Spin.Representation
 import TauCeti.RepresentationTheory.Spin.Structure
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The determinant and the Dickson invariant of the split even form

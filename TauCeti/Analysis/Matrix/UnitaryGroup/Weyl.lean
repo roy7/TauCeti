@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Algebra.GroupWithZero.Units.Basic
 public import TauCeti.Analysis.Matrix.UnitaryGroup.Torus
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.PermutationGL
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.PermutationGL
 import Mathlib.Data.Finite.Perm
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normalizer
 
 /-!
 # The Weyl group of the unitary group

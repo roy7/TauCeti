@@ -11,6 +11,28 @@ import TauCeti.ModelTheory.RelationalConfiguration.Isomorphism
 import TauCeti.MeasureTheory.Group.Arithmetic
 import TauCeti.ModelTheory.RelationalConfiguration.Topology
 import TauCeti.SetTheory.Descriptive.BorelAction
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import TauCeti.MeasureTheory.Constructions.Polish.Perfect
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Perm
+import TauCeti.ModelTheory.Infinitary.Equiv
+import TauCeti.MeasureTheory.Constructions.Polish.Analytic
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Neighborhood
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Algebra.Group.Subgroup.Ker
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Algebra.Group.Submonoid.Units
+import TauCeti.GroupTheory.GroupAction.FixedPoints
+import TauCeti.GroupTheory.GroupAction.Hom
+import TauCeti.Algebra.Group.Prod
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
 
 /-!
 # Regression examples: Borel `S∞`-spaces

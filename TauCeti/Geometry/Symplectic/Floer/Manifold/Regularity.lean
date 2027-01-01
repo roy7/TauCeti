@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Bootstrap
 import TauCeti.LinearAlgebra.Complex.LinearPart
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Elliptic regularity of Floer solutions in a manifold

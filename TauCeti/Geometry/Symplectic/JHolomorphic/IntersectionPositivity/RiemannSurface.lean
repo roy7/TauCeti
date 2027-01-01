@@ -5,14 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.HomologicalDegree
-public import TauCeti.Geometry.Symplectic.JHolomorphic.IntersectionPositivity
-public import TauCeti.Geometry.Symplectic.JHolomorphic.RiemannSurface
-public import TauCeti.Topology.VectorBundle.Thom.Tube.Intersection
+import TauCeti.Analysis.Complex.RiemannSurface.HomologicalDegree
+import TauCeti.Geometry.Symplectic.JHolomorphic.IntersectionPositivity
+import TauCeti.Geometry.Symplectic.JHolomorphic.RiemannSurface
+import TauCeti.Topology.VectorBundle.Thom.Tube.Intersection
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Geometry.Manifold.MFDeriv.Opens
 import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.Regularity
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
+public import TauCeti.AlgebraicTopology.Cohomology.LocalEvaluation
+public import TauCeti.Topology.VectorBundle.Thom.Tube.Basic
+public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+public import Mathlib.Geometry.Manifold.Algebra.Structures
+import Mathlib.Analysis.Calculus.ContDiff.RCLike
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Positivity of intersections of pseudoholomorphic curves on Riemann surfaces

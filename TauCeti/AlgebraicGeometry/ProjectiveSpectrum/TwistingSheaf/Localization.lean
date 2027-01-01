@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Functor
-public import TauCeti.RingTheory.GradedAlgebra.Localization
+import TauCeti.RingTheory.GradedAlgebra.Localization
+import TauCeti.Algebra.GradedFunLike
 
 /-!
 # Twisting sheaves along localizations in degree zero

@@ -13,6 +13,8 @@ import TauCeti.Algebra.Algebra.Hom
 import TauCeti.Analysis.Normed.Ring.Ultra
 import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Norm
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Embeddings of number fields into `ℚ_[p]`

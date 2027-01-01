@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Distribution.Coorientation.Pullback
 public import TauCeti.Geometry.Manifold.Distribution.Coorientation.Quotient
-public import TauCeti.Geometry.Manifold.Distribution.Diffeomorph
+import TauCeti.Geometry.Manifold.Distribution.Diffeomorph
 import TauCeti.Geometry.Manifold.Distribution.Quotient.Dual.Naturality
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # Pulling orientations of the quotient line back along local diffeomorphisms

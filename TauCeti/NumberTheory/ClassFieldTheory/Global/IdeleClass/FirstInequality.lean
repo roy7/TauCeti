@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.GaloisModule
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.Norm
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.GaloisModule
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.Norm
 import TauCeti.NumberTheory.ClassFieldTheory.ClassField
 import TauCeti.NumberTheory.ClassFieldTheory.Formation.PrimeDegree
 import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.HerbrandQuotient
 import TauCeti.NumberTheory.ClassFieldTheory.UnitsLayer
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.Formation
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.HerbrandQuotient
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The first fundamental inequality

@@ -8,10 +8,11 @@ module
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.LinearAlgebra.CrossProduct
 public import Mathlib.LinearAlgebra.UnitaryGroup
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Extension
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Extension
 public import TauCeti.Topology.Sphere.TangentSections.Basic
 
 import Mathlib.Algebra.Star.Pi
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Balanced complexification and explicit unitary trivialization of sphere tangent sections

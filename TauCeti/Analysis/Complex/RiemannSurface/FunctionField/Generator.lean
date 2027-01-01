@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Degree
-public import TauCeti.FieldTheory.IntermediateField.Adjoin.PrimitiveElement
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Degree
+import TauCeti.FieldTheory.IntermediateField.Adjoin.PrimitiveElement
 import Mathlib.FieldTheory.RatFunc.IntermediateField
 import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Separation
+public import TauCeti.Analysis.Complex.RiemannSurface.Branch.Values
+public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Comap
+public import TauCeti.Analysis.Complex.RiemannSurface.RationalFunction
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # A separating function generates the meromorphic function field

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Examples.ShearedTorus.Basic
-public import TauCeti.Geometry.Manifold.Morse.Bott.Examples.Torus
+import TauCeti.Geometry.Manifold.Morse.Bott.Examples.Torus
+public import TauCeti.Geometry.Manifold.Morse.Bott.Examples.CircleMappingTorus.Basic
+public import TauCeti.AlgebraicTopology.Singular.Torus.ZLattice
 
 /-!
 # The homology of the sheared torus

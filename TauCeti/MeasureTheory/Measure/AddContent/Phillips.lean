@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.AddContent.Variation
+import TauCeti.MeasureTheory.Measure.AddContent.Variation
 
 public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.Topology.Instances.Real.Lemmas
@@ -21,6 +21,7 @@ import Mathlib.Tactic.Ring
 import TauCeti.Analysis.RCLike.Basic
 import TauCeti.MeasureTheory.Measure.AddContent.Basic
 import TauCeti.MeasureTheory.Measure.AddContent.PointMass
+public import Mathlib.MeasureTheory.Measure.AddContent
 
 /-!
 # Rosenthal's lemma and Phillips' lemma

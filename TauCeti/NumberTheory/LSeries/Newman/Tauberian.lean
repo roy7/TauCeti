@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LSeries.Newman.Detour
-public import TauCeti.NumberTheory.LSeries.Newman.Semicircle
+import TauCeti.NumberTheory.LSeries.Newman.Semicircle
 import TauCeti.Analysis.Complex.ClosedHalfPlane
+import TauCeti.Analysis.LaplaceTransform.Truncated
 
 /-!
 # Newman's Tauberian theorem for bounded Laplace transforms

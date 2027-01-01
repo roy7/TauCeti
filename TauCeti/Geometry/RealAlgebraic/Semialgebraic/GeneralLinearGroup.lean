@@ -9,8 +9,14 @@ public import Mathlib.LinearAlgebra.Matrix.MvPolynomial
 public import Mathlib.Topology.Algebra.Group.Matrix
 import Mathlib.Analysis.Matrix.Normed
 import Mathlib.Topology.Instances.Matrix
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Components
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Components
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Topology.ConnectedComponents
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Subsets of `GL m ℝ` cut out by polynomial equations

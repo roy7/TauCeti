@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Gaussian.Harmonic
+import TauCeti.Analysis.SpecialFunctions.Gaussian.Harmonic
 import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
 import TauCeti.Analysis.SpecialFunctions.Gaussian.Moments
+public import TauCeti.Analysis.Distribution.SchwartzSpace.Gaussian
 
 /-!
 # The `L²` norm of the derivative of a Gaussian on `ℝ`

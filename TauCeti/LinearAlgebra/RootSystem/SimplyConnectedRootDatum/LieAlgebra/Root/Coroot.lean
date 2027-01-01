@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.System
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.CartanLattice
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.System
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.CartanLattice
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.Subgroup
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Torus.Coroot
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Torus.Coroot
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Weyl.Elementary
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.BigOperators.ZPow
 
 /-!
 # Coroot coordinates and rank-one words at every root

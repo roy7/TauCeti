@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Basic
+import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Basic
 public import Mathlib.Topology.LocallyConstant.Basic
 import TauCeti.Analysis.Contour.Winding.LocallyConstant
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
 
 /-!
 # Local constancy of winding numbers for absolutely continuous curves

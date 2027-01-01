@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.HilbertComplex
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.HilbertComplex
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjointMaximal
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Complex
 import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame
 import TauCeti.LinearAlgebra.LinearMap.HodgeDecomposition
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.HilbertComplex.Laplacian
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.CompactResolvent
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The smooth Hodge theory of an elliptic complex on a compact manifold

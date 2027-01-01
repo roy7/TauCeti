@@ -7,7 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.CategoryOfOperators.SymmetricMonoidal
 public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Fiber
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Pi
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Pi
 
 /-!
 # Fibers of the symmetric operator nerve

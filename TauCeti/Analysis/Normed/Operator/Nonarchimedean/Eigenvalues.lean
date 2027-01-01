@@ -5,8 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.CompletelyContinuous
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Spectrum
+import TauCeti.Analysis.Fredholm.CompletelyContinuous
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Spectrum
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.BaseChange
+import TauCeti.Analysis.Normed.Operator.RowCompact.BaseChange
+public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.BaseChange
+public import TauCeti.Analysis.Normed.Operator.RowCompact
+public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
+public import TauCeti.RingTheory.PowerSeries.EvalAt
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.RingTheory.Henselian
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # The Fredholm alternative and eigenvalues of row-compact operators

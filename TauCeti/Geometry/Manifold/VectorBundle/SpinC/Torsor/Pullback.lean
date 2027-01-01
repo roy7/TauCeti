@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Torsor
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Torsor
+import TauCeti.Geometry.Manifold.SmoothGoodCover.CircleBundle.Smoothing
+public import TauCeti.Geometry.Manifold.SmoothGoodCover.CircleBundle
+public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # `Spinᶜ` structures pulled back along a retraction

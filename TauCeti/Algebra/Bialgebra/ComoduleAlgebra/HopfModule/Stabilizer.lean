@@ -7,6 +7,7 @@ module
 
 public import Mathlib.RepresentationTheory.Intertwining
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule.Fiber
+import TauCeti.Algebra.Coalgebra.Comodule.EvalBaseChange
 
 /-!
 # The action of a stabilizer on the fibre of a relative Hopf module

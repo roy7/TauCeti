@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialF2.Character
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The mod-two cup product of inhomogeneous one-cochains

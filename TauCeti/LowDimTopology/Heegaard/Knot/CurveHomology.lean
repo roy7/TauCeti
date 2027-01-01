@@ -8,6 +8,7 @@ module
 public import TauCeti.LowDimTopology.Heegaard.AlexanderGrading
 public import TauCeti.LowDimTopology.Heegaard.CurveHomology
 import Mathlib.Algebra.Group.Subgroup.ZPowers.Lemmas
+public import Mathlib.Algebra.Exact.Basic
 
 /-!
 # The class `ε(x, y)` of a pair of generators in the knot complement

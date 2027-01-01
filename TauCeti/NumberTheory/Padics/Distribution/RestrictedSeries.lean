@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Distribution.AnalyticStage
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Coefficients
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Coefficients
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Eval
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Analytic stages as tuples of restricted series

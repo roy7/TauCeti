@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Basic.Complex.IZPow
+import TauCeti.Basic.Complex.IZPow
 public import TauCeti.Geometry.Hodge.WeilOperator
 public import TauCeti.Geometry.Symplectic.Complex.Projection
-public import TauCeti.LinearAlgebra.Eigenspace.Transport
+import TauCeti.LinearAlgebra.Eigenspace.Transport
 
 /-!
 # Effective Hodge structures of weight one

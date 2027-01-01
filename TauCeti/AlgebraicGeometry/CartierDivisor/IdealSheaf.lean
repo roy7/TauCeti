@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.Basic
-public import TauCeti.AlgebraicGeometry.CartierDivisor.Picard
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
+import TauCeti.AlgebraicGeometry.CartierDivisor.Picard
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.NonZeroDivisors
+public import TauCeti.AlgebraicGeometry.CartierDivisor.Representation
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Defs
 
 /-!
 # The ideal sheaf of an effective Cartier divisor

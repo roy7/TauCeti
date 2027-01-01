@@ -11,6 +11,7 @@ import TauCeti.Analysis.SpecificLimits.Cesaro.Density
 import TauCeti.Dynamics.Ergodic.InvariantProbabilities.Extreme
 import TauCeti.Dynamics.Ergodic.WeakMixing.Product
 import TauCeti.Dynamics.Ergodic.WeakMixing.Spectral
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Weak mixing of a map: correlations, products and iterates

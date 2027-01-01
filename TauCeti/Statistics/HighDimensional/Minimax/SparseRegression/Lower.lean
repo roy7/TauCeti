@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Statistics.Minimax.GaussianLocation
+import TauCeti.Statistics.Minimax.GaussianLocation
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.InformationTheory.Hamming
 import Mathlib.Analysis.Complex.ExponentialBounds
 import TauCeti.InformationTheory.Hamming
 import TauCeti.Statistics.HighDimensional.Minimax.SparseRegression.Packing
+public import Mathlib.Probability.Decision.Risk.Defs
+public import TauCeti.Probability.Distributions.Gaussian.Location
+import TauCeti.Statistics.HighDimensional.Toolkit.SparsePacking
 
 /-!
 # The minimax lower bound for sparse regression

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Six.SpecialLinear
-public import TauCeti.RepresentationTheory.Spin.HalfSpin.Standard
+import TauCeti.RepresentationTheory.Spin.HalfSpin.Standard
 import TauCeti.RepresentationTheory.Spin.Exceptional.Six.HalfSpinDual
+public import TauCeti.RepresentationTheory.ClassicalGroups.Restriction
 
 /-!
 # The standard half-spin modules in dimension six

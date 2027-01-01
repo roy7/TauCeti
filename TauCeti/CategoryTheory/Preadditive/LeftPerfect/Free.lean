@@ -7,9 +7,21 @@ module
 
 public import Mathlib.Order.OrderIsoNat
 public import TauCeti.CategoryTheory.Preadditive.LeftPerfect
-public import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.TNilpotent
-public import TauCeti.CategoryTheory.Preadditive.Radical.Free
-public import TauCeti.CategoryTheory.Preadditive.Semiperfect.Free
+import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.TNilpotent
+import TauCeti.CategoryTheory.Preadditive.Radical.Free
+import TauCeti.CategoryTheory.Preadditive.Semiperfect.Free
+import TauCeti.CategoryTheory.Linear.Free
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Bass
+import TauCeti.CategoryTheory.Functor.OfSequence
+public import Mathlib.Algebra.Category.ModuleCat.Adjunctions
+import Mathlib.RingTheory.FiniteLength
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Perfectness of the linearization of a preorder

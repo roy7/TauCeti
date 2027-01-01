@@ -5,7 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Weyl.Chamber
+import TauCeti.Geometry.Lie.Subgroup.Weyl.Chamber
+import TauCeti.Geometry.Lie.Subgroup.Torus.OrbitType
+public import TauCeti.Geometry.Lie.Subgroup.Weyl.Group
+public import TauCeti.Geometry.Convex.Cone.ClosedChamber
+public import TauCeti.Algebra.Lie.Coadjoint.Height
+import TauCeti.Geometry.Lie.Adjoint.Representation.Stabilizer
+import TauCeti.Geometry.Lie.Subgroup.Torus.Conjugacy
+public import TauCeti.Geometry.Lie.Subgroup.Torus
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
+public import Mathlib.RepresentationTheory.Stabilizer
 
 /-!
 # Stabilizer types of the adjoint action and the faces of a closed Weyl chamber

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.ExponentialDichotomy
-public import TauCeti.Analysis.ODE.LyapunovPerron.VectorField
+import TauCeti.Analysis.ODE.ExponentialDichotomy
+import TauCeti.Analysis.ODE.LyapunovPerron.VectorField
 import Mathlib.Analysis.Calculus.ContDiff.Basic
 import TauCeti.Analysis.Normed.Operator.Exponential
+public import TauCeti.Analysis.ODE.Linear
+public import Mathlib.Analysis.ODE.Basic
 
 /-!
 # Stable and unstable sets of three linear zeros

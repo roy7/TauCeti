@@ -8,7 +8,7 @@ module
 public import TauCeti.Geometry.Toric.Algebraic.Examples.AffineRay
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Divisor.ClassGroup
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Divisor.GradedCone
-public import TauCeti.Geometry.Toric.Algebraic.Fan.OppositeRays
+import TauCeti.Geometry.Toric.Algebraic.Fan.OppositeRays
 
 /-!
 # The fan of the projective line

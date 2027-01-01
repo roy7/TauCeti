@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Embedding.LinearYoneda
-public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Coordinates
-public import TauCeti.AlgebraicTopology.Singular.Twisted.QuotientCovering
-public import TauCeti.Topology.VectorBundle.Orientation.Cover.Quotient
+import TauCeti.Algebra.Homology.Embedding.LinearYoneda
+import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Coordinates
+import TauCeti.AlgebraicTopology.Singular.Twisted.QuotientCovering
+import TauCeti.Topology.VectorBundle.Orientation.Cover.Quotient
 public import TauCeti.Topology.VectorBundle.Orientation.Cover.SignRepresentation
-public import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.ChainMap
-public import TauCeti.Topology.VectorBundle.Thom.EquivariantCap
+import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.ChainMap
+import TauCeti.Topology.VectorBundle.Thom.EquivariantCap
 public import TauCeti.Topology.VectorBundle.Thom.Orientation.TwistedLift
 import TauCeti.Topology.VectorBundle.ModelFiber
+public import TauCeti.AlgebraicTopology.Singular.Twisted.EquivariantCap
 
 /-!
 # The Thom isomorphism with orientation-twisted coefficients over every ring

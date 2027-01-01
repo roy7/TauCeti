@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MvPolynomial.Degrees
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.FunctionField.Basic
+import TauCeti.Analysis.SpecialFunctions.Elliptic.FunctionField.Basic
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Order
 import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.AlgebraicRelation
 import TauCeti.Analysis.SpecialFunctions.Elliptic.FunctionField.Degree
+import TauCeti.Algebra.Module.ZLattice.Quotient
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The algebraic relation between two elliptic functions

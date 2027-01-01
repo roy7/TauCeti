@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.CircleMethod.RamanujanSum
-public import TauCeti.NumberTheory.EulerProduct.Summable
+import TauCeti.NumberTheory.EulerProduct.Summable
 public import Mathlib.Analysis.PSeries
 import TauCeti.Algebra.Order.BigOperators.OneSubOneDivSq
 import TauCeti.Topology.Algebra.InfiniteSum.NatInt

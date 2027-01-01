@@ -7,12 +7,16 @@ module
 
 public import TauCeti.LinearAlgebra.Finsupp.CoordinateInclusion
 public import TauCeti.NumberTheory.ModularForms.QExpansion.Gauge
-public import TauCeti.NumberTheory.ModularForms.QExpansion.Growth
-public import TauCeti.NumberTheory.ModularForms.QExpansion.PrincipalPart
+import TauCeti.NumberTheory.ModularForms.QExpansion.Growth
+import TauCeti.NumberTheory.ModularForms.QExpansion.PrincipalPart
 import TauCeti.Analysis.Complex.UpperHalfPlane.IdentityTheorem
 import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Growth
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import TauCeti.Analysis.Complex.Periodic.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Gauged principal parts of vector-valued weak forms on `SL₂(ℤ)`

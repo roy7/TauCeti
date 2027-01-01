@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.DirectedLandscape.AirySheet
 public import TauCeti.Topology.MetricSpace.DirectedMetric.ForwardPair
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The directed landscape and its one-point law

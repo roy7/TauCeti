@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Polygon.DoublePoint
-public import TauCeti.Topology.Instances.Matrix
+import TauCeti.Geometry.Polygon.DoublePoint
+import TauCeti.Topology.Instances.Matrix
 public import Mathlib.Topology.Instances.Sign
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
 public import Mathlib.Topology.Algebra.Group.Torsor
+public import TauCeti.Geometry.Polygon.RegularProjection
+public import TauCeti.Geometry.Polygon.Simple
 
 /-!
 # Stability of transverse polygon crossings

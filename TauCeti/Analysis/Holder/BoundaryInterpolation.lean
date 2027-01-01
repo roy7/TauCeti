@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.Interpolation
-public import TauCeti.Analysis.InnerProductSpace.Graph.Patch
+import TauCeti.Analysis.Holder.Interpolation
+import TauCeti.Analysis.InnerProductSpace.Graph.Patch
+public import Mathlib.Topology.MetricSpace.Holder
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.InnerProductSpace.Defs
 
 /-!
 # Interpolation inequalities up to the boundary of a domain

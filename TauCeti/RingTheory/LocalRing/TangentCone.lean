@@ -12,6 +12,9 @@ import TauCeti.RingTheory.Ideal.Cotangent.Basic
 import TauCeti.RingTheory.LocalRing.AssociatedGraded
 import TauCeti.RingTheory.LocalRing.Retraction
 import TauCeti.RingTheory.PowerSeries.AssociatedGraded
+import TauCeti.RingTheory.PowerSeries.Ideal
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.RingTheory.GradedAlgebra.DirectSum
 
 /-!
 # The rational points of the tangent cone of a local ring

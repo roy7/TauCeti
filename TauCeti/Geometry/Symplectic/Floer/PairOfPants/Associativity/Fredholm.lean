@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Fredholm
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Invariance
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.MapInvariance
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
 
 /-!
 # The Fredholm property and the index of the linearized operator along the associativity family

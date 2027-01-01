@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Adjunction.Additive
+import TauCeti.CategoryTheory.Adjunction.Additive
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.BimodAdjunction
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Opposite.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The bimodule tensor–Hom adjunction for right modules

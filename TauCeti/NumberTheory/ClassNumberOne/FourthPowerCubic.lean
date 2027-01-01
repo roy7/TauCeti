@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Cubic.RootSquaring
+import TauCeti.Algebra.Polynomial.Cubic.RootSquaring
 import Mathlib.Algebra.CubicDiscriminant
 import Mathlib.Algebra.Group.Int.Even
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Linarith
+public import TauCeti.RingTheory.Polynomial.Tschirnhaus
 
 /-!
 # Integer cubics whose fourth-power cubic is `X³ - γ X - 16`

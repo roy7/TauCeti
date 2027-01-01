@@ -15,6 +15,8 @@ import TauCeti.Probability.BrownianMotion.Version
 import TauCeti.Probability.Martingale.ContinuousStopping
 import TauCeti.Probability.Process.HittingTime
 import TauCeti.Probability.Process.HittingTime.Exit
+import TauCeti.Probability.Process.StoppedValue.Basic
+import TauCeti.Probability.Process.Stopping
 
 /-!
 # One-dimensional Brownian exit from bounded open intervals

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Determinant
-public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.HalfSpin
-public import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.HalfSpin
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.LinearAlgebra.Determinant.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Neg
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.HalfSpin
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Smooth half-spin representations of the Spinᶜ quotient

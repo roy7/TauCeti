@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
-public import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
+import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
@@ -14,6 +14,8 @@ import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.Analysis.Calculus.ContDiff.RestrictScalars
 import TauCeti.MeasureTheory.Integral.Bochner.Convergence
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
+import TauCeti.Analysis.Calculus.LineDeriv.Basic
 
 /-!
 # Weak conjugate Wirtinger derivatives

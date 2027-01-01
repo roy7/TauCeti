@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.UniversalMinimalFlow
-public import TauCeti.ModelTheory.AutGroup
-public import TauCeti.ModelTheory.Order
+import TauCeti.ModelTheory.AutGroup
+import TauCeti.ModelTheory.Order
 public import TauCeti.ModelTheory.Ramsey.Basic
 public import TauCeti.ModelTheory.Ramsey.OrderingProperty
 import Mathlib.Topology.Algebra.IsUniformGroup.DiscreteSubgroup
 import TauCeti.ModelTheory.Fraisse.AutGroup
 import TauCeti.ModelTheory.Ramsey.ExtremelyAmenable
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Universal minimal flows of automorphism groups

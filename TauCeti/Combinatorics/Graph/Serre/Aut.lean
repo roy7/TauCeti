@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Serre.Convex.Hull
-public import TauCeti.Combinatorics.Graph.Serre.Leaf
-public import TauCeti.Combinatorics.Graph.Serre.Iso
+import TauCeti.Combinatorics.Graph.Serre.Leaf
+import TauCeti.Combinatorics.Graph.Serre.Iso
 public import Mathlib.GroupTheory.GroupAction.Defs
 public import Mathlib.Algebra.Group.Action.Pointwise.Set.Basic
 public import Mathlib.Combinatorics.Quiver.Cast
 public import Mathlib.Data.ZMod.Basic
+public import TauCeti.Combinatorics.Graph.Serre.Degree
+public import TauCeti.Combinatorics.Graph.Serre.Dist
+import TauCeti.Combinatorics.Quiver.Symmetric
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # Automorphisms of Serre graphs

@@ -16,6 +16,7 @@ import Mathlib.Tactic.Ring
 import TauCeti.Combinatorics.SimpleGraph.Girth
 import TauCeti.Combinatorics.SimpleGraph.Metric
 import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Multiplicity
+import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
 
 /-!
 # Generalized quadrangles

@@ -12,8 +12,8 @@ public import Mathlib.RingTheory.Polynomial.GaussLemma
 public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 public import Mathlib.RingTheory.Polynomial.UniqueFactorization
 public import Mathlib.RingTheory.UniqueFactorizationDomain.Multiplicity
-public import TauCeti.Algebra.Polynomial.Lifts
-public import TauCeti.RingTheory.Polynomial.Resultant.Basic
+import TauCeti.Algebra.Polynomial.Lifts
+import TauCeti.RingTheory.Polynomial.Resultant.Basic
 
 /-!
 # Recognising a monic polynomial over a DVR by valuations of resultants

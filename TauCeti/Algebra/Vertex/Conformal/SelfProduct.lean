@@ -7,8 +7,11 @@ Authors: jcguu95
 module
 
 public import Mathlib.Algebra.Module.Rat
-public import TauCeti.Algebra.Vertex.Module.Identities
+import TauCeti.Algebra.Vertex.Module.Identities
 public import TauCeti.Algebra.Vertex.VertexOperatorAlgebra
+public import TauCeti.Algebra.Vertex.Module.Basic
+import TauCeti.RingTheory.Binomial
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Conformal self products and Virasoro relations

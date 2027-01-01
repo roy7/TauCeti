@@ -12,6 +12,14 @@ import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.IntervalCases
 import Mathlib.Tactic.Linarith
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Analysis.Polynomial.HasseDerivBound
+import TauCeti.Analysis.Matrix.PosSemidef.Basic
+import TauCeti.LinearAlgebra.Matrix.PosSemidef
+import TauCeti.LinearAlgebra.Matrix.AbsoluteValue
+import TauCeti.Algebra.BigOperators.Finset.Pairs
+import TauCeti.Data.Nat.Choose.Bounds
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # Worked determinant-size bounds

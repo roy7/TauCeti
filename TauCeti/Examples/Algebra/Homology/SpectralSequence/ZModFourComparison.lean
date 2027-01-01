@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralSequence.Convergence.Comparison
+import TauCeti.Algebra.Homology.SpectralSequence.Convergence.Comparison
 public import TauCeti.Algebra.Homology.SpectralSequence.FiniteConvergence
 public import TauCeti.Algebra.Homology.SpectralSequence.ZeroDifferentials
 public import TauCeti.Examples.CategoryTheory.Filtration.ZModFour
+public import TauCeti.Algebra.Homology.SpectralSequence.Convergence.Hom
 
 /-!
 # Check: the comparison theorem for finite filtrations, computed

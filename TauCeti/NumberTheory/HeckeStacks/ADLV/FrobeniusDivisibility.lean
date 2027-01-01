@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeStacks.ADLV.LeadingIndex
+import TauCeti.NumberTheory.HeckeStacks.ADLV.LeadingIndex
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.SuperbasicPhi
 import Mathlib.Order.Lattice.Nat
 import Mathlib.Tactic.FieldSimp

@@ -8,15 +8,17 @@ module
 public import Mathlib.Algebra.Category.Grp.Basic
 public import Mathlib.AlgebraicGeometry.Fiber
 public import Mathlib.CategoryTheory.Comma.Over.Pullback
-public import TauCeti.AlgebraicGeometry.LineBundle.Pullback
-public import TauCeti.AlgebraicGeometry.LineBundle.Class
+import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+import TauCeti.AlgebraicGeometry.LineBundle.Class
 public import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Identity
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Monoidal.Basic
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Identity
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Monoidal.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
-public import TauCeti.CategoryTheory.Monoidal.EqToHom
-public import TauCeti.CategoryTheory.Monoidal.Subcategory
+import TauCeti.CategoryTheory.Monoidal.EqToHom
+import TauCeti.CategoryTheory.Monoidal.Subcategory
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Section
+public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
+import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
 
 /-!
 # Functorial pullback of line bundles

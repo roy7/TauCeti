@@ -9,6 +9,9 @@ public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CocharacterClass.Gal
 public import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.Cocharacter
 public import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.Conjugation
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Galois points and bundled conjugacy classes of cocharacters

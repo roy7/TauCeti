@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference
+import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.Triangular
 import Mathlib.Algebra.Polynomial.Bivariate
 import Mathlib.LinearAlgebra.Charpoly.ToMatrix
@@ -15,6 +15,7 @@ import TauCeti.Algebra.Polynomial.Bivariate.AlgebraicIndependent
 import TauCeti.LinearAlgebra.End.Regular
 import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.BaseChange
 import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.PartialFractions
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Macdonald's difference operators commute

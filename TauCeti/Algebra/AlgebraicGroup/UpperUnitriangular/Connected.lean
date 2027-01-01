@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.UpperUnitriangular.Scheme
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Connected
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Connected
 import Mathlib.RingTheory.TensorProduct.MvPolynomial
+public import Mathlib.AlgebraicGeometry.Geometrically.Connected
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
 
 /-!
 # The upper-unitriangular group is geometrically connected

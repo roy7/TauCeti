@@ -8,6 +8,8 @@ module
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Hyperbolic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
 public import Mathlib.LinearAlgebra.Determinant
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Levi elements in hyperbolic coordinates

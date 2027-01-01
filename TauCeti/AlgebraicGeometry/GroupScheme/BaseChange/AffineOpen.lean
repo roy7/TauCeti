@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange.Coordinate
 public import TauCeti.AlgebraicGeometry.Modules.Algebra.Pushforward.Sections
 import TauCeti.AlgebraicGeometry.Scheme.Opens
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Coordinate Hopf algebras of a group scheme over the affine opens of its base

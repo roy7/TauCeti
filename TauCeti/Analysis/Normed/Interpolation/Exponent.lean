@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Interpolation.RealMethod.Basic
-public import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
+import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Secondary-exponent embeddings for the real method

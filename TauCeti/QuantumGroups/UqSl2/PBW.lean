@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantumInteger.Basic
-public import TauCeti.QuantumGroups.UqSl2.OreTower
+import TauCeti.QuantumGroups.UqSl2.OreTower
 
 import Mathlib.LinearAlgebra.Basis.SMul
-import Mathlib.RingTheory.AlgebraTower
+public import Mathlib.RingTheory.AlgebraTower
 import Mathlib.Tactic
 import TauCeti.QuantumGroups.UqSl2.Commutator
 import TauCeti.QuantumGroups.UqSl2.Rescale
+public import TauCeti.QuantumGroups.UqSl2.Basic
+public import Mathlib.LinearAlgebra.DFinsupp
 
 /-!
 # A PBW basis of `U_q(sl₂)`

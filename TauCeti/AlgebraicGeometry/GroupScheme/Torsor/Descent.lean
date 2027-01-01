@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Descent.Fpqc
-public import TauCeti.AlgebraicGeometry.Descent.MorphismProperty
-public import TauCeti.AlgebraicGeometry.GroupScheme.Torsor
-public import TauCeti.CategoryTheory.EffectiveEpi.ModObj
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Action
+import TauCeti.AlgebraicGeometry.Descent.Fpqc
+import TauCeti.AlgebraicGeometry.Descent.MorphismProperty
+import TauCeti.AlgebraicGeometry.GroupScheme.Torsor
+import TauCeti.CategoryTheory.EffectiveEpi.ModObj
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Action
 import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
+public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.DescentDatum.Tensor
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.GrpObj
+public import TauCeti.AlgebraicGeometry.Morphisms.FpqcCover
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Descent
+import TauCeti.CategoryTheory.Sites.Over.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Effective fpqc descent of actions and torsors

@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.ContinuationPotential
-public import TauCeti.Analysis.Calculus.Morse.MorseSmale.ParametricSection
+import TauCeti.Analysis.Calculus.Morse.MorseSmale.ParametricSection
 public import TauCeti.Analysis.Calculus.Morse.MorseSmale.PotentialVariation
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import TauCeti.Analysis.Calculus.FDeriv.Perturbation
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.LinearAlgebra.Submodule.Quotient
+import TauCeti.Analysis.Calculus.Morse.Fredholm
+public import TauCeti.Analysis.Sobolev.GraphStep.ZeroAtInfty
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Slab potential variations make continuation trajectories transverse

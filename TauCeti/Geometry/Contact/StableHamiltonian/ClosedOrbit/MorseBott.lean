@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Dynamics.FixedPoints.Topology
 public import TauCeti.Geometry.Contact.ClosedOrbit.Basic
-public import TauCeti.Geometry.Contact.StableHamiltonian.ClosedOrbit.Basic
+import TauCeti.Geometry.Contact.StableHamiltonian.ClosedOrbit.Basic
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 public import TauCeti.Topology.Connected.ComponentFamily
+import TauCeti.Geometry.Manifold.Flow.Monodromy
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Morse–Bott periodic data of a stable Hamiltonian structure

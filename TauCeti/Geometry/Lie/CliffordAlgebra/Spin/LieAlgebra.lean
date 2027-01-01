@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.LocalDiffeomorph
+import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.LocalDiffeomorph
 public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Manifold
 
 /-!

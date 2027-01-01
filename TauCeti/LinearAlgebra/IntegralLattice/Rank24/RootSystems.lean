@@ -7,7 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.ComponentList
 public import TauCeti.LinearAlgebra.RootSystem.NumberOfRoots
-import Mathlib.Tactic.DeriveFintype
+public import Mathlib.Tactic.DeriveFintype
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The 23 rootful rank-24 component lists

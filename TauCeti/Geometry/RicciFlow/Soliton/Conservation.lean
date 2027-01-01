@@ -6,12 +6,16 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.Soliton.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Bochner.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Bochner.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.NormSq
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.ContractedBianchi
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.ContractedBianchi
 import TauCeti.Geometry.Manifold.MFDeriv.Constancy
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci.Derivative
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Hessian
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SecondCovariantDerivative
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Conservation and normalization for gradient Ricci solitons

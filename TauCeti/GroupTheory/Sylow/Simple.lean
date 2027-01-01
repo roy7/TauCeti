@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Sylow.Basic
-public import TauCeti.GroupTheory.Subgroup.Simple
+import TauCeti.GroupTheory.Sylow.Basic
+import TauCeti.GroupTheory.Subgroup.Simple
+public import Mathlib.GroupTheory.Sylow
 
 /-!
 # Sylow-local certificates for simplicity

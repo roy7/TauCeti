@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Determinant
+import TauCeti.Topology.VectorBundle.Determinant
 public import TauCeti.Topology.VectorBundle.Determinant.Trivial
-public import TauCeti.Topology.VectorBundle.TensorProduct.Operations
+import TauCeti.Topology.VectorBundle.TensorProduct.Operations
 public import TauCeti.LinearAlgebra.Determinant.DirectSum
 public import TauCeti.Topology.VectorBundle.Trivialization
-public import TauCeti.Topology.Algebra.Module.Equiv.Prod
+import TauCeti.Topology.Algebra.Module.Equiv.Prod
+import TauCeti.Topology.VectorBundle.Hom
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The determinant line of a product of vector bundles

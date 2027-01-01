@@ -12,6 +12,7 @@ public import Mathlib.Topology.Compactness.SigmaCompact
 public import Mathlib.Topology.Metrizable.Basic
 import TauCeti.Topology.Compactness.SigmaCompact
 import TauCeti.Topology.Metrizable.Diagonal
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The fine topology on a group acting by homeomorphisms

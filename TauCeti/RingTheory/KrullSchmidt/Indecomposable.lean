@@ -8,11 +8,12 @@ module
 public import Mathlib.RingTheory.FiniteLength
 public import Mathlib.RingTheory.Nilpotent.Basic
 public import Mathlib.RingTheory.SimpleModule.Basic
-public import TauCeti.LinearAlgebra.End.Basic
+import TauCeti.LinearAlgebra.End.Basic
 public import TauCeti.Order.Superfluous
-public import TauCeti.RingTheory.LocalRing.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 import TauCeti.Algebra.Module.Submodule.Superfluous
+public import Mathlib.RingTheory.LocalRing.Defs
 
 /-!
 # Indecomposable modules and Fitting's lemma

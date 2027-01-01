@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Cluster.BasedChart.Basic
 public import TauCeti.Algebra.Cluster.ExchangeData.Numerator
 public import TauCeti.Algebra.Cluster.ExchangeMatrix.Compatibility
 public import Mathlib.LinearAlgebra.Finsupp.VectorSpace
+import TauCeti.LinearAlgebra.Matrix.BilinearForm
 
 /-!
 # Compatible seeds and exchange elements

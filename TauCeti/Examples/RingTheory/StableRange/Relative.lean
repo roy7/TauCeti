@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.StableRange.Relative
+import TauCeti.LinearAlgebra.Unimodular
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Examples of relative unimodular vectors

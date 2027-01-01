@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.Height.House
 public import TauCeti.NumberTheory.WeilNumber.Mixed
 
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
+import TauCeti.LinearAlgebra.Charpoly.Roots
 
 /-!
 # Integral Weil numbers

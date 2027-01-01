@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.PadicNumbers
-public import TauCeti.FieldTheory.SquareClassGroup.Real
+import TauCeti.FieldTheory.SquareClassGroup.Real
 import TauCeti.NumberTheory.LocalField.Padic
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.Squares
+public import TauCeti.FieldTheory.SquareClassGroup.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Algebra.Squarefree.Basic
 
 /-!
 # The local Kummer image of the congruent-number curves

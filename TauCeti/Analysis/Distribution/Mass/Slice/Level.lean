@@ -11,6 +11,7 @@ import TauCeti.Analysis.Distribution.Mass.Polar.Restriction
 import TauCeti.Analysis.Normed.Module.Alternating.SecondCountable
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Analysis.Distribution.TestFunction.SmulLeft
 
 /-!
 # Integrating slices over the level

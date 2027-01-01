@@ -5,11 +5,13 @@ Authors: Bora Basa
 -/
 module
 
-public import TauCeti.Analysis.VonNeumannAlgebra.Modular.StandardOrbit
+import TauCeti.Analysis.VonNeumannAlgebra.Modular.StandardOrbit
 import TauCeti.Analysis.VonNeumannAlgebra.Modular.Separation
 public import TauCeti.Analysis.InnerProductSpace.Projection.Complex.Basic
 import TauCeti.Analysis.VonNeumannAlgebra.Basic
 import TauCeti.Algebra.Group.Semiconj
+public import TauCeti.Analysis.VonNeumannAlgebra.SelfAdjointOrbit
+public import TauCeti.Analysis.VonNeumannAlgebra.Cyclic
 
 /-!
 # The bounded projection relation for a separating vector

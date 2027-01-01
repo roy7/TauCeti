@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.MovingEnds
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Asymptotic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.MovingEnds
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Asymptotic
 import TauCeti.Topology.Separation.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The energy identity along the associativity family

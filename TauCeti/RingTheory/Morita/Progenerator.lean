@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Equivalence
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Morita
+import TauCeti.Algebra.Category.FGModuleCat.Equivalence
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.Morita
 public import TauCeti.Algebra.Module.Generator
-public import TauCeti.RingTheory.Idempotents.Corner.Retract
-public import TauCeti.RingTheory.Morita.Corner.Basic
+import TauCeti.RingTheory.Idempotents.Corner.Retract
+import TauCeti.RingTheory.Morita.Corner.Basic
 
 import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 import TauCeti.LinearAlgebra.Pi.Retract
+public import Mathlib.RingTheory.Morita.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Projective
+public import Mathlib.Algebra.Category.FGModuleCat.Basic
 
 /-!
 # Morita equivalence through progenerators

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.UnitNorm
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.UnitNorm
 public import TauCeti.LinearAlgebra.IntegralLattice.RankOne.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Even.Basic
 import TauCeti.LinearAlgebra.BilinearForm.LinearIndependent
 import TauCeti.LinearAlgebra.BilinearForm.Modular
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Isometry
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Splitting
+public import TauCeti.LinearAlgebra.IntegralLattice.Rationalization
+public import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Splitting a unimodular lattice at an isotropic vector

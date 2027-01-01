@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Differential.Support.Basic
+import TauCeti.KnotTheory.Grid.Differential.Support.Basic
 import Mathlib.Algebra.BigOperators.Finsupp.Basic
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Finsupp.Basic
 import Mathlib.Data.Finsupp.SMulWithZero
 import Mathlib.Data.Nat.Choose.Basic
+public import TauCeti.KnotTheory.Grid.Chain.Basic
 
 /-!
 # Cardinality bounds for the fully blocked grid differential support

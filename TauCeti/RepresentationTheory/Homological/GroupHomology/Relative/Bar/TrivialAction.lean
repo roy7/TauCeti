@@ -10,6 +10,10 @@ public import TauCeti.RepresentationTheory.Homological.GroupHomology.Relative.Ba
 public import TauCeti.RepresentationTheory.Tensor.Tower
 
 import TauCeti.RepresentationTheory.Coinvariants
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Relative `H₁` with trivial action

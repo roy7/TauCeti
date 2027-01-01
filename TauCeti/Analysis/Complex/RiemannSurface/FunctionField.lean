@@ -11,6 +11,8 @@ import Mathlib.Geometry.Manifold.Complex
 import TauCeti.Analysis.Complex.RiemannSurface.LocalNormalForm
 import TauCeti.Topology.OpenPartialHomeomorph.Continuity
 import TauCeti.Geometry.Manifold.Complex.Analytic
+public import Mathlib.Order.Filter.Germ.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The field of meromorphic functions on a connected Riemann surface

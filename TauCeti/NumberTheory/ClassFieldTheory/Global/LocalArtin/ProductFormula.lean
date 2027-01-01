@@ -5,7 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Compatibility
+import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Compatibility
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.FinitePlace
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.InfinitePlace
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.Reciprocity
+import TauCeti.NumberTheory.NumberField.Discriminant.RamifiedSupport.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Algebra.BigOperators.Finprod
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The product of local Artin symbols

@@ -12,6 +12,7 @@ public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.RegularValue.Open
 import TauCeti.Geometry.Manifold.MFDeriv.Coordinates
 import TauCeti.Analysis.Normed.Module.Orientation
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Pulling back orientations

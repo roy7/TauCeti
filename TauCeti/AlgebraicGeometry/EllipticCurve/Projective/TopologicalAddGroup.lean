@@ -10,6 +10,10 @@ public import Mathlib.Topology.Instances.Matrix
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.Point
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.Topology
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.AdditionLaw.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The group of projective Weierstrass points is a topological group

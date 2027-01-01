@@ -5,9 +5,10 @@ Authors: Tau Ceti
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.L0.Convergence
+import TauCeti.MeasureTheory.Function.L0.Convergence
 import TauCeti.MeasureTheory.OuterMeasure.BorelCantelli
 import Mathlib.Analysis.SpecificLimits.Basic
+public import TauCeti.MeasureTheory.Function.L0.Basic
 
 /-!
 # Completeness of convergence in measure

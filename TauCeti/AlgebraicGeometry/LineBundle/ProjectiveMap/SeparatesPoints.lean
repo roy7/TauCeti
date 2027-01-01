@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.HomogeneousCoordinates
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.HomogeneousCoordinates
+public import TauCeti.AlgebraicGeometry.LineBundle.HomogeneousCoordinates
+public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Sections that separate the points of a scheme over a base

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Discriminant.Basic
-public import TauCeti.NumberTheory.EffectiveBounds.SimpleGenerators
+import TauCeti.NumberTheory.EffectiveBounds.SimpleGenerators
 
 /-!
 # An explicit count of number fields of bounded discriminant

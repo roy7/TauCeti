@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Diagonal
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Cutoff
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.SpectrumParts
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Cutoff
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SpectrumParts
 public import TauCeti.Analysis.Normed.Operator.LinearPMap.EssentialSpectrum
 import Mathlib.Topology.DiscreteSubset
 import Mathlib.Topology.Perfect
 import TauCeti.Order.Northcott.Comparison
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+public import Mathlib.Order.Northcott
 
 /-!
 # Spectrum and resolvent of diagonal operators

@@ -7,12 +7,20 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Extend
 public import TauCeti.Analysis.Holder.UniformContinuous
-public import TauCeti.Analysis.PDE.Parabolic.Holder.PositiveTime.Basic
+import TauCeti.Analysis.PDE.Parabolic.Holder.PositiveTime.Basic
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Solvability
 import TauCeti.Analysis.Normed.Group.Submodule
 import TauCeti.Analysis.PDE.HeatKernel.UniformContinuous
 import TauCeti.Analysis.PDE.Parabolic.Holder.InitialTrace
 import TauCeti.Topology.MetricSpace.Equicontinuity
+import TauCeti.Analysis.PDE.Parabolic.Holder.CauchyProblem
+import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.WholeSpace
+import TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.Basic
+import TauCeti.Analysis.Holder.Coefficient
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Parabolic Cauchy and terminal-value problems with bounded uniformly continuous data

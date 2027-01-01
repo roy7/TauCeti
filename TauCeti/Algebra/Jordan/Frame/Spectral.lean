@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Jordan.Frame.Basic
 import TauCeti.Algebra.Group.Action.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Spectral expansions in a Jordan frame

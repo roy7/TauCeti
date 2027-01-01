@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.AlgebraicSet.Irreducible
+import TauCeti.RingTheory.MvPolynomial.AlgebraicSet.Irreducible
 import TauCeti.RingTheory.MvPolynomial.AlgebraicSet.Group
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
+public import TauCeti.RingTheory.MvPolynomial.AlgebraicSet
 
 /-!
 # An algebraic subgroup from irreducible sets

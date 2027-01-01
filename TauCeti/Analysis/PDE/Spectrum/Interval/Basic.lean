@@ -6,13 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
-public import TauCeti.Analysis.Fourier.SineCosineSeries
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
-public import TauCeti.Analysis.PDE.ClassicalSolution
+import TauCeti.Analysis.Fourier.SineCosineSeries
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import TauCeti.Analysis.PDE.ClassicalSolution
 public import TauCeti.Analysis.PDE.IntervalDomain
-public import TauCeti.Analysis.PDE.Spectrum.Basic
+import TauCeti.Analysis.PDE.Spectrum.Basic
 public import TauCeti.Analysis.PDE.Spectrum.Operator.Mixed
-public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
+import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
@@ -25,6 +25,9 @@ import TauCeti.Analysis.Sobolev.LipschitzDomain.RellichKondrachov
 import TauCeti.Analysis.Sobolev.W1p.Interval.AbsolutelyContinuous
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
 import TauCeti.Analysis.PDE.Neumann.SecondEigenvalue
+import TauCeti.Analysis.PDE.DirichletProblem.Poincare
+import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 
 /-!
 # The Dirichlet, Neumann and mixed eigenvalues of `-Δ` on an interval

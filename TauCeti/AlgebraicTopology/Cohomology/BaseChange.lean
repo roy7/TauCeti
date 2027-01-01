@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.RestrictScalars
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Change of the coefficient ring in singular cohomology

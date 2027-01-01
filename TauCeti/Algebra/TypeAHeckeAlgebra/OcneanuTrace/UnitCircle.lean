@@ -18,6 +18,9 @@ import TauCeti.Algebra.TypeAHeckeAlgebra.WenzlParam.SineFactor
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
 import TauCeti.Analysis.StarAlgebra.GNS.Basic
+import TauCeti.Algebra.TypeAHeckeAlgebra.WenzlParam.Analytic
+import TauCeti.Algebra.Star.Unitary.Basic
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Positive Markov traces at unit-circle parameters: necessity

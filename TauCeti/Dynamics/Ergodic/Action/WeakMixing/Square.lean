@@ -9,6 +9,8 @@ public import TauCeti.Dynamics.Ergodic.Action.WeakMixing.Basic
 public import Mathlib.MeasureTheory.Group.Action
 import TauCeti.Analysis.SpecificLimits.Cesaro.Integral
 import TauCeti.Dynamics.Ergodic.Action.Koopman
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Weak mixing with squared residuals

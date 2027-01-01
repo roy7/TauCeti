@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Multiplier.Basic
-public import TauCeti.Analysis.Fourier.Multiplier.Extension
-public import TauCeti.Analysis.Fourier.Multiplier.Duality
+import TauCeti.Analysis.Fourier.Multiplier.Extension
+import TauCeti.Analysis.Fourier.Multiplier.Duality
 import TauCeti.Analysis.Distribution.SchwartzSpace.Lp
 import TauCeti.MeasureTheory.Integral.Bochner.OperatorField
 import TauCeti.Analysis.Fourier.Multiplier.OperatorNorm
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
+public import TauCeti.MeasureTheory.Function.Holder
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Fourier multipliers on the embedded dual Bochner space

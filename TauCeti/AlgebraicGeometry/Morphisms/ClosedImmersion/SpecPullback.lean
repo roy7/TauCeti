@@ -9,6 +9,7 @@ public import Mathlib.AlgebraicGeometry.Pullbacks
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Base change of affine schemes along a surjective ring map

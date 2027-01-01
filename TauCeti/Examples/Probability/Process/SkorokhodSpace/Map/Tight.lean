@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.Probability.Process.SkorokhodSpace.Tight
+import TauCeti.Examples.Probability.Process.SkorokhodSpace.Tight
 import TauCeti.MeasureTheory.Measure.Tight.Basic
 import TauCeti.Probability.Process.SkorokhodSpace.Map.Tight
+public import TauCeti.Examples.Probability.Process.SkorokhodSpace.FiniteDimensional
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Checks: tightness through test functions

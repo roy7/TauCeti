@@ -6,11 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Canonical.Solution
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.ProjectedCurvature
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Twist
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.ProjectedCurvature
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Twist
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Twist
 import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Twist.Curvature
 import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Twist
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Twist.Determinant
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Twist.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Determinant
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SmoothCanonicalSpinor
+public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Spinor
+public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Clifford.Projection
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Taubes's projected Seiberg–Witten equations on `s_ω ⊗ E`

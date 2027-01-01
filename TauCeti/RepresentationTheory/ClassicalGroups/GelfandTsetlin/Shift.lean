@@ -7,6 +7,12 @@ module
 
 public import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.AddMonoid
 public import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Tableau
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Determinant shifts of Gelfand-Tsetlin patterns

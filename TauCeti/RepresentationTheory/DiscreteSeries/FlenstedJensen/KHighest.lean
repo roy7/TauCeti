@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.GeneralLinear.KHighest
+import TauCeti.Algebra.Lie.GeneralLinear.KHighest
 public import TauCeti.RepresentationTheory.DiscreteSeries.FlenstedJensen.Casimir
 import TauCeti.Analysis.Calculus.RightLineDeriv.PrincipalMinorProd
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.CompactPart
+import TauCeti.RepresentationTheory.DiscreteSeries.RightDeriv
+import TauCeti.RepresentationTheory.DiscreteSeries.FlenstedJensen.Splitting
+import TauCeti.Algebra.Ring.Int.Units
 
 /-!
 # The highest weight of Flensted-Jensen's function

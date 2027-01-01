@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.Action.ComponentKernel.Equivariance
+import TauCeti.Dynamics.Ergodic.Action.ComponentKernel.Equivariance
 public import TauCeti.MeasureTheory.Group.TranslationStabilizer
 import TauCeti.Topology.Algebra.Group.Subgroup
 import Mathlib.MeasureTheory.Measure.Haar.Basic
+public import TauCeti.Dynamics.Ergodic.Action.ComponentKernel
+import TauCeti.Topology.Algebra.Group.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Component probabilities at points related by a normalizer

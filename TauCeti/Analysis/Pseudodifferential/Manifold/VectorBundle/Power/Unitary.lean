@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Constructions
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Conj
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Constructions
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power
+import TauCeti.Topology.Algebra.Module.LinearPMap.Conj
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Transporting the realization of an operator along a unitary

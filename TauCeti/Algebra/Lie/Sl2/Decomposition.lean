@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.Classification
-public import TauCeti.Algebra.Lie.Sl2.CompleteReducibility
+import TauCeti.Algebra.Lie.Sl2.Classification
+import TauCeti.Algebra.Lie.Sl2.CompleteReducibility
 -- Non-public: `TauCeti.exists_isInternal_isIrreducible` and
 -- `TauCeti.finrank_eq_sum_finrank_of_isInternal` appear only inside proofs, never in the type of
 -- an exported declaration.
 import TauCeti.Algebra.Lie.Submodule.Decomposition
 import TauCeti.LinearAlgebra.Dimension.DirectSum
+public import TauCeti.Algebra.Lie.Sl2.Standard
 
 /-!
 # Every finite-dimensional `sl₂`-module is a direct sum of the `V(n)`

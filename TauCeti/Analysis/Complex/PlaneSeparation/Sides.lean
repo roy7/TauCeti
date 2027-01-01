@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Analysis.Complex.PlaneSeparation.Inside
+import TauCeti.Analysis.Complex.PlaneSeparation.Inside
 public import TauCeti.Topology.JordanCurve.Sides
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.LinearAlgebra.Complex.Finrank
+import TauCeti.Analysis.Normed.Module.FilledHull
+public import TauCeti.Topology.FilledHull
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The plane has Jordan separation

@@ -14,6 +14,8 @@ import TauCeti.Analysis.Fourier.AddCircle
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.ExpForm
 import TauCeti.Topology.Circle.AddCircle
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Cotangent.HalfAngle
+import TauCeti.Analysis.Complex.Poisson.Integral
+import TauCeti.Analysis.Complex.Poisson.Basic
 
 /-!
 # The conjugate Poisson kernel of the disc

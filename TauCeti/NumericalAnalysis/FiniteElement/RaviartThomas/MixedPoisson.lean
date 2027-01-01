@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumericalAnalysis.FiniteElement.BrokenPolynomial.Lp
 public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Space
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exact divergence in the mixed Poisson method

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberProduct.Submersion
-public import TauCeti.Geometry.Manifold.Sard.Basic
+import TauCeti.Geometry.Manifold.FiberProduct.Submersion
+import TauCeti.Geometry.Manifold.Sard.Basic
 import Mathlib.Topology.Category.TopCat.Limits.Pullbacks
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
@@ -15,6 +15,10 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.LinearAlgebra.Dimension.LinearMap
 import TauCeti.LinearAlgebra.Submodule.FiberProduct
+public import TauCeti.Geometry.Manifold.FiberProduct.Manifold
+public import TauCeti.Geometry.Manifold.Measure
+public import TauCeti.Geometry.Manifold.RegularValue
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Parametric transversality

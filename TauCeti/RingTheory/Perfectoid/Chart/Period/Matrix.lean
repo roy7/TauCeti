@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
+import TauCeti.NumberTheory.Padics.Complex.GaloisAction
 public import TauCeti.RingTheory.Perfectoid.AMax.Action
 public import TauCeti.RingTheory.Perfectoid.Chart.BMaxPlus
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.PadicComplex
@@ -20,6 +20,15 @@ import TauCeti.LinearAlgebra.Matrix.Nonsingular.Basic
 import TauCeti.RingTheory.Perfectoid.Ainf
 import TauCeti.RingTheory.Perfectoid.AMax.PeriodDescent
 import TauCeti.RingTheory.Regular.Pair
+import TauCeti.RingTheory.Perfectoid.AMax.Contraction
+import TauCeti.RingTheory.Perfectoid.AMax.Reduction
+import TauCeti.RingTheory.Perfectoid.Cyclotomic.Regular
+import TauCeti.RingTheory.Perfectoid.Untilt
+import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
+import TauCeti.RingTheory.WittVector.Units
+import TauCeti.Topology.Algebra.Valued.NormedValued
+import TauCeti.RingTheory.AdicCompletion.Finite
+import TauCeti.RingTheory.AdicCompletion.Pi
 
 /-!
 # Period matrices over a chart and their bases

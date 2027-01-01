@@ -9,6 +9,7 @@ public import TauCeti.Analysis.InnerProductSpace.LinearPMap.BoundedTransform
 public import TauCeti.NoncommutativeGeometry.FredholmModule.Basic
 public import TauCeti.NoncommutativeGeometry.SpectralTriple.Basic
 import TauCeti.Algebra.Ring.Commute
+import TauCeti.Analysis.Normed.Operator.Compact.Basic
 
 /-!
 # The bounded transform of a spectral triple

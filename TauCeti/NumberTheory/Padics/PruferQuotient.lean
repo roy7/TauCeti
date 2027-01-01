@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.Padics.RatCast
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.Algebra.Group.Primary.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The primary rational circle as a p-adic quotient

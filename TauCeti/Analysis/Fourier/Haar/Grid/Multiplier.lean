@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Haar.Grid.Shift
-public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.UMD
+import TauCeti.Analysis.Fourier.Haar.Grid.Shift
+import TauCeti.MeasureTheory.Function.Lp.HaarBasis.UMD
 import TauCeti.MeasureTheory.Constructions.UnitInterval.Affine
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
 import TauCeti.MeasureTheory.Measure.Lebesgue.AffineLine
+public import TauCeti.Analysis.Fourier.Haar.Grid.Average
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Contractive multipliers of even Haar convolutions

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Sequence.Cochain
-public import TauCeti.CategoryTheory.Monoidal.Tor.Basic
+import TauCeti.CategoryTheory.Monoidal.Tor.Basic
 import TauCeti.Algebra.Homology.Single.MapBifunctor
 
 /-!

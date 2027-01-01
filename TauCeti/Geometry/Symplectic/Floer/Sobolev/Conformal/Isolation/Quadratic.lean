@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
-public import TauCeti.Analysis.Sobolev.Conformal.W1p
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+import TauCeti.Analysis.Sobolev.Conformal.W1p
 import TauCeti.Geometry.Symplectic.Floer.QuadraticEstimate
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
+public import TauCeti.Analysis.Sobolev.Conformal
 
 /-!
 # The quadratic estimate for Floer solutions on a compact set

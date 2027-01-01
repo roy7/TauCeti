@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.AlgebraicK1
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.AlgebraicK1
 import Mathlib.Data.Matrix.ColumnRowPartitioned
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable
 
 /-!
 # The Eilenberg swindle for algebraic `K₁`

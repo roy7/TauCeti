@@ -8,6 +8,8 @@ module
 public import TauCeti.Combinatorics.CombinatorialMap.Relabelling
 import TauCeti.GroupTheory.Perm.Subgroup
 import TauCeti.SetTheory.Cardinal.Finite
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Rooted and pointed classes of combinatorial maps

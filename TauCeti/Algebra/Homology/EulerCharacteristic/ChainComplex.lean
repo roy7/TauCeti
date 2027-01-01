@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.EulerCharacteristic
-public import TauCeti.Algebra.Category.ModuleCat.Finrank
-public import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
+import TauCeti.Algebra.Category.ModuleCat.Finrank
+import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
 import TauCeti.Algebra.Homology.EulerCharacteristic.Finite
 import TauCeti.Algebra.Homology.ModuleCat.Finrank
 import TauCeti.Algebra.Homology.ModuleCat.QuasiIso
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+public import Mathlib.LinearAlgebra.Dimension.RankNullity
 
 /-!
 # Euler--Poincaré for chain complexes of vector spaces indexed by `ℕ`

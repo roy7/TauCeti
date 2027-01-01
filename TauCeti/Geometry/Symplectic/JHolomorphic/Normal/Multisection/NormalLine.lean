@@ -5,8 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Multisection.Unbranched
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Vanishing
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Multisection.Unbranched
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Vanishing
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Multisection.RootMultigraph
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Multisection.Compact
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Operator
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Pullback.Operator
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Closed curves in the normal line of an embedded curve

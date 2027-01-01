@@ -8,7 +8,8 @@ module
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 public import Mathlib.Topology.Algebra.Constructions
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
-public import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Topology.Algebra.PointTopology.Group
+public import TauCeti.Topology.Algebra.PointTopology.Basic
 
 /-!
 # The point topology on the additive group

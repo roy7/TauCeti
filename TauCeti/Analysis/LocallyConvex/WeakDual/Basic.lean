@@ -9,7 +9,7 @@ public import Mathlib.Analysis.LocallyConvex.WeakDual
 public import Mathlib.Analysis.Normed.Module.WeakDual
 public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.Topology.Algebra.Module.Spaces.ContinuousLinearMap
-public import TauCeti.Topology.Algebra.Module.Spaces.WeakDual
+import TauCeti.Topology.Algebra.Module.Spaces.WeakDual
 
 /-!
 # Weak-star continuity and the real structure on a weak dual

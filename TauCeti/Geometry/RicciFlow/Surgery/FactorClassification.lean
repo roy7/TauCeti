@@ -5,13 +5,18 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ConnectedSum.SimplyConnected
-public import TauCeti.Geometry.Manifold.Quotient.SimplyConnected
-public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
-public import TauCeti.Topology.Homotopy.SerreFibration.TotalSpace
-public import TauCeti.AlgebraicTopology.UniversalCover.Circle.NotSimplyConnected
+import TauCeti.Geometry.Manifold.ConnectedSum.SimplyConnected
+import TauCeti.Geometry.Manifold.Quotient.SimplyConnected
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import TauCeti.Topology.Homotopy.SerreFibration.TotalSpace
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.NotSimplyConnected
 import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
 import TauCeti.Geometry.Sphere.Connected
+public import TauCeti.Geometry.Manifold.ConnectedSum.Prime
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+import Mathlib.Analysis.SpecialFunctions.Complex.Circle
+public import Mathlib.Topology.GDelta.MetrizableSpace
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Classification of simply connected surgery factors

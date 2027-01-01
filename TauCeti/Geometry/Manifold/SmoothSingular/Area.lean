@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.MinimalGenus
-public import TauCeti.Geometry.Manifold.SmoothSingular.FundamentalClass
+import TauCeti.Geometry.Manifold.SmoothSingular.FundamentalClass
+public import TauCeti.Geometry.Manifold.SmoothSingular.Period
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import TauCeti.AlgebraicTopology.Singular.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Area of a two-dimensional homology class

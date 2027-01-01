@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import TauCeti.NumericalAnalysis.BackwardError.Cholesky.Basic
-public import TauCeti.NumericalAnalysis.BackwardError.LU.Basic
+import TauCeti.NumericalAnalysis.BackwardError.LU.Basic
 public import TauCeti.NumericalAnalysis.BackwardError.Triangular
 import TauCeti.Analysis.Matrix.Frobenius
 import TauCeti.Data.Matrix.Mul

@@ -6,12 +6,17 @@ Authors: Riccardo Brasca
 module
 
 public import TauCeti.Geometry.MeasureTheory.Varifold.Stationary
-public import TauCeti.Analysis.Calculus.Gradient
+import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Distribution.TestFunction.Divergence
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
 import TauCeti.Analysis.InnerProductSpace.Trace.Projection
 import TauCeti.Geometry.MeasureTheory.Varifold.Euclidean
 import TauCeti.LinearAlgebra.Basis.Basic
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+import Mathlib.Analysis.Calculus.FDeriv.Pow
 
 /-!
 # Tilt Caccioppoli inequality for Euclidean varifolds

@@ -7,11 +7,13 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.Analytic
 public import TauCeti.Analysis.CStarAlgebra.Action.Hom
-public import TauCeti.Analysis.CStarAlgebra.PositiveLinearFunctional.Basic
+import TauCeti.Analysis.CStarAlgebra.PositiveLinearFunctional.Basic
 import Mathlib.Analysis.Complex.Liouville
 import Mathlib.Analysis.Complex.PhragmenLindelof
 import TauCeti.Analysis.CStarAlgebra.Action.GaussianSmearing
 import TauCeti.Analysis.Complex.Conformal.Reflection.Principle
+public import Mathlib.Analysis.CStarAlgebra.PositiveLinearMap
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # KMS states of C⋆-algebra dynamics

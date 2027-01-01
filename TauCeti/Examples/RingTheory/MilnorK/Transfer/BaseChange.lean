@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.PadicNumbers
-public import TauCeti.RingTheory.MilnorK.Transfer.BaseChange
+import TauCeti.RingTheory.MilnorK.Transfer.BaseChange
 import TauCeti.FieldTheory.FunctionField.Place.RatFunc.CoefficientMap
 import TauCeti.NumberTheory.Multiquadratic.Prime.Radicands
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
 
 /-!
 # Checks for the base change of the simple transfer

@@ -13,6 +13,7 @@ import TauCeti.MeasureTheory.Integral.Bochner.Fatou
 import TauCeti.Probability.Concentration.EntropyMethod.Herbst
 import TauCeti.Probability.Concentration.SubgaussianTail
 import TauCeti.Probability.Moments.SubGaussian.Basic
+import TauCeti.MeasureTheory.Integral.Entropy.Exp
 
 /-!
 # Herbst's argument: Lipschitz concentration under a logarithmic Sobolev inequality

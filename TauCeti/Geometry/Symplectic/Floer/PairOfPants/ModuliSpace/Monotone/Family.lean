@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation.CompactCore
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.Monotone
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation.CompactCore
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.Monotone
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Curvature.Cylindrical
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.Class
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The energy ceiling for families of pairs of pants in a monotone manifold

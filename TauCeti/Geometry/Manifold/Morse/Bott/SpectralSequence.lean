@@ -6,9 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Homological
-public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Class
-public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.TwistedHomology
+import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Class
+import TauCeti.Geometry.Manifold.Morse.Bott.Thom.TwistedHomology
 import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
+public import TauCeti.Geometry.Manifold.Morse.Bott.Family.NegativeOrientation
+import TauCeti.Geometry.Manifold.Morse.Bott.Homology
+public import TauCeti.Geometry.Manifold.Morse.Bott.DiscBundle
+public import TauCeti.Topology.VectorBundle.EulerClass
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
+public import TauCeti.Topology.Order.Sublevel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The first page of the critical-band spectral sequence of a Morse–Bott function

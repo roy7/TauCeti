@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.Group.Pointwise.Interval
+import TauCeti.Algebra.Order.Group.Pointwise.Interval
 public import TauCeti.Order.Interval.CornerHull
+public import Mathlib.Algebra.Order.Ring.Defs
+public import Mathlib.Algebra.Field.Defs
 
 /-!
 # The endpoint rules of interval arithmetic

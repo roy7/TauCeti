@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Distributions.NoncentralBeta.Basic
 import TauCeti.Probability.Distributions.Beta.Measurability
 import TauCeti.Probability.Distributions.Beta.PDF
+import TauCeti.Probability.Distributions.Beta.Basic
 
 /-!
 # Densities of noncentral Beta laws

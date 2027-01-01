@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Topology.CWComplex.Classical.Zero
 public import TauCeti.AlgebraicTopology.Cellular.Chains
-public import TauCeti.AlgebraicTopology.Singular.Empty
+import TauCeti.AlgebraicTopology.Singular.Empty
 
 /-!
 # Degree zero of the cellular chain complex

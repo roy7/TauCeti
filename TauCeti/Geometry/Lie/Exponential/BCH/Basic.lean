@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.Germ
 public import TauCeti.Geometry.Lie.Exponential.LocalInverse
-public import TauCeti.Geometry.Lie.Exponential.Smoothness
+import TauCeti.Geometry.Lie.Exponential.Smoothness
 public import TauCeti.Geometry.Lie.Functor
 
 /-!

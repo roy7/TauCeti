@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.UniversalCover.KodairaThurston
 public import TauCeti.Geometry.Manifold.DeRham.HomologyPeriod
-public import TauCeti.Geometry.Manifold.DifferentialForm.Quotient
+import TauCeti.Geometry.Manifold.DifferentialForm.Quotient
+import TauCeti.Geometry.Manifold.DifferentialForm.Squared
 
 /-!
 # The first de Rham cohomology of the Kodaira–Thurston manifold

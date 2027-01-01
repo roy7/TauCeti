@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Produc
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.TensorProduct.Cone
 import TauCeti.MeasureTheory.Measure.Haar.Unique
+import TauCeti.Analysis.Distribution.WaveFrontSet.Pullback.Product
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # The product of distributions on a manifold as a pullback along the diagonal

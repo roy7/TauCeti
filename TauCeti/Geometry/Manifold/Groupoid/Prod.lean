@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Manifold.Groupoid.Basic
 public import TauCeti.Geometry.Manifold.PullbackGroupoid
 public import TauCeti.Topology.CategoryTheory.Prod
 import TauCeti.Geometry.Manifold.Submersion.LocalDiffeomorph
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Products of Lie groupoids

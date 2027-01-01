@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Etale.Proper.Basic
-public import TauCeti.Geometry.Manifold.GroupAction.TransverseSlice
+import TauCeti.Geometry.Manifold.GroupAction.TransverseSlice
 public import TauCeti.Geometry.Manifold.InducedCategory
 public import TauCeti.Topology.CategoryTheory.ActionGroupoid.Slice
-public import TauCeti.Topology.CategoryTheory.Groupoid.Constructions
+import TauCeti.Topology.CategoryTheory.Groupoid.Constructions
+import TauCeti.Geometry.Manifold.Etale.Basic
+import TauCeti.Topology.Algebra.GroupAction.SliceChart
 
 /-!
 # The slice presentation of a locally free proper action

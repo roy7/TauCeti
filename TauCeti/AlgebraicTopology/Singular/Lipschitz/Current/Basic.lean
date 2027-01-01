@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Lipschitz.Affine
-public import TauCeti.AlgebraicTopology.Singular.Lipschitz.ManifoldChartCurrent.Riemannian
+import TauCeti.AlgebraicTopology.Singular.Lipschitz.ManifoldChartCurrent.Riemannian
 import TauCeti.AlgebraicTopology.Singular.Lipschitz.ManifoldChartCurrent.Subdivision
 import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Basic
+public import TauCeti.AlgebraicTopology.Singular.Lipschitz.ManifoldChartCurrent
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Currents of Lipschitz simplices and chains in a Riemannian manifold

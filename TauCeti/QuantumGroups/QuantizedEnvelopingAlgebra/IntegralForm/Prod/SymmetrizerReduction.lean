@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Restrict
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Prod.Halves
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Prod.Halves
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.SymmetrizerReduction
+public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Prod
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Rescaling the symmetrizer componentwise in the halves of the integral form

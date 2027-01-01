@@ -8,10 +8,14 @@ module
 public import Mathlib.AlgebraicGeometry.Group.Affine
 public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
-public import TauCeti.FieldTheory.KrullTopology
+import TauCeti.FieldTheory.KrullTopology
 import Mathlib.FieldTheory.Normal.Closure
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
 import TauCeti.AlgebraicGeometry.Morphisms.Epi
+public import Mathlib.FieldTheory.KrullTopology
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Galois action on field-valued points

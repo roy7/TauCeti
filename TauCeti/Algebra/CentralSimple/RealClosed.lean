@@ -37,6 +37,7 @@ import Mathlib.Algebra.QuaternionBasis
 import Mathlib.FieldTheory.Minpoly.Field
 -- Proof-only: `ℝ` and its quaternions, for the worked examples.
 import Mathlib.Basic.Real.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Frobenius' theorem over a real closed field

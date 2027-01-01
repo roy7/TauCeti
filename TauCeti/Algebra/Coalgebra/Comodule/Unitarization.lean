@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Unitary.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Unitary.Basic
 public import TauCeti.Algebra.Coalgebra.Star
-public import TauCeti.Algebra.HopfAlgebra.Integral.Positive
-public import TauCeti.Analysis.Matrix.GramFactorization
+import TauCeti.Algebra.HopfAlgebra.Integral.Positive
+import TauCeti.Analysis.Matrix.GramFactorization
+import TauCeti.Analysis.StarAlgebra.GNS.Basic
+public import TauCeti.Algebra.HopfAlgebra.Integral
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.ChangeBasis
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Basic
+public import Mathlib.Analysis.Complex.Order
+public import Mathlib.Algebra.Star.Unitary
+public import Mathlib.LinearAlgebra.Matrix.PosDef
 
 /-!
 # Algebraic unitarization of finite comodules

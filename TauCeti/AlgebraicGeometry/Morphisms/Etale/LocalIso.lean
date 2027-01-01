@@ -8,12 +8,16 @@ module
 public import Mathlib.AlgebraicGeometry.FunctionField
 public import Mathlib.AlgebraicGeometry.Morphisms.LocalIso
 public import Mathlib.AlgebraicGeometry.Morphisms.SurjectiveOnStalks
-public import TauCeti.AlgebraicGeometry.Morphisms.Etale.Henselian
+import TauCeti.AlgebraicGeometry.Morphisms.Etale.Henselian
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
-public import TauCeti.RingTheory.Henselian.IntegrallyClosed
+import TauCeti.RingTheory.Henselian.IntegrallyClosed
 import Mathlib.AlgebraicGeometry.Sites.EtalePoint
 import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Stalk
 import TauCeti.AlgebraicGeometry.Morphisms.Unramified.LocalIso
+public import TauCeti.RingTheory.Henselian.Strict
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Étale morphisms over schemes with strictly henselian local rings

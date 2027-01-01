@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SpectralMeasure.Moments
+import TauCeti.Analysis.Matrix.SpectralMeasure.Moments
 public import TauCeti.Analysis.OrthogonalPolynomials.Eigenvalues
 public import TauCeti.LinearAlgebra.Matrix.Arnoldi
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs
 import TauCeti.Analysis.Matrix.SpectralMeasure.Krylov
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 import TauCeti.RingTheory.Polynomial.Roots
+import TauCeti.Analysis.Matrix.SpectralMeasure.Support
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Vector
 
 /-!
 # Lanczos is the Stieltjes procedure of the spectral measure

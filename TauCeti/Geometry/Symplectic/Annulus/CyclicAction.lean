@@ -9,6 +9,8 @@ public import Mathlib.Topology.Instances.AddCircle.Defs
 public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Chain
 import TauCeti.Analysis.Calculus.PeriodicDeriv
 import TauCeti.Data.ZMod.Induction
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The cyclic action of a chain of strip maps and its diagonal quotient

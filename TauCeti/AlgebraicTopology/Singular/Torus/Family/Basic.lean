@@ -9,9 +9,10 @@ public import Mathlib.Analysis.Convex.Contractible
 public import Mathlib.Topology.Homotopy.Lifting
 public import TauCeti.Algebra.Module.ZLattice.Family.AffineAction
 public import TauCeti.Algebra.Module.ZLattice.Family.Fiber
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 public import TauCeti.AlgebraicTopology.Singular.Torus.Lattice
 import Mathlib.Tactic.DSimpPercent
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
 
 /-!
 # The canonical marking of the fibres of a family of tori

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.ExteriorSquare.Basic
 public import TauCeti.LinearAlgebra.ExteriorPower.Basic
 import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
 import Mathlib.LinearAlgebra.Charpoly.ToMatrix
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
 
 /-!
 # Curvature endomorphisms under local Riemannian isometries

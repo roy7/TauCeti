@@ -7,8 +7,13 @@ module
 
 public import Mathlib.NumberTheory.Padics.PadicNumbers
 import TauCeti.Analysis.Matrix.CharPowerSeries.Geometric
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Spectrum
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Spectrum
 import TauCeti.Analysis.Normed.Operator.RowCompact.Diagonal
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Basic
+public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Diagonal
+public import TauCeti.RingTheory.PowerSeries.EvalAt
+import Mathlib.RingTheory.Henselian
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Invertibility and spectrum of `diag (ϖ ^ i)`

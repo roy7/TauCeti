@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Cylinder.W1p
-public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
 public import TauCeti.Geometry.Symplectic.Floer.Continuation.Compactness.SolutionSet.Connecting
 public import TauCeti.Geometry.Symplectic.Floer.Pregluing
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Basic
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Basic
 import TauCeti.Analysis.Calculus.Deriv.LevelCrossing
 import TauCeti.Analysis.Sobolev.Cylinder.Regularity
 import TauCeti.Geometry.Symplectic.Floer.Continuation.Compactness.SolutionSet.Ends
@@ -17,6 +17,8 @@ import TauCeti.Geometry.Symplectic.Floer.Continuation.Connecting.Decay
 import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.ThinNeck
 import TauCeti.Geometry.Symplectic.Floer.Pregluing.Surjectivity
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuation cylinders converging to a broken one are glued

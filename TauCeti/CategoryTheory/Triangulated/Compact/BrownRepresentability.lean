@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Adjunction.PartialAdjoint
 public import Mathlib.CategoryTheory.Triangulated.Opposite.Functor
 public import Mathlib.CategoryTheory.Triangulated.Yoneda
-public import TauCeti.CategoryTheory.Triangulated.Compact.Localization
+import TauCeti.CategoryTheory.Triangulated.Compact.Localization
 
 import Mathlib.Algebra.Category.Grp.Zero
 import Mathlib.Algebra.FiveLemma
@@ -24,6 +24,7 @@ import TauCeti.CategoryTheory.Preadditive.Yoneda
 import TauCeti.CategoryTheory.Triangulated.Compact.Telescope
 import TauCeti.CategoryTheory.Triangulated.HomExact
 import TauCeti.CategoryTheory.Triangulated.Opposite.HomologicalFunctor
+public import TauCeti.CategoryTheory.Preadditive.Compact.Basic
 
 /-!
 # Brown representability

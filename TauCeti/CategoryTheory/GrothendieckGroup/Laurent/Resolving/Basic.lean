@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.GrothendieckGroup.Laurent.FullSubcategory
+import TauCeti.CategoryTheory.GrothendieckGroup.Laurent.FullSubcategory
 public import TauCeti.CategoryTheory.GrothendieckGroup.Resolving
+public import TauCeti.CategoryTheory.Exact.Graded.FullSubcategory
+public import TauCeti.CategoryTheory.GrothendieckGroup.Laurent.Basic
 
 /-!
 # The graded resolution theorem for resolving subcategories

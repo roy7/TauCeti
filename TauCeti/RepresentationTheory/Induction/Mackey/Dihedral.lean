@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.RingTheory.RootsOfUnity.Complex
-public import TauCeti.GroupTheory.SpecificGroups.Dihedral.Character
-public import TauCeti.RepresentationTheory.Induction.LinearCharacter
-public import TauCeti.RepresentationTheory.Induction.Mackey.LinearCharacter
+import TauCeti.GroupTheory.SpecificGroups.Dihedral.Character
+import TauCeti.RepresentationTheory.Induction.LinearCharacter
+import TauCeti.RepresentationTheory.Induction.Mackey.LinearCharacter
+public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+public import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
+public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 
 /-!
 # Inducing a linear character from the rotation subgroup of a dihedral group

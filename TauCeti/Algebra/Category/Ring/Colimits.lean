@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Category.Ring.Constructions
 public import Mathlib.Algebra.Category.Ring.FilteredColimits
 public import Mathlib.CategoryTheory.Limits.Filtered
-public import TauCeti.Algebra.Category.Ring.Coequalizer
+import TauCeti.Algebra.Category.Ring.Coequalizer
 
 import Mathlib.CategoryTheory.Limits.Constructions.Filtered
 import Mathlib.CategoryTheory.Limits.Constructions.FiniteProductsOfBinaryProducts

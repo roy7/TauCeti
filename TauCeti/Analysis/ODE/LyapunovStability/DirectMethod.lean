@@ -15,6 +15,8 @@ import TauCeti.Analysis.ODE.Gronwall
 import TauCeti.Analysis.ODE.Monotone
 import TauCeti.Topology.Order.Interval.Basic
 import TauCeti.Topology.Order.Sublevel
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Lyapunov's direct method: stability and exponential stability

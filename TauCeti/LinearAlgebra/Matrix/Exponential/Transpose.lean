@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Transpose
+import TauCeti.LinearAlgebra.Matrix.Transpose
 public import TauCeti.RingTheory.Nilpotent.Log
 
 /-!

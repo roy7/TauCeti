@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Lorentzian.Acoustical.Euclidean
 public import TauCeti.Geometry.Manifold.Lorentzian.Model.Minkowski
 public import TauCeti.Geometry.Manifold.Lorentzian.Pullback
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Acoustical metrics of uniform flows

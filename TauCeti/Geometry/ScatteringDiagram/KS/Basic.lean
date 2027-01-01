@@ -12,7 +12,8 @@ public import TauCeti.Algebra.Lie.Graded.BCHGroup
 public import TauCeti.Algebra.Lie.Graded.Orthogonal
 public import TauCeti.Geometry.ScatteringDiagram.KS.Space
 public import TauCeti.Geometry.Convex.PolyhedralComplex.Basic
-public import TauCeti.Analysis.Convex.Polyhedron.Rational.Basic
+import TauCeti.Analysis.Convex.Polyhedron.Rational.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Finite Kontsevich–Soibelman complexes

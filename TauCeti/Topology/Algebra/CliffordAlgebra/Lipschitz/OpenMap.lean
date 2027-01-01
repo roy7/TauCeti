@@ -5,13 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Lipschitz.Action
-public import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Closed
-public import TauCeti.Topology.Algebra.Group.Units
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.CliffordGroup
+import TauCeti.Topology.Algebra.CliffordAlgebra.Lipschitz.Action
+import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Closed
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.CliffordGroup
 public import Mathlib.Topology.Algebra.Group.OpenMapping
 import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Generators
 import Mathlib.Topology.Baire.LocallyCompactRegular
+import TauCeti.LinearAlgebra.CliffordAlgebra.CartanDieudonne
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Action
+import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # The vector representation of the Lipschitz group is open

@@ -8,9 +8,12 @@ module
 public import TauCeti.RingTheory.Perfectoid.Chart.Constants
 public import TauCeti.RingTheory.Perfectoid.Chart.Frobenius
 public import Mathlib.RingTheory.Localization.Away.Basic
-public import TauCeti.RingTheory.Perfectoid.ShiftedFontaineTheta
+import TauCeti.RingTheory.Perfectoid.ShiftedFontaineTheta
 
 import TauCeti.RingTheory.WittVector.FiniteField
+import TauCeti.RingTheory.WittVector.Frobenius.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Shifted Fontaine maps and `φⁿ(E)`-divisibility on a chart

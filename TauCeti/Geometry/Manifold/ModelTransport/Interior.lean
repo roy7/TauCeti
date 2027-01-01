@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.ModelTransport.Boundaryless
-public import TauCeti.Geometry.Manifold.IsManifold.Interior.Chart
+import TauCeti.Geometry.Manifold.IsManifold.Interior.Chart
 public import TauCeti.Geometry.Manifold.Algebra.Monoid
 public import TauCeti.Geometry.Manifold.ModelWithCorners.LinearEquiv
 public import Mathlib.Geometry.Manifold.Algebra.LieGroup

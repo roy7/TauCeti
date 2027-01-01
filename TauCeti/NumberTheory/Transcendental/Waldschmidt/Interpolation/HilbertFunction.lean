@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Coset
-public import TauCeti.RingTheory.MvPolynomial.Ideal.HilbertFunction
+import TauCeti.RingTheory.MvPolynomial.Ideal.HilbertFunction
 import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
 import TauCeti.Algebra.MvPolynomial.Eval
 import TauCeti.LinearAlgebra.AffineSpace.AffineMap
 import TauCeti.RingTheory.Polynomial.HilbertPoly
+import TauCeti.Algebra.MvPolynomial.Equiv
+import TauCeti.RingTheory.MvPolynomial.RestrictSupport
+import TauCeti.Data.Finsupp.Weight
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.Complex.Trigonometric
 
 /-!
 # The Hilbert function of the coset ideals

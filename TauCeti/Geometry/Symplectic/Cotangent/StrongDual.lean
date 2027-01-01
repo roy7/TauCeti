@@ -13,6 +13,7 @@ public import TauCeti.Geometry.Symplectic.Cotangent.Basic
 public import TauCeti.Geometry.Symplectic.SymplecticTransport
 
 import Mathlib.Analysis.LocallyConvex.SeparatingDual
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The canonical symplectic form on a continuous-dual cotangent space

@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.MvPolynomial.JetInterpolation
 import Mathlib.Tactic.NormNum.Prime
 import TauCeti.RingTheory.MvPolynomial.JetInterpolation.Certificate
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Double points of cubics and quartics near the exceptional counts

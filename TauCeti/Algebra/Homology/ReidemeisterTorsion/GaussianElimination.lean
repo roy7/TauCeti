@@ -12,6 +12,7 @@ import TauCeti.Algebra.Homology.HomologicalComplex.Biprod
 import TauCeti.Algebra.Homology.ModuleCat.Finrank
 import TauCeti.Algebra.Homology.ModuleCat.MatrixBaseChange
 import TauCeti.Algebra.Homology.ReidemeisterTorsion.SquareMinor
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # Gaussian elimination and Reidemeister torsion

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Basic
-public import TauCeti.Geometry.Manifold.Orientation.Family
+import TauCeti.Geometry.Manifold.Orientation.Family
 import Mathlib.Geometry.Manifold.LocalDiffeomorph
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
 
 /-!
 # Diffeotopies preserve orientation

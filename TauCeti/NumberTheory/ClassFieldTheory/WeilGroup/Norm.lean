@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Ring.Subring.Units
-public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Abelianization
+import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Abelianization
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.ArtinMap
-public import TauCeti.NumberTheory.GaloisRepresentation.Unramified.WeilCharacter
-public import TauCeti.NumberTheory.LocalField.NormalizedValuation
+import TauCeti.NumberTheory.GaloisRepresentation.Unramified.WeilCharacter
+import TauCeti.NumberTheory.LocalField.NormalizedValuation
+import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The positive norm of a nonarchimedean Weil group

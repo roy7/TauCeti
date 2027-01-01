@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Cohomology.Basic
 public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Basic
 import TauCeti.AlgebraicGeometry.Fibers.Composition
 import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.DimensionOne
+import TauCeti.AlgebraicGeometry.LineBundle.Power
 
 /-!
 # Vanishing of `H¹` of powers on a fibre of dimension at most one

@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Transfer
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.W1p
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.W1p
+public import TauCeti.Analysis.Sobolev.Conformal.BandChart.W1p
 
 /-!
 # Gluing a cylinder operator into an end of a pair-of-pants operator

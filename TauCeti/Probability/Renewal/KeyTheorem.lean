@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Renewal.Blackwell
-public import TauCeti.Probability.Renewal.IntervalLimit
+import TauCeti.Probability.Renewal.Blackwell
+import TauCeti.Probability.Renewal.IntervalLimit
+public import TauCeti.Probability.Renewal.Lattice.Basic
+public import TauCeti.Probability.Renewal.Equation
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The key renewal theorem for decreasing forcing

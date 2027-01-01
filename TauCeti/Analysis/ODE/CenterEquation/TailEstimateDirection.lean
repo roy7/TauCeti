@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.CenterEquation.Transverse
-public import TauCeti.Analysis.ODE.CenterEquation.Longitudinal.Amplitude
+import TauCeti.Analysis.ODE.CenterEquation.Transverse
+import TauCeti.Analysis.ODE.CenterEquation.Longitudinal.Amplitude
 public import Mathlib.Analysis.Normed.Operator.NormedSpace
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
@@ -16,6 +16,7 @@ import TauCeti.Analysis.Calculus.Deriv.Basic
 import TauCeti.Analysis.InnerProductSpace.Projection.Singleton
 import TauCeti.Data.ENNReal.Absorption
 import TauCeti.MeasureTheory.Function.LpSeminorm.TriangleInequality
+public import TauCeti.Analysis.ODE.CenterEquation.TailWeight
 
 /-!
 # The semi-Fredholm estimate on the tail of a degenerate end, from the limit direction

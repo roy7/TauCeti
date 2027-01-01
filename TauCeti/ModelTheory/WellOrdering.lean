@@ -18,6 +18,8 @@ import TauCeti.ModelTheory.Infinitary.Sublanguage
 import TauCeti.ModelTheory.Infinitary.Theory
 import TauCeti.ModelTheory.Order
 import TauCeti.SetTheory.Ordinal.ToType
+import TauCeti.ModelTheory.Basic
+public import TauCeti.ModelTheory.Infinitary.Semantics
 
 /-!
 # Boundedness of well-orderings in `L_{ω₁ω}`

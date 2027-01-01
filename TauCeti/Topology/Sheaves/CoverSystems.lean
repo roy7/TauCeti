@@ -14,7 +14,7 @@ public import Mathlib.Topology.Sets.Compacts
 public import Mathlib.Topology.Sets.OpenCover
 public import Mathlib.Topology.ShrinkingLemma
 public import TauCeti.Topology.Maps.IsInducing
-public import TauCeti.Topology.Sets.OpenCover
+import TauCeti.Topology.Sets.OpenCover
 public import TauCeti.Topology.Sets.Opens.Prod
 
 /-!

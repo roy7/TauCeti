@@ -10,6 +10,8 @@ public import Mathlib.Algebra.Group.AddChar
 import TauCeti.Algebra.Star.SelfAdjoint
 import TauCeti.Algebra.Group.AddChar.Star
 import TauCeti.LinearAlgebra.Matrix.Trace.Hermitian
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Heisenberg phase of a unipotent translate

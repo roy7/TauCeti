@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Height.LatticeOverPairs.Covolume
-public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Det.Gram
+import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Det.Gram
+public import TauCeti.NumberTheory.NumberField.HermitianBundle.Gram
+public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Det.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Covolume of a family with coordinates in a number field and the Arakelov degree

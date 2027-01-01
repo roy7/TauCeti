@@ -8,6 +8,7 @@ module
 public import Mathlib.GroupTheory.Finiteness
 public import TauCeti.GroupTheory.HaagerupProperty.Basic
 import TauCeti.GroupTheory.PositiveDefinite.Basic
+import TauCeti.Order.Filter.Cofinite.Basic
 
 /-!
 # The Haagerup property of directed unions

@@ -7,7 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.BundleProduct.Complex
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.ExternalTensor.Complex
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Product.BundleDiagonal
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Product.BundleDiagonal
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.BundlePullback
+public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Diagonal
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.ComplexLinear
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The product of distributional sections of complex bundles as a pullback along the diagonal

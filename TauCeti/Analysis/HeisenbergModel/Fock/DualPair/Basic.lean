@@ -9,6 +9,9 @@ public import TauCeti.Analysis.HeisenbergModel.Fock.Basic
 public import TauCeti.LinearAlgebra.Matrix.Kronecker.Basic
 import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Kronecker
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # Commuting unitary actions on matrix Fock space

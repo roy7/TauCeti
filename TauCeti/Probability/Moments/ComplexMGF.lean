@@ -16,6 +16,7 @@ import TauCeti.Analysis.Complex.GrowthOrder.Exponential
 import TauCeti.Analysis.Polynomial.ComplexGrowth
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Probability.Moments.IntegrableExpMul
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Analytic continuation of a moment-generating function

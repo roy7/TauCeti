@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Smooth.CrossedCocycle.Basic
-public import TauCeti.RingTheory.RingHom.FaithfullyFlat
+import TauCeti.Algebra.AlgebraicGroup.Smooth.CrossedCocycle.Basic
+import TauCeti.RingTheory.RingHom.FaithfullyFlat
 import Mathlib.RingTheory.Smooth.Flat
 import Mathlib.RingTheory.Spectrum.Prime.Chevalley
 import Mathlib.RingTheory.Spectrum.Prime.Jacobson
@@ -16,6 +16,10 @@ import TauCeti.GroupTheory.CrossedCocycle.Corepresentable
 import TauCeti.RingTheory.Idempotents.Clopen.Basic
 import TauCeti.Topology.JacobsonSpace
 import TauCeti.Topology.Sets.Opens
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CrossedCocycle
+public import Mathlib.RingTheory.RingHom.Smooth
+public import TauCeti.RingTheory.Spectrum.Prime.Topology
+public import Mathlib.RingTheory.RingHom.FaithfullyFlat
 
 /-!
 # Orbits on the scheme of crossed cocycles of a finite group

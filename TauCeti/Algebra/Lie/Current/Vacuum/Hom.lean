@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.Vacuum.VertexAlgebra
-public import TauCeti.Algebra.Lie.Current.Vacuum.Mode.Lift
-public import TauCeti.Algebra.Vertex.Borcherds.Basic
-public import TauCeti.Algebra.Vertex.SkewSymmetry
+import TauCeti.Algebra.Lie.Current.Vacuum.Mode.Lift
+import TauCeti.Algebra.Vertex.Borcherds.Basic
+import TauCeti.Algebra.Vertex.SkewSymmetry
 
 /-!
 # Morphisms out of the affine vertex algebra

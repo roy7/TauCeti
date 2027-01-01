@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.RelationalConfiguration.BFTree
+import TauCeti.ModelTheory.RelationalConfiguration.BFTree
 public import TauCeti.SetTheory.Descriptive.Antichain
+public import TauCeti.ModelTheory.RelationalConfiguration.BackAndForth
+import TauCeti.MeasureTheory.Constructions.Polish.Analytic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Uniform back-and-forth separation of relational configurations

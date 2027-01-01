@@ -8,13 +8,16 @@ module
 public import Mathlib.FieldTheory.Separable
 public import Mathlib.RingTheory.Polynomial.UniqueFactorization
 public import TauCeti.RingTheory.AdjoinRoot.Polynomial
-public import TauCeti.RingTheory.Polynomial.Resultant.AdjoinRoot
+import TauCeti.RingTheory.Polynomial.Resultant.AdjoinRoot
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.Algebra.GCDMonoid.Multiset
 import TauCeti.RingTheory.AdjoinRoot.Basic
 import TauCeti.RingTheory.Norm.NonZeroDivisors
 import TauCeti.RingTheory.Polynomial.Factors
 import TauCeti.RingTheory.Polynomial.Roots
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+public import Mathlib.RingTheory.Norm.Defs
+import Mathlib.Algebra.Ring.Hom.InjSurj
 
 /-!
 # Factoring over a simple algebraic extension: the norm method

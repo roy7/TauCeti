@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Diffeomorphism.Congr
 public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Conjugating the stabilizer of a differential form

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.DirectSum
-public import TauCeti.Algebra.Lie.Basic
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # External direct sums of Lie modules

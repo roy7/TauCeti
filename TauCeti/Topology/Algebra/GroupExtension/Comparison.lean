@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.GroupExtension.KernelMap.Basic
-public import TauCeti.Topology.Algebra.GroupExtension.GeneratingClass
+import TauCeti.Topology.Algebra.GroupExtension.GeneratingClass
+public import TauCeti.Topology.Algebra.GroupExtension.Cohomology
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # From a weak comparison to a surjection of profinite extensions

@@ -7,9 +7,13 @@ module
 
 public import TauCeti.Geometry.Shimura.AnalyticPoints.HeckeOrbit
 public import TauCeti.Geometry.Shimura.Reciprocity.SpecialPair
-public import TauCeti.Geometry.Shimura.ShimuraData.ReflexNorm.Functoriality
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Tower.Absolute
+import TauCeti.Geometry.Shimura.ShimuraData.ReflexNorm.Functoriality
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Tower.Absolute
 import TauCeti.Geometry.Shimura.ShimuraData.Conjugation
+import TauCeti.Geometry.Shimura.ShimuraData.ReflexField.SpecialPair
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Reciprocity at special points: independence of choices and functoriality

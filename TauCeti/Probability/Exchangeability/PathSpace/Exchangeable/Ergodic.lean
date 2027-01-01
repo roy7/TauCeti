@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.CountableAction
-public import TauCeti.Probability.Exchangeability.PathSpace.HewittSavage
+import TauCeti.MeasureTheory.Group.CountableAction
+import TauCeti.Probability.Exchangeability.PathSpace.HewittSavage
 public import TauCeti.Probability.Process.PathLaw.FinitaryAction
+public import TauCeti.Probability.Exchangeability.PathSpace.Exchangeable.Sigma
+import TauCeti.Probability.Exchangeability.PathSpace.Law.Bridge
+public import Mathlib.Dynamics.Ergodic.Action.Basic
+public import TauCeti.Probability.Exchangeability.PathSpace.Law.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Exchangeable laws and ergodicity of the finitely supported permutation action

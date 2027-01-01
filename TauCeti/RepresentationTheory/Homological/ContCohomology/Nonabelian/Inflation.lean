@@ -10,6 +10,8 @@ public import Mathlib.Topology.Algebra.ClopenNhdofOne
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Basic
 public import TauCeti.Topology.Algebra.Group.Quotient.Basic
 import TauCeti.GroupTheory.GroupAction.FixedPoints
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Inflation in continuous nonabelian first cohomology

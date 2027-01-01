@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Continuity
 public import Mathlib.MeasureTheory.Measure.Typeclasses.Finite
-public import TauCeti.Data.Set.BoolIndicator
+import TauCeti.Data.Set.BoolIndicator
 import Mathlib.Topology.Order.AtTopBotIxx
 import Mathlib.Topology.Order.DenselyOrdered
 import Mathlib.Topology.Order.LeftRight

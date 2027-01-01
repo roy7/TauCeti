@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Period.Cover
-public import TauCeti.AlgebraicGeometry.PicardFunctor.SheafPoints.Norm
+import TauCeti.AlgebraicGeometry.PicardFunctor.Period.Cover
+import TauCeti.AlgebraicGeometry.PicardFunctor.SheafPoints.Norm
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Curve
+public import TauCeti.AlgebraicGeometry.PicardFunctor.Period
+public import Mathlib.AlgebraicGeometry.Geometrically.Integral
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The index kills the cokernel of `Pic(X) → Pic_{X/k}(k)`

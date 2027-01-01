@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.GradedModule.Coarsen
-public import TauCeti.Algebra.Module.GradedModule.Internal
+import TauCeti.Algebra.Module.GradedModule.Internal
 public import TauCeti.Algebra.Module.GradedModule.Shift
 public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
-public import TauCeti.LinearAlgebra.Finsupp.Supported
+import TauCeti.LinearAlgebra.Finsupp.Supported
 
 /-!
 # Grading finitely supported functions by assigned degrees

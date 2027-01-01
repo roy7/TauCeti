@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearDistortion
 public import TauCeti.Geometry.Manifold.Orientation.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Basic
 public import TauCeti.Geometry.Manifold.Sobolev.Map.WeakDifferential
 import TauCeti.Analysis.InnerProductSpace.LinearDistortion.Comparison
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Constancy
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Topology.VectorBundle.Riemannian
 
 /-!
 # Quasiregular maps of oriented Riemannian manifolds

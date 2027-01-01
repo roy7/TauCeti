@@ -8,7 +8,8 @@ module
 public import Mathlib.Analysis.CStarAlgebra.Spectrum
 public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
-public import TauCeti.Dynamics.Flow.Basic
+import TauCeti.Dynamics.Flow.Basic
+public import Mathlib.Dynamics.Flow
 
 /-!
 # Continuous actions on C⋆-algebras

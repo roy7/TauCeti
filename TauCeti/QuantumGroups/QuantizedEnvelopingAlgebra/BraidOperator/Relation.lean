@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Coxeter
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.BraidOperator.Image
+import TauCeti.GroupTheory.Coxeter.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Braid relations among the braid operators: reduction to `E` and `F`

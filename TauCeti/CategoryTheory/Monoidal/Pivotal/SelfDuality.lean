@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
+import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
 import Mathlib.Algebra.Module.Torsion.Field
 import TauCeti.CategoryTheory.Linear.Endomorphism
+public import TauCeti.CategoryTheory.Monoidal.Rigid.DualFunctor
+public import Mathlib.CategoryTheory.Monoidal.Linear
+public import Mathlib.CategoryTheory.Monoidal.NaturalTransformation
 
 /-!
 # Pivotal transposition of self-dualities

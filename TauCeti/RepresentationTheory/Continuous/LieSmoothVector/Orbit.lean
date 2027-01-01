@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorField.Frame.Deriv
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Jet
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Jet
 import Mathlib.Topology.Baire.LocallyCompactRegular
 import TauCeti.Geometry.Lie.InvariantVectorField.Frame
 import TauCeti.Geometry.Manifold.VectorField.Frame.Bound
 import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
 public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Seminorm
+public import TauCeti.Geometry.Lie.Interior
 
 /-!
 # Frame derivatives of orbit maps of smooth vectors

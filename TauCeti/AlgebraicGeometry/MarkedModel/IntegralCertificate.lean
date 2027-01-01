@@ -7,6 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.MarkedModel.TameKernel
 public import TauCeti.AlgebraicGeometry.Scheme.FunctionField
+import TauCeti.Topology.KrullDimension.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Integral certificates for symbol candidates on a curve

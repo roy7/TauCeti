@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Homology
-public import TauCeti.Geometry.Manifold.Degree.ModTwo
-public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.Continuation
-public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Representing
+import TauCeti.Geometry.Manifold.Degree.ModTwo
+import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.Continuation
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Representing
+public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Rigid
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
+import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The component at the maximum under a direct map is multiplied by the mod 2 degree

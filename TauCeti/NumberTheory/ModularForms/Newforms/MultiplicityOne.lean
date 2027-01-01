@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Newforms.EigenvectorVanishing
+import TauCeti.NumberTheory.ModularForms.Newforms.EigenvectorVanishing
 import TauCeti.Algebra.Group.Semiconj
+public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.Composite
+public import TauCeti.NumberTheory.ModularForms.Newforms.Basic
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Action
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
 
 /-!
 # Multiplicity one on the new part of `S_k(N, χ)`

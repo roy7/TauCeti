@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Meromorphic.ZeroFree
-public import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz
-public import TauCeti.NumberTheory.LFunctions.Hecke.RieszRemainder
+import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz
+import TauCeti.NumberTheory.LFunctions.Hecke.RieszRemainder
+public import TauCeti.NumberTheory.DirichletCharacter.Primitive.RayClass
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Zero-freeness of rational ray class characters

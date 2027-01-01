@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.HighestWeight.Casimir
-public import TauCeti.Algebra.Lie.Weights.Integrality
+import TauCeti.Algebra.Lie.Weights.Integrality
 import TauCeti.Algebra.Lie.CategoryO.HighestWeight
 import TauCeti.Algebra.Lie.Weights.Positivity.Sphere
 import TauCeti.Algebra.Lie.Weights.WeightLattice
+import TauCeti.Algebra.Lie.HighestWeight.Module
 
 /-!
 # Simple submodules of highest weight modules

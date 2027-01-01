@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.Stable.Autoequivalence
+import TauCeti.CategoryTheory.Exact.Stable.Autoequivalence
 public import TauCeti.CategoryTheory.Exact.Stable.Functor.Basic
+public import TauCeti.CategoryTheory.Exact.Stable.Connecting
+import TauCeti.CategoryTheory.Exact.Stable.Presentation
 
 /-!
 # Stable functors commute with suspension

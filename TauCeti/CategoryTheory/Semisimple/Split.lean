@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Finsupp.Weight
-public import TauCeti.CategoryTheory.Limits.Shapes.ZeroMorphisms
-public import TauCeti.CategoryTheory.Semisimple.Multiplicity
+import TauCeti.CategoryTheory.Limits.Shapes.ZeroMorphisms
+import TauCeti.CategoryTheory.Semisimple.Multiplicity
+public import TauCeti.CategoryTheory.Semisimple.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 
 /-!
 # Split monomorphisms and finite semisimplicity

@@ -11,6 +11,7 @@ public import TauCeti.GroupTheory.DoubleCoset.ClassSum
 import TauCeti.GroupTheory.DoubleCoset.Norm
 import TauCeti.RepresentationTheory.BoundedCoefficient
 import TauCeti.RepresentationTheory.GroupAlgebra.IdempotentCoefficients
+import TauCeti.GroupTheory.DoubleCoset.Basic
 
 /-!
 # Class-sum bounds after a scaled central projection

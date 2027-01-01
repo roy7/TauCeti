@@ -13,6 +13,7 @@ import Mathlib.LinearAlgebra.Dimension.Free
 import TauCeti.Algebra.Algebra.Tower
 import TauCeti.LinearAlgebra.Basis.MaxSupport
 import TauCeti.LinearAlgebra.End.Restrict
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The homogeneous parts of the quantum plane as modules

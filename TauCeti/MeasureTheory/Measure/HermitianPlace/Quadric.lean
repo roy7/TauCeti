@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Probability.Kernel.Defs
 public import Mathlib.Topology.ContinuousMap.CompactlySupported
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Basic
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Basic
 public import TauCeti.MeasureTheory.Measure.HermitianPlace.Disintegration
-public import TauCeti.Topology.Algebra.Star.SkewAdjoint
+import TauCeti.Topology.Algebra.Star.SkewAdjoint
 import Mathlib.Probability.Kernel.Composition.Prod
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.MeasureTheory.Constructions.Pi
@@ -19,6 +19,8 @@ import TauCeti.MeasureTheory.Measure.ContinuousFamily
 import TauCeti.MeasureTheory.Measure.Disintegration.Continuous
 import TauCeti.Probability.Kernel.Randomization
 import TauCeti.Topology.MetricSpace.Polish.LocallyCompact
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.SplitGram
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Quadric measures and disintegrations at a place

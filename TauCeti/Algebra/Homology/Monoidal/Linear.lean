@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Homology.Linear
 public import Mathlib.CategoryTheory.Monoidal.Linear
 public import TauCeti.Algebra.Homology.Monoidal.Preadditive
+import TauCeti.Algebra.Homology.Monoidal.Summand
 
 /-!
 # Homological complexes form a monoidal linear category

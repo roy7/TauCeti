@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.WeilDeligne.Local.Extension
-public import TauCeti.RepresentationTheory.WeilDeligne.Restriction
+import TauCeti.RepresentationTheory.WeilDeligne.Restriction
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Restriction of local Weil–Deligne parameters: functoriality and the operations

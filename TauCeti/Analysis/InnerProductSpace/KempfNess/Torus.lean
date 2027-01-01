@@ -14,6 +14,7 @@ import Mathlib.Topology.MetricSpace.Sequences
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
 import TauCeti.Analysis.InnerProductSpace.Symmetric.Exponential
 import TauCeti.Topology.Algebra.ConstMulAction
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Kempf–Ness theorem for split tori, and separation of closed invariant sets

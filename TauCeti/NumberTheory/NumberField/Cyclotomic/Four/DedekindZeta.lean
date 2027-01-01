@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.DirichletCharacter.LFunction.CatalanConstant
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.DedekindZeta
+import TauCeti.NumberTheory.NumberField.Cyclotomic.DedekindZeta
 import TauCeti.NumberTheory.DirichletCharacter.Dyadic.Classification
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Primitive
+public import Mathlib.NumberTheory.NumberField.DedekindZeta
 
 /-!
 # The Dedekind zeta function of `ℚ(i)`

@@ -9,6 +9,9 @@ public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.GaussPoint.Basic
 public import TauCeti.RingTheory.Huber.Normed
 
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Comap
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Gauss points of the discs in the closed unit disc and the points next to them

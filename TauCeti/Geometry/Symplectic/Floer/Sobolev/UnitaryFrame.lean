@@ -11,6 +11,7 @@ import TauCeti.Analysis.Sobolev.Cylinder.Frame
 import TauCeti.Geometry.Symplectic.AlmostComplex.Frame
 import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
 import TauCeti.Geometry.Symplectic.FrameTrivialization
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # The linearized Floer operator at a nondegenerate orbit in a unitary frame

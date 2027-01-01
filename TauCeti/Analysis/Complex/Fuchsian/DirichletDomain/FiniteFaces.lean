@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Finite
-public import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.Irredundant
+import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Finite
+import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.Irredundant
+import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.FiniteFaces
+import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.UnboundedFaces
+public import TauCeti.MeasureTheory.Group.DirichletDomain.Faces
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Bisector.Geometry
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.ExtSegment
+public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Horodisc
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Finite face covers of Fuchsian Dirichlet domains

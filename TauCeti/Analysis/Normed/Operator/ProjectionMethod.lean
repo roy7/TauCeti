@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Operator.Basic
 import Mathlib.Analysis.Normed.Operator.NormedSpace
 import TauCeti.Analysis.Normed.Ring.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Projection methods for second-kind equations

@@ -11,6 +11,12 @@ import TauCeti.Algebra.Module.Filtration.Finrank
 import TauCeti.LinearAlgebra.Basis.Filtration
 import TauCeti.LinearAlgebra.Eigenspace.EigenPart.Basic
 import TauCeti.Order.Directed
+import TauCeti.LinearAlgebra.Basis.Basic
+import Mathlib.RingTheory.Artinian.Module
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Eigenbases adapted to invariant filtrations

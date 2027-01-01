@@ -6,11 +6,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Variation
+import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Variation
 import TauCeti.Geometry.Manifold.MFDeriv.Parametric.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Metric
 import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
 import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Musical
+public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Variation of gradient energy

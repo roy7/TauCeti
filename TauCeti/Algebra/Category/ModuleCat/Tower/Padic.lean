@@ -13,6 +13,7 @@ import Mathlib.NumberTheory.Padics.RingHoms
 import TauCeti.Algebra.Category.ModuleCat.Tower.Compact
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.RingHoms
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # `lim` and `lim¹` of the multiplication-by-`p` tower

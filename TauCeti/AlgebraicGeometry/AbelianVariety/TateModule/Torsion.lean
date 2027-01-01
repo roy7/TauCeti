@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.TateModule.Basic
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Torsion.Points
+import TauCeti.AlgebraicGeometry.AbelianVariety.Torsion.Points
+public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Scheme-theoretic torsion levels of an abelian variety

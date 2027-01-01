@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Bifunctor.Basic
-public import TauCeti.AlgebraicTopology.Singular.AlexanderWhitney.Basic
+import TauCeti.Algebra.Homology.Bifunctor.Basic
+import TauCeti.AlgebraicTopology.Singular.AlexanderWhitney.Basic
 public import TauCeti.AlgebraicTopology.Singular.AlexanderWhitney.Relative
-public import TauCeti.AlgebraicTopology.Singular.KoszulBraiding
+import TauCeti.AlgebraicTopology.Singular.KoszulBraiding
 public import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Relative
+import TauCeti.Algebra.Homology.Monoidal.Basic
+import TauCeti.Algebra.Homology.Homotopy
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Alexander–Whitney diagonals for relative cup products

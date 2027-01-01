@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Finance.SimpleStrategy.Congruence
+import TauCeti.Probability.Finance.SimpleStrategy.Congruence
 public import TauCeti.Probability.Process.SimpleProcess.Basic
 import TauCeti.Data.Finsupp.Single
 import TauCeti.Probability.Finance.SimpleStrategy.Refinement
+public import TauCeti.Probability.Finance.SimpleStrategy.Basic
+public import TauCeti.MeasureTheory.Measure.NNReal
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Simple processes on a grid

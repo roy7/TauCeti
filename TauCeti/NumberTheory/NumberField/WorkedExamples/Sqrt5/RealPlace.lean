@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Real.GoldenRatio
-public import TauCeti.NumberTheory.NumberField.Units.Dirichlet
-public import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt5.Basic
+import TauCeti.NumberTheory.NumberField.Units.Dirichlet
+import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt5.Basic
 import TauCeti.NumberTheory.NumberField.Index.PowerBasis
 import TauCeti.NumberTheory.NumberField.Minpoly
 import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt5.Invariants
+public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
 
 /-!
 # The real places of `ℚ(√5)`

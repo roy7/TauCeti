@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
-public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Closed
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Closed
 public import TauCeti.Topology.Algebra.Group.Perm
-public import TauCeti.Topology.Algebra.Group.Profinite.Pronilpotent
-public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Component
+import TauCeti.Topology.Algebra.Group.Profinite.Pronilpotent
+import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Component
 import TauCeti.GroupTheory.Perm.Centralizer.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.MaximalProP
 
 /-!
 # Examples for the product decomposition of pronilpotent groups

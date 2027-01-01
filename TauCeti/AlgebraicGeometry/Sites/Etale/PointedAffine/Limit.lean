@@ -11,6 +11,7 @@ public import TauCeti.AlgebraicGeometry.Sites.Etale.PointedAffine.Basic
 import Mathlib.CategoryTheory.Filtered.Connected
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Connected
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Terminal
+import TauCeti.RingTheory.StrictHenselization.Filtered
 
 /-!
 # Affine limits of pulled-back pointed étale neighbourhoods

@@ -5,11 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.Basic
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Orbit.Basic
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Orbit.Manifold
+import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.Basic
+import TauCeti.Geometry.Symplectic.Floer.Plane.Orbit.Basic
+import TauCeti.Geometry.Symplectic.Floer.Plane.Orbit.Manifold
 import TauCeti.Geometry.Symplectic.Floer.Plane.End.Lift
 import TauCeti.Order.Interval.Set.Prod
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Manifold
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Basic
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Limit
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+public import TauCeti.Analysis.Complex.RealChart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.ContMDiff.Prod
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Compactness along the end of PSS planes

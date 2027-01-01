@@ -8,12 +8,13 @@ module
 public import Mathlib.Basic.Sign.Defs
 public import Mathlib.FieldTheory.IsRealClosed.Basic
 public import Mathlib.LinearAlgebra.QuadraticForm.Signature
-public import TauCeti.RingTheory.MvPolynomial.ZeroLocus
+import TauCeti.RingTheory.MvPolynomial.ZeroLocus
 public import TauCeti.RingTheory.Trace.MultiplicationTable
 import Mathlib.Basic.Sign.Basic
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.LinearAlgebra.QuadraticForm.Signature
 import TauCeti.RingTheory.Trace.RealAlgebra
+public import Mathlib.RingTheory.Nullstellensatz
 
 /-!
 # Tarski queries over finite algebras as Hermite signatures

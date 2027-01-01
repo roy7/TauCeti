@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Basic
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Bimultiplicativity
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Bimultiplicativity
 import TauCeti.FieldTheory.SquareClassGroup.Multiplicative
 import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Binary
 import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Isotropic
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Spinor norms of binary forms over a nonarchimedean local field

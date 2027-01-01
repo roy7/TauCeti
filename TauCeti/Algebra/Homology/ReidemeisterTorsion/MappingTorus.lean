@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ReidemeisterTorsion.MappingCone
-public import TauCeti.Algebra.Homology.ModuleCat.HopfTrace
+import TauCeti.Algebra.Homology.ReidemeisterTorsion.MappingCone
+import TauCeti.Algebra.Homology.ModuleCat.HopfTrace
+public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Basic
+public import TauCeti.Algebra.Homology.ModuleCat.HomotopyCofiber
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The torsion of the mapping cone of `1 - t φ`

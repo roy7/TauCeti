@@ -9,6 +9,8 @@ public import TauCeti.Probability.Gibbs.Ising.Basic
 import TauCeti.Analysis.SpecialFunctions.Artanh
 import TauCeti.Probability.Gibbs.Ising.HighTemperature
 import TauCeti.Probability.Gibbs.Ising.OneDimension
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The critical inverse temperature of the Ising model

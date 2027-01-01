@@ -8,11 +8,12 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.NumberTheory.LSeries.Basic
 public import TauCeti.NumberTheory.LSeries.HigherPole.PoleBoundary
-public import TauCeti.NumberTheory.LSeries.Summatory.Asymptotics
+import TauCeti.NumberTheory.LSeries.Summatory.Asymptotics
 import TauCeti.NumberTheory.LSeries.BoundaryConvergence.FiniteModification
 import TauCeti.NumberTheory.LSeries.Deriv
 import TauCeti.NumberTheory.LSeries.HigherPole.Unsmoothing
 import TauCeti.NumberTheory.LSeries.Summatory.Mellin
+public import TauCeti.Order.Northcott.Basic
 
 /-!
 # Delange's higher-pole counting theorem for Dirichlet series

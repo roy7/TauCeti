@@ -12,6 +12,9 @@ import TauCeti.Algebra.Order.Ring.Ordering.Semireal
 import TauCeti.Algebra.QuadraticAlgebra.Basic
 import TauCeti.FieldTheory.RealClosure.AlgebraicClosed
 import TauCeti.FieldTheory.RealClosure.OddExtension
+import TauCeti.Algebra.Polynomial.OddDegreeFactor
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-! # Real closed fields are the maximal real fields
 

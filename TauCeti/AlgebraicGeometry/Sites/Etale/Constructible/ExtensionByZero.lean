@@ -8,9 +8,10 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Constructible
 public import TauCeti.AlgebraicGeometry.Sites.Etale.ExtensionByZero
-public import TauCeti.AlgebraicGeometry.Sites.Etale.FiniteLisse.Products
-public import TauCeti.AlgebraicGeometry.Sites.Etale.GeometricPoint
-public import TauCeti.CategoryTheory.Sites.Point.ConstantSheaf
+import TauCeti.AlgebraicGeometry.Sites.Etale.FiniteLisse.Products
+import TauCeti.AlgebraicGeometry.Sites.Etale.GeometricPoint
+import TauCeti.CategoryTheory.Sites.Point.ConstantSheaf
+import TauCeti.AlgebraicGeometry.Sites.Etale.LocallyConstant.Basic
 
 /-!
 # Constructibility of extensions by zero

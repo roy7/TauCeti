@@ -9,7 +9,7 @@ module
 public import TauCeti.Algebra.Lie.Current.NormalOrder.Basic
 public import TauCeti.Algebra.Lie.Current.Field
 public import TauCeti.Algebra.Vertex.NormalOrder
-public import TauCeti.Algebra.BigOperators.Intervals
+import TauCeti.Algebra.BigOperators.Intervals
 
 /-!
 # Normally ordered current fields act by completed modes

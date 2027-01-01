@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Function
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Legendre
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Legendre
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Sigma.Basic
 public import Mathlib.Analysis.Meromorphic.Divisor
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The Weil pairing functions of a complex torus

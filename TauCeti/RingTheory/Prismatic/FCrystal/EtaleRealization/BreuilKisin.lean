@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.Prismatic.BreuilKisin.KisinMap
 public import TauCeti.RingTheory.Prismatic.FCrystal.EtaleRealization.Galois
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The étale realisation of Breuil–Kisin modules

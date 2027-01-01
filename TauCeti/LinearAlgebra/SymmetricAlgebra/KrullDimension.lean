@@ -9,6 +9,7 @@ public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
 public import Mathlib.RingTheory.Ideal.Height
 import Mathlib.RingTheory.KrullDimension.Polynomial
 import TauCeti.RingTheory.KrullDimension.FiniteType
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Krull dimension of the symmetric algebra of a finite free module

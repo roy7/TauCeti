@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Section
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Section
 public import TauCeti.Geometry.Symplectic.Manifold.LiouvilleMeasure
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Measure.Parametrization
 import TauCeti.Analysis.LocallyConvex.SeparatingDual
@@ -18,6 +18,12 @@ import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Pow.Basic
 import Mathlib.LinearAlgebra.Finsupp.VectorSpace
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
+import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The Liouville measure in angle coordinates over a parametrized section

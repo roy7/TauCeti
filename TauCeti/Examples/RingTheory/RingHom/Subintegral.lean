@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.RingHom.Subintegral.TrivSqZeroExt
+import TauCeti.RingTheory.RingHom.Subintegral.TrivSqZeroExt
 public import TauCeti.RingTheory.Seminormal.Basic
 import TauCeti.Algebra.DualNumber.Basic
+public import TauCeti.RingTheory.RingHom.Subintegral
+import TauCeti.Algebra.TrivSqZeroExt.Basic
+public import Mathlib.Algebra.DualNumber
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Totient
 
 /-!
 # A nonbijective subintegral map with seminormal source

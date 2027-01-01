@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.GradedAlgebra.Basic
 public import TauCeti.Algebra.Module.GradedModule.Trivial
-public import TauCeti.LinearAlgebra.Graded.LinearMap
+import TauCeti.LinearAlgebra.Graded.LinearMap
 
 /-!
 # The trivial grading of an algebra

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ENat.Lattice
-public import TauCeti.Analysis.Complex.CanonicalProduct.PrimaryProduct
+import TauCeti.Analysis.Complex.CanonicalProduct.PrimaryProduct
 import TauCeti.Analysis.Normed.Group.SummableNormInvRpow
 import TauCeti.Topology.Algebra.InfiniteSum.UniformOn
+public import TauCeti.Analysis.Complex.CanonicalProduct.ElementaryFactor
+public import Mathlib.Topology.Algebra.InfiniteSum.UniformOn
 
 /-!
 # The genus of a family of zeros

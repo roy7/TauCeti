@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.MinusculeWeightTable
 public import TauCeti.Algebra.Lie.E6.Minuscule.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The full-weight minuscule Chevalley datum of E₆

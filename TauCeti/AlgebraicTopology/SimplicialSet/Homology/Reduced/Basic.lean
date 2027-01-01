@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.Homology.Augment
 public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Terminal
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Zero
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Terminal
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Zero
 import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.HomologyZero
 
 /-!
 # The augmented chain complex and reduced homology of a simplicial set

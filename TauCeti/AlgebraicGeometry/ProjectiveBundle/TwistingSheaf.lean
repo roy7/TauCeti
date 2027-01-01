@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Basic
-public import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.Power
-public import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.Ample
-public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
-public import TauCeti.CategoryTheory.Monoidal.InvertibleObject
+import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.Power
+import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.Ample
+import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
+import TauCeti.CategoryTheory.Monoidal.InvertibleObject
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Sections
+public import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The integer twists of a projective bundle

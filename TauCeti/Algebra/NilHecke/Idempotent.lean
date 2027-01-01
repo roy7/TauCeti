@@ -7,9 +7,13 @@ module
 
 public import TauCeti.Algebra.NilHecke.Grading
 public import TauCeti.Algebra.NilHecke.Scalars
-public import TauCeti.RingTheory.Idempotents.Corner.Basic
-public import TauCeti.RingTheory.Idempotents.Primitive.Basic
-public import TauCeti.RingTheory.MvPolynomial.Demazure.Staircase
+import TauCeti.RingTheory.Idempotents.Corner.Basic
+import TauCeti.RingTheory.Idempotents.Primitive.Basic
+import TauCeti.RingTheory.MvPolynomial.Demazure.Staircase
+import TauCeti.GroupTheory.Perm.LongestElement
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.RingTheory.Idempotents
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The divided-power idempotent of the nilHecke algebra

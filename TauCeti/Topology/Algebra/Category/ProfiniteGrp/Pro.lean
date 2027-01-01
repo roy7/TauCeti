@@ -8,6 +8,8 @@ module
 public import Mathlib.Topology.Algebra.Category.ProfiniteGrp.Limits
 public import TauCeti.CategoryTheory.Pro.Basic
 public import TauCeti.Topology.Algebra.Category.ProfiniteGrp.Limits
+import TauCeti.Topology.Algebra.Category.ProfiniteGrp.CofilteredLimit
+public import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
 
 /-!
 # Profinite groups as pro-groups

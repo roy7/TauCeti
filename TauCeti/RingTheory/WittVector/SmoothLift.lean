@@ -16,6 +16,7 @@ import TauCeti.RingTheory.QuotSMulTop
 import TauCeti.RingTheory.Smooth.AdicCompletion
 import TauCeti.RingTheory.TensorProduct.Quotient
 import TauCeti.RingTheory.WittVector.Units
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Lifting formally smooth algebras to Witt vectors

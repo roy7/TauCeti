@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Lp.PiLp.L1.SignEmbedding
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Sum
-public import TauCeti.Probability.RandomSums.CoefficientLaw
+import TauCeti.Analysis.Normed.Lp.PiLp.L1.SignEmbedding
+import TauCeti.Analysis.Normed.Module.TypeCotype.Sum
+import TauCeti.Probability.RandomSums.CoefficientLaw
 import Mathlib.Data.Nat.Log
+import TauCeti.Analysis.Normed.Module.TypeCotype.Transport
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
+public import TauCeti.Probability.Distributions.Rademacher.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # Sign-grid lower bounds for type of finite supremum spaces

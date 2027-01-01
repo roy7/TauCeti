@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Sobolev.GraphStep.Basic
 public import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
 import TauCeti.Analysis.Sobolev.Leibniz
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Multiplication of first-order Sobolev fields by smooth functions

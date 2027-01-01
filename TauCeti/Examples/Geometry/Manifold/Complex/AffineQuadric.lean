@@ -5,11 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Sphere
-public import TauCeti.Geometry.Manifold.Complex.CWModel
+import TauCeti.AlgebraicTopology.Singular.Sphere
+import TauCeti.Geometry.Manifold.Complex.CWModel
 public import TauCeti.RingTheory.MvPolynomial.AffineQuadric
 import TauCeti.AlgebraicTopology.Cellular.Dimension
 import TauCeti.AlgebraicTopology.FermatFiber.PhamSkeleton
+import TauCeti.AlgebraicTopology.Cellular.Comparison
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import Mathlib.Topology.CWComplex.Classical.Finite
+import TauCeti.Algebra.Category.ModuleCat.Finrank
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Algebra.Field.ULift
+import TauCeti.Algebra.Category.ModuleCat.AB
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Homotopy.Equiv
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # The affine quadric and its sphere model

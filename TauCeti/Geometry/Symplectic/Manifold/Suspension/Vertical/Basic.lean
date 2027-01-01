@@ -9,7 +9,10 @@ public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Vertical
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ComplexTangentBundle
 public import TauCeti.Geometry.Symplectic.Manifold.Distribution.Chern
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Horizontal
-public import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
+import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
+import TauCeti.Geometry.Manifold.Distribution.Submersion
+import TauCeti.Geometry.Manifold.TwoForm.Pullback
+import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The vertical symplectic bundles of a symplectic suspension

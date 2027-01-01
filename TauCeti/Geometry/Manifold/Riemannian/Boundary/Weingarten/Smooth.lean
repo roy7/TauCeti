@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Smooth
+import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Smooth
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Weingarten.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smoothness of the Weingarten map and the mean curvature of the boundary

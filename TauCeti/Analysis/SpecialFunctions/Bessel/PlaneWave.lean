@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Bessel.J.Basic
+import TauCeti.Analysis.SpecialFunctions.Bessel.J.Basic
 public import TauCeti.Geometry.Euclidean.Circle
 public import Mathlib.Analysis.Fourier.AddCircle
 import TauCeti.Analysis.Fourier.Monomial
+public import Mathlib.Analysis.SpecialFunctions.Bessel
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bessel's integral for a plane wave on the circle

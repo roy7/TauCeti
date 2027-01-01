@@ -11,6 +11,9 @@ import Mathlib.Analysis.PSeries
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.Real
 import TauCeti.MeasureTheory.Constructions.Cylinder.Integrable
 import TauCeti.Probability.StochasticApproximation.Noise
+import TauCeti.MeasureTheory.Constructions.Cylinder.Events
+import Mathlib.Probability.Moments.Variance
+public import Mathlib.MeasureTheory.Constructions.Cylinders
 
 /-!
 # A strong law for the increments of a random recursive tree

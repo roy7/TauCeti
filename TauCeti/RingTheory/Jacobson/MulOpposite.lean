@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.HopkinsLevitzki
 public import Mathlib.RingTheory.Length
 public import Mathlib.RingTheory.SimpleModule.WedderburnArtin
-public import TauCeti.RingTheory.Jacobson.Basic
+import TauCeti.RingTheory.Jacobson.Basic
 
 /-!
 # The Jacobson radical and semiprimary rings are left-right symmetric

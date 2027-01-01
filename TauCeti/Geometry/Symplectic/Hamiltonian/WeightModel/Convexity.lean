@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Basic
 import Mathlib.Analysis.Convex.PathConnected
 import TauCeti.Analysis.Convex.Cone.Caratheodory
 import TauCeti.Analysis.Convex.Halfspace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Local convexity of the weight model

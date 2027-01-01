@@ -8,6 +8,7 @@ module
 public import Mathlib.Topology.CWComplex.Classical.Basic
 import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
 import TauCeti.Topology.CWComplex.Classical.OpenCells.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The dimension of an open cell is a topological invariant

@@ -9,6 +9,10 @@ public import TauCeti.Geometry.MeasureTheory.Varifold.Convergence
 public import TauCeti.Geometry.MeasureTheory.Varifold.Restrict
 import Mathlib.Topology.Maps.Proper.CompactlyGenerated
 import Mathlib.Topology.Metrizable.Urysohn
+import TauCeti.Topology.FiberBundle.Countable
+import TauCeti.Topology.FiberBundle.Separation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Varifold convergence on the Grassmann bundle

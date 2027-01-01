@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Demazure.Basic
-public import TauCeti.LinearAlgebra.LinearIndependent.MonoidHom
+import TauCeti.LinearAlgebra.LinearIndependent.MonoidHom
 public import Mathlib.RingTheory.Localization.Basic
 public import TauCeti.RingTheory.MvPolynomial.Localization.Rename
 
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
+import TauCeti.RingTheory.MvPolynomial.Prime
+import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Polynomial localization at variable differences

@@ -9,10 +9,15 @@ public import Mathlib.RingTheory.AlgebraicIndependent.Adjoin
 public import Mathlib.RingTheory.Flat.Stability
 public import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
 public import Mathlib.RingTheory.TensorProduct.Quotient
-public import TauCeti.RingTheory.Ideal.GoingDown
-public import TauCeti.RingTheory.Ideal.MinimalPrime.TensorProduct
-public import TauCeti.RingTheory.KrullDimension.FiniteType
-public import TauCeti.RingTheory.TensorProduct.IsDomain
+import TauCeti.RingTheory.Ideal.GoingDown
+import TauCeti.RingTheory.Ideal.MinimalPrime.TensorProduct
+import TauCeti.RingTheory.KrullDimension.FiniteType
+import TauCeti.RingTheory.TensorProduct.IsDomain
+import TauCeti.RingTheory.KrullDimension.Integral
+import TauCeti.RingTheory.KrullDimension.Quotient
+public import TauCeti.Topology.PureDimension
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Irreducible components under extension of the base field

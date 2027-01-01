@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Symmetric.Modular.Three
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Projection
+import TauCeti.RepresentationTheory.Symmetric.Modular.Three
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Projection
 import TauCeti.RepresentationTheory.Induction.PointStabilizer
+public import TauCeti.RepresentationTheory.Symmetric.Standard
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Ring
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Induction
+public import TauCeti.RepresentationTheory.Symmetric.SignCharacter
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Rep.TensorShortExact
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Composition factors of the S₃ permutation module in characteristic three

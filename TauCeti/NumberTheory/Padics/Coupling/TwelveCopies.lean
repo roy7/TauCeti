@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Coupling.Witness
+import TauCeti.NumberTheory.Padics.Coupling.Witness
 import TauCeti.Data.Finsupp.Order
+public import TauCeti.RingTheory.MvPowerSeries.CoefficientWitness
+public import TauCeti.NumberTheory.Padics.Coupling.Degrees
+public import TauCeti.NumberTheory.Padics.Coupling.NormalForm
+public import TauCeti.NumberTheory.Padics.Coupling.SelectedExponents
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Witnesses on two groups of copies along couplings

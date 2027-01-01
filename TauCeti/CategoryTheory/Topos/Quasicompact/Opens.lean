@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Sites.Spaces
-public import TauCeti.CategoryTheory.Topos.Quasicompact.Sheaf
+import TauCeti.CategoryTheory.Topos.Quasicompact.Sheaf
+public import TauCeti.CategoryTheory.Topos.Quasicompact
+public import Mathlib.CategoryTheory.Sites.LeftExact
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Quasicompact open sheaves on a topological space

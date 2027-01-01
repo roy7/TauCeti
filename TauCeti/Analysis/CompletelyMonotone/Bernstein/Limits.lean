@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CompletelyMonotone.Bernstein.Exponential.Basic
+import TauCeti.Analysis.CompletelyMonotone.Bernstein.Exponential.Basic
 -- Proof-only: Tannery's theorem, for continuity of a series at `0`.
 import Mathlib.Analysis.Normed.Group.Tannery
+import TauCeti.Analysis.CompletelyMonotone.Limits
+import TauCeti.Analysis.CompletelyMonotone.Composition
+public import TauCeti.Analysis.CompletelyMonotone.Bernstein.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Pointwise limits and series of Bernstein functions

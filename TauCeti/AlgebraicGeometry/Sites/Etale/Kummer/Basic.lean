@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Sites.Etale.MultiplicativeGroup
 import TauCeti.AlgebraicGeometry.Sites.Big.Kummer
+import TauCeti.CategoryTheory.Sites.ShortExact
 
 /-!
 # The Kummer sequence of sheaves on the small étale site

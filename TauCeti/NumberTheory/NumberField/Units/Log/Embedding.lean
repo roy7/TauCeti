@@ -9,10 +9,12 @@ public import Mathlib.NumberTheory.NumberField.InfinitePlace.Ramification
 public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
 public import Mathlib.RepresentationTheory.Subrepresentation
 public import TauCeti.Algebra.GroupAction.TypeTags
-public import TauCeti.NumberTheory.Height.NumberField
+import TauCeti.NumberTheory.Height.NumberField
 public import TauCeti.RepresentationTheory.RestrictScalars
 public import TauCeti.NumberTheory.NumberField.AutomorphismAction
-public import TauCeti.NumberTheory.NumberField.Global.Places.Height
+import TauCeti.NumberTheory.NumberField.Global.Places.Height
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
+public import Mathlib.NumberTheory.Height.NumberField
 
 /-!
 # The logarithmic embedding of the units

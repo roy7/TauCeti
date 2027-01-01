@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Ext
-public import TauCeti.Algebra.Category.ModuleCat.FirstOrderFamily.Constant
+import TauCeti.Algebra.Category.ModuleCat.FirstOrderFamily.Constant
 public import TauCeti.Algebra.Category.ModuleCat.FirstOrderFamily.Restriction
 import TauCeti.Algebra.Category.ModuleCat.FullSubcategory
 import TauCeti.Algebra.Homology.Ext.BaerSum
+public import TauCeti.Algebra.Category.ModuleCat.FirstOrderFamily.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # A derivation shifts the extension class of a first-order family

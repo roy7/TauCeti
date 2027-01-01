@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.BaseChange
 
 import TauCeti.Algebra.Bialgebra.FaithfullyFlat
 import TauCeti.Algebra.TensorProduct.MapLinear
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
 
 /-!
 # Affine torsors as comodule algebras

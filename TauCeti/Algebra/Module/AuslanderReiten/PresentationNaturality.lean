@@ -8,7 +8,13 @@ module
 public import TauCeti.Algebra.Module.AuslanderReiten.Kernel
 public import TauCeti.Algebra.Module.AuslanderReiten.Morphism
 public import TauCeti.Algebra.Module.AuslanderReiten.TensorCokernel
-public import TauCeti.LinearAlgebra.Dual.ModuleMap
+import TauCeti.LinearAlgebra.Dual.ModuleMap
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Auslander–Reiten comparisons under maps of presentations

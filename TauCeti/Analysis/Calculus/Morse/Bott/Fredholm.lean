@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Fredholm
-public import TauCeti.Analysis.Calculus.Morse.WeightedTail
+import TauCeti.Analysis.Calculus.Morse.Fredholm
+import TauCeti.Analysis.Calculus.Morse.WeightedTail
 import TauCeti.Analysis.Fredholm.Stabilization
 import TauCeti.Analysis.InnerProductSpace.Spectral.NullityGap
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 import TauCeti.LinearAlgebra.Eigenspace.Isolated
+public import TauCeti.Analysis.ODE.TrajectoryOperator.FreeEndpoint
+import TauCeti.Analysis.ODE.EnergyEstimate.WeightCrossing
+import TauCeti.Analysis.Calculus.Morse.SpectralSplitting
+public import TauCeti.Analysis.Calculus.Morse.Linearization
+public import TauCeti.Analysis.Calculus.Morse.Index
+public import Mathlib.Analysis.ODE.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The linearized operator along a Morse–Bott gradient trajectory

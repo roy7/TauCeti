@@ -8,10 +8,11 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.ChangeOfRings
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Defs
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Submodule
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Submodule
 
 import Mathlib.Algebra.Ring.Subring.Units
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.LocalBasis
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Submodule
 
 /-!
 # Eigensheaves of an endomorphism of a sheaf of rings

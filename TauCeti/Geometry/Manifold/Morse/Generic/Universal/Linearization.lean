@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fredholm.Parametric
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Covector
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Covector
 public import TauCeti.Geometry.Manifold.Morse.Hessian
 import TauCeti.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Topology.Algebra.Module.BilinearForm
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Differential
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # The universal linearization of the differential at a critical point

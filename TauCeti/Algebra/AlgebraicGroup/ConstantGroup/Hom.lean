@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
 public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
-public import TauCeti.Algebra.Algebra.Pi
+import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+import TauCeti.Algebra.Algebra.Pi
 import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.BaseChange
 import TauCeti.Algebra.Coalgebra.Convolution
 

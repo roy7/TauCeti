@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Relative
-public import TauCeti.Topology.Homotopy.StarConvexComplement
+import TauCeti.Topology.Homotopy.StarConvexComplement
 import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
 import TauCeti.Topology.Homeomorph.Prod
 import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.Analysis.Convex.Star
 
 /-!
 # Thickening the zero section of a product bundle

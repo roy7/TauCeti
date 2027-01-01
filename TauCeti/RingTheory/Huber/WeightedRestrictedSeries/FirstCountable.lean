@@ -5,10 +5,10 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Basic
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Basic
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Polynomial
-public import TauCeti.Topology.Algebra.Group.FirstCountable
-public import TauCeti.Topology.Algebra.Nonarchimedean.FirstCountable
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.Topology.Algebra.Nonarchimedean.FirstCountable
 
 /-!
 # First countability of the weighted restricted series ring

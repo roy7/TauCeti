@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Fiber.Monodromy
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Fiber.Monodromy
 public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Regular.Basic
+public import Mathlib.Topology.Connected.PathConnected
 
 /-!
 # Regularity from one fibre

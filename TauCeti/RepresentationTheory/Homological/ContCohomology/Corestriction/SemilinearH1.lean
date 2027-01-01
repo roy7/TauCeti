@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.InvertibleIndex
-public import TauCeti.RepresentationTheory.GaloisDescent.Finite
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.InvertibleIndex
+import TauCeti.RepresentationTheory.GaloisDescent.Finite
 public import Mathlib.LinearAlgebra.TensorProduct.Lift
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.Semilinear
+public import Mathlib.RingTheory.IsGaloisGroup.Defs
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finite Galois descent for continuous first cohomology

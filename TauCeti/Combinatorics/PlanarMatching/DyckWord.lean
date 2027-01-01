@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Combinatorics.Enumerative.DyckWord
 public import TauCeti.Combinatorics.Enumerative.PerfectMatching.OpeningWord
-public import TauCeti.Combinatorics.NoncrossingPartition.PerfectMatching
+import TauCeti.Combinatorics.NoncrossingPartition.PerfectMatching
 public import TauCeti.Combinatorics.PlanarMatching.Basic
 import TauCeti.Data.List.OfFn
 

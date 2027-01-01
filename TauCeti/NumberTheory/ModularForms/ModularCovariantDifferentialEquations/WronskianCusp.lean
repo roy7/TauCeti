@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.ModularForms.Derivative.Wronskian
 public import Mathlib.LinearAlgebra.Vandermonde
 import TauCeti.Analysis.Calculus.ContDiff.Matrix
 import TauCeti.LinearAlgebra.Matrix.Determinant.LinearFactors
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
 
 /-!
 # Leading cusp terms of changing-weight Serre Wronskians

@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Smooth.Basic
+import TauCeti.Algebra.Category.ModuleCat.Smooth.Basic
 public import Mathlib.Algebra.Module.Torsion.Basic
 public import TauCeti.Topology.Algebra.Ring.TwoSidedIdeal.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Twist
-public import TauCeti.CategoryTheory.Monoidal.Action.LinearFunctor
+import TauCeti.CategoryTheory.Monoidal.Action.LinearFunctor
 
 /-!
 # Discrete modules over quotient rings

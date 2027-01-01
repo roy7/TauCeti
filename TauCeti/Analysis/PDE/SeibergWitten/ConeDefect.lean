@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
-public import TauCeti.Analysis.PDE.SeibergWitten.CoarseBounds
+import TauCeti.Analysis.InnerProductSpace.AlternatingForm
+import TauCeti.Analysis.PDE.SeibergWitten.CoarseBounds
 public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Curvature
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Curvature
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.PositiveCone
+import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The distance of the cutoff current to the cone of positive `(1,1)`-forms

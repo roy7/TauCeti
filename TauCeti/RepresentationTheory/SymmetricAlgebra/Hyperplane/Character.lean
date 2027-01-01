@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Inertia
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Inertia
 import TauCeti.LinearAlgebra.Determinant.FiniteOrder.Basic
 import TauCeti.LinearAlgebra.Dual.Lemmas
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+import TauCeti.RepresentationTheory.Dual
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The determinant character of hyperplane inertia

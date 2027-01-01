@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.TestFunction.Adelic.FiniteConvolution
-public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution.Involution
+import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution.Involution
+public import TauCeti.Topology.Algebra.Group.LocallyConstant.CompactSupport.Involution
 
 /-!
 # The involution of adelic test functions

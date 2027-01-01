@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Groupoid.Functor
 public import TauCeti.Geometry.Manifold.Instances.Comap.Basic
 public import TauCeti.Topology.CategoryTheory.InducedCategory
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Manifold charts on pullback groupoids

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.RealAlgebraic.CAD.Basic
-public import TauCeti.Geometry.RealAlgebraic.Stack.Partition
+import TauCeti.Geometry.RealAlgebraic.Stack.Partition
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Algebra.Order.Module.Field
 
 /-!
 # Cylindrical algebraic decompositions as finite partitions

@@ -18,8 +18,11 @@ import Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
 import Mathlib.RingTheory.Trace.Basic
 import Mathlib.Tactic.ComputeDegree
 import TauCeti.LinearAlgebra.QuadraticForm.Signature
-public import TauCeti.RingTheory.AdjoinRoot.Trace
+import TauCeti.RingTheory.AdjoinRoot.Trace
 import TauCeti.SetTheory.Cardinal.Finite
+public import TauCeti.RingTheory.AdjoinRoot.Basic
+public import Mathlib.Algebra.Order.Ring.Star
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
 
 /-!
 # Trace forms of small real algebras

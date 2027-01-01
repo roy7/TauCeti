@@ -5,9 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Zero
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomFp
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.EulerCharacteristic.ThreeTerm
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Zero
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomFp
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.EulerCharacteristic.ThreeTerm
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.EulerCharacteristic.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Comparison
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+public import TauCeti.Topology.Algebra.Group.Generation.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The Euler formulas for the dimensions of `Hⁱ(-, 𝔽_p)`

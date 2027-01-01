@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Module.Right.Derived.Truncation
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Full
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Truncation
+import TauCeti.Algebra.Homology.DG.Module.Right.Derived.Truncation
+import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Full
+import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Truncation
+public import TauCeti.AlgebraicTopology.DGLocalSystem.SecondPage
+public import TauCeti.Algebra.Homology.DG.Module.Right.Derived.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Classical local systems in the derived category of DG local systems

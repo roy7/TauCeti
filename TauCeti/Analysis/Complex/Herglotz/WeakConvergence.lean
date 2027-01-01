@@ -8,6 +8,8 @@ public import TauCeti.Analysis.Complex.Herglotz.Basic
 import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Cayley
 import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Uniqueness
 import TauCeti.MeasureTheory.Measure.Prokhorov
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Weak convergence of finite circle measures from their Herglotz transforms

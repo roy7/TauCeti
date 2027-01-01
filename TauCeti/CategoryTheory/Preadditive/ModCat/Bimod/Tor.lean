@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Abelian.LeftDerived.Comp
-public import TauCeti.CategoryTheory.ObjectProperty.FunctorCategory.Evaluation
+import TauCeti.CategoryTheory.ObjectProperty.FunctorCategory.Evaluation
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.Tensor
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Balance
+import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Balance
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Basic
+public import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # `Tor` of bimodules over preadditive categories

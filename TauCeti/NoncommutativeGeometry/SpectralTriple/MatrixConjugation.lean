@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NoncommutativeGeometry.SpectralTriple.FixedAlgebra
-public import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.NoncommutativeGeometry.SpectralTriple.FixedAlgebra
+import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Analysis.InnerProductSpace.Conjugation
 import Mathlib.Data.Matrix.Basis
+public import TauCeti.NoncommutativeGeometry.SpectralTriple.RealStructure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Coordinate conjugation and fixed matrices

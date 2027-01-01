@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Equiv
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.CharacterImage
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Equiv
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.CharacterImage
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.QInvariant
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Criterion
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Equiv
+public import TauCeti.NumberTheory.Padics.DyadicUnits
+import TauCeti.LinearAlgebra.Quotient.Pi.SpanSingleton
+import TauCeti.RingTheory.Valuation.FinsetDvd
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The image of the canonical character of a Demushkin group

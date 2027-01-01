@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Cotangent
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Pullback
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.Pullback
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
 public import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.AffineChart
 import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
 import TauCeti.AlgebraicGeometry.IdealSheaf.Tilde
 import TauCeti.RingTheory.Ideal.Cotangent.ExtendScalars
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Module
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
 
 /-!
 # The conormal sheaf of a closed immersion on its affine charts

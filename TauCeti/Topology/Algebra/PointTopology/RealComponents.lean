@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.PointTopology.Presentation
+import TauCeti.Topology.Algebra.PointTopology.Presentation
 import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Components
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Topology.ConnectedComponents
+import TauCeti.Topology.Algebra.PointTopology.Functoriality
+public import TauCeti.Topology.Algebra.PointTopology.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.TensorProduct.Basic
 
 /-!
 # Connected components of real affine point spaces

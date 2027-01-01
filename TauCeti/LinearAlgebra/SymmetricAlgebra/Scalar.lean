@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.GradedMap
+import TauCeti.LinearAlgebra.SymmetricAlgebra.GradedMap
 public import TauCeti.RingTheory.GradedAlgebra.Polynomial
 public import Mathlib.Algebra.Polynomial.AlgebraMap
+public import Mathlib.LinearAlgebra.SymmetricAlgebra.Grading
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
 
 /-!
 # Scalar-equivariant morphisms of symmetric algebras

@@ -10,6 +10,7 @@ public import Mathlib.Analysis.InnerProductSpace.Basic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Basic
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Slice
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The norm square of a map read as the weight model in a chart

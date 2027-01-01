@@ -14,6 +14,7 @@ import TauCeti.AlgebraicGeometry.Scheme.LocallyClosed
 import TauCeti.AlgebraicGeometry.Stack.PointSet.FiberProduct
 import TauCeti.AlgebraicGeometry.Stack.Representable.Property.Comp
 import TauCeti.RingTheory.Spectrum.Prime.GenericPoint
+import TauCeti.AlgebraicGeometry.Stack.Representable.Equivalence
 
 /-!
 # Finite type points of an algebraic stack

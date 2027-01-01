@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.WitnessCocycle
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.WitnessCocycle
 
 import Mathlib.Algebra.Category.Grp.AB
 import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
 import TauCeti.Algebra.Homology.Ext.Basic
 import TauCeti.Algebra.Homology.ShortComplex.FunctorCategory
+public import TauCeti.CategoryTheory.Limits.FunctorCategory.Shapes.FiberPower
+public import TauCeti.Logic.Function.BijectiveUpTo
 
 /-!
 # Continuity of functor cohomology along cofiltered systems

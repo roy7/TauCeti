@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.IrreducibleOfUnramified
-public import TauCeti.NumberTheory.NumberField.RamifiedPrimes
+import TauCeti.NumberTheory.NumberField.Cyclotomic.IrreducibleOfUnramified
+import TauCeti.NumberTheory.NumberField.RamifiedPrimes
 public import Mathlib.NumberTheory.PrimesCongruentOne
+public import Mathlib.RingTheory.Unramified.Locus
 
 /-!
 # The auxiliary prime

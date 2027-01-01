@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Map
+import TauCeti.LinearAlgebra.TotallyReal.Maslov.Map
+public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Index
+import Mathlib.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The loop formula for the boundary Maslov index on the annulus

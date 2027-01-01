@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
+import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
+public import Mathlib.CategoryTheory.Bicategory.FunctorBicategory.Pseudo
+import Mathlib.CategoryTheory.Limits.Shapes.StrongEpi
+import Mathlib.Tactic.SetLike
 
 /-!
 # Postcomposition with a fully faithful strong transformation

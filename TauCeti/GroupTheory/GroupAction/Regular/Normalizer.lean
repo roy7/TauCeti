@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Algebra.Group.NormalizerQuotient.Basic
 public import TauCeti.GroupTheory.GroupAction.Regular.Basic
-public import TauCeti.GroupTheory.SpecificGroups.Cyclic.MulAut
+import TauCeti.GroupTheory.SpecificGroups.Cyclic.MulAut
 import TauCeti.Algebra.GroupAction.PermutationRepresentation
 import TauCeti.GroupTheory.GroupAction.Centralizer
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+public import Mathlib.GroupTheory.SpecificGroups.Cyclic
 
 /-!
 # The normalizer of a regular permutation group

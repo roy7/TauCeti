@@ -14,6 +14,7 @@ public import Mathlib.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
 import TauCeti.Algebra.GroupAction.Equiv
 import TauCeti.NumberTheory.Padics.Module
 import TauCeti.RingTheory.AdicCompletion.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The p-adic character double dual

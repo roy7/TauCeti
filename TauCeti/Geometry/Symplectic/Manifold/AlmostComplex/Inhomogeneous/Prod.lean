@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family.Prod
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Inhomogeneous.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Products of inhomogeneous terms

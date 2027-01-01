@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 public import Mathlib.RingTheory.Valuation.ValuationSubring
-public import TauCeti.Algebra.AddCircle
+import TauCeti.Algebra.AddCircle
 public import TauCeti.Algebra.AddCircle.FloorDiff
 public import TauCeti.NumberTheory.GaussSum.JacobiTypeQuotient.Basic
 import TauCeti.Data.ZMod.FinEquiv

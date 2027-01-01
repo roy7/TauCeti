@@ -16,6 +16,7 @@ public import TauCeti.Geometry.Lie.Subgroup.Unitary.Matrix
 public import TauCeti.LinearAlgebra.BilinearForm.Prod
 public import TauCeti.LinearAlgebra.QuadraticForm.PosDef
 import TauCeti.Analysis.InnerProductSpace.SkewSymmetric.Basic
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Compact matrix structure groups

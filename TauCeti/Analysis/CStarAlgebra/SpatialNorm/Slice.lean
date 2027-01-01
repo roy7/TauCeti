@@ -8,9 +8,10 @@ module
 public import Mathlib.Analysis.Normed.Operator.Extend
 public import Mathlib.Analysis.Normed.Operator.NormedSpace
 public import TauCeti.Analysis.CStarAlgebra.SpatialNorm
-public import TauCeti.Analysis.InnerProductSpace.LinearMap
+import TauCeti.Analysis.InnerProductSpace.LinearMap
 public import TauCeti.Analysis.Normed.Module.NonUnitalSubalgebra
-public import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Slice maps of the spatial tensor product

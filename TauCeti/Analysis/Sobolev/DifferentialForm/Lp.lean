@@ -8,6 +8,7 @@ module
 public import Mathlib.MeasureTheory.Function.L2Space
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 public import TauCeti.Analysis.InnerProductSpace.Covector
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Lebesgue spaces of differential forms

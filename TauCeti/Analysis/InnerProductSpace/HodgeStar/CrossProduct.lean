@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Contraction
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Contraction
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
 import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Basic
+public import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # The Hodge star of a wedge, and the cross product

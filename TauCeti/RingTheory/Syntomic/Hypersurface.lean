@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.AdjoinRoot
 public import TauCeti.RingTheory.Syntomic.StandardSyntomic
 import TauCeti.Algebra.MvPolynomial.Equiv
 import TauCeti.RingTheory.Syntomic.Fiber.Dimension
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Fibrewise nonzero hypersurfaces are syntomic

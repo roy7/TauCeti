@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.Ring.Pullback.Units
+import TauCeti.Algebra.Category.Ring.Pullback.Units
 public import TauCeti.AlgebraicGeometry.Scheme.Opens
 
 import Mathlib.CategoryTheory.Limits.Types.Pushouts
+public import TauCeti.Algebra.Group.Units.Prod
 
 /-!
 # Recognising pushouts of schemes

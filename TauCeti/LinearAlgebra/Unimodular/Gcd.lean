@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PrincipalIdealDomain
-public import TauCeti.LinearAlgebra.Unimodular
+import TauCeti.LinearAlgebra.Unimodular
+public import Mathlib.LinearAlgebra.Unimodular
 
 /-!
 # Unimodularity and the gcd of coordinates

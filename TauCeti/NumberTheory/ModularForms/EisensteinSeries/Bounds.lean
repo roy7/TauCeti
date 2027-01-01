@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Subspace
-public import TauCeti.NumberTheory.ArithmeticFunction.DivisorBounds
+import TauCeti.NumberTheory.ArithmeticFunction.DivisorBounds
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Fourier coefficient bounds for the Eisenstein series with character

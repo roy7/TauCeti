@@ -9,6 +9,7 @@ public import TauCeti.GroupTheory.GroupExtension.ClassMap
 import TauCeti.GroupTheory.Abelianization.Basic
 import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
 import TauCeti.RepresentationTheory.Homological.GroupHomology.LowDegree
+import TauCeti.GroupTheory.GroupExtension.Lift
 
 /-!
 # The five-term exact sequence of a central extension

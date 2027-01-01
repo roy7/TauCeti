@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Regular.SMul
-public import TauCeti.RingTheory.WittVector.BaseChange
-public import TauCeti.RingTheory.WittVector.PadicInt
+import TauCeti.RingTheory.WittVector.BaseChange
+import TauCeti.RingTheory.WittVector.PadicInt
 
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.Algebra.Regular.ReductionMod
 import TauCeti.RingTheory.WittVector.Defs
 import TauCeti.RingTheory.WittVector.PadicConstants
+public import Mathlib.RingTheory.WittVector.Basic
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Algebra.Field.ZMod
+public import Mathlib.RingTheory.TensorProduct.Basic
 
 /-!
 # Base change of Witt vectors from `ℤ_p`

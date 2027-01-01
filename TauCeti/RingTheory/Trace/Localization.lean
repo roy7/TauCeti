@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Localization.Finiteness
 public import Mathlib.RingTheory.Localization.NormTrace
-public import TauCeti.RingTheory.Localization.FiniteFree
+import TauCeti.RingTheory.Localization.FiniteFree
 
 /-!
 # Vanishing of algebra traces and localization

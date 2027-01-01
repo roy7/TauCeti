@@ -7,6 +7,14 @@ module
 
 import TauCeti.RingTheory.Isocrystal.DecentBasis.WittVector
 import TauCeti.RingTheory.Isocrystal.GeneralLinearGroup
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.NNReal.Defs
+import TauCeti.RingTheory.Isocrystal.Equiv
+import TauCeti.RingTheory.WittVector.FractionRing
+import TauCeti.RingTheory.Isocrystal.DecentBasis.Realization
+import TauCeti.LinearAlgebra.Basis.Semilinear
+import TauCeti.Data.Setoid.Basic
+import TauCeti.Algebra.Module.Equiv.Basic
 
 /-!
 # Examples of twisted conjugacy classes of Witt isocrystals

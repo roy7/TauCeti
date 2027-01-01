@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SymmetricHyperbolic.FinitePropagation
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.FinitePropagation
 public import TauCeti.Examples.Analysis.PDE.SymmetricHyperbolic.Transport
 
 /-!

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.CrossedModule.TwoTermComplex
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.CrossedModule.TwoTermComplex
 public import Mathlib.Topology.Algebra.Constructions
 public import Mathlib.Topology.Instances.ZMod
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.CrossedModule.Braided
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Abelian
+import Mathlib.Data.EReal.Inv
 
 /-!
 # A symmetric braiding for which `H¹(G, H) → H¹(G, T → H)` is not a homomorphism

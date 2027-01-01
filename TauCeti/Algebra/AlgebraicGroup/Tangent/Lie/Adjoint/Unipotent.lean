@@ -8,13 +8,18 @@ module
 public import Mathlib.RingTheory.Nilpotent.Exp
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Tangent
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.FormStabilizer
-public import TauCeti.Algebra.Lie.InvariantForm.Basic
+import TauCeti.Algebra.Lie.InvariantForm.Basic
 import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Differential
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Differential
 import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.Algebra.Lie.Basic
 import TauCeti.LinearAlgebra.End.Exp
 import TauCeti.RingTheory.Nilpotent.Exp.Basic
+public import Mathlib.Algebra.Lie.InvariantForm
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Points acting by exponentials in the adjoint action

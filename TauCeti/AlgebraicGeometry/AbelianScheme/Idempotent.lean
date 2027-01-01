@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Group.Idempotent
 public import TauCeti.AlgebraicGeometry.AbelianScheme.Retract
 public import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Idempotent
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
 
 /-!
 # The abelian scheme cut out by an idempotent endomorphism

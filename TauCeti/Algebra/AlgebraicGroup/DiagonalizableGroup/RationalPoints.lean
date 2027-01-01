@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Vanishing
 import TauCeti.Algebra.MonoidAlgebra.CharEval.Pairing
+public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 
 /-!
 # Rational points of diagonalizable groups

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.MixedModel.ConeIntegral.Gamma
+import TauCeti.Analysis.HeisenbergModel.Fock.MixedModel.ConeIntegral.Gamma
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom.RealLine.DeterminantVector
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom.RealLine.Embedding
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom.RealLine.MixedModel
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.FockUnitary.MaxCompact
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.FockUnitary.MaxCompact
+public import TauCeti.MeasureTheory.Measure.Haar.ArchimedeanMultHaar.Gamma
+public import TauCeti.Analysis.HeisenbergModel.Fock.MixedModel.ConeIntegral
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Cone integrals of determinant vectors

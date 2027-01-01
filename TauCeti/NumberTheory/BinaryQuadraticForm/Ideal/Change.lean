@@ -11,6 +11,9 @@ public import Mathlib.RingTheory.ClassGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 import Mathlib.RingTheory.Norm.Basic
 import Mathlib.Tactic.Linarith
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Form ideals under proper changes of variables

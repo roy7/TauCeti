@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Chevalley.Hopf
-public import TauCeti.Examples.Algebra.Lie.Kostant.Full.Lattice
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Chevalley.Hopf
+import TauCeti.Examples.Algebra.Lie.Kostant.Full.Lattice
+public import TauCeti.Examples.LinearAlgebra.RootSystem.Component.BaseChange
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Chevalley.Straightening
+import TauCeti.Algebra.Lie.Chevalley.Transport
 
 /-!
 # Hopf operations, order change and sign transport on the full-lattice Kostant basis of A₁ × A₁

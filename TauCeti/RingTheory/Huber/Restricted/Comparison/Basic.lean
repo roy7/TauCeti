@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.AdicRing.Basic
-public import TauCeti.RingTheory.Huber.Restricted.Adic
-public import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
+import TauCeti.RingTheory.Huber.Restricted.Adic
+import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
 public import TauCeti.RingTheory.Huber.Restricted.Reduction
-public import TauCeti.RingTheory.Huber.WeightedEval.Completion
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Reduction
+import TauCeti.RingTheory.Huber.WeightedEval.Completion
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Reduction
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UniversalProperty
+import Mathlib.Combinatorics.Matroid.Init
+public import TauCeti.RingTheory.Ideal.Maps
 
 /-!
 # Coefficient maps, evaluation, and adic reductions under the Gauss comparison

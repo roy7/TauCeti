@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Symmetric.Signature
+import TauCeti.Analysis.InnerProductSpace.Symmetric.Signature
 public import TauCeti.Geometry.Manifold.Morse.Hessian
 public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
 public import TauCeti.Geometry.Manifold.VectorField.Chart.Derivative
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization.Inner
 import TauCeti.Geometry.Manifold.VectorField.Chart.Linearization
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The chart derivative of a gradient at a critical point

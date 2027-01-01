@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Conj.CoprimePow
-public import TauCeti.Data.ZMod.Units
+import TauCeti.Algebra.Group.Conj.CoprimePow
+import TauCeti.Data.ZMod.Units
 import TauCeti.Data.ZMod.CoprimeInverse
+public import TauCeti.Algebra.Group.Conj
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+public import Mathlib.GroupTheory.Exponent
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The outer exponent of a monoid

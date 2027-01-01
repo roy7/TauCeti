@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.DisplacementKernel
-public import TauCeti.Analysis.Pseudodifferential.OutputSupport.Basic
-public import TauCeti.Analysis.Pseudodifferential.Recovery
+import TauCeti.Analysis.Pseudodifferential.OutputSupport.Basic
+import TauCeti.Analysis.Pseudodifferential.Recovery
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Differential
-public import TauCeti.Analysis.Pseudodifferential.Frequency.Multiplier
+import TauCeti.Analysis.Pseudodifferential.Frequency.Multiplier
 import TauCeti.Analysis.Distribution.SchwartzSpace.Deriv
 
 /-!

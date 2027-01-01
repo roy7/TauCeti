@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.AntiSelfDual
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.AntiSelfDual
 public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.ClosedManifold
-public import TauCeti.Geometry.Manifold.Riemannian.AlmostComplex
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import TauCeti.Geometry.Manifold.Riemannian.AlmostComplex
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 import TauCeti.Analysis.InnerProductSpace.Symmetric.Projection
 import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.CoarseAntiSelfDual
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.CliffordTwoForm
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ScalarOneForm
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The refined bound on the anti-self-dual curvature on a closed symplectic four-manifold

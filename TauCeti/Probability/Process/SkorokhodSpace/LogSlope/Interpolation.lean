@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.SkorokhodSpace.LogSlope.Limit
+import TauCeti.Probability.Process.SkorokhodSpace.LogSlope.Limit
 
 import TauCeti.Topology.Order.FiniteFamily
 import TauCeti.Topology.Order.Monotone.GeneralizedInverse
+public import TauCeti.Probability.Process.SkorokhodSpace.LogSlope
 
 /-!
 # Interpolating time changes on a finite grid

@@ -12,6 +12,7 @@ import TauCeti.Computability.SingleOracle.Combinators
 import TauCeti.Computability.SingleOracle.Domain
 import TauCeti.Computability.SingleOracle.Relative
 import TauCeti.Computability.SingleOracle.Universal
+import TauCeti.Computability.RecursiveIn
 
 /-!
 # The first existential level of the arithmetical hierarchy

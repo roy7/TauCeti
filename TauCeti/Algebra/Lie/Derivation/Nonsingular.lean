@@ -16,6 +16,8 @@ import TauCeti.Algebra.Lie.Derivation.Solvable
 import TauCeti.Algebra.Lie.Killing.AdNilpotent
 import TauCeti.LinearAlgebra.Submodule.EqOn
 import TauCeti.RepresentationTheory.Lie.AdNilpotent
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Jacobson's theorem: Lie algebras with an injective derivation are nilpotent

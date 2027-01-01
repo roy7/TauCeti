@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Gradient
-public import TauCeti.Analysis.Convex.Differentiability
-public import TauCeti.Analysis.Convex.MongeAmpere.Transport
-public import TauCeti.MeasureTheory.OptimalTransport.CTransform.Quadratic
+import TauCeti.Analysis.Calculus.Gradient
+import TauCeti.Analysis.Convex.Differentiability
+import TauCeti.Analysis.Convex.MongeAmpere.Transport
+import TauCeti.MeasureTheory.OptimalTransport.CTransform.Quadratic
 public import TauCeti.MeasureTheory.OptimalTransport.Cost.CyclicalMonotonicity
-public import TauCeti.MeasureTheory.OptimalTransport.Cost.Mixture
-public import TauCeti.MeasureTheory.OptimalTransport.Existence.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Cost.Mixture
+import TauCeti.MeasureTheory.OptimalTransport.Existence.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.Monge
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
 import TauCeti.Analysis.Convex.FenchelMoreau
@@ -19,6 +19,8 @@ import TauCeti.Analysis.Convex.MongeAmpere.Decomposition
 import TauCeti.Analysis.Convex.MongeAmpere.Interpolation
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Prod
 import TauCeti.MeasureTheory.OptimalTransport.Duality.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Cost.Quadratic
+public import TauCeti.Analysis.Convex.MongeAmpere.Basic
 
 /-!
 # Brenier's theorem

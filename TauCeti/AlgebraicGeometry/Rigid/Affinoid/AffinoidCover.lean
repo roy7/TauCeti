@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.RationalCover
+import TauCeti.AlgebraicGeometry.Rigid.Affinoid.RationalCover
+import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Refinement
+public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Presheaf
+public import TauCeti.RingTheory.Affinoid.Subdomain.Rational.Basis
+public import Mathlib.Topology.Sheaves.Presheaf
+public import Mathlib.CategoryTheory.Sites.IsSheafFor
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Gluing on affinoid covers with a rational refinement

@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Moments.Variance
-public import TauCeti.Probability.IdentDistrib.Basic
+import TauCeti.Probability.Moments.Variance
+import TauCeti.Probability.IdentDistrib.Basic
 public import Mathlib.Probability.Independence.Basic
 import Mathlib.MeasureTheory.Function.LpSpace.Complete
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
 import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
+import TauCeti.MeasureTheory.Function.LpSeminorm.Truncation
+public import Mathlib.Probability.IdentDistrib
+import TauCeti.MeasureTheory.Function.Lp.Norm
 
 /-!
 # Bounded centered approximations in mean square

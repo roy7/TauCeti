@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorProduct.Transport
+import TauCeti.LinearAlgebra.TensorProduct.Transport
 public import TauCeti.RepresentationTheory.PeriodRing.Admissible
 
 /-!

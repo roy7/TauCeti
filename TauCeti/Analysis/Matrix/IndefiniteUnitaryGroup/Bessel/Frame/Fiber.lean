@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Gram.Reindex
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Dual.Columns
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.StandardPosition
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Gram.Reindex
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Dual.Columns
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.StandardPosition
 public import TauCeti.MeasureTheory.Measure.HermitianMatrix.GramDensity
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Inclusion
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.TotalMass
@@ -17,6 +17,18 @@ import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
 import TauCeti.Topology.Instances.Matrix
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Unipotent.Haar
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Gram.Fiber
+public import TauCeti.MeasureTheory.Measure.HermitianMatrix.SkewHermitian
+public import TauCeti.MeasureTheory.Measure.FiberMeasure
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.FreeEntries
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Inclusion
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.FramePerp
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Basic
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Topology.Algebra.Star.Unitary
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Convolution with Haar measure on the fixer of the Bessel frame

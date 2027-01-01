@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Injective.Hom
-public import TauCeti.Algebra.Module.Torsion.QuotientLinearMap
-public import TauCeti.RingTheory.Length
+import TauCeti.Algebra.Module.Injective.Hom
+import TauCeti.Algebra.Module.Torsion.QuotientLinearMap
+import TauCeti.RingTheory.Length
 import TauCeti.Algebra.Module.LinearMap.HomLength
+public import Mathlib.RingTheory.Length
+public import Mathlib.Algebra.Module.Injective
 
 /-!
 # Injective cogenerators over a commutative ring

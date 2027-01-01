@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Birational.Graph.Basic
-public import TauCeti.AlgebraicGeometry.Birational.InversePartialIso
-public import TauCeti.AlgebraicGeometry.Birational.PartialIso
+import TauCeti.AlgebraicGeometry.Birational.InversePartialIso
+import TauCeti.AlgebraicGeometry.Birational.PartialIso
+public import Mathlib.AlgebraicGeometry.Birational.Composition
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
 
 /-!
 # The graph of the inverse of a birational map

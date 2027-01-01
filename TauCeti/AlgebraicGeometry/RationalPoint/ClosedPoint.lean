@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ArithmeticFunction.Moebius
-public import TauCeti.AlgebraicGeometry.RationalPoint.Finite.Basic
+import TauCeti.AlgebraicGeometry.RationalPoint.Finite.Basic
 public import TauCeti.AlgebraicGeometry.RationalPoint.Frobenius
 import TauCeti.AlgebraicGeometry.RationalPoint.ResidueField
 import TauCeti.AlgebraicGeometry.Scheme.ClosedPoint
 import TauCeti.FieldTheory.Finite.Polynomial
+import TauCeti.AlgebraicGeometry.ResidueDegree
+public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
+public import Mathlib.AlgebraicGeometry.ResidueField
+public import Mathlib.AlgebraicGeometry.Morphisms.QuasiCompact
 
 /-!
 # Counting rational points by closed-point degree

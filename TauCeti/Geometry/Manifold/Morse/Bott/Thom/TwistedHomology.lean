@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 public import TauCeti.Geometry.Manifold.Morse.Bott.Family.NegativeOrientation
-public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Pair
+import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Pair
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
-public import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Descent
+import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Descent
+import TauCeti.Geometry.Manifold.Morse.Bott.Homology
+import TauCeti.Geometry.Manifold.Morse.Bott.NormalSubbundle
+import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
+public import TauCeti.Topology.Order.Sublevel
+public import TauCeti.AlgebraicTopology.Singular.Relative
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Algebra.Category.ModuleCat.AB
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The homology across a Morse–Bott level with orientation-twisted coefficients

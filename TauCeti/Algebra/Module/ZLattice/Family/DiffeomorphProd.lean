@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Family.ContMDiff
+import TauCeti.Algebra.Module.ZLattice.Family.ContMDiff
 public import TauCeti.Algebra.Module.ZLattice.Family.HomeomorphProd
-public import TauCeti.Algebra.Module.ZLattice.Family.Isotrivial
+import TauCeti.Algebra.Module.ZLattice.Family.Isotrivial
+public import TauCeti.Algebra.Module.ZLattice.Family.Manifold
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The smooth global trivialization of a family of tori

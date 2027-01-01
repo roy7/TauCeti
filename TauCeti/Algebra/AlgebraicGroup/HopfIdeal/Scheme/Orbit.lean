@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors, Codex, Richard Eager
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Orbit
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Basic
 public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
 import TauCeti.AlgebraicGeometry.ResidueField
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
+public import Mathlib.AlgebraicGeometry.Group.Affine
 
 /-!
 # Orbit maps of closed subgroups on spectra

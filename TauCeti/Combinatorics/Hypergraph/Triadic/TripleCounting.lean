@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Hypergraph.Triadic.InducedCounting
+import TauCeti.Combinatorics.Hypergraph.Triadic.InducedCounting
+public import TauCeti.Combinatorics.Hypergraph.Triadic.Nontransversal
+public import TauCeti.Combinatorics.Hypergraph.Triadic.CountingParameters
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Counting a single colored triple over a triadic complex

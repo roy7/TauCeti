@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.LpSection.BundleMap
-public import TauCeti.MeasureTheory.Function.LpSection.Dense
+import TauCeti.MeasureTheory.Function.LpSection.Dense
 import TauCeti.Topology.VectorBundle.Riemannian.Hermitian.Convergence
+public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 
 /-!
 # Strong continuity of transport along continuous families of bundle maps

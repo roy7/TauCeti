@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Prod.Orientation
-public import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Eigenspace
-public import TauCeti.LinearAlgebra.Eigenspace.TensorProduct.Involution
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Prod.Orientation
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Eigenspace
+import TauCeti.LinearAlgebra.Eigenspace.TensorProduct.Involution
 import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Prod.Bijective
 import TauCeti.LinearAlgebra.QuadraticForm.WithLp.L2
+public import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Prod.Basic
+public import TauCeti.LinearAlgebra.Orientation.Prod
+public import TauCeti.LinearAlgebra.Eigenspace.Involution
+public import Mathlib.Analysis.InnerProductSpace.ProdL2
 
 /-!
 # Half-spin decomposition of graded Clifford tensor products

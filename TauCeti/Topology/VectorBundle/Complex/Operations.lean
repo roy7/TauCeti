@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.VectorBundle.Complex.Clutching
 public import TauCeti.Topology.VectorBundle.TensorProduct.Basic
+import TauCeti.Topology.VectorBundle.Contractible
 
 /-!
 # Clutching numbers of direct sums and tensor products

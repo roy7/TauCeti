@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 public import TauCeti.Geometry.Manifold.Diffeomorph.StripReparam.Straighten
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.InvChart
+import TauCeti.Geometry.Manifold.Instances.OnePoint.InvChart
 public import TauCeti.Geometry.Symplectic.Manifold.Prod
 import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
 import TauCeti.Analysis.Convex.SimplyConnected
@@ -16,6 +16,8 @@ import TauCeti.Geometry.Symplectic.Manifold.Prod.RelativeMoser
 import TauCeti.Geometry.Symplectic.Manifold.Sphere.SplitFormClass
 import TauCeti.Geometry.Symplectic.Manifold.StripReparam.Straighten
 import TauCeti.Topology.OpenPartialHomeomorph.SimplyConnected
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Correcting a ruling diffeomorphism to a symplectomorphism standard near infinity

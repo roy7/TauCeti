@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.RankTwo
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeB.Basic
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeB.Two.Agreement
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The spin carrier of `B₂(q)` in the pinned symplectic model

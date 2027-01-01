@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Finite.PrimitivePolynomial.Roots
+import TauCeti.FieldTheory.Finite.PrimitivePolynomial.Roots
 import TauCeti.RingTheory.RootsOfUnity.MinimalPeriod
+public import TauCeti.FieldTheory.Finite.PrimitivePolynomial.Basic
+import TauCeti.FieldTheory.Finite.Minpoly.Orbit
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-!
 # Common root powers of polynomials over finite fields

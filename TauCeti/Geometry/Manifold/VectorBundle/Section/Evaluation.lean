@@ -10,6 +10,7 @@ import TauCeti.Analysis.Calculus.ContDiff.OperatorFamily
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.FiniteAtlas
 import TauCeti.Geometry.Manifold.ExtChartAt.LocallyCompact
 import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Evaluation on Banach spaces of `C^k` sections is `C^k`

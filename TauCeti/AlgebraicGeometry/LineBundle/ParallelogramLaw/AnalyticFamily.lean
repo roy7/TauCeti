@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.ParallelogramLaw.HomogeneousCoordinates
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.FiberProduct
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.HomogeneousCoordinates
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.FiberProduct
+import TauCeti.AlgebraicGeometry.LineBundle.ParallelogramLaw.HomogeneousCoordinates
+import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.FiberProduct
+import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.HomogeneousCoordinates
+import TauCeti.Topology.Algebra.PointTopology.Scheme.FiberProduct
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.Group
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily
+public import TauCeti.AlgebraicGeometry.LineBundle.HomogeneousCoordinates
+public import TauCeti.AlgebraicGeometry.LineBundle.Pairing.Basic
 
 /-!
 # The parallelogram law along analytic families of points

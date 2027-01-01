@@ -7,13 +7,16 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Haar.DistribChar
 public import Mathlib.Topology.LocallyConstant.Basic
-public import TauCeti.MeasureTheory.Measure.Haar.DistribChar.Matrix
+import TauCeti.MeasureTheory.Measure.Haar.DistribChar.Matrix
 public import TauCeti.NumberTheory.LocalField.Uniformizer
 public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
 import TauCeti.MeasureTheory.Group.LocalFieldScaling
 import TauCeti.NumberTheory.LocalField.Topology
 import TauCeti.RingTheory.Valuation.Integers
 import TauCeti.RingTheory.Valuation.ValuationRing.Basic
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+import TauCeti.NumberTheory.LocalField.NormedField
+public import TauCeti.Topology.Instances.Matrix
 
 /-!
 # The Haar character of a nonarchimedean local field

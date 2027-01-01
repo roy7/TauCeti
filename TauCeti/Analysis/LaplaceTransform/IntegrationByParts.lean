@@ -6,7 +6,7 @@ Authors: Bastiaan J Braams
 module
 
 public import TauCeti.Analysis.Asymptotics.Expansion.Basic
-public import TauCeti.Analysis.LaplaceTransform.Basic
+import TauCeti.Analysis.LaplaceTransform.Basic
 public import Mathlib.Analysis.SpecialFunctions.Exp
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.Analysis.Calculus.Taylor
@@ -17,6 +17,8 @@ import TauCeti.Analysis.LaplaceTransform.Remainder
 import TauCeti.MeasureTheory.Integral.Exp.Complex
 import TauCeti.MeasureTheory.Integral.Exp.Damped
 import TauCeti.MeasureTheory.Integral.Exp.Decay
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Laplace integrals by integration by parts

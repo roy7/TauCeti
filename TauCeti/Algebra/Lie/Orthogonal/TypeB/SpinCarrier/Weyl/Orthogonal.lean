@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.ChevalleyRelations
+import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.ChevalleyRelations
+public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Orthogonal rank-one Weyl words in the type-B spin carrier

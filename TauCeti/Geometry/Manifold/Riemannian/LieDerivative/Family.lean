@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.MFDeriv.FamilyVariation
 public import TauCeti.Geometry.Manifold.Riemannian.LieDerivative
 import TauCeti.Geometry.Manifold.Riemannian.Immersion.FirstVariation.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Differentiating metric pullbacks along families

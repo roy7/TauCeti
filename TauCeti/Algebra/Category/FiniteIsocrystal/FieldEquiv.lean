@@ -12,7 +12,7 @@ public import TauCeti.Algebra.Category.FiniteIsocrystal.ExtendScalars
 import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 import TauCeti.Algebra.Module.Equiv.Basic
 import TauCeti.LinearAlgebra.Basis.Semilinear
-import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
+public import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
 
 /-!
 # Finite isocrystals along an isomorphism of fields

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Expanders.RotationMap.SimpleGraph
+import TauCeti.Combinatorics.Expanders.RotationMap.SimpleGraph
+public import TauCeti.Combinatorics.Expanders.RotationMap.Spectral
+public import Mathlib.Combinatorics.SimpleGraph.AdjMatrix
 
 /-!
 # Rotation maps of complete graphs

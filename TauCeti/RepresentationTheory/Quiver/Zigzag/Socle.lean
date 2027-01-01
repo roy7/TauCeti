@@ -7,6 +7,14 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Radical
 public import TauCeti.RingTheory.SimpleModule.Socle
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 
 /-!
 # The socle and the top of a zigzag algebra

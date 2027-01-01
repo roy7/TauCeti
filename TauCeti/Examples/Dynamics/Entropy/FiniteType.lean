@@ -5,10 +5,13 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Dynamics.Entropy.FiniteType
+import TauCeti.Dynamics.Entropy.FiniteType
 public import Mathlib.NumberTheory.Real.GoldenRatio
 public import Mathlib.LinearAlgebra.Matrix.Notation
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Nonnegative
+public import TauCeti.Dynamics.SymbolicDynamics.FiniteType
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Positive
+public import Mathlib.Analysis.Normed.Algebra.Spectrum
 
 /-!
 # Worked examples: entropy of subshifts of finite type

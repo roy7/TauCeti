@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorProduct.ULift
+import TauCeti.LinearAlgebra.TensorProduct.ULift
 public import TauCeti.RingTheory.GradedAlgebra.TensorProduct
 public import TauCeti.RingTheory.GradedAlgebra.ULift
 

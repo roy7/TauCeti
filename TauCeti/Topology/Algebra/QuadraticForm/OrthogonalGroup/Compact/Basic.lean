@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.QuadraticMap
+import TauCeti.Analysis.Normed.Module.QuadraticMap
 public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.HyperbolicPair
-public import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Closed
+import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Closed
 import TauCeti.LinearAlgebra.QuadraticForm.Representation
-import Mathlib.LinearAlgebra.Transvection.Basic
+public import Mathlib.LinearAlgebra.Transvection.Basic
+public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Compactness of the orthogonal group over a local field

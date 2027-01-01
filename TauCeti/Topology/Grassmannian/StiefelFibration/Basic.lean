@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Grassmannian.StiefelFibration.SpecialUnitary
+import TauCeti.Topology.Grassmannian.StiefelFibration.SpecialUnitary
+public import TauCeti.Topology.Grassmannian.FrameQuotient
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
 
 /-!
 # The Stiefel fibration `SO(m) → SO(r + m) → V_r(ℝ^(r + m))`

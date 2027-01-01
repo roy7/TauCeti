@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZMod.Injective
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.ZMod
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Cup
-public import TauCeti.RingTheory.SimpleModule.InjectiveProjective
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.CupForm
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.TateDuality
-public import TauCeti.Topology.Algebra.GroupAction.InternalHom.DoubleDual
+import TauCeti.Algebra.Module.ZMod.Injective
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.ZMod
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Cup
+import TauCeti.RingTheory.SimpleModule.InjectiveProjective
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.CupForm
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.TateDuality
+import TauCeti.Topology.Algebra.GroupAction.InternalHom.DoubleDual
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.FixedPoints
+import TauCeti.Algebra.Module.ZMod.Dual
 
 /-!
 # Tate's duality maps of a Demushkin group

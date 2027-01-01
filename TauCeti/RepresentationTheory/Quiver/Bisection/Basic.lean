@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.Basic
 import TauCeti.Data.Finite.Matching
+import TauCeti.SetTheory.Cardinal.Finite
 
 /-!
 # Bisections of a quiver

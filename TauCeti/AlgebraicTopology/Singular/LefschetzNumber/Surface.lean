@@ -5,15 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Coefficients
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Field
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Coefficients
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Field
 public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Basic
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FlatCoefficients
-public import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.FlatCoefficients
+import TauCeti.AlgebraicTopology.Singular.Reduced
 import Mathlib.Algebra.Module.Rat
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Cohomology
 import TauCeti.LinearAlgebra.BilinearForm.Isometry.Charpoly
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Degree
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Compact
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.PowerSeries.WellKnown
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Algebra.CharP.Algebra
 
 /-!
 # The Lefschetz zeta function of a self-map of a closed oriented surface

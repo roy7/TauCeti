@@ -14,6 +14,8 @@ import TauCeti.Algebra.Bialgebra.MonoidAlgebra.Augmentation
 import TauCeti.Algebra.Coalgebra.Comodule.Weight.Regular
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.LinearAlgebra.LinearMap.Range
+import TauCeti.Algebra.HopfAlgebra.GroupLike.FiniteGeneration
+import TauCeti.Algebra.HopfAlgebra.Basic
 
 /-!
 # Quotient groups of diagonalizable affine groups

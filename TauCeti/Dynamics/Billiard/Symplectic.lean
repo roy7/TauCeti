@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DifferentialForm.Exact
-public import TauCeti.Dynamics.Billiard.Smooth
+import TauCeti.Analysis.Calculus.DifferentialForm.Exact
+import TauCeti.Dynamics.Billiard.Smooth
 public import TauCeti.Geometry.Symplectic.Liouville.Plane
 import TauCeti.Analysis.InnerProductSpace.NormPow
+public import TauCeti.Dynamics.Billiard.GeneratingFunction
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The billiard map is exact symplectic

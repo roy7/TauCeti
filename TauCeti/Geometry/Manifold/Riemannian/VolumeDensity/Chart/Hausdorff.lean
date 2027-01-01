@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.MetricBridge
-public import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+import TauCeti.Geometry.Manifold.Riemannian.MetricBridge
+import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # Local comparison of Riemannian and tangent Hausdorff measures

@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.SpectralSequence.Bicomplex.Basic
-public import TauCeti.Algebra.Homology.ShortComplex.Colimit
-public import TauCeti.AlgebraicTopology.Singular.Cech.OrderedQuasiIso
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import TauCeti.AlgebraicTopology.Singular.Cech.OrderedQuasiIso
+public import TauCeti.AlgebraicTopology.Singular.Cech
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The Čech--singular spectral sequence

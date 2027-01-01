@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.EVariationComparison
+import TauCeti.Geometry.Manifold.Riemannian.EVariationComparison
 public import TauCeti.Topology.EMetricSpace.Component
 
 /-!

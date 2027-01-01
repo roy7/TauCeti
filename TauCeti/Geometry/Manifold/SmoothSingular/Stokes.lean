@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.SmoothSingular.Chains
-public import TauCeti.Analysis.Calculus.DifferentialForm.Simplex
-public import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Analysis.Calculus.DifferentialForm.Simplex
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 import TauCeti.MeasureTheory.Integral.FullSimplex
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Stokes' theorem for smooth singular simplices and chains

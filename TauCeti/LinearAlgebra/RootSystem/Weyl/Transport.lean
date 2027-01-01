@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.EquivComp
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+public import Mathlib.LinearAlgebra.RootSystem.WeylGroup
 
 /-!
 # Transporting the Weyl group along an equivalence of root pairings

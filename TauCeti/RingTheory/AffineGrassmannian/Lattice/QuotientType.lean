@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Module.Lattice.ElementaryDivisors.Chain
 public import TauCeti.Algebra.Module.ProjectiveLattice.Determinant
-public import TauCeti.Algebra.Module.ProjectiveLattice.Quotient
+import TauCeti.Algebra.Module.ProjectiveLattice.Quotient
 public import TauCeti.RingTheory.AffineGrassmannian.Lattice.Cartan
 public import TauCeti.RingTheory.Filtration.Demazure
 import TauCeti.Algebra.Module.DiscreteValuationRing.ElementaryDivisors
@@ -15,6 +15,7 @@ import TauCeti.Algebra.Module.Submodule.Quotient.Basic
 import TauCeti.Data.Fintype.Fiber.Basic
 import TauCeti.Algebra.Order.BigOperators.Sum.Min
 import TauCeti.RingTheory.FittingIdeal.Length
+import TauCeti.RingTheory.Length
 
 /-!
 # Lattices of bounded quotient type over a discrete valuation ring

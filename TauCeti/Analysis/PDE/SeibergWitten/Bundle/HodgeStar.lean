@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Clifford.Isomorphism
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.LinearMap
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.LinearMap
 import TauCeti.Geometry.Lie.Representation
+public import TauCeti.Topology.VectorBundle.Associated.LinearMap
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.RingTheory.Flat.TorsionFree
+public import TauCeti.Algebra.Star.Basic
 
 /-!
 # The Hodge star of the bundle of two-vectors of a `Spinᶜ` structure

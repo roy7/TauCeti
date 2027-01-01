@@ -7,6 +7,11 @@ module
 
 public import TauCeti.LinearAlgebra.BilinearForm.CausalCharacter
 public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Orthogonal complements of timelike vectors

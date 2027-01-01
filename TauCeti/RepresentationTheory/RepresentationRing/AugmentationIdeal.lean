@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Cotangent
-public import TauCeti.RepresentationTheory.RepresentationRing.Induction
+import TauCeti.RepresentationTheory.RepresentationRing.Induction
 import Mathlib.GroupTheory.FiniteAbelian.Basic
 import TauCeti.Algebra.Module.Submodule.Finite
 import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.GreenRing
+public import TauCeti.RepresentationTheory.RepresentationRing.Finrank
 
 /-!
 # The augmentation ideal of the representation ring

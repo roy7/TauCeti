@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Euclidean.Basic
 public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Distance
-public import TauCeti.Geometry.Manifold.MFDeriv.Curve
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.VectorSpace
+import TauCeti.Geometry.Manifold.MFDeriv.Curve
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.VectorSpace
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Identification of the Euclidean backward action

@@ -11,7 +11,7 @@ public import Mathlib.CategoryTheory.Localization.Monoidal.Basic
 public import Mathlib.CategoryTheory.Sites.LocallyBijective
 public import Mathlib.CategoryTheory.Sites.Localization
 public import Mathlib.LinearAlgebra.DirectSum.Finsupp
-public import TauCeti.CategoryTheory.MorphismProperty.Colimits
+import TauCeti.CategoryTheory.MorphismProperty.Colimits
 
 import TauCeti.CategoryTheory.Localization.Monoidal.Basic
 import TauCeti.CategoryTheory.Sites.Grothendieck

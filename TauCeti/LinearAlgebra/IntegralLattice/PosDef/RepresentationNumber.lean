@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Set.Card
-public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
+public import TauCeti.LinearAlgebra.IntegralLattice.Signature
+public import TauCeti.LinearAlgebra.IntegralLattice.Norm
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Shells and representation numbers of an integral lattice

@@ -7,11 +7,14 @@ module
 
 public import Mathlib.NumberTheory.LegendreSymbol.Basic
 public import Mathlib.NumberTheory.Padics.PadicNumbers
-public import TauCeti.NumberTheory.QuadraticForm.Global.CohomologicalSymbol
+import TauCeti.NumberTheory.QuadraticForm.Global.CohomologicalSymbol
 import TauCeti.NumberTheory.LocalField.QuadraticForm.OddResidue.Padic
 import TauCeti.NumberTheory.LocalField.QuadraticForm.PadicTwo
 import TauCeti.NumberTheory.QuadraticForm.Global.ArchimedeanSymbol
 import TauCeti.NumberTheory.QuadraticForm.Global.HilbertSymbol
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.Hilbert.Invariant
+public import TauCeti.NumberTheory.QuadraticForm.Global.Localization
+public import TauCeti.NumberTheory.HilbertSymbol.Basic
 
 /-!
 # Quadratic reciprocity from Hilbert reciprocity

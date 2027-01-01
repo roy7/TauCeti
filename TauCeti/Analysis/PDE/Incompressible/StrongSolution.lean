@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakLaplacianLp
+import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakLaplacianLp
 public import TauCeti.Analysis.PDE.Incompressible.WeakSolution
-public import TauCeti.Data.ENNReal.Inv
+import TauCeti.Data.ENNReal.Inv
 import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.RestrictIoo
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Strong solutions of the Navier–Stokes equations

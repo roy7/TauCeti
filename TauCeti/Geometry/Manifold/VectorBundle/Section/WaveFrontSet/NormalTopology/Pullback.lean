@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology.SmoothMap
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of the pullback of scalar distributions in the normal topology

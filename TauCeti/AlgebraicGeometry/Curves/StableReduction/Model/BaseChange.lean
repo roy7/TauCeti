@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.DVRExtension.Tower
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Fibers
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Base change of models over discrete valuation rings

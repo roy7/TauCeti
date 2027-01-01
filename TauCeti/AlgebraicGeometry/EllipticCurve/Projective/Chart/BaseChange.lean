@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.Chart.Basic
 public import Mathlib.RingTheory.TensorProduct.MvPolynomial
 import TauCeti.RingTheory.TensorProduct.AlgEquiv
 import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Base change of the standard Weierstrass charts

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.ObjectProperty.Opposite
-public import TauCeti.CategoryTheory.ObjectProperty.HasFiniteResolution.Basic
+import TauCeti.CategoryTheory.ObjectProperty.HasFiniteResolution.Basic
 public import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Basic
+public import Mathlib.CategoryTheory.ObjectProperty.HasFiniteResolution.Basic
 
 /-!
 # Finite resolutions in the additive closure of one object

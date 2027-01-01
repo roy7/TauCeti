@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Little
 public import TauCeti.Analysis.Pseudodifferential.SchwartzMapping
-public import TauCeti.Analysis.Sobolev.BesselPotential.Besov
+import TauCeti.Analysis.Sobolev.BesselPotential.Besov
 import TauCeti.Analysis.Distribution.TemperateGrowth
 import TauCeti.Analysis.Distribution.TemperedDistribution.SmulLeft
 import TauCeti.Analysis.Fourier.FourierCharDeriv
@@ -17,6 +17,8 @@ import TauCeti.Analysis.PositiveDefinite.FourierAtom
 import TauCeti.Analysis.Pseudodifferential.Sobolev
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Basic
 import TauCeti.MeasureTheory.Integral.MinkowskiIntegral
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Schwartz
+import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # Pseudodifferential operators with compact spatial support on Besov spaces

@@ -9,6 +9,8 @@ public import TauCeti.Analysis.MvPolynomial.RaviartThomas.Trace
 public import TauCeti.NumericalAnalysis.FiniteElement.BrokenPolynomial.Basic
 public import TauCeti.NumericalAnalysis.FiniteElement.Neighbor
 import TauCeti.LinearAlgebra.Pi
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The global Raviart–Thomas space

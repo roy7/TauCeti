@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.FreeGroup.GenEq.Basic
 import TauCeti.GroupTheory.GroupAlgGeom.Linear
 import TauCeti.GroupTheory.GroupAlgGeom.Separated
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Proper quotients of coordinate groups of generalised equations

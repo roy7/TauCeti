@@ -9,6 +9,8 @@ public import Mathlib.Geometry.Manifold.Algebra.LieGroup
 public import TauCeti.Topology.Covering.BalancedProduct.RightTranslation
 
 import TauCeti.Geometry.Lie.Subgroup.Conjugate
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The points of `G ×_K Z` of orbit type `(K)`

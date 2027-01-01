@@ -8,6 +8,7 @@ module
 public import Mathlib.FieldTheory.AbsoluteGaloisGroup
 public import Mathlib.RepresentationTheory.Rep.Basic
 public import TauCeti.RepresentationTheory.Smooth.Basic
+import TauCeti.RepresentationTheory.Stabilizer
 
 /-!
 # Finitely generated Galois modules

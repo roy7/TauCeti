@@ -7,6 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.RootSystem.CartanMatrix
 public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Base.Basic
+public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Basic
 
 /-!
 # Cartan matrices under scalar restriction

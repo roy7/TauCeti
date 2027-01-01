@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.AtomicModel.Basic
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
-public import TauCeti.Combinatorics.Young.StandardTableau.Reading
+import TauCeti.Combinatorics.Young.StandardTableau.Reading
 import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Reverse
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Young blocks acting by zero in the signed checked representation

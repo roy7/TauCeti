@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Compact.SchurOrthogonality
+import TauCeti.RepresentationTheory.Compact.SchurOrthogonality
 public import TauCeti.RepresentationTheory.Continuous.Unitary.FormalDegree
 import TauCeti.RepresentationTheory.Irreducible
+public import TauCeti.RepresentationTheory.Compact.MatrixCoefficient
+public import Mathlib.RepresentationTheory.Irreducible
 
 /-!
 # The formal degree of an irreducible representation of a compact group

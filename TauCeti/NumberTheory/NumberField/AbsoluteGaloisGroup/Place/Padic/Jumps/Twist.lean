@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Jumps
 -- Non-public: used only inside proofs.
 import TauCeti.NumberTheory.Padics.Complex.HodgeTate.CharacterTwist
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Hodge–Tate jumps of a twist by a character

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tiling.Lozenge.Integrable
+import TauCeti.Combinatorics.Tiling.Lozenge.Integrable
 public import TauCeti.Combinatorics.Tiling.Lozenge.Lattice
 import TauCeti.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.LevelSet
+public import TauCeti.Combinatorics.Tiling.Lozenge.CharacteristicFunction
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
 
 /-!
 # The kernel `G_w` inverts the Kasteleyn matrix of the plane

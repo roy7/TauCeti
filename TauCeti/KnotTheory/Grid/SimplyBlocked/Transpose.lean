@@ -7,6 +7,8 @@ module
 
 public import TauCeti.KnotTheory.Grid.Differential.Transpose
 public import TauCeti.KnotTheory.Grid.Grading.SimplyBlocked
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Diagonal reflection of the simply blocked grid complex

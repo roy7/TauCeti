@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.SemilinearGroup.Basic
-public import TauCeti.FieldTheory.Finite.RingAut
+import TauCeti.FieldTheory.Finite.RingAut
+public import Mathlib.Data.Nat.Prime.Defs
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 # Order of the semilinear group

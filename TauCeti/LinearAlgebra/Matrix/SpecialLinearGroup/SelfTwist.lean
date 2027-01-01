@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Perfect
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Perfect
+public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
 
 /-!
 # Full-image representations have no scalar self-twist

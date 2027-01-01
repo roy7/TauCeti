@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 import TauCeti.Analysis.Complex.Euclidean.Prod
-public import TauCeti.Analysis.Normed.Lp.ProdLp.HemisphereGraph
-public import TauCeti.Geometry.Sphere.LinearIsometry
+import TauCeti.Analysis.Normed.Lp.ProdLp.HemisphereGraph
+import TauCeti.Geometry.Sphere.LinearIsometry
 
 /-!
 # The hemispheres of `S²` as graphs over the unit disc

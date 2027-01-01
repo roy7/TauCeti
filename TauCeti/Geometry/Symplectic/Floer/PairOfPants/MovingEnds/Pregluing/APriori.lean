@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Chart
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.EndChart.APriori
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.EndChart.APriori
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds
+public import TauCeti.Analysis.ODE.DysonSeries
 
 /-!
 # Uniform neck and end bounds near a broken sphere with moving input ends

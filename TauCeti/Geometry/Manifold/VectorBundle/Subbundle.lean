@@ -23,6 +23,8 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.FiberwiseLinear
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Extension.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
 import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Analysis.Normed.Module.ContinuousInverse
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Subbundles spanned by smooth local frames, and subbundle inclusions

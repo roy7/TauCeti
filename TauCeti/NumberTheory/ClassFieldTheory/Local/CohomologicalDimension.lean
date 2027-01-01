@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.DegreeThree
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.ClassFormation
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.DegreeThree
+import TauCeti.NumberTheory.ClassFieldTheory.Local.ClassFormation
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
 
 /-!
 # The third cohomology of the units of a local field

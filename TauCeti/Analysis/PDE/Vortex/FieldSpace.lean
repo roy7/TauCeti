@@ -9,9 +9,9 @@ public import Mathlib.Analysis.Distribution.Sobolev
 public import Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs
 public import TauCeti.Analysis.PDE.Vortex.Reconstruction
 public import TauCeti.Analysis.PDE.Vortex.Reference
-public import TauCeti.Analysis.PDE.Vortex.ScalarEquation
+import TauCeti.Analysis.PDE.Vortex.ScalarEquation
 public import TauCeti.Analysis.Distribution.Sobolev
-public import TauCeti.Analysis.Sobolev.BesselPotential.Operator
+import TauCeti.Analysis.Sobolev.BesselPotential.Operator
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.InnerProductSpace.Harmonic.Constructions
 import TauCeti.Analysis.Distribution.TemperateGrowth
@@ -22,6 +22,8 @@ import TauCeti.Analysis.Calculus.IteratedFDeriv.Basis.Basic
 import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
 import TauCeti.MeasureTheory.Integral.Exp.Decay
 import TauCeti.MeasureTheory.Function.Lp.FiniteDimensional
+public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
+import TauCeti.Analysis.Sobolev.BesselPotential.Basic
 
 /-!
 # The affine Sobolev space of framed plane vortex fields

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Set.Card
-public import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
+import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
 
 import TauCeti.Combinatorics.SimpleGraph.Chordal.Simplicial
+public import Mathlib.Combinatorics.SimpleGraph.Clique
 
 /-!
 # Clique tags

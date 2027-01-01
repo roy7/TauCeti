@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Determinant.DirectSum.LinearMap
+import TauCeti.LinearAlgebra.Determinant.DirectSum.LinearMap
 public import TauCeti.LinearAlgebra.Determinant.Dual
 public import TauCeti.LinearAlgebra.Determinant.Pi.Basic
 public import TauCeti.LinearAlgebra.Pi.Map
-public import TauCeti.LinearAlgebra.Pi.Prod
+import TauCeti.LinearAlgebra.Pi.Prod
 import TauCeti.LinearAlgebra.PiTensorProduct.Dual
+import TauCeti.LinearAlgebra.ExteriorPower.Basis
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Determinant lines of finite families of maps

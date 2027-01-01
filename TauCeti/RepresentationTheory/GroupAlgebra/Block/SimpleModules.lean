@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Lift
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Lift
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Principal
 public import TauCeti.RepresentationTheory.Simple.Basic
 import TauCeti.Algebra.MonoidAlgebra.MapDomain
@@ -17,6 +17,9 @@ import TauCeti.RepresentationTheory.Simple.OfModule
 import TauCeti.RingTheory.Idempotents.Jacobson
 import TauCeti.RingTheory.Idempotents.Module
 import TauCeti.RingTheory.KrullSchmidt.Indecomposable
+public import TauCeti.Algebra.MonoidAlgebra.Center
+public import Mathlib.RingTheory.Henselian
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The simple modules of a block

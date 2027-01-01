@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Lie.D4.Tripled.Generated.WeightTorus
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Basic
 import TauCeti.Algebra.Lie.D4.Tripled.MaximalTorus
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Separation
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
 
 /-!
 # The maximal torus of the generated tripled D₄ group

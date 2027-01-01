@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.Ultrametric
-public import TauCeti.Examples.Combinatorics.Tree.Plane.WeakConvergence
+import TauCeti.Combinatorics.Tree.Plane.Ultrametric
+import TauCeti.Examples.Combinatorics.Tree.Plane.WeakConvergence
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Examples: the local ultrametric on plane trees

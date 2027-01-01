@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Star.Projection.Scalar
 public import TauCeti.Analysis.CStarAlgebra.Matrix.CompletelyPositive
 public import TauCeti.Analysis.CStarAlgebra.State.AmenableTrace.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Concrete examples and counterexamples for tracial states and trace kernels

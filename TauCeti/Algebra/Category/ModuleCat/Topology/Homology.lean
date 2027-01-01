@@ -11,9 +11,13 @@ public import Mathlib.Algebra.Homology.ConcreteCategory
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
-public import TauCeti.Topology.Algebra.Module.Quotient
+import TauCeti.Topology.Algebra.Module.Quotient
 import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
 import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homology in `TopModuleCat` as a concrete subquotient

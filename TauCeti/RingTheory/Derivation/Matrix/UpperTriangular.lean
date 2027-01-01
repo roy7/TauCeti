@@ -9,6 +9,9 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Ba
 public import TauCeti.LinearAlgebra.Matrix.Hessenberg.Basic
 public import TauCeti.RingTheory.Derivation.Matrix.Basic
 import TauCeti.RingTheory.Derivation.Determinant
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Upper triangular gauge transformations of connection matrices

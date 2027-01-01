@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Probability.Distributions.ChiSquared.Basic
 public import TauCeti.Probability.Distributions.FisherSnedecor.Basic
-public import TauCeti.Probability.Distributions.Gamma.Beta
+import TauCeti.Probability.Distributions.Gamma.Beta
+import TauCeti.Probability.Distributions.Gamma.Basic
 
 /-!
 # Fisher's F law as a ratio of independent chi-squared variables

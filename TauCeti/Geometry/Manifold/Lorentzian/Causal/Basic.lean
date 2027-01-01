@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Lorentzian.Curve.Lipschitz.Basic
-public import TauCeti.Geometry.Manifold.PiecewisePath.Endpoint
+import TauCeti.Geometry.Manifold.PiecewisePath.Endpoint
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Chronological and causal futures and pasts

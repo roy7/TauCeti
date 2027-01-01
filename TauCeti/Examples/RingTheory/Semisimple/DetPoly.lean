@@ -8,8 +8,11 @@ module
 public import Mathlib.LinearAlgebra.Matrix.StdBasis
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 public import Mathlib.LinearAlgebra.Trace
-public import TauCeti.RingTheory.Semisimple.DetPoly
+import TauCeti.RingTheory.Semisimple.DetPoly
 import Mathlib.Algebra.CharP.Lemmas
+public import TauCeti.Algebra.Module.LinearMap.Polynomial
+public import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Examples of the classification of modules by determinant polynomials

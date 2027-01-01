@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Section
-public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Product
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Section
+import TauCeti.Algebra.Coalgebra.Comodule.Induced.Product
+public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Adjunction
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Exact
 
 /-!
 # Induction from the kernel of a quotient with a regular section

@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cylinder.End
+import TauCeti.Geometry.Symplectic.Floer.Cylinder.End
 import TauCeti.Geometry.Manifold.Instances.AddCircle
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Frame
 import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Existence
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.UnitaryFrame.Cylinder
 import TauCeti.Topology.Instances.AddCircle.Coe
 import TauCeti.Topology.Instances.Real.Periodic
+public import TauCeti.Geometry.Symplectic.Floer.Cylinder.Frame
+public import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Unitary frames along a cylinder which are unitary orbit frames on the ends

@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Module.LinearMap.FiniteRange
 public import Mathlib.LinearAlgebra.Dimension.LinearMap
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Basic
 
 /-!
 # Rank bounds for continuous linear maps

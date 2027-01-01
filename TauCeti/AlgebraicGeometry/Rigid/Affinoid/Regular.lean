@@ -10,6 +10,11 @@ public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Stalk
 
 import TauCeti.RingTheory.AdicCompletion.LocalRing
 import TauCeti.RingTheory.RegularLocalRing.RingEquiv
+import TauCeti.RingTheory.Affinoid.FiniteQuotient
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Regularity of the analytic stalk at a classical point

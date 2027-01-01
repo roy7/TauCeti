@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.ProductChart
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.ProductChart
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.ExternalTensor
 import TauCeti.Geometry.Manifold.VectorBundle.EuclideanProd
 import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Complex
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.ConicLift
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Tensor
+public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.CutoffFrame
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization
+public import TauCeti.Analysis.InnerProductSpace.Euclidean.Prod
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Classical approximations of `P ⊗ 1` and `1 ⊗ Q` in the Sobolev norms of `M × N`

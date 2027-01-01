@@ -8,6 +8,16 @@ module
 import TauCeti.Combinatorics.Graph.Connectivity.Ear.Characterization
 import TauCeti.Combinatorics.Graph.Orientation.Walk
 import Mathlib.Combinatorics.Quiver.ConnectedComponent
+import TauCeti.Combinatorics.Graph.Connectivity.Ear.EdgeConnected
+import TauCeti.Combinatorics.Graph.Connectivity.Ear.Extension
+import TauCeti.Combinatorics.Graph.Connectivity.Ear.VertexStart
+import TauCeti.Combinatorics.Graph.Connectivity.Bridge.Basic
+import TauCeti.Combinatorics.Graph.Delete
+import TauCeti.Combinatorics.Graph.Connectivity.EdgeCut.Basic
+import TauCeti.Combinatorics.Quiver.Vertices
+import TauCeti.Combinatorics.Quiver.Prefunctor
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
+import TauCeti.Data.ENat.Lattice
 
 /-!
 # Multigraph ear-decomposition and `2`-edge-connectivity examples

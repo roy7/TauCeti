@@ -5,10 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Cosemisimple
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Cosemisimple
 public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Isotypic
 public import Mathlib.Algebra.DirectSum.Module
 import TauCeti.RingTheory.SimpleModule.Socle
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Morphism
+import TauCeti.Algebra.Coalgebra.Comodule.Preadditive
+public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
 
 /-!
 # Linear reductivity and the simple coefficient spaces

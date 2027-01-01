@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Paraproduct.Basic
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Paraproduct.Basic
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Conjugation
-import TauCeti.Analysis.FunctionalSpaces.BesovSpace.LowPass
+public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.LowPass
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Paraproduct.Estimate
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.PowerSingularity
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Product

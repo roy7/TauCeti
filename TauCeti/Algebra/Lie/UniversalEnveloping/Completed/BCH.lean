@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.Lie.Graded.CompletedBCHGroup.Exp
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Completed.Lie
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Completed.Primitive
+import TauCeti.Algebra.Bialgebra.Rat
+import TauCeti.Algebra.Lie.UniversalEnveloping.Primitive
 
 /-!
 # Completed BCH groups and group-like units of completed enveloping algebras

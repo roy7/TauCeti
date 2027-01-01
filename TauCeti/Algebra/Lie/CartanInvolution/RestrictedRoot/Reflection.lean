@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Decomposition
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Decomposition
 public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Sl2
-public import TauCeti.Algebra.Lie.Sl2.Weyl.Automorphism
+import TauCeti.Algebra.Lie.Sl2.Weyl.Automorphism
 
 /-!
 # Reflections of restricted roots

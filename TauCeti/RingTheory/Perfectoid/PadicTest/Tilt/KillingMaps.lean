@@ -8,6 +8,9 @@ module
 public import TauCeti.RingTheory.Perfectoid.PadicTest.NearZeros
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.IdealFamily.Basic
 import TauCeti.CategoryTheory.Subfunctor.Representable
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Maps of tests killing an ideal of the generic ring

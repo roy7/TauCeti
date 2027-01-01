@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Continuity
+import TauCeti.Probability.Distributions.Gaussian.Continuity
 public import TauCeti.Probability.Distributions.MultivariateLogNormal.Basic
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Weak continuity of multivariate log-normal laws

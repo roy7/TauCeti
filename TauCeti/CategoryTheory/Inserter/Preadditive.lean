@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.CategoryTheory.Inserter.Basic
-public import TauCeti.CategoryTheory.Linear.FullSubcategory
+import TauCeti.CategoryTheory.Inserter.Basic
+import TauCeti.CategoryTheory.Linear.FullSubcategory
+public import Mathlib.CategoryTheory.Inserter.Basic
+public import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 
 /-!
 # Preadditive structure on inserters

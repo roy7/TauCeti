@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Ring.Action.ConjAct
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Embedding
+import TauCeti.Algebra.TypeAHeckeAlgebra.Embedding
 public import TauCeti.Algebra.TypeAHeckeAlgebra.CosetBasis
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Reverse
+import TauCeti.Algebra.TypeAHeckeAlgebra.Reverse
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Prefix and shifted-tail inclusions of finite Hecke algebras

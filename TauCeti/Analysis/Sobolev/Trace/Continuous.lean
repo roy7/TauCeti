@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Trace.Multiplication
+import TauCeti.Analysis.Sobolev.Trace.Multiplication
 public import TauCeti.Analysis.Sobolev.Trace.Epigraph.Basic
 import TauCeti.Analysis.Sobolev.W1p.Mollification
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
 import Mathlib.Analysis.Calculus.BumpFunction.Convolution
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+public import TauCeti.Analysis.Sobolev.W1p.Multiplication
 
 /-!
 # Traces of continuous Sobolev functions

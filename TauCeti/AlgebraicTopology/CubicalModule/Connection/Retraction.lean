@@ -13,6 +13,8 @@ public import TauCeti.AlgebraicTopology.CubicalModule.Refined
 import TauCeti.AlgebraicTopology.DoldKan.HomotopyEquivalence
 import TauCeti.AlgebraicTopology.DoldKan.ModuleCat
 import TauCeti.Algebra.Category.ModuleCat.OfHom
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The refined normalized complex computes the homology of a cubical module with connection

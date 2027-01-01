@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Coadjoint.Height
-public import TauCeti.Algebra.Lie.InvariantForm.Positive
+import TauCeti.Algebra.Lie.InvariantForm.Positive
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Algebra.Lie.Solvable.Basic
+import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The centre, the roots and the coroots of a root-plane decomposition

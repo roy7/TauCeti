@@ -11,6 +11,7 @@ public import TauCeti.Algebra.Homology.Ext.Total
 import TauCeti.Algebra.Homology.Ext.Presentation
 import TauCeti.Algebra.Homology.Ext.SignComm
 import TauCeti.CategoryTheory.Abelian.FunctorCohomology.FlatPresentation
+public import Mathlib.CategoryTheory.Abelian.FunctorCategory
 
 /-!
 # Tensoring degree-two Ext classes between flat-valued functors

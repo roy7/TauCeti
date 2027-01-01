@@ -7,8 +7,12 @@ module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm.AbelianDeformation.Comparison
 public import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.Rescaled
-public import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.Section
-public import TauCeti.Geometry.Symplectic.Transport
+import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.Section
+import TauCeti.Geometry.Symplectic.Transport
+import TauCeti.Geometry.Manifold.DifferentialForm.DegreeZero
+public import TauCeti.Geometry.Manifold.DifferentialForm.AlmostComplexType.Section
+public import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Section
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Prod
 
 /-!
 # The complex-linear abelian deformation operator of a `Spinᶜ` structure

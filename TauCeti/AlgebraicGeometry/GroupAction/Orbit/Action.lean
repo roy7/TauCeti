@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Scheme
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+import TauCeti.AlgebraicGeometry.Morphisms.Immersion
 
 /-!
 # The algebraic action on an orbit scheme

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Asymptotic
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Boundary
 import TauCeti.Analysis.SpecialFunctions.Integrals.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Cpow
 
 /-!
 # Corner asymptotics of the Schwarz--Christoffel map

@@ -10,6 +10,7 @@ public import Mathlib.Algebra.Order.Field.Rat
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
+import TauCeti.Combinatorics.Network.Augmentation
 
 /-!
 # Mixed vertex and arrow capacity examples

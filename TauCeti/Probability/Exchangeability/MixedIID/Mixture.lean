@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.MixedIID.Implications
+import TauCeti.Probability.Exchangeability.MixedIID.Implications
 -- Non-public: used only inside the proof below.
 import TauCeti.Probability.Process.PathLaw.FiniteMarginals
 import TauCeti.MeasureTheory.Measure.Mixture.Injective
+public import TauCeti.Probability.Exchangeability.MixedIID.Basic
+import TauCeti.MeasureTheory.Measure.ProductKernel
+public import Mathlib.Probability.ProductMeasure
 
 /-!
 # The path law of a mixed i.i.d. process

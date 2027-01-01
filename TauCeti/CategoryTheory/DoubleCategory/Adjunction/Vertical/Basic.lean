@@ -7,8 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Left.Basic
 public import TauCeti.CategoryTheory.DoubleCategory.Quintet.Vertical
-public import TauCeti.CategoryTheory.Bicategory.Path.Functor
-public import TauCeti.CategoryTheory.Bicategory.Functor.Co
+import TauCeti.CategoryTheory.Bicategory.Path.Functor
+import TauCeti.CategoryTheory.Bicategory.Functor.Co
 
 /-!
 # Vertical representations of left-adjoint squares

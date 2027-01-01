@@ -11,7 +11,7 @@ public import TauCeti.FieldTheory.FunctionField.Automorphism.FixedField
 -- `TauCeti.Place.IsTame` and `TauCeti.Divisor.tameDifferent` occur in the statements below.
 public import TauCeti.FieldTheory.FunctionField.Different.Tame
 -- `TauCeti.Place.ramificationIdx` and the inertia group of a place occur in the statements below.
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Inertia
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Inertia
 -- `TauCeti.genus` occurs in the statements below.
 public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
 -- `IntermediateField.finiteDimensional_fixedField` and `IntermediateField.isGalois_fixedField` make
@@ -20,6 +20,12 @@ public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
 public import TauCeti.FieldTheory.Galois.FixedField
 -- Non-public, in the proofs only: the tame Hurwitz genus formula.
 import TauCeti.FieldTheory.FunctionField.Different.Hurwitz
+public import Mathlib.RingTheory.Valuation.RamificationGroup
+public import TauCeti.FieldTheory.IntermediateField.ScalarTower
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Tame groups of automorphisms of a function field

@@ -11,6 +11,7 @@ import TauCeti.MeasureTheory.Group.Arithmetic
 import TauCeti.MeasureTheory.Measure.Haar.DistribChar
 import TauCeti.MeasureTheory.Measure.Haar.DistribChar.FiniteProduct
 import TauCeti.Topology.Algebra.Star.SkewAdjoint
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The floor modulus

@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Complex.CanonicalProduct.Divisor
 import TauCeti.Analysis.Complex.Basic
 import TauCeti.Analysis.Complex.CanonicalProduct.Quadratic.Basic
+import TauCeti.Analysis.Complex.CanonicalProduct.Convergence
+import TauCeti.Analysis.Meromorphic.Divisor
 
 /-!
 # Paired quadratic divisor product for even entire functions with imaginary zeros

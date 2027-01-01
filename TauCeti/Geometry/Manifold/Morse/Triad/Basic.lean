@@ -14,6 +14,7 @@ import Mathlib.Geometry.Manifold.Algebra.SMul
 import Mathlib.Geometry.Manifold.ContMDiff.Constructions
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Icc
 import TauCeti.Geometry.Manifold.Morse.ScalarComposition
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Triad functions and excellent functions

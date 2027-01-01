@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Tensor.Coinvariants
+import TauCeti.RepresentationTheory.Tensor.Coinvariants
 import TauCeti.RepresentationTheory.OfMulAction
+public import Mathlib.RepresentationTheory.Coinvariants
 
 /-!
 # Tensoring a representation with the permutation bimodule of a biset

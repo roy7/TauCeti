@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.DeltaRing.ULift
 public import TauCeti.RingTheory.Prismatic.Rigidity
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The universe lift of a prism

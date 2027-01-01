@@ -14,6 +14,7 @@ import TauCeti.RingTheory.AdicCompletion.Exactness
 import TauCeti.RingTheory.AdicCompletion.Extended
 import TauCeti.RingTheory.AdicCompletion.Map
 import TauCeti.RingTheory.AdicCompletion.Quotient
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Regular sequences and principal-adic completion under bounded torsion

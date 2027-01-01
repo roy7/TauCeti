@@ -15,6 +15,7 @@ import TauCeti.Analysis.Fourier.ExpNegAbs
 import TauCeti.Analysis.Fourier.IntegrableUniqueness
 import TauCeti.Basic.Real.Sign
 import TauCeti.MeasureTheory.Integral.RpowLaplace
+import TauCeti.MeasureTheory.Integral.Exp.Decay
 
 /-!
 # The Bessel kernel

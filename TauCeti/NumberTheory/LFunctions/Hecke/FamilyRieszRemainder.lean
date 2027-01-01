@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Hecke.RieszRemainder
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # First Riesz remainders of weighted families

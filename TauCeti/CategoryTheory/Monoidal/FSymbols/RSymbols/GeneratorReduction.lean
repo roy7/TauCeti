@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.FSymbols.Defs
+import TauCeti.CategoryTheory.Monoidal.FSymbols.Defs
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Reach
 import TauCeti.CategoryTheory.Monoidal.Braided.HexagonTensor
 import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.Braiding.Unit
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Reducing the hexagon equations of R-matrices to generators

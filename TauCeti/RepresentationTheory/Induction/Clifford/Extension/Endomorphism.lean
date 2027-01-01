@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.FullFaithful
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Endomorphism algebras of Clifford multiplicities

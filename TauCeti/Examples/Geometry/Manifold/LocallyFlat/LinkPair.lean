@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.LocallyFlat.LinkPair
+import TauCeti.Geometry.Manifold.LocallyFlat.LinkPair
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Coordinates
 import TauCeti.Analysis.Normed.Group.Prod
 import TauCeti.Analysis.Normed.Module.Normalize
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Basic
+public import TauCeti.Geometry.Manifold.LocallyFlat.Basic
+public import Mathlib.Analysis.Normed.Module.Normalize
 
 /-!
 # A straight edge through a triangulated disk

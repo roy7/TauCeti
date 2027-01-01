@@ -9,6 +9,12 @@ public import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.PPolynomial
 public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.StrictChain
 import TauCeti.Algebra.BigOperators.Finset.Erase
 import TauCeti.Algebra.Ring.NegOnePow
+import TauCeti.Algebra.Polynomial.Reverse.Truncation
+import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.Degree
+import TauCeti.GroupTheory.Coxeter.Matsumoto
+import TauCeti.GroupTheory.Coxeter.Geometric.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # A nonrecursive chain formula for Kazhdan–Lusztig polynomials

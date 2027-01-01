@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Translate
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Linearization
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Linearization
 import TauCeti.Analysis.Fredholm.Criteria
 import TauCeti.Analysis.Normed.Operator.Surjective
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
@@ -15,6 +15,10 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Recentring
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Pregluing
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
 import TauCeti.MeasureTheory.Group.Measure
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Coefficient
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.End.Model
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.Index
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # Linear gluing along the pair of pants pre-glued at a recentred output end

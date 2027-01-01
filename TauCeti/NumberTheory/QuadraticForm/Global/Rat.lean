@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.QuadraticForm.Global.Signature
 import Mathlib.NumberTheory.Padics.HeightOneSpectrum
 import TauCeti.LinearAlgebra.QuadraticForm.Transport
 import TauCeti.NumberTheory.QuadraticForm.Global.Isometry
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 
 /-!
 # The Hasse–Minkowski theorem over `ℚ`

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Finset.Iterate
+import TauCeti.Data.Finset.Iterate
 public import TauCeti.GroupTheory.GroupAction.Orbit.Quotient
 public import Mathlib.Algebra.Group.Action.End
 public import Mathlib.Algebra.Group.Subgroup.ZPowers.Basic

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CompletelyMonotone.Power
+import TauCeti.Analysis.CompletelyMonotone.Power
 public import TauCeti.Analysis.CompletelyMonotone.Stieltjes.Basic
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.Analysis.Calculus.Deriv.ZPow
+public import TauCeti.Analysis.CompletelyMonotone.Basic
 
 /-!
 # Stieltjes functions are completely monotone

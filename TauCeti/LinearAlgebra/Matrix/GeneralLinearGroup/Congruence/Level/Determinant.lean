@@ -8,7 +8,7 @@ module
 -- `TauCeti.GL2K0` and `TauCeti.GL2K1` occur in the statements below.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level
 -- `Matrix.GeneralLinearGroup.diagonal` occurs in the statements below.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 
 /-!
 # Determinants of the congruence levels of `GL₂`

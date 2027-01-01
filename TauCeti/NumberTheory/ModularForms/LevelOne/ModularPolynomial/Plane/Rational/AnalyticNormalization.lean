@@ -5,16 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Normalization.SpecIntegralClosure
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Holomorphic
+import TauCeti.AlgebraicGeometry.Normalization.SpecIntegralClosure
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Holomorphic
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Uniformization
-public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Plane.Rational.Normalization
+import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Plane.Rational.Normalization
 public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Plane.Rational.Arithmetic
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.Composition
 import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.BivariatePolynomial
 import TauCeti.FieldTheory.PrimeField
 import TauCeti.RingTheory.Adjoin.RestrictScalars
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Adjoin
+import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.ArithmeticFunctionField
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Compactified
+import Mathlib.RingTheory.Radical.NatInt
+public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
+public import Mathlib.AlgebraicGeometry.Normalization
+import TauCeti.CategoryTheory.Comma.Over
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # The regular modular functions on the rational plane normalization

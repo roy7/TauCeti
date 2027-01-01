@@ -7,6 +7,8 @@ module
 
 public import Mathlib.RepresentationTheory.Character
 import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.FDRep.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Vanishing of finite coset sums of characters

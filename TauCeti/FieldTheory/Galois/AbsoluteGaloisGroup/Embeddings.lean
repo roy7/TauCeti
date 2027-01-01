@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.AbsoluteGaloisGroup
-public import TauCeti.FieldTheory.Normal.Embeddings
+import TauCeti.FieldTheory.Normal.Embeddings
+public import TauCeti.Algebra.GroupAction.AlgHom
 
 /-!
 # The absolute Galois group acting on embeddings into an algebraic closure

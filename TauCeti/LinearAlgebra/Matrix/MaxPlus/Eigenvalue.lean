@@ -7,7 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.MaxPlus.Eigenpair
 public import TauCeti.LinearAlgebra.Matrix.MaxPlus.KleenePlus
-public import TauCeti.LinearAlgebra.Matrix.MaxPlus.MaximumCycleMean
+import TauCeti.LinearAlgebra.Matrix.MaxPlus.MaximumCycleMean
+import TauCeti.Algebra.Order.Group.Finset
 
 /-!
 # The maximum cycle mean as the greatest max-plus eigenvalue

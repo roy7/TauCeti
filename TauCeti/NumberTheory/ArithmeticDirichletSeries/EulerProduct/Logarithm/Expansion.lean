@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Data
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.FormalLog
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Data
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.FormalLog
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 import TauCeti.Analysis.Complex.BranchLogRoot
+import TauCeti.Analysis.Complex.PowerSeries.Log.Basic
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Eval
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Coeff
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.PowerIndex
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Analytic
+import Mathlib.Analysis.SpecialFunctions.Complex.LogBounds
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
 
 /-!
 # The prime-power expansion of the logarithm of an ideal Euler product

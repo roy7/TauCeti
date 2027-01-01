@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.MeanHittingTime.FundamentalMatrix
+import TauCeti.Probability.MarkovChain.MeanHittingTime.FundamentalMatrix
 public import TauCeti.Probability.MarkovChain.Mixing
 import TauCeti.Probability.Kernel.Matrix.Spectral
 import TauCeti.Probability.MarkovChain.FundamentalMatrix.Series
 import TauCeti.Probability.MarkovChain.RelaxationTime
+import TauCeti.Probability.MarkovChain.MeanHittingTime.LinearSystem
+public import TauCeti.Probability.MarkovChain.MeanHittingTime.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Hitting times from stationarity bound the mixing time

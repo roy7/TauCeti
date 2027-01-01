@@ -16,7 +16,7 @@ import TauCeti.Analysis.Convex.Polyhedron.Boundary
 import TauCeti.Analysis.Convex.Polyhedron.Extreme
 import TauCeti.Geometry.Convex.Cone.Face.Exposed
 import TauCeti.Geometry.Toric.Algebraic.Cone.RationalDuality
-import TauCeti.Geometry.Toric.Algebraic.Lattice.Basic
+public import TauCeti.Geometry.Toric.Algebraic.Lattice.Basic
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 import TauCeti.LinearAlgebra.Matrix.Rank
 

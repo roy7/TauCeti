@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Prod.Iterated
+import TauCeti.Geometry.Manifold.Morse.Boundary.Prod.Iterated
 public import TauCeti.Geometry.Manifold.Morse.Sphere.Boundary
-public import TauCeti.Geometry.Manifold.Morse.Sphere.Prod.Basic
+import TauCeti.Geometry.Manifold.Morse.Sphere.Prod.Basic
+public import TauCeti.Geometry.Manifold.Morse.Stable.IteratedProd
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The integral Morse homology of powers of spheres and of tori

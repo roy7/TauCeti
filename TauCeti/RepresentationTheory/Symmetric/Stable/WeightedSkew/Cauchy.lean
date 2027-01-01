@@ -9,6 +9,10 @@ public import TauCeti.RepresentationTheory.Symmetric.Stable.WeightedCauchy
 public import TauCeti.RepresentationTheory.Symmetric.Stable.WeightedSkew
 import TauCeti.LinearAlgebra.TensorProduct.Basic
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Skew.Cauchy
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Skewing the weighted Cauchy kernel

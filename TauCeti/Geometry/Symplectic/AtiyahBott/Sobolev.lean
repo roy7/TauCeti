@@ -12,6 +12,8 @@ import TauCeti.Geometry.Manifold.VectorBundle.Associated.AdPairing
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.SectionTopology
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Integral.TopForm
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The Atiyah–Bott form and the stabilizer moment map on Sobolev spaces

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Colimit.Module.Range
+import TauCeti.Algebra.Colimit.Module.Range
 public import TauCeti.NumberTheory.Padics.Distribution.MvAnalyticStage.Transition
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.Algebra.Colimit.Module
 
 /-!
 # Locally analytic functions on `ℤ_pⁿ`

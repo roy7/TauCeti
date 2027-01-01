@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Instances.Sphere
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Torus
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Torus
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
 public import TauCeti.Geometry.Manifold.Instances.Icc.Product
 public import TauCeti.Geometry.Manifold.Orientation.Euclidean.Basic
@@ -16,6 +16,10 @@ public import TauCeti.Topology.CWComplex.Classical.Product
 import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Product
 import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
 import TauCeti.Analysis.Complex.ClosedAnnulus
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+public import TauCeti.Topology.CWComplex.Classical.Circle
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The closed annulus as a surface

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.Convolution.Subadditive
+import TauCeti.MeasureTheory.Group.Convolution.Subadditive
 import Mathlib.Analysis.Subadditive
 import TauCeti.Analysis.SpecificLimits.Basic
+public import TauCeti.MeasureTheory.Group.Convolution.Power
 
 /-!
 # The speed of a random walk

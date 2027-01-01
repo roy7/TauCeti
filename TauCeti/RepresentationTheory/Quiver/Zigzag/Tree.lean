@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Basic
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Cohomology
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Cohomology
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Gauge
 
 /-!
 # Skew-zigzag algebras of trees and forests

@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Calculus.ContDiff.Basic
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Cutoffs whose derivatives are bounded uniformly in the set

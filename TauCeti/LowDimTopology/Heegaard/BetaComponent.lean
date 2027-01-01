@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Heegaard.MapRegion
-public import TauCeti.LowDimTopology.Heegaard.MaslovIndex
+import TauCeti.LowDimTopology.Heegaard.MaslovIndex
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Tactic.Ring
+import TauCeti.GroupTheory.Perm.Basic
 
 /-!
 # The components of `Σ - β` in a Heegaard diagram

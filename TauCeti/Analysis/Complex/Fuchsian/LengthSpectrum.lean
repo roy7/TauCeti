@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.ProperAction
+import TauCeti.Analysis.Complex.Fuchsian.ProperAction
 public import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.TraceSq
 public import TauCeti.Topology.MetricSpace.TranslationLength
 
 import TauCeti.Topology.MetricSpace.TranslationLength.GeometricAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Metric
+public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
+import TauCeti.Topology.MetricSpace.IsometricSMul
+public import Mathlib.Topology.Algebra.Group.Matrix
 
 /-!
 # Bounded translation lengths in cocompact Fuchsian groups

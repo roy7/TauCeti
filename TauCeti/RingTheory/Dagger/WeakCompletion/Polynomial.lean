@@ -7,6 +7,12 @@ module
 
 public import TauCeti.RingTheory.Dagger.WeakCompletion.Basic
 public import TauCeti.RingTheory.Dagger.IntegralWashnitzer.Basic
+import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
+import TauCeti.RingTheory.AdicCompletion.AlgHom
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weak completions of polynomial algebras

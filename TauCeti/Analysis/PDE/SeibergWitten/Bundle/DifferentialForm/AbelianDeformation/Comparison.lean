@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.AbelianDeformation
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm.AbelianDeformation
-public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeZero
+import TauCeti.Geometry.Manifold.DifferentialForm.DegreeZero
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Prod
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The abelian deformation operator of a `Spinᶜ` structure on smooth forms

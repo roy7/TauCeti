@@ -9,6 +9,7 @@ public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Ramification
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Dedekind.Basic
 public import TauCeti.RingTheory.DedekindDomain.RamifiedResiduePullback
 import Mathlib.RingTheory.Flat.TorsionFree
+import TauCeti.RingTheory.DedekindDomain.PrimesAbove
 
 /-!
 # The order of vanishing in an extension of Dedekind domains

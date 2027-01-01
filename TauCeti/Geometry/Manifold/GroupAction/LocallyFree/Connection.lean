@@ -7,10 +7,10 @@ module
 
 public import TauCeti.Geometry.Lie.FundamentalVectorField
 public import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
-public import TauCeti.Geometry.Manifold.GroupAction.InvariantForm
-public import TauCeti.Geometry.Manifold.Riemannian.Invariant
-public import TauCeti.Geometry.Manifold.VectorField.InfinitesimalAction
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+import TauCeti.Geometry.Manifold.GroupAction.InvariantForm
+import TauCeti.Geometry.Manifold.Riemannian.Invariant
+import TauCeti.Geometry.Manifold.VectorField.InfinitesimalAction
 public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.VerticalDegree
 import TauCeti.Geometry.Manifold.ContMDiff.ContinuousLinearEquiv
 import TauCeti.Geometry.Manifold.ContMDiff.FiniteDimension
@@ -19,6 +19,8 @@ import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Connection forms of locally free actions

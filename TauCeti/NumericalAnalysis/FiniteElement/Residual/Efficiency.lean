@@ -15,6 +15,10 @@ import TauCeti.NumericalAnalysis.FiniteElement.InverseEstimate
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Conformity
 import TauCeti.NumericalAnalysis.FiniteElement.Residual.Representation
 import TauCeti.NumericalAnalysis.FiniteElement.ShapeRegularity
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.Combinatorics.SimpleGraph.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local efficiency of the residual error indicator

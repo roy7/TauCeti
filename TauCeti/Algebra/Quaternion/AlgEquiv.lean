@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Quaternion.NormForm
+import TauCeti.Algebra.Quaternion.NormForm
 -- The reduced trace `QuaternionAlgebra.reducedTrace` and the reduced trace pairing
 -- `QuaternionAlgebra.reducedTraceForm` occur in the statements below.
 public import TauCeti.Algebra.Quaternion.ReducedTrace

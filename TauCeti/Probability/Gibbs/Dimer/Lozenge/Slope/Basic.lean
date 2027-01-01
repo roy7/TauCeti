@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Tiling.Lozenge.Height
-public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Basic
-public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Compact
+import TauCeti.Probability.Gibbs.Dimer.Lozenge.Basic
+import TauCeti.Probability.Gibbs.Dimer.Lozenge.Compact
 public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Symmetry
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cylinder
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Basic
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cylinder
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Basic
+import Mathlib.Probability.Moments.Variance
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The slope of a measure on lozenge configurations

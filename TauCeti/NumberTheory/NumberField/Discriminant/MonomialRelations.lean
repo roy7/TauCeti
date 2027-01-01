@@ -5,11 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.BoundedEvaluation
-public import TauCeti.NumberTheory.NumberField.Discriminant.RelationLattice
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.BoundedEvaluation
+import TauCeti.NumberTheory.NumberField.Discriminant.RelationLattice
 public import TauCeti.Algebra.Module.ZLattice.RationalSubspace
 
 import TauCeti.NumberTheory.NumberField.House
+public import TauCeti.RingTheory.MvPolynomial.JetInterpolation
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.ParameterFamily
+import Mathlib.NumberTheory.Height.Projectivization
+public import Mathlib.NumberTheory.NumberField.House
+import Mathlib.NumberTheory.Height.NumberField
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Polynomial relations of bounded degree satisfied by a tuple of a number field

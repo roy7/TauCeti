@@ -12,6 +12,9 @@ import TauCeti.Analysis.Distribution.RenormalizedExtension.Homogeneous
 import TauCeti.Analysis.Distribution.WaveFrontSet.Pullback.Submersion
 import TauCeti.MeasureTheory.Constructions.HaarToSphere
 import TauCeti.MeasureTheory.Integral.NormRpow
+import TauCeti.Analysis.Distribution.OfFun
+public import TauCeti.Analysis.Distribution.ChangeOfVariables
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Products of homogeneous distributions

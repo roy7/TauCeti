@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Classification
-public import TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Kernel
+import TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Classification
+import TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Kernel
+public import TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Projection
+import TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Vertical
 
 /-!
 # The hyperbolic base action of the Sasaki isometry group

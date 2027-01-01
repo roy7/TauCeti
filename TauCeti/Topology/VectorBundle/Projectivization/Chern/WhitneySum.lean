@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Projectivization.Chern.Basic
-public import TauCeti.Topology.VectorBundle.Projectivization.DirectSum
+import TauCeti.Topology.VectorBundle.Projectivization.DirectSum
 import TauCeti.Algebra.BigOperators.Ring.Finset
 import TauCeti.AlgebraicTopology.Cohomology.Cup.Relative
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The Whitney sum formula for Chern classes

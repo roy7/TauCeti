@@ -11,9 +11,9 @@ public import Mathlib.MeasureTheory.Constructions.Pi
 public import Mathlib.Probability.ConditionalProbability
 public import Mathlib.Probability.Moments.Variance
 public import TauCeti.MeasureTheory.Function.L2Space.MeanZero
-public import TauCeti.MeasureTheory.Function.Lp.Norm
-public import TauCeti.MeasureTheory.Integral.Lebesgue.SetOfEqZero
-public import TauCeti.Probability.Moments.Mixture
+import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.MeasureTheory.Integral.Lebesgue.SetOfEqZero
+import TauCeti.Probability.Moments.Mixture
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.Lp.Const
 import TauCeti.MeasureTheory.Function.Lp.Iterated
@@ -29,6 +29,7 @@ import TauCeti.MeasureTheory.OuterMeasure.BorelCantelli
 import TauCeti.Probability.ConditionalProbability
 import TauCeti.Probability.Moments.Covariance.Basic
 import TauCeti.Probability.Moments.Covariance.Sum
+import TauCeti.MeasureTheory.Integral.Bind
 
 /-!
 # The mean squared distance between two independent copies and nonzero-variance bounds

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.AbsoluteValue.Frobenius
-public import TauCeti.NumberTheory.NumberField.IntegralClosure
+import TauCeti.Analysis.AbsoluteValue.Frobenius
+import TauCeti.NumberTheory.NumberField.IntegralClosure
 
 import Mathlib.LinearAlgebra.FreeModule.IdealQuotient
+import TauCeti.Analysis.AbsoluteValue.RamificationComparison
+public import TauCeti.Analysis.AbsoluteValue.Inertia
+public import TauCeti.Analysis.AbsoluteValue.Place
+public import TauCeti.Analysis.AbsoluteValue.ValuationSubring
+public import Mathlib.NumberTheory.NumberField.Basic
+public import Mathlib.RingTheory.Invariant.Defs
 
 /-!
 # Frobenius elements at finite places of algebraic extensions of number fields

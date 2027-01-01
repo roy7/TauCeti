@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.Data.Matrix.Basis
-public import TauCeti.Algebra.TensorProduct.Enveloping
+import TauCeti.Algebra.TensorProduct.Enveloping
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Examples: bimodules over the enveloping algebra

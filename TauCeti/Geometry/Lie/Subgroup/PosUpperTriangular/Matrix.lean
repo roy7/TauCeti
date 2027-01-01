@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Normed
-public import TauCeti.LinearAlgebra.Matrix.Triangular
+import TauCeti.Analysis.Matrix.Normed
+import TauCeti.LinearAlgebra.Matrix.Triangular
 public import Mathlib.Algebra.Lie.OfAssociative
 public import Mathlib.Algebra.Lie.Subalgebra
 public import Mathlib.Analysis.Normed.Algebra.MatrixExponential
 public import Mathlib.Analysis.RCLike.Basic
 import TauCeti.Geometry.Lie.Subgroup.PosUpperTriangular.Immersed
+import TauCeti.Geometry.Lie.Subgroup.PosUpperTriangular.Exponential
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Products of exponentials of triangular matrices

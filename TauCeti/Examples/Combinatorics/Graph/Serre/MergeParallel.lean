@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Serre.MergeParallel
-public import TauCeti.Combinatorics.SimpleGraph.PathGraph.Basic
+import TauCeti.Combinatorics.Graph.Serre.MergeParallel
+import TauCeti.Combinatorics.SimpleGraph.PathGraph.Basic
+public import TauCeti.Combinatorics.Graph.Serre.OfEnds
+public import TauCeti.Combinatorics.Graph.Serre.SpanningTree
 
 /-!
 # Spanning trees of a path with multiple edges

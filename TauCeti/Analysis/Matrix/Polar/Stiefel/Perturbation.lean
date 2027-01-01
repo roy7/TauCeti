@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Polar.Perturbation
-public import TauCeti.Analysis.Matrix.Polar.Stiefel.Basic
+import TauCeti.Analysis.InnerProductSpace.Polar.Perturbation
+import TauCeti.Analysis.Matrix.Polar.Stiefel.Basic
+public import TauCeti.Analysis.Matrix.Polar.Rectangular
+public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Perturbation of the square Stiefel polar retraction

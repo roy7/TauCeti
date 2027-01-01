@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.ZeroDimensional
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.ZeroDimensional
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
 public import TauCeti.Geometry.Manifold.PLGroupoid.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Basic
 
 /-!
 # PL realizations of combinatorial zero-manifolds

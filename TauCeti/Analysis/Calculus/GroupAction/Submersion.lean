@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem
 import TauCeti.Analysis.Calculus.FDeriv.Comp
-public import TauCeti.RepresentationTheory.Continuous.RightInverse
+import TauCeti.RepresentationTheory.Continuous.RightInverse
 import TauCeti.Topology.OpenPartialHomeomorph.MulAction
+public import Mathlib.RepresentationTheory.Continuous.Basic
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Equivariant straightening of invariant defining functions

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.HomotopyKSheaf
-public import TauCeti.CategoryTheory.Limits.Shapes.SingleObj
+import TauCeti.CategoryTheory.Limits.Shapes.SingleObj
 public import TauCeti.Topology.ImplicitAtlas.PartialComplex.Basic
-public import TauCeti.Topology.Sheaves.KSheaf.Retract
+import TauCeti.Topology.Sheaves.KSheaf.Retract
 import TauCeti.SetTheory.Cardinal.Finite
 
 /-!

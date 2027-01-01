@@ -6,10 +6,15 @@ Authors: Claude
 module
 
 public import TauCeti.Probability.Distributions.ChiSquared.Basic
-public import TauCeti.Probability.Distributions.InverseGamma.Quantile
-public import TauCeti.Probability.Distributions.Wishart.Inverse.Moments
+import TauCeti.Probability.Distributions.InverseGamma.Quantile
+import TauCeti.Probability.Distributions.Wishart.Inverse.Moments
 
 import TauCeti.LinearAlgebra.Matrix.Cholesky.Basic
+public import TauCeti.Probability.Distributions.Gamma.Quantile
+public import TauCeti.Probability.Distributions.Wishart.Inverse.Basic
+public import TauCeti.Probability.Distributions.InverseGamma.Basic
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import TauCeti.Probability.Distributions.Gamma.Basic
 
 /-!
 # Diagonal marginals of the inverse-Wishart law

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Discriminant.Tower
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Ramification
+import TauCeti.NumberTheory.NumberField.Discriminant.Tower
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Ramification
+public import Mathlib.NumberTheory.NumberField.Discriminant.Basic
+public import Mathlib.NumberTheory.Cyclotomic.Basic
 
 /-!
 # Root discriminant bounds for cyclotomic extensions

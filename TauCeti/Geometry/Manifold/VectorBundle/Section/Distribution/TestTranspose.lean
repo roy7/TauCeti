@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Densit
 import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Density.Basic
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Frechet
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.Support
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.DoubleDual
+import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
 
 /-!
 # Operators from bundle tests to smooth sections and compactly supported distributional sections

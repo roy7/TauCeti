@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Group.Units
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.ContinuousLift
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Map
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.ContinuousLift
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Map
 
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Module
+public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Twisting the completed group algebra by a continuous character, and its involution

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Kronecker.EulerForm
-public import TauCeti.RepresentationTheory.Quiver.Kronecker.Indecomposable
-public import TauCeti.RepresentationTheory.Quiver.Reflection.Acyclic
-public import TauCeti.RepresentationTheory.Quiver.Reflection.Uniqueness
+import TauCeti.RepresentationTheory.Quiver.Kronecker.EulerForm
+import TauCeti.RepresentationTheory.Quiver.Kronecker.Indecomposable
+import TauCeti.RepresentationTheory.Quiver.Reflection.Acyclic
+import TauCeti.RepresentationTheory.Quiver.Reflection.Uniqueness
+import TauCeti.RepresentationTheory.Quiver.Reflection.FullyFaithful
+public import TauCeti.RepresentationTheory.Quiver.Reflection.Representation
+public import TauCeti.RepresentationTheory.Quiver.Kronecker.Basic
+public import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Basic
+public import TauCeti.RepresentationTheory.Quiver.Representation.Simple
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Reflecting the generalized Kronecker quiver at its sink

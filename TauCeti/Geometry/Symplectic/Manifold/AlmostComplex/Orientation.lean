@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Degree.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Positivity
-public import TauCeti.Geometry.Manifold.Orientation.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Positivity
+import TauCeti.Geometry.Manifold.Orientation.Basic
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
 
 /-!
 # Complex frames and orientation on almost complex surfaces

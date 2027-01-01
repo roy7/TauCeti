@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Galois.Profinite
-public import TauCeti.AlgebraicGeometry.FiniteEtale.AffineFiber
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Basic
+import TauCeti.AlgebraicGeometry.FiniteEtale.AffineFiber
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Basic
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Category
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Functoriality
-public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
-public import TauCeti.CategoryTheory.Galois.ContAction
+import TauCeti.AlgebraicGeometry.Scheme.SpecOver
+import TauCeti.CategoryTheory.Galois.ContAction
 public import TauCeti.CategoryTheory.Galois.Topology
-public import TauCeti.CategoryTheory.Galois.Transport
+import TauCeti.CategoryTheory.Galois.Transport
+public import TauCeti.Algebra.GroupAction.AlgHom
 
 /-!
 # The étale fundamental group of a field

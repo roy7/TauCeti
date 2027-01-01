@@ -7,11 +7,13 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Kronecker
 public import Mathlib.RingTheory.TensorProduct.Basic
-public import TauCeti.Algebra.CharP.Two
+import TauCeti.Algebra.CharP.Two
 public import TauCeti.Algebra.Homology.SquareZero
 public import TauCeti.Algebra.Homology.DG.Twisted.Continuation
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Basic
 import TauCeti.Algebra.Ring.NegOnePow
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Ungraded differential algebras and modules, and matrices over them

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Bipartite.Walk
 import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.ActsBy
+import TauCeti.GroupTheory.Coxeter.AlternatingWord
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Bipartite.Basic
+public import TauCeti.LinearAlgebra.RootSystem.CoefficientReflection
 
 /-!
 # Matrix symmetry of bipartite Weyl walks

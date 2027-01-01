@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.CartierDivisor.Factorial
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Pullback
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
-public import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
-public import TauCeti.AlgebraicGeometry.Morphisms.Dominant
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Pullback
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 public import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
 public import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.WeilDivisor.FiniteSum
+public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Restriction of line-bundle classes to dense open subschemes

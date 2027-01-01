@@ -10,6 +10,10 @@ public import Mathlib.Topology.Homotopy.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Opens
 import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Generic
 import TauCeti.Geometry.Manifold.Sard.Transversality.Relative.Homotopy
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Every map is homotopic to a Morse–Smale map

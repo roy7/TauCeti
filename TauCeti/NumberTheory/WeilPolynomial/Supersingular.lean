@@ -13,6 +13,7 @@ import TauCeti.NumberTheory.WeilPolynomial.MahlerMeasure
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.NumberTheory.MahlerMeasure
 import Mathlib.Tactic.WLOG
+import Mathlib.RingTheory.PiTensorProduct
 
 /-!
 # Supersingular Weil polynomials and angle rank zero

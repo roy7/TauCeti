@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.FingerMove.HatDifferential
-public import TauCeti.LowDimTopology.Heegaard.FingerMove.Nice
+import TauCeti.LowDimTopology.Heegaard.FingerMove.HatDifferential
+import TauCeti.LowDimTopology.Heegaard.FingerMove.Nice
+public import TauCeti.LowDimTopology.Heegaard.FingerMove.Left
 
 /-!
 # The new generators of a finger move and the tip of the finger

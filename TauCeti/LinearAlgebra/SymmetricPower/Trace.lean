@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Determinant
-public import TauCeti.LinearAlgebra.SymmetricPower.Basis
+import TauCeti.LinearAlgebra.SymmetricPower.Basis
 public import TauCeti.NumberTheory.LucasSequence.Basic
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.LinearAlgebra.Eigenspace.Charpoly
@@ -17,6 +17,8 @@ import TauCeti.LinearAlgebra.SymmetricPower.Charpoly
 import TauCeti.LinearAlgebra.SymmetricPower.Coordinates
 import TauCeti.NumberTheory.LucasSequence.Specializations
 import TauCeti.RingTheory.Polynomial.Roots
+public import TauCeti.LinearAlgebra.SymmetricPower.Basic
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # Traces on symmetric powers

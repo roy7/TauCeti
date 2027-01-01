@@ -7,11 +7,13 @@ module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Basic
 public import TauCeti.Analysis.Complex.UpperHalfPlane.IdealBoundary
-public import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
-public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Translation
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Endpoint
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Translation
+import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Endpoint
 import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Affine
 import TauCeti.GroupTheory.GroupAction.ConjAct
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Dilation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Limit sets of subgroups of `PSL(2, ℝ)`

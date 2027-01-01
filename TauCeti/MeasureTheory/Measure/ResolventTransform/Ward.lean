@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.CauchySchwarz
+public import Mathlib.MeasureTheory.Measure.ResolventTransform
 
 /-!
 # The Ward identity for the resolvent transform

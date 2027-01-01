@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Local.Basic
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Linear
+import TauCeti.AlgebraicTopology.Cohomology.Local.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Linear
 import TauCeti.Algebra.Module.Equiv.SpanSingleton
+public import TauCeti.AlgebraicTopology.Cohomology.Kronecker
+public import TauCeti.Topology.Category.TopPair.ContinuousLinearEquiv
+public import Mathlib.Topology.Algebra.Module.Determinant
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.Basic.Sign.Defs
 
 /-!
 # Linear coordinate changes on local cohomology

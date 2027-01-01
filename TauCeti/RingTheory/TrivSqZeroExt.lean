@@ -11,9 +11,10 @@ public import Mathlib.RingTheory.IntegralClosure.Algebra.Defs
 public import Mathlib.RingTheory.KrullDimension.Basic
 public import Mathlib.RingTheory.LocalRing.RingHom.Basic
 public import Mathlib.RingTheory.Noetherian.Basic
-public import TauCeti.Algebra.TrivSqZeroExt.Finite
+import TauCeti.Algebra.TrivSqZeroExt.Finite
 import TauCeti.Algebra.Algebra.Hom
 import TauCeti.RingTheory.KrullDimension.Integral
+public import Mathlib.Algebra.TrivSqZeroExt.Basic
 
 /-!
 # Ring-theoretic properties of trivial square-zero extensions

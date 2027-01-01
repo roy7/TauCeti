@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.LinearPMap
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
-public import TauCeti.LinearAlgebra.LinearPMap.Shift
+import TauCeti.LinearAlgebra.LinearPMap.Shift
 import TauCeti.LinearAlgebra.LinearPMap.Basic
 import TauCeti.Topology.Algebra.Module.LinearPMap.GraphCore
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint
 
 /-!
 # Maximality of self-adjoint partial operators

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Central.Basic
-public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Map
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Central.Basic
+import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Map
 public import TauCeti.Algebra.HopfAlgebra.Subalgebra
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Basic
 
 /-!
 # The kernel Hopf ideal of a morphism of commutative Hopf algebras

@@ -10,10 +10,11 @@ public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Scheme
 -- `TauCeti.AdditiveGroup.gaPointsMulEquiv` and the coordinate Hopf algebra of `𝔾ₐ` are its source.
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Scheme
 -- Full faithfulness recovers the coordinate morphism from its natural action on points.
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
 -- `TauCeti.transvectionUnit` is the matrix the homomorphism is built from.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
 
 /-!
 # The root subgroups of the general linear group

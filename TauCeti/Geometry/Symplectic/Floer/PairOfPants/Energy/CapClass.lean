@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Action
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.PairOfPants
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Identity.Manifold
+import TauCeti.Geometry.Symplectic.Floer.Cap.Action
+import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.PairOfPants
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Identity.Manifold
 import TauCeti.Geometry.Symplectic.Floer.Cap.Smoothing
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Integral
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Asymptotic
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.LoopLimit
+public import TauCeti.Geometry.Symplectic.Floer.Cap.ThricePuncturedSphere
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The energy identity of a pair of pants at cap classes of its asymptotic orbits

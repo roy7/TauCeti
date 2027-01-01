@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.Set.Card
 public import TauCeti.Probability.RandomPolynomial.KacRiceKernel
-import Mathlib.Analysis.InnerProductSpace.NormDet
+public import Mathlib.Analysis.InnerProductSpace.NormDet
 import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Basic
 import TauCeti.Analysis.Calculus.FDeriv.EuclideanMatrix
 import TauCeti.Analysis.Calculus.FDeriv.Matrix
@@ -22,6 +22,8 @@ import TauCeti.Probability.Distributions.Gaussian.Conditional.CoordinateResidual
 import TauCeti.Probability.Distributions.Gaussian.Density
 import TauCeti.Probability.Independence.Integration
 import TauCeti.Probability.RandomField.Excursion.KacRice.IndependentLevel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.InnerProductSpace.Calculus
 
 /-!
 # The Edelman–Kostlan formula for systems

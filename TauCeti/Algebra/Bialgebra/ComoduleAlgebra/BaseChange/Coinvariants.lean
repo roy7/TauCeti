@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.BaseChange
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Reynolds
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Reynolds
 import Mathlib.RingTheory.Flat.Equalizer
 import TauCeti.RingTheory.TensorProduct.Maps
+public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Reynolds
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Invariants and base change of the affine quotient

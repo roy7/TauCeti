@@ -6,7 +6,8 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.Quotient.RelationFamily.Basic
-public import TauCeti.CategoryTheory.Sites.QuotientSheaf.SheafifiedImage
+import TauCeti.CategoryTheory.Sites.QuotientSheaf.SheafifiedImage
+public import TauCeti.CategoryTheory.Sites.QuotientSheaf
 
 /-!
 # The quotient as the sheaf image of the relation family

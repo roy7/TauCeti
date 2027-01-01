@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LocalModel.StandardChain.Symplectic.Basic
-public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Total.Pairing
+import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Total.Pairing
 
 import Mathlib.Data.ZMod.Defs
 import TauCeti.Order.Fin.Neg
 import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Total.Transition
 
 /-!
 # The Lagrangian total-lattice embedding of a standard symplectic lattice chain

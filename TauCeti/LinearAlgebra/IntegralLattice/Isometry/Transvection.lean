@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Characteristic.EvenSublattice
+import TauCeti.LinearAlgebra.IntegralLattice.Characteristic.EvenSublattice
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Norm
+import TauCeti.LinearAlgebra.IntegralLattice.Norm
 public import TauCeti.LinearAlgebra.IntegralLattice.Unimodular
-public import TauCeti.LinearAlgebra.QuadraticForm.Transvection.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Transvection.Basic
 import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Isotropic.Splitting
+import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
+public import Mathlib.LinearAlgebra.Transvection.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Eichler transvections of integral lattices

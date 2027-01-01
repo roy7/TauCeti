@@ -10,7 +10,7 @@ public import Mathlib.LinearAlgebra.Dimension.Constructions
 public import TauCeti.Algebra.Module.GradedModule.Finsupp
 public import TauCeti.KnotTheory.Grid.Chain.Basic
 public import TauCeti.KnotTheory.Grid.Grading.Parity
-public import TauCeti.KnotTheory.Grid.StateCardinality
+import TauCeti.KnotTheory.Grid.StateCardinality
 import TauCeti.Algebra.DirectSum.Sigma
 
 /-!

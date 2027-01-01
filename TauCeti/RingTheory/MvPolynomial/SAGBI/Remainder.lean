@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.SAGBI.Basic
 public import Mathlib.Algebra.Group.Submonoid.Finsupp
+public import TauCeti.RingTheory.MvPolynomial.MonomialOrder
 
 /-!
 # Subduction with an irreducible remainder

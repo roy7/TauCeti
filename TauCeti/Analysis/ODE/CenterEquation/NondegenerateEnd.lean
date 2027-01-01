@@ -14,6 +14,7 @@ import Mathlib.Analysis.Calculus.Deriv.Support
 import TauCeti.Analysis.Calculus.Deriv.Basic
 import TauCeti.Analysis.ODE.CenterEquation.Longitudinal.Projection
 import TauCeti.Analysis.ODE.GreenIntegral.Weighted
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The semi-Fredholm estimate on the nondegenerate tail of a degenerate trajectory

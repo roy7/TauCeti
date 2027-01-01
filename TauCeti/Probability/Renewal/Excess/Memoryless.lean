@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Independence.DisjointBlocks
+import TauCeti.Probability.Independence.DisjointBlocks
 public import TauCeti.Probability.Renewal.Excess.Basic
-public import TauCeti.Probability.Renewal.Exponential.Basic
+import TauCeti.Probability.Renewal.Exponential.Basic
 import TauCeti.MeasureTheory.Measure.Restrict
+import TauCeti.Probability.Distributions.Exponential.Basic
+public import Mathlib.Probability.Distributions.Exponential
 
 /-!
 # Memorylessness at a deterministic time in an exponential renewal process

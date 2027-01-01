@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Monoidal.KFlat.Resolution
-public import TauCeti.CategoryTheory.Localization.DerivabilityStructure.OfFunctorialResolutions
+import TauCeti.Algebra.Homology.Monoidal.KFlat.Resolution
+import TauCeti.CategoryTheory.Localization.DerivabilityStructure.OfFunctorialResolutions
 public import Mathlib.Algebra.Homology.DerivedCategory.Basic
 public import Mathlib.CategoryTheory.ObjectProperty.Shift
 import TauCeti.CategoryTheory.EssentialImage
 import TauCeti.CategoryTheory.Localization.DerivabilityStructure.FullyFaithful
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.Basic
+public import Mathlib.CategoryTheory.Localization.DerivabilityStructure.Basic
 
 /-!
 # The K-flat left derivability structure from functorial flat covers

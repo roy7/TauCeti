@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Etale.Proper.Examples
+import TauCeti.Geometry.Manifold.Etale.Proper.Examples
 public import TauCeti.Geometry.Symplectic.GaugeModuli.RelationModel.Quotient
 public import TauCeti.Geometry.Symplectic.GaugeModuli.RelationModel.SO3.Basic
 public import TauCeti.LinearAlgebra.Matrix.SpecialUnitaryGroup.Center
-public import TauCeti.Topology.CategoryTheory.ActionGroupoid.Coarse
+import TauCeti.Topology.CategoryTheory.ActionGroupoid.Coarse
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Geometry.Manifold.Submersion.SMul
+public import TauCeti.Geometry.Manifold.GroupAction.ActionGroupoid.Basic
+public import TauCeti.Geometry.Manifold.Etale.Proper.Basic
 
 /-!
 # The twist quotient of the coprime relation moduli as an orbifold

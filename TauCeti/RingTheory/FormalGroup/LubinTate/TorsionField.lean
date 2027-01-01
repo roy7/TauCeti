@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGroup.LubinTate.GaloisGroup
+import TauCeti.RingTheory.FormalGroup.LubinTate.GaloisGroup
 import TauCeti.FieldTheory.Galois.Abelian.Basic
+public import TauCeti.RingTheory.FormalGroup.LubinTate.DivisionField
+public import Mathlib.FieldTheory.Galois.Abelian
 
 /-!
 # The torsion field of a Lubin–Tate polynomial

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.BlowUp
+import TauCeti.Analysis.BoundedVariation.BlowUp
 public import Mathlib.Geometry.Euclidean.Volume.Measure
 import TauCeti.Analysis.BoundedVariation.Dilation
 import TauCeti.Analysis.BoundedVariation.Hyperplane
@@ -14,6 +14,8 @@ import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.MeasureTheory.Covering.HausdorffDensity
 import TauCeti.Topology.MetricSpace.Thickening
+import TauCeti.Analysis.BoundedVariation.DensityEstimates
+public import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic
 
 /-!
 # The perimeter measure is Hausdorff measure on the reduced boundary

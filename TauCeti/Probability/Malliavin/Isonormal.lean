@@ -11,7 +11,7 @@ public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 public import Mathlib.Probability.HasLaw
 public import TauCeti.Probability.Distributions.Gaussian.Coordinate.Basic
-public import TauCeti.Probability.Independence.DisjointBlocks
+import TauCeti.Probability.Independence.DisjointBlocks
 public import TauCeti.Probability.RandomField.TestFunction
 public import Mathlib.Analysis.InnerProductSpace.GramMatrix
 import Mathlib.MeasureTheory.Function.L2Space
@@ -26,6 +26,7 @@ import TauCeti.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import TauCeti.Probability.Distributions.Gaussian.Multivariate
 import TauCeti.Probability.Independence.Limit
 import TauCeti.Probability.RandomField.GaussianField.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Isonormal Gaussian processes

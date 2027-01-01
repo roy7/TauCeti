@@ -18,6 +18,9 @@ import TauCeti.RingTheory.MvPolynomial.Basic
 import TauCeti.RingTheory.MvPolynomial.HasLeadingTerm
 import TauCeti.RingTheory.MvPolynomial.MonomialOrder
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.AlternantQuotient
+import TauCeti.Combinatorics.Young.Partitions
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Hall–Littlewood polynomials are triangular on monomial symmetric polynomials

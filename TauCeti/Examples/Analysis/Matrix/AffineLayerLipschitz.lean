@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.L2OpNorm
-public import TauCeti.Analysis.Matrix.Normed
+import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Analysis.Matrix.Normed
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
 import TauCeti.LinearAlgebra.Matrix.PosSemidef.LDL
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Lipschitz constants of small affine layers

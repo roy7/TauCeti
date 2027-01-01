@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Complex.ImInner.QuadraticHamiltonian
+import TauCeti.Geometry.Symplectic.Complex.ImInner.QuadraticHamiltonian
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev
 import TauCeti.Analysis.Complex.CauchyRiemann.CylinderModes
 import TauCeti.Analysis.Complex.EquivRealProd
@@ -14,6 +14,9 @@ import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
 import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Regularity
 import TauCeti.Geometry.Symplectic.JHolomorphic.RealChart
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The kernel of the PSS plane of a quadratic Hamiltonian

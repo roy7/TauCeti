@@ -7,10 +7,11 @@ module
 
 public import Mathlib.CategoryTheory.Abelian.FunctorCategory
 public import Mathlib.LinearAlgebra.Projection
-public import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
 public import TauCeti.RepresentationTheory.Quiver.Reflection.Representation
 public import TauCeti.RepresentationTheory.Quiver.Representation.Simple
 import Mathlib.CategoryTheory.PathCategory.MorphismProperty
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Reflecting an indecomposable representation at a sink

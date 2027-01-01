@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.Defs
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Similitude.Charpoly.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Similitude.Charpoly.Basic
 import Mathlib.Data.Set.Card
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.ReduceModChar
 import TauCeti.Algebra.Polynomial.Coeff.Basic
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Newton
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Similitude.Basic
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 
 /-!
 # Characteristic polynomials of the similitudes of multiplier `-1` in `GSp₄(𝔽₃)`

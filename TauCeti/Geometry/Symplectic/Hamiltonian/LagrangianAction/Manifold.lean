@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.LagrangianAction
-public import TauCeti.Geometry.Manifold.MFDeriv.Chart.Variation
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Variation
 public import TauCeti.Geometry.Manifold.MFDeriv.Curve.Lift
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Calculus.ParametricIntegral.Basic
@@ -16,6 +16,7 @@ import TauCeti.Geometry.Manifold.MFDeriv.Parametric.Basic
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import TauCeti.Geometry.Manifold.ExtChartAt.Lebesgue
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 
 /-!
 # The action of a Lagrangian on a manifold and Hamilton's principle

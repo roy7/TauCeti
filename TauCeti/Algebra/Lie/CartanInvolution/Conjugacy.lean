@@ -14,6 +14,7 @@ import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import TauCeti.Algebra.Lie.EigenbasisScale
 import TauCeti.Analysis.InnerProductSpace.Spectral.Relative
 import TauCeti.LinearAlgebra.Eigenspace.Split
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Conjugacy of Cartan involutions

@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Category.ModuleCat.EpiMono
 public import Mathlib.CategoryTheory.Functor.OfSequence
 public import Mathlib.Data.ZMod.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Artinian
+import TauCeti.Algebra.Category.ModuleCat.Artinian
 public import TauCeti.CategoryTheory.Functor.MittagLefflerTower
 
 /-!

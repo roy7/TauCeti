@@ -10,6 +10,9 @@ public import TauCeti.Algebra.Module.Lattice.TraceFiltration
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Module.Submodule.Pointwise
 import TauCeti.Data.Fin.Tuple.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Lattices with the same trace filtration

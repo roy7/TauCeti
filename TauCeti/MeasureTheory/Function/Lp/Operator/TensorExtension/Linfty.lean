@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.Operator.CountablePartition
+import TauCeti.MeasureTheory.Function.Lp.Operator.CountablePartition
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.Linfty.Approximation
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.Lp.ScalarEvaluation
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.AEScalarTests
+public import TauCeti.MeasureTheory.Function.Lp.Operator.TensorExtension.Basic
+public import TauCeti.MeasureTheory.Function.Lp.Indicator
 
 /-!
 # Extensions of adjoint operators on `L∞` to Bochner spaces

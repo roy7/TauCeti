@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.Convolution.Normed
 public import TauCeti.Analysis.CStarAlgebra.Action.Convolution.Translate
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Bounds for the canonical convolution multipliers

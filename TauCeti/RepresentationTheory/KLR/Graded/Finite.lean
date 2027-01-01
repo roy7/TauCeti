@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Grading
-public import TauCeti.RepresentationTheory.KLR.Spanning
+import TauCeti.RepresentationTheory.KLR.Spanning
 import TauCeti.Algebra.DirectSum.Component
 import TauCeti.GroupTheory.Coxeter.Length
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Finiteness of the homogeneous pieces of quiver Hecke algebras

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Perturbation.Basic
+import TauCeti.RingTheory.PowerSeries.Perturbation.Basic
 public import TauCeti.RingTheory.PowerSeries.Weierstrass.ZeroCount
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Stability of zero counts under Gauss-small perturbations

@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.Mixture.Basic
-public import TauCeti.Probability.HasLaw
+import TauCeti.Probability.HasLaw
 
 import TauCeti.MeasureTheory.Measure.Prod
 

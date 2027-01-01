@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Adjugate.Signed
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Graded
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Graded
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Matrix
 import Mathlib.Data.Nat.Factorial.NatCast
 import TauCeti.Algebra.Regular.Basic
 import TauCeti.Algebra.Regular.NatCast
 import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 import TauCeti.LinearAlgebra.Matrix.Determinant.Reindex
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The image of the joint Taylor map

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Vertex
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Affine
-public import TauCeti.Analysis.SpecialFunctions.Pow.Complex
+import TauCeti.Analysis.Complex.UpperHalfPlane.Affine
+import TauCeti.Analysis.SpecialFunctions.Pow.Complex
+import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Affine covariance of the Schwarz--Christoffel map

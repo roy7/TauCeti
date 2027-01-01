@@ -5,15 +5,19 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Separation
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Separation
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Scheme
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.Smooth
 public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.BaseChange
-public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Generation
+import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Generation
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Diagonal.Basic
 import Mathlib.RingTheory.Smooth.Flat
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.RootSubgroup.Generation
+public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.PointsFunctor
+import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.AlternatingForm
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.Data.Fin.Basic
 
 /-!
 # The type C carrier over commutative rings

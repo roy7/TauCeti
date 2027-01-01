@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family
 public import TauCeti.Geometry.Symplectic.Manifold.Orientation
 import TauCeti.Geometry.Symplectic.Orientation.LocallyConstant
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The complex orientation is constant in a family of almost complex structures

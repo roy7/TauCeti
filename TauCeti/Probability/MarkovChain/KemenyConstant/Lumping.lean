@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.KemenyConstant.Basic
+import TauCeti.Probability.MarkovChain.KemenyConstant.Basic
 public import TauCeti.Probability.MarkovChain.Lumpability
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Analysis.Complex.NormSq
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Roots
 import TauCeti.Probability.Kernel.Matrix.Spectral
+public import TauCeti.Probability.MarkovChain.FundamentalMatrix
 
 /-!
 # Lumping lowers Kemeny's constant

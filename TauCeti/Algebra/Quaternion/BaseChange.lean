@@ -9,11 +9,12 @@ public import Mathlib.Algebra.Quaternion
 public import TauCeti.Algebra.Quaternion.Map
 public import Mathlib.LinearAlgebra.QuadraticForm.TensorProduct
 public import Mathlib.RingTheory.TensorProduct.Basic
-public import TauCeti.Algebra.BrauerGroup.BaseChange
+import TauCeti.Algebra.BrauerGroup.BaseChange
 public import TauCeti.Algebra.BrauerGroup.ULift
 public import TauCeti.Algebra.Quaternion.BrauerClass
 public import TauCeti.FieldTheory.SquareClassGroup.Multiplicative
 import Mathlib.LinearAlgebra.TensorProduct.Pi
+import Mathlib.Algebra.QuaternionBasis
 
 /-!
 # Base change of quaternion algebras

@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Restrict
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Restrict
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.TensorSections
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Comp
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Tensor
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Desc
 import TauCeti.AlgebraicGeometry.Scheme.HomExt
+public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Scalars
+import TauCeti.CategoryTheory.Abelian.RightDerived
+import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The pairing of direct images with higher direct images

@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Module.Projective
 public import Mathlib.RingTheory.GradedAlgebra.Basic
 public import TauCeti.Algebra.DirectSum.Exact
 public import TauCeti.Algebra.Module.GradedModule.Generated
-public import TauCeti.LinearAlgebra.Graded.LinearMap
+import TauCeti.LinearAlgebra.Graded.LinearMap
 
 /-!
 # Linear graded projective resolutions

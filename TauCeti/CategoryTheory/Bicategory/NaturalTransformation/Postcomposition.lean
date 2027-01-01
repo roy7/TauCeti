@@ -6,9 +6,10 @@ Authors: Jin-Cheng Guu
 module
 
 public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
-public import TauCeti.CategoryTheory.Bicategory.Functor.Pseudofunctor
-public import TauCeti.CategoryTheory.Bicategory.Functor.StrictlyUnitary
+import TauCeti.CategoryTheory.Bicategory.Functor.Pseudofunctor
+import TauCeti.CategoryTheory.Bicategory.Functor.StrictlyUnitary
 import TauCeti.CategoryTheory.Iso.HEq
+public import Mathlib.CategoryTheory.Bicategory.Functor.StrictlyUnitary
 
 /-! # Postcomposition of strong transformations and modifications
 

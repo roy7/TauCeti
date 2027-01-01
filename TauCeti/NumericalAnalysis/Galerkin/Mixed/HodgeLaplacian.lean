@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.Galerkin.CochainProjection
+import TauCeti.NumericalAnalysis.Galerkin.CochainProjection
 import TauCeti.Analysis.Normed.Module.Dual.Basic
 import TauCeti.Analysis.Normed.Group.Prod
+public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 
 /-!
 # Discrete stability of the mixed Hodge Laplacian

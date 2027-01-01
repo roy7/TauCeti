@@ -8,13 +8,13 @@ module
 public import Mathlib.LinearAlgebra.Trace
 public import Mathlib.RepresentationTheory.AlgebraRepresentation.Basic
 public import TauCeti.QuantumGroups.QuantumInteger.Factorial
-public import TauCeti.QuantumGroups.UqSl2.Commutator
-public import TauCeti.QuantumGroups.UqSl2.QuantumTrace
-public import TauCeti.QuantumGroups.UqSl2.Weights
+import TauCeti.QuantumGroups.UqSl2.Commutator
+import TauCeti.QuantumGroups.UqSl2.QuantumTrace
+import TauCeti.QuantumGroups.UqSl2.Weights
 
 import Mathlib.Tactic
 import TauCeti.LinearAlgebra.Basis.MaxSupport
-import TauCeti.QuantumGroups.UqSl2.HighestWeight
+public import TauCeti.QuantumGroups.UqSl2.HighestWeight
 
 /-!
 # The signed ladder modules of `U_q(sl₂)`

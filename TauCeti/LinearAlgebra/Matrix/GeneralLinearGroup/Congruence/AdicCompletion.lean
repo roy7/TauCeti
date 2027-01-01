@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Kernel
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Kernel
 import Mathlib.RingTheory.Ideal.Int
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Ramification.Completion
 import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Congruence kernels over completed rings of integers

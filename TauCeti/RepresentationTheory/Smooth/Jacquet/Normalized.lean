@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Smooth.Induction.Normalized
 public import TauCeti.RepresentationTheory.Smooth.Jacquet.Basic
-public import TauCeti.RepresentationTheory.Smooth.UnitProOrder
+import TauCeti.RepresentationTheory.Smooth.UnitProOrder
 public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Algebra.Group.Subgroup.SplitKernel
 import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
@@ -17,6 +17,8 @@ import TauCeti.RepresentationTheory.Smooth.Jacquet.Transitivity
 import TauCeti.RepresentationTheory.Smooth.Jacquet.Twist
 import TauCeti.RepresentationTheory.Smooth.Twist.Res
 import TauCeti.Topology.Algebra.Group.ContinuousAut.Modulus.Extension
+public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The normalized Jacquet functor and normalized Frobenius reciprocity

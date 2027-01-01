@@ -13,6 +13,10 @@ import TauCeti.Algebra.Polynomial.Sturm.CauchyIndex.Sequence
 import TauCeti.Data.SignType.Basic
 import TauCeti.LinearAlgebra.Matrix.Hankel.Signature
 import TauCeti.RingTheory.Polynomial.Resultant.Bezout.Congruence
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Ring.IsFormallyReal
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The signature of the Bézout matrix

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.AtiyahBott.Kuranishi
+import TauCeti.Geometry.Symplectic.AtiyahBott.Kuranishi
 public import TauCeti.Geometry.Symplectic.AtiyahBott.Sobolev
 public import TauCeti.Geometry.Symplectic.Manifold.SubspaceChart
 import TauCeti.Geometry.Symplectic.AtiyahBott.Harmonic
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.Kuranishi
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The symplectic structure and the moment map on Kuranishi's thickening

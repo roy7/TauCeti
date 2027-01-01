@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Stallings.Certificate
+import TauCeti.Combinatorics.Graph.Stallings.Certificate
 public import Mathlib.Data.Fin.VecNotation
 public import Mathlib.SetTheory.Cardinal.Finite
 public import Mathlib.Tactic.FinCases
+public import TauCeti.Combinatorics.Graph.Stallings.Construction
+public import TauCeti.Combinatorics.Graph.Stallings.Isomorphism
+public import TauCeti.Combinatorics.Graph.Stallings.OfDigraph
+public import TauCeti.Combinatorics.Graph.Stallings.Basis
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Three Stallings graphs

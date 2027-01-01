@@ -9,9 +9,11 @@ public import Mathlib.Algebra.Category.ModuleCat.Basic
 public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.LinearAlgebra.Dimension.Localization
-public import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
-public import TauCeti.LinearAlgebra.FreeModule.PID
-public import TauCeti.LinearAlgebra.FreeModule.Smith.Subquotient
+import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
+import TauCeti.LinearAlgebra.FreeModule.PID
+import TauCeti.LinearAlgebra.FreeModule.Smith.Subquotient
+public import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-!
 # Homology of complexes of finite free modules over a PID

@@ -8,6 +8,8 @@ module
 public import Mathlib.Probability.HasLaw
 public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Measure
 import TauCeti.Probability.Distributions.Gaussian.Density
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # Explicit invariant densities of the GOE and GUE

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra.GroupLieAlgebra
+import TauCeti.Geometry.Lie.Subgroup.LieAlgebra.GroupLieAlgebra
 public import TauCeti.Geometry.Lie.Subgroup.Quotient
 
 /-!

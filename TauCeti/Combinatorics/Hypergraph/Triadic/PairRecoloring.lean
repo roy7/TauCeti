@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Hypergraph.Polyad.Coarsening
-public import TauCeti.Combinatorics.Hypergraph.Polyad.SupportStability
+import TauCeti.Combinatorics.Hypergraph.Polyad.Coarsening
+import TauCeti.Combinatorics.Hypergraph.Polyad.SupportStability
 public import TauCeti.Combinatorics.Hypergraph.Triadic.Basic
 import TauCeti.Combinatorics.Hypergraph.Triadic.Slicing
 import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Positivity
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Exceptional polyad mass after recoloring the pairs

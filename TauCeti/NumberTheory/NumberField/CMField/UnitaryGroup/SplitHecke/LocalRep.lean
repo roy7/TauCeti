@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Polynomial.Basic
 public import TauCeti.RepresentationTheory.Smooth.Basic
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # Local `GL_n(E_w)`-representations at a split place and cyclic spans of eigenforms

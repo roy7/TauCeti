@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Strong
-public import TauCeti.Analysis.MeanInequalities
-public import TauCeti.Analysis.MvPolynomial.Hyperbolic.Esymm
+import TauCeti.Analysis.Convex.Strong
+import TauCeti.Analysis.MeanInequalities
+import TauCeti.Analysis.MvPolynomial.Hyperbolic.Esymm
 
 import TauCeti.Analysis.Calculus.LocalExtr.Touching
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
+public import TauCeti.Analysis.MvPolynomial.Hyperbolic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 
 /-!
 # Checks: Hessian quotients and the tangent inequality in the plane

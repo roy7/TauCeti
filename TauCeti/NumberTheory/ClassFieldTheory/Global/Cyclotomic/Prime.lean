@@ -6,10 +6,12 @@ Authors: Codex
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Frobenius
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Frobenius.Basic
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Frobenius.Basic
 import TauCeti.GroupTheory.Abelianization.Basic
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Ramification
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
+public import Mathlib.NumberTheory.NumberField.Cyclotomic.Galois
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Global Artin symbols in cyclotomic fields

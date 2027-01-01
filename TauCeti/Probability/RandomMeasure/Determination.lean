@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.RandomMeasure.LaplaceFunctional
-public import TauCeti.Probability.RandomMeasure.Law
+import TauCeti.Probability.RandomMeasure.Law
 import TauCeti.Probability.Moments.LaplaceDeterminacy.Multivariate
 
 /-!

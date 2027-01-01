@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.String.Basic
-public import TauCeti.RepresentationTheory.Quiver.Symmetrify
+import TauCeti.RepresentationTheory.Quiver.Symmetrify
+import TauCeti.Combinatorics.Quiver.Path.Weight
 
 /-!
 # Directed strings

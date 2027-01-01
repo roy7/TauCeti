@@ -15,6 +15,9 @@ import TauCeti.Analysis.SpecialFunctions.Gamma.LogDeriv
 import TauCeti.Analysis.SpecialFunctions.Gamma.SpecialValues
 import TauCeti.NumberTheory.LSeries.RiemannZeta.Growth
 import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.NearOne
+import TauCeti.Analysis.SpecialFunctions.Gamma.Archimedean
+import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The arithmetic evaluation of Li's derivative formula

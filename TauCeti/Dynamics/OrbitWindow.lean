@@ -9,7 +9,7 @@ public import Mathlib.Dynamics.BirkhoffSum.Basic
 public import Mathlib.Dynamics.TopologicalEntropy.DynamicalEntourage
 public import Mathlib.MeasureTheory.Group.Arithmetic
 public import Mathlib.MeasureTheory.MeasurableSpace.Constructions
-public import TauCeti.GroupTheory.GroupAction.IterateAct
+import TauCeti.GroupTheory.GroupAction.IterateAct
 
 /-!
 # Finite orbit observations

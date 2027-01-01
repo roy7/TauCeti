@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Topology.MetricSpace.CBBZero
-public import TauCeti.Topology.MetricSpace.Length.Midpoint
+import TauCeti.Topology.MetricSpace.CBBZero
+import TauCeti.Topology.MetricSpace.Length.Midpoint
+public import TauCeti.Topology.MetricSpace.CATZero
 
 /-!
 # The comparison-triangle characterization of CAT(0) spaces

@@ -7,7 +7,12 @@ module
 
 public import TauCeti.Algebra.TemperleyLieb.Quotient.Tower
 public import TauCeti.Algebra.Star.StarAlgHom
-public import TauCeti.Analysis.CStarAlgebra.InductiveLimit.Trace
+import TauCeti.Analysis.CStarAlgebra.InductiveLimit.Trace
+import Mathlib.Analysis.CStarAlgebra.CompletelyPositiveMap
+public import TauCeti.Analysis.CStarAlgebra.State.TraceKernel
+public import TauCeti.Analysis.CStarAlgebra.InductiveLimit.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The C⋆-inductive limit of the positive Jones quotients and its trace

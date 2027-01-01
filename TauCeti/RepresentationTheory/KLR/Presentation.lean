@@ -12,6 +12,7 @@ public import Mathlib.Algebra.RingQuot
 public import Mathlib.RingTheory.Adjoin.Polynomial.Basic
 
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The finite-colour quiver Hecke algebra

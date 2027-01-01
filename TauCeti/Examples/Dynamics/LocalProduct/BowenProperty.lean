@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.LocalProduct.BowenProperty
-public import TauCeti.Dynamics.LocalProduct.FullShift
+import TauCeti.Dynamics.LocalProduct.BowenProperty
+import TauCeti.Dynamics.LocalProduct.FullShift
 import Mathlib.Analysis.PSeries
+public import TauCeti.Dynamics.SymbolicDynamics.TwoSidedShift
+public import TauCeti.Dynamics.BirkhoffSum.BowenProperty
+public import TauCeti.Dynamics.SymbolicDynamics.Shift
 
 /-!
 # The Bowen property on the two-sided full shift

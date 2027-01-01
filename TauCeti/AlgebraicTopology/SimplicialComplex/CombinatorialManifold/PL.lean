@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Instances.Real
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.PL.HalfSpace
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.ChartedSpace
-public import TauCeti.Geometry.Manifold.PLGroupoid.Transition
-public import TauCeti.Geometry.Manifold.PLGroupoid.Transport
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.PL.HalfSpace
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.ChartedSpace
+import TauCeti.Geometry.Manifold.PLGroupoid.Transition
+import TauCeti.Geometry.Manifold.PLGroupoid.Transport
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.PL.Chart
+public import TauCeti.Geometry.Manifold.Instances.HalfSpace
+public import TauCeti.Geometry.Manifold.PLGroupoid.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
 
 /-!
 # PL structures on combinatorial manifolds

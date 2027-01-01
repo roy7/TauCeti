@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DifferentialForm.Poincare
-public import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
-public import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
-public import TauCeti.Geometry.Manifold.RegularValue.Section
+import TauCeti.Analysis.Calculus.DifferentialForm.Poincare
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
+import TauCeti.Geometry.Manifold.RegularValue.Section
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Angle
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Basic
+public import TauCeti.LinearAlgebra.Matrix.TransposeLattice
+import TauCeti.Analysis.Calculus.DifferentialForm.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Isotropic local sections of a Liouville integrable system

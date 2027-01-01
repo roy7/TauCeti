@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Basic
 import TauCeti.Dynamics.Flow.Lyapunov
 import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Face
 import TauCeti.Geometry.Manifold.Morse.Stable.LevelSlice
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The breaks of a broken half-trajectory

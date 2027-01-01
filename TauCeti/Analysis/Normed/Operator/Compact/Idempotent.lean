@@ -10,6 +10,7 @@ public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Dimension
 import TauCeti.Analysis.Normed.Operator.Compact.Finite.Rank
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.IdempotentRange
+import TauCeti.Topology.Bases
 
 /-!
 # Noncompact idempotent operators on Hilbert spaces

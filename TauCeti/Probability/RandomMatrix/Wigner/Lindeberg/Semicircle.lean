@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.RandomMatrix.Wigner.Lindeberg.Basic
-public import TauCeti.Probability.Distributions.Semicircle.ResolventTransform
+import TauCeti.Probability.Distributions.Semicircle.ResolventTransform
 public import TauCeti.Analysis.Matrix.Resolvent.SelfConsistency
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.Probability.Moments.QuadraticForm.SecondMoment
@@ -17,6 +17,10 @@ import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.Analysis.Matrix.SpectralMeasure.ResolventStability
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Measure.ResolventTransform.InProbability
+public import TauCeti.Probability.Distributions.Semicircle.LocationScale
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Wigner semicircle law for Lindeberg arrays

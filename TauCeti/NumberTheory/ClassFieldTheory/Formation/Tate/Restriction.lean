@@ -5,10 +5,13 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Basic
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Corestriction
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.AllDegrees
 import TauCeti.RepresentationTheory.Coinvariants
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Trans
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.GaloisMaps
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Restriction of finite-layer Tate cohomology

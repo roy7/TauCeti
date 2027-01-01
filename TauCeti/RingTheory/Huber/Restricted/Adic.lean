@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.AdicRing.Basic
-public import TauCeti.RingTheory.Huber.Completion.Noetherian
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
+import TauCeti.RingTheory.Huber.Completion.Noetherian
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
 public import TauCeti.RingTheory.Huber.StronglyNoetherian
 
 import TauCeti.RingTheory.AdicCompletion.Noetherian

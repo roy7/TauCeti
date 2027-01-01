@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.Frontier
+import TauCeti.Analysis.BoundedVariation.Weighted.Frontier
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 import TauCeti.Examples.Analysis.BoundedVariation.Gaussian.PerimeterBall
 import Mathlib.Topology.Algebra.Order.Archimedean
 import TauCeti.Geometry.Euclidean.Volume.Measure
+public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # Checks: Gaussian perimeter ignores null sets, the frontier does not

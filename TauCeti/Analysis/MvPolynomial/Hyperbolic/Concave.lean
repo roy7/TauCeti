@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Convex.Function
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.Analysis.MvPolynomial.Hyperbolic.Garding
+import TauCeti.Analysis.MvPolynomial.Hyperbolic.Garding
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import Mathlib.Analysis.Convex.Deriv
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
@@ -16,6 +16,8 @@ import Mathlib.Topology.Algebra.Order.Polynomial
 import TauCeti.Analysis.Convex.Strong
 import TauCeti.Analysis.MeanInequalities
 import TauCeti.Analysis.MvPolynomial.Jacobian
+public import TauCeti.Analysis.MvPolynomial.Hyperbolic
+import TauCeti.RingTheory.MvPolynomial.Line.Restriction
 
 /-!
 # Gårding's theorem: concavity of `p^{1/m}` on the Gårding cone

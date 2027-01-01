@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.DivergenceTheorem.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Harmonic
-public import TauCeti.Geometry.Manifold.Riemannian.Schrodinger.Inverse
+import TauCeti.Geometry.Manifold.Riemannian.DivergenceTheorem.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Harmonic
+import TauCeti.Geometry.Manifold.Riemannian.Schrodinger.Inverse
 public import TauCeti.LinearAlgebra.Determinant.GaugeFixed
 import TauCeti.Analysis.InnerProductSpace.ReInner
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+import TauCeti.LinearAlgebra.Prod.Ker
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+public import Mathlib.Geometry.Manifold.Algebra.SmoothFunctions
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 
 /-!
 # The gauge-fixing Laplacian of the Seiberg–Witten equations and its slices

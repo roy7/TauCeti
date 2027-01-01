@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MvPolynomial.PDeriv
-public import TauCeti.LinearAlgebra.Matrix.Determinant.IdealDivisibility
+import TauCeti.LinearAlgebra.Matrix.Determinant.IdealDivisibility
 import TauCeti.LinearAlgebra.Matrix.LDU
 import TauCeti.RingTheory.MvPolynomial.DerivativeIdealPow
 import TauCeti.RingTheory.MvPolynomial.HasseDeriv.JetEvaluation
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-!
 # Frobenius divisibility of ordinary jet minors

@@ -16,6 +16,7 @@ import TauCeti.Analysis.Calculus.Deriv.LevelCrossing
 import TauCeti.Analysis.ODE.ScalarLinear
 import TauCeti.Geometry.Manifold.IntegralCurve.Interval
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.MFDeriv.Curve
 
 /-!
 # Monotonicity of functions along integral curves

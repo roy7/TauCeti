@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Sphere.PointedMap
-public import TauCeti.Geometry.Sphere.LinearIsometry
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
-public import TauCeti.Topology.PathSpace.Moore.Homotopy
+import TauCeti.AlgebraicTopology.Sphere.PointedMap
+import TauCeti.Geometry.Sphere.LinearIsometry
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.Topology.PathSpace.Moore.Homotopy
+public import TauCeti.Topology.PathSpace.Moore
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+public import Mathlib.Topology.Homotopy.Basic
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Double loops of a homotopy retract

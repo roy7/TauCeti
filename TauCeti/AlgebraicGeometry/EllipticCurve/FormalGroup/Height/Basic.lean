@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.InvariantDifferential
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.InvariantDifferential
 public import TauCeti.RingTheory.FormalGroup.Height.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Universal
 import TauCeti.RingTheory.FormalGroup.NSMul.BaseChange
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Basic
 
 /-!
 # The height-one locus of the formal group of a Weierstrass curve

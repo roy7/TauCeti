@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Finsupp.PWO
-public import TauCeti.Data.Finsupp.Weight
-public import TauCeti.RingTheory.PowerSeries.InvOneSubPow
+import TauCeti.Data.Finsupp.Weight
+import TauCeti.RingTheory.PowerSeries.InvOneSubPow
 import TauCeti.Order.WellFounded.Set
+public import Mathlib.RingTheory.PowerSeries.WellKnown
+public import Mathlib.Data.Set.Card
 
 /-!
 # Hilbert series of upper and lower sets of exponents

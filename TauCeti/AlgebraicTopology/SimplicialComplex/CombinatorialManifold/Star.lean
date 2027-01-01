@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Map
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Combinatorial
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Star
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Map
+import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Combinatorial
+import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Star
+public import TauCeti.Data.Finset.Partition
+public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Link
 
 /-!
 # Vertex stars in combinatorial manifolds

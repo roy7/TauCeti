@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Composite
 public import TauCeti.RepresentationTheory.KLR.ResolutionIntertwiner.Evaluation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Polynomial evaluation in the cyclotomic resolution

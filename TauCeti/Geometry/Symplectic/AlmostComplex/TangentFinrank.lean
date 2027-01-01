@@ -7,10 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 public import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
-public import TauCeti.Geometry.Symplectic.AlmostComplex
+import TauCeti.Geometry.Symplectic.AlmostComplex
 public import TauCeti.Geometry.Symplectic.Finrank
-public import TauCeti.LinearAlgebra.BilinearForm.Symmetric
-public import TauCeti.LinearAlgebra.Dimension.Submodule
+import TauCeti.LinearAlgebra.BilinearForm.Symmetric
+import TauCeti.LinearAlgebra.Dimension.Submodule
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Dimensions of the tame and compatible tangent spaces

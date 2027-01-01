@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import Mathlib.RingTheory.Valuation.ValuationSubring
-public import TauCeti.RingTheory.LocalRing.MaximalIdeal.Basic
+import TauCeti.RingTheory.LocalRing.MaximalIdeal.Basic
 
 /-!
 # Irreducible elements in the integer ring of a valuation

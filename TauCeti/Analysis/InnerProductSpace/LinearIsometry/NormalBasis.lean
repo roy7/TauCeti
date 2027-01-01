@@ -5,8 +5,9 @@ Authors: Ayush Khaitan, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Basic
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Basic
 import TauCeti.Analysis.InnerProductSpace.OrthogonalSpanSingleton
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Orthonormal bases of the range of a codimension-one linear isometry

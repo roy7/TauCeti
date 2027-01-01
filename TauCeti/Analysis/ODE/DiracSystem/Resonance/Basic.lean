@@ -9,6 +9,8 @@ public import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Basic
 public import TauCeti.Analysis.ODE.DiracSystem.Resonance.Sets
 import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Reflection
 import TauCeti.Analysis.ODE.DiracSystem.ZeroFree
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Resonance sets and resonance-free points of a Dirac system

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.WhiteNoise.Walsh.Existence
+import TauCeti.Probability.WhiteNoise.Walsh.Existence
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Integral.Lebesgue.Norm
 import TauCeti.Probability.Moments.Variance.SecondMoment
+public import TauCeti.Probability.WhiteNoise.Walsh.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Mild solutions of linear stochastic heat equations driven by space-time white noise

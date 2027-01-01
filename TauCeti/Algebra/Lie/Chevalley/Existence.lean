@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Chevalley.Components
+import TauCeti.Algebra.Lie.Chevalley.Components
 public import TauCeti.Algebra.Lie.Chevalley.Semisimple
 public import TauCeti.LinearAlgebra.RootSystem.Component.DynkinType
 

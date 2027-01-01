@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Grading
+import TauCeti.Combinatorics.Quiver.Path.Weight
 
 /-!
 # Rescaling the arrows of a path algebra

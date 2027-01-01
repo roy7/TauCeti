@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Basic
-public import TauCeti.Algebra.Homology.DG.Module.TensorProduct.Complex
+import TauCeti.Algebra.Homology.DG.Module.TensorProduct.Complex
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Finsupp
 public import TauCeti.Algebra.Homology.DG.Module.Right.Hom.Basic
-public import TauCeti.Algebra.Homology.ModuleCat.QuasiIso
+import TauCeti.Algebra.Homology.ModuleCat.QuasiIso
 import TauCeti.Algebra.Ring.NegOnePow
+public import TauCeti.Algebra.Homology.DG.Module.TensorProduct.Differential
 
 /-!
 # Row-finite twisted complexes with DG coefficients

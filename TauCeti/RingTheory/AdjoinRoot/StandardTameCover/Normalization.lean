@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
-public import TauCeti.RingTheory.AdjoinRoot.StandardTameCover.ReducedDivisor
+import TauCeti.RingTheory.AdjoinRoot.StandardTameCover.ReducedDivisor
 
 import TauCeti.Algebra.Algebra.Hom
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
@@ -17,6 +17,8 @@ import TauCeti.RingTheory.RegularLocalRing.Basic
 import TauCeti.RingTheory.RegularLocalRing.Normal
 import TauCeti.RingTheory.RegularLocalRing.OfQuotient
 import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import TauCeti.RingTheory.AdjoinRoot.StandardTameCover.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Normalization of standard tame covers

@@ -6,10 +6,12 @@ Authors: Tau Ceti contributors
 module
 
 public import TauCeti.Condensed.Light.NullSequence.Basic
-public import TauCeti.Condensed.Light.Sequence
+import TauCeti.Condensed.Light.Sequence
 
 import TauCeti.CategoryTheory.Preadditive.Projective.Internal
 import TauCeti.Condensed.Light.Monoidal
+public import Mathlib.Condensed.Light.Monoidal
+public import Mathlib.CategoryTheory.Preadditive.Projective.Internal
 
 /-!
 # Internal projectivity of the null-sequence module

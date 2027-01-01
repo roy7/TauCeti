@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Composition.Compression
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.Compression
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.Compression
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PatchedQuantization
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Topology.Algebra.Support
 import TauCeti.Topology.Algebra.Support.EqOne
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.FrameChange
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.LocallyFiniteSum
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Full symbols of operators between bundles and compatible families of local symbols

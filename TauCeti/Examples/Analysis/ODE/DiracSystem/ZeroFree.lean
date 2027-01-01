@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.ZeroFree
+import TauCeti.Analysis.ODE.DiracSystem.ZeroFree
+public import TauCeti.Analysis.ODE.DiracSystem.Basic
+public import TauCeti.Analysis.Complex.HermiteBiehler
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Checks for the Hermite–Biehler property of Dirac-system solutions

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Colimit.CommonStage
-public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.OfDirected
+import TauCeti.Algebra.Colimit.CommonStage
+import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.OfDirected
+public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.Basic
+public import Mathlib.Order.DirectedInverseSystem
 
 /-!
 # The valuation spectrum of a directed colimit of rings

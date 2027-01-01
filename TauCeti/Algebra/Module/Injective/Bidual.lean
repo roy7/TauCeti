@@ -10,8 +10,8 @@ public import Mathlib.Algebra.Module.Injective
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import Mathlib.LinearAlgebra.LeftExact
 public import Mathlib.RingTheory.Finiteness.Cardinality
-public import TauCeti.Algebra.Module.Injective.Hom
-public import TauCeti.LinearAlgebra.Dual.Lemmas
+import TauCeti.Algebra.Module.Injective.Hom
+import TauCeti.LinearAlgebra.Dual.Lemmas
 
 /-!
 # Evaluation into a double Hom

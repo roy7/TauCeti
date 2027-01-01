@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.GelfandTriple
-public import TauCeti.Analysis.Normed.Operator.Compact.Ehrling
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
+import TauCeti.Analysis.Normed.Operator.Compact.Ehrling
+import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Restrict
 import TauCeti.Topology.ContinuousMap.Bounded.ArzelaAscoli
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The Aubin–Lions compactness theorem

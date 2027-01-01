@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Bubbling
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Bubbling
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Calculus.Equicontinuity
 import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Compactness.Uniform
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Smooth convergence away from bubbling points

@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeZero
 public import TauCeti.RepresentationTheory.Smooth.HomogeneousResolution
 public import TauCeti.RepresentationTheory.Smooth.Invariants.Representable
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Homogeneous cochains as morphisms into the homogeneous resolution

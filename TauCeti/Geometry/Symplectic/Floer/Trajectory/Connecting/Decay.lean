@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Strip.Jet
-public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
-public import TauCeti.Geometry.Symplectic.Floer.EndLinearization
+import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+import TauCeti.Geometry.Symplectic.Floer.EndLinearization
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Basic
 import TauCeti.Analysis.Sobolev.Strip.ExpWeight
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
@@ -15,6 +15,8 @@ import TauCeti.Analysis.SpecialFunctions.Exp.Shift
 import TauCeti.Analysis.Sobolev.Cylinder.Regularity
 import TauCeti.Geometry.Symplectic.Floer.ExponentialDecay.Ends
 import TauCeti.Topology.MetricSpace.Pseudo.Basic
+public import TauCeti.Analysis.ODE.PeriodicOrbitLimit
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exponential decay of connecting trajectories

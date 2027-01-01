@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.CatMap
-public import TauCeti.Dynamics.Ergodic.ToralEndomorphism.RootOfUnity
+import TauCeti.Dynamics.Ergodic.ToralEndomorphism.RootOfUnity
+public import TauCeti.Dynamics.Ergodic.ToralEndomorphism
+public import Mathlib.Dynamics.Ergodic.Ergodic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Check: the cat map is ergodic

@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Code.Basic
-public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Even
-public import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Dual
-public import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Isotropic
+import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Even
+import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Dual
+import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Isotropic
+public import TauCeti.InformationTheory.Coding.Discriminant
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Quadratically isotropic codes in the Construction A discriminant group

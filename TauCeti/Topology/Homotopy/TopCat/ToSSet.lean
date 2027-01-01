@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.TopCat.ToSSet
-public import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
 
 /-!
 # Evaluating singular homotopies

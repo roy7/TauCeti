@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.TangentSpace
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Unit
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.Unit
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Normal.Bundle
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Dual
+import TauCeti.Geometry.Manifold.Boundary.Derivative
+import TauCeti.Geometry.Manifold.Boundary.TransitionNormal
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+public import Mathlib.Analysis.Normed.Module.Normalize
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The outward unit normal along the boundary

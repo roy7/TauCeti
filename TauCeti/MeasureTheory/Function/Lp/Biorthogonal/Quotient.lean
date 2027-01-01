@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Group.Quotient
 public import TauCeti.MeasureTheory.Function.Lp.Biorthogonal.Dual
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Bochner representatives modulo the common moment kernel

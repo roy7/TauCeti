@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.DerivativeBound
+import TauCeti.Analysis.Polynomial.DerivativeBound
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Chebyshev.RootsExtrema
 import Mathlib.Tactic.ComputeDegree
+public import TauCeti.Analysis.SpecialFunctions.Trigonometric.TrigPoly
 
 /-!
 # The inequalities of Bernstein and Markov are sharp

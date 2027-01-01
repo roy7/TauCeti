@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.SnakeLemma
-public import TauCeti.Analysis.Fredholm.ClosedRange
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import TauCeti.Algebra.Module.SnakeLemma
+import TauCeti.Analysis.Fredholm.ClosedRange
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Fredholm operators along maps of short exact sequences

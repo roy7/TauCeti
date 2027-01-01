@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.StudentT.Cdf
+import TauCeti.Probability.Distributions.StudentT.Cdf
 public import TauCeti.Probability.Quantile
+public import TauCeti.Probability.Distributions.StudentT.Basic
+public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Basic
 
 /-!
 # Quantiles of Student's t laws

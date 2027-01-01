@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Spectrum.Maximal.Defs
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.PiIntegers
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.PiIntegers
 import TauCeti.RingTheory.Jacobson.Semilocal
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Decomposition
 
 /-!
 # Maximal ideals of the integers at a finite set of places

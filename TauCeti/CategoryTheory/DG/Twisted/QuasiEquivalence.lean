@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DG.AdditiveClosure.QuasiEquivalence
-public import TauCeti.CategoryTheory.DG.ShiftClosure.QuasiEquivalence
+import TauCeti.CategoryTheory.DG.AdditiveClosure.QuasiEquivalence
+import TauCeti.CategoryTheory.DG.ShiftClosure.QuasiEquivalence
 public import TauCeti.CategoryTheory.DG.Twisted.Functor
-public import TauCeti.CategoryTheory.Triangulated.MapBijective.Basic
+import TauCeti.CategoryTheory.Triangulated.MapBijective.Basic
+public import TauCeti.CategoryTheory.DG.QuasiEquivalence
 
 /-!
 # Quasi-equivalences and pretriangulated envelopes

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.W1p.ChainRule
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # De Giorgi's classes

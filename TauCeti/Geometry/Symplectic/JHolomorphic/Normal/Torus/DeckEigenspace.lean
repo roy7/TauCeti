@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Fredholm.DeterminantLine.Involution.Complex
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.DeterminantSign
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Translation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Anti-invariant frames, the deck translation of a torus and determinant signs

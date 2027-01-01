@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Theta.Mellin.Pair
-public import TauCeti.NumberTheory.LSeries.MellinGrowth
+import TauCeti.NumberTheory.LSeries.MellinGrowth
+import TauCeti.Analysis.Complex.GrowthOrder.Logarithmic
+public import TauCeti.Analysis.Complex.FiniteOrder
+public import TauCeti.Analysis.Complex.VerticalStrip.Growth
+import TauCeti.Analysis.SpecialFunctions.Log.TwoAdd
 
 /-!
 # Order-one and vertical-strip growth of lattice Mellin completions

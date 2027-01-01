@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Connecting.Coresolution
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Delta
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Delta
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Unit
 public import TauCeti.RepresentationTheory.LinearCharacter.Tensor
 import Mathlib.RingTheory.Ideal.Int
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Associativity
 import TauCeti.RepresentationTheory.Homological.TateCohomology.NakayamaRim
 import TauCeti.RepresentationTheory.Rep.Coresolution
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Product
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Periodicity from cohomologically trivial resolutions

@@ -14,6 +14,14 @@ import TauCeti.Analysis.Calculus.Morse.CompactSublevel
 import TauCeti.MeasureTheory.Measure.Haar.Disintegration
 import TauCeti.Dynamics.Flow.LevelCrossing
 import TauCeti.Dynamics.Flow.TangentCone
+import TauCeti.Analysis.Calculus.Morse.Stable
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Morse–Smale perturbations of a Morse function, for almost every small parameter

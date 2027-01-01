@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 public import Mathlib.MeasureTheory.Measure.DiracProba
 public import Mathlib.Topology.MetricSpace.GromovHausdorff
-public import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.MeasureTheory.Measure.Support
 
 import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Dirac
@@ -18,6 +18,7 @@ import TauCeti.Topology.MetricSpace.HausdorffDistance
 import TauCeti.Topology.MetricSpace.HausdorffDistance.Diameter
 import TauCeti.Topology.MetricSpace.Isometry.Group
 import TauCeti.Topology.MetricSpace.Kuratowski
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Measured Gromov–Hausdorff convergence on supports

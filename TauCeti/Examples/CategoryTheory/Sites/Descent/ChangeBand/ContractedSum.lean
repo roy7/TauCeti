@@ -6,6 +6,50 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.Descent.ChangeBand.ContractedSum
+public import Mathlib.CategoryTheory.Bicategory.Functor.Pseudofunctor
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.RestrictionComparison
+import TauCeti.CategoryTheory.Sites.Descent.Gerbe.Equivalence
+import TauCeti.CategoryTheory.Sites.Descent.Gerbe.HomSheaf
+import TauCeti.CategoryTheory.Sites.Descent.Banding.Descent
+import TauCeti.CategoryTheory.Sites.Descent.Banding.LocallyEssSurj
+import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.BandEquivalence
+import TauCeti.CategoryTheory.Sites.Descent.EssSurj
+import TauCeti.CategoryTheory.Sites.Descent.Pi
+import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe
+import TauCeti.CategoryTheory.Sites.Descent.Gerbe.LocalCovers
+import TauCeti.CategoryTheory.Sites.Descent.Over
+import TauCeti.CategoryTheory.Comma.Over.IteratedSlice
+import TauCeti.CategoryTheory.Sites.CoverPreserving
+import TauCeti.CategoryTheory.Sites.Descent.LocalImage
+import TauCeti.CategoryTheory.Sites.Descent.TwoFiberProduct
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.Basic
+import TauCeti.GroupTheory.FreeAbelianGroup.Degree
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Restrict
+import TauCeti.Algebra.Category.Grp.ForgetCorepresentable
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Equivalence
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Groupoid
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.PreTorsor
+import TauCeti.CategoryTheory.Limits.Types.Sections
+import TauCeti.CategoryTheory.Sites.Precoverage
+import TauCeti.CategoryTheory.Aut.Conjugation
+import TauCeti.CategoryTheory.Center.Basic
+import TauCeti.Algebra.Category.Grp.Preadditive
+import TauCeti.CategoryTheory.Sites.Sieves.Basic
+import TauCeti.CategoryTheory.Sites.Equivalence
+import TauCeti.CategoryTheory.Sites.Continuous
+import TauCeti.CategoryTheory.Sites.Linear
+import TauCeti.CategoryTheory.Endomorphism
+import TauCeti.CategoryTheory.Sites.Limits
+import TauCeti.CategoryTheory.Sites.Whiskering
+import TauCeti.CategoryTheory.Sites.GlobalSections
+import TauCeti.CategoryTheory.Sites.ConstantSheaf
+import TauCeti.CategoryTheory.Limits.Final
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.CategoryTheory.Sites.Abelian.LocallySurjective
+import TauCeti.CategoryTheory.Sites.EpiMono
+import TauCeti.CategoryTheory.Sites.Grothendieck
+import TauCeti.CategoryTheory.Sites.LocallyBijective
 
 /-!
 # Checks for the contracted sum of banded gerbes

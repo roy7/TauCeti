@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Pick.Herglotz.Finite
+import TauCeti.Analysis.Complex.Pick.Herglotz.Finite
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
 import TauCeti.Analysis.Asymptotics.Lemmas
 import TauCeti.MeasureTheory.Measure.ResolventTransform.Inversion
+public import TauCeti.Analysis.Complex.Pick.Herglotz.Basic
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
 
 /-!
 # The Herglotz measure of a resolvent matrix element

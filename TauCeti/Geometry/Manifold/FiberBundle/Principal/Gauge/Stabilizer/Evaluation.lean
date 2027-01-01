@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Horizontal.Lift
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Action
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer
 import TauCeti.Algebra.Group.Subgroup.Map
 
 /-!

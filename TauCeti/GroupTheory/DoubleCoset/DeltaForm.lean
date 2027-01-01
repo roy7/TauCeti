@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.DoubleCoset.ClassSum
 import TauCeti.Algebra.BigOperators.Finprod
+import TauCeti.GroupTheory.DoubleCoset.Basic
 
 /-!
 # Delta forms and their class sums

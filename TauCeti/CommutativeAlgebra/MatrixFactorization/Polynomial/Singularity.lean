@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Orlov
+import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Orlov
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Polynomial.Cokernel
 public import Mathlib.RingTheory.RegularLocalRing.Polynomial
 import Mathlib.RingTheory.KrullDimension.Polynomial
 import TauCeti.RingTheory.Polynomial.ExpandBasis
+public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Singularity
+public import TauCeti.RingTheory.Coherent.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Singularity equivalence for the polynomial potential `X ^ n`

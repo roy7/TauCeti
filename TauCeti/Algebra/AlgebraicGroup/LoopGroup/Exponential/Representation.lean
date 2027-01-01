@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Intertwining
-public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Exponential.BCH
-public import TauCeti.LinearAlgebra.End.LocallyNilpotent
+import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Exponential.BCH
+import TauCeti.LinearAlgebra.End.LocallyNilpotent
 public import TauCeti.LinearAlgebra.End.Log
 import TauCeti.Algebra.Lie.BCHGroup.LocallyNilpotent
 import TauCeti.Algebra.Lie.Rat
+public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Exponential.Basic
+public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.CongruenceBCHGroup
+public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Basic
 
 /-!
 # Integrating representations of `t ^ N 𝔤_R⟦t⟧` to the congruence subgroup `K_N(R)`

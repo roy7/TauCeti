@@ -8,11 +8,12 @@ module
 public import Mathlib.CategoryTheory.Abelian.Injective.Dimension
 public import TauCeti.Algebra.Category.FGModuleCat.MatlisDuality.Basic
 public import TauCeti.Algebra.Category.FGModuleCat.Projective
-public import TauCeti.CategoryTheory.ObjectProperty.HasFiniteResolution.Length
+import TauCeti.CategoryTheory.ObjectProperty.HasFiniteResolution.Length
 import TauCeti.Algebra.Category.FGModuleCat.Generator.Basic
 import TauCeti.CategoryTheory.Abelian.Injective.Dimension.Detection
 import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Detection
 import TauCeti.CategoryTheory.Exact.ExtOrthogonal.AdditiveClosure
+public import Mathlib.CategoryTheory.ObjectProperty.HasFiniteResolution.Basic
 
 /-!
 # Classical tilting and cotilting modules

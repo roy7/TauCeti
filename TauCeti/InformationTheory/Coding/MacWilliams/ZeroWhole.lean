@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.Coding.Weight.Enumerator
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # MacWilliams checks for the zero and whole-space codes

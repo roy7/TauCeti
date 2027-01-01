@@ -12,6 +12,7 @@ public import Mathlib.Topology.Order.IntermediateValue
 public import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.Analysis.Calculus.FDeriv.WithLp
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The spherical pendulum: energy, angular momentum and their joint values

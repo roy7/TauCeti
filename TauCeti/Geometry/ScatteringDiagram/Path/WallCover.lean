@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.ScatteringDiagram.Path.Basic
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # Admissible paths under wall covers

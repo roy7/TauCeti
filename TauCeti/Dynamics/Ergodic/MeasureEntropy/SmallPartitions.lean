@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.Bounded
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.FinitePartition
-public import TauCeti.MeasureTheory.Measure.Regular
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.FinitePartition
+import TauCeti.MeasureTheory.Measure.Regular
 import TauCeti.InformationTheory.PartitionEntropy.SmallAtoms
 import TauCeti.Topology.MetricSpace.Bounded
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
+public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
 
 /-!
 # Entropy rates of partitions with shrinking atoms

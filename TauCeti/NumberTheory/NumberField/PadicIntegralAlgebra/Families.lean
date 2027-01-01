@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.PadicIntegralAlgebra.Analytic
+import TauCeti.NumberTheory.NumberField.PadicIntegralAlgebra.Analytic
 public import TauCeti.NumberTheory.Padics.Distribution.MvAnalyticStage.Transition
+public import TauCeti.NumberTheory.NumberField.PadicIntegralAlgebra.PrincipalCharacterRadius
+public import TauCeti.NumberTheory.NumberField.PadicIntegralAlgebra.Uniform
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Uniform.OrderedCoordinates
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Norm
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.FiniteGeneration
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Burnside
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Units
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Common analytic levels for families of weights

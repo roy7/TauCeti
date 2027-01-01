@@ -8,6 +8,9 @@ module
 public import Mathlib.Topology.MetricSpace.UniformConvergence
 public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Full
 public import TauCeti.Analysis.CStarAlgebra.Multiplier.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # The canonical multipliers of the full crossed product

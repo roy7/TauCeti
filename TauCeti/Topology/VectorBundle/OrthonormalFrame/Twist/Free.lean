@@ -8,6 +8,8 @@ module
 public import TauCeti.Topology.FiberBundle.Principal.Trivialization.Basic
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Twist
 import TauCeti.Algebra.Group.Prod
+import TauCeti.Algebra.Group.Action.Opposite
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # A twist fixes a lift only when the twisting bundle is trivial

@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Adjunction.Unique
 public import TauCeti.Algebra.Homology.ModuleCat.DerivedCategory.RestrictScalars
 public import TauCeti.Algebra.Homology.ModuleCat.KFlat.BaseChange
-public import TauCeti.Algebra.Homology.DerivedCategory.Functoriality
+import TauCeti.Algebra.Homology.DerivedCategory.Functoriality
 
 /-!
 # Unitality and transitivity of derived extension of scalars

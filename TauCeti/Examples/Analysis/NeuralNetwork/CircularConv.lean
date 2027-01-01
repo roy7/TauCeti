@@ -9,6 +9,8 @@ public import TauCeti.Analysis.NeuralNetwork.Conv2d.Circular
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
 import TauCeti.Data.ZMod.Two
+public import Mathlib.LinearAlgebra.Matrix.Circulant
+import TauCeti.Analysis.Matrix.L2OpNorm
 
 /-!
 # Worked examples: circular convolution layers and their spectrum

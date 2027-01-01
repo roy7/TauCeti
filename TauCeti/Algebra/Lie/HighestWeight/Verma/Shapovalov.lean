@@ -20,6 +20,7 @@ import TauCeti.Algebra.Lie.Weights.Sl2System
 import TauCeti.LinearAlgebra.RootSystem.Basic
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
 import TauCeti.RingTheory.Polynomial.Pochhammer
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # Verma's theorem along a root of height two

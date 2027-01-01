@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.Double
-public import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.WorkedExamples
+import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.Double
+import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.WorkedExamples
 public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic
 public import TauCeti.Examples.AlgebraicGeometry.EllipticCurve.Montgomery.CurveX3AddX
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Examples of the monic Montgomery model

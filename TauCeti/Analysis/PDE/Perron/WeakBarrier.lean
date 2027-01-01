@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Perron.Regular
+import TauCeti.Analysis.PDE.Perron.Regular
 import TauCeti.Analysis.PDE.PoissonIntegral.Ball
 import Mathlib.Topology.UrysohnsLemma
 import TauCeti.Analysis.InnerProductSpace.Harmonic.MeanValue.Basic
 import TauCeti.Analysis.PDE.Harnack.Basic
 import TauCeti.MeasureTheory.Constructions.HaarToSphere
 import TauCeti.MeasureTheory.Measure.Continuity
+public import TauCeti.Analysis.PDE.Perron.Barrier
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Weak barriers and Bouligand's lemma

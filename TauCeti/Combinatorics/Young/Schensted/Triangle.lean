@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.Covers
+import TauCeti.Combinatorics.Young.Covers
 public import TauCeti.Combinatorics.Young.Schensted.WordShape
 
 import TauCeti.Combinatorics.Young.Schensted.Bumping
 import TauCeti.Data.Fin.Tuple.Standardize
+import TauCeti.Combinatorics.Young.Schensted.KnuthEquiv
+import TauCeti.Order.Monotone.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The triangle of shapes of a word

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.CrossProduct
-public import TauCeti.Geometry.Lie.FundamentalVectorField
+import TauCeti.Geometry.Lie.FundamentalVectorField
 public import TauCeti.Geometry.Lie.FundamentalVectorField.Linear
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.Orthogonal.Basic
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Fundamental vector fields of the orthogonal group

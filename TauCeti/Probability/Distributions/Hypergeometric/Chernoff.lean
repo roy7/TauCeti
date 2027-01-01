@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Hypergeometric.Basic
-public import TauCeti.Probability.Moments.Poisson.Tail
+import TauCeti.Probability.Moments.Poisson.Tail
 import TauCeti.Probability.Distributions.Hypergeometric.Sampling
 import TauCeti.Probability.PopulationSampling.PoissonMGF
+public import TauCeti.Probability.Moments.Poisson.MGF
 
 /-!
 # Chernoff bounds for the hypergeometric law

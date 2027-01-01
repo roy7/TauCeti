@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Linearization
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Gluing.Index
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Linearization
+import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Gluing.Index
 import TauCeti.Analysis.Fredholm.Criteria
 import TauCeti.Analysis.Normed.Operator.Surjective
 import TauCeti.Geometry.Symplectic.Floer.Pregluing.Rotation
 import TauCeti.Geometry.Symplectic.Floer.Translation.Sobolev
 import TauCeti.MeasureTheory.Function.Holder
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Coefficient
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.EndLift
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.Index
+public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.Kernel
 
 /-!
 # The index and the kernel of the linearized operator along the pre-glued PSS plane

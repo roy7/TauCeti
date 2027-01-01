@@ -5,10 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Stable.ExponentialDomain
-public import TauCeti.Probability.Distributions.Stable.Laplace
+import TauCeti.Probability.Distributions.Stable.ExponentialDomain
+import TauCeti.Probability.Distributions.Stable.Laplace
 import TauCeti.Probability.Distributions.Stable.Transforms
 import TauCeti.Probability.HasLaw
+public import TauCeti.Probability.Distributions.Stable.Basic
+import TauCeti.Probability.Moments.Basic
+import TauCeti.Probability.Moments.IntegrableExpMul
 
 /-!
 # Exponential transforms of random variables with a stable law

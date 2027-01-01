@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.GaloisGroup
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.GaloisGroup
 public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Degree
-public import TauCeti.NumberTheory.Multiquadratic.Unramified.Basic
+import TauCeti.NumberTheory.Multiquadratic.Unramified.Basic
 import TauCeti.FieldTheory.Minpoly
 import TauCeti.NumberTheory.Multiquadratic.Unramified.Maximality
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Ramification
+public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Degree
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.FieldTheory.Galois.Abelian
+public import Mathlib.RingTheory.Unramified.Locus
+import TauCeti.Algebra.Algebra.Hom
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The narrow genus field of a quadratic field

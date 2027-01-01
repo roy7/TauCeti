@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.HilbertSymbol.Basic
-public import TauCeti.RingTheory.Henselian.BinaryForm
+import TauCeti.RingTheory.Henselian.BinaryForm
+public import Mathlib.RingTheory.Henselian
 
 /-!
 # The Hilbert symbol of two units of a Henselian local ring

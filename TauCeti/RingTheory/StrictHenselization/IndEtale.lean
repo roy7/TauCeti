@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.Etale.IndEtale
 public import TauCeti.RingTheory.StrictHenselization.Algebra
+import TauCeti.RingTheory.StrictHenselization.Filtered
 
 /-!
 # The strict henselization is ind-étale

@@ -8,7 +8,9 @@ module
 import TauCeti.RepresentationTheory.Induction.Conjugate
 public import Mathlib.Algebra.Group.End
 public import Mathlib.GroupTheory.GroupAction.ConjAct
-public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Joint eigenspaces for normal subgroups

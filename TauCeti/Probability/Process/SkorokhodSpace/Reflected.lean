@@ -13,6 +13,8 @@ import TauCeti.Probability.Independence.Filtration
 import TauCeti.Probability.Process.HittingTime
 import TauCeti.Probability.Process.SkorokhodSpace.Extrema
 import TauCeti.Topology.Order.LeftRightLim
+import TauCeti.Probability.Process.SkorokhodSpace.Filtration
+import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 
 /-!
 # First passage below a level, the running infimum and the reflected path

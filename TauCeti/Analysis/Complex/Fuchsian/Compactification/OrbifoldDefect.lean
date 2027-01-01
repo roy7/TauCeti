@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Finite
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Degree
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Degree
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Analysis.Complex.Fuchsian.Compactification.Fiber
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Elliptic.LocalMultiplicity
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Map
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold
+import TauCeti.Data.Setoid.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Orbifold defects on compactified Fuchsian quotients

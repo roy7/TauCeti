@@ -15,6 +15,10 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
 import TauCeti.Data.Nat.Factorization.DvdPow
 import TauCeti.Data.Nat.Prime.Basic
 import TauCeti.RingTheory.Radical.NatInt
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # The Szpiro ratio and Szpiro's conjectures over `ℚ`

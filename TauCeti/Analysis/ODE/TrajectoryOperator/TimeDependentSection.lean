@@ -16,6 +16,7 @@ import TauCeti.Analysis.Normed.Module.Ball.Retraction
 import TauCeti.MeasureTheory.Function.Lp.BoundedContinuous
 import TauCeti.Topology.ContinuousMap.Bounded.Normed
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The trajectory section of a time-dependent vector field

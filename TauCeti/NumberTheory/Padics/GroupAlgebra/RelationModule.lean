@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.MonoidAlgebra.RelationModule.Basic
-public import TauCeti.NumberTheory.Padics.GroupAlgebra.Cancellation
+import TauCeti.NumberTheory.Padics.GroupAlgebra.Cancellation
 import Mathlib.LinearAlgebra.TensorProduct.Prod
 import TauCeti.Algebra.MonoidAlgebra.RelationModule.FractionRing
 import TauCeti.NumberTheory.Padics.GroupAlgebra.Swan
 import TauCeti.RingTheory.Flat.FractionRing
 import TauCeti.RingTheory.KrullSchmidt.Localization
+import TauCeti.Algebra.MonoidAlgebra.Maschke
+public import Mathlib.NumberTheory.Padics.PadicIntegers
 
 /-!
 # Surjections from relation modules over `ℤ_p[G]`

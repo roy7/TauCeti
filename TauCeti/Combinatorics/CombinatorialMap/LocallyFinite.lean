@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Combinatorics.CombinatorialMap.Component
 public import TauCeti.Combinatorics.CombinatorialMap.Relabelling
-public import TauCeti.Dynamics.Ergodic.InducedMap.PeriodicPts
+import TauCeti.Dynamics.Ergodic.InducedMap.PeriodicPts
 import TauCeti.Combinatorics.SimpleGraph.Metric
 import TauCeti.Dynamics.Ergodic.InducedMap.Perm
 import TauCeti.GroupTheory.GroupAction.Closure
 import TauCeti.GroupTheory.Perm.Cycle.PeriodicOrbit
 import TauCeti.Logic.Equiv.Set
+public import TauCeti.Dynamics.Ergodic.InducedMap
 
 /-!
 # Locally finite maps and their submaps

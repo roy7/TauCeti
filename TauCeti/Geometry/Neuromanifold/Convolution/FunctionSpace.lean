@@ -18,6 +18,11 @@ import TauCeti.Algebra.Polynomial.OfFn
 import TauCeti.Algebra.Polynomial.QuadraticDiscriminant
 import TauCeti.Algebra.Polynomial.RealClosed.Factorization
 import TauCeti.Algebra.Polynomial.Splits
+public import TauCeti.Geometry.Neuromanifold.Basic
+import TauCeti.Algebra.Polynomial.Roots
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.Algebra.Ring.Semireal
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The function space of a linear convolutional network at stride one

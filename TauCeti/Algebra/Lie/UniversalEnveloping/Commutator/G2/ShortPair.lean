@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Commutator.Basic
-public import TauCeti.RingTheory.Nilpotent.RootString.G2.ShortPair
+import TauCeti.Algebra.Lie.UniversalEnveloping.Commutator.Basic
+import TauCeti.RingTheory.Nilpotent.RootString.G2.ShortPair
+public import TauCeti.RingTheory.Nilpotent.BaseChangeAction
+import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
+public import Mathlib.Algebra.Lie.UniversalEnveloping
 
 /-!
 # The G₂ short-pair exponential relation from Lie brackets

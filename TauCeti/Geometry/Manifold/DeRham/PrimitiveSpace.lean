@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.Period
-public import TauCeti.Topology.Homotopy.Monodromy.Basic
+import TauCeti.Topology.Homotopy.Monodromy.Basic
 public import Mathlib.Topology.Covering.Deck
-public import TauCeti.Topology.Covering.Clopen
+import TauCeti.Topology.Covering.Clopen
 import TauCeti.Topology.Covering.Factorization
 import TauCeti.Topology.IsLocalHomeomorph.Basic
+import TauCeti.Geometry.Manifold.Topology
+import TauCeti.Topology.Homeomorph.Semiconj
 
 /-!
 # Components of the covering space of local primitives

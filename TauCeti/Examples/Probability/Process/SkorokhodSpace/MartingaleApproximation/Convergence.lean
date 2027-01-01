@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Probability.LevyProcesses.Dynkin
-public import TauCeti.Probability.Process.SkorokhodSpace.MartingaleApproximation.Convergence
+import TauCeti.Probability.Process.SkorokhodSpace.MartingaleApproximation.Convergence
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Sinc
 import TauCeti.Probability.InfinitelyDivisible.Convergence
 import TauCeti.Probability.LevyProcesses.Limit

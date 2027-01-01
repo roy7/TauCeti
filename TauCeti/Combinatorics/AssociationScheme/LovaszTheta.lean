@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.AssociationScheme.Eigenmatrices
 public import TauCeti.Combinatorics.SimpleGraph.LovaszTheta.Basic
 import TauCeti.LinearAlgebra.Matrix.PosSemidef.LDL
 import Mathlib.Algebra.Order.Star.Real
+import TauCeti.Combinatorics.AssociationScheme.Delsarte
 
 /-!
 # Lovász theta on unions of classes

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Field.Basic
-public import TauCeti.Algebra.BigOperators.ModEq
+import TauCeti.Algebra.BigOperators.ModEq
 import TauCeti.Algebra.Order.Floor.BigOperators
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.Data.Nat.Cast.Basic
@@ -16,6 +16,7 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.NoncommRing
 import Mathlib.Tactic.Ring
+public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 
 /-!
 # Floor sums for coprime natural numbers

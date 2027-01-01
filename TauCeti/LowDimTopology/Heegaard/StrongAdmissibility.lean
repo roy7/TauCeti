@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LowDimTopology.Heegaard.AlphaComponent
 public import TauCeti.LowDimTopology.Heegaard.SpincAdmissibility
+import TauCeti.Algebra.Group.AddSubgroup.NonnegativeCoset
 
 /-!
 # Strong admissibility

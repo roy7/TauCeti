@@ -11,6 +11,7 @@ public import TauCeti.Topology.ContinuousMap.Compact
 import TauCeti.Analysis.Normed.Operator.LinearIsometry
 import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Extreme
 import TauCeti.Topology.ContinuousMap.Ideals
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The Banach–Stone theorem

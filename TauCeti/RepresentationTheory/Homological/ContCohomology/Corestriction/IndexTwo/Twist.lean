@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.CharTwist
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Normal
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Normal
 import Mathlib.GroupTheory.IndexNormal
+import TauCeti.GroupTheory.Index.Two
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Corestriction at index two and the twist by the sign character

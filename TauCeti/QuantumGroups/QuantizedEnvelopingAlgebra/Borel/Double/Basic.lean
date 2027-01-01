@@ -9,6 +9,7 @@ public import TauCeti.Algebra.HopfAlgebra.SkewHopfPairing.Double
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Borel.Pairing
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 import TauCeti.Algebra.HopfAlgebra.SkewHopfPairing.Double.Generators
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The double of the Borel pairing

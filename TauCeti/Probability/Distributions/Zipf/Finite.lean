@@ -5,21 +5,23 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 public import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
 public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
 public import Mathlib.MeasureTheory.Measure.Support
 public import Mathlib.Probability.Moments.Variance
 public import Mathlib.Probability.Moments.IntegrableExpMul
 public import TauCeti.Probability.GeneratingFunction
-public import TauCeti.Probability.Quantile.Discrete
+import TauCeti.Probability.Quantile.Discrete
 public import TauCeti.Probability.Distributions.Zipf.Basic
-public import TauCeti.Probability.ConditionalProbability
-public import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
+import TauCeti.Probability.ConditionalProbability
+import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
 import TauCeti.MeasureTheory.Measure.Interval
 import TauCeti.Probability.Cdf
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 import Mathlib.NumberTheory.LSeries.Dirichlet
+public import TauCeti.Probability.Quantile
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 
 /-!
 # Finite Zipf distributions

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.FreeProbability.Circular
-public import TauCeti.Probability.FreeProbability.Cumulant.JointSeries
+import TauCeti.Probability.FreeProbability.Cumulant.JointSeries
+import TauCeti.Probability.FreeProbability.Cumulant.Multilinear
 
 /-!
 # R-diagonal elements and their determining sequences

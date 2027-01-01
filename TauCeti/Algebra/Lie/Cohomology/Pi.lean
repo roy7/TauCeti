@@ -10,6 +10,11 @@ public import Mathlib.Algebra.Lie.Cochain
 public import Mathlib.Algebra.Lie.Solvable
 import TauCeti.Algebra.Lie.Solvable.Basic
 import TauCeti.LinearAlgebra.BilinearMap.Sum
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Two-cocycles on products of perfect Lie algebras

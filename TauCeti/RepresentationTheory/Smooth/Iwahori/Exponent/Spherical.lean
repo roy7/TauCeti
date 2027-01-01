@@ -7,10 +7,10 @@ module
 
 public import Mathlib.Analysis.Normed.Field.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Dominant
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Parahoric.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Parahoric.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.TorusCharacter
 public import TauCeti.RepresentationTheory.Smooth.Exponent
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Iwahori
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Iwahori
 
 import TauCeti.Algebra.Order.GroupWithZero.WithZeroInt
 import TauCeti.Analysis.Normed.Field.NatCast
@@ -18,6 +18,8 @@ import TauCeti.RepresentationTheory.Iwahori.Parahoric.Descent
 import TauCeti.RepresentationTheory.Iwahori.Parahoric.Shift
 import TauCeti.RepresentationTheory.Smooth.Iwahori.Exponent.Action
 import TauCeti.RepresentationTheory.Smooth.Iwahori.ParahoricShift
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
+public import Mathlib.Topology.Algebra.Valued.ValuationTopology
 
 /-!
 # Sorted unramified exponents are seen by spherical vectors

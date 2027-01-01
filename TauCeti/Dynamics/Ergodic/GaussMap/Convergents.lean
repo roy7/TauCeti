@@ -9,6 +9,7 @@ public import TauCeti.Dynamics.Ergodic.GaussMap.Cylinder
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 public import Mathlib.Dynamics.BirkhoffSum.Average
 import Mathlib.Algebra.ContinuedFractions.Computation.Approximations
+import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Basic
 
 /-!
 # Convergents along orbits of the Gauss map

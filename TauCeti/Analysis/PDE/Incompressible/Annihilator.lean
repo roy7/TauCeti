@@ -19,6 +19,8 @@ import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.Lp.Convolution.Basic
 import TauCeti.MeasureTheory.Function.Lp.Duality
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import Mathlib.Analysis.InnerProductSpace.Calculus
 
 /-!
 # Curl-free fields annihilate solenoidal fields

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Cofinal
-public import TauCeti.Order.PFilter
+import TauCeti.Order.Cofinal
+import TauCeti.Order.PFilter
 public import TauCeti.Order.PFilter.Generic
 
 /-!

@@ -10,6 +10,9 @@ public import TauCeti.Logic.Equiv.Set
 public import TauCeti.Logic.Equiv.Trace
 public import Mathlib.Logic.Embedding.Set
 public import Mathlib.SetTheory.Cardinal.Finite
+import TauCeti.GroupTheory.Perm.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Incidence of finite directed tangle diagrams

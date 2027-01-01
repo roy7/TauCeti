@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Kronecker
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Square
-public import TauCeti.Topology.VectorBundle.Complex.Clutching
+import TauCeti.Algebra.Homology.Kronecker
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Square
+import TauCeti.Topology.VectorBundle.Complex.Clutching
 public import TauCeti.Topology.VectorBundle.Complex.FreeLoop
 import TauCeti.AlgebraicTopology.Singular.Cubical.Triangulation.Comparison
 import TauCeti.AlgebraicTopology.Singular.Cubical.Triangulation.Square
 import TauCeti.Geometry.Convex.ConvexSpace.ContractibleSpaceStdSimplex
 import TauCeti.Geometry.Convex.ConvexSpace.LocallyPathConnectedSpaceStdSimplex
 import TauCeti.Topology.Circle.Degree.StdSimplex
+import TauCeti.Topology.VectorBundle.Contractible
 
 /-!
 # Clutching numbers factor through singular homology

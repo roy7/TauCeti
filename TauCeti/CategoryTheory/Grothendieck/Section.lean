@@ -6,9 +6,10 @@ Authors: Codex
 module
 
 public import Mathlib.CategoryTheory.Grothendieck
-public import TauCeti.CategoryTheory.FiberedCategory.Fiber
+import TauCeti.CategoryTheory.FiberedCategory.Fiber
 public import Mathlib.CategoryTheory.Groupoid
 public import Mathlib.CategoryTheory.Limits.HasLimits
+public import Mathlib.CategoryTheory.FiberedCategory.Fiber
 
 /-!
 # Sections and their coefficient limits

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Matrix
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classical
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Dynkin
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classical
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Dynkin
 import TauCeti.LinearAlgebra.Matrix.Cartan.Chain
 
 /-!

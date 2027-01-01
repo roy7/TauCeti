@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Flat
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.KFlat
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Flat
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.KFlat
 public import TauCeti.Algebra.Homology.DerivedCategory.InternalHom.Adjunction
 public import TauCeti.Algebra.Homology.ModelCategory.KInjective.Resolution
 public import TauCeti.AlgebraicGeometry.Modules.Derived.Tensor
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Yoneda
 
 /-!
 # The derived tensor–internal Hom adjunction on `D(𝒪_X)`

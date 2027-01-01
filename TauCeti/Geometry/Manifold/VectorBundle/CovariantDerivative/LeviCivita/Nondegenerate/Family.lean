@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Existence
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Family
-public import TauCeti.Geometry.Manifold.ContMDiff.FiniteDimension
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Regularity
+import TauCeti.Geometry.Manifold.ContMDiff.FiniteDimension
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Regularity
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SmoothFamily
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Joint smoothness of the Levi-Civita connections of a metric family

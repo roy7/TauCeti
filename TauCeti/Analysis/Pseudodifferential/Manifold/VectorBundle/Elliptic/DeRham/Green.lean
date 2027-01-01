@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.DeRham.L2
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.DeRham.L2
 public import TauCeti.Geometry.Manifold.DeRham.Harmonic.TopDegree
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2.Real
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.DeRham.Basic
+import TauCeti.Geometry.Manifold.DifferentialOperator.Codifferential.FormalAdjoint
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
 
 /-!
 # The harmonic projection and the Green operator of the complexified Hodge Laplacian

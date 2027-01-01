@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntersectionForm
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.ChernWeil.FirstChernClass
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.ChernWeil.FirstChernClass
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central.Circle
 import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.PoincareDual
+public import TauCeti.Geometry.Manifold.SmoothSingular.Area
+public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
+public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The curvature form integrates over the Poincaré dual of the first Chern class

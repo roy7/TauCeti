@@ -19,6 +19,8 @@ import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Derivative
 import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Growth
 import TauCeti.Analysis.SpecialFunctions.Pochhammer
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
+import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.EulerIntegral
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
 
 /-!
 # The Laplace transform of the generalized hypergeometric function

@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Incidence
 public import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.Product
 import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.Classified
+import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 
 /-!
 # The flag bundle and the vanishing of the universal incidence maps

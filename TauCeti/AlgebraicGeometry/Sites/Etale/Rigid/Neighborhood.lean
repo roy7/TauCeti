@@ -8,10 +8,11 @@ module
 public import Mathlib.CategoryTheory.Filtered.Basic
 public import Mathlib.CategoryTheory.Thin
 public import TauCeti.AlgebraicGeometry.Noetherian
-public import TauCeti.AlgebraicGeometry.Scheme.Connected.Component
+import TauCeti.AlgebraicGeometry.Scheme.Connected.Component
 public import TauCeti.AlgebraicGeometry.Sites.Etale.GeometricPoint
 import TauCeti.AlgebraicGeometry.Morphisms.FormallyUnramified.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Unramified.Connected
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Rigid étale neighbourhoods of a geometric point

@@ -10,6 +10,7 @@ public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootGroups.Basic
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Quotient.Orbit
 public import TauCeti.LinearAlgebra.RootSystem.SaturatedSet.CurveExponents
 import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootGroups.RelativePosition
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # Affine root curves in the loop Grassmannian

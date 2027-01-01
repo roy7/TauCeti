@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.CupNorm
-public import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Evens.Kummer.TwistedBoundary
-public import TauCeti.RingTheory.Norm.Quadratic
+import TauCeti.FieldTheory.GaloisCohomology.MuTwo.CupNorm
+import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Evens.Kummer.TwistedBoundary
+import TauCeti.RingTheory.Norm.Quadratic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.Inhomogeneous
+public import TauCeti.FieldTheory.GaloisCohomology.EvensNorm
+import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Cup
+public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Basic
+public import Mathlib.RingTheory.Trace.Defs
 
 /-!
 # The value of the Evens norm on a Kummer class

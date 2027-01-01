@@ -7,10 +7,17 @@ module
 
 public import Mathlib.Algebra.Field.ZMod
 public import TauCeti.RepresentationTheory.BrauerCharacter.Basic
-public import TauCeti.RepresentationTheory.BrauerCharacter.Recognition
+import TauCeti.RepresentationTheory.BrauerCharacter.Recognition
 import TauCeti.Data.ZMod.Two
 import TauCeti.RepresentationTheory.Augmentation.Semisimple
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+public import TauCeti.RepresentationTheory.Semisimplification
+public import Mathlib.LinearAlgebra.Matrix.FiniteDimensional
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Examples of Brauer characters

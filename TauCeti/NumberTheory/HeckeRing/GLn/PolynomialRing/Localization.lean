@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Localization.Away.Basic
-public import TauCeti.NumberTheory.HeckeRing.GLn.PolynomialRing.Presentation
+import TauCeti.NumberTheory.HeckeRing.GLn.PolynomialRing.Presentation
 public import TauCeti.NumberTheory.HeckeRing.GLn.Rational
 
 import Mathlib.Algebra.Algebra.Subalgebra.Lattice
+public import TauCeti.NumberTheory.HeckeRing.GLn.PolynomialRing.Basic
 
 /-!
 # Laurent presentation of the `p`-local `GL_n` Hecke ring

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Periodic.DifferentialModule.Basic
-public import TauCeti.CategoryTheory.Exact.Equivalence
-public import TauCeti.CategoryTheory.Exact.HomologicalComplex.HomotopyCategory
+import TauCeti.CategoryTheory.Exact.Equivalence
+import TauCeti.CategoryTheory.Exact.HomologicalComplex.HomotopyCategory
+import TauCeti.CategoryTheory.Exact.HomologicalComplex.Frobenius
+public import TauCeti.CategoryTheory.Exact.HomologicalComplex
+public import TauCeti.CategoryTheory.Exact.Frobenius
 
 /-!
 # Differential modules form a Frobenius exact category

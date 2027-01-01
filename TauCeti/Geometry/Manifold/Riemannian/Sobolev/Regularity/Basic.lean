@@ -17,6 +17,8 @@ import TauCeti.Geometry.Manifold.Riemannian.Poisson
 import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Regularity.Chart
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+import TauCeti.Analysis.Sobolev.W1p.PreciseRepresentative
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Interior elliptic regularity on the Sobolev space `H¹(M)`

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.FreeYoneda
 public import TauCeti.CategoryTheory.Sites.Preadditive
-public import TauCeti.CategoryTheory.Sites.Linear
+import TauCeti.CategoryTheory.Sites.Linear
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Linear
 
 /-!

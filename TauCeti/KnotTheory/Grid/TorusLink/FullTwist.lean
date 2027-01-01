@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.CrossingChange.UnknottingNumber
-public import TauCeti.KnotTheory.Grid.Move.Stabilization
-public import TauCeti.KnotTheory.Grid.TorusLink.Basic
+import TauCeti.KnotTheory.Grid.Move.Stabilization
+import TauCeti.KnotTheory.Grid.TorusLink.Basic
 import TauCeti.Logic.Equiv.Fin.Rotate
 import TauCeti.GroupTheory.Perm.Fin
 

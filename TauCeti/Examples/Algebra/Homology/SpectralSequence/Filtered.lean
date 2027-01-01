@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
-public import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.PairDifferential
+import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.PairDifferential
 import Mathlib.Algebra.Homology.SingleHomology
+public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Indexing
+public import TauCeti.Algebra.Homology.PairSequence
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Checks on the spectral sequence of a filtered complex

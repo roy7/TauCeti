@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SingularValues
+import TauCeti.Analysis.Matrix.SingularValues
 import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 import TauCeti.Analysis.Matrix.Eigenvalues.Gram
 import TauCeti.Analysis.Matrix.Eigenvalues.Interlacing
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
+public import Mathlib.Analysis.Matrix.Spectrum
 
 /-!
 # Interlacing of singular values under deletion of rows or columns

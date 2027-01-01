@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.FiniteFlat.Affine.BaseChange
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.Coherence
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.Rank
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.Coherence
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.Rank
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Affine charts of the Cartier dual

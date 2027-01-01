@@ -7,8 +7,8 @@ module
 
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
 public import Mathlib.MeasureTheory.Measure.Real
-public import TauCeti.Analysis.Calculus.Rademacher
-public import TauCeti.MeasureTheory.Function.Coarea.Integral
+import TauCeti.Analysis.Calculus.Rademacher
+import TauCeti.MeasureTheory.Function.Coarea.Integral
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 import Mathlib.Analysis.InnerProductSpace.ProdL2
 import Mathlib.Analysis.Normed.Lp.MeasurableSpace
@@ -19,6 +19,11 @@ import TauCeti.Analysis.Normed.Lp.ProdLp.Lipschitz
 import TauCeti.MeasureTheory.Group.Integral
 import TauCeti.MeasureTheory.Measure.Hausdorff
 import TauCeti.Topology.EMetricSpace.Lipschitz
+import TauCeti.MeasureTheory.Function.Coarea.Basic
+import TauCeti.MeasureTheory.Function.Coarea.Measurability
+import TauCeti.MeasureTheory.Function.Coarea.Eilenberg
+import TauCeti.Geometry.Euclidean.Volume.Measure
+public import Mathlib.Analysis.InnerProductSpace.NormDet
 
 /-!
 # Critical-rank fibre nullity and the coarea formula for Lipschitz maps

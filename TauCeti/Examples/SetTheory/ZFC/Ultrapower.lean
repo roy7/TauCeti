@@ -10,6 +10,11 @@ import Mathlib.Order.Filter.Cofinite
 import Mathlib.SetTheory.ZFC.Ordinal
 import TauCeti.Order.Filter.Germ
 import TauCeti.Order.Filter.Ultrafilter
+public import Mathlib.Data.Nat.Notation
+import TauCeti.ModelTheory.Ultrapower
+import TauCeti.ModelTheory.Semantics
+import TauCeti.ModelTheory.Complexity
+import TauCeti.ModelTheory.Syntax
 
 /-!
 # Examples: the ultrapower of the universe of sets

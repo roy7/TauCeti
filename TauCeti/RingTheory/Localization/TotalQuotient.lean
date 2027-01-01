@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Field.IsField
 public import Mathlib.RingTheory.Localization.Defs
 public import Mathlib.RingTheory.Localization.FractionRing
 public import TauCeti.Algebra.Regular.Submonoid
-public import TauCeti.RingTheory.Localization.Defs
+import TauCeti.RingTheory.Localization.Defs
 
 import Mathlib.RingTheory.Localization.LocalizationLocalization
 

@@ -10,6 +10,8 @@ public import Mathlib.Analysis.Matrix.Spectrum
 public import Mathlib.Topology.UniformSpace.UniformConvergence
 import TauCeti.Analysis.Matrix.EntrywiseOpNorm
 import TauCeti.Analysis.Matrix.Resolvent.Stability
+import TauCeti.Analysis.Matrix.Resolvent.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Uniform convergence of resolvents of Hermitian matrices on compact sets

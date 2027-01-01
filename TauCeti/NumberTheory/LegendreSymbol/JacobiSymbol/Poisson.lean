@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Poisson.Periodic
+import TauCeti.Analysis.Fourier.Poisson.Periodic
 public import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol.Char
 import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
 import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol.Conductor
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 
 /-!
 # Poisson summation for Jacobi symbols

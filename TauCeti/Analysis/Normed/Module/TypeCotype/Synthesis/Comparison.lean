@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Symmetric
+import TauCeti.Analysis.Normed.Module.TypeCotype.Symmetric
 import TauCeti.Analysis.Normed.Module.TypeCotype.Synthesis.Randomized
 import TauCeti.Analysis.SpecialFunctions.Log.MulExpLtOne
 import TauCeti.Data.ENNReal.Inv
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 import TauCeti.Probability.RandomSums.Gaussian.Maximum
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
+import TauCeti.Probability.RandomSums.Norm.Symmetric
+public import TauCeti.Probability.RandomSums.CoefficientLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian comparison at cotype two

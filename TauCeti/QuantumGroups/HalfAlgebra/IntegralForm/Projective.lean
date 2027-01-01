@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.FiniteType.Basic
 public import TauCeti.QuantumGroups.HalfAlgebra.Coproduct.Integral
 
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Projective
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The integral half is projective in finite type

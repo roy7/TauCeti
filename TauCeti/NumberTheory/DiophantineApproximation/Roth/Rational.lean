@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DiophantineApproximation.Roth.OnePoint
-public import TauCeti.NumberTheory.NumberField.Global.Places.Rat
+import TauCeti.NumberTheory.DiophantineApproximation.Roth.OnePoint
+import TauCeti.NumberTheory.NumberField.Global.Places.Rat
 import TauCeti.NumberTheory.Height.Rat
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 import TauCeti.NumberTheory.Padics.AbsoluteValue
+public import TauCeti.Analysis.AbsoluteValue.OnePoint
+public import Mathlib.NumberTheory.Height.NumberField
+public import Mathlib.NumberTheory.Ostrowski
 
 /-!
 # Rational approximation at the real and p-adic places

@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
-public import TauCeti.Topology.Algebra.TopologicallyNilpotent.ExpLog
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.ExpLog
 import Mathlib.RingTheory.MvPowerSeries.Evaluation
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Zeta
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
 import TauCeti.RingTheory.MvPowerSeries.Evaluation.Basic
 import TauCeti.RingTheory.PowerSeries.Log.PiTopology
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+public import Mathlib.Topology.Algebra.TopologicallyNilpotent
 
 /-!
 # The logarithm of `det (1 - A)`

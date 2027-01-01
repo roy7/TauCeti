@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Simplex.Whiskering
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Simplex.Whiskering
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.MinusSimplex
 public import Mathlib.CategoryTheory.Monoidal.Opposite
+public import Mathlib.AlgebraicTopology.SimplexCategory.Augmented.Monoidal
 
 /-!
 # Left whiskering under negative simplex realization

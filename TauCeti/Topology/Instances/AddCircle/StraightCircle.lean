@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Instances.AddCircle.Torus
+import TauCeti.Topology.Instances.AddCircle.Torus
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import TauCeti.Algebra.AddCircle
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
 import TauCeti.LinearAlgebra.Matrix.Range
+public import TauCeti.Topology.Algebra.Module.Matrix
+public import Mathlib.Topology.Instances.AddCircle.Defs
 
 /-!
 # Straight circles in a torus and their intersections

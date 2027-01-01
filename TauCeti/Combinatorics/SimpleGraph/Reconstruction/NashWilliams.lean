@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Moebius
+import TauCeti.Combinatorics.SimpleGraph.Moebius
 public import TauCeti.Combinatorics.SimpleGraph.Reconstruction.Edge
 import Mathlib.Data.Fintype.Perm
 import TauCeti.Combinatorics.SimpleGraph.Counting
+import TauCeti.Combinatorics.SimpleGraph.Finite
 
 /-!
 # Arrow counts and Nash-Williams' lemma

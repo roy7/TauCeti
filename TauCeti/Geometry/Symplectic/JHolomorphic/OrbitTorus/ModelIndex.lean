@@ -8,12 +8,13 @@ module
 public import Mathlib.LinearAlgebra.Complex.Module
 public import TauCeti.Analysis.Complex.BasisOneISum
 public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.FinOne
-public import TauCeti.Analysis.ODE.DysonSeries
+import TauCeti.Analysis.ODE.DysonSeries
 public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Hyperbolic
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 import TauCeti.Analysis.Complex.Wirtinger.LinearDistortion
 import TauCeti.Analysis.ODE.DysonSeries.SymmetricLoop
 import TauCeti.LinearAlgebra.Matrix.SymplecticMultiplier
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Conley–Zehnder indices of the model loops of orbit tori

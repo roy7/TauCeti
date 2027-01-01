@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.Field.Rat
 public import TauCeti.Dynamics.RationalMap.HomogeneousLift
+import Mathlib.Algebra.MvPolynomial.Nilpotent
 
 /-!
 # Checks for homogeneous lifts

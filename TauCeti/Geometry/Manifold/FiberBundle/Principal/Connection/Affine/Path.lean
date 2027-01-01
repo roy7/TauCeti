@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Basic
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pullback
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Pullback
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Basic
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pullback
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Pullback
 public import TauCeti.Geometry.Manifold.FiberBundle.Pullback.Prod
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection
+public import TauCeti.Geometry.Manifold.FiberBundle.Pullback.Basic
 
 /-!
 # The affine path between two connections as one connection

@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Module.Torsion.Basic
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.LatticeTopology
 public import TauCeti.RepresentationTheory.Continuous.IntegralModel.Basic
 import TauCeti.Algebra.Module.LocalizedModule.Kernel
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The integral model of a rationalization

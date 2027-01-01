@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Flow.OrbitLimit
-public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.NearbyLoops
+import TauCeti.Geometry.Manifold.Flow.OrbitLimit
+import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.NearbyLoops
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Spectrum
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.JointConvergence
+import TauCeti.Geometry.Symplectic.Hamiltonian.PeriodicOrbit
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Limits of action values of converging Hamiltonians

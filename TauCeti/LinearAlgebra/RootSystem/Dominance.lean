@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.Positive
 public import Mathlib.Geometry.Convex.Cone.Pointed
-public import TauCeti.Geometry.Convex.Cone.Face.Simplicial
+import TauCeti.Geometry.Convex.Cone.Face.Simplicial
 
 /-!
 # Integral root dominance

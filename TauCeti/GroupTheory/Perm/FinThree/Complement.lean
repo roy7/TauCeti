@@ -10,6 +10,7 @@ public import TauCeti.GroupTheory.Complement.Stabilizer
 public import TauCeti.GroupTheory.Perm.FinThree.Alternating
 public import TauCeti.GroupTheory.Perm.FinThree.Subgroup
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+public import TauCeti.GroupTheory.Perm.FinThree.Basic
 
 /-!
 # Quotient splittings, crossed projections, and the Sylow `3`-subgroup of `S₃`

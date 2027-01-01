@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Abelian.Refinements
-public import TauCeti.AlgebraicTopology.EilenbergSteenrod
+import TauCeti.AlgebraicTopology.EilenbergSteenrod
 public import TauCeti.Topology.Category.TopTriple
+public import Mathlib.AlgebraicTopology.EilenbergSteenrod
 
 /-!
 # The long exact sequence of a triple for a homology pretheory

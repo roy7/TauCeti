@@ -12,6 +12,8 @@ public import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.LinearAlgebra.QuadraticForm.Prod
 import TauCeti.Analysis.InnerProductSpace.Spectral.Relative
 import TauCeti.LinearAlgebra.QuadraticForm.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The norm of the Lie bracket

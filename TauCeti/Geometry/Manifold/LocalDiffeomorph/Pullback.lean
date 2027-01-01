@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.PullbackGroupoid
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Diffeomorph
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Diffeomorph
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # Local diffeomorphisms for pulled-back charted-space structures

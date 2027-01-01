@@ -8,6 +8,8 @@ module
 public import TauCeti.Probability.FreeProbability.Cumulant.Series
 public import TauCeti.Probability.FreeProbability.Distribution.Basic
 public import TauCeti.RingTheory.WordSeries.PowerSeries
+import TauCeti.Probability.FreeProbability.Cumulant.Free
+import TauCeti.Probability.FreeProbability.Cumulant.Product
 
 /-!
 # Joint moment and R-series

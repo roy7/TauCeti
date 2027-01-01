@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Finset.Inversions
+import TauCeti.Data.Finset.Inversions
 public import TauCeti.GroupTheory.Perm.Coxeter
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Bruhat
-public import TauCeti.LinearAlgebra.Matrix.RowCol
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Bruhat
+import TauCeti.LinearAlgebra.Matrix.RowCol
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Index
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normalizer
 
 /-!
 # Unitriangular coordinates on the Bruhat cells of `GLₙ`

@@ -5,7 +5,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Gluing.RiemannianMetric
+import TauCeti.Geometry.Manifold.Gluing.RiemannianMetric
 public import TauCeti.Geometry.Manifold.Instances.OpenBall.Double
 public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
 public import TauCeti.Geometry.RicciFlow.StandardCap.Metric

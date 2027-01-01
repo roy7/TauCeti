@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.GeneralLinearGroup.FixingSubgroup
+import TauCeti.LinearAlgebra.GeneralLinearGroup.FixingSubgroup
 public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Adjunction
 public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.DetTwist.Basic
 
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.NumberTheory.MulChar.Lemmas
 import TauCeti.LinearAlgebra.Unimodular
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Hyperplane-fixer averages in the Hall algebra of `GL_n(k)`

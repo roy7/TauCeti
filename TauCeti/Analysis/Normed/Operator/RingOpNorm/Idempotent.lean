@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.RingOpNorm.Banach
+import TauCeti.Analysis.Normed.Operator.RingOpNorm.Banach
+public import TauCeti.Analysis.Normed.Operator.RingOpNorm
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Ranges of idempotent operators close to a factored compression

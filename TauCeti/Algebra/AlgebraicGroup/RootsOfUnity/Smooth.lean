@@ -6,9 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.Scheme
-public import TauCeti.Algebra.MonoidAlgebra.Smooth
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Smooth
+import TauCeti.Algebra.MonoidAlgebra.Smooth
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Smooth
 public import Mathlib.RingTheory.TensorProduct.MonoidAlgebra
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-!
 # Smoothness of roots-of-unity group schemes

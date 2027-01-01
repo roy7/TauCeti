@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.Extension
+import TauCeti.AlgebraicTopology.EilenbergMacLane.Extension
+public import TauCeti.AlgebraicTopology.EilenbergMacLane.Existence
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
+import TauCeti.AlgebraicTopology.EilenbergMacLane.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Homotopy.CellAttachment
 
 /-!
 # Maps out of the presentation model of `K(A, n + 2)`, and its uniqueness

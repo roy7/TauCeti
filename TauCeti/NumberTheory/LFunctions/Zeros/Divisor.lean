@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Meromorphic.Counting.Basic
 public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Basic
+import TauCeti.Analysis.Meromorphic.Divisor
 
 /-!
 # The zero divisor of a meromorphically continued L-function record

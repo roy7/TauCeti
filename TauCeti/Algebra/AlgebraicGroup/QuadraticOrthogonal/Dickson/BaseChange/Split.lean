@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Dickson.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Dickson.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Dickson.Kernel
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Base change of `SO(q_{2n})` for the split form

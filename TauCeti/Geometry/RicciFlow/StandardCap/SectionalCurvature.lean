@@ -9,6 +9,8 @@ public import TauCeti.Geometry.RicciFlow.StandardCap.Metric
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.FourTensor.Regularity
 import TauCeti.LinearAlgebra.Dimension.FactFinrank
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.WarpedProd
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
 
 /-!
 # Sectional curvature of the standard cap

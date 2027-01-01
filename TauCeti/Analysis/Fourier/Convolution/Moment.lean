@@ -5,9 +5,10 @@ Authors: Bora Basa
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Convolution
-public import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
+import TauCeti.Analysis.Fourier.Convolution
+import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
 import TauCeti.Analysis.Convolution.Moment
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 
 /-!
 # Spatial moments of inverse Fourier transforms

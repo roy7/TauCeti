@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MvPolynomial.Equiv
-public import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.RingTheory.AdjoinRoot.Basic
 import TauCeti.RingTheory.AdjoinRoot.RegularSequence
 import TauCeti.RingTheory.Regular.RegularSequence
+public import Mathlib.RingTheory.Regular.RegularSequence
+public import Mathlib.RingTheory.AdjoinRoot
 
 /-!
 # Quotients by relations of the form `a Xᵢ - gᵢ`

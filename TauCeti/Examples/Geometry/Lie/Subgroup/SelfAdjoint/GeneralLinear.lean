@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.MinimalParabolic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
 import TauCeti.LinearAlgebra.Matrix.Diagonal
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The minimal parabolic subgroup of `GL(n, ℝ)` is the upper triangular group

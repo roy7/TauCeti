@@ -8,7 +8,7 @@ module
 public import Mathlib.RepresentationTheory.Invariants
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Induction
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Ring
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Universal
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Universal
 public import TauCeti.Algebra.GroupWithZero.Divisibility
 import TauCeti.RepresentationTheory.Invariants
 import TauCeti.RepresentationTheory.Induction.FrobeniusReciprocity

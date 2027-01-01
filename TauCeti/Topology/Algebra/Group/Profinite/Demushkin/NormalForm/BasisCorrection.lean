@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.PadicInt.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.PowerSeries
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.PowerSeries
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Orientation
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.RelatorClass
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.BinomialSeries
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.RelatorClass
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.BinomialSeries
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CompletedGroupAlgebraModule
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Basic
+public import TauCeti.Topology.Algebra.Group.Quotient.Basic
+public import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The basis correction for the dyadic even-rank Demushkin relator in Labute's module

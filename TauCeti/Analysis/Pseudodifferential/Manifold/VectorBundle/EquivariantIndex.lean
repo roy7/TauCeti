@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain.GraphSpace
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Family
+import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain.GraphSpace
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Family
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
 public import TauCeti.MeasureTheory.Function.LpSection.Action
 public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex
-public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.GraphSpace
-public import TauCeti.RepresentationTheory.Continuous.GraphSpace
+import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.GraphSpace
+import TauCeti.RepresentationTheory.Continuous.GraphSpace
 import TauCeti.Analysis.Fredholm.Basic
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ContinuousQuantization
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Fredholm
+public import TauCeti.Analysis.Pseudodifferential.HomogeneousSymbol.Topology
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Symbol.Quantization
+import Mathlib.Analysis.LocallyConvex.AbsConvexOpen
+import TauCeti.Topology.Algebra.Module.LinearPMap.CommonDomain
 
 /-!
 # The equivariant index of an equivariant elliptic operator between bundles

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.Series
+import TauCeti.RingTheory.LaurentSeries.Basic
 
 /-!
 # Laurent expansions and residues at rational places

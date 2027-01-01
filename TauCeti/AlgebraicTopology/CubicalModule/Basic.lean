@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Homology.HomologicalComplex
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 import Mathlib.Algebra.BigOperators.GroupWithZero.Action
 import Mathlib.Data.Fin.Parity
-import TauCeti.Algebra.Category.ModuleCat.OfHom
+public import TauCeti.Algebra.Category.ModuleCat.OfHom
 import TauCeti.Data.Fin.FaceSwap
 
 /-!

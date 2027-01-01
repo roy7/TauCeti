@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.TriangleFilling
+import TauCeti.Analysis.Convex.TriangleFilling
 public import TauCeti.Geometry.Convex.PolyhedralComplex.Skeleton
+import TauCeti.LinearAlgebra.AffineSpace.FiniteDimensional
+import TauCeti.LinearAlgebra.AffineSpace.AffineMap
 
 /-!
 # Triangular fillings transverse to a polyhedral complex

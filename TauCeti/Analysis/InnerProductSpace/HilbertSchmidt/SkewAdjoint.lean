@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.CrossProduct
 public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic
-public import TauCeti.Analysis.InnerProductSpace.TwoDim
+import TauCeti.Analysis.InnerProductSpace.TwoDim
 import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Isometry
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.InnerProductSpace.TwoDim
 
 /-!
 # Hilbert–Schmidt norms of skew-adjoint operators in dimensions two and three

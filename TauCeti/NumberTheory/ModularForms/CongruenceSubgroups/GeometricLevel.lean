@@ -9,6 +9,39 @@ public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Wohlfahrt
 public import TauCeti.NumberTheory.ModularForms.ArithmeticSubgroups
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Sanov
 import TauCeti.NumberTheory.ModularForms.WithCenter
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.StrictLevel
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Cusp.Width
+import TauCeti.NumberTheory.ModularForms.LevelOne.ValenceFormula
+import TauCeti.NumberTheory.ModularForms.Order.OrbitReduction
+import TauCeti.NumberTheory.ModularForms.Norm.Order
+import TauCeti.NumberTheory.Modular.ConjugateTranslation
+import TauCeti.NumberTheory.ModularForms.Norm.Trace
+import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.NumberTheory.Modular
+import TauCeti.NumberTheory.Modular.Orbits
+import TauCeti.NumberTheory.ModularForms.ProperlyDiscontinuous
+import TauCeti.Analysis.Complex.UpperHalfPlane.Measure
+import TauCeti.NumberTheory.ModularForms.QExpansion.Order
+import TauCeti.Analysis.Complex.UpperHalfPlane.QExpansion.Order
+import TauCeti.Analysis.Complex.Periodic.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Manifold
+import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+import TauCeti.Analysis.Normed.Field.AtInfinity
+import TauCeti.MeasureTheory.Group.FundamentalDomain
+import TauCeti.Analysis.Analytic.Order
+import TauCeti.Topology.Algebra.Module.LocalFactorization
+import TauCeti.GroupTheory.DoubleCoset.Fiber
+import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.FinTwo
+import TauCeti.GroupTheory.GroupAction.Burnside
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Lift
+import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.Data.Setoid.Basic
+import TauCeti.Algebra.Group.Subgroup.Map
 
 /-!
 # Signed cusp widths, the geometric level, and Wohlfahrt's theorem with signs

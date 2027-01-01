@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Gauge
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.Basis
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.Basis
 
 /-!
 # Vertex-fixing isomorphisms of skew-zigzag algebras and gauge equivalence

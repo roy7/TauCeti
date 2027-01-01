@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Log.AddMulLog
-public import TauCeti.NumberTheory.NumberField.Units.House
+import TauCeti.Analysis.SpecialFunctions.Log.AddMulLog
+import TauCeti.NumberTheory.NumberField.Units.House
+public import Mathlib.NumberTheory.NumberField.House
+public import Mathlib.NumberTheory.NumberField.Units.Regulator
+import Mathlib.NumberTheory.Height.NumberField
 
 /-!
 # An explicit exponent bound for the unit equation

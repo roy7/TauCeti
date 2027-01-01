@@ -6,7 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.RootLine
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Differential
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Differential
+import TauCeti.Algebra.Lie.Symplectic.RootLine
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Tangent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Recognition of symplectic root-subgroup tangent images

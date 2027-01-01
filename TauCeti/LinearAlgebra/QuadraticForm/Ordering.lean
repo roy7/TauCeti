@@ -10,6 +10,9 @@ public import TauCeti.Algebra.Order.Ring.Ordering.RealClosure
 public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Signature
 public import TauCeti.LinearAlgebra.QuadraticForm.ZeroTotalSignature
 import TauCeti.LinearAlgebra.QuadraticForm.Witt.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.BaseChange
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The signature of a quadratic form at an ordering

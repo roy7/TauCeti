@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Coherent.Presentation
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Coherent.Presentation
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Stalk
 import TauCeti.LinearAlgebra.Finsupp.LinearCombination.Ker
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Coherent.Relations
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteType
 
 /-!
 # Pullback of sheaves of modules of finite type and of finite presentation

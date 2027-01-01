@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Splitting
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Splitting
+public import Mathlib.NumberTheory.Cyclotomic.Basic
 
 /-!
 # The splitting law in `ℚ(i)`

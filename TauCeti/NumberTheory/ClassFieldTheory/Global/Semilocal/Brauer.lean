@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Semilocal.Units
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Semilocal.Units
 import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Archimedean.ClassFormation
 import TauCeti.NumberTheory.ClassFieldTheory.Local.ClassFormation
 import TauCeti.NumberTheory.ClassFieldTheory.UnitsLayer
+public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.GaloisAction
+public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.InfiniteGaloisAction
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The second cohomology of the semi-local units

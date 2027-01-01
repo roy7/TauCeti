@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Embedding.HomEquiv
+import TauCeti.Algebra.Homology.Embedding.HomEquiv
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.Pushforward
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Relative
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Twist
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # The equivariant cap product with a semi-invariant cocycle

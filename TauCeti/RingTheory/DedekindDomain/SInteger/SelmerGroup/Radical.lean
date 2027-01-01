@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Ramification
-public import TauCeti.RingTheory.DedekindDomain.SInteger.SelmerGroup.Basic
+import TauCeti.RingTheory.DedekindDomain.SInteger.SelmerGroup.Basic
+public import Mathlib.RingTheory.DedekindDomain.SelmerGroup
 
 /-!
 # Selmer classes of radicals unramified outside `S`

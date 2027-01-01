@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.PointMap
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.MapsInfinity
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Factorisation
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.PointMap
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.MapsInfinity
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Factorisation
 -- Proof-only: every isogeny commutes with `[n]`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Commute
 -- Proof-only: `[n] = n • 1` in the hom carrier.
@@ -17,6 +17,12 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Hom
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Degree
 -- Proof-only: the characteristic divides the inseparable degree of `[p]`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Separability
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Factorisation
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Comp
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Verschiebung

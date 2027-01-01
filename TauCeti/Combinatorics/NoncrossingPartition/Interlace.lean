@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Prod.Lex.Basic
-public import TauCeti.Combinatorics.NoncrossingPartition.Comap
+import TauCeti.Combinatorics.NoncrossingPartition.Comap
 public import TauCeti.Combinatorics.NoncrossingPartition.Kreweras
 
 /-!

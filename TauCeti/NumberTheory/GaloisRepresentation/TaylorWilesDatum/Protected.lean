@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.GaloisRepresentation.Protected.DualSelmer
-public import TauCeti.NumberTheory.GaloisRepresentation.TaylorWilesDatum.Existence
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Cohomology
+import TauCeti.NumberTheory.GaloisRepresentation.Protected.DualSelmer
+import TauCeti.NumberTheory.GaloisRepresentation.TaylorWilesDatum.Existence
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Cohomology
 import TauCeti.NumberTheory.GaloisRepresentation.Protected.Restriction
 import TauCeti.NumberTheory.NumberField.RamifiedPrimes
 import TauCeti.NumberTheory.NumberField.SplitsCompletely.Basic
+public import TauCeti.NumberTheory.GaloisRepresentation.UnipotentInertia.DualSelmer
+public import TauCeti.NumberTheory.GaloisRepresentation.TaylorWilesDatum
+public import TauCeti.NumberTheory.GaloisRepresentation.Protected
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Taylor–Wiles primes with a protected place

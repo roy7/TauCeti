@@ -7,11 +7,11 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.ExtendedAffine
 public import TauCeti.GroupTheory.TwistedReduction
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.Basic
-public import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
+import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
 public import TauCeti.RingTheory.Isocrystal.TwistedConjClasses.Newton.Slopes
-public import TauCeti.RingTheory.WittVector.FractionRing
+import TauCeti.RingTheory.WittVector.FractionRing
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.TwistedReduction
 import TauCeti.NumberTheory.HeckeStacks.ADLV.Lang
 import TauCeti.NumberTheory.HeckeStacks.ADLV.Levi.Fundamental
@@ -22,6 +22,11 @@ import TauCeti.RingTheory.LocalRing.Frobenius.Lift
 import TauCeti.RingTheory.Valuation.ZPow
 import TauCeti.RingTheory.WittVector.Complete
 import TauCeti.RingTheory.WittVector.ResidueField
+import TauCeti.RingTheory.AdicCompletion.Principal
+import TauCeti.NumberTheory.LocalField.Unramified.ResidueField
+public import TauCeti.NumberTheory.LocalField.Unramified.DiscreteValuation
+import Mathlib.Analysis.Normed.Field.Instances
+import Mathlib.Analysis.Normed.Module.Completion
 
 /-!
 # Affine Deligne–Lusztig sets of `GL_n` and points of minimal displacement

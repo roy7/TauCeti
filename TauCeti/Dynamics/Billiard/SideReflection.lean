@@ -13,6 +13,9 @@ public import TauCeti.MeasureTheory.Group.Circle
 public import TauCeti.Analysis.Complex.LinearIsometryGroup
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.MeasureTheory.Group.Circle.LinearIsometry
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The linear reflection in a side direction

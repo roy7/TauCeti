@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Matrix.DesignCol
 public import TauCeti.Statistics.HighDimensional.ModelSelection.Penalized
 import TauCeti.Analysis.SpecialFunctions.Choose
 import TauCeti.Analysis.SpecialFunctions.Log.Bounds
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The upper bound for sparse regression

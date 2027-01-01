@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.Schensted.Bumping
-public import TauCeti.Combinatorics.Young.Schensted.Symmetry
-public import TauCeti.Combinatorics.Young.StandardTableau.Skew.Descent
+import TauCeti.Combinatorics.Young.Schensted.Bumping
+import TauCeti.Combinatorics.Young.Schensted.Symmetry
+import TauCeti.Combinatorics.Young.StandardTableau.Skew.Descent
+public import TauCeti.Combinatorics.Young.StandardTableau.Descent
+public import TauCeti.Combinatorics.Young.RSK
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Descents and the Robinson--Schensted correspondence

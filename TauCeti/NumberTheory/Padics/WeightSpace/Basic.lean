@@ -8,10 +8,13 @@ module
 public import Mathlib.NumberTheory.Padics.AddChar
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 public import TauCeti.NumberTheory.Padics.AddChar.Basic
-public import TauCeti.NumberTheory.Padics.Basic
+import TauCeti.NumberTheory.Padics.Basic
 public import TauCeti.NumberTheory.Padics.UnitsDecomposition.Logarithm
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuous weights of `ℤ_pˣ` and their parameters

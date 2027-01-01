@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Morphism
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Regular
-public import TauCeti.Algebra.Coalgebra.Subcomodule.DirectedUnion
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Morphism
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Regular
+import TauCeti.Algebra.Coalgebra.Subcomodule.DirectedUnion
 public import Mathlib.RingTheory.Coalgebra.TensorProduct
 import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Comul
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Basic
 
 /-!
 # Recovering a map from natural tensor coactions

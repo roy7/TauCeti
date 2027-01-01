@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.AlgebraicRule
 public import TauCeti.NumberTheory.ModularForms.JacobiTheta.Normalized.Torsion
 import TauCeti.GroupTheory.OrderOfElement.ZMod
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Torsion values of the Jacobi theta function on curves with a point of order `N`

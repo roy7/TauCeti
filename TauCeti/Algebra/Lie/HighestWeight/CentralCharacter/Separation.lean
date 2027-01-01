@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Isomorphism
-public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Isotypic
+import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Isomorphism
+import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Isotypic
 -- Non-public: these appear only inside proofs, never in the type of an exported declaration.
 import TauCeti.Algebra.Lie.HighestWeight.Decomposition
 import TauCeti.LinearAlgebra.RootSystem.Weyl.DominantIntegral
+public import TauCeti.Algebra.Lie.Isotypic
+public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Central characters separate the dominant integral weights

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Order.Lattice
+import TauCeti.MeasureTheory.Order.Lattice
 public import TauCeti.Probability.MarkovChain.MeanHittingTime.Basic
 import TauCeti.Probability.Process.Stopping
+import TauCeti.Probability.MarkovChain.Visits
+import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.Process.PathLaw.Filtration
+import TauCeti.Probability.Process.StoppedValue.Basic
 
 /-!
 # Cover times of a Markov chain

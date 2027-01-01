@@ -19,6 +19,7 @@ import TauCeti.RingTheory.MvPolynomial.Ideal
 import TauCeti.RingTheory.MvPolynomial.LinearSubst
 import TauCeti.RingTheory.MvPolynomial.Groebner.RegularCoordinate
 import TauCeti.RingTheory.MvPolynomial.Groebner.Homogeneous
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 
 /-!
 # Saturated ideals with fixed Hilbert polynomial

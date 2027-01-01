@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.BaseChange.Basic
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.BaseChange.TensorProduct
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.BaseChange.TensorProduct
+public import Mathlib.RingTheory.TensorProduct.Basic
 
 /-!
 # Tensor-product scalar extension of skew-zigzag algebras

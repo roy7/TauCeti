@@ -7,10 +7,15 @@ module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Over
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.ValuationSubring
-public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.AlgClEmbedding
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.ValuationSubring
+import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.AlgClEmbedding
 import TauCeti.Algebra.CharP.Quotient
 import TauCeti.RingTheory.Valuation.InfiniteGalois
+public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Embedding
+public import TauCeti.NumberTheory.NumberField.IntegralClosure
+public import TauCeti.RingTheory.Valuation.LocalizationAtCenter
+public import TauCeti.NumberTheory.Padics.Complex.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Places of an algebraic extension induced by embeddings into `PadicAlgCl p`

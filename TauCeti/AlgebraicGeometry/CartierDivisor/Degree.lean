@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.CartierDivisor.WeilComparison
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.EulerCharacteristic
+import TauCeti.AlgebraicGeometry.CartierDivisor.WeilComparison
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.EulerCharacteristic
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+public import TauCeti.AlgebraicGeometry.CartierDivisor.Representation
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Cartier.Inverse
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Degree.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Degree of Cartier divisors on a curve

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Ideal.TensorProduct
-public import TauCeti.RingTheory.PicardGroup.Submodule
+import TauCeti.RingTheory.Ideal.TensorProduct
+import TauCeti.RingTheory.PicardGroup.Submodule
 public import TauCeti.RingTheory.Prismatic.Prism
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Rigidity of maps of prisms

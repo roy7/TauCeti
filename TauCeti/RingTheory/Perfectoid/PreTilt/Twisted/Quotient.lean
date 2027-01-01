@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Perfection
+import TauCeti.RingTheory.AdicCompletion.Perfection
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Twisted.Basic
 
 import Mathlib.Algebra.CharP.Algebra

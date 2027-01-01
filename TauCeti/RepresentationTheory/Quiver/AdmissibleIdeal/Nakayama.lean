@@ -14,6 +14,9 @@ import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.ArrowIdeal
 import TauCeti.RingTheory.Idempotents.Corner.Opposite
 import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
 import TauCeti.RingTheory.Serial.Idempotents
+import TauCeti.RingTheory.Uniserial.Submodule
+import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Radical.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Nakayama criterion for bound quivers

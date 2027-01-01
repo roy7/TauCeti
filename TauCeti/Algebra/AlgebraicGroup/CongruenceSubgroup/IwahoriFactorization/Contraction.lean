@@ -12,6 +12,10 @@ import TauCeti.Algebra.Algebra.Hom
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.Stability
 import TauCeti.Algebra.Polynomial.DivX
 import TauCeti.RingTheory.Localization.Away.Polynomial
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Contraction of congruence subgroups by a cocharacter

@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Contact.StableHamiltonian.ClosedOrbit.Basic
 import TauCeti.Geometry.Symplectic.Darboux.Basis
 import TauCeti.LinearAlgebra.Matrix.Charpoly.DetSign
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The parity of closed orbits and the even-cover criterion

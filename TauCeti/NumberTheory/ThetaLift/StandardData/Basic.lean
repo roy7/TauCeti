@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.MulChar.Basic
-public import TauCeti.LinearAlgebra.Matrix.Determinant.RowCompletion
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UnimodularFrame.Semilocal
+import TauCeti.LinearAlgebra.Matrix.Determinant.RowCompletion
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UnimodularFrame.Semilocal
 public import TauCeti.LinearAlgebra.Matrix.MatchedFunctions.Basic
 import TauCeti.LinearAlgebra.Matrix.SubalgebraEntries
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic

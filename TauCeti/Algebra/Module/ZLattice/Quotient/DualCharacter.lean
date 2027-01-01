@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.BilinearForm.DualLattice
-public import TauCeti.Algebra.Group.AddChar.Quotient
+import TauCeti.Algebra.Group.AddChar.Quotient
 public import Mathlib.Analysis.Complex.Circle
 import TauCeti.Algebra.Module.Lattice
 import TauCeti.Algebra.Module.ZLattice.AddChar
 import TauCeti.Algebra.Module.ZLattice.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Dual.Character
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Characters of a lattice quotient

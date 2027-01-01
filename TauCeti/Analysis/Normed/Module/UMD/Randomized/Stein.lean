@@ -24,6 +24,10 @@ import TauCeti.Probability.Process.Filtration.Comap
 import TauCeti.Topology.Instances.RealVectorSpace
 import TauCeti.Probability.Process.Filtration.Interleave
 import TauCeti.Probability.Process.Filtration.TruncTop
+import TauCeti.Probability.Martingale.Transform.Maximal.Normalized
+import TauCeti.Probability.Martingale.Difference.OnCover
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.MeasureTheory.Group.Arithmetic
 
 /-!
 # Stein's inequality for randomized conditional expectations

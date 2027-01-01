@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Conjugate.Basic
+import TauCeti.Analysis.Convex.Conjugate.Basic
 public import TauCeti.Analysis.PDE.HamiltonJacobi.EvolutionEquation
 public import TauCeti.Analysis.PDE.HopfLax.Basic
 public import TauCeti.Analysis.PDE.Viscosity.Basic
@@ -18,6 +18,7 @@ import TauCeti.Analysis.Convex.Superlinear
 import TauCeti.Analysis.InnerProductSpace.Dual
 import TauCeti.Analysis.PDE.HamiltonJacobi.Comparison.Autonomous
 import TauCeti.Analysis.PDE.HopfLax.Lipschitz
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The Hopf–Lax formula gives the viscosity solution

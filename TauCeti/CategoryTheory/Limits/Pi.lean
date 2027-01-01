@@ -7,8 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Adjunction.Limits
 public import Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly
-public import TauCeti.CategoryTheory.Pi.Basic
-public import TauCeti.CategoryTheory.Products.Basic
+import TauCeti.CategoryTheory.Pi.Basic
+import TauCeti.CategoryTheory.Products.Basic
 
 /-!
 # Epimorphisms, limits and colimits in indexed product categories

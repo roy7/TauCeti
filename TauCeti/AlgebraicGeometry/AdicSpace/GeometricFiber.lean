@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.WeaklyFiniteType
+import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.WeaklyFiniteType
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.CompletedAlgClosure
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.NormedField
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map

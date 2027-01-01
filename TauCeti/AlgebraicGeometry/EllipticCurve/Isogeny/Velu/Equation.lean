@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Lift
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.FixedField
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.FixedField
 import Mathlib.FieldTheory.Minpoly.IsIntegrallyClosed
 import Mathlib.RingTheory.Adjoin.Polynomial.Transcendental
 import Mathlib.RingTheory.Valuation.IsTrivialOn
 import TauCeti.FieldTheory.FunctionField.AffineModel.IntegralClosure
 import TauCeti.RingTheory.Valuation.PowSubPow
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Coordinates
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Weierstrass equation of Vélu's coordinates

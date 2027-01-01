@@ -8,10 +8,11 @@ module
 public import Mathlib.Topology.SeparatedMap
 public import TauCeti.CategoryTheory.Triangulated.Slicing.Metric
 public import TauCeti.CategoryTheory.Triangulated.StabilityCondition.SupportProperty
-public import TauCeti.Topology.Algebra.PointwiseTopology.Basic
+import TauCeti.Topology.Algebra.PointwiseTopology.Basic
 import TauCeti.CategoryTheory.Triangulated.StabilityCondition.DistanceBound
 import TauCeti.CategoryTheory.Triangulated.StabilityCondition.LocalInjectivity
 import TauCeti.Topology.Algebra.QuadraticForm.NegDefKernel
+import TauCeti.Topology.Algebra.PointwiseTopology.Module
 
 /-!
 # The topology on stability conditions

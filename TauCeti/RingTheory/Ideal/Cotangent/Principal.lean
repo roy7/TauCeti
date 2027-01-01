@@ -5,8 +5,9 @@ Authors: GromovWitten Contributors, Codex
 -/
 module
 
-public import TauCeti.RingTheory.Regular.Cotangent
+import TauCeti.RingTheory.Regular.Cotangent
 import TauCeti.Algebra.Module.Equiv.SpanSingleton
+public import Mathlib.RingTheory.Ideal.Cotangent
 
 /-!
 # The conormal module of a principal regular ideal

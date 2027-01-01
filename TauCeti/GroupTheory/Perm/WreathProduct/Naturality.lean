@@ -7,6 +7,8 @@ module
 
 public import TauCeti.GroupTheory.Perm.WreathProduct.Monomial
 public import TauCeti.GroupTheory.QuotientGroup.ThirdIso
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Naturality of the monomial homomorphism

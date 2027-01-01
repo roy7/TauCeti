@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Renewal.Equation
-public import TauCeti.Probability.Renewal.Intensity
+import TauCeti.Probability.Renewal.Intensity
 import TauCeti.Probability.Independence.InfinitePi
+public import TauCeti.Probability.Distributions.Exponential.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The renewal measure of exponential increments

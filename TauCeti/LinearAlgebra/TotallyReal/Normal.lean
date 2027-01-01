@@ -9,6 +9,8 @@ public import Mathlib.LinearAlgebra.Quotient.Basic
 public import TauCeti.LinearAlgebra.Orientation.Exact.Basic
 public import TauCeti.LinearAlgebra.TotallyReal.Frame
 import TauCeti.LinearAlgebra.Orientation.Shuffle
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The normal space of a maximal totally real subspace

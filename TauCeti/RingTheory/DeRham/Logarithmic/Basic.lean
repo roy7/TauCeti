@@ -11,6 +11,9 @@ import TauCeti.Algebra.BigOperators.Associated
 import TauCeti.LinearAlgebra.ExteriorPower.RestrictScalars
 import TauCeti.RingTheory.Derivation.Basic
 import TauCeti.RingTheory.DeRham.FormallyEtale.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+public import TauCeti.RingTheory.Kaehler.FormallyEtale
+import TauCeti.Order.Hom.PowersetCard
 
 /-!
 # Logarithmic differential forms along a normal crossings divisor

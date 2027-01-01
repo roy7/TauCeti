@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Examples.ComplexProjectiveSpace.CappedOrbit
+import TauCeti.Geometry.Symplectic.Floer.Examples.ComplexProjectiveSpace.CappedOrbit
 public import TauCeti.RingTheory.NovikovModule.Specialization
+import TauCeti.Geometry.Symplectic.Floer.Examples.ComplexProjectiveSpace.ConstantOrbit
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Orbit
+public import TauCeti.Geometry.Manifold.Morse.ComplexProjectiveSpace
+public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Symplectic
+import TauCeti.Algebra.Homology.ModuleCat.GradedMatrix
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The cyclic Floer complex of a small Morse Hamiltonian on complex projective space

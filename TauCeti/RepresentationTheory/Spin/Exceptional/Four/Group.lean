@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Quaternion.SpecialLinear
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.QuaternionProduct
+import TauCeti.Algebra.Quaternion.SpecialLinear
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.QuaternionProduct
 
 import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Center
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalBasis
+public import Mathlib.LinearAlgebra.CliffordAlgebra.SpinGroup
+public import Mathlib.LinearAlgebra.QuadraticForm.Radical
+public import Mathlib.FieldTheory.IsSepClosed
 
 /-!
 # The four-dimensional Spin group over a square-closed field

@@ -6,14 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Limits.Preserves.Filtered
-public import TauCeti.Algebra.Category.GradedModuleCat.Free
-public import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.Free
+import TauCeti.Algebra.Homology.Ext.Basic
 
 import TauCeti.Algebra.Category.GradedModuleCat.Coproducts.Basic
 import TauCeti.Algebra.Category.GradedModuleCat.DualTensor
 import TauCeti.Algebra.Category.ModuleCat.Injective.Semisimple
 import TauCeti.Algebra.Homology.BalancedTor.Colimits
 import TauCeti.Algebra.Homology.Ext.LeftDerived
+public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
+public import Mathlib.RingTheory.GradedAlgebra.Basic
+import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-!
 # Ext of graded modules turns filtered colimits into limits

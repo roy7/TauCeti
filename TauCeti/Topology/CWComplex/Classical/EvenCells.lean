@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.CWComplex.Classical.ComplexProjective
-public import TauCeti.Topology.CWComplex.Classical.Image
+import TauCeti.Topology.CWComplex.Classical.ComplexProjective
+import TauCeti.Topology.CWComplex.Classical.Image
+public import TauCeti.Topology.ComplexProjectiveSpace.Basic
+import TauCeti.Topology.CWComplex.Classical.Product
+public import Mathlib.Topology.CWComplex.Classical.Finite
+import TauCeti.Topology.PiCurry
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Finite CW structures with cells in even dimensions

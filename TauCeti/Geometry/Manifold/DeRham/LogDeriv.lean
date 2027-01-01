@@ -15,6 +15,10 @@ import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Basic
 import TauCeti.Geometry.Manifold.DeRham.DegreeZero
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 import TauCeti.Topology.Connected.PathConnected
+import TauCeti.Geometry.Manifold.DeRham.PathIntegral
+import TauCeti.Analysis.Contour.Winding.Number.AbsolutelyContinuous
+import TauCeti.Geometry.Manifold.MFDeriv.Constancy
+import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 
 /-!
 # Periods of logarithmic derivatives

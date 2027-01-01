@@ -6,14 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Divisor
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.RamificationDegree
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Divisor
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.RamificationDegree
 import TauCeti.Algebra.Order.Field.OrbifoldDeficit
 import TauCeti.Analysis.Complex.Fuchsian.Compactification.CellStructure
 import TauCeti.Analysis.Complex.Fuchsian.Cusp.Finite
 import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Cofinite
 import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Cofinite
 import TauCeti.Analysis.Complex.Fuchsian.Polygon.LocallyFinite
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Map
+public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Ramification
+import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.SidePairing
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold
+public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Finite
+public import TauCeti.Analysis.Complex.Fuchsian.Covolume
+public import TauCeti.Analysis.Complex.RiemannSurface.Ramification
+import TauCeti.MeasureTheory.Group.FundamentalDomain
 
 /-!
 # The signature area formula and Riemann–Hurwitz for cofinite Fuchsian groups

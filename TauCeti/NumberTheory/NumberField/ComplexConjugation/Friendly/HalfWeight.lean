@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.ComplexConjugation.ConjugatePlace
-public import TauCeti.NumberTheory.NumberField.ComplexConjugation.HalfWeight
+import TauCeti.NumberTheory.NumberField.ComplexConjugation.HalfWeight
 public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Embedding
 import TauCeti.NumberTheory.NumberField.ComplexConjugation.Friendly.Decomposition
 import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Galois
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Half the weight at a self-conjugate finite place

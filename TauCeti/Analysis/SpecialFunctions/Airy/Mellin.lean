@@ -14,6 +14,7 @@ import TauCeti.Analysis.MellinTransform.Basic
 import TauCeti.Analysis.SpecialFunctions.Airy.CubicIntegral
 import TauCeti.Analysis.SpecialFunctions.Gamma.Multiplication
 import TauCeti.Analysis.SpecialFunctions.MacdonaldIntegral
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Mellin transform of the Airy function

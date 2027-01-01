@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.RingOfIntegers.Galois
-public import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.Galois
+import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
 import TauCeti.FieldTheory.Galois.FiniteLevel
 import TauCeti.FieldTheory.Galois.IsGaloisGroup
 import TauCeti.FieldTheory.KrullTopology
@@ -15,6 +15,18 @@ import TauCeti.RingTheory.Invariant.Profinite.Basic
 import TauCeti.RingTheory.Invariant.Profinite.Inertia
 import TauCeti.RingTheory.RamificationInertia.Bijective
 import Mathlib.LinearAlgebra.FreeModule.IdealQuotient
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.NumberTheory.NumberField.AutomorphismAction
+import Mathlib.NumberTheory.RamificationInertia.Unramified
+public import Mathlib.RingTheory.RamificationInertia.Inertia
+public import Mathlib.FieldTheory.Galois.GaloisClosure
+public import Mathlib.FieldTheory.KrullTopology
+public import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.RingTheory.RamificationInertia.Ramification
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Inertia and decomposition in possibly infinite Galois extensions

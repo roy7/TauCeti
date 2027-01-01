@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Peetre.Basic
+import TauCeti.Geometry.Manifold.DifferentialOperator.Peetre.Basic
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Sigma
 public import TauCeti.Geometry.Manifold.VectorField.AddCircle
+import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Pow
+public import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Peetre's theorem gives no global order bound

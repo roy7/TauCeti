@@ -8,6 +8,9 @@ module
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Cohomology
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Grading
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.Isomorphism
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.VertexFixing
+import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
+import TauCeti.RingTheory.TwoSidedIdeal.Homogeneous
 
 /-!
 # The path-length grading of a skew-zigzag relation quotient

@@ -7,8 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Restrict.Basic
 public import TauCeti.RepresentationTheory.KLR.Grading
-public import TauCeti.RingTheory.Idempotents.Corner.Grading
+import TauCeti.RingTheory.Idempotents.Corner.Grading
 import TauCeti.Data.Set.Pi
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Degrees under restriction of KLR colours

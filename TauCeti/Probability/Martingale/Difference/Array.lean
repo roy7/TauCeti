@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Independence.Basic
-public import TauCeti.Probability.Martingale.Difference.Series
+import TauCeti.Probability.Martingale.Difference.Series
 public import TauCeti.Probability.Process.Filtration.Measurable
 import TauCeti.MeasureTheory.Function.ConditionalExpectation
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.Relative
 import TauCeti.Probability.Process.Filtration.Natural
+public import Mathlib.Probability.Martingale.Basic
+public import Mathlib.Probability.Notation
 
 /-!
 # Martingale difference arrays

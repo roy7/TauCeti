@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Power
-public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Pow.Trace
-public import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Specializations
-public import TauCeti.Analysis.InnerProductSpace.RelativeEigenvalues.HermitianForm
-public import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
+import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Pow.Trace
+import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Specializations
+import TauCeti.Analysis.InnerProductSpace.RelativeEigenvalues.HermitianForm
+import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Complex
+public import TauCeti.Topology.Algebra.Module.Alternating.HermitianForm
+public import TauCeti.Analysis.InnerProductSpace.RelativeEigenvalues.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The trace identity for the normalized Kähler powers

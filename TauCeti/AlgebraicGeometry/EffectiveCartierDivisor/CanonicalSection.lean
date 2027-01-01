@@ -6,13 +6,15 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
-public import TauCeti.AlgebraicGeometry.LineBundle.Dual
+import TauCeti.AlgebraicGeometry.LineBundle.Dual
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.InternalHom.FinitePresentation
-public import TauCeti.AlgebraicGeometry.Modules.Stalk
+import TauCeti.AlgebraicGeometry.Modules.Stalk
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
 import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
 import TauCeti.Algebra.Module.Equiv.SpanSingleton
+import TauCeti.AlgebraicGeometry.LineBundle.Stalk
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.Dual
 
 /-!
 # The canonical section of a Cartier ideal

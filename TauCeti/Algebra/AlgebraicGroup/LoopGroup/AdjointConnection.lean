@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.RegularConnection
+import TauCeti.Algebra.AlgebraicGroup.LoopGroup.RegularConnection
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Infinitesimal
 import TauCeti.Algebra.AlgebraicGroup.LoopGroup.LieAlgebra
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Adjoint.Points
 import TauCeti.RingTheory.PowerSeries.Primitive
 import TauCeti.RingTheory.TensorProduct.Injective
+public import TauCeti.RingTheory.LaurentSeries.Derivative
+import Mathlib.Topology.Sheaves.Init
+public import TauCeti.RingTheory.PowerSeries.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The adjoint connection on the formal disc

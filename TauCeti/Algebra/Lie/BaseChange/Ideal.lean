@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.Flat.Basic
 
 import TauCeti.Algebra.Lie.BaseChange.Hom
 import TauCeti.Algebra.Lie.Killing.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Extension of scalars of a Lie ideal

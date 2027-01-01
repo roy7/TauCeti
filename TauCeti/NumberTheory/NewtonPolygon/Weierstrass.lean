@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NewtonPolygon.GaussNorm
-public import TauCeti.NumberTheory.NewtonPolygon.Mul
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+import TauCeti.NumberTheory.NewtonPolygon.GaussNorm
+import TauCeti.NumberTheory.NewtonPolygon.Mul
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
 import TauCeti.Analysis.Convex.Sequence.Vertex
 import TauCeti.NumberTheory.NewtonPolygon.ActiveFace
 import TauCeti.RingTheory.PowerSeries.Weierstrass.Polynomial
+public import TauCeti.NumberTheory.NewtonPolygon.Slopes
+public import TauCeti.RingTheory.PowerSeries.GaussNorm
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Newton polygons under Weierstrass preparation

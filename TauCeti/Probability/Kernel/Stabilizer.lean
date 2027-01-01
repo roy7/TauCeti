@@ -11,6 +11,7 @@ import Mathlib.Probability.Kernel.Composition.MapComap
 import Mathlib.Probability.Kernel.MeasurableLIntegral
 import TauCeti.MeasureTheory.Group.Subgroup
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Coding
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Measurable graphs of stabilizers of pointwise finite kernels

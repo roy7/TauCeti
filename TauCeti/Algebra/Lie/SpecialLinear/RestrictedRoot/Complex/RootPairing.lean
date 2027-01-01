@@ -11,6 +11,9 @@ public import TauCeti.Algebra.Lie.SpecialLinear.RestrictedRoot.Complex.Basic
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Basic
 public import Mathlib.LinearAlgebra.RootSystem.BaseExists
 import TauCeti.LinearAlgebra.RootSystem.TypeA.Pairing
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.Algebra.Lie.GeneralLinear.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The restricted root system of `𝔰𝔩_n(ℂ)` viewed as real has type `A`

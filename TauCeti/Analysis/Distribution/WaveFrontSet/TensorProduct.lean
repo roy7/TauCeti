@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
-public import TauCeti.Analysis.Distribution.LinearEquiv
+import TauCeti.Analysis.Distribution.LinearEquiv
 public import TauCeti.Analysis.Distribution.TensorProduct
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
+import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
 import TauCeti.Analysis.Distribution.Support
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Normed.Lp.ProdLp
 import TauCeti.Analysis.Normed.Module.Cone
 import TauCeti.Analysis.PositiveDefinite.FourierAtom
+public import TauCeti.Analysis.Distribution.WaveFrontSet.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The wave front set of a tensor product

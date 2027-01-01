@@ -10,6 +10,8 @@ public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.MooreReplace
 public import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
 public import TauCeti.AlgebraicTopology.UniversalCover.Torus.EilenbergMacLane
 public import TauCeti.Geometry.Sphere.Connected
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Checks of the DG direct map of the constant loops on spheres and tori

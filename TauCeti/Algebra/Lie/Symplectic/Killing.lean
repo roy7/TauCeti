@@ -18,6 +18,9 @@ import TauCeti.Algebra.Lie.SkewAdjoint.BaseChange
 import TauCeti.Algebra.Lie.SkewAdjoint.Killing
 import TauCeti.Algebra.Ring.Units
 import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
+import TauCeti.Algebra.Lie.Solvable.Basic
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Killing form of the symplectic Lie algebra

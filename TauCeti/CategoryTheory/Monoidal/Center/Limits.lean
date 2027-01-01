@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Limits.Creates
 public import Mathlib.CategoryTheory.Limits.Preserves.Finite
 public import Mathlib.CategoryTheory.Monoidal.Center
-public import TauCeti.CategoryTheory.Monoidal.Limits
+import TauCeti.CategoryTheory.Monoidal.Limits
 
 /-!
 # Limits and colimits in the Drinfeld centre

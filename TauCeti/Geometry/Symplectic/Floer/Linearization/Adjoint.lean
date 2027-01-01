@@ -11,6 +11,8 @@ import Mathlib.MeasureTheory.Integral.DivergenceTheorem
 import TauCeti.Analysis.Calculus.LineDeriv.IntegrationByParts
 import TauCeti.Topology.Compactness.Normed
 import TauCeti.Topology.Constructions.SumProd
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+public import TauCeti.Geometry.Symplectic.Duality
 
 /-!
 # The formal adjoint of the linearized Floer operator

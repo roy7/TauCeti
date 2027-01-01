@@ -7,16 +7,20 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Sections
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Dual
-public import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Basic
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
+import TauCeti.AlgebraicGeometry.Modules.Sections
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Dual
+import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Basic
 public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
 public import TauCeti.AlgebraicGeometry.VectorBundle.Quasicoherent
 public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
 import TauCeti.AlgebraicGeometry.Modules.Localization
 import TauCeti.AlgebraicGeometry.VectorBundle.OpenCover
+public import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
+public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 
 /-!
 # Finite locally free sheaves on an affine scheme

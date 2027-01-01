@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.Double
-public import TauCeti.Algebra.Homology.Single.Basic
+import TauCeti.Algebra.Homology.Single.Basic
 
 /-!
 # Two-term presentation complexes

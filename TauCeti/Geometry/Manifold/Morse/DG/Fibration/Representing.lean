@@ -12,6 +12,8 @@ import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.WeakHomotopyEqui
 import TauCeti.Geometry.Manifold.Morse.DG.Sublevel.Region.Fibration.QuasiIso
 import TauCeti.Topology.Homotopy.SerreFibration.MooreReplacement
 import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The fibration theorem for the DG Morse complex

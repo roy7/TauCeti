@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Isogeny
-public import TauCeti.Geometry.Lie.Subgroup.Kernel
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Isogeny
+import TauCeti.Geometry.Lie.Subgroup.Kernel
 public import Mathlib.Geometry.Manifold.Instances.Sphere
 import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 import TauCeti.RingTheory.RootsOfUnity.Basic
+public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Character
 
 /-!
 # The power maps of the circle: period lattices

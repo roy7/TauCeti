@@ -9,6 +9,9 @@ public import TauCeti.Geometry.MeasureTheory.Varifold.Tangent.Space
 import TauCeti.Examples.Geometry.MeasureTheory.Varifold.Rectifiable
 import TauCeti.Geometry.MeasureTheory.Varifold.StationaryExamples
 import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+import TauCeti.Geometry.MeasureTheory.Varifold.Rectifiable.Plane
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Grassmannian
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Checks for varifold tangents and tangent spaces

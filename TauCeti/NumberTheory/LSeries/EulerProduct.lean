@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.EulerProduct.Basic
-public import TauCeti.NumberTheory.LSeries.Term
-public import TauCeti.Topology.Algebra.InfiniteSum.LinearRecurrence
+import TauCeti.NumberTheory.LSeries.Term
+import TauCeti.Topology.Algebra.InfiniteSum.LinearRecurrence
 import Mathlib.Analysis.SpecialFunctions.Log.Summable
 import Mathlib.Data.Nat.Prime.Int
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex.OfReal
+public import Mathlib.NumberTheory.LSeries.Basic
 
 /-!
 # Euler products with quadratic local factors

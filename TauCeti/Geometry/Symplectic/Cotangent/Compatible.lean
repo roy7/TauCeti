@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Dual
 public import TauCeti.Geometry.Symplectic.Cotangent.Basic
-public import TauCeti.Geometry.Symplectic.Lagrangian.TotallyReal
+import TauCeti.Geometry.Symplectic.Lagrangian.TotallyReal
 public import TauCeti.Geometry.Symplectic.SymplecticTransport
+public import TauCeti.LinearAlgebra.TotallyReal.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A compatible almost complex structure on a cotangent space

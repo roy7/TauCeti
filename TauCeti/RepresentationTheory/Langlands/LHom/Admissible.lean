@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Group.Subgroup.FiniteRange
 public import TauCeti.RepresentationTheory.Langlands.LGroup.Semisimple
 public import TauCeti.RepresentationTheory.Langlands.LHom.Basic
 import TauCeti.GroupTheory.SemidirectProduct
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Admissible L-homomorphisms

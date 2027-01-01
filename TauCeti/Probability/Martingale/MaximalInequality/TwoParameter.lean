@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.UniformSpace.UniformConvergence
-public import TauCeti.Probability.Martingale.MaximalInequality.Family
+import TauCeti.Probability.Martingale.MaximalInequality.Family
 import TauCeti.MeasureTheory.OuterMeasure.UniformCauchy
 import TauCeti.Topology.Order.LeftRight
+import TauCeti.Probability.Martingale.MaximalInequality.Lp
+public import Mathlib.Probability.Martingale.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Doob's inequality for a sequence of martingales that is a martingale in its index

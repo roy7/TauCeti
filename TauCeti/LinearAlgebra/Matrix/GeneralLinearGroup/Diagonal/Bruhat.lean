@@ -9,7 +9,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Bruhat
 -- The monomial subgroup, which is the diagonal normalizer when there are enough units.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Monomial
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Transvection
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Transvection
 import TauCeti.Data.Fin.Basic
 import TauCeti.GroupTheory.Coxeter.Length
 import TauCeti.GroupTheory.Perm.Coxeter

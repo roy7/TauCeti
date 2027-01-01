@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.RatFunc.AsPolynomial
-public import TauCeti.LinearAlgebra.TensorProduct.Pi.Range
+import TauCeti.LinearAlgebra.TensorProduct.Pi.Range
+public import Mathlib.LinearAlgebra.TensorProduct.Pi
 
 /-!
 # Scalar extension of products to a rational function field

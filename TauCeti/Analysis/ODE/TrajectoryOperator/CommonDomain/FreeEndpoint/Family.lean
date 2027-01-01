@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
 public import TauCeti.Analysis.ODE.TrajectoryOperator.FreeEndpoint
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Free endpoint variables along parameter families

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Eigenvalues.Continuous
+import TauCeti.Analysis.Matrix.Eigenvalues.Continuous
 public import TauCeti.Analysis.Matrix.UnitaryGroup.Kostant
-public import TauCeti.Analysis.Matrix.SelfAdjoint
+import TauCeti.Analysis.Matrix.SelfAdjoint
 public import TauCeti.RepresentationTheory.OrbitSpace
-public import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Topology.Algebra.UnitaryGroup
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The coadjoint orbit space of `U(n)` is the closed Weyl chamber

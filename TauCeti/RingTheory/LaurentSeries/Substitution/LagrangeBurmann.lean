@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.LaurentSeries.Substitution.Basic
 public import TauCeti.RingTheory.PowerSeries.Subst.Inv
 import TauCeti.RingTheory.PowerSeries.Order
+import TauCeti.RingTheory.LaurentSeries.Derivative
 
 /-!
 # The Lagrange–Bürmann formula in residue form

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.AbsoluteValue.RamificationComparison
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.ValuationSubring
+import TauCeti.Analysis.AbsoluteValue.RamificationComparison
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.ValuationSubring
+public import TauCeti.Analysis.AbsoluteValue.Inertia
+public import TauCeti.Analysis.AbsoluteValue.Place
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
 
 /-!
 # Finite places of `F^alg` and primes of the algebraic integers

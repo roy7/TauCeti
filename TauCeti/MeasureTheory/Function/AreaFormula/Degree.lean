@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.RegularValue
-public import TauCeti.MeasureTheory.Function.AreaFormula.Multiplicity
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.RegularValue
+import TauCeti.MeasureTheory.Function.AreaFormula.Multiplicity
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Degree
+import Mathlib.MeasureTheory.Function.Jacobian
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The degree formula for integrals

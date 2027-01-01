@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Adjunction.Unique
-public import TauCeti.Algebra.Algebra.Equiv
+import TauCeti.Algebra.Algebra.Equiv
 public import TauCeti.Algebra.Category.FiniteIsocrystal.Induction
 public import TauCeti.Algebra.Category.FiniteIsocrystal.RestrictScalars
 

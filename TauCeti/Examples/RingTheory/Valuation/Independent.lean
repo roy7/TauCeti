@@ -6,12 +6,13 @@ Authors: Claude Code
 module
 
 public import Mathlib.NumberTheory.Padics.PadicNumbers
-public import TauCeti.RingTheory.LaurentSeries.Valuation.Ring
-public import TauCeti.RingTheory.Valuation.Composite.Basic
-public import TauCeti.RingTheory.Valuation.Independent.Approximation
-public import TauCeti.RingTheory.Valuation.Independent.Topology
+import TauCeti.RingTheory.LaurentSeries.Valuation.Ring
+import TauCeti.RingTheory.Valuation.Composite.Basic
+import TauCeti.RingTheory.Valuation.Independent.Approximation
+import TauCeti.RingTheory.Valuation.Independent.Topology
 import TauCeti.NumberTheory.Padics.PadicNumbers
 import TauCeti.NumberTheory.Padics.ValuationSubring
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Examples of independent and dependent valuations

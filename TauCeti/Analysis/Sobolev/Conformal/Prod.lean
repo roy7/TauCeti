@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Conformal.Map
-public import TauCeti.Analysis.Fredholm.Prod
+import TauCeti.Analysis.Fredholm.Prod
 public import TauCeti.MeasureTheory.Function.Lp.ProdLp
+import TauCeti.Analysis.Fredholm.Basic
+public import TauCeti.Analysis.Normed.Lp.ProdLp
 
 /-!
 # Direct sums of conformal Sobolev spaces and of first-order operators

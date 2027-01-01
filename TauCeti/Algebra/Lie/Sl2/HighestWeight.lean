@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Irreducible
+import TauCeti.Algebra.Lie.HighestWeight.Irreducible
 public import TauCeti.Algebra.Lie.HighestWeight.Verma
 public import TauCeti.Algebra.Lie.Multiplicity
 public import TauCeti.Algebra.Lie.Sl2.DiagonalCartan
@@ -13,6 +13,7 @@ public import TauCeti.Algebra.Lie.Sl2.Standard
 public import TauCeti.Algebra.Lie.Weights.FormalCharacter
 import TauCeti.Algebra.Lie.HighestWeight.Endomorphism
 import TauCeti.Algebra.Lie.Weights.Basis
+import TauCeti.Algebra.Lie.HighestWeight.Module
 
 /-!
 # The standard `sl₂`-modules as highest weight modules

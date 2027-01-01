@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Filtration
-public import TauCeti.Topology.Algebra.GroupAction.AdditiveInvariant
-public import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Filtration
+import TauCeti.Topology.Algebra.GroupAction.AdditiveInvariant
+import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
 
 /-!
 # Additive invariants of finite primary modules

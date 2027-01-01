@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Degree
-public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Obstruction
+import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Degree
+import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Obstruction
 import TauCeti.Data.Set.Card
 import TauCeti.RingTheory.RootsOfUnity.PowFiber
+public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Residual
+import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Orbit
+public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Stabilizer
+public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.HilbertFunction
+public import Mathlib.RingTheory.Nullstellensatz
+import Mathlib.Analysis.Complex.Trigonometric
 
 /-!
 # Philippon's inequality fails at every stabilizer

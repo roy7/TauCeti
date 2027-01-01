@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.KullbackLeibler.Variational
+import TauCeti.InformationTheory.KullbackLeibler.Variational
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.InternalEnergy.Basic
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Moment
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Moment
 import TauCeti.MeasureTheory.Integral.Exp.Decay
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.WeakConvergence
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lower semicontinuity and coercivity of the Boltzmann entropy on Wasserstein spaces

@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 import Mathlib.Analysis.LocallyConvex.SeparatingDual
+import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 /-!
 # Finite-coordinate characterization of weak derivatives

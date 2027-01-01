@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.Tower.SixTerm
+import TauCeti.CategoryTheory.Abelian.Tower.SixTerm
 public import TauCeti.CategoryTheory.Filtration.TowerLimOne.Basic
 import Mathlib.CategoryTheory.Filtered.Final
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
 
 /-!
 # Completeness of a filtration through `lim¹` of its steps

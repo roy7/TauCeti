@@ -11,6 +11,9 @@ import Mathlib.Topology.Algebra.Polynomial
 import Mathlib.Topology.MetricSpace.Pseudo.Real
 import Mathlib.Topology.Order.Compact
 import TauCeti.LinearAlgebra.Lagrange
+public import Mathlib.Analysis.RCLike.Basic
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Lebesgue functions, Lebesgue constants and Lebesgue's inequality

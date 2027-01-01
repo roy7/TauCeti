@@ -19,6 +19,8 @@ import TauCeti.RingTheory.FittingIdeal.Length
 import TauCeti.RingTheory.Localization.AtPrime.Basic
 import TauCeti.RingTheory.Localization.Ideal
 import TauCeti.RingTheory.SerreCondition.Normal
+import TauCeti.RingTheory.DiscreteValuationRing.IntegrallyClosed
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # The divisorial characteristic ideal of a torsion module

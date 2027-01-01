@@ -8,8 +8,8 @@ module
 public import Mathlib.GroupTheory.DoubleCoset
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.ExtendedAffine
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.KottwitzInvariant
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Valuation
-public import TauCeti.RingTheory.Valuation.Discrete.Order
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Valuation
+import TauCeti.RingTheory.Valuation.Discrete.Order
 import TauCeti.Algebra.Group.Units.Hom
 import TauCeti.Data.Setoid.Basic
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv

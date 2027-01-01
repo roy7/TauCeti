@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.VectorBundle.Complex.TorusClutching
 import TauCeti.Topology.VectorBundle.FiberCast
+import TauCeti.Topology.VectorBundle.Contractible
 
 /-!
 # The relative first Chern number of a complex vector bundle over a cylinder

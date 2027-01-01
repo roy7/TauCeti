@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.AlgebraicClosure.CoeffRing
-public import TauCeti.RepresentationTheory.Continuous.BrauerNesbitt
-public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.BaseChange
+import TauCeti.RepresentationTheory.Continuous.BrauerNesbitt
+import TauCeti.RepresentationTheory.Continuous.ContinuousRep.BaseChange
 public import TauCeti.RepresentationTheory.Continuous.Reduction
-public import TauCeti.RepresentationTheory.Continuous.StableLattice.IntegralConj
+import TauCeti.RepresentationTheory.Continuous.StableLattice.IntegralConj
 import TauCeti.LinearAlgebra.Charpoly.TensorProduct
 import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Charpoly
 import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Charpoly.Twist
@@ -17,6 +17,10 @@ import TauCeti.RepresentationTheory.Continuous.Residual.Descent
 import TauCeti.RepresentationTheory.Semisimple
 import TauCeti.RepresentationTheory.Semisimple.CharacterTwist
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+public import TauCeti.RepresentationTheory.Continuous.Semisimplification
+public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Framed
+public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Operations
+public import TauCeti.Algebra.Module.Projective.LinearMap
 
 /-!
 # The residual representation of a representation over `PadicAlgCl ℓ`

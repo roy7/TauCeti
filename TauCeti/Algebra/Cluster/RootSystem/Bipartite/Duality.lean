@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Cluster.RootSystem.Bipartite.Orbit
 import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
 import TauCeti.LinearAlgebra.RootSystem.Coxeter.Bipartite.LongestElement
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Bipartite.Basic
 
 /-!
 # Dihedral duality on almost-positive roots

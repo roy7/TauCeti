@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Algebra.Homology.Hypercube.Hyperbox
 public import TauCeti.Algebra.Homology.Hypercube.MappingCone
+import TauCeti.Data.Finset.SubtypeNe
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Compressing a hyperbox composes its maps of hypercubes

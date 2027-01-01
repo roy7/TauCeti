@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Bialgebra.TensorProduct
 public import TauCeti.Algebra.Bialgebra.GroupLike.Map
 public import TauCeti.Algebra.Coalgebra.GroupLike.ScalarAut
-public import TauCeti.Algebra.GroupAction.TypeTags
+import TauCeti.Algebra.GroupAction.TypeTags
 
 /-!
 # Scalar automorphisms on group-like elements of base-changed bialgebras

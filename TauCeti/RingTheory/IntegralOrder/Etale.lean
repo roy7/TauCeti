@@ -14,6 +14,7 @@ import Mathlib.RingTheory.Unramified.Finite
 import TauCeti.Algebra.Module.Lattice
 import TauCeti.RingTheory.Ideal.Quotient.Index
 import TauCeti.RingTheory.IntegralClosure.TensorProduct
+import TauCeti.RingTheory.IntegralOrder.Overorder
 
 /-!
 # Orders in étale algebras

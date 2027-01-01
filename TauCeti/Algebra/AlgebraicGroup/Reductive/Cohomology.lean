@@ -7,6 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.CompleteReducibility
 public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Averaging
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Vanishing of algebraic cohomology for reductive groups in characteristic zero

@@ -11,6 +11,10 @@ import Mathlib.Algebra.DualNumber
 import TauCeti.Algebra.AlgebraicGroup.LoopGroup.SpecialLinear.Conjugation
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.CentralIsogeny
 import TauCeti.AlgebraicGeometry.AffineGrassmannian.Quotient.Isogeny
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The map of loop Grassmannians induced by `SLₙ → PGLₙ`

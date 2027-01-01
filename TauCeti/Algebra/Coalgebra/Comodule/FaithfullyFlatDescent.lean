@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
 import TauCeti.RingTheory.Flat.Amitsur.LinearMap
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Faithfully flat descent of comodules

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.NearIsometry.SecondMoment
+import TauCeti.Analysis.InnerProductSpace.NearIsometry.SecondMoment
 public import TauCeti.RepresentationTheory.Subrepresentation.ProjectedTranslate
-public import TauCeti.RepresentationTheory.Intertwining.SymmetricProjection
+import TauCeti.RepresentationTheory.Intertwining.SymmetricProjection
+public import TauCeti.Analysis.InnerProductSpace.NearIsometry.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Spreading of projected translates from a second moment

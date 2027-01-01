@@ -11,6 +11,7 @@ public import Mathlib.Basic.Finite.Sum
 public import Mathlib.CategoryTheory.Monoidal.Limits.Cokernels
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Closed
 public import TauCeti.CategoryTheory.Monoidal.Epi
+public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 
 /-!
 # Tensor products of presentations of sheaves of modules

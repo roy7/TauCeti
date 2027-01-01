@@ -16,6 +16,7 @@ import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
 import TauCeti.CategoryTheory.Functor.Basic
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
 import TauCeti.CategoryTheory.Sites.Hypercover.Zero.IsMonHom
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Homomorphisms between diagonalizable group schemes

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Crosscut.Basic
+import TauCeti.Analysis.Complex.Conformal.Crosscut.Basic
 public import TauCeti.Analysis.Complex.Conformal.LengthArea
 import TauCeti.Topology.Circle.Metric
+import TauCeti.Analysis.Complex.Conformal.Area
 
 /-!
 # A circular crosscut with a short image

@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ContDiff.ContinuousLinearMap
-public import TauCeti.Analysis.Calculus.ContDiff.ContinuousMultilinearMap
-public import TauCeti.Analysis.Calculus.IteratedFDeriv.Parametric
-public import TauCeti.Analysis.Calculus.IteratedFDeriv.Symmetric
-public import TauCeti.Analysis.Calculus.Jet.Equivalence
+import TauCeti.Analysis.Calculus.ContDiff.ContinuousLinearMap
+import TauCeti.Analysis.Calculus.ContDiff.ContinuousMultilinearMap
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Parametric
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Symmetric
+import TauCeti.Analysis.Calculus.Jet.Equivalence
 public import TauCeti.Analysis.Calculus.Jet.HigherOrder
 public import TauCeti.Analysis.Calculus.Jet.Realization
 

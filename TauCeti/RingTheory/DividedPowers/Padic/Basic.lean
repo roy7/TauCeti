@@ -8,7 +8,7 @@ module
 public import Mathlib.NumberTheory.Padics.RingHoms
 public import Mathlib.RingTheory.DividedPowers.Padic
 public import Mathlib.RingTheory.DividedPowers.SubDPIdeal
-import TauCeti.Data.ZMod.Nilpotent
+public import TauCeti.Data.ZMod.Nilpotent
 public import TauCeti.RingTheory.DividedPowers.Compatibility
 import TauCeti.RingTheory.DividedPowers.SubDPIdeal
 

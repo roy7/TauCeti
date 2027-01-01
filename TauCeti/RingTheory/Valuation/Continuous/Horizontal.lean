@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Valuation.CofinalIdeal.Restrict
-public import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
+import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
+public import Mathlib.Topology.Algebra.Ring.Basic
+public import Mathlib.RingTheory.Finiteness.Basic
 
 /-!
 # Continuous horizontal restrictions

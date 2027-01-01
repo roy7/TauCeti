@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Slice
-public import TauCeti.AlgebraicTopology.SimplicialSet.Join.IteratedSlice
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Slice
+import TauCeti.AlgebraicTopology.SimplicialSet.Join.IteratedSlice
 import TauCeti.AlgebraicTopology.SimplicialSet.Factorization
+public import TauCeti.AlgebraicTopology.SimplicialSet.Coslice
+public import Mathlib.Combinatorics.Quiver.ReflQuiver
+public import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
 
 /-!
 # One-sided anodyne pushout-joins

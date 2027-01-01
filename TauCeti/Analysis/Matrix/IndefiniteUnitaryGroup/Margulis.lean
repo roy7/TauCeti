@@ -7,7 +7,7 @@ module
 
 public import Mathlib.GroupTheory.Nilpotent
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.HyperbolicBall
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Projective
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Projective
 import Mathlib.Analysis.Matrix.Normed
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import Mathlib.Topology.Algebra.Module.FiniteDimension

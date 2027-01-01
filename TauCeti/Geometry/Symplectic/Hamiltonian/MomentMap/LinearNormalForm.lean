@@ -9,7 +9,7 @@ public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
 public import TauCeti.Geometry.Symplectic.Coadjoint
 public import TauCeti.Geometry.Symplectic.Cotangent.Basic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Slice
-public import TauCeti.Geometry.Symplectic.Lagrangian.CoisotropicModel.Equivariant
+import TauCeti.Geometry.Symplectic.Lagrangian.CoisotropicModel.Equivariant
 
 import Mathlib.RepresentationTheory.Maschke
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
@@ -17,6 +17,16 @@ import TauCeti.Geometry.Manifold.GroupAction.EquivariantSlice
 import TauCeti.Order.ModularLattice.Basic
 import TauCeti.RepresentationTheory.Continuous.Basic
 import TauCeti.RepresentationTheory.Semisimple
+import TauCeti.Geometry.Symplectic.Manifold.Invariants
+import TauCeti.Geometry.Symplectic.Invariants
+import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import Mathlib.LinearAlgebra.Matrix.FiniteDimensional
+import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The linear normal form of a Hamiltonian action at a point

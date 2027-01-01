@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Injective.Envelope.Existence
+import TauCeti.Algebra.Module.Injective.Envelope.Existence
 public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
+public import TauCeti.Algebra.Module.Injective.Envelope.Basic
+import TauCeti.Algebra.Module.Submodule.Essential
 
 /-!
 # Envelopes inside indecomposable injective modules

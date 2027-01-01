@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Orbit.Estimates
+import TauCeti.Analysis.Semigroups.Orbit.Estimates
+public import TauCeti.Analysis.Semigroups.Basic
 
 /-! # Orbit estimates and fixed vectors of semigroups
 

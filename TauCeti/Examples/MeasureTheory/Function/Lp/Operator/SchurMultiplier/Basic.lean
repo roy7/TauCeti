@@ -8,6 +8,7 @@ module
 public import TauCeti.Examples.MeasureTheory.Function.Lp.Operator.Integral.MatrixUnit.Basic
 public import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Finite
 import TauCeti.MeasureTheory.Measure.Prod.Diagonal
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Examples: Schur multipliers on `S₂`

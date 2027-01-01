@@ -8,12 +8,13 @@ module
 public import Mathlib.Analysis.InnerProductSpace.LinearPMap
 public import TauCeti.Geometry.Lie.TestFunction.L2
 public import TauCeti.Geometry.Manifold.Riemannian.Laplacian.Complex.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
-public import TauCeti.LinearAlgebra.LinearPMap.CommonDomain
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import TauCeti.LinearAlgebra.LinearPMap.CommonDomain
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.CommonDomain
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint
 import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
 
 /-!
 # The initial Laplacian on compactly supported smooth functions

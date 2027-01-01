@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.CharPowerSeries.TwoSided
-public import TauCeti.Analysis.Matrix.DiagonalIntertwining
+import TauCeti.Analysis.Matrix.CharPowerSeries.TwoSided
+import TauCeti.Analysis.Matrix.DiagonalIntertwining
 public import TauCeti.Analysis.Normed.Operator.RowCompact
 public import TauCeti.RingTheory.PowerSeries.Entire.Basic
+public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
+import Mathlib.RingTheory.Henselian
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # An entire minor series without row compactness

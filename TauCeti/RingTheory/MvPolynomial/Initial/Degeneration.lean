@@ -9,6 +9,7 @@ public import Mathlib.RingTheory.Flat.TorsionFree
 public import Mathlib.RingTheory.PolynomialAlgebra
 public import TauCeti.RingTheory.MvPolynomial.Initial.Ideal
 public import TauCeti.RingTheory.MvPolynomial.WeightFiltration
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The flat degeneration of an ideal to its weight-initial ideal

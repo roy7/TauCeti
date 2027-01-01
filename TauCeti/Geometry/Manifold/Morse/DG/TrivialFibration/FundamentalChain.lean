@@ -7,9 +7,15 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.Chain
 public import TauCeti.Geometry.Manifold.Morse.Boundary.FundamentalChain
-public import TauCeti.Geometry.Manifold.Morse.DG.MorseComplex
-public import TauCeti.Geometry.Manifold.Morse.DG.SignedMorseComplex
-public import TauCeti.Geometry.Manifold.Morse.DG.TrivialFibration.TopColumn
+import TauCeti.Geometry.Manifold.Morse.DG.MorseComplex
+import TauCeti.Geometry.Manifold.Morse.DG.SignedMorseComplex
+import TauCeti.Geometry.Manifold.Morse.DG.TrivialFibration.TopColumn
+public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn
+public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Slice
+public import TauCeti.Algebra.Homology.DG.Twisted.Kunneth
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The fundamental chain in the DG Morse complex of a trivial fibration

@@ -5,12 +5,15 @@ Authors: Codex, Claude
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Arrays.Extreme.Basic
+import TauCeti.Probability.Exchangeability.Arrays.Extreme.Basic
 public import Mathlib.Probability.Kernel.Condexp
 import Mathlib.Probability.Independence.Conditional
 import TauCeti.Data.Finset.Basic
 import TauCeti.Probability.Kernel.Invariant
 import TauCeti.Probability.Martingale.Convergence
+import TauCeti.Probability.Exchangeability.Arrays.Ergodic
+public import TauCeti.Probability.Exchangeability.Arrays.Dissociated
+public import TauCeti.Probability.Process.Array.Tail.Basic
 
 /-!
 # Conditional array laws given the corner tail

@@ -5,14 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Convergence
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Decay
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Convergence
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Decay
 import TauCeti.Analysis.Calculus.FDeriv.Integrable.Basic
 import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Compactness
 import TauCeti.Analysis.RCLike.OperatorNorm
 import Mathlib.Analysis.Normed.Module.Connected
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Calculus.MeanValue
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Finite-energy pseudoholomorphic planes in a symplectic vector space, and no bubbling

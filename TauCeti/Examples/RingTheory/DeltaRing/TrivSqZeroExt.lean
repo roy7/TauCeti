@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TrivSqZeroExt.SymmetricBimodule
-public import TauCeti.RingTheory.DeltaRing.TrivSqZeroExt
+import TauCeti.Algebra.TrivSqZeroExt.SymmetricBimodule
+import TauCeti.RingTheory.DeltaRing.TrivSqZeroExt
 
 /-!
 # Checks for the `δ`-structures on `ℤ ⊕ ZMod 2 ε`

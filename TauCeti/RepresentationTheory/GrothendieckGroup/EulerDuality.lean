@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.CartanMap.ExtEuler
-public import TauCeti.Algebra.Module.ProjectiveCover.Multiplicity
+import TauCeti.Algebra.Module.ProjectiveCover.Multiplicity
 public import TauCeti.RepresentationTheory.GrothendieckGroup.Cartan.Basic
 import TauCeti.RingTheory.Semisimple.Schur
+public import TauCeti.Algebra.Module.ProjectiveCover.Basic
 
 /-!
 # Projective/simple duality for the Euler form

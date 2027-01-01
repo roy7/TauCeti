@@ -6,9 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Quotient.Bilinear
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.SurfaceGroup
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.SurfaceGroup
 import Mathlib.LinearAlgebra.Matrix.BilinearForm
 import TauCeti.LinearAlgebra.SesquilinearForm.Basic
+public import TauCeti.GroupTheory.SurfaceGroup.Basic
+public import TauCeti.RepresentationTheory.Homological.GroupCohomology.PresentedGroup
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
+public import TauCeti.RepresentationTheory.InvariantForm
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Logic.Equiv.PartialEquiv
+public import Mathlib.Tactic.Continuity
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The cup product pairing on the first cohomology of a closed surface group

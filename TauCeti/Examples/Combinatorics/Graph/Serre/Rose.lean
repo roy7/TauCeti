@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Serre.Multigraph
-public import TauCeti.GroupTheory.GraphOfGroups.PathGroup
+import TauCeti.Combinatorics.Graph.Serre.Multigraph
+import TauCeti.GroupTheory.GraphOfGroups.PathGroup
+public import TauCeti.Combinatorics.Graph.Serre.Path.Functoriality
 
 /-!
 # Finite subroses of a rose, and loops versus walks

@@ -7,10 +7,17 @@ module
 
 public import TauCeti.RingTheory.RegularLocalRing.StrictHenselization
 public import TauCeti.RingTheory.RegularLocalRing.Basic
-public import TauCeti.RingTheory.StrictHenselization.ResidueField
+import TauCeti.RingTheory.StrictHenselization.ResidueField
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.RingTheory.DiscreteValuationRing.Flat
 import TauCeti.RingTheory.LocalRing.RingHom.Subalgebra
+import TauCeti.RingTheory.StrictHenselization.Noetherian
+import TauCeti.RingTheory.StrictHenselization.IndEtale
+import TauCeti.RingTheory.StrictHenselization.MaximalIdeal
+public import TauCeti.RingTheory.Henselian.Strict
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Strict henselizations of discrete valuation rings

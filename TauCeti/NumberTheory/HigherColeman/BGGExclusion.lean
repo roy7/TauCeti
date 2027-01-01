@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Dominance
+import TauCeti.LinearAlgebra.RootSystem.Dominance
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.DotAction
 public import TauCeti.NumberTheory.HigherColeman.Weight
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector.Dominance

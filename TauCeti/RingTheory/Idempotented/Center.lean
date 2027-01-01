@@ -10,6 +10,7 @@ public import Mathlib.CategoryTheory.Center.Preadditive
 public import TauCeti.RingTheory.Idempotented.NondegMod
 import TauCeti.CategoryTheory.Linear.FullSubcategory
 import TauCeti.RingTheory.Idempotented.LeftAction
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Bimodule endomorphisms form the centre of nondegenerate modules

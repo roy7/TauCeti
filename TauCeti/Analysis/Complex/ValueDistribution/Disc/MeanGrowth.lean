@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.PointedCover.RootsOfUnity
+import TauCeti.Analysis.Complex.Conformal.PointedCover.RootsOfUnity
 public import TauCeti.Analysis.Complex.ValueDistribution.Disc.PivotMap
 import Mathlib.Analysis.Complex.ExponentialBounds
 import TauCeti.Analysis.Complex.ValueDistribution.Proximity.LogDeriv
 import TauCeti.Analysis.Meromorphic.Order
 import TauCeti.Analysis.SpecialFunctions.Log.PosLog
+public import TauCeti.Analysis.Complex.Conformal.PointedCover.Basic
 
 /-!
 # Uniform mean growth of maps omitting the roots of unity

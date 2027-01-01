@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.StableHamiltonian
-public import TauCeti.Geometry.Symplectic.Manifold.Flat
+import TauCeti.Geometry.Symplectic.Manifold.Flat
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.SmulRight
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
 import TauCeti.Topology.Algebra.Module.BilinearForm
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The flat map of a stable Hamiltonian structure

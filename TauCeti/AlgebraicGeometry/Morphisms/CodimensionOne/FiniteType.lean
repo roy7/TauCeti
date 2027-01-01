@@ -6,9 +6,13 @@ Authors: Taylor Dupuy, Thomas Tucker, Zhuoran Wang
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
-public import TauCeti.AlgebraicGeometry.Morphisms.CodimensionOne.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.CodimensionOne.Basic
 import TauCeti.AlgebraicGeometry.AffineScheme.Height
 import TauCeti.RingTheory.KrullDimension.FiniteType
+import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import Mathlib.AlgebraicGeometry.Morphisms.Finite
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Images of codimension-one points over a field

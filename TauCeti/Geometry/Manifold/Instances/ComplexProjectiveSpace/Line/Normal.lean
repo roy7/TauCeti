@@ -6,13 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Embedding
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.LineBundle.ChernNumber
+import TauCeti.Geometry.Manifold.Instances.OnePoint.LineBundle.ChernNumber
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle
 import TauCeti.Analysis.Calculus.FDeriv.Div
 import TauCeti.Geometry.Manifold.Projectivization.MFDeriv
 import TauCeti.Geometry.Manifold.MFDeriv.RestrictScalars
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Equiv
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Projectivization
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The normal bundle of a line of `CP²`

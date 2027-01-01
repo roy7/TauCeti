@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Basic
-public import TauCeti.CommutativeAlgebra.MatrixFactorization.Polynomial.Augmentation
+import TauCeti.CommutativeAlgebra.MatrixFactorization.Polynomial.Augmentation
 public import TauCeti.Algebra.Category.FGModuleCat.Cyclic
+public import TauCeti.CommutativeAlgebra.MatrixFactorization.BaseChange.Basic
+public import TauCeti.CommutativeAlgebra.MatrixFactorization.Polynomial.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Adjunction
 
 /-!
 # The cyclic cokernel of a polynomial matrix factorization

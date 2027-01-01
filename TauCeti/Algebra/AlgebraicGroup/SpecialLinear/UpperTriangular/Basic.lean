@@ -7,8 +7,14 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Solvable.Basic
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Solvable
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Lift
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
+public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
+import TauCeti.Algebra.Group.Subgroup.Map
 
 /-!
 # The upper-triangular subgroup scheme of `SLₙ`

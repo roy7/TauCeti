@@ -14,6 +14,10 @@ import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.InnerProductSpace.ClosedConvexHull
 import TauCeti.Geometry.MeasureTheory.Varifold.FirstVariation.Radial
 import TauCeti.MeasureTheory.Integral.Bochner.Support
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.InnerProductSpace.Calculus
 
 /-!
 # The convex hull property of stationary varifolds

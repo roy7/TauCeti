@@ -8,9 +8,13 @@ module
 public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import TauCeti.Geometry.Diffeomorphism.Group
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.AlmostComplex
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.AlmostComplex
 import TauCeti.Geometry.Manifold.Diffeomorph.Endomorphism
 import TauCeti.Geometry.Manifold.Diffeomorph.IteratedFDeriv
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+public import Mathlib.Topology.VectorBundle.Hom
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The seam identities to every order, and smoothness along the seams

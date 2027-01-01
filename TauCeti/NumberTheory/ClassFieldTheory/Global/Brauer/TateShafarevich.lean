@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Homological.ContCohomology.Sha
-public import TauCeti.NumberTheory.ClassFieldTheory.MuNRep
+import TauCeti.NumberTheory.ClassFieldTheory.MuNRep
 public import TauCeti.NumberTheory.NumberField.Global.Places.Completion
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialF2
 import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.Restriction
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.SumFormula
 import TauCeti.RepresentationTheory.Continuous.TopRep.Discrete
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp
+public import TauCeti.FieldTheory.GaloisCohomology.DiscreteGalRep
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.FieldTheory.GaloisCohomology.Coefficients
+import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Vanishing of `Sha²(K, μₙ)` for a number field

@@ -5,11 +5,12 @@ Authors: Riccardo Brasca, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
 public import TauCeti.Geometry.Manifold.DeRham.Circle
 public import TauCeti.Geometry.Manifold.DeRham.Period
 
 import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+public import TauCeti.Topology.Circle.Degree
 
 /-!
 # First de Rham cohomology of the circle through periods

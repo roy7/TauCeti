@@ -15,6 +15,8 @@ import TauCeti.GroupTheory.FreeGroup.Basis
 import TauCeti.GroupTheory.FreeGroup.Rank
 import TauCeti.GroupTheory.FreeGroup.ResiduallyP
 import TauCeti.GroupTheory.ResiduallyFinite
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Surjections between free groups of the same finite rank are injective

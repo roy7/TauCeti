@@ -9,6 +9,9 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestrict
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.DiscreteTransgression
 import TauCeti.GroupTheory.QuotientGroup.ThirdIso
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Pullback
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The transgression commutes with corestriction and the norm

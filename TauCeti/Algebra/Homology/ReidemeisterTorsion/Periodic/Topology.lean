@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Periodic.SquareMinor
-public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Topology
+import TauCeti.Algebra.Homology.ReidemeisterTorsion.Topology
+public import Mathlib.Topology.Algebra.GroupWithZero
+public import Mathlib.Topology.Algebra.Ring.Basic
 
 /-!
 # Continuity of the torsion of a based two-periodic complex

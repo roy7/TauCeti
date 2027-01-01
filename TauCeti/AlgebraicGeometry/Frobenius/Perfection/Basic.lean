@@ -7,8 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Frobenius.Perfect
 public import TauCeti.AlgebraicGeometry.Morphisms.UniversalHomeomorphism
-public import TauCeti.AlgebraicGeometry.RelativeSpec.Basic
-public import TauCeti.AlgebraicGeometry.Sites.SmallAffineZariski
+import TauCeti.AlgebraicGeometry.RelativeSpec.Basic
+import TauCeti.AlgebraicGeometry.Sites.SmallAffineZariski
 public import TauCeti.RingTheory.Perfect.Colimit
 
 import TauCeti.AlgebraicGeometry.Geometrically.Connected
@@ -17,6 +17,9 @@ import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.Scheme.ReducedSubscheme
 import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
+import TauCeti.RingTheory.Perfect.IsPRadical.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.UniversallyInjective.Basic
+public import Mathlib.AlgebraicGeometry.Sites.SmallAffineZariski
 
 /-!
 # Perfection of schemes

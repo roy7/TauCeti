@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Weights.Borel
-public import TauCeti.Algebra.Lie.Weights.Casimir
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
+import TauCeti.Algebra.Lie.Weights.Borel
+import TauCeti.Algebra.Lie.Weights.Casimir
+import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.Coordinates
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.LeftRegular
+public import TauCeti.Algebra.Lie.Weights.Projection
+import TauCeti.Algebra.Lie.Weights.Diagonalizable
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cartan weights of the adjoint Clifford lift

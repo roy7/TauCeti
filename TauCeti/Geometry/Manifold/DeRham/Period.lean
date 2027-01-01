@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.Map
-public import TauCeti.Geometry.Manifold.DeRham.PathIntegral
+import TauCeti.Geometry.Manifold.DeRham.PathIntegral
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Monodromy
-public import TauCeti.Geometry.Manifold.DifferentialForm.LocalPrimitive.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.LocalPrimitive.Basic
 public import Mathlib.Analysis.SpecialFunctions.Sigmoid
 public import Mathlib.Topology.Homotopy.Lifting
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 import TauCeti.LinearAlgebra.Dual.Lemmas
+import TauCeti.Geometry.Manifold.DifferentialForm.Squared
 
 /-!
 # Integrals of closed `1`-forms along continuous paths, and periods

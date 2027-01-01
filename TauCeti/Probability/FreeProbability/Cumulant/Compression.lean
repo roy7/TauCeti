@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.FreeProbability.Cumulant.Kreweras
+import TauCeti.Probability.FreeProbability.Cumulant.Kreweras
 public import TauCeti.RingTheory.Idempotents.Corner.Basic
 import Mathlib.Tactic.FieldSimp
+import TauCeti.Probability.FreeProbability.Cumulant.Product
+public import TauCeti.Probability.FreeProbability.Cumulant.Basic
+public import TauCeti.Probability.FreeProbability.Independence
 
 /-!
 # Free cumulants of compressions by a free idempotent

@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Invariant.Defs
-public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.WeilRestriction.Cocharacter.Basic
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.WeilRestriction.Cocharacter.Basic
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.WeilRestriction.Norm
-public import TauCeti.Algebra.AlgebraicGroup.NormTorus.Basic
+import TauCeti.Algebra.AlgebraicGroup.NormTorus.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.ScalarConjugation
 import TauCeti.Algebra.Bialgebra.Hom.Convolution
 import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.BaseChange.Points
 import TauCeti.Algebra.Bialgebra.GaloisDescent
+import TauCeti.Algebra.Polynomial.Laurent.Smooth
+import TauCeti.RingTheory.WeilRestriction.Smooth
+import TauCeti.RingTheory.TotallySplit
 
 /-!
 # The norm of a cocharacter

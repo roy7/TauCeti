@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.ElementaryGauge
-public import TauCeti.FieldTheory.FunctionField.Place.Cartan.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Rescale
+import TauCeti.FieldTheory.FunctionField.Place.Cartan.Basic
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Rescale
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Cartan.Exponents
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Moving a local Smith type by an elementary rational gauge

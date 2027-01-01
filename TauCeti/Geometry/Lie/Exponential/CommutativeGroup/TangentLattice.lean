@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Basic
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
 import TauCeti.Analysis.LocallyConvex.SeparatingDual
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The period lattice in the tangent space of a compact commutative Lie group

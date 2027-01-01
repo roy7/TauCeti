@@ -15,6 +15,7 @@ import TauCeti.Analysis.Calculus.Morse.GradientFlow
 import TauCeti.Data.EReal.Basic
 import TauCeti.Geometry.Manifold.IntegralCurve.Basic
 import TauCeti.Topology.Instances.EReal
+public import Mathlib.Analysis.ODE.Basic
 
 /-!
 # The flow of the interval base of a Morse continuation

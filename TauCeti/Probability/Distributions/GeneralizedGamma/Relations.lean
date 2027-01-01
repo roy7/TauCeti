@@ -5,11 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.GeneralizedGamma.Cdf
+import TauCeti.Probability.Distributions.GeneralizedGamma.Cdf
 public import TauCeti.Probability.Distributions.GeneralizedExtremeValue.Basic
 public import TauCeti.Probability.Distributions.InverseGamma.Basic
 public import TauCeti.Probability.Distributions.Nakagami.Basic
 public import TauCeti.Probability.Distributions.Weibull.Basic
+public import TauCeti.Probability.Distributions.GeneralizedGamma.Basic
+import TauCeti.Probability.Distributions.Gamma.Basic
 
 /-!
 # Specializations of generalized gamma laws

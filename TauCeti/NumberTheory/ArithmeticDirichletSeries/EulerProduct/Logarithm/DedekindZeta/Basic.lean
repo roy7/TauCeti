@@ -11,6 +11,8 @@ import TauCeti.Analysis.SpecialFunctions.Log.NegLogOneSub
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Basic
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Convergence
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The real Euler product of the Dedekind zeta function in exponential form

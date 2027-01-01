@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.MeyersSerrin
+import TauCeti.Analysis.Sobolev.Wkp.MeyersSerrin
 import TauCeti.Topology.UniformSpace.UniformConvergence.Complete
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Continuous representatives from a uniform bound on smooth functions

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Convex.Zigzag
 public import TauCeti.Probability.Martingale.PaleyWalsh.Basic
-public import TauCeti.Probability.Process.Filtration.Comp
+import TauCeti.Probability.Process.Filtration.Comp
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.Probability.Independence.DisjointBlocks
 

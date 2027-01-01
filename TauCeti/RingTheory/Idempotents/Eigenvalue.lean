@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Module.BigOperators
 public import Mathlib.Algebra.Module.Torsion.Free
 public import Mathlib.Algebra.Ring.Idempotent
-public import TauCeti.Algebra.Ring.Commute
+import TauCeti.Algebra.Ring.Commute
 
 /-!
 # Eigenvalues of sums of commuting idempotents

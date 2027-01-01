@@ -6,9 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.InnerProduct
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.Pieri
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.HilbertDecomposition
+import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.Pieri
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.HilbertDecomposition
 import TauCeti.LinearAlgebra.LinearMap.Range
+import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.BaseChange
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Decomposition
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
+public import TauCeti.Combinatorics.Young.Interlacing
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Orthogonal Pieri decomposition on the Hilbert shuffle

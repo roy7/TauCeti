@@ -5,8 +5,8 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Limits.Separated
-public import TauCeti.AlgebraicGeometry.Morphisms.Proper
+import TauCeti.AlgebraicGeometry.Limits.Separated
+import TauCeti.AlgebraicGeometry.Morphisms.Proper
 public import Mathlib.AlgebraicGeometry.Noetherian
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import Mathlib.AlgebraicGeometry.Stalk
@@ -18,6 +18,15 @@ import TauCeti.AlgebraicGeometry.Limits.Finite.Presentation
 import TauCeti.AlgebraicGeometry.Limits.Noetherian.Approximation
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.CategoryTheory.MorphismProperty.Limits
+import TauCeti.AlgebraicGeometry.Limits.ClosedImmersion
+import TauCeti.AlgebraicGeometry.Limits.BaseChange
+public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Cofiltered
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Basic
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Proper families at a finite stage

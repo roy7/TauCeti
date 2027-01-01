@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Weingarten.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Convexity of the boundary through the principal curvatures

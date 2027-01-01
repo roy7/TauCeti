@@ -8,6 +8,13 @@ module
 public import TauCeti.Algebra.Bialgebra.MulOpposite
 public import TauCeti.Algebra.Bialgebra.Coop
 public import TauCeti.Algebra.HopfAlgebra.InverseAntipode
+import TauCeti.Algebra.Coalgebra.MulOpposite
+import TauCeti.Algebra.HopfAlgebra.Antipode
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Opposite and co-opposite Hopf algebras

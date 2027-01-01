@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.InvariantLattice
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.DiscreteValuationRing
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Rescale
+import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.InvariantLattice
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.DiscreteValuationRing
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Rescale
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.MeromorphicGerm
+public import TauCeti.Analysis.Meromorphic.Rescale
+public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Category
+public import TauCeti.Algebra.Category.FrobeniusModuleCat.InvariantLattice
+public import TauCeti.Algebra.Category.FrobeniusModuleCat.Dual
+public import TauCeti.Algebra.Category.FrobeniusModuleCat.Abelian
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Regular singular q-difference modules

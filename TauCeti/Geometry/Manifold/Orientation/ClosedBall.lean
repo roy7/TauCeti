@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Orientation.Pullback
+import TauCeti.Geometry.Manifold.Orientation.Pullback
 public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Inclusion
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
 
 /-!
 # Orientations of closed unit balls

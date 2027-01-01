@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.FDeriv.Cofactor
-public import TauCeti.Analysis.PDE.CompensatedCompactness.DivCurl
+import TauCeti.Analysis.PDE.CompensatedCompactness.DivCurl
 import TauCeti.Analysis.Calculus.Gradient
+public import TauCeti.MeasureTheory.Integral.MaximalFunction.Smooth
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Basic
+import Mathlib.Analysis.InnerProductSpace.Calculus
 
 /-!
 # Compensated compactness for Jacobian determinants

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.DefectZero.Ordinary
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.DecompositionMatrix.Block
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.DefectZero.Ordinary
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.DecompositionMatrix.Block
 import TauCeti.RepresentationTheory.CharacterTable.Automorphism
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.DecompositionMatrix.Basic
+public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Basic
+public import TauCeti.RepresentationTheory.Symmetric.Standard
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Block diagonal form of the decomposition matrix of `S₃` at `p = 2`

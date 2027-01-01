@@ -10,6 +10,7 @@ import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Discrete
 import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
 
 /-!
 # The first minimum of a framed hermitian space

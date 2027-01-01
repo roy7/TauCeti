@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Patching.FiniteProjective.Equivalence
+import TauCeti.RingTheory.Patching.FiniteProjective.Equivalence
+public import TauCeti.RingTheory.Patching.FiniteProjective.Basic
 
 /-!
 # Base change of patching data

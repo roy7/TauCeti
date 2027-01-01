@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.Quadratic.RealZero
+import TauCeti.NumberTheory.LSeries.Quadratic.RealZero
+import TauCeti.NumberTheory.DirichletCharacter.Conductor
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
+public import Mathlib.NumberTheory.Real.GoldenRatio
 
 /-!
 # Effective lower bounds for the exceptional-zero depletion factor

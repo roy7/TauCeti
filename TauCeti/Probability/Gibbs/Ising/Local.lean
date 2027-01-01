@@ -9,6 +9,7 @@ public import TauCeti.Probability.Gibbs.Ising.Basic
 import TauCeti.Data.Finset.Pi
 import TauCeti.MeasureTheory.Integral.Bind
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.LocalConvergence.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Local functions of the Ising configurations

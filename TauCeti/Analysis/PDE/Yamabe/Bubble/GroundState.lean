@@ -6,12 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Group.RadialFunction
-public import TauCeti.Analysis.PDE.Yamabe.Bubble.Homogeneous
-public import TauCeti.Analysis.PDE.Yamabe.Bubble.SobolevQuotient
-public import TauCeti.Analysis.PDE.Yamabe.SharpSobolev
+import TauCeti.Analysis.PDE.Yamabe.Bubble.Homogeneous
+import TauCeti.Analysis.PDE.Yamabe.Bubble.SobolevQuotient
+import TauCeti.Analysis.PDE.Yamabe.SharpSobolev
 public import TauCeti.Analysis.Sobolev.Homogeneous.H1.Basic
 import TauCeti.Analysis.Sobolev.Homogeneous.Diamagnetic
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import TauCeti.Analysis.PDE.Yamabe.SphereConstant
+import TauCeti.Analysis.PDE.Yamabe.Bubble.Energy
+public import TauCeti.Analysis.PDE.Yamabe.Bubble.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.BohrMollerup
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The ground state `W` of the energy-critical equations

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.RationalMatrices
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The change of variables `M ↦ t M t*` on adelic matrices

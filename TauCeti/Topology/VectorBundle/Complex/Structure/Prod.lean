@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.VectorBundle.Complex.Structure
 public import Mathlib.Topology.FiberBundle.Constructions
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Complex linear isomorphisms out of a sum of complex vector bundles

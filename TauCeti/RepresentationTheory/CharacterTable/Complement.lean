@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.CharacterTable.Pairing
 import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.RepresentationTheory.NormInvariants
+import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.FDRep.Basic
 
 /-!
 # Character constituents of class functions with constant complement sum

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.MeasureTheory.Function.ConditionalExpectation.LpOperator
 public import TauCeti.Analysis.Normed.Module.ProjectionFamily.ClosedSpan
-public import TauCeti.Probability.Martingale.Convergence.Relative
+import TauCeti.Probability.Martingale.Convergence.Relative
 public import TauCeti.Probability.Martingale.Transform.Basic
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.RingTheory.Idempotents.Semisimple

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Immersion
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Immersion
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.Basic
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Injective
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Scheme
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.ClosedImmersion
 
 /-!
 # Closed root subgroups of a Chevalley group scheme

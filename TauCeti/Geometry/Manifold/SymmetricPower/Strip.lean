@@ -15,6 +15,7 @@ import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Plane
 import TauCeti.Geometry.Manifold.SymmetricPower.ElementarySymmetric
 import TauCeti.Geometry.Manifold.SymmetricPower.Incidence
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import TauCeti.Analysis.Analytic.Order
 
 /-!
 # Holomorphic strips in the symmetric power of the plane and their domains

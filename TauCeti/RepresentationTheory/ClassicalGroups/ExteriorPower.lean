@@ -7,9 +7,13 @@ module
 
 public import TauCeti.LinearAlgebra.ExteriorPower.Basis
 public import TauCeti.RepresentationTheory.ClassicalGroups.Determinant
-public import TauCeti.RepresentationTheory.ClassicalGroups.Diagonal
+import TauCeti.RepresentationTheory.ClassicalGroups.Diagonal
 public import TauCeti.RepresentationTheory.ExteriorPower
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
+public import TauCeti.RepresentationTheory.ClassicalGroups.Standard
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Exterior powers of the standard representation

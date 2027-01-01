@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Annulus.Sides
+import TauCeti.Dynamics.Annulus.Sides
 public import TauCeti.Dynamics.Billiard.ConvexTable.BilliardMap
 import TauCeti.Dynamics.Billiard.ConvexTable.RotationalInvariantCurve
+public import TauCeti.Dynamics.Annulus.RotationalInvariantCurve
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Rotational invariant curves of the circular billiard

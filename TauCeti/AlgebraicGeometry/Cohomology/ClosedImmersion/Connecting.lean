@@ -7,8 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.ClosedImmersion.Linear
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.ClosedImmersion
-public import TauCeti.AlgebraicGeometry.Cohomology.Pullback.MayerVietoris
-public import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Connecting
+import TauCeti.AlgebraicGeometry.Cohomology.Pullback.MayerVietoris
+import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Connecting
+public import TauCeti.AlgebraicGeometry.Cohomology.Leray
+public import TauCeti.AlgebraicGeometry.Modules.Pushforward.ClosedEmbedding
+public import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Linear
+public import TauCeti.AlgebraicGeometry.Cohomology.SectionsQuotient.Linear
 
 /-!
 # The closed-immersion comparison, connecting maps and Mayer–Vietoris classes

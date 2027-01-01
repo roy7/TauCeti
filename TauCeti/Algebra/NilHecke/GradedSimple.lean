@@ -8,8 +8,13 @@ module
 public import TauCeti.Algebra.Category.GradedModuleCat.SimpleFamily
 public import TauCeti.Algebra.NilHecke.Coinvariant.Basic
 public import TauCeti.Algebra.NilHecke.Polynomial.Grading
-public import TauCeti.Algebra.NilHecke.Scalars
+import TauCeti.Algebra.NilHecke.Scalars
 public import TauCeti.RingTheory.GradedAlgebra.Quotient
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Graded simple modules of the nilHecke algebra

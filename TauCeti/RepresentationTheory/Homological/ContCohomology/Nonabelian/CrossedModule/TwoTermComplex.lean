@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Abelian
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.CrossedModule.Braided
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The exact sequence of a two-term complex of commutative groups

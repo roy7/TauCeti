@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Mumford
+import TauCeti.AlgebraicGeometry.LineBundle.Rigidified.Automorphisms
 
 /-!
 # The kernel of the Mumford correspondence

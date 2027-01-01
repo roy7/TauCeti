@@ -7,8 +7,14 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Central.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Comodule
-public import TauCeti.Algebra.Coalgebra.Subcoalgebra.GroupLike
+import TauCeti.Algebra.Coalgebra.Subcoalgebra.GroupLike
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Triangular
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Regular
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.LinearAlgebra.FreeModule.PID
+import TauCeti.Algebra.Coalgebra.Convolution
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Quotients of unipotent groups and homomorphisms to and from diagonalizable groups

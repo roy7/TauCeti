@@ -10,6 +10,10 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Differential
 -- Proof-only: base change along `f : F →+* K` multiplies the differential constant by `f`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Separability
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MapsInfinity
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Galois conjugation of isogenies

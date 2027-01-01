@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
-public import TauCeti.Analysis.Sobolev.Conformal.CauchyRiemann.Weighted
-public import TauCeti.Analysis.Sobolev.Conformal.Rellich
-public import TauCeti.Analysis.Sobolev.JetOperator
+import TauCeti.Analysis.Sobolev.Conformal.CauchyRiemann.Weighted
+import TauCeti.Analysis.Sobolev.Conformal.Rellich
+import TauCeti.Analysis.Sobolev.JetOperator
 import TauCeti.Analysis.Fredholm.CommonRestriction
 import TauCeti.Analysis.Sobolev.Conformal.JetComparison
 import TauCeti.Analysis.Sobolev.JetOperator.Couple
+import TauCeti.Analysis.Sobolev.Conformal.CauchyRiemann.Regularity
+public import TauCeti.Analysis.Sobolev.Conformal.CauchyRiemann.LocalEstimate
+public import TauCeti.Analysis.Sobolev.Conformal.Height
+import TauCeti.Algebra.Module.LinearMap.Index
 
 /-!
 # The Fredholm theory of a Cauchy–Riemann operator does not depend on the exponent

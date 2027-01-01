@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZMod.Dual
+import TauCeti.Algebra.Module.ZMod.Dual
 public import Mathlib.GroupTheory.Index
 import Mathlib.GroupTheory.FiniteAbelian.Duality
 import TauCeti.Algebra.Group.Subgroup.Ker

@@ -7,7 +7,10 @@ module
 
 public import Mathlib.Analysis.Normed.Module.RCLike.Real
 public import Mathlib.Topology.MetricSpace.ProperSpace
-public import TauCeti.Geometry.Manifold.Riemannian.Convex
+import TauCeti.Geometry.Manifold.Riemannian.Convex
+public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+public import TauCeti.Analysis.Convex.Segment.Basic
 
 /-!
 # The incomplete Riemannian open unit ball

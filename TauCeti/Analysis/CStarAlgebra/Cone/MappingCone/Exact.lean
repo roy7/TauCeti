@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Cone.MappingCylinder.Basic
-public import TauCeti.Analysis.CStarAlgebra.Homotopy.KTheory
-public import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Exact
-public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Exact
+import TauCeti.Analysis.CStarAlgebra.Cone.MappingCylinder.Basic
+import TauCeti.Analysis.CStarAlgebra.Homotopy.KTheory
+import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Exact
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Exact
 import TauCeti.Algebra.Exact.Basic
+public import TauCeti.Analysis.CStarAlgebra.Cone.MappingCone.Basic
+public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Basic
+public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Unitization.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exactness of the mapping-cone sequences in `K`-theory

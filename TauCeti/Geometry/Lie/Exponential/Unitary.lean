@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Algebra.Exponential
-public import TauCeti.Geometry.Lie.Exponential.OneParameter
+import TauCeti.Geometry.Lie.Exponential.OneParameter
 import TauCeti.Topology.Algebra.Star.RealModule
 
 /-!

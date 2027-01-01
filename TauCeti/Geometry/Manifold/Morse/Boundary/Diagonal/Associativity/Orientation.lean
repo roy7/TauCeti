@@ -7,10 +7,16 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Manifold
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Sign
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Orientation
-public import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.Orientation
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Orientation
+import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.Orientation
 import TauCeti.Analysis.Normed.Module.Orientation
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedDigonHomotopy
+public import TauCeti.LinearAlgebra.Orientation.ShortExact
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.LinearAlgebra.Dimension.Localization
 
 /-!
 # Orientations of the tree slices

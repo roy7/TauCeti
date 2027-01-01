@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicTopology.Quasicategory.GeometricSetup
 public import TauCeti.CategoryTheory.MorphismProperty.GeometricSetup
 import TauCeti.AlgebraicTopology.Quasicategory.Core
 import TauCeti.AlgebraicTopology.Quasicategory.Limit.Nerve.Pullback
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
+import TauCeti.CategoryTheory.MorphismProperty.Limits
 
 /-!
 # Geometric setups on the nerve of a category

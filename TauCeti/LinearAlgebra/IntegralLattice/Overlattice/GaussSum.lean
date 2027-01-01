@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.Orthogonal.GaussSum
-public import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.OrthogonalQuotient.Quadratic
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Orthogonal.GaussSum
+import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.OrthogonalQuotient.Quadratic
 public import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Index
 public import TauCeti.LinearAlgebra.IntegralLattice.Restriction
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.GaussSum
 
 /-!
 # Gauss sums of even overlattices

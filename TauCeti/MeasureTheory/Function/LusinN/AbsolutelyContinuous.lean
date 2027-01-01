@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
-public import TauCeti.MeasureTheory.Function.Jacobian.ImageBound
+import TauCeti.MeasureTheory.Function.Jacobian.ImageBound
 import TauCeti.MeasureTheory.Function.MetricDerivative.Variation
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousSubstitution.Basic
 import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.Topology.MetricSpace.Arclength.Basic
+public import TauCeti.MeasureTheory.Function.LusinN.Basic
+import TauCeti.Topology.EMetricSpace.VariationOnFromTo
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Absolute continuity, Lusin's property (N) and the Banach–Zarecki theorem

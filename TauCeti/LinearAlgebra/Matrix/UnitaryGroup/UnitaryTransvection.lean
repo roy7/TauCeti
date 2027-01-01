@@ -10,8 +10,8 @@ public import TauCeti.LinearAlgebra.Matrix.UnitaryTransvection
 public import TauCeti.Algebra.Star.Basic
 import Mathlib.Algebra.CharP.Two
 import Mathlib.Tactic.FieldSimp
-import TauCeti.Algebra.Star.Pi
-import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
+public import TauCeti.Algebra.Star.Pi
+public import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 
 /-!
 # Admissible unitary transvections in the unitary group of a Hermitian matrix

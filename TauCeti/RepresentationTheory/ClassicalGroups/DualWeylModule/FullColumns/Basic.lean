@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Young.FullColumns
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Basis
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Basis
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Evaluation
 import TauCeti.RingTheory.MvPolynomial.DeterminantalIdeal
 

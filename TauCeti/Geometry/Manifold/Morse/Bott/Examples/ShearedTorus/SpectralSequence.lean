@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Examples.ShearedTorus.Basic
 public import TauCeti.Geometry.Manifold.Morse.Bott.FirstDifferential
-public import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
+import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
 public import TauCeti.Data.Int.Interval
 public import TauCeti.Algebra.Homology.ModuleCat.Basic
 import TauCeti.Geometry.Manifold.Morse.Bott.HomologyFiltration

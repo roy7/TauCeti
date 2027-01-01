@@ -10,6 +10,8 @@ public import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 public import Mathlib.LinearAlgebra.Basis.Defs
 public import Mathlib.Topology.ContinuousMap.Algebra
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Trivial
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Continuous sections of variable-rank vector bundles

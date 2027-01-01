@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Algebra.Order.Group.Cone
 public import Mathlib.Geometry.Convex.Cone.Pointed
-public import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 public import TauCeti.LinearAlgebra.LinearIndependent.NatSpan
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Lattice
 import TauCeti.Geometry.Convex.Cone.Face.Simplicial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The root lattice, the positive root cone and dominance

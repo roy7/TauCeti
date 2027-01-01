@@ -18,6 +18,9 @@ import TauCeti.NumberTheory.NumberField.Global.Ideles.RootsOfUnity
 import TauCeti.NumberTheory.NumberField.Global.Ideles.UnitCongruence
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.UnitPower
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Topology
+import TauCeti.GroupTheory.OrderOfElement.Basic
 
 /-!
 # Extending characters of idelic roots of unity to finite-order Hecke characters

@@ -12,7 +12,7 @@ import Mathlib.Data.Nat.Factorial.BigOperators
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 public import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 public import Mathlib.Analysis.RCLike.Basic
-public import TauCeti.Analysis.Calculus.IteratedFDeriv.Prod
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Prod
 
 /-!
 # Iterated derivatives of reciprocals

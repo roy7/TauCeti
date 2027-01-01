@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Unipotent.Radical
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Basic
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Unipotent.Radical
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PlaceProduct
 import TauCeti.Topology.Algebra.Group.Subgroup
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.UnipotentRadical
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
 
 /-!
 # The adelic unipotent radical of a matrix

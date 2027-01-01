@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Category.CommAlgCat.Monoidal
 public import Mathlib.Condensed.Limits
 public import TauCeti.Algebra.Category.CommAlgCat.PolynomialPresentation
 public import TauCeti.Algebra.Category.CommAlgCat.Quotient
-public import TauCeti.CategoryTheory.Sites.Limits
+import TauCeti.CategoryTheory.Sites.Limits
 
 /-!
 # Condensed points of affine schemes

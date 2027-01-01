@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Polynomial.Laurent.Basic
 import TauCeti.Algebra.Algebra.Hom
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
 import TauCeti.Algebra.Module.Filtration.Rees
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The fibre over one of the extended Rees algebra

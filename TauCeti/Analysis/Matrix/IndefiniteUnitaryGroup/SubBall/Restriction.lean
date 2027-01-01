@@ -12,6 +12,10 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugation
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MulVec
 import TauCeti.Topology.Algebra.GroupAction.Discrete
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.SubBall.Stabilizer
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Isometry
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Projective
+import TauCeti.Algebra.Lie.Orthogonal.Basic
 
 /-!
 # The restriction homomorphism of the stabilizer of a sub-ball

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Induced.TensorIdentity
+import TauCeti.Algebra.Coalgebra.Comodule.Induced.TensorIdentity
 public import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Inverse
+import TauCeti.Algebra.Coalgebra.Comodule.Inverse
 public import TauCeti.Algebra.Coalgebra.Comodule.Induced.GroupLike
 import TauCeti.Algebra.Coalgebra.Comodule.Regular
-public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Contraction
+import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Contraction
+public import TauCeti.Algebra.Coalgebra.Comodule.Dual
+public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
 
 /-!
 # The comodule induced from the trivial comodule

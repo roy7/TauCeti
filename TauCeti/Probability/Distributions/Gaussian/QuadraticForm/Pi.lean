@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.QuadraticForm.Basic
+import TauCeti.Probability.Distributions.Gaussian.QuadraticForm.Basic
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Analysis.Matrix.PosSemidef.Determinant
+import TauCeti.Probability.Moments.Pi
+public import Mathlib.Probability.Distributions.Gaussian.Real
+import TauCeti.Analysis.Matrix.Spectrum
+public import Mathlib.Analysis.Matrix.Spectrum
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Quadratic forms of a vector of independent standard Gaussian coordinates

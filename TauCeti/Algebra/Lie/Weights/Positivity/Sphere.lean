@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Weights.Positivity
+import TauCeti.Algebra.Lie.Weights.Positivity
 import TauCeti.LinearAlgebra.QuadraticForm.IntegerPoints
+public import TauCeti.Algebra.Lie.Weights.InvariantForm
+public import TauCeti.Algebra.Lie.Weights.Integrality
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Integral weights on a sphere

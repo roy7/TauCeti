@@ -11,6 +11,7 @@ import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 import TauCeti.Analysis.SpecialFunctions.Log.BirkhoffCrossRatio
 import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.Probability.Moments.IntegrableExpMul
+import TauCeti.MeasureTheory.Integral.Prod.Basic
 
 /-!
 # The Schrödinger system for a bounded kernel

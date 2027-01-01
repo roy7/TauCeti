@@ -24,6 +24,10 @@ import TauCeti.Algebra.CentralSimple.BaseChange
 import TauCeti.Algebra.Ring.Invertible
 import TauCeti.LinearAlgebra.QuadraticForm.BaseChange
 import TauCeti.RepresentationTheory.Spin.Structure
+import TauCeti.Algebra.Central.BaseChange
+import TauCeti.RepresentationTheory.Spin.Polarization.Exists
+import TauCeti.FieldTheory.IsSepClosed
+import Mathlib.Algebra.Central.Basic
 
 /-!
 # The Clifford algebra of an even-dimensional regular form is central simple

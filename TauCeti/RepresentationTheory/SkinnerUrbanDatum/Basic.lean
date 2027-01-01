@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Trace
-public import TauCeti.RepresentationTheory.Irreducible.Absolute.Residual
+import TauCeti.RepresentationTheory.Irreducible.Absolute.Residual
 public import TauCeti.RepresentationTheory.Polarization
 public import TauCeti.RepresentationTheory.ResiduallyDisjoint
 import TauCeti.LinearAlgebra.BilinearForm.Flip
+public import TauCeti.RepresentationTheory.Irreducible.Absolute
+public import TauCeti.RepresentationTheory.BaseChange
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 
 /-!
 # The Skinner–Urban lattice datum

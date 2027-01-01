@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.Records
-public import TauCeti.GroupTheory.Perm.OrbitCount.CycleMin
+import TauCeti.GroupTheory.Perm.OrbitCount.CycleMin
 import TauCeti.GroupTheory.Perm.Cycle.PeriodicOrbit
 import TauCeti.GroupTheory.Perm.List
+public import TauCeti.GroupTheory.Perm.ComputedCycleType
+public import TauCeti.GroupTheory.Perm.OrbitCount.Basic
 
 /-!
 # The fundamental bijection of the symmetric group

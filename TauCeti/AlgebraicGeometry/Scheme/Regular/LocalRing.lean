@@ -10,6 +10,7 @@ public import Mathlib.AlgebraicGeometry.Noetherian
 public import Mathlib.RingTheory.RegularLocalRing.Defs
 import TauCeti.AlgebraicGeometry.Morphisms.StalkMap
 import TauCeti.RingTheory.RegularLocalRing.Flat
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 
 /-!
 # Regular local rings of schemes

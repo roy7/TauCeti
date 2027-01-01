@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.TateGauge.UnitBall
+import TauCeti.RingTheory.Huber.TateGauge.UnitBall
 public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import TauCeti.RingTheory.Huber.TateGauge.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Unit-ball Tate gauges on the p-adic numbers

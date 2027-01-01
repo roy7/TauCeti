@@ -15,6 +15,9 @@ import TauCeti.AlgebraicGeometry.Morphisms.CodimensionOne.FiniteType
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.ProjectionFormula
 import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
 import TauCeti.AlgebraicGeometry.Normalization.Modification
+import TauCeti.AlgebraicGeometry.Normalization.Finite
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import TauCeti.AlgebraicGeometry.ResidueDegree
 
 /-!
 # Orders of a regular function on the finite normalization

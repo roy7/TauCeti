@@ -14,6 +14,8 @@ import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
 import TauCeti.Topology.IsLocalHomeomorph.Basic
 import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The exponential map with a variable base point

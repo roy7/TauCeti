@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Instances.Matrix
 public import Mathlib.Topology.Algebra.Order.Polynomial
 public import TauCeti.Topology.Algebra.Module.InnerLimitOfSelections
 import TauCeti.LinearAlgebra.LinearIndependent.Fin
 import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Matrix
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Limits of subspaces along polynomial curves

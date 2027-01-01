@@ -10,6 +10,7 @@ public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 public import Mathlib.Topology.Instances.Matrix
 public import TauCeti.Analysis.Matrix.SkewAdjoint
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.HomogeneousCoordinates
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The free entries of the group `U⁰` of the split form and its Lebesgue measure

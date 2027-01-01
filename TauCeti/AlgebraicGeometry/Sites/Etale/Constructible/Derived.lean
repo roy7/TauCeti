@@ -6,15 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Sites.AffineEtale
-public import TauCeti.Algebra.Homology.DerivedCategory.Bounded.Functor
+import TauCeti.Algebra.Homology.DerivedCategory.Bounded.Functor
 public import TauCeti.Algebra.Homology.DerivedCategory.Grothendieck
 public import TauCeti.Algebra.Homology.DerivedCategory.Heart
-public import TauCeti.Algebra.Homology.DerivedCategory.Homology.In.Bounded
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Constructible.ExtensionByZero
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Constructible.Extensions
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Constructible.Kernels
-public import TauCeti.AlgebraicGeometry.Sites.Etale.FiniteLisse.Products
+import TauCeti.Algebra.Homology.DerivedCategory.Homology.In.Bounded
+import TauCeti.AlgebraicGeometry.Sites.Etale.Constructible.ExtensionByZero
+import TauCeti.AlgebraicGeometry.Sites.Etale.Constructible.Extensions
+import TauCeti.AlgebraicGeometry.Sites.Etale.Constructible.Kernels
+import TauCeti.AlgebraicGeometry.Sites.Etale.FiniteLisse.Products
 public import TauCeti.CategoryTheory.Triangulated.TStructure.Induced
+import TauCeti.AlgebraicGeometry.Sites.Etale.FiniteLisse.Extensions
+import TauCeti.AlgebraicGeometry.Sites.Etale.FiniteLisse.Kernels
+public import TauCeti.AlgebraicGeometry.Sites.Etale.ExtensionByZero
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Constructible
+import TauCeti.AlgebraicGeometry.Sites.Etale.GeometricPoint
+import TauCeti.CategoryTheory.Sites.Point.ConstantSheaf
+public import TauCeti.Algebra.Homology.DerivedCategory.Homology.In
 
 /-!
 # The bounded constructible derived category of étale sheaves

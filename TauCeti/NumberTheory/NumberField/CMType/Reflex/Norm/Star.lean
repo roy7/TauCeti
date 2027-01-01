@@ -8,7 +8,7 @@ module
 public import Mathlib.NumberTheory.NumberField.CMField
 public import Mathlib.RingTheory.Norm.Defs
 public import TauCeti.NumberTheory.NumberField.CMField.Subtorus
-public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.Basic
+import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.Basic
 public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.BaseChange
 import TauCeti.Algebra.Module.LinearMap.End
 import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.Conj
@@ -16,6 +16,7 @@ import TauCeti.LinearAlgebra.Determinant.SMul.TensorProduct
 import TauCeti.LinearAlgebra.Determinant.SMul.BaseChange.TensorProduct
 import TauCeti.RingTheory.NormTrace.BaseChange
 import TauCeti.RingTheory.Unramified.TraceRepresentation
+import TauCeti.NumberTheory.NumberField.CMType.Reflex.Representation
 
 /-!
 # The reflex norms of a CM type and of its complementary type

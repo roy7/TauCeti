@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Statistics.MissingData.MissingAtRandom
 public import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
+import TauCeti.MeasureTheory.Function.ConditionalExpectation
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Augmented inverse probability weighting and double robustness

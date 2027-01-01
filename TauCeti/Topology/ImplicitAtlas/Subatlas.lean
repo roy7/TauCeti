@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Pi.Finset
+import TauCeti.Algebra.Group.Pi.Finset
 public import TauCeti.Topology.ImplicitAtlas.Iso
 public import TauCeti.Topology.Homeomorph.Cast
 public import Mathlib.Topology.Compactness.Compact

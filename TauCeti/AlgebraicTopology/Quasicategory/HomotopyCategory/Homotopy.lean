@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
-public import TauCeti.AlgebraicTopology.SimplicialSet.WeaklyContractible
+import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
+import TauCeti.AlgebraicTopology.SimplicialSet.WeaklyContractible
+public import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Component
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Composition and evaluation of homotopy classes of natural transformations

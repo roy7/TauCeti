@@ -11,7 +11,7 @@ public import Mathlib.Analysis.Matrix.Order
 public import Mathlib.Analysis.Normed.Algebra.Exponential
 public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
-public import TauCeti.Analysis.Matrix.OperatorMonotone.DaleckiiKrein
+import TauCeti.Analysis.Matrix.OperatorMonotone.DaleckiiKrein
 public import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.OperatorMean
 import Mathlib.Analysis.Calculus.Deriv.Star
 import Mathlib.Analysis.Convex.StrictConvexBetween
@@ -27,6 +27,8 @@ import TauCeti.Analysis.Matrix.WeightedGeometricMean
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Basic
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Sqrt.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.DividedDifference
+import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic
+import TauCeti.Analysis.Matrix.L2OpNorm
 
 /-!
 # The affine-invariant distance on positive definite matrices

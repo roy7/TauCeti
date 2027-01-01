@@ -9,6 +9,8 @@ public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.RankOne
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.GroupLikeLine
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.Basis
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.GroupLike
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.FromMatrix
+import TauCeti.Algebra.Ring.Commute
 
 /-!
 # Power representations of the normalizer of the diagonal torus of `SL₂`

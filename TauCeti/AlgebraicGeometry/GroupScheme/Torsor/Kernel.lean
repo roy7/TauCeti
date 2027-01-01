@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
-public import TauCeti.AlgebraicGeometry.GroupScheme.Torsor
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
+import TauCeti.AlgebraicGeometry.GroupScheme.Torsor
 public import TauCeti.CategoryTheory.Comma.Over
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.InvariantAction
 import TauCeti.CategoryTheory.Monoidal.Grp.KernelPair
 import TauCeti.CategoryTheory.Monoidal.Mod.Algebra
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.GrpObj
+public import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The kernel action of a group-scheme homomorphism

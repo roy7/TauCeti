@@ -5,14 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Cone.JacobiForm.Stability
-public import TauCeti.Geometry.Manifold.Riemannian.Schrodinger.GroundState
+import TauCeti.Geometry.Manifold.Riemannian.Cone.JacobiForm.Stability
+import TauCeti.Geometry.Manifold.Riemannian.Schrodinger.GroundState
 import TauCeti.Geometry.Manifold.Cone.AmbientTest
 import TauCeti.Geometry.Manifold.Cone.TestExtension
 import TauCeti.Geometry.Manifold.Riemannian.Schrodinger.RayleighC1
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
 import TauCeti.Topology.Algebra.Support
+public import TauCeti.Geometry.Manifold.Riemannian.Cone
+public import TauCeti.Geometry.Manifold.Riemannian.Immersion.SecondFundamentalForm.Norm
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import Mathlib.Geometry.Manifold.Algebra.SmoothFunctions
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 
 /-!
 # Lowest Jacobi mode of a spherical link

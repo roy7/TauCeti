@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Six.SpecialLinear
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Six.SpecialLinear
 public import TauCeti.RepresentationTheory.ClassicalGroups.Restriction
-public import TauCeti.RepresentationTheory.Spin.Exceptional.Six.HalfSpinDual
+import TauCeti.RepresentationTheory.Spin.Exceptional.Six.HalfSpinDual
 import TauCeti.RepresentationTheory.Spin.HalfSpin.Standard
+import TauCeti.RepresentationTheory.Spin.Polarization.Exists
+public import TauCeti.RepresentationTheory.Spin.HalfSpin.Basic
+public import Mathlib.FieldTheory.IsSepClosed
 
 /-!
 # The standard half-spin modules of a polarized six-dimensional space

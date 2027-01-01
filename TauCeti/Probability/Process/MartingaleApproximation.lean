@@ -21,6 +21,8 @@ import TauCeti.Probability.Process.Filtration.RightCont
 import TauCeti.Probability.Process.StoppingApproximation
 import TauCeti.Probability.Process.TimeIntegral
 import TauCeti.Topology.Instances.NNRat
+import TauCeti.Probability.Process.StoppedValue.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Processes approximated by martingales with an absolutely continuous drift

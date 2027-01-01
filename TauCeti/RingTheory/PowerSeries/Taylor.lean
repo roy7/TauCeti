@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.PowerSeries.EvalAt
 import Mathlib.Algebra.Order.Antidiag.Prod
 import Mathlib.Topology.Algebra.InfiniteSum.Constructions
 import Mathlib.Topology.Algebra.InfiniteSum.Ring
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Taylor translation of power series

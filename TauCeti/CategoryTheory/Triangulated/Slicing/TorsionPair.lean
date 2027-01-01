@@ -7,7 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Abelian.TorsionPair
 public import TauCeti.CategoryTheory.Triangulated.Slicing.TStructure
-public import TauCeti.CategoryTheory.Triangulated.TStructure.Heart.Basic
+import TauCeti.CategoryTheory.Triangulated.TStructure.Heart.Basic
 
 /-!
 # The torsion pairs of a slicing in its hearts

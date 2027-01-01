@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MvPolynomial.Eval
-public import TauCeti.RingTheory.Congruence.Hom
+import TauCeti.RingTheory.Congruence.Hom
+public import Mathlib.RingTheory.Congruence.Hom
 
 /-!
 # The kernel congruence of `ℕ[y] → ℤ`

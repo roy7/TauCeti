@@ -12,6 +12,8 @@ import Mathlib.Analysis.Meromorphic.NormalForm
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Topology.OpenPartialHomeomorph.Continuity
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Meromorphic functions as holomorphic maps to the Riemann sphere

@@ -7,7 +7,11 @@ module
 
 public import TauCeti.LinearAlgebra.BilinearForm.TracelessSelfAdjoint
 public import TauCeti.RepresentationTheory.InvariantForm
-public import TauCeti.RepresentationTheory.LinHom.Conjugation
+import TauCeti.RepresentationTheory.LinHom.Conjugation
+import TauCeti.RepresentationTheory.Irreducible
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The representation on the self-adjoint endomorphisms

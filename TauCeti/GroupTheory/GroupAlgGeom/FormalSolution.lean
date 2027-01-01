@@ -20,6 +20,7 @@ import TauCeti.GroupTheory.GroupAlgGeom.FreeGGroup
 import TauCeti.GroupTheory.GroupAlgGeom.Linear
 import TauCeti.GroupTheory.GroupAlgGeom.Separated
 import TauCeti.GroupTheory.GroupAlgGeom.SingleEquation
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Formal solutions of positive sentences and Merzljakov's theorem

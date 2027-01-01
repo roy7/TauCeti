@@ -15,6 +15,7 @@ import TauCeti.Geometry.Manifold.ContMDiff.HalfCylinder
 import TauCeti.Geometry.Manifold.ContMDiff.LineMap
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Cylinder.Reflection
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Bound
+import Mathlib.Analysis.Normed.Affine.AddTorsor
 
 /-!
 # Integrals of closed two-forms over narrow cylinders

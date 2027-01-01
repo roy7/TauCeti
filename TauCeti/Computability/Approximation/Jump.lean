@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Approximation.Limit
-public import TauCeti.Computability.SingleOracle.Relative
+import TauCeti.Computability.Approximation.Limit
+import TauCeti.Computability.SingleOracle.Relative
 import TauCeti.Computability.SingleOracle.Limit
+public import TauCeti.Computability.Jump.Basic
+public import TauCeti.Computability.SingleOracle.Evaln
+public import TauCeti.Computability.Approximation.Modulus
+import TauCeti.Computability.RecursiveIn
 
 /-!
 # Approximating computations in the jump

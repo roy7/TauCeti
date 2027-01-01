@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Boundary.OutwardFirst
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Division
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Boundary.OutwardFirst
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Division
 import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Coordinate
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Real.Monotone
 import TauCeti.Topology.Homeomorph.Action
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cross.Point
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Boundary.Orientation
+import TauCeti.Geometry.Manifold.ModelTransport.Finrank
 
 /-!
 # The sign at a corner

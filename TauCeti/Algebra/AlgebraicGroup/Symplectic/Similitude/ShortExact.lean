@@ -12,6 +12,7 @@ public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Basic
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.Smooth
 import TauCeti.Algebra.Polynomial.Laurent.Smooth
 import TauCeti.RingTheory.RingHom.FaithfullyFlat
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The exact sequence `1 → Sp₂ₘ → GSp₂ₘ → 𝔾_m → 1`

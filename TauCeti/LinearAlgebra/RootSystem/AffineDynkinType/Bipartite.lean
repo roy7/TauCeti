@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.CycleGraph
+import TauCeti.Combinatorics.SimpleGraph.CycleGraph
 public import TauCeti.GroupTheory.Coxeter.Bipartite
 public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Basic
 import TauCeti.Data.Fin.Parity
 import TauCeti.Data.Finset.Card
+import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
 
 /-!
 # Two-colourings of the affine simply-laced Dynkin diagrams

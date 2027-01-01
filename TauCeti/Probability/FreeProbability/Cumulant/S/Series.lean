@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.FreeProbability.Cumulant.BoxedConvolution.Basic
-public import TauCeti.Probability.FreeProbability.Cumulant.S.Free
+import TauCeti.Probability.FreeProbability.Cumulant.BoxedConvolution.Basic
+import TauCeti.Probability.FreeProbability.Cumulant.S.Free
 public import TauCeti.RingTheory.PowerSeries.Coordinate.Basic
 import Mathlib.RingTheory.PowerSeries.WellKnown
 import TauCeti.Probability.FreeProbability.Cumulant.Realization
 import TauCeti.RingTheory.PowerSeries.Subst.Inv
 import TauCeti.RingTheory.PowerSeries.Substitution
+public import TauCeti.Probability.FreeProbability.Cumulant.S.Basic
+public import TauCeti.Combinatorics.NoncrossingPartition.BoxedConvolution
 
 /-!
 # The formal S-series of a power series and boxed convolution

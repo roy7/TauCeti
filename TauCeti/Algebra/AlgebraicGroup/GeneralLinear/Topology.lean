@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.CongruenceSubgroup
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.CongruenceSubgroup
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
-public import TauCeti.Topology.Algebra.PointTopology.Group
-public import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Topology.Instances.Matrix
 
 import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Topology
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
+public import Mathlib.Topology.Algebra.IsOpenUnits
+public import TauCeti.Topology.Algebra.PointTopology.Basic
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # The point topology on `GL_n` is the topology of the unit group

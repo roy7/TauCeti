@@ -7,8 +7,10 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ProductsAndTransport
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicAction.WeilRep
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum.AdelicAction
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Multiplier.OrthogonalSum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum.AdelicAction
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Multiplier.OrthogonalSum
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The adelic Weil representation on products of data and under transport

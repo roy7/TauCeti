@@ -12,6 +12,8 @@ public import TauCeti.Analysis.Polynomial.LebesgueConstant
 import TauCeti.Analysis.Calculus.HermiteInterpolation
 import TauCeti.Analysis.Calculus.IteratedDeriv.Within
 import TauCeti.LinearAlgebra.Lagrange
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.RingTheory.LocalRing.Basic
 
 /-!
 # The Lagrange interpolation error

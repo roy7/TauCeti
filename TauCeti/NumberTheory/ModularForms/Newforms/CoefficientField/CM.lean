@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.Newforms.CoefficientField.Conjugation
-public import TauCeti.NumberTheory.ModularForms.Newforms.NumberField
-public import TauCeti.NumberTheory.NumberField.ComplexConjugation.CMField
+import TauCeti.NumberTheory.ModularForms.Newforms.NumberField
+import TauCeti.NumberTheory.NumberField.ComplexConjugation.CMField
 import TauCeti.NumberTheory.ModularForms.Newforms.Embedding.Realization
 import TauCeti.NumberTheory.ModularForms.Newforms.Embedding.SelfDual
+import TauCeti.NumberTheory.NumberField.ComplexConjugation.IntermediateField
+public import Mathlib.NumberTheory.NumberField.CMField
 
 /-!
 # Totally real and CM coefficient fields of newforms

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Action.Monoidal
+import TauCeti.CategoryTheory.Action.Monoidal
 public import TauCeti.RepresentationTheory.RepresentationRing.Basic
 
 /-!

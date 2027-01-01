@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
 import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.HomotopyInvariance
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.Algebra.Homology.Homotopy
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The relative cubical comparison as a chain homotopy equivalence

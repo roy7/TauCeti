@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.Sec
 public import TauCeti.Geometry.Manifold.VectorBundle.Jet.Symbol
 import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
 import TauCeti.RingTheory.Ideal.Operations
+import TauCeti.Geometry.Manifold.VectorBundle.Jet.VanishingIdeal
 
 /-!
 # Top-order jets and the principal symbol

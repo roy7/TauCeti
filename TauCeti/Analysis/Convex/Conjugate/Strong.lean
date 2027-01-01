@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Gradient.Basic
-public import TauCeti.Analysis.Convex.Conjugate.Basic
+import TauCeti.Analysis.Convex.Conjugate.Basic
 public import TauCeti.Analysis.Convex.Subdifferential.Basic
 import TauCeti.Analysis.Convex.ClosedProperConvex
 import TauCeti.Analysis.Convex.Cocoercive

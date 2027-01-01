@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.Huber.LocalizationTopology.Away
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.Order.Filter.AtTopBot
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The `T`-adic completeness of `ℤ_p⟦T, p/T⟧` and its localization `H[1/T]`

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Length
 public import Mathlib.RingTheory.RamificationInertia.Ramification
-public import TauCeti.RingTheory.LocalRing.ResidueField.Fiber.Basic
+import TauCeti.RingTheory.LocalRing.ResidueField.Fiber.Basic
 
 import Mathlib.RingTheory.Artinian.Ring
 import Mathlib.RingTheory.HopkinsLevitzki

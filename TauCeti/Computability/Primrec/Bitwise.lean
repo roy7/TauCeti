@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Computability.Primrec.List
-public import TauCeti.Data.Nat.Bit.Indices.Basic
+import TauCeti.Data.Nat.Bit.Indices.Basic
 public import Mathlib.Data.Nat.Bitwise
+public import Mathlib.Data.Nat.BitIndices
 
 /-!
 # Primitive recursive binary operations

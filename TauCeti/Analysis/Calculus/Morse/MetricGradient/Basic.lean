@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.SpectralSplitting
-public import TauCeti.Analysis.ODE.ExponentialDichotomy.StableSubspace
-public import TauCeti.Analysis.ODE.LyapunovPerron.VectorField
+import TauCeti.Analysis.Calculus.Morse.SpectralSplitting
+import TauCeti.Analysis.ODE.ExponentialDichotomy.StableSubspace
+import TauCeti.Analysis.ODE.LyapunovPerron.VectorField
 import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.InnerProductSpace.Coercive
@@ -16,6 +16,15 @@ import TauCeti.Analysis.ODE.ExponentialDichotomy.Hyperbolic
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 import Mathlib.Analysis.Calculus.ContDiff.Operations
+public import TauCeti.Analysis.InnerProductSpace.LyapunovForm.Basic
+public import TauCeti.Analysis.ODE.Linear
+public import TauCeti.Analysis.Calculus.Morse.Linearization
+public import TauCeti.Analysis.Calculus.Morse.Index
+public import Mathlib.Analysis.ODE.Basic
+import Mathlib.Analysis.Calculus.ContDiff.RCLike
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local stable and unstable manifolds of the gradient of a variable metric

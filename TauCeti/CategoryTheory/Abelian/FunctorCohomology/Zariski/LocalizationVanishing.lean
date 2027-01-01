@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Module.LocalizedModule.Away
 public import Mathlib.CategoryTheory.ObjectProperty.FullSubcategory
 public import Mathlib.RingTheory.Ideal.Span
-public import TauCeti.Algebra.Category.ModuleCat.Basic
+import TauCeti.Algebra.Category.ModuleCat.Basic
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Tensor.Push
 import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
 import TauCeti.Algebra.Homology.Ext.Basic

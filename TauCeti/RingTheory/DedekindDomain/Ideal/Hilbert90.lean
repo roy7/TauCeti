@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
 
-import TauCeti.AlgebraicGeometry.WeilDivisor.FractionalIdealDivisor.Basic
+public import TauCeti.AlgebraicGeometry.WeilDivisor.FractionalIdealDivisor.Basic
 import TauCeti.RepresentationTheory.Coinvariants
 import TauCeti.RingTheory.DedekindDomain.HeightOneSpectrumAction
 

@@ -8,7 +8,7 @@ module
 public import Mathlib.Combinatorics.SimpleGraph.CycleGraph
 public import Mathlib.Data.ZMod.Basic
 public import TauCeti.Combinatorics.SimpleGraph.AdditiveFunction
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
 import TauCeti.Combinatorics.SimpleGraph.CycleGraph
 import TauCeti.Data.ZMod.Basic

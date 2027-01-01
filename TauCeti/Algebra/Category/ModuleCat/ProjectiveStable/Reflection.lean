@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Indecomposable
+import TauCeti.Algebra.Category.ModuleCat.Indecomposable
 public import TauCeti.CategoryTheory.Exact.Stable.Basic
-public import TauCeti.CategoryTheory.Functor.Indecomposable
+import TauCeti.CategoryTheory.Functor.Indecomposable
 import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 import TauCeti.CategoryTheory.Retract.Basic
+public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Additive
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Reflecting indecomposability from the projective stable category

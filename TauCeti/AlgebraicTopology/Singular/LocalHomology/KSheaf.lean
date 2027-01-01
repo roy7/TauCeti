@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Sheaves.KSheaf
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Compact
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.HalfSpace
-public import TauCeti.Topology.Sets.Compacts
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Compact
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.HalfSpace
+import TauCeti.Topology.Sets.Compacts
+import TauCeti.Analysis.Normed.Module.HalfSpace
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Neighborhood
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.MayerVietoris
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
+import TauCeti.Algebra.Category.ModuleCat.AB
+public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
 
 /-!
 # The orientation K-sheaf of a manifold

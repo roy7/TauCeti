@@ -9,6 +9,10 @@ public import TauCeti.Geometry.Manifold.Complex.LeviForm
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 import TauCeti.Geometry.Manifold.Complex.Pseudoconvex.Strong
 import TauCeti.Topology.Algebra.Order.Field
+import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth positive multipliers for strictly plurisubharmonic functions

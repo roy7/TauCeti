@@ -13,6 +13,7 @@ public import Mathlib.CategoryTheory.Adjunction.Reflective
 public import Mathlib.CategoryTheory.Monad.Limits
 public import Mathlib.CategoryTheory.ObjectProperty.FiniteLimits
 public import TauCeti.RingTheory.Idempotented.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The category of nondegenerate modules over an idempotented algebra

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.IsManifold.ExtChartAt
-public import TauCeti.Analysis.Convex.SimplyConnected
+import TauCeti.Analysis.Convex.SimplyConnected
 public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
 import TauCeti.AlgebraicTopology.UniversalCover.Countable
 import TauCeti.Geometry.Manifold.ExtChartAt.PartialHomeomorph

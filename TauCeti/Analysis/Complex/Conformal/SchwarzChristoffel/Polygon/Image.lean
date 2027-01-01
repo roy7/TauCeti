@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Image
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Boundary
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.ClosingSide
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Image
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Boundary
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.ClosingSide
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Basic
+import Mathlib.Analysis.Complex.Convex
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Schwarz--Christoffel image and the closing side

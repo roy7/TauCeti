@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.EulerIntegral
+import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.EulerIntegral
 import Mathlib.Analysis.Analytic.Uniqueness
+public import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Basic
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Shift
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
 
 /-!
 # Parameter shifts of the principal branch of `ₚF_q`

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.PointConjugation
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Conjugation by a base-changed point

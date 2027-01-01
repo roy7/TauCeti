@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Basic
-public import TauCeti.RepresentationTheory.KLR.SingleColour.Basic
+import TauCeti.RepresentationTheory.KLR.SingleColour.Basic
 import TauCeti.RepresentationTheory.KLR.Cyclotomic.Integral
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Vanishing of cyclotomic quiver Hecke algebras along a colour

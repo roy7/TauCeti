@@ -10,6 +10,10 @@ import Mathlib.Topology.ContinuousMap.Compact
 import TauCeti.AlgebraicTopology.Homotopy.CWType.Polyhedron
 import TauCeti.Topology.CompactOpen
 import TauCeti.Topology.Homotopy.Homotopic.MappingSpace
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Mapping spaces out of a compact space have CW type

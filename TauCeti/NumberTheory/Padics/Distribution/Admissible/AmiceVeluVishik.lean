@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Distribution.Admissible.ClassC
+import TauCeti.NumberTheory.Padics.Distribution.Admissible.ClassC
+public import TauCeti.NumberTheory.Padics.Distribution.Admissible.Basic
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.ClassC
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # The Amice–Vélu–Vishik theorem

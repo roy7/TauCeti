@@ -6,12 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.Disk
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.Exact
-public import TauCeti.Topology.CWComplex.Classical.Subcomplex
-public import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Product
-public import TauCeti.Topology.Homotopy.Homotopic.Rel
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Disk
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Exact
+import TauCeti.Topology.CWComplex.Classical.Subcomplex
+import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+import TauCeti.Topology.Homotopy.HomotopyGroup.Product
+import TauCeti.Topology.Homotopy.Homotopic.Rel
 
 import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
 import TauCeti.AlgebraicTopology.FundamentalGroup.Homeomorph.Basic
@@ -24,6 +24,12 @@ import TauCeti.Topology.Homotopy.HomotopyGroup.Homotopy
 import TauCeti.Topology.Homotopy.HomotopyGroup.PathComponent
 import TauCeti.Topology.Homotopy.Path
 import TauCeti.Topology.PathComponent
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Homotopy
+public import TauCeti.AlgebraicTopology.Homotopy.Relative.Basic
+public import Mathlib.Topology.CWComplex.Classical.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Maps from a CW complex into a space without higher homotopy

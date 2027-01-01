@@ -5,7 +5,8 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.ODE.Gronwall.TwoSided
+import TauCeti.Analysis.ODE.Gronwall.TwoSided
+public import Mathlib.Analysis.ODE.Gronwall
 
 /-!
 # Grönwall bounds from interior derivatives

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Differential.HalfTurn
-public import TauCeti.KnotTheory.Grid.Grading.HalfTurn
+import TauCeti.KnotTheory.Grid.Grading.HalfTurn
 public import TauCeti.KnotTheory.Grid.Grading.SimplyBlocked
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The half-turn of the simply blocked grid complex

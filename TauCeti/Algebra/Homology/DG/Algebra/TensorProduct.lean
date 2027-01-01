@@ -10,6 +10,8 @@ public import TauCeti.Algebra.Homology.DG.Algebra.NonUnitalTensorProduct
 public import TauCeti.Algebra.Homology.DG.Ungraded
 public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Koszul
 import TauCeti.Algebra.Ring.NegOnePow
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Tensor products of differential graded algebras

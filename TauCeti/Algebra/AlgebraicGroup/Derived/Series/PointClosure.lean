@@ -6,7 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Derived.Series.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Derived.PointClosure
+import TauCeti.Algebra.AlgebraicGroup.Derived.PointClosure
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Vanishing
+public import Mathlib.GroupTheory.Solvable
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Points and the scheme-theoretic derived series

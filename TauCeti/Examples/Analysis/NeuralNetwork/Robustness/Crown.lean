@@ -11,6 +11,8 @@ import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
+public import TauCeti.Analysis.NeuralNetwork.Robustness.IntervalBound
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # A worked CROWN certificate for a two-neuron ReLU network

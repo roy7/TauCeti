@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.PlaceData.DepthWeight
-public import TauCeti.LinearAlgebra.Matrix.GramSize.Head.StableProducts
-public import TauCeti.MeasureTheory.Measure.HermitianPlace.Quadric
+import TauCeti.LinearAlgebra.Matrix.GramSize.Head.StableProducts
+import TauCeti.MeasureTheory.Measure.HermitianPlace.Quadric
 public import Mathlib.Probability.Kernel.Defs
+import TauCeti.LinearAlgebra.Matrix.GramSize.Near
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Gauges of a place datum

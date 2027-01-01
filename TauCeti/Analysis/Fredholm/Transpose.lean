@@ -8,12 +8,13 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
 public import Mathlib.Topology.Algebra.Module.Spaces.ContinuousLinearMap
-public import TauCeti.Analysis.Fredholm.ClosedRange
+import TauCeti.Analysis.Fredholm.ClosedRange
 public import TauCeti.Analysis.InnerProductSpace.Adjoint
 public import TauCeti.Analysis.Normed.Module.Dual.Adjoint
 public import TauCeti.LinearAlgebra.Determinant.Dual
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 import TauCeti.Analysis.LocallyConvex.Transpose
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
 
 /-!
 # The transpose of a Fredholm operator

@@ -9,6 +9,34 @@ import TauCeti.Algebra.Category.FGModuleCat.RestrictedYoneda
 import TauCeti.Algebra.Category.ModuleCat.CartanMap.FiniteBiproducts
 import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Hereditary
 import TauCeti.CategoryTheory.FinitelyPresentedFunctor.ProjectiveDimension
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import TauCeti.Algebra.Category.ModuleCat.FiniteLength.Basic
+import TauCeti.Algebra.Category.ModuleCat.Quotient
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
+import TauCeti.CategoryTheory.GrothendieckGroup.ProjectiveResolution
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Sum
+import TauCeti.Algebra.Category.FGModuleCat.Zero
+import TauCeti.Algebra.Homology.ShortComplex.Opposite
+import TauCeti.CategoryTheory.Preadditive.Mono
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+import TauCeti.RingTheory.Jacobson.Semiprimary
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.Limits.Shapes.Kernels
+import TauCeti.RingTheory.LocalRing.Residue
+import TauCeti.RingTheory.Jacobson.MulOpposite
+import TauCeti.Algebra.Module.SpanRank
+import TauCeti.Algebra.Ring.Units
+import TauCeti.Algebra.Module.Submodule.Map
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Tests: finitely generated and finitely presented functors on categories of modules

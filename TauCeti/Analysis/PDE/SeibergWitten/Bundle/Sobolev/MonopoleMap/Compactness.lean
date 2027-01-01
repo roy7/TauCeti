@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Configuration.CoulombGauge
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Sobolev.MonopoleMap.Bootstrap
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Configuration.CoulombGauge
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Sobolev.MonopoleMap.Bootstrap
 import TauCeti.Analysis.Normed.Operator.Compact.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Rellich.BesselPotential
+public import TauCeti.Geometry.Manifold.DeRham.Harmonic.CoulombGauge
+public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Configuration.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.BesselPotential.Smooth
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Compactness of the solutions of the Seiberg–Witten equations modulo gauge

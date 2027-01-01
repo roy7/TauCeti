@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.Probability.Distributions.Uniform
-public import TauCeti.MeasureTheory.Group.Convolution.Power
+import TauCeti.MeasureTheory.Group.Convolution.Power
 public import TauCeti.Probability.RandomWalk.Group.FreeGroup.Basic
 public import TauCeti.Probability.RandomWalk.Group.Speed
 import Mathlib.Analysis.SpecificLimits.Basic

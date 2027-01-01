@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
-public import TauCeti.MeasureTheory.Function.Lusin
+import TauCeti.MeasureTheory.Function.Lusin
 public import TauCeti.Topology.Semicontinuity.Approximation
 import TauCeti.MeasureTheory.Measure.FiniteMeasure.Basic
 

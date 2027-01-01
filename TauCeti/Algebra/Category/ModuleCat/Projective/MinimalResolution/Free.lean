@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Category.ModuleCat.Projective
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.CategoryTheory.Abelian.Projective.Resolution
 public import TauCeti.Algebra.Homology.ModuleCat.Minimal.Basic
-public import TauCeti.RingTheory.LocalRing.Module
+import TauCeti.RingTheory.LocalRing.Module
 
 /-!
 # Minimal free resolutions over a Noetherian local ring

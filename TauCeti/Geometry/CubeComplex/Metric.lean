@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.CubeComplex.Basic
 public import TauCeti.Topology.MetricSpace.Gluing.StringDist
-import TauCeti.Analysis.Convex.Segment.Basic
+public import TauCeti.Analysis.Convex.Segment.Basic
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!

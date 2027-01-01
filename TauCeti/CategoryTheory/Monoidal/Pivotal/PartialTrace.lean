@@ -9,6 +9,7 @@ public import Mathlib.CategoryTheory.Preadditive.Biproducts
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Trace.Basic
 import Mathlib.CategoryTheory.Adjunction.Limits
 import Mathlib.Data.Fintype.BigOperators
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Left partial traces in a pivotal category

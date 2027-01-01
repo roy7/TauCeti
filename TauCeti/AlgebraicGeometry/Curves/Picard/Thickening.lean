@@ -5,10 +5,18 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.AffineCover
-public import TauCeti.AlgebraicGeometry.LineBundle.Thickening
+import TauCeti.AlgebraicGeometry.Curves.AffineCover
+import TauCeti.AlgebraicGeometry.LineBundle.Thickening
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 import TauCeti.CategoryTheory.Comma.Over
+import TauCeti.AlgebraicGeometry.Curves.Smooth.Basic
+public import TauCeti.AlgebraicGeometry.Curves.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
+public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Lifting line bundles on a curve through nilpotent thickenings

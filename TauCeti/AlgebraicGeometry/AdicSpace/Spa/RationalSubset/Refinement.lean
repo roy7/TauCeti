@@ -6,12 +6,14 @@ Authors: Chris Birkbeck
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basic
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Support
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Support
 
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basis
 import TauCeti.AlgebraicGeometry.AdicSpace.SpvOfIdeal.Spectral
 import TauCeti.RingTheory.Huber.OpenIdeal
 import TauCeti.RingTheory.Valuation.ValuativeRel.RefinementProducts
+public import TauCeti.RingTheory.Huber.Henselian.IsHenselian
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Spectral
 
 /-!
 # Standard rational refinements of covers of the adic spectrum

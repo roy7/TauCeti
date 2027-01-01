@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FiniteAbelian.UltrametricFourier
+import TauCeti.GroupTheory.FiniteAbelian.UltrametricFourier
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Determinant
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Tame
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.ResidueReduction
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.ResidueReduction
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.GroupTheory.Divisible.Extension
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel.Scalar

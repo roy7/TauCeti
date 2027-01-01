@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Moments.Bernstein.Maximal
+import TauCeti.Probability.Moments.Bernstein.Maximal
 public import Mathlib.Topology.Instances.EReal.Lemmas
 import TauCeti.Analysis.SpecialFunctions.Log.LogLog
 import TauCeti.Analysis.SpecificLimits.GeometricSubsequence
@@ -13,6 +13,8 @@ import TauCeti.Probability.Independence.BorelCantelli
 import TauCeti.Probability.LawOfTheIteratedLogarithm.UpperHalf
 import TauCeti.Probability.LawOfTheIteratedLogarithm.VarianceClock
 import TauCeti.Probability.Moments.KolmogorovExponential
+public import Mathlib.Probability.Independence.Basic
+public import Mathlib.Probability.Notation
 
 /-!
 # Kolmogorov's law of the iterated logarithm

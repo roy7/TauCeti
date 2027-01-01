@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.Classification
-public import TauCeti.Geometry.Lie.Exponential.Smoothness
-public import TauCeti.Geometry.Lie.Exponential.Trotter
+import TauCeti.Geometry.Lie.Exponential.Classification
+import TauCeti.Geometry.Lie.Exponential.Smoothness
+import TauCeti.Geometry.Lie.Exponential.Trotter
 public import TauCeti.Geometry.Lie.Tangent.Differential
 import TauCeti.Geometry.Lie.Exponential.Homomorphism
+public import TauCeti.Geometry.Lie.Exponential.Basic
 
 /-!
 # Continuous homomorphisms of Lie groups are smooth

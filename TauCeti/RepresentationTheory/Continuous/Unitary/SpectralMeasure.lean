@@ -6,14 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Map
-public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Representation.Unitary
-public import TauCeti.Analysis.Fourier.Pontryagin.Density
-public import TauCeti.RepresentationTheory.Continuous.Basic
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Representation.Unitary
+import TauCeti.Analysis.Fourier.Pontryagin.Density
+import TauCeti.RepresentationTheory.Continuous.Basic
 public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
 public import Mathlib.Analysis.CStarAlgebra.GelfandDuality
 public import Mathlib.GroupTheory.SemidirectProduct
 import TauCeti.Analysis.CStarAlgebra.Generated
 import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Null
+public import TauCeti.Analysis.Fourier.Pontryagin.Uniqueness
+import TauCeti.Analysis.Fourier.Pontryagin.DualEval
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Spectral measure of a unitary representation of a discrete abelian group

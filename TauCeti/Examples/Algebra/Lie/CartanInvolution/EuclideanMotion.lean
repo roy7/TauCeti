@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Classical
-public import TauCeti.Algebra.Lie.Abelian
+import TauCeti.Algebra.Lie.Abelian
 public import TauCeti.Algebra.Lie.CartanInvolution.Reductive.Basic
 public import TauCeti.Algebra.Lie.Derivation.Abelian
-public import TauCeti.Algebra.Lie.SemiDirect.CentralRadical
+import TauCeti.Algebra.Lie.SemiDirect.CentralRadical
+public import Mathlib.Algebra.Lie.SemiDirect
 
 /-!
 # The Lie algebra of the Euclidean motion group is not reductive

@@ -7,9 +7,15 @@ module
 
 public import Mathlib.Combinatorics.Quiver.ConnectedComponent
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.Combinatorics.Network.Menger.Adjacent
-public import TauCeti.Data.ENat.Lattice
+import TauCeti.Combinatorics.Network.Menger.Adjacent
+import TauCeti.Data.ENat.Lattice
 import TauCeti.Combinatorics.Network.Menger.Edge
+import TauCeti.Combinatorics.Network.Menger.Vertex
+import TauCeti.Combinatorics.Network.Path.Family
+public import TauCeti.Combinatorics.Network.Walk
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Algebra.CharP.Defs
 
 /-!
 # Arc connectivity and vertex strong connectivity of arrow families

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Slice
 public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Nondegenerate
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The normal operator of an orbit torus in the suspension cover

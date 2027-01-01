@@ -12,6 +12,9 @@ import TauCeti.FieldTheory.IntermediateField.Quadratic
 import TauCeti.NumberTheory.Multiquadratic.SquareClass.Rational
 import TauCeti.NumberTheory.NumberField.RestrictedRamification.Quadratic
 import TauCeti.NumberTheory.NumberField.Unramified.Subextension
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Checks: the fields of degree at most two unramified outside `2`

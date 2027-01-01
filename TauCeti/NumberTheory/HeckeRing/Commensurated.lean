@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.Algebra.Group.Defs
 public import TauCeti.Algebra.GroupAction.DiagonalOrbits
-public import TauCeti.NumberTheory.HeckeRing.Basic
+import TauCeti.NumberTheory.HeckeRing.Basic
 public import TauCeti.NumberTheory.HeckeRing.CosetSystem.Basic
 import TauCeti.Algebra.Group.Subgroup.Conjugates
 import TauCeti.GroupTheory.Commensurable

@@ -9,6 +9,7 @@ public import Mathlib.LinearAlgebra.Matrix.Trace
 public import TauCeti.LinearAlgebra.Matrix.Averaging
 public import TauCeti.RingTheory.Idempotents.Primitive.Basic
 import TauCeti.LinearAlgebra.Trace.Idempotent
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Idempotent matrices of trace one are primitive

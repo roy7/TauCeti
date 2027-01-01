@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Subrepresentation
-public import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
+import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
-public import TauCeti.Geometry.Lie.FundamentalVectorField.Linearization
+import TauCeti.Geometry.Lie.FundamentalVectorField.Linearization
 
 import TauCeti.Analysis.Calculus.Deriv.OperatorCurve
 import TauCeti.RepresentationTheory.Subrepresentation
+public import TauCeti.Geometry.Lie.FundamentalVectorField
 
 /-!
 # The linearized action of the isotropy algebra

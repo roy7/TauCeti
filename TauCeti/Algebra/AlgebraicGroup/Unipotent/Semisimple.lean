@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.FiniteType
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Semisimple
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Semisimple
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Basic
 public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Augmentation
-public import TauCeti.LinearAlgebra.GeneralLinearGroup.Basic
-public import TauCeti.RingTheory.FiniteType.PointSeparation
+import TauCeti.LinearAlgebra.GeneralLinearGroup.Basic
+import TauCeti.RingTheory.FiniteType.PointSeparation
 import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.PointFaithful
+public import TauCeti.Algebra.AlgebraicGroup.Representation.GeometricSemisimplePoint
+import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Naturality
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Semisimple unipotent affine groups are trivial

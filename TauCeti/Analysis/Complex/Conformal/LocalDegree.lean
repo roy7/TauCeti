@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Rouche
-public import TauCeti.Analysis.Complex.IsolatedZero
+import TauCeti.Analysis.Complex.Conformal.Rouche
+import TauCeti.Analysis.Complex.IsolatedZero
 import Mathlib.Data.Set.Card.Arithmetic
 import TauCeti.Analysis.Analytic.IsolatedCriticalPoints
+import TauCeti.Analysis.Analytic.Order
+public import Mathlib.Analysis.Analytic.Order
+import Mathlib.Analysis.Complex.CauchyIntegral
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The open-mapping degree

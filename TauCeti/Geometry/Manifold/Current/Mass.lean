@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Current.TestForm
-public import TauCeti.Geometry.Manifold.DifferentialForm.Comass
+import TauCeti.Geometry.Manifold.DifferentialForm.Comass
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Support
 public import Mathlib.Analysis.Normed.Operator.NormedSpace
 public import Mathlib.Topology.Instances.ENNReal.Lemmas
 public import Mathlib.Topology.VectorBundle.Riemannian
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.Riemannian.FormMetric
+import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 
 /-!
 # Mass of currents on a Riemannian manifold

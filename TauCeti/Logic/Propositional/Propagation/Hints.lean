@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Logic.Propositional.Propagation.Resolution
+import TauCeti.Logic.Propositional.Propagation.Resolution
 public import TauCeti.Logic.Propositional.ReverseUnitPropagation
+public import TauCeti.Logic.Propositional.Propagation.Basic
 
 /-!
 # Ordered hints for reverse unit propagation

@@ -6,17 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Deriv.MeanValue
-public import TauCeti.Analysis.Calculus.Splice
-public import TauCeti.Analysis.Calculus.MeanValue
+import TauCeti.Analysis.Calculus.Splice
+import TauCeti.Analysis.Calculus.MeanValue
 public import Mathlib.Analysis.Normed.Module.HahnBanach
-public import TauCeti.Analysis.Normed.Operator.Mul
-public import TauCeti.Geometry.Manifold.Immersion.Differential
-public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Analysis.Normed.Operator.Mul
+import TauCeti.Geometry.Manifold.Immersion.Differential
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
 public import TauCeti.Geometry.Manifold.SmoothIsotopy.Basic
-public import TauCeti.Topology.Circle.Arc
+import TauCeti.Topology.Circle.Arc
 public import Mathlib.Geometry.Manifold.Algebra.SMul
+import Mathlib.Geometry.Manifold.Instances.Icc
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+import TauCeti.Geometry.Manifold.Immersion.Basic
 
 /-!
 # Straightening a circle embedding near a point

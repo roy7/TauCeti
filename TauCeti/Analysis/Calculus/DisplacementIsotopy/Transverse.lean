@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DisplacementIsotopy.FlowBox
-public import TauCeti.Geometry.Manifold.Diffeomorph.GraphCutoff.Transverse
+import TauCeti.Analysis.Calculus.DisplacementIsotopy.FlowBox
+import TauCeti.Geometry.Manifold.Diffeomorph.GraphCutoff.Transverse
 import Mathlib.Geometry.Manifold.PartitionOfUnity
+import TauCeti.Dynamics.Flow.Variational
+public import TauCeti.Dynamics.Flow.TimeDependent
+public import Mathlib.Geometry.Manifold.Diffeomorph
 
 /-!
 # Steering the exit trace of a slab into transverse position

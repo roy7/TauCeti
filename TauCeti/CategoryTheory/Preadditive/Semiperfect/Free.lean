@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Linear.Free
+import TauCeti.CategoryTheory.Linear.Free
 public import TauCeti.CategoryTheory.Preadditive.Semiperfect
+import TauCeti.RingTheory.Idempotents.Semiperfect
+public import Mathlib.Algebra.Category.ModuleCat.Adjunctions
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Semiperfectness of the linearization of a thin category

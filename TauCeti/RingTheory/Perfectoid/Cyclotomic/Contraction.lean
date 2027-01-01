@@ -11,6 +11,9 @@ public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.Basic
 import Mathlib.Algebra.Polynomial.Monic
 import Mathlib.RingTheory.Ideal.Maps
 import Mathlib.Tactic.Ring
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Frobenius contraction and cyclotomic divisor clearing

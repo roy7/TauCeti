@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.BottPeriodicity
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Scaling
-public import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
-public import TauCeti.LinearAlgebra.Matrix.Adjugate.FinTwo
-public import TauCeti.RingTheory.TensorProduct.Pi
+import TauCeti.LinearAlgebra.CliffordAlgebra.BottPeriodicity
+import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Scaling
+import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
+import TauCeti.LinearAlgebra.Matrix.Adjugate.FinTwo
+import TauCeti.RingTheory.TensorProduct.Pi
+public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Basic
 
 /-!
 # The split four-dimensional real even Clifford algebra

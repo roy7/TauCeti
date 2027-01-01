@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Symplectic.Manifold.Moser.Path
 public import TauCeti.Geometry.Manifold.DeRham.Harmonic.Family
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Moser isotopy of cohomologous forms, with the coexact primitives

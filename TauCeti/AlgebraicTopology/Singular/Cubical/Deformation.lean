@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Homotopy
+import TauCeti.Algebra.Homology.Homotopy
 public import TauCeti.AlgebraicTopology.Singular.Cubical.ChainComplex
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Prism
+public import Mathlib.Algebra.Homology.Homotopy
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Deformations of singular cubes and the chain homotopies they induce

@@ -11,6 +11,10 @@ public import TauCeti.Topology.Stratification.Conical
 import Mathlib.Analysis.InnerProductSpace.EuclideanDist
 import TauCeti.Geometry.Manifold.GroupAction.Slice.OrbitType.LocallyFinite
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Cone.Global
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.ConnectedComponents
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The decomposition of the singular reduced space by orbit types

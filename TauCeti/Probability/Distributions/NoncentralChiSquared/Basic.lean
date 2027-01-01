@@ -5,8 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.ChiSquared.Support
-public import TauCeti.Probability.Distributions.Poisson.Measurability
+import TauCeti.Probability.Distributions.ChiSquared.Support
+import TauCeti.Probability.Distributions.Poisson.Measurability
+public import Mathlib.Probability.Distributions.Poisson.Basic
+public import TauCeti.Probability.Distributions.ChiSquared.Basic
+public import Mathlib.MeasureTheory.Measure.Support
+import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 /-!
 # Noncentral chi-squared laws as Poisson mixtures

@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.TemperleyLieb.Category.Kauffman.Balanced
 public import TauCeti.CategoryTheory.Monoidal.Braided.Ribbon.Basic
 import TauCeti.CategoryTheory.Monoidal.Braided.Balanced.SelfDualTwist
+import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
 
 /-!
 # The Temperley–Lieb category is ribbon

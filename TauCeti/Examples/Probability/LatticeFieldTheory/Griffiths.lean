@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.Probability.LatticeFieldTheory.IsingBlock
-public import TauCeti.Probability.LatticeFieldTheory.Griffiths
-public import TauCeti.Probability.LatticeFieldTheory.SingleSite
+import TauCeti.Examples.Probability.LatticeFieldTheory.IsingBlock
+import TauCeti.Probability.LatticeFieldTheory.Griffiths
+import TauCeti.Probability.LatticeFieldTheory.SingleSite
 
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
+import TauCeti.Probability.LatticeFieldTheory.Ising.Basic
+public import TauCeti.Probability.LatticeFieldTheory.GibbsMeasure
+public import TauCeti.Probability.Distributions.Rademacher.Basic
 
 /-!
 # Griffiths' inequalities on two Ising spins, and their hypotheses

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.HasseDerivBound
+import TauCeti.Analysis.Polynomial.HasseDerivBound
 public import TauCeti.LinearAlgebra.Matrix.ConfluentVandermonde
+public import Mathlib.Analysis.Normed.Ring.Basic
 
 /-!
 # Entry bounds for confluent Vandermonde matrices

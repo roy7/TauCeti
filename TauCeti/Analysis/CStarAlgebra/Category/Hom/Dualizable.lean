@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Category.Dimension
-import TauCeti.Analysis.CStarAlgebra.Category.Closure
+public import TauCeti.Analysis.CStarAlgebra.Category.Closure
 import TauCeti.Analysis.CStarAlgebra.Category.Hom.Inner
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Rank
 import TauCeti.CategoryTheory.Dagger.Isometry
+import TauCeti.Analysis.CStarAlgebra.Category.Monoidal.Basic
 
 /-!
 # Finite-dimensional Hom spaces in C*-tensor categories

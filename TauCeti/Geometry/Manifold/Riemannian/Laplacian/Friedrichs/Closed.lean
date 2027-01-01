@@ -8,12 +8,15 @@ module
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Complexification
 public import TauCeti.Geometry.Manifold.Riemannian.Laplacian.Friedrichs.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Laplacian
-public import TauCeti.LinearAlgebra.LinearPMap.Conj
+import TauCeti.LinearAlgebra.LinearPMap.Conj
 public import TauCeti.MeasureTheory.Function.Lp.Complexification
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Friedrichs.Transport
 import TauCeti.Geometry.Manifold.Algebra.ComplexSmoothFunctions
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.Lp.Operator.Complexification
+import TauCeti.MeasureTheory.Function.Lp.RCLike
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Friedrichs Laplacian of a closed manifold

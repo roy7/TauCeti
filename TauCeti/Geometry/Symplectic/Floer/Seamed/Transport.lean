@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.CylinderAction
+import TauCeti.Geometry.Symplectic.Floer.CylinderAction
 public import TauCeti.Geometry.Symplectic.Floer.Seamed.Action
 import TauCeti.AlgebraicTopology.UniversalCover.Classification.Existence
 import TauCeti.AlgebraicTopology.UniversalCover.Deck.Fiber.Monodromy
 import TauCeti.Geometry.Symplectic.Floer.Continuation.Homotopy
 import TauCeti.Geometry.Symplectic.Floer.Continuation.Manifold
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+public import TauCeti.Geometry.Symplectic.Floer.Continuation
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Transport along seamed strips and the energy identity on the reference-cylinder cover

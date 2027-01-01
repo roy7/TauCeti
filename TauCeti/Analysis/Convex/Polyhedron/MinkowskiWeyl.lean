@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Polyhedron.Homogenization
+import TauCeti.Analysis.Convex.Polyhedron.Homogenization
 -- Proof-only: compactness of the convex hull of a finite set, continuity of linear functionals
 -- in finite dimension, the cone form of the Minkowski–Weyl theorem, and slices of finitely
 -- generated cones.
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.Geometry.Convex.Cone.MinkowskiWeyl
 import TauCeti.Geometry.Convex.Cone.Slice
+public import TauCeti.Analysis.Convex.Polyhedron.Basic
+public import Mathlib.Geometry.Convex.Cone.Pointed
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # The Minkowski–Weyl theorem for convex polyhedra

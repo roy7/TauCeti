@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Combinatorics.Network.Decomposition
 public import TauCeti.Combinatorics.Network.Menger.Reduction.Vertex.Capacity
-public import TauCeti.Combinatorics.Network.MixedCapacity
-public import TauCeti.Combinatorics.Network.Path.Family
-public import TauCeti.Combinatorics.Network.VertexSplitting.Traffic
+import TauCeti.Combinatorics.Network.MixedCapacity
+import TauCeti.Combinatorics.Network.Path.Family
+import TauCeti.Combinatorics.Network.VertexSplitting.Traffic
+public import TauCeti.Combinatorics.Network.VertexSplitting.Basic
+import TauCeti.Combinatorics.Network.AugmentingPath
 
 /-!
 # The split-network reduction for local vertex Menger

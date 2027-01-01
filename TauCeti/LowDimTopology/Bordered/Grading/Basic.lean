@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Matrix.Grading
 public import TauCeti.LowDimTopology.Bordered.TypeD
 public import TauCeti.Topology.Covering.BalancedProduct.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Gradings of type `D` structures and of box tensor products

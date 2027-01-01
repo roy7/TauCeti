@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.WeightedEval.Mul
+import TauCeti.RingTheory.Huber.WeightedEval.Mul
 public import Mathlib.Analysis.Normed.Ring.InfiniteSum
+public import TauCeti.RingTheory.Huber.WeightedEval.Map
 
 /-!
 # Absolutely convergent evaluation of multivariate power series

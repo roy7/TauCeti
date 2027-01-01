@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Blowup.Tower.RegularPoint
-public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
 import TauCeti.AlgebraicGeometry.Birational.Irreducible
 import TauCeti.AlgebraicGeometry.Blowup.Tower.Valuation
 import TauCeti.AlgebraicGeometry.Morphisms.Dominant
@@ -17,6 +17,10 @@ import TauCeti.AlgebraicGeometry.Morphisms.Modification.FunctionField
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.IsoLocus
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.Scheme.Normal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Modifications of regular surfaces are dominated by point blowups

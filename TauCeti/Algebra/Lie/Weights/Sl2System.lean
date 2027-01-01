@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Weights.Basic
+import TauCeti.Algebra.Lie.Weights.Basic
+public import Mathlib.Algebra.Lie.Weights.Killing
 
 /-!
 # Root vectors normalised against the coroots

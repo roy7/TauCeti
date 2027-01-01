@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.Lattice.SpecialLinearTwo.Basic
+import TauCeti.MeasureTheory.Group.Lattice.SpecialLinearTwo.Basic
+import TauCeti.MeasureTheory.Group.FundamentalDomain.Discrete
+public import TauCeti.MeasureTheory.Measure.Haar.Matrix.SpecialLinearTwo
+import TauCeti.NumberTheory.Modular
+import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+public import Mathlib.MeasureTheory.Group.FundamentalDomain
 
 /-!
 # The covolume of `SL(2, ℤ)` in `SL(2, ℝ)`

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.PrimeCounting
-public import TauCeti.NumberTheory.DirichletCharacter.Even
+import TauCeti.NumberTheory.DirichletCharacter.Even
+public import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
 
 /-!
 # Sums over even prime twists

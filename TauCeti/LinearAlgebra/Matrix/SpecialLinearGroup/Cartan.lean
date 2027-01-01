@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Cartan.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Cartan.Basic
+import TauCeti.Analysis.Matrix.SingularValues
+public import Mathlib.Analysis.RCLike.Basic
+public import Mathlib.LinearAlgebra.UnitaryGroup
 
 /-!
 # The KAK decomposition of the real and complex special linear groups

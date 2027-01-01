@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.MovingEnds
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.MovingEnds
 import TauCeti.Geometry.Symplectic.Complex.Line
 import TauCeti.Topology.Separation.Basic
 import TauCeti.Topology.Instances.Real.Periodic
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Normalizing the Hamiltonians of a sphere with moving input ends

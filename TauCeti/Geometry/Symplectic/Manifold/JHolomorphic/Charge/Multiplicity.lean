@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Symplectic.Manifold.ZeroCharge
 import TauCeti.Analysis.Complex.UnitDisc.ProperExtension
 import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.TubeChart
 import TauCeti.LinearAlgebra.Complex.Module
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The multiplicity of a positive cohomology assignment along a curve

@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Analysis.Calculus.ContDiff.Prod
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Pregluing.DetLine
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Pregluing.DetLine
 import TauCeti.Algebra.Ring.Periodic
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.DetLine
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Gluing
 
 /-!
 # The determinant line along the associativity family pre-glued at its output end

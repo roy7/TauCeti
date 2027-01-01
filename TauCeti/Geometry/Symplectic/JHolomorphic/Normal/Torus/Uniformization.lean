@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Translation
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Translation
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.TwistSign
 import TauCeti.Analysis.Complex.Coordinates
 import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Trivial.Quotient
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.LocalDiffeomorph
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The labels of a torus do not depend on its uniformization

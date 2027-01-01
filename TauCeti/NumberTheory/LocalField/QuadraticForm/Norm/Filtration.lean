@@ -7,10 +7,16 @@ module
 
 public import TauCeti.NumberTheory.HilbertSymbol.Norm.Subgroup
 public import TauCeti.NumberTheory.LocalField.QuadraticForm.Defect.Basic
-public import TauCeti.NumberTheory.LocalField.Squares
+import TauCeti.NumberTheory.LocalField.Squares
 
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Index
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Ramification.Dictionary
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Deep units are quadratic norms

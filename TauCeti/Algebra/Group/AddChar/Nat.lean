@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Group.AddChar
 public import Mathlib.Algebra.Group.Finsupp
-public import TauCeti.Algebra.Group.FreeCommMonoidCharacter
+import TauCeti.Algebra.Group.FreeCommMonoidCharacter
 import Mathlib.Algebra.Group.Nat.Hom
 import TauCeti.Data.Finsupp.Multiset
 

@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Index
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Index
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.MeasureTheory.Function.LpSeminorm.Tendsto
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Recentring
+import TauCeti.Analysis.Fredholm.ContinuousFamily
 
 /-!
 # The index is constant along the input-exchange family

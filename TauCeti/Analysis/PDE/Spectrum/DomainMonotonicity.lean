@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.PDE.Spectrum.Basic
 public import TauCeti.Analysis.PDE.EnergyForm.Restriction
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Domain monotonicity of the first Dirichlet eigenvalue

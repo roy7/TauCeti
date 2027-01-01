@@ -19,6 +19,9 @@ import TauCeti.RingTheory.Perfectoid.Chart.Existence
 import TauCeti.RingTheory.Perfectoid.Integral.AbsolutelyIntegrallyClosed
 import TauCeti.RingTheory.Perfectoid.Padic
 import TauCeti.RingTheory.Perfectoid.Untilt
+import TauCeti.NumberTheory.Padics.Complex.PreTilt.Basic
+import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
 
 /-!
 # Tame Kummer charts

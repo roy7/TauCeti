@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.GaugeModuli.RelationModel.GenusOne
+import TauCeti.Geometry.Symplectic.GaugeModuli.RelationModel.GenusOne
 import TauCeti.GroupTheory.GroupAction.ConjAct
 import TauCeti.Topology.Algebra.GroupAction.Quotient
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SimplyConnected
+public import TauCeti.Geometry.Symplectic.GaugeModuli.RelationModel.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.UnitaryGroup
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The one-handle model of the twisted `SU(r)` representation model

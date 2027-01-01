@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Independence.ConvolutionPower
+import TauCeti.Probability.Independence.ConvolutionPower
 import Mathlib.Order.SuccPred.IntervalSucc
 import TauCeti.MeasureTheory.Measure.Prod
 import TauCeti.MeasureTheory.Measure.ProductKernel
@@ -13,6 +13,9 @@ import TauCeti.Probability.Independence.DisjointBlocks
 import TauCeti.Probability.Independence.InfinitePi
 import TauCeti.Probability.Kernel.OfFunOfCountable
 import TauCeti.Probability.ProductMeasure
+public import Mathlib.Probability.ProductMeasure
+public import TauCeti.MeasureTheory.Group.Convolution.Power
+public import Mathlib.Probability.HasLaw
 
 /-!
 # Sums of independent variables over blocks of indices

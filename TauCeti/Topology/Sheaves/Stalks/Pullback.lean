@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Sheaves.Functors
-public import TauCeti.Topology.Sheaves.Stalks
+import TauCeti.Topology.Sheaves.Stalks
+public import Mathlib.Topology.Sheaves.Stalks
 
 /-!
 # Stalks of inverse images of sheaves

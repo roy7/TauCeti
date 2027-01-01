@@ -10,7 +10,7 @@ public import Mathlib.RingTheory.Noetherian.Defs
 public import TauCeti.Algebra.AlgebraicGroup.CrossedCocycle.DeterminesStabilizer
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Comodule.Action
 public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Basic
-public import TauCeti.GroupTheory.CrossedCocycle.FreeGroup.Coaction
+import TauCeti.GroupTheory.CrossedCocycle.FreeGroup.Coaction
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.FiniteType
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
@@ -21,6 +21,7 @@ import TauCeti.CategoryTheory.Yoneda.Cofan
 import TauCeti.GroupTheory.CrossedCocycle.FinitePresentation
 import TauCeti.GroupTheory.CrossedCocycle.Restriction.CoordinateRing
 import TauCeti.GroupTheory.FreeGroup.Basic
+public import TauCeti.GroupTheory.CrossedCocycle.FreeGroup.Functor
 
 /-!
 # Closed gauge orbits of crossed cocycles and of tuples

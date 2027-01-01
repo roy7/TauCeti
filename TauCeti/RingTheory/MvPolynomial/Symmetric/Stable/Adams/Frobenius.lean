@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Adams.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Monomial
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Monomial
 import TauCeti.RingTheory.MvPolynomial.Expand
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The Adams operations lift Frobenius

@@ -9,9 +9,14 @@ public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
 public import Mathlib.Data.Int.Order.Units
 public import TauCeti.CategoryTheory.Dagger.Monoidal.Basic
-public import TauCeti.CategoryTheory.Monoidal.Preadditive
-public import TauCeti.CategoryTheory.Preadditive.Schur
+import TauCeti.CategoryTheory.Monoidal.Preadditive
+import TauCeti.CategoryTheory.Preadditive.Schur
 import TauCeti.CategoryTheory.Monoidal.Rigid.Simple
+import TauCeti.CategoryTheory.Monoidal.Rigid.Mate
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
+public import Mathlib.CategoryTheory.Simple
+public import Mathlib.CategoryTheory.Monoidal.Linear
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Signed self-dual cups

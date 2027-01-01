@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Dual.Basis
-public import TauCeti.Algebra.PositiveDegrees.FinitelyGenerated
+import TauCeti.Algebra.PositiveDegrees.FinitelyGenerated
 public import TauCeti.Geometry.ScatteringDiagram.SkewLattice.Ray
 
 import TauCeti.Algebra.PositiveDegrees.Basis
 import TauCeti.LinearAlgebra.Basis.SMul
+public import TauCeti.Algebra.PositiveDegrees.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Adapted bases of a skew lattice datum

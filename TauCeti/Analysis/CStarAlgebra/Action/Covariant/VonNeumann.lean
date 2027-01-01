@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Basic
-public import TauCeti.Analysis.VonNeumannAlgebra.Adjoin
+import TauCeti.Analysis.VonNeumannAlgebra.Adjoin
 import TauCeti.Analysis.VonNeumannAlgebra.SpatialAction
 import TauCeti.RepresentationTheory.Continuous.Unitary.Hom
+public import Mathlib.Analysis.VonNeumannAlgebra.Basic
 
 /-!
 # The von Neumann algebra of a covariant representation and the implemented action

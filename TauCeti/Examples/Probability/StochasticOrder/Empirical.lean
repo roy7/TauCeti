@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.StochasticOrder.Empirical
+import TauCeti.Probability.StochasticOrder.Empirical
+public import TauCeti.Probability.StochasticOrder.Lorenz
+public import TauCeti.Probability.Process.EmpiricalMeasure
+public import TauCeti.Algebra.Order.BigOperators.Majorization
 
 /-!
 # Checks for the convex and Lorenz orders of empirical laws

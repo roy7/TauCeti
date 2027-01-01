@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.EtaleChart.PointMap
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.EtaleChart.Prod
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.EtaleChart.Prod
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.OffPoints
 
 /-!

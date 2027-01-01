@@ -8,11 +8,12 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Over
 public import TauCeti.Algebra.HopfAlgebra.SymmetricAlgebra.Basic
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.GeneralLinear
-public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.IntegralModel
+import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.IntegralModel
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Reductive.Over
 import TauCeti.Algebra.AlgebraicGroup.PseudoReductive.Basic
 import TauCeti.Algebra.AlgebraicGroup.Reductive.SpreadingOut
 import TauCeti.RingTheory.DedekindDomain.SInteger.FiniteSupport
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Reductive integral models

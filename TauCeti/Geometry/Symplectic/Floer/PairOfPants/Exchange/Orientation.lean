@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Homotopy
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Invariance
+import TauCeti.Analysis.Fredholm.DeterminantLine.Homotopy
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Invariance
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+public import TauCeti.Geometry.Symplectic.Floer.Continuation.Path
+public import TauCeti.Analysis.Fredholm.DeterminantLine.Transport
 
 /-!
 # Orientation transport for the operator with a recentred output end along paths of data and maps

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Resolvent.SelfConsistency
-public import TauCeti.Probability.Distributions.Semicircle.ResolventTransform
+import TauCeti.Probability.Distributions.Semicircle.ResolventTransform
+public import TauCeti.Probability.Distributions.Semicircle.LocationScale
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
 
 /-!
 # Deterministic semicircle comparison for Hermitian resolvents

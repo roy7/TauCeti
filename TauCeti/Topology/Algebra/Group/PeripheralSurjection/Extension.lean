@@ -8,8 +8,9 @@ module
 public import TauCeti.Algebra.Group.End
 public import TauCeti.GroupTheory.GroupAction.PeripheralSurjection.Extension
 public import TauCeti.Topology.Algebra.Group.PeripheralSurjection.Basic
-public import TauCeti.Topology.LocallyConstant.Compact
+import TauCeti.Topology.LocallyConstant.Compact
 import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
+public import Mathlib.Topology.LocallyConstant.Basic
 
 /-!
 # Extending the action on continuous peripheral surjections

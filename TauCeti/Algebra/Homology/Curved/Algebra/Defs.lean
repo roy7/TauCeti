@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Lie.OfAssociative
 public import TauCeti.Algebra.Homology.DG.Algebra.Defs
 import TauCeti.Algebra.Module.GradedModule.Internal
+import TauCeti.RingTheory.GradedAlgebra.SignedDerivation.Basic
 
 /-!
 # Curved differential graded algebras

@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Log.ProdPowDvd
-public import TauCeti.NumberTheory.NumberField.Quadratic.EmbeddingBound
-public import TauCeti.NumberTheory.NumberField.Quadratic.Model
-public import TauCeti.NumberTheory.NumberField.RingOfIntegers.Norm
-public import TauCeti.RingTheory.NormTrace.Prod
+import TauCeti.Analysis.SpecialFunctions.Log.ProdPowDvd
+import TauCeti.NumberTheory.NumberField.Quadratic.EmbeddingBound
+import TauCeti.NumberTheory.NumberField.Quadratic.Model
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.Norm
+import TauCeti.RingTheory.NormTrace.Prod
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.NormNum.RealSqrt
 import Mathlib.Tactic.Ring
+public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Norms, embeddings and prime-power divisibility

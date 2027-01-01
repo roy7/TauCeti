@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded.Restrict
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded.Restrict
 public import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA.Hom
 public import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA.Tensor.Basic
 import TauCeti.LowDimTopology.Bordered.TypeA.Invariance
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homotopy invariance of `M ⊠_I P` in the type `A` module

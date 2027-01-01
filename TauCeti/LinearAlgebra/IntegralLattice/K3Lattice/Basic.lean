@@ -8,6 +8,9 @@ module
 public import TauCeti.LinearAlgebra.IntegralLattice.Enriques.NumericalLattice
 public import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Graph
 public import TauCeti.LinearAlgebra.IntegralLattice.PrimitiveEmbedding
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The K3 lattice and its Enriques involution

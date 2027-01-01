@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.MultivariateHypergeometric.Aggregation
+import TauCeti.Probability.Distributions.MultivariateHypergeometric.Aggregation
 public import TauCeti.Probability.Distributions.Multinomial.Basic
 public import TauCeti.Probability.Moments.Covariance.Basic
+import TauCeti.Probability.Distributions.MultivariateHypergeometric.Marginal
+public import TauCeti.Probability.Distributions.MultivariateHypergeometric.Basic
 
 /-!
 # Moments of the multivariate hypergeometric distribution

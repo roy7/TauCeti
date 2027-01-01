@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
-public import TauCeti.CategoryTheory.Exact.Functor
-public import TauCeti.Examples.CategoryTheory.Exact.AlmostSplit
+import TauCeti.CategoryTheory.Exact.Functor
+import TauCeti.Examples.CategoryTheory.Exact.AlmostSplit
 import TauCeti.Algebra.DualNumber.Basic
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
+import TauCeti.Algebra.Category.FGModuleCat.Residue.AlmostSplit
+public import TauCeti.Algebra.Category.FGModuleCat.Residue.Basic
+public import Mathlib.Algebra.DualNumber
 
 /-!
 # The split and the canonical exact structures on `k[ε]`-modules differ

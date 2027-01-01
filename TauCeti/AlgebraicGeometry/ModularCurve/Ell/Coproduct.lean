@@ -7,8 +7,11 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Coproduct
 public import TauCeti.AlgebraicGeometry.ModularCurve.Ell
-public import TauCeti.AlgebraicGeometry.Sites.Big.DisjointCover
+import TauCeti.AlgebraicGeometry.Sites.Big.DisjointCover
 import TauCeti.AlgebraicGeometry.Limits.Coproduct.Basic
+public import TauCeti.AlgebraicGeometry.Limits.Coproduct.Over
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Coproducts in the category `Ell/B`

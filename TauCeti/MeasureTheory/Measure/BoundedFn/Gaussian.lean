@@ -13,6 +13,7 @@ import TauCeti.MeasureTheory.Measure.BoundedFn.Tight
 import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Distributions.Gaussian.Cdf
 import TauCeti.Probability.Distributions.Gaussian.Moments
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Intrinsic semimetrics and sample-path continuity for tight Gaussian laws on `ℓ^∞(T)`

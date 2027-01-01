@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.Basic
-public import TauCeti.Geometry.Diffeomorphism.Group
+import TauCeti.Geometry.Diffeomorphism.Group
 public import Mathlib.Geometry.Manifold.Instances.Icc
 public import Mathlib.Algebra.Order.Floor.Ring
 import TauCeti.Geometry.Manifold.Instances.Icc.Boundary
@@ -15,7 +15,7 @@ import TauCeti.Analysis.Calculus.InverseFunctionTheorem.DomRestrict
 import Mathlib.Geometry.Manifold.Algebra.LieGroup
 import Mathlib.Algebra.Order.Round
 import TauCeti.Analysis.Calculus.ContDiff.Prod
-public import TauCeti.Geometry.Symplectic.Annulus.Segment.Normalization
+import TauCeti.Geometry.Symplectic.Annulus.Segment.Normalization
 
 /-!
 # Diffeomorphisms of the unit square and deck-equivariant maps of the strip

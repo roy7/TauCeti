@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Filtration.AdaptedBasis
 public import TauCeti.Algebra.Lie.Heisenberg.Basic
+import TauCeti.Algebra.Lie.LowerCentralSeries
 
 /-!
 # The standard basis of the Heisenberg Lie algebra is adapted and nesting

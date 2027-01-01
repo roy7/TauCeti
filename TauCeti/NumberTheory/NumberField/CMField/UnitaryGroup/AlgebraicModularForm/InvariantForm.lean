@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm
-public import TauCeti.RepresentationTheory.Coinduced.Pairing
+import TauCeti.RepresentationTheory.Coinduced.Pairing
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.DefiniteQuotient
+public import TauCeti.GroupTheory.DoubleCoset.ClassSum
+public import TauCeti.RepresentationTheory.InvariantForm.Hermitian
 
 /-!
 # An invariant inner product on algebraic modular forms

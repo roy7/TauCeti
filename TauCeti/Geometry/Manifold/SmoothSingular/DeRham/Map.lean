@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Field
-public import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Equiv
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Field
+import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Equiv
+public import TauCeti.Geometry.Manifold.DeRham.Map
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Maps on de Rham cohomology and on real singular homology

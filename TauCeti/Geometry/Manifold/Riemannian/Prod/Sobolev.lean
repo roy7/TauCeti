@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Variational.TensorProduct
-public import TauCeti.Geometry.Manifold.Riemannian.Prod.Eigenbasis
+import TauCeti.Analysis.InnerProductSpace.Variational.TensorProduct
+import TauCeti.Geometry.Manifold.Riemannian.Prod.Eigenbasis
 public import TauCeti.Geometry.Manifold.Riemannian.Prod.L2
 import TauCeti.Topology.Algebra.InfiniteSum.Real
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Eigenbasis
+public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.H1
+public import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
 
 /-!
 # The Sobolev space `H¹` of a closed product as an intersection of tensor products

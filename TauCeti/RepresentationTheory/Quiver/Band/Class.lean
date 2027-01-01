@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Band.Basic
+import TauCeti.Combinatorics.Quiver.Symmetric
 
 /-!
 # Band words up to rotation and inversion

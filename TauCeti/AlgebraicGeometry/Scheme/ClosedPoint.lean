@@ -10,7 +10,7 @@ public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 public import Mathlib.AlgebraicGeometry.ResidueField
 public import Mathlib.AlgebraicGeometry.Stalk
 public import Mathlib.GroupTheory.Torsion
-public import TauCeti.AlgebraicGeometry.ResidueDegree
+import TauCeti.AlgebraicGeometry.ResidueDegree
 import Mathlib.RingTheory.Algebraic.Integral
 import TauCeti.AlgebraicGeometry.Scheme.Stalk.Basic
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic

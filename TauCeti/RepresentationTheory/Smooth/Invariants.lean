@@ -7,7 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Preadditive.LeftExact
 public import Mathlib.RepresentationTheory.Invariants
-public import TauCeti.RepresentationTheory.Smooth.Abelian
+import TauCeti.RepresentationTheory.Smooth.Abelian
+public import TauCeti.RepresentationTheory.Smooth.Category
 
 /-!
 # Invariants of smooth representations under subgroups

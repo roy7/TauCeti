@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.PDE.HeatKernel.CauchyPotential
 public import Mathlib.Topology.ContinuousMap.Bounded.Normed
+import TauCeti.Analysis.PDE.HeatKernel.HeatEquation
+import TauCeti.Analysis.Convolution.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Heat regularization of bounded continuous data

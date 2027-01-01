@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.SymplecticOLattice.Basic
 public import TauCeti.RingTheory.IntegralOrder.Star.Order
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Change of order for symplectic lattices

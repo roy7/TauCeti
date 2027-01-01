@@ -8,7 +8,7 @@ module
 public import Mathlib.RepresentationTheory.Subrepresentation
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
-public import TauCeti.Geometry.Lie.Subgroup.Commutative
+import TauCeti.Geometry.Lie.Subgroup.Commutative
 public import TauCeti.Topology.Algebra.Group.Connected
 import Mathlib.GroupTheory.Commutator.Basic
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Formula
@@ -17,6 +17,9 @@ import TauCeti.Geometry.Lie.Exponential.Generation
 import TauCeti.Geometry.Lie.Subgroup.Embedded
 import TauCeti.RepresentationTheory.Continuous.Basic
 import TauCeti.Topology.Algebra.Group.Subgroup
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+import TauCeti.Topology.Algebra.Group.Basic
+public import Mathlib.RepresentationTheory.Invariants
 
 /-!
 # The centre of a Lie group and its Lie algebra

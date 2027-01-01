@@ -11,6 +11,7 @@ import Mathlib.LinearAlgebra.Lagrange
 import TauCeti.Analysis.Matrix.Exponential.Spectrum
 import TauCeti.Analysis.Matrix.Spectrum
 import TauCeti.LinearAlgebra.Matrix.EntrywiseSMul
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Mostow's lemma on positive conjugations

@@ -9,6 +9,8 @@ public import TauCeti.Probability.MarkovDiffusion.Semigroup
 import TauCeti.Analysis.Semigroups.Dissipative.Hilbert
 import TauCeti.Analysis.Semigroups.Generator.SemiboundedForm
 import TauCeti.Analysis.Semigroups.Generator.Smoothing
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Smoothing by the semigroup of a diffusion triple

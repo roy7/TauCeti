@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Norm
-public import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol.ResidueClass
+import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol.ResidueClass
 import TauCeti.Algebra.Order.BigOperators.Sum.Union
 import TauCeti.Data.Nat.Prime.Finset
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol
 
 /-!
 # Algebraic mean-square inequality for quadratic twists of prime-power sums

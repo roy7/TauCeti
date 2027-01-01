@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.Connected
-public import TauCeti.Algebra.AlgebraicGroup.Reductive.StandardComodule
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Stabilizer.Subgroup
-public import TauCeti.Geometry.Hodge.MumfordTate.Stabilizer
-public import TauCeti.Geometry.Hodge.Orthogonal
+import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.Connected
+import TauCeti.Algebra.AlgebraicGroup.Reductive.StandardComodule
+import TauCeti.Algebra.AlgebraicGroup.Representation.Stabilizer.Subgroup
+import TauCeti.Geometry.Hodge.MumfordTate.Stabilizer
+import TauCeti.Geometry.Hodge.Orthogonal
+public import TauCeti.Geometry.Hodge.MumfordTate.Basic
+import TauCeti.Algebra.AlgebraicGroup.Reductive.CompleteReducibility
+public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Reductivity of the Mumford–Tate group of a polarizable Hodge structure

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Lagrangian.Inertia.Leray
+import TauCeti.Geometry.Symplectic.Lagrangian.Inertia.Leray
 import TauCeti.LinearAlgebra.Dimension.Prod
+public import TauCeti.Geometry.Symplectic.Lagrangian.Inertia.Index
+public import TauCeti.LinearAlgebra.BilinearForm.Lagrangian.Leray.Basic
 
 /-!
 # Inertia index at a conormal

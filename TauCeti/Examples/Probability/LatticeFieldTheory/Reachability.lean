@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LatticeFieldTheory.Reachability.Structure
+import TauCeti.Probability.LatticeFieldTheory.Reachability.Structure
+public import TauCeti.Probability.LatticeFieldTheory.Reachability.Basic
 
 /-!
 # Examples: fields reachable from trivial spins

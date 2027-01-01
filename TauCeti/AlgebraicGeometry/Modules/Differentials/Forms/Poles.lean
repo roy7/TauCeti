@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.RationalSection
 public import TauCeti.AlgebraicGeometry.LineBundle.Class
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Basic
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
 
 /-!
 # Top forms with anticanonical pole divisor

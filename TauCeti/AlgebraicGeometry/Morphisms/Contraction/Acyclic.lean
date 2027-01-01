@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.FirstCohomology
+import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.FirstCohomology
 public import TauCeti.AlgebraicGeometry.Morphisms.Contraction.Basic
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Affine
+public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.Basic
 
 /-!
 # Contractions with vanishing first direct image

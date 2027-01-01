@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Cauchy.Basic
+import TauCeti.Probability.Distributions.Cauchy.Basic
 public import Mathlib.Topology.Instances.EReal.Lemmas
+public import Mathlib.Probability.Distributions.Cauchy
+import TauCeti.Probability.Distributions.Dirac
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.Probability.Quantile
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Quantiles of Cauchy laws

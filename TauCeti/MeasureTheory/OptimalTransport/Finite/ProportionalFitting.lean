@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Matrix.Sinkhorn.Basic
-public import TauCeti.MeasureTheory.Measure.Prod
+import TauCeti.MeasureTheory.Measure.Prod
 public import TauCeti.MeasureTheory.OptimalTransport.ProportionalFitting
 import TauCeti.MeasureTheory.Measure.Smul
 import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
 import TauCeti.MeasureTheory.OptimalTransport.ProportionalFitting.Rate
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Iterative proportional fitting on finite spaces is the Sinkhorn iteration

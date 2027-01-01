@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 public import TauCeti.Geometry.Symplectic.Rescale
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Constant rescaling of smooth symplectic forms

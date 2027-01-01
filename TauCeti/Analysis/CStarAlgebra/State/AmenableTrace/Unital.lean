@@ -9,6 +9,8 @@ public import TauCeti.Analysis.CStarAlgebra.State.AmenableTrace.Basic
 import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.NormUnitalization
 import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.TwoNormUnitalization
 import TauCeti.Analysis.Complex.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Unital approximants of amenable traces

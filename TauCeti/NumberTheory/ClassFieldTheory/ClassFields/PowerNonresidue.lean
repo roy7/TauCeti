@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RayClassField
 import TauCeti.NumberTheory.Chebotarev.Density.PowerNonresidue
 import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.Splitting
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Primes in a ray class modulo which an element is not an `n`-th power

@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.Ring.PlaceSpace.LocalPoint
+import TauCeti.Algebra.Category.Ring.PlaceSpace.LocalPoint
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Separated
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.LocallyConstantClass
-public import TauCeti.CategoryTheory.Subfunctor.Representable
-public import TauCeti.CategoryTheory.Subfunctor.Ulift
-public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed.TestRing
+import TauCeti.CategoryTheory.Subfunctor.Representable
+import TauCeti.CategoryTheory.Subfunctor.Ulift
+import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed.TestRing
 
 import Mathlib.RingTheory.LocalProperties.Basic
 import TauCeti.AlgebraicGeometry.FunctorOfPoints.BaseChange.Basic
+public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed.Splitting
+public import TauCeti.Algebra.Category.Ring.PlaceSpace
 
 /-!
 # Places finite on a subring of a residue field, and their values

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Haar.Reciprocal
+import TauCeti.Analysis.Fourier.Haar.Reciprocal
 public import TauCeti.Analysis.Fourier.Multiplier.Mihlin.WhitneyProfile
 import Mathlib.Analysis.Calculus.Deriv.Abs
 import Mathlib.Analysis.Real.Pi.Bounds
+import TauCeti.Analysis.Fourier.Haar.Fourier
+public import TauCeti.Analysis.Fourier.Haar.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Mihlin bound of the reciprocal Haar cutoff on one Whitney shape

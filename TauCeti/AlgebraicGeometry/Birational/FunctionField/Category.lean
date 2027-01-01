@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Algebra.Category.CommAlgCat.Basic
 public import TauCeti.AlgebraicGeometry.Birational.FunctionField.Determination
-public import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
-public import TauCeti.AlgebraicGeometry.Scheme.FunctionField
-public import TauCeti.RingTheory.EssentialFiniteness
+import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
+import TauCeti.AlgebraicGeometry.Scheme.FunctionField
+import TauCeti.RingTheory.EssentialFiniteness
 
 /-!
 # The function-field functor on dominant rational maps

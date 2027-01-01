@@ -12,7 +12,7 @@ public import TauCeti.Analysis.Meromorphic.Polynomial
 public import TauCeti.Analysis.Meromorphic.PrincipalPart
 import Mathlib.Analysis.Analytic.Polynomial
 import Mathlib.RingTheory.HahnSeries.Valuation
-import TauCeti.Analysis.Calculus.FormalMultilinearSeries
+public import TauCeti.Analysis.Calculus.FormalMultilinearSeries
 import TauCeti.RingTheory.LaurentSeries.Basic
 import TauCeti.RingTheory.LaurentSeries.Multiplication
 import TauCeti.RingTheory.Valuation.AddValuation

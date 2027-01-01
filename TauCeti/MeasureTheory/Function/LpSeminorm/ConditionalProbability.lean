@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
-public import TauCeti.Probability.ConditionalProbability
+import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
+import TauCeti.Probability.ConditionalProbability
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
 
 /-!
 # Localizing Lᵖ comparisons to conditional probabilities

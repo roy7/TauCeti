@@ -5,9 +5,14 @@ Authors: Codex, Claude
 -/
 module
 
-public import TauCeti.Probability.Distributions.BetaBinomial.Quantile
-public import TauCeti.Probability.Distributions.DirichletMultinomial.Aggregation
-public import TauCeti.Probability.Distributions.Dirac
+import TauCeti.Probability.Distributions.BetaBinomial.Quantile
+import TauCeti.Probability.Distributions.DirichletMultinomial.Aggregation
+import TauCeti.Probability.Distributions.Dirac
+public import TauCeti.Probability.Distributions.DirichletMultinomial.Basic
+public import TauCeti.Probability.Distributions.BetaBinomial.Basic
+import TauCeti.Algebra.Order.BigOperators.Sum.Filter
+public import TauCeti.Probability.Quantile
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Quantiles of Dirichlet-multinomial coordinates

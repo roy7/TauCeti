@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.TreeWord
+import TauCeti.Combinatorics.Tree.Plane.TreeWord
 
 /-!
 # Examples of tree words and of their circular decoding

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Frame
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Frame
 import TauCeti.Data.ZMod.Two
 import TauCeti.GroupTheory.FixedPointFree
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Monomial
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Isometry
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Normal subgroups of `Co₁` meet the monomial subgroup

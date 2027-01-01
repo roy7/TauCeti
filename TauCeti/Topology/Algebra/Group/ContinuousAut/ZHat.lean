@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
+import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Pow.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Units
+import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Units
 
 /-!
 # Continuous automorphisms of the profinite integers

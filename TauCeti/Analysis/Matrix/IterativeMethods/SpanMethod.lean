@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import TauCeti.Analysis.Matrix.IterativeMethods.ConjugateGradient
-public import TauCeti.Analysis.Matrix.SpectralMeasure.Krylov
+import TauCeti.Analysis.Matrix.SpectralMeasure.Krylov
 public import TauCeti.Analysis.Optimization.SpanMethod.Basic
 import TauCeti.Analysis.Matrix.IterativeMethods.HestenesStiefel
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Vector
+import TauCeti.Analysis.Matrix.EuclideanLin
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # First-order span methods on quadratic functions are Krylov methods

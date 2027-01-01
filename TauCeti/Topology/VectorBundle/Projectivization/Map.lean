@@ -9,7 +9,9 @@ public import TauCeti.Topology.FiberBundle.Associated.BaseMap
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Associated
 public import TauCeti.Topology.VectorBundle.Projectivization.LineClass
 public import TauCeti.Topology.VectorBundle.Projectivization.NonzeroVector
-public import TauCeti.Topology.VectorBundle.Thom.FiberwiseEquiv
+import TauCeti.Topology.VectorBundle.Thom.FiberwiseEquiv
+import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Maps of projectivizations induced by fibrewise isometries and injections

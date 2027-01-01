@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Primrec.Bitwise
+import TauCeti.Computability.Primrec.Bitwise
 public import Mathlib.Algebra.Notation.Indicator
 public import Mathlib.Data.Finset.Prod
 public import Mathlib.Data.Finset.Sum
 import TauCeti.Computability.Primrec.List
+public import TauCeti.Data.Nat.Bit.Indices.Basic
+public import Mathlib.Computability.Primrec.List
 
 /-!
 # Primitive recursive operations on binary finite-set codes

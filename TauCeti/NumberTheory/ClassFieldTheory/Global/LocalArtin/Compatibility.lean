@@ -9,6 +9,9 @@ public import TauCeti.NumberTheory.ClassFieldTheory.Global.Reciprocity
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.FinitePlace
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.InfinitePlace
 import TauCeti.NumberTheory.ClassFieldTheory.Global.CharacterCarry
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Local–global compatibility of the global Artin map

@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.PiTensorProduct.Finite
-public import TauCeti.LinearAlgebra.TensorPower.Basic
-public import TauCeti.RepresentationTheory.FDRep.Basic
-public import TauCeti.RepresentationTheory.Tensor.Pi.Basic
+import TauCeti.LinearAlgebra.TensorPower.Basic
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.Tensor.Pi.Basic
 import TauCeti.LinearAlgebra.PiTensorProduct.Basic
 import TauCeti.LinearAlgebra.PiTensorProduct.Map
 import TauCeti.LinearAlgebra.PiTensorProduct.Trace
 import TauCeti.LinearAlgebra.TensorSquare
+public import Mathlib.LinearAlgebra.TensorPower.Basic
+public import Mathlib.RepresentationTheory.Character
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Tensor powers of representations

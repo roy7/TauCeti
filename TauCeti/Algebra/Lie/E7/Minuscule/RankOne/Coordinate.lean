@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Lie.E7.Minuscule.RankOne.Basic
 public import TauCeti.Algebra.Lie.E7.Minuscule.BaseChange
 public import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.RankOne.Coordinate
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.RootSubgroup.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The algebraic rank-one action in the E₇ minuscule representation

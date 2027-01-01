@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
 public import TauCeti.Geometry.Manifold.Etale.Proper.Slice.PrincipalBundle
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.LeftAction
-public import TauCeti.Geometry.Manifold.GroupAction.LocallyFree.Connection
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.LeftAction
+import TauCeti.Geometry.Manifold.GroupAction.LocallyFree.Connection
 import TauCeti.Geometry.Manifold.Etale.Proper.Slice.InvariantForm
 import TauCeti.Geometry.Manifold.GroupAction.BasicCohomology
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection
 
 /-!
 # The connection of a slice presentation

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Change
+import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Change
 public import TauCeti.NumberTheory.NumberField.Global.Orders.Picard
 import TauCeti.Algebra.QuadraticAlgebra.Discriminant
 import Mathlib.RingTheory.Norm.Basic
+public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Proper
+import TauCeti.RingTheory.ClassGroup.Basic
+public import TauCeti.Algebra.Order.Ring.Square
 
 /-!
 # Picard classes of primitive binary quadratic forms

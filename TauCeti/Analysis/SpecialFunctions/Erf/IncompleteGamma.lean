@@ -9,6 +9,7 @@ public import TauCeti.Analysis.SpecialFunctions.Erf.Complex
 public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Lower
 import TauCeti.Analysis.Complex.RealIdentity
 import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.OfReal
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The complex error function as an incomplete Gamma function

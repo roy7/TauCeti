@@ -8,11 +8,12 @@ module
 public import Mathlib.Algebra.CharP.Algebra
 public import Mathlib.Algebra.CharP.Lemmas
 public import Mathlib.RingTheory.Nilpotent.Defs
-public import TauCeti.Algebra.Lie.AdjointAction.Basic
+import TauCeti.Algebra.Lie.AdjointAction.Basic
 import TauCeti.Algebra.CharP.Lemmas
 -- Non-public: `Module.End.instExpChar` gives `Module.End R A` the exponential characteristic
 -- of `A`.
 import TauCeti.Algebra.CharP.LinearMaps
+public import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # The adjoint action of an associative algebra and the Frobenius

@@ -8,6 +8,8 @@ module
 public import TauCeti.Examples.Dynamics.HardSphere.CollisionMap.Inelastic
 public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.LinearAlgebra.Determinant.Prod
+import TauCeti.Examples.Dynamics.HardSphere.CollisionMap.FixedTime
+public import TauCeti.Dynamics.HardSphere.TwoBody.Collision.FixedTime
 
 /-!
 # Examples: the two-body map preserves the area of a rectangle in dimension one

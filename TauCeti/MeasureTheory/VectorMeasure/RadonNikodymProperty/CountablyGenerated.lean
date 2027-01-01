@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Atomless
+import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Atomless
 import TauCeti.MeasureTheory.Measure.Decomposition.Atomic
 import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Atom
+public import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Basic
+import TauCeti.MeasureTheory.Measure.Atom
 
 /-!
 # The Radon–Nikodým property for measures on countably generated spaces

@@ -12,6 +12,8 @@ import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Borel
 import TauCeti.Algebra.AlgebraicGroup.Solvable.BaseChange
 import TauCeti.Algebra.Field.Basic
 import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.UpperTriangular
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Reduced
 
 /-!
 # The positive short-root G₂ subgroup is a Borel subgroup

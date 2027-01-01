@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.UltrametricLiouville
-public import TauCeti.NumberTheory.Padics.Exp.Disc
+import TauCeti.NumberTheory.NumberField.UltrametricLiouville
+import TauCeti.NumberTheory.Padics.Exp.Disc
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import TauCeti.Analysis.Normed.Group.Ultra
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Norm
+public import Mathlib.NumberTheory.NumberField.House
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Separation of frequencies in a p-adic exponential polynomial

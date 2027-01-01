@@ -8,12 +8,13 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Descent
 public import Mathlib.LinearAlgebra.Determinant
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
-public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
-public import TauCeti.AlgebraicTopology.Singular.Coefficients.MapCoefficients
+import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
+import TauCeti.AlgebraicTopology.Singular.Coefficients.MapCoefficients
 import Mathlib.Algebra.Category.ModuleCat.Monoidal.Adjunction
 import Mathlib.LinearAlgebra.Charpoly.BaseChange
 import Mathlib.RingTheory.Finiteness.Descent
 import Mathlib.RingTheory.TensorProduct.Free
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
 
 /-!
 # Flat base change of singular homology

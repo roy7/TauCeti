@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Homology.Bigraded.Collapsed
-public import TauCeti.KnotTheory.Grid.Homology.HalfTurn
+import TauCeti.KnotTheory.Grid.Homology.HalfTurn
 public import TauCeti.KnotTheory.Grid.Stabilization.Components
-public import TauCeti.KnotTheory.Grid.Stabilization.Map.Grading
+import TauCeti.KnotTheory.Grid.Stabilization.Map.Grading
 public import TauCeti.KnotTheory.Grid.Stabilization.NorthEast.Basic
+public import TauCeti.KnotTheory.Grid.Stabilization.Grading
+import TauCeti.KnotTheory.Grid.Grading.Unblocked.HalfTurn
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The bigrading of the north-east stabilization map

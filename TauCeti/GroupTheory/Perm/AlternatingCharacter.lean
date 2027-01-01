@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.SpecificGroups.Alternating.KleinFour
-public import TauCeti.GroupTheory.FiniteAbelian.Duality
-public import TauCeti.GroupTheory.GroupAction.ConjAct
+import TauCeti.GroupTheory.FiniteAbelian.Duality
+import TauCeti.GroupTheory.GroupAction.ConjAct
 import TauCeti.GroupTheory.Perm.Cycle.Reversal
+public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
+public import Mathlib.GroupTheory.Abelianization.Defs
 
 /-!
 # An odd permutation inverts every linear character of the alternating group

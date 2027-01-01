@@ -13,6 +13,7 @@ import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Sqrt
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.Lp.Translation
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.LpNorm
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Squared Hellinger distance in a location family

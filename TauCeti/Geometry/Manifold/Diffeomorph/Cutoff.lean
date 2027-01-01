@@ -5,10 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Diffeomorph.Perturbation
-public import TauCeti.Analysis.Calculus.ContDiff.Cutoff
-public import TauCeti.Analysis.Calculus.ContDiff.Compact
-public import TauCeti.Analysis.Calculus.FDeriv.UniformConvergence
+import TauCeti.Geometry.Manifold.Diffeomorph.Perturbation
+import TauCeti.Analysis.Calculus.ContDiff.Cutoff
+import TauCeti.Analysis.Calculus.ContDiff.Compact
+import TauCeti.Analysis.Calculus.FDeriv.UniformConvergence
+public import Mathlib.Geometry.Manifold.Diffeomorph
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Cutoff corrections of nearby coordinate maps

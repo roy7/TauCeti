@@ -9,7 +9,7 @@ public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Square
 public import Mathlib.RingTheory.Ideal.Cotangent
 public import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
 public import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
-public import TauCeti.LinearAlgebra.Span.Basic
+import TauCeti.LinearAlgebra.Span.Basic
 public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.RingTheory.Ideal.AssociatedPrime.Basic
 import Mathlib.Algebra.Module.SpanRankOperations

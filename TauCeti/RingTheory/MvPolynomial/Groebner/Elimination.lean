@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Groebner.Basic
-public import TauCeti.Data.Finsupp.MapDomain
+import TauCeti.Data.Finsupp.MapDomain
+import TauCeti.RingTheory.MvPolynomial.MonomialOrder
 
 /-!
 # The elimination theorem

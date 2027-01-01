@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.RingHoms
-public import TauCeti.RepresentationTheory.ContractionTransfer
+import TauCeti.RepresentationTheory.ContractionTransfer
 import TauCeti.NumberTheory.Padics.RingHoms
 
 /-!

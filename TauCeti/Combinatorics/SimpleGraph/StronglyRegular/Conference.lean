@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Multiplicity
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Multiplicity
 
 import Mathlib.NumberTheory.Real.Irrational
+public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Multiplicity
+public import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Spectrum
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Basic
 
 /-!
 # Conference graphs and integral eigenvalues

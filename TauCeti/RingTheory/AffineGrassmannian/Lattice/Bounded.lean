@@ -15,6 +15,7 @@ import TauCeti.LinearAlgebra.Determinant.Basic
 import TauCeti.LinearAlgebra.Exact
 import TauCeti.LinearAlgebra.Quotient.Subquotient
 import TauCeti.RingTheory.Spectrum.Prime.Rank.Exact
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # Lattices of bounded pole order

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Character.Translation
-public import TauCeti.NumberTheory.Padics.Translation
+import TauCeti.RepresentationTheory.Character.Translation
+import TauCeti.NumberTheory.Padics.Translation
+public import Mathlib.RepresentationTheory.Character
+public import Mathlib.NumberTheory.Padics.PadicNumbers
 
 /-!
 # Detecting distinct p-adic characters on a coset of bounded index

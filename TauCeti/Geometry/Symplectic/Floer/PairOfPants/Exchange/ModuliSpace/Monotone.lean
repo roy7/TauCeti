@@ -8,6 +8,11 @@ module
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.ModuliSpace.Index
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.CompactCore
 import TauCeti.Topology.Instances.Real.Periodic
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The energy ceiling for the input-exchange family in a monotone manifold

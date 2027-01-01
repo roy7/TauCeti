@@ -8,6 +8,8 @@ module
 public import TauCeti.CategoryTheory.Comma.Over.IsPullback
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Hom
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+public import TauCeti.CategoryTheory.Comma.Over
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 
 /-!
 # Points of the base change of a monoid object

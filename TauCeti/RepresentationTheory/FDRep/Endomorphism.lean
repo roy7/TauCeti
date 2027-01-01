@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.FDRep.Basic
 import TauCeti.CategoryTheory.Linear.Endomorphism
+public import Mathlib.RepresentationTheory.FDRep
 
 /-!
 # Categorical endomorphisms and intertwining algebras

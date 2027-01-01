@@ -13,6 +13,8 @@ public import TauCeti.RingTheory.VonNeumannRegular
 import TauCeti.Algebra.Category.ModuleCat.Projective.WellOrderedSpan
 import TauCeti.RingTheory.VonNeumannRegular.CountablyGenerated
 import TauCeti.SetTheory.Cardinal.Arithmetic
+import Mathlib.Algebra.Category.ModuleCat.Projective
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Projective dimension over a von Neumann regular ring

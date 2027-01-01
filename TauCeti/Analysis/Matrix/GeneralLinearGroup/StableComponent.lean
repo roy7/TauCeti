@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Connected
-public import TauCeti.Analysis.Matrix.GeneralLinearGroup.IdentityComponent
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.Connected
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.IdentityComponent
 public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.StableComponent.Basic
+import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Stable component groups of Banach algebras

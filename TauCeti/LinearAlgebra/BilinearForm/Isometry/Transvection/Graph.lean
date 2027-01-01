@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Isometry.Symplectic.Generation
-public import TauCeti.LinearAlgebra.Span.Preconnected
+import TauCeti.LinearAlgebra.BilinearForm.Isometry.Symplectic.Generation
+import TauCeti.LinearAlgebra.Span.Preconnected
+public import TauCeti.LinearAlgebra.BilinearForm.Isometry.Transvection.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
 
 /-!
 # Generating transvections along a connected graph

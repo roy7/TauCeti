@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.TestFunction.ExtDeriv
+import TauCeti.Analysis.Distribution.TestFunction.ExtDeriv
 public import TauCeti.Analysis.InnerProductSpace.Covector
 import TauCeti.Analysis.Distribution.TestFunction.Postcomp
+public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
+public import Mathlib.Analysis.Distribution.TestFunction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Exterior derivative of test forms with the Gram norm

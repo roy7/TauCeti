@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Haar.RestrictedProduct.Integral
+import TauCeti.MeasureTheory.Measure.Haar.RestrictedProduct.Integral
 public import TauCeti.Topology.Algebra.RestrictedProduct.Pi
+public import TauCeti.MeasureTheory.Measure.Haar.RestrictedProduct.Basic
+import TauCeti.Topology.Algebra.RestrictedProduct.SecondCountable
+import TauCeti.MeasureTheory.Measure.Haar.Unique
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Finite powers of restricted products of Haar measures

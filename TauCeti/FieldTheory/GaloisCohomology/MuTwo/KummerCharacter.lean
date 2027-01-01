@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.SquareRoot.Basic
+import TauCeti.FieldTheory.Galois.SquareRoot.Basic
 public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Basic
 public import TauCeti.FieldTheory.GaloisCohomology.Restriction
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialF2.Character
+public import TauCeti.GroupTheory.Index.Two
 
 /-!
 # The Kummer class of a unit as the class of a character

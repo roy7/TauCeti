@@ -8,6 +8,9 @@ module
 public import Mathlib.Topology.Algebra.MvPolynomial
 public import TauCeti.Geometry.RealAlgebraic.SignInvariant
 public import TauCeti.RingTheory.MvPolynomial.Lazard.Reindex
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Constant Lazard valuation and constant sign

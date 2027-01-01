@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.HigherOrder.Basic
-public import TauCeti.Analysis.Sobolev.Local.Norm
+import TauCeti.Analysis.Sobolev.Local.Norm
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Complex.Wirtinger.Regularity.ZerothOrder
 import TauCeti.Analysis.Sobolev.Local.Multiplication.Bound.ContDiff
@@ -14,6 +14,10 @@ import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density
 import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Chart.Basic
 import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The higher-order elliptic estimate for smooth real Cauchy–Riemann operators

@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Riemannian.AlmostComplex
 public import TauCeti.Geometry.Symplectic.Manifold.Kahler
 import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Metric
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Kähler metrics on complex manifolds

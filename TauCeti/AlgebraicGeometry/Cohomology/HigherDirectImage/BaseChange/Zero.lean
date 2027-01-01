@@ -5,9 +5,11 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Zero
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Zero
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Pushforward.BaseChange
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Degree-zero base change for higher direct images

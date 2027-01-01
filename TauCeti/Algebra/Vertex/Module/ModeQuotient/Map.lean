@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Basic
 public import TauCeti.Algebra.Vertex.Module.Pullback
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Vertex morphisms on the derivative mode quotient

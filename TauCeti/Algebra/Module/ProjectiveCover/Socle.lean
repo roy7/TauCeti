@@ -8,6 +8,11 @@ module
 public import TauCeti.Algebra.Module.ProjectiveCover.Support
 import Mathlib.Algebra.Category.ModuleCat.Images
 import Mathlib.Order.Preorder.Finite
+import TauCeti.CategoryTheory.Abelian.SerreClass.Orthogonal
+import TauCeti.CategoryTheory.ObjectProperty.Orthogonal
+import Mathlib.Algebra.Category.ModuleCat.Projective
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Detecting orthogonality to a support condition on the socle

@@ -13,6 +13,7 @@ import TauCeti.Analysis.Analytic.Submanifold.Affine
 import TauCeti.Analysis.Convex.SimplicialComplex.Carrier
 import TauCeti.Analysis.Convex.SimplicialComplex.Line
 import TauCeti.Geometry.RealAnalytic.Semianalytic.Real.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Łojasiewicz's triangulation theorem in dimension at most one

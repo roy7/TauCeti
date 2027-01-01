@@ -10,6 +10,10 @@ public import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.MinimalParabolic
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.RelativePosition
 import TauCeti.GroupTheory.DoubleCoset.Basic
 import TauCeti.LinearAlgebra.Matrix.Symmetric
+import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Topology.Algebra.Star.Unitary
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Bruhat decomposition of a self-adjoint linear group

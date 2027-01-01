@@ -13,6 +13,8 @@ import TauCeti.Analysis.Normed.Operator.FiniteDimensional
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Coordinate.Chart
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.AlmostEverywhere
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The derivative of the Cauchy–Riemann section at a pseudoholomorphic curve

@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Haar.Grid.Maximal
+import TauCeti.Analysis.Fourier.Haar.Grid.Maximal
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
 import TauCeti.MeasureTheory.Integral.MinkowskiIntegral
 import Mathlib.MeasureTheory.Constructions.Polish.StronglyMeasurable
+import TauCeti.Analysis.Fourier.Haar.Grid.Pointwise
+import TauCeti.Analysis.Fourier.Haar.Grid.Shift
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Basic
+public import TauCeti.Analysis.Fourier.Haar.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Maximal dyadic correlation convolutions and their limits

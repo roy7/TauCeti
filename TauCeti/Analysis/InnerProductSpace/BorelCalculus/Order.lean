@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.BorelCalculus.Basic
-public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Order
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Order
 
 /-!
 # Loewner order bounds in the Borel functional calculus

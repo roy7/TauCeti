@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Adjoint
+import TauCeti.Analysis.Pseudodifferential.Manifold.Adjoint
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
-public import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Basic
+import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Basic
 import TauCeti.Analysis.InnerProductSpace.Complex.Basic
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.IntegralPairing
 import TauCeti.Geometry.Manifold.ChartedSpace
@@ -18,6 +18,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
 import TauCeti.Geometry.Manifold.VectorBundle.Section.ParsevalFrame
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.LpSection.Dense
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Formal adjoints of pseudodifferential operators between vector bundles

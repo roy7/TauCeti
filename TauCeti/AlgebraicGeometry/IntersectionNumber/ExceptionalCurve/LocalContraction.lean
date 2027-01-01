@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicThickeningSystem.InfinitesimalFiberSections
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Blowup
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Cohomology
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.GradedSections
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.LocalRing
+import TauCeti.AlgebraicGeometry.AdicThickeningSystem.InfinitesimalFiberSections
+import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Blowup
+import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Cohomology
+import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.GradedSections
+import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.LocalRing
 public import TauCeti.AlgebraicGeometry.Morphisms.Contraction.Basic
-public import TauCeti.AlgebraicGeometry.IdealSheaf.IsoLocus
+import TauCeti.AlgebraicGeometry.IdealSheaf.IsoLocus
 import TauCeti.AlgebraicGeometry.Scheme.Regular.IsoLocus
 import TauCeti.AlgebraicGeometry.Cohomology.Trivial
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Pullback
@@ -23,6 +23,13 @@ import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Localizatio
 import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 import TauCeti.AlgebraicGeometry.Scheme.LocalSpectrum
 import TauCeti.RingTheory.AdicCompletion.IdealFiltration
+import TauCeti.AlgebraicGeometry.IdealSheaf.QuotientSequence
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
+public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The local ring at a contracted exceptional curve

@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Bialgebra.ModuleAlgebra.SmashProduct
 public import TauCeti.Algebra.HopfAlgebra.SkewHopfPairing
 import TauCeti.Algebra.BigOperators.Finset.SumComm
 import TauCeti.Algebra.Coalgebra.Basic
+import TauCeti.Algebra.Coalgebra.Convolution
 
 /-!
 # The double of a skew-Hopf pairing

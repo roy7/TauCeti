@@ -8,14 +8,15 @@ module
 public import Mathlib.Analysis.Normed.Field.Basic
 public import Mathlib.Analysis.Normed.Group.Ultra
 public import Mathlib.RingTheory.PowerSeries.Exp
-public import TauCeti.Analysis.Normed.Ring.UnitBall
-public import TauCeti.RingTheory.MvPowerSeries.Derivative
+import TauCeti.Analysis.Normed.Ring.UnitBall
+import TauCeti.RingTheory.MvPowerSeries.Derivative
 import TauCeti.Analysis.Normed.Group.Ultra
 import TauCeti.Data.Finsupp.Factorial
 import TauCeti.Data.Finsupp.Multiset
 import TauCeti.RingTheory.MvPowerSeries.NormCoeff
 import TauCeti.RingTheory.MvPowerSeries.Rescale
 import TauCeti.RingTheory.PowerSeries.Exp.Subst
+public import TauCeti.Analysis.Normed.Ring.Ultra
 
 /-!
 # Dominant terms in derivatives of a formal exponential

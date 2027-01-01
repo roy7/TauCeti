@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.Kaehler.Basic
-public import TauCeti.RingTheory.Huber.NoetherianType.Quotient
-public import TauCeti.RingTheory.Huber.TensorProduct.TopologicallyFiniteType
+import TauCeti.RingTheory.Huber.NoetherianType.Quotient
+import TauCeti.RingTheory.Huber.TensorProduct.TopologicallyFiniteType
+public import TauCeti.RingTheory.Huber.NoetherianType.Basic
+public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Basic
+import TauCeti.Topology.Algebra.Ring.Ideal
 
 /-!
 # Generators of continuous differentials

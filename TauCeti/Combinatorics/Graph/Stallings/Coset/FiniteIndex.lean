@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Stallings.Coset.Comparison
-public import TauCeti.GroupTheory.FreeGroup.FiniteIndex
+import TauCeti.Combinatorics.Graph.Stallings.Coset.Comparison
+import TauCeti.GroupTheory.FreeGroup.FiniteIndex
+import TauCeti.Combinatorics.Graph.Stallings.Coset.Embedding
+public import TauCeti.Combinatorics.Graph.Stallings.Coset.Basic
+public import Mathlib.GroupTheory.Index
 
 /-!
 # Finite index subgroups of free groups and complete graphs

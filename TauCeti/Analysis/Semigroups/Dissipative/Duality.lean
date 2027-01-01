@@ -9,6 +9,9 @@ public import TauCeti.Analysis.Semigroups.Dissipative.Basic
 public import TauCeti.Analysis.Normed.Module.DualitySet
 import Mathlib.Analysis.Normed.Module.WeakDual
 import Mathlib.Analysis.SpecificLimits.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The duality-map characterization of dissipativity

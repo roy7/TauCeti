@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.SphereMappingCone.Homology
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
 import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
+public import TauCeti.AlgebraicTopology.Cohomology.Kronecker
 
 /-!
 # The cohomology of `Sⁿ⁺¹ ∪_f Dᵏ⁺¹` with a top cell not adjacent to the sphere

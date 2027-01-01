@@ -14,6 +14,7 @@ import TauCeti.Geometry.Manifold.VectorField.Chart.Related
 import TauCeti.Geometry.Manifold.VectorField.LocalDiffeomorph
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
 import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Vector fields read in a tube around a path

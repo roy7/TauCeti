@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Convex.StdSimplex.Boundary
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import TauCeti.Algebra.Order.Field.Basic
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Rational extension of boundary data into the standard simplex

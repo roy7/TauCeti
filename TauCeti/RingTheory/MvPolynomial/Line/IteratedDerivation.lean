@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Line.Derivation
 import Mathlib.LinearAlgebra.Multilinear.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Iterated directional derivatives of multivariate polynomials

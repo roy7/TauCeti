@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Divisor.Line
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Divisor.Line
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.GoodReduction
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Divisor.Sum
 import TauCeti.AlgebraicGeometry.WeilDivisor.Degree.ZeroGenerators
 import TauCeti.FieldTheory.FunctionField.Place.Zeros
 import TauCeti.RingTheory.Valuation.Precision
 import TauCeti.RingTheory.Valuation.ValuationSubring
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.PointPlace
+public import TauCeti.FieldTheory.FunctionField.Divisor.Principal
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Reduction of principal divisors at good reduction

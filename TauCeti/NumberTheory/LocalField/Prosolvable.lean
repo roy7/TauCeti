@@ -6,12 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.AbsoluteGaloisGroup
-public import TauCeti.NumberTheory.LocalField.Solvable
-public import TauCeti.Topology.Algebra.Group.DerivedSeries.Prosolvable
+import TauCeti.NumberTheory.LocalField.Solvable
+import TauCeti.Topology.Algebra.Group.DerivedSeries.Prosolvable
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.OpenSubgroup
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Quotient
 import TauCeti.GroupTheory.Solvable.Basic
 import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
+public import TauCeti.Topology.Algebra.Group.DerivedSeries
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import TauCeti.GroupTheory.QuotientGroup.Map
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Prosolvability of local absolute Galois groups

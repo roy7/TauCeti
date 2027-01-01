@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.GeneralSpin.StandardWeights
 public import TauCeti.LinearAlgebra.CliffordAlgebra.GSpin.LowRank
 import TauCeti.LinearAlgebra.QuadraticForm.Hyperbolic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The split-torus pair of a character of `GSpin₂`

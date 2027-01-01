@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.AddChar.Gram
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
 import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Matrix
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Gram matrices under the adelic unitary group of the standard form

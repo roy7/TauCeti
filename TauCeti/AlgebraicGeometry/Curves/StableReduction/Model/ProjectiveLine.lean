@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Fibers
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.SpecialFiber
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.SpecialFiber
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Regular
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Smooth
+public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The projective line as a model of the projective line

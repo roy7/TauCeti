@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tiling.Lozenge.PositiveSteps
+import TauCeti.Combinatorics.Tiling.Lozenge.PositiveSteps
+public import TauCeti.Combinatorics.Tiling.Lozenge.Region.Height.Basic
 
 /-!
 # Checks: positive steps of walks

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Interval.Set.Defs
-public import TauCeti.Order.PFilter
-public import TauCeti.Order.PFilter.Generic
+import TauCeti.Order.PFilter
+import TauCeti.Order.PFilter.Generic
 public import TauCeti.Order.PFilter.Map
 
 /-!

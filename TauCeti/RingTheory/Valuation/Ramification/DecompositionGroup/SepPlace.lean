@@ -19,6 +19,10 @@ import TauCeti.RingTheory.Valuation.ValuationSubring.ResidueFieldMap
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
 import TauCeti.Topology.Algebra.Group.ClosedSubgroup
 import TauCeti.Topology.Algebra.GroupAction.Discrete
+import TauCeti.RingTheory.LocalRing.ResidueField.Instances
+import TauCeti.RingTheory.Valuation.ValuationSubring
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Separably closed places and the Galois group of the residue field

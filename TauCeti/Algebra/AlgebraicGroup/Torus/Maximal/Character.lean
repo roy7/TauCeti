@@ -13,7 +13,11 @@ import TauCeti.Algebra.AlgebraicGroup.Parabolic.Normal
 import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
 import TauCeti.Algebra.AlgebraicGroup.Solvable.MaximalTorus
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Character
-import TauCeti.Algebra.Bialgebra.GroupLike.Map
+public import TauCeti.Algebra.Bialgebra.GroupLike.Map
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Characters of a connected group are determined on a maximal torus

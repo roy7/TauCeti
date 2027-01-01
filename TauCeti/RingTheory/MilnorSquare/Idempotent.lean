@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Matrix.Pullback
-public import TauCeti.LinearAlgebra.Matrix.Idempotent.Basic
+import TauCeti.LinearAlgebra.Matrix.Idempotent.Basic
 public import TauCeti.RingTheory.MilnorSquare.PatchedModule
+import TauCeti.Data.Matrix.Block
 
 /-!
 # Idempotent matrices for Milnor patches

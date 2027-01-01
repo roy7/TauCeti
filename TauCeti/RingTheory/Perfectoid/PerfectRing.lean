@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.Perfectoid.Basic
 import TauCeti.RingTheory.Huber.Perfect
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Perfectoid Tate rings of characteristic `p`

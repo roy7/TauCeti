@@ -12,10 +12,11 @@ public import Mathlib.LinearAlgebra.LinearDisjoint
 public import Mathlib.LinearAlgebra.TensorProduct.Submodule
 public import Mathlib.RingTheory.Flat.Basic
 public import Mathlib.RingTheory.Localization.Away.Basic
-public import TauCeti.LinearAlgebra.Isomorphisms
-public import TauCeti.RingTheory.Ideal.TensorProduct
+import TauCeti.LinearAlgebra.Isomorphisms
+import TauCeti.RingTheory.Ideal.TensorProduct
 import Mathlib.RingTheory.Flat.Equalizer
 import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Torsion
 
 /-!
 # Basic setups for almost mathematics

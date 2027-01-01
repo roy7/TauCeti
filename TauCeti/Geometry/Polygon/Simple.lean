@@ -12,6 +12,10 @@ public import TauCeti.Topology.JordanCurve.Basic
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Topology.Algebra.Order.Floor
 import TauCeti.Analysis.Convex.Between
+import TauCeti.Logic.Equiv.Fin.Rotate
+import TauCeti.Data.Fin.SuccAbove
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Simple polygons

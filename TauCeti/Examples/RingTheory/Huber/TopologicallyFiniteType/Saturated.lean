@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.RingTheory.Huber.CompleteRankOneBase
-public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Saturated
+import TauCeti.Examples.RingTheory.Huber.CompleteRankOneBase
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Saturated
 
 import TauCeti.Algebra.Module.Torsion.PrimaryComponent
 import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
 import TauCeti.RingTheory.Huber.Restricted.Adic
 import TauCeti.RingTheory.Huber.WeightedEval.Completion
+public import TauCeti.RingTheory.Huber.CompleteRankOneBase.Basic
+public import Mathlib.NumberTheory.Padics.Complex
+public import Mathlib.NumberTheory.Padics.PadicIntegers
 
 /-!
 # Examples of saturated submodules, Artin–Rees, and adhesiveness

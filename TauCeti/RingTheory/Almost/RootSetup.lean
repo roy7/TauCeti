@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Almost.FilteredPrincipal
-public import TauCeti.RingTheory.Ideal.CompatibleRoots
-public import TauCeti.RingTheory.Ideal.Flat
+import TauCeti.RingTheory.Almost.FilteredPrincipal
+import TauCeti.RingTheory.Ideal.CompatibleRoots
+import TauCeti.RingTheory.Ideal.Flat
+public import TauCeti.RingTheory.Almost.BasicSetup
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Tactic.Continuity
 
 /-!
 # The basic setup of a compatible system of `p`-power roots

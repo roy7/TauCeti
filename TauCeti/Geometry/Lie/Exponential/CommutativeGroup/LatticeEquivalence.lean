@@ -15,6 +15,7 @@ public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.KernelMap
 public import TauCeti.Geometry.Manifold.Algebra.Pi
 import TauCeti.Geometry.Lie.AutomaticSmoothness
 import TauCeti.Geometry.Lie.Tangent.LeftInvariantDerivation
+public import TauCeti.Geometry.Manifold.IsManifold.Pi
 
 /-!
 # Tori are equivalent to their exponential lattices

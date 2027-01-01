@@ -5,12 +5,18 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.ErrorTransform
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.Rat
-public import TauCeti.NumberTheory.LSeries.RiemannZeta.RiemannHypothesis
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.ErrorTransform
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.Rat
+import TauCeti.NumberTheory.LSeries.RiemannZeta.RiemannHypothesis
 import TauCeti.Analysis.LaplaceTransform.Meromorphic
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.UpperWindow
 import TauCeti.NumberTheory.LFunctions.Zeros.RiemannHypotheses.HalfPlane
+public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Basic
+public import TauCeti.Analysis.Meromorphic.ZeroFree
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.Psi
+public import Mathlib.NumberTheory.LSeries.RiemannZeta
+public import Mathlib.NumberTheory.Chebyshev
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # One-sided Chebyshev bounds and zeros of Dedekind zeta

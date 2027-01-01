@@ -7,10 +7,13 @@ module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.Topology.Covering.Basic
-public import TauCeti.Analysis.Polynomial.SimpleRoots.Basic
+import TauCeti.Analysis.Polynomial.SimpleRoots.Basic
 import TauCeti.Topology.Covering.Graph
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import TauCeti.Analysis.Analytic.Inverse
+import Mathlib.Analysis.Analytic.Constructions
+public import Mathlib.Analysis.Analytic.Basic
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # The roots of a family of separable polynomials form a covering space

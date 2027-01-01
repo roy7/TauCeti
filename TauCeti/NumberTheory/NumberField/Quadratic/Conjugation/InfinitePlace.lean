@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Basic
 public import TauCeti.NumberTheory.NumberField.TotallyPositive
 import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Norm.Basic
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
 
 /-!
 # Quadratic conjugation and the real places

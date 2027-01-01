@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.Classical
-public import TauCeti.Geometry.Lie.Subgroup.Unitary.Basic
+import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.Classical
+import TauCeti.Geometry.Lie.Subgroup.Unitary.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Basic
 import TauCeti.Analysis.Matrix.Exponential.Rotation
 import TauCeti.Analysis.Normed.Algebra.MatrixExponential
 import TauCeti.Analysis.Normed.Algebra.NilpotentExponential
@@ -16,6 +16,11 @@ import TauCeti.Geometry.RealAlgebraic.Semialgebraic.GeneralLinearGroup
 import TauCeti.Geometry.Lie.Subgroup.Countable.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
+public import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.Basic
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Self-adjoint linear groups: Lie algebras and the role of the hypotheses

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Commutator.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Product
-public import TauCeti.Algebra.Coalgebra.Convolution
+import TauCeti.Algebra.AlgebraicGroup.Product
+import TauCeti.Algebra.Coalgebra.Convolution
+public import TauCeti.Algebra.Bialgebra.Tensor.Product
+public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
 
 /-!
 # The commutator morphism in Hopf-algebra coordinates

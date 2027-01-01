@@ -5,16 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.PolynomialFamily
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
+import TauCeti.LinearAlgebra.PolynomialFamily
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
-public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Decomposition
-public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Weyl
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Decomposition
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Weyl
 import TauCeti.Algebra.Lie.GeneralLinear.Uniqueness
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection.Polynomial
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Commutator
 import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Differential
 import TauCeti.RepresentationTheory.Invariants
+public import TauCeti.RepresentationTheory.ClassicalGroups.Rational
+public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Basic
+public import TauCeti.RepresentationTheory.ClassicalGroups.DominantWeight
+import TauCeti.Algebra.GroupWithZero.Units.Basic
 
 /-!
 # Highest weight vectors of a rational representation of `GL n`

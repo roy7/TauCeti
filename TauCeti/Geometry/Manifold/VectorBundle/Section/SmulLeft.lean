@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution
-public import TauCeti.Analysis.Distribution.SmulLeft
+import TauCeti.Analysis.Distribution.SmulLeft
 public import TauCeti.Analysis.Distribution.Restriction
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
+import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
+public import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
 
 /-!
 # Multiplication of bundle tests and their functionals by smooth functions

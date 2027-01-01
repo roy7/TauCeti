@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Polygon
-public import TauCeti.Analysis.Complex.Fuchsian.FundamentalPolygon
+import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Polygon
+import TauCeti.Analysis.Complex.Fuchsian.FundamentalPolygon
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.CellCount
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Ideal
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Vertex.Stabilizer
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Tessellation
+public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Finite
+public import Mathlib.MeasureTheory.Group.FundamentalDomain
 
 /-!
 # The area of a fundamental polygon through its elliptic orbits

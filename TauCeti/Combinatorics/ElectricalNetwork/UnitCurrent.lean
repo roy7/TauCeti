@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Combinatorics.ElectricalNetwork.TransferCurrent
 public import TauCeti.Combinatorics.ElectricalNetwork.UniformSpanningTree
+import TauCeti.Combinatorics.ElectricalNetwork.SpanningTree
+import Mathlib.MeasureTheory.Integral.Bochner.Set
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Kirchhoff's current theorem

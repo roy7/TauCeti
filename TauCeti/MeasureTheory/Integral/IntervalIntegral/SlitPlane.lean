@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
-public import TauCeti.Analysis.Complex.SlitPlane
+import TauCeti.Analysis.Complex.SlitPlane
 
 /-!
 # Interval integrability of slit-plane kernels

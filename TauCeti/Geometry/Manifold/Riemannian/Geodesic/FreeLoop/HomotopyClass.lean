@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Coherence
-public import TauCeti.Topology.Homotopy.HomotopyGroup.CompactApproximation
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Coherence
+import TauCeti.Topology.Homotopy.HomotopyGroup.CompactApproximation
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Homology
+public import TauCeti.Topology.Homotopy.HomotopyGroup.Map
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Homotopy classes and homotopy groups of the free loop space from broken geodesics

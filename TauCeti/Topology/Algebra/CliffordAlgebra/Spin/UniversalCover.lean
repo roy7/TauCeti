@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.UniversalCover.Group
-public import TauCeti.AlgebraicTopology.UniversalCover.SemilocallySimplyConnected
-public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Projection
+import TauCeti.AlgebraicTopology.UniversalCover.SemilocallySimplyConnected
+import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Projection
 public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Covering.Basic
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SimplyConnected
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SimplyConnected
 import TauCeti.AlgebraicTopology.FundamentalGroup.Homeomorph.Basic
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Connected
 import TauCeti.Topology.Homotopy.Covering
+public import TauCeti.Topology.Algebra.QuadraticForm.RealSpecialOrthogonal
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Covering
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The compact Spin group as a universal covering group

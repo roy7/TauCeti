@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Generated.Basic
-public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.CompletelyReducible
+import TauCeti.Algebra.Lie.E6.DoubledMinuscule.CompletelyReducible
+public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.StandardComodule
+import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Levi
 
 /-!
 # The standard representation of the generated doubled E₆ subgroup

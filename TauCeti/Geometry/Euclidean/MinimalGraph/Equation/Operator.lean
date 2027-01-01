@@ -15,6 +15,7 @@ public import Mathlib.LinearAlgebra.Trace
 import TauCeti.Analysis.Calculus.Morse.Linearization
 import TauCeti.Analysis.Distribution.TestFunction.Divergence
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Trace
+import TauCeti.Analysis.Calculus.FDeriv.Smul
 
 /-!
 # The Euclidean minimal graph operator

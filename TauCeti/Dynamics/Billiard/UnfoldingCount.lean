@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.MirrorStructure.CellCount
+import TauCeti.GroupTheory.GroupAction.MirrorStructure.CellCount
 public import Mathlib.Algebra.Field.Rat
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Algebra.Group.Subgroup.Finite
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
+public import TauCeti.GroupTheory.GroupAction.MirrorStructure
 
 /-!
 # Counting the cells of the unfolding of a polygonal billiard table

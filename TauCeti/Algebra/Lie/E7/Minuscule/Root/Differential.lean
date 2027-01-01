@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Differential
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.DerivationMap
-public import TauCeti.Algebra.Lie.E7.Minuscule.ClosedGenerators
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Differential
+import TauCeti.Algebra.AlgebraicGroup.Tangent.DerivationMap
+import TauCeti.Algebra.Lie.E7.Minuscule.ClosedGenerators
+public import TauCeti.Algebra.Lie.E7.Minuscule.BaseChange
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Tangent
 
 /-!
 # Numbered root differentials of the minuscule E₇ carrier

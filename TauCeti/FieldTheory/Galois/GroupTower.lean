@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.Quotient
-public import TauCeti.Topology.Algebra.Group.Tower
+import TauCeti.FieldTheory.Galois.Quotient
+import TauCeti.Topology.Algebra.Group.Tower
 public import Mathlib.FieldTheory.KrullTopology
 import Mathlib.FieldTheory.Galois.Profinite
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Basic
 import TauCeti.FieldTheory.Normal.Closure
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
+public import TauCeti.Algebra.Group.Tower
+public import TauCeti.FieldTheory.Galois.Restriction
 
 /-!
 # The Galois group of an increasing union as the limit of a tower

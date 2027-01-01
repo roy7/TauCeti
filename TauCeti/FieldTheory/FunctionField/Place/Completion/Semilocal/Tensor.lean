@@ -6,13 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TensorProduct.Pi
-public import TauCeti.FieldTheory.FunctionField.Place.Completion.ModuleTopology
-public import TauCeti.FieldTheory.FunctionField.Place.Completion.Semilocal.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Completion.ModuleTopology
+import TauCeti.FieldTheory.FunctionField.Place.Completion.Semilocal.Basic
 import Mathlib.RingTheory.DedekindDomain.IntegralClosure
 import Mathlib.RingTheory.Localization.BaseChange
 import Mathlib.Topology.Algebra.Group.Units
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Independence
 import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
+public import TauCeti.FieldTheory.FunctionField.Place.Completion.Extension
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Fundamental
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
+public import TauCeti.FieldTheory.FunctionField.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Scalar extension of an integral closure to the completions at finitely many places

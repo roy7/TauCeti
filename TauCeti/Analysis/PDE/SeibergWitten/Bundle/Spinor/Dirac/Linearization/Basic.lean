@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Clifford.Isomorphism
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SmoothQuadraticTwoForm
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Adjoint
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.OneForm
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Adjoint
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.OneForm
 public import TauCeti.Analysis.PDE.SeibergWitten.GaugeLaplacian
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm.SelfDual
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SelfDualQuadraticTwoForm
@@ -18,6 +18,14 @@ import TauCeti.Geometry.Manifold.VectorBundle.Complexification
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.HilbertSchmidt
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Smooth
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Metric
+public import TauCeti.Geometry.Manifold.Riemannian.OneForm.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Algebra.Star.Basic
 
 /-!
 # Injectivity of the gauge-fixed linearized Seiberg–Witten equations at a large spinor

@@ -10,6 +10,9 @@ public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Basic
 import TauCeti.AlgebraicGeometry.Descent.MorphismProperty
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.MonHom
+import Mathlib.CategoryTheory.ExtremalEpi
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Descent of the multiplicative level problem

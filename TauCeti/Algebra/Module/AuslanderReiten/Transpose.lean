@@ -7,7 +7,7 @@ module
 
 import Mathlib.RingTheory.Finiteness.Projective
 public import TauCeti.Algebra.Module.MinimalProjectivePresentation.Basic
-public import TauCeti.Algebra.Module.Equiv.Basic
+import TauCeti.Algebra.Module.Equiv.Basic
 
 /-!
 # The Auslander--Reiten transpose

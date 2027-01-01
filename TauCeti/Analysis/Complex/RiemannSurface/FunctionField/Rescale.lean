@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Analysis.Complex.Convex
 public import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Comap
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Comap
 public import TauCeti.Analysis.Complex.RiemannSurface.RationalFunction
 public import TauCeti.FieldTheory.RatFunc.Mobius
 import Mathlib.GroupTheory.OrderOfElement
 import TauCeti.Geometry.Manifold.Algebra.LieGroup
 import TauCeti.Topology.ContinuousOn.PuncturedNhds
+import TauCeti.FieldTheory.RatFunc.Automorphism
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Rescaling meromorphic functions on the punctured complex plane

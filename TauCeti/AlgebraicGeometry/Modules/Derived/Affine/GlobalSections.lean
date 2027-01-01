@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Adjunction
+import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Adjunction
 public import TauCeti.Algebra.Homology.ModelCategory.KInjective.Resolution
 public import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
 public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Basic
 
 /-!
 # Derived global sections on an affine scheme

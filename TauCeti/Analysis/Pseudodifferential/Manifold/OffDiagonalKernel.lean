@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.SmoothKernel
 public import TauCeti.Analysis.Pseudodifferential.Manifold.Topology
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Complex
-public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Complex
+import TauCeti.Geometry.Manifold.Measure.SmoothDensity
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Pseudodifferential.Manifold.Atlas
 import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Complete
@@ -20,6 +20,7 @@ import TauCeti.Geometry.Manifold.ContMDiffMap.Support
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Complex
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
 
 /-!
 # Off-diagonal kernels and the topology of pseudodifferential operators

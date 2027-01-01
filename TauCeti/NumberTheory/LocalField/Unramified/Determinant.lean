@@ -7,6 +7,11 @@ module
 
 public import TauCeti.NumberTheory.LocalField.Unramified.Character
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.ContinuousDet
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # The valuation sign on the general linear group

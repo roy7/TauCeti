@@ -6,7 +6,8 @@ Authors: Taylor Dupuy, Thomas Tucker, Zhuoran Wang
 module
 
 public import Mathlib.RingTheory.RamificationInertia.Ramification
-public import TauCeti.RingTheory.QuasiFinite.Basic
+import TauCeti.RingTheory.QuasiFinite.Basic
+public import Mathlib.RingTheory.QuasiFinite.Basic
 
 /-!
 # Positivity of the ramification index at a quasi-finite prime

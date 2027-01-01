@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Rep.DirectSum.Biproduct
+import TauCeti.RepresentationTheory.Rep.DirectSum.Biproduct
 public import TauCeti.RepresentationTheory.Induction.Mackey.Decomposition
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Mackey decomposition as a biproduct

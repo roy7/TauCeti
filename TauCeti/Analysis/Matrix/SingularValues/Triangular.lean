@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SingularValues
+import TauCeti.Analysis.Matrix.SingularValues
 
 import TauCeti.Algebra.Order.BigOperators.Antitone
 import TauCeti.Algebra.BigOperators.Finset.PartialSum
@@ -13,6 +13,8 @@ import TauCeti.Analysis.InnerProductSpace.SingularValues.Planar
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Data.Fin.Sum
 import TauCeti.LinearAlgebra.Matrix.Triangular
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Diagonals and singular values of triangular matrices

@@ -10,13 +10,14 @@ public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 public import Mathlib.RingTheory.Etale.Basic
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
-public import TauCeti.RingTheory.Etale.JacobianOpen
-public import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
+import TauCeti.RingTheory.Etale.JacobianOpen
+import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 import Mathlib.RingTheory.Smooth.Flat
 import TauCeti.FieldTheory.Frobenius.FixedPoints
 import TauCeti.RingTheory.Spectrum.Prime.Point
+public import TauCeti.RingTheory.MvPolynomial.Jacobian.Basic
 
 /-!
 # Coordinate algebras of Frobenius-fixed vectors and bases

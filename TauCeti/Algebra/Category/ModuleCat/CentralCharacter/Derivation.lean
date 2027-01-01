@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Basic
 public import TauCeti.Algebra.Lie.Derivation.Continuous
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Annihilator
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Annihilator
+public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Basic
 
 /-!
 # Derivation actions on discrete modules with strict central character

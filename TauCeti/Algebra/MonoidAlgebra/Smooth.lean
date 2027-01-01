@@ -8,9 +8,10 @@ module
 public import Mathlib.RingTheory.Etale.Basic
 public import Mathlib.RingTheory.RingHom.Etale
 public import Mathlib.RingTheory.Smooth.StandardSmooth
-public import TauCeti.Algebra.MonoidAlgebra.Etale
+import TauCeti.Algebra.MonoidAlgebra.Etale
 public import TauCeti.Algebra.MonoidAlgebra.MixedPolynomial
-public import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.Algebra.MonoidAlgebra.NotReduced
 
 /-!
 # Smoothness of monoid algebras

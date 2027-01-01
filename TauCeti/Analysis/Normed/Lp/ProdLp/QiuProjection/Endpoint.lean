@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Normed.Lp.ProdLp.QiuProjection.Basic
 import TauCeti.Analysis.MeanInequalities.SharpAverage
 import TauCeti.Analysis.Normed.Lp.ProdLp.QiuProjection.ScalarField
+import TauCeti.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The exact endpoint norm of Qiu's projection

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Pullback
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.FlatBaseChange
+import TauCeti.AlgebraicGeometry.Modules.Pullback.FlatBaseChange
+import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Pullback.Coherence
 
 /-!
 # Base change of the pullback of differential forms

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.GroupTheory.HNNExtension
 public import TauCeti.Algebra.Group.Subgroup.Ker
-public import TauCeti.GroupTheory.SurfaceGroup.Boundary
+import TauCeti.GroupTheory.SurfaceGroup.Boundary
 import Mathlib.Algebra.Group.Subgroup.ZPowers.Lemmas
 import Mathlib.Tactic.Group
+public import TauCeti.GroupTheory.SurfaceGroup.Basic
 
 /-!
 # Orientable surface groups as HNN extensions along a non-separating curve

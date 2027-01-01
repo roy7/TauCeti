@@ -10,7 +10,7 @@ public import Mathlib.Algebra.BigOperators.GroupWithZero.Action
 public import Mathlib.Algebra.BigOperators.NatAntidiagonal
 public import Mathlib.AlgebraicTopology.AlternatingFaceMapComplex
 public import TauCeti.Algebra.Homology.TotalComplex.Basic
-public import TauCeti.AlgebraicTopology.SimplexCategory.Subinterval
+import TauCeti.AlgebraicTopology.SimplexCategory.Subinterval
 
 /-!
 # The diagonal and the Alexander–Whitney map of a bisimplicial object

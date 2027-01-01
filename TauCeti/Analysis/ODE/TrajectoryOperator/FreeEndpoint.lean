@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Parametric
-public import TauCeti.Analysis.ODE.EnergyEstimate.Lyapunov
-public import TauCeti.Analysis.ODE.EnergyEstimate.WeightCrossing
+import TauCeti.Analysis.Fredholm.Parametric
+import TauCeti.Analysis.ODE.EnergyEstimate.Lyapunov
+import TauCeti.Analysis.ODE.EnergyEstimate.WeightCrossing
 public import TauCeti.Analysis.ODE.TrajectoryOperator
 public import TauCeti.Analysis.Sobolev.GraphStep.ZeroAtInfty
 import TauCeti.Analysis.Fredholm.Stabilization
@@ -15,6 +15,12 @@ import TauCeti.Analysis.ODE.Caratheodory
 import TauCeti.Analysis.ODE.TrajectoryOperator.Kernel
 import TauCeti.Analysis.ODE.TrajectoryOperator.Tanh
 import TauCeti.MeasureTheory.Integral.Exp.Decay
+public import TauCeti.Analysis.InnerProductSpace.LyapunovForm.Basic
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
+import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Trajectory operators with free endpoint variables

@@ -8,9 +8,11 @@ module
 public import Mathlib.Geometry.Manifold.Algebra.LieGroup
 public import Mathlib.Geometry.Manifold.Algebra.SMul
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
-public import TauCeti.Geometry.Diffeomorphism.Evaluation
-public import TauCeti.Geometry.Diffeomorphism.LieGroup
-public import TauCeti.Topology.MappingSpace.Evaluation
+import TauCeti.Geometry.Diffeomorphism.Evaluation
+import TauCeti.Geometry.Diffeomorphism.LieGroup
+import TauCeti.Topology.MappingSpace.Evaluation
+public import TauCeti.Geometry.Diffeomorphism.Topology
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Manifolds covered by diffeomorphisms

@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.GenericLine
-public import TauCeti.Analysis.Analytic.Order
+import TauCeti.Analysis.MvPolynomial.GenericLine
+import TauCeti.Analysis.Analytic.Order
+import TauCeti.Analysis.MvPolynomial.DirectionalOrder
+public import Mathlib.Analysis.Analytic.Order
+import TauCeti.RingTheory.MvPolynomial.Line.Restriction
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+import Mathlib.Analysis.Analytic.Polynomial
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Ambient order from Puiseux root contacts

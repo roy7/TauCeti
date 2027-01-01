@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.DirectedMetric.ContinuousGeodesic
+import TauCeti.Topology.MetricSpace.DirectedMetric.ContinuousGeodesic
 public import TauCeti.Topology.MetricSpace.DirectedMetric.Network
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The geodesic network for elapsed time

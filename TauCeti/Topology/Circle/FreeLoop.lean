@@ -9,8 +9,9 @@ public import Mathlib.Topology.Homotopy.Equiv
 public import Mathlib.Topology.Instances.Int
 public import TauCeti.Topology.Circle.Degree
 public import TauCeti.Topology.Circle.Loop
-public import TauCeti.Topology.Constructions.SumProd
-public import TauCeti.Topology.MappingSpace.FreeLoop.Basic
+import TauCeti.Topology.Constructions.SumProd
+import TauCeti.Topology.MappingSpace.FreeLoop.Basic
+public import Mathlib.Topology.ContinuousMap.Algebra
 
 /-!
 # The free loop space of the circle

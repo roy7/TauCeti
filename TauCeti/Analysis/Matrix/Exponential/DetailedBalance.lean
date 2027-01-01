@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.MatrixExponential
+import TauCeti.Analysis.Normed.Algebra.MatrixExponential
 public import TauCeti.LinearAlgebra.Matrix.DetailedBalance
 import Mathlib.Analysis.Calculus.TangentCone.Real
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+public import Mathlib.Analysis.Calculus.TangentCone.Defs
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Detailed balance for matrix exponentials

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.TateNormalForm.WeakForm
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.XOne.FunctionField.Order
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.XOne.FunctionField.Order
 public import TauCeti.NumberTheory.ModularForms.MeromorphicForm.FunctionField
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Elliptic.Gamma.One
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.XOne.FunctionField.Scheme
+public import Mathlib.AlgebraicGeometry.OrderOfVanishing.Basic
 
 /-!
 # Meromorphic modular forms for `Γ₁(N)` and rational functions on `Y₁(N)_ℂ`

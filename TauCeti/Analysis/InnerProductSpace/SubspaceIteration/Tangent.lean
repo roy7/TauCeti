@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.BasisSpan
+import TauCeti.Analysis.InnerProductSpace.BasisSpan
 public import TauCeti.Analysis.InnerProductSpace.Projection.Gap.Basic
 public import TauCeti.LinearAlgebra.Eigenspace.Dominant
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # The tangent bound for subspace iteration

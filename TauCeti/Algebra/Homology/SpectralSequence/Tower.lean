@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Homology.SpectralSequence.Basic
 public import TauCeti.Algebra.Homology.ShortComplex.SubquotientPresentation
 import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 import TauCeti.CategoryTheory.Subobject.Basic
+import TauCeti.CategoryTheory.Abelian.Subobject
 
 /-!
 # The cycle and boundary towers of a spectral sequence

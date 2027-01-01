@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Different.Monogenic
-public import TauCeti.NumberTheory.LocalField.Eisenstein.PowerBasis
-public import TauCeti.NumberTheory.LocalField.NatCastValuation
+import TauCeti.NumberTheory.LocalField.Different.Monogenic
+import TauCeti.NumberTheory.LocalField.Eisenstein.PowerBasis
+import TauCeti.NumberTheory.LocalField.NatCastValuation
 import TauCeti.NumberTheory.LocalField.Eisenstein.TotallyRamified
 import TauCeti.RingTheory.Polynomial.DiscreteValuationRing
 import TauCeti.RingTheory.Polynomial.Eisenstein.LocalRing
 import TauCeti.RingTheory.Polynomial.Eisenstein.Minpoly
+public import TauCeti.NumberTheory.LocalField.Different.Basic
+public import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The different of an Eisenstein extension

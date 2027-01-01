@@ -8,13 +8,16 @@ module
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Properties
 public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Prod
 public import TauCeti.Topology.Homotopy.Homotopic.Homotopy
-public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
+import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
 import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Finite
 import TauCeti.AlgebraicTopology.SimplicialSet.Realization.CWComplex
 import TauCeti.AlgebraicTopology.SimplicialSet.Realization.CompactlyGenerated
 import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Prod
 import TauCeti.CategoryTheory.Category.ULift
 import TauCeti.Topology.Category.TopCat.Monoidal
+public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Homotopy
+import TauCeti.CategoryTheory.Functor.Currying
+import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Basic
 
 /-!
 # The classifying space of a product of categories

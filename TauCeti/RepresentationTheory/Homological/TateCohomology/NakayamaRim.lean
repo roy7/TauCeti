@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Projective.Basic
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Projective.Basic
 import Mathlib.RingTheory.Flat.Equalizer
 import TauCeti.Algebra.Module.Projective.Schanuel
 import TauCeti.LinearAlgebra.FreeModule.PID
 import TauCeti.RepresentationTheory.Homological.TateCohomology.HomologySequence
 import TauCeti.RepresentationTheory.Rep.TensorShortExact
+public import Mathlib.RepresentationTheory.Homological.TateCohomology.Basic
+public import Mathlib.RepresentationTheory.Coinduced
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Cohomologically trivial representations have projective dimension at most one

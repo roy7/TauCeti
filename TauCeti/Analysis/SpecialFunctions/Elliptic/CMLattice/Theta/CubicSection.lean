@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Duplication
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Duplication
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.TranslatedCoordinates
 public import Mathlib.Algebra.Polynomial.Eval.Defs
-public import TauCeti.Analysis.Analytic.TaylorSeries
+import TauCeti.Analysis.Analytic.TaylorSeries
 import TauCeti.Analysis.Complex.AppellHumbert.Deriv
 import TauCeti.Analysis.SpecialFunctions.Elliptic.AdditionTheorem
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.HalfPeriod
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.TranslatedTheta.Division
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.TranslatedTheta.Basic
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Basic
+import TauCeti.Analysis.Complex.AppellHumbert.Nonvanishing
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The cubic section `y θ³` for a normalised pointed lattice

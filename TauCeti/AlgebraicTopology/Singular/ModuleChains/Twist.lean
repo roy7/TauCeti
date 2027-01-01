@@ -7,11 +7,11 @@ module
 
 public import Mathlib.Algebra.Homology.Embedding.Extend
 public import TauCeti.Algebra.Homology.Embedding.Add
-public import TauCeti.Algebra.Homology.Embedding.MapExtend
+import TauCeti.Algebra.Homology.Embedding.MapExtend
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.EquivariantMap
-public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Resolution
+import TauCeti.AlgebraicTopology.Singular.ModuleChains.Resolution
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
-public import TauCeti.RepresentationTheory.Rep.Ihom
+import TauCeti.RepresentationTheory.Rep.Ihom
 
 /-!
 # The singular chains twisted by a character

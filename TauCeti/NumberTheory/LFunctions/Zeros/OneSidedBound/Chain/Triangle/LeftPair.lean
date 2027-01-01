@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.Grid.Step
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.RatioPairs
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.Triangle.Lift
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Weight.Admissible
 
 /-!
 # Left pairs, reversed pairs and square data of the triangles of the theta chain

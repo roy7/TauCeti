@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Module.Right.Restriction.Functor
 public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.TopColumn
-public import TauCeti.Algebra.Homology.ModuleCat.Shift.Sequence
+import TauCeti.Algebra.Homology.ModuleCat.Shift.Sequence
 
 /-!
 # The component at a generator of top index under a shifted cochain map

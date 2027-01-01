@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.TotallyReal.AdaptedChart
-public import TauCeti.Geometry.Manifold.Riemannian.Section
+import TauCeti.Geometry.Manifold.Complex.TotallyReal.AdaptedChart
+import TauCeti.Geometry.Manifold.Riemannian.Section
 import Mathlib.Analysis.InnerProductSpace.EuclideanDist
 import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
@@ -14,6 +14,10 @@ import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.CompatibleMetric
 import TauCeti.LinearAlgebra.BilinearForm.ContinuousProd
 import TauCeti.LinearAlgebra.TotallyReal.CompatibleForm
 import TauCeti.Topology.Algebra.Module.BilinearForm
+public import TauCeti.Geometry.Manifold.Complex.TotallyReal.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Metrics for which `J T L` is orthogonal to `T L`

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.BundlePullback
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.ComplexLinear
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pulling distributional sections of complex vector bundles back along smooth maps

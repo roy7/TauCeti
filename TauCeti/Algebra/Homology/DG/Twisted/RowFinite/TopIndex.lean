@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Filtration
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Continuation
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Filtration
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Continuation
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Equivalence
 
 /-!

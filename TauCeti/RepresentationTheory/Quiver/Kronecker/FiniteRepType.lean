@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
 public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Basic
-public import TauCeti.RepresentationTheory.Quiver.Kronecker.Indecomposable
-public import TauCeti.RepresentationTheory.Quiver.Representation.DimensionVector
-public import TauCeti.RingTheory.AdjoinRoot.Basic
-public import TauCeti.RingTheory.Polynomial.Truncated.Basic
+import TauCeti.RepresentationTheory.Quiver.Kronecker.Indecomposable
+import TauCeti.RepresentationTheory.Quiver.Representation.DimensionVector
+import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.RingTheory.Polynomial.Truncated.Basic
+public import TauCeti.RepresentationTheory.Quiver.Kronecker.Representation
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.RingTheory.LocalRing.Basic
+public import Mathlib.RingTheory.AdjoinRoot
 
 /-!
 # The representation type of the generalized Kronecker quiver

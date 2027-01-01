@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.W1p
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.Convergence
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.W1p
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Convergence
 import TauCeti.Geometry.Symplectic.Floer.Pregluing.Convergence.BandChart
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
 
 /-!
 # Near a broken pair of pants, the orthonormal jets of `w_k - w_{R_k}` tend to zero

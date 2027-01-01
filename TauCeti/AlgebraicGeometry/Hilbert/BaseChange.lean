@@ -5,10 +5,13 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Hilbert.UniversalFamily
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Functor.BaseChange
+import TauCeti.AlgebraicGeometry.Hilbert.UniversalFamily
+import TauCeti.AlgebraicGeometry.IdealSheaf.Functor.BaseChange
 import TauCeti.CategoryTheory.Adjunction.Representable
 import TauCeti.CategoryTheory.Subfunctor.Iso
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Functor.UniversalFamily
+public import TauCeti.AlgebraicGeometry.Hilbert.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Base change of Hilbert functors of points

@@ -19,6 +19,8 @@ import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Analysis.SpecificLimits.Basic
 import TauCeti.Order.Filter.AtTopBot
 import TauCeti.Order.Filter.Ultrafilter
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Regularly varying sequences

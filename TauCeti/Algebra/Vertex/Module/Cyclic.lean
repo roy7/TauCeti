@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Vertex.Module.Restrict
 import TauCeti.Algebra.BigOperators.Finprod
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Cyclic submodules of weak modules

@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Moduli
-public import TauCeti.Analysis.PDE.Vortex.FramedGauge.OrbitChart
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.Moduli
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.OrbitChart
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.Topology.LocalAtTarget
 import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
-import TauCeti.Analysis.Polynomial.SymmetricPower
+public import TauCeti.Analysis.Polynomial.SymmetricPower
+public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Quotient
+public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Divisor
+import TauCeti.Analysis.PDE.Vortex.Divisor.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Sobolev moduli space of framed plane vortices is homeomorphic to `Sym ℂ m`

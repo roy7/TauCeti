@@ -12,6 +12,7 @@ public import Mathlib.RingTheory.Localization.AtPrime.Basic
 import TauCeti.RingTheory.AdicCompletion.Localization.Basic
 import TauCeti.RingTheory.AdicCompletion.Quotient
 import Mathlib.RingTheory.MvPowerSeries.Equiv
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Completion of a nodal chart

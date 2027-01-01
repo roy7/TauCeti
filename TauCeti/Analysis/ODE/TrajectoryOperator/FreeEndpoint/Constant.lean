@@ -11,6 +11,11 @@ import TauCeti.Analysis.Fredholm.Stabilization
 import TauCeti.Analysis.ODE.TrajectoryOperator.Kernel
 import TauCeti.MeasureTheory.Function.LpSeminorm.Exp
 import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
+import TauCeti.Analysis.ODE.EnergyEstimate.WeightCrossing
+import TauCeti.Algebra.Module.LinearMap.Index
+import Mathlib.Analysis.Calculus.MeanValue
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Free endpoint variables at a constant symmetric coefficient

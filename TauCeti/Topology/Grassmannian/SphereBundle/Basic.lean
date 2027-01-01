@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.Ball.Action
-public import TauCeti.Topology.Algebra.Group.Quotient.LocalSection
-public import TauCeti.Topology.Algebra.OrthogonalGroup
-public import TauCeti.Topology.Grassmannian.FrameQuotient
-public import TauCeti.Topology.Grassmannian.SphereBundle.SpecialUnitary
-public import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
+import TauCeti.Topology.Algebra.Group.Quotient.LocalSection
+import TauCeti.Topology.Algebra.OrthogonalGroup
+import TauCeti.Topology.Grassmannian.FrameQuotient
+import TauCeti.Topology.Grassmannian.SphereBundle.SpecialUnitary
+import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+import TauCeti.Topology.Algebra.UnitaryGroup
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Block
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The sphere bundle `SO(n) → SO(1 + n) → Sⁿ`

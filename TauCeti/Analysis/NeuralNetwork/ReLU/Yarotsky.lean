@@ -15,6 +15,7 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import TauCeti.Algebra.Order.Floor.UniformMesh
 import TauCeti.Algebra.Ring.Basic
+import TauCeti.Analysis.NeuralNetwork.ReLU.Constructions
 
 /-!
 # Yarotsky's approximation of the square

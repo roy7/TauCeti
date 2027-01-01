@@ -10,6 +10,8 @@ public import TauCeti.Dynamics.Billiard.PolygonalTable.InteriorAngle
 public import TauCeti.Dynamics.Billiard.PolygonalTable.ReflectionGroup
 
 import TauCeti.Analysis.Complex.Angle
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Rational polygons through their interior angles

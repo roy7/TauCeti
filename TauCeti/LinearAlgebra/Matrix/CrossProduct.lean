@@ -8,8 +8,10 @@ module
 public import Mathlib.LinearAlgebra.CrossProduct
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 public import Mathlib.LinearAlgebra.Matrix.Trace
-public import TauCeti.LinearAlgebra.UnitaryGroup
+import TauCeti.LinearAlgebra.UnitaryGroup
 import TauCeti.LinearAlgebra.CrossProduct
+public import Mathlib.LinearAlgebra.UnitaryGroup
+import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 
 /-!
 # How a matrix interacts with the cross product

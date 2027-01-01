@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.VonMangoldtCoeff
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Mellin
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.VonMangoldtCoeff
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Mellin
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Inversion
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.VonMangoldt
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Regroup
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
 
 /-!
 # First Riesz sums of twisted von Mangoldt coefficients

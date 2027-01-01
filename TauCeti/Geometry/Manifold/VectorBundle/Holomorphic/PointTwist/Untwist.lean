@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.BumpFunction
-public import TauCeti.Analysis.Calculus.FDeriv.NormComparison
-public import TauCeti.Analysis.Convex.Segment.Basic
-public import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
+import TauCeti.Analysis.Calculus.FDeriv.NormComparison
+import TauCeti.Analysis.Convex.Segment.Basic
+import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
 public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Negative.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.RealSmooth
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.RealSmooth
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 
 /-!
 # Untwisting a transverse zero of a section

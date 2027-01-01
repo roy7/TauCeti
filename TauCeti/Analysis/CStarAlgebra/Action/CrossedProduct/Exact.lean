@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Quotient
+import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Quotient
 public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Ideal
-public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Surjective
+import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Surjective
+import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Universal
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # Exactness and quotient isomorphism of full crossed products

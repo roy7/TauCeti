@@ -6,7 +6,7 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
 import Mathlib.Topology.Maps.Basic
 import TauCeti.AlgebraicGeometry.Curves.Projectivity
 import TauCeti.AlgebraicGeometry.Curves.Smooth.Basic
@@ -14,6 +14,9 @@ import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Restrict
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.Scheme.Connected.Component
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import TauCeti.Topology.NoetherianSpace.ConnectedComponents
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Affine neighborhoods of finite subsets of smooth proper curves

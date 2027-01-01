@@ -5,15 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Dagger.DaggerAlgebra.Map
+import TauCeti.RingTheory.Dagger.DaggerAlgebra.Map
 public import TauCeti.RingTheory.Dagger.IntegralWashnitzer.ScalarExtension
-public import TauCeti.RingTheory.Dagger.WeakCompletion.Presentation
+import TauCeti.RingTheory.Dagger.WeakCompletion.Presentation
 public import Mathlib.RingTheory.Flat.Basic
 import Mathlib.LinearAlgebra.TensorProduct.RightExactness
 import TauCeti.RingTheory.Dagger.SupSeminorm
 import TauCeti.RingTheory.Dagger.WeakCompletion.FaithfullyFlat
 import TauCeti.RingTheory.Flat.TensorProduct
 import TauCeti.Topology.Algebra.Ring.Subring
+public import TauCeti.RingTheory.Dagger.WeakCompletion.Noetherian
+public import TauCeti.RingTheory.Dagger.DaggerAlgebra.Completion
+import TauCeti.Analysis.Normed.Ring.Quotient.Basic
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.ClosedIdeal
+public import TauCeti.RingTheory.Affinoid.SupSeminorm
+import TauCeti.RingTheory.Affinoid.Continuity
+import TauCeti.Analysis.Normed.Group.Quotient
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The generic fibre of a weak completion

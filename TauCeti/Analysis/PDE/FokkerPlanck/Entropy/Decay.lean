@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.FokkerPlanck.Entropy.Dissipation
-public import TauCeti.Probability.Concentration.Poincare.RelativeEntropy
+import TauCeti.Probability.Concentration.Poincare.RelativeEntropy
 
 import Mathlib.Analysis.ODE.Gronwall
 import TauCeti.Probability.Concentration.Poincare.BakryEmery
+public import TauCeti.Probability.Concentration.Poincare.LogSobolev
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Decay of the relative entropy along classical Fokker–Planck flows

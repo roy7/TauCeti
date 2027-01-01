@@ -14,6 +14,9 @@ import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Basic
 import TauCeti.Analysis.Sobolev.Wkp.Extension
 import TauCeti.Analysis.Sobolev.Wkp.Gluing
 import TauCeti.Analysis.Sobolev.Wkp.Leibniz
+import TauCeti.Analysis.Distribution.Sobolev
+import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local `W^{k,p}` regularity is local `H^{k,p}` regularity

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.Local.GeneralLinear
+import TauCeti.NumberTheory.Height.Local.GeneralLinear
 public import TauCeti.NumberTheory.Height.Adelic.Tuple
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.Place.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.EntriesAndInv
 
 /-!
 # The dual-augmented height of an adelic matrix

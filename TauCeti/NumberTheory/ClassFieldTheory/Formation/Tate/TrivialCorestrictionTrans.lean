@@ -6,6 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Corestriction
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Corestriction of trivial coefficients in a tower

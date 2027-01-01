@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Descent.Parameter
-public import TauCeti.RepresentationTheory.DiscreteSeries.LowestKType.HolomorphicChamber
-public import TauCeti.RepresentationTheory.DiscreteSeries.LowestKType.Order
+import TauCeti.RepresentationTheory.DiscreteSeries.LowestKType.HolomorphicChamber
+import TauCeti.RepresentationTheory.DiscreteSeries.LowestKType.Order
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.RankBounds
+public import TauCeti.RepresentationTheory.DiscreteSeries.HolomorphicWeight
+public import TauCeti.RepresentationTheory.DiscreteSeries.LowestKType.Basic
+import Mathlib.Topology.Sheaves.Presheaf
 
 /-!
 # The weights of the separation argument on the descent spaces `W_j`

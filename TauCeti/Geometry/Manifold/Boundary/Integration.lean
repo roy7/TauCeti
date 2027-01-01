@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.Charts
-public import TauCeti.Geometry.Manifold.DifferentialForm.Support
-public import TauCeti.Geometry.Manifold.Measure
+import TauCeti.Geometry.Manifold.DifferentialForm.Support
+import TauCeti.Geometry.Manifold.Measure
+public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Basic
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Boundary restriction and null sets on manifolds

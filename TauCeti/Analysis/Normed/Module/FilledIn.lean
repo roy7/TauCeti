@@ -12,6 +12,7 @@ public import TauCeti.Topology.FilledIn
 import Mathlib.Analysis.LocallyConvex.WithSeminorms
 import TauCeti.Analysis.Normed.Module.Connected
 import TauCeti.Analysis.Normed.Module.FilledHull
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Normed-space operations on sets filled in an open set

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.HomotopyFiber
+import TauCeti.AlgebraicTopology.Homotopy.Relative.HomotopyFiber
 public import TauCeti.AlgebraicTopology.Homotopy.Relative.SerreFibration
 public import TauCeti.Topology.Homotopy.Quasifibration.Basic
 

@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Symplectic.Hamiltonian.LiouvilleArnold.Homology
 public import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.PeriodLattice
 
 import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.Fibration
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first homology of the Liouville tori of the spherical pendulum

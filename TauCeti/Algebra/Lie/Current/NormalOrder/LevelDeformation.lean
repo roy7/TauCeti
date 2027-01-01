@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Current.LevelDeformation.Basic
 public import TauCeti.Algebra.Lie.Current.NormalOrder.LieHom
+import TauCeti.Algebra.Category.ModuleCat.Tower.Summation
 
 /-!
 # Normally ordered products in the deformation in the level

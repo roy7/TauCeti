@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.GreenFunction.Representation.Ball.Basic
+import TauCeti.Analysis.PDE.GreenFunction.Representation.Ball.Basic
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.MeasureTheory.Integral.Bochner.Lp
 import TauCeti.MeasureTheory.Integral.Dilation
 import TauCeti.MeasureTheory.Integral.Scheffe
 import TauCeti.MeasureTheory.Measure.Map.Basic
+import TauCeti.Analysis.PDE.GreenFunction.Representation.Rescaled
+public import TauCeti.Analysis.PDE.TorsionFunction.Ball
+public import TauCeti.Analysis.PDE.GreenFunction.Rescaled
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Green kernel of a ball as a continuous `L¹`-valued map

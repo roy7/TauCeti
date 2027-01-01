@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Gluing.Map
-public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Space
+import TauCeti.Geometry.Manifold.Morse.Gluing.Map
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Space
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The unbroken continuation trajectories are dense

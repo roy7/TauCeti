@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Wkp.SmoothMultiplication
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Multiplication by smooth matrix and operator coefficients on `W^{k,p}(Ω)`

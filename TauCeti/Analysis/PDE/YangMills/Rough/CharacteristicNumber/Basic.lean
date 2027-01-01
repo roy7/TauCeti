@@ -13,6 +13,8 @@ import TauCeti.Analysis.PDE.YangMills.InvariantForm
 import TauCeti.MeasureTheory.Function.LpSeminorm.HilbertSchmidt
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.MeasureTheory.Integral.Dilation
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Characteristic numbers of rough connection potentials

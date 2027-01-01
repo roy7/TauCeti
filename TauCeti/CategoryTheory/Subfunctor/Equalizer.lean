@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Limits.Shapes.Equalizers
 public import Mathlib.CategoryTheory.Subfunctor.Equalizer
-public import TauCeti.CategoryTheory.Yoneda
+import TauCeti.CategoryTheory.Yoneda
 
 /-!
 # The equalizer of two natural maps between corepresentable functors

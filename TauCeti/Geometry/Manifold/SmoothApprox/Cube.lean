@@ -5,12 +5,20 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothApprox.Parametric
-public import TauCeti.Geometry.Manifold.SmoothApprox.NearbyFamilies
-public import TauCeti.Topology.Homotopy.Cube.Basic
+import TauCeti.Geometry.Manifold.SmoothApprox.Parametric
+import TauCeti.Geometry.Manifold.SmoothApprox.NearbyFamilies
+import TauCeti.Topology.Homotopy.Cube.Basic
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 import TauCeti.Geometry.Manifold.Instances.Icc.CubeCollar
 import TauCeti.Geometry.Manifold.IsManifold.Pi
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Regular representatives of cubical families

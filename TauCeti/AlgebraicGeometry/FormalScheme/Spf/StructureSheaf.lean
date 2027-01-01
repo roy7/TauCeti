@@ -9,13 +9,16 @@ public import Mathlib.Topology.Sheaves.Functors
 public import Mathlib.Topology.Sheaves.Limits
 public import Mathlib.Topology.Sheaves.LocallySurjective
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Carrier
-public import TauCeti.AlgebraicGeometry.StructureSheaf
-public import TauCeti.RingTheory.AdicCompletion.Limit
+import TauCeti.AlgebraicGeometry.StructureSheaf
+import TauCeti.RingTheory.AdicCompletion.Limit
 public import TauCeti.RingTheory.AdicRing.CompletedAway
 
 import Mathlib.Algebra.Category.Ring.Constructions
 import Mathlib.Topology.Sheaves.SheafCondition.Sites
 import TauCeti.RingTheory.Localization.Away.Quotient
+public import TauCeti.RingTheory.AdicCompletion.AlgHom
+public import Mathlib.AlgebraicGeometry.StructureSheaf
+public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 
 /-!
 # The structure sheaf of the formal spectrum

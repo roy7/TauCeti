@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
-public import TauCeti.Analysis.InnerProductSpace.FanDominance
-public import TauCeti.Data.Set.Card
+import TauCeti.Analysis.InnerProductSpace.FanDominance
+import TauCeti.Data.Set.Card
 import TauCeti.LinearAlgebra.Eigenspace.Transport
 import TauCeti.LinearAlgebra.End.Prod
+public import TauCeti.Analysis.InnerProductSpace.KyFan
+public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Basic
+import TauCeti.Analysis.InnerProductSpace.SingularValues
+import TauCeti.Data.Finsupp.Antitone
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Unitary-orbit estimates for orthogonal block sums

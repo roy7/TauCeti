@@ -10,6 +10,7 @@ public import TauCeti.Analysis.PDE.Vortex.Deformation
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.Analysis.Calculus.FDeriv.WithLp
 import TauCeti.Analysis.PDE.Vortex.Zeros
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Tensor products of plane vortex fields

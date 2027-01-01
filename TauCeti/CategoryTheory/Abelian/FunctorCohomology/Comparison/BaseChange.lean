@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.ScalarUnitIso
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.ScalarUnitIso
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison
-public import TauCeti.Algebra.Category.ModuleCat.Basic
+import TauCeti.Algebra.Category.ModuleCat.Basic
 import TauCeti.Algebra.Category.ModuleCat.ModuleCoeff
 
 /-!

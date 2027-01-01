@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Cross.Product
-public import TauCeti.AlgebraicTopology.Cohomology.Sphere.Basic
-public import TauCeti.AlgebraicTopology.Sphere.Contractible
-public import TauCeti.AlgebraicTopology.Sphere.Puncture
-public import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
+import TauCeti.AlgebraicTopology.Cohomology.Cross.Product
+import TauCeti.AlgebraicTopology.Cohomology.Sphere.Basic
+import TauCeti.AlgebraicTopology.Sphere.Contractible
+import TauCeti.AlgebraicTopology.Sphere.Puncture
+import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
 public import TauCeti.Topology.Homotopy.LusternikSchnirelmann.CupLength
+public import Mathlib.Analysis.Normed.Module.Basic
 
 /-!
 # The Lusternik–Schnirelmann category of spheres and their products

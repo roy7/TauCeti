@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Divisor.FormalPoint
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.GroupLaw
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Divisor.FormalPoint
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.GroupLaw
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.FormalPoint
 import TauCeti.AlgebraicGeometry.GroupScheme.ClosedSubgroup.Criterion
 import TauCeti.RingTheory.FormalGroup.CharP
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Divisor.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Add.Series
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.MonObj
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Multiples of the zero section which are subgroup schemes

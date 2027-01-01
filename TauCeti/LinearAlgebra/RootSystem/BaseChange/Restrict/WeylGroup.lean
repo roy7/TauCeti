@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Hom
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.ReflectionPerm
+import TauCeti.LinearAlgebra.RootSystem.Weyl.ReflectionPerm
 import TauCeti.LinearAlgebra.RootSystem.BaseChange.Balanced.WeylGroup
+import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+public import Mathlib.LinearAlgebra.RootSystem.WeylGroup
 
 /-!
 # Weyl group isomorphism under scalar restriction

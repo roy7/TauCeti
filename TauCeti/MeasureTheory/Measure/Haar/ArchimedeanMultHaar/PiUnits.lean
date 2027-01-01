@@ -7,6 +7,9 @@ module
 
 public import TauCeti.MeasureTheory.Group.Arithmetic
 public import TauCeti.MeasureTheory.Measure.Haar.ArchimedeanMultHaar
+import TauCeti.MeasureTheory.Constructions.Polish.Units
+import TauCeti.Topology.Algebra.Group.Units
+public import Mathlib.Topology.Algebra.Group.Units
 
 /-!
 # Haar measures on `(Φ → ℂ)ˣ` and on `(ℂˣ)^Φ`

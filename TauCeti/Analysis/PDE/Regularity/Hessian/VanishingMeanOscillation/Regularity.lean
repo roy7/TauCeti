@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.VanishingMeanOscillation.Normalized
-public import TauCeti.Analysis.Sobolev.Wkp.LinearIsometry
+import TauCeti.Analysis.PDE.Regularity.Hessian.VanishingMeanOscillation.Normalized
+import TauCeti.Analysis.Sobolev.Wkp.LinearIsometry
 import Mathlib.MeasureTheory.Function.LpSeminorm.Indicator
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Calculus.IteratedGradient.Trace
@@ -16,6 +16,11 @@ import TauCeti.Analysis.PDE.Regularity.Hessian.Freezing
 import TauCeti.Analysis.Sobolev.Wkp.Chain
 import TauCeti.Analysis.Sobolev.Wkp.Restriction
 import TauCeti.MeasureTheory.Function.BoundedMeanOscillation.ChangeOfVariables
+import TauCeti.Analysis.PDE.Ellipticity.AlmostEverywhere
+public import TauCeti.Analysis.PDE.Ellipticity.Basic
+public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Interior `W^{2,q}` regularity for coefficients of vanishing mean oscillation

@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralSequence.Comparison
-public import TauCeti.AlgebraicTopology.Singular.Empty
+import TauCeti.Algebra.Homology.SpectralSequence.Comparison
+import TauCeti.AlgebraicTopology.Singular.Empty
 public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.ChainFunctor
 public import TauCeti.AlgebraicTopology.Singular.Triple
 import TauCeti.Algebra.Homology.Embedding.ExtendSubobject
 import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
+import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Comparison
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.FirstPage
+import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Sequence
+public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # The spectral sequence of a filtered space

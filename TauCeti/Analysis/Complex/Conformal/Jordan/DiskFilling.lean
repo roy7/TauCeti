@@ -15,6 +15,9 @@ import TauCeti.Analysis.Complex.PlaneSeparation.Inside
 import TauCeti.Analysis.Normed.Module.FilledHull
 import TauCeti.Topology.OpenPartialHomeomorph.Basic
 import TauCeti.Topology.OpenPartialHomeomorph.SimplyConnected
+import TauCeti.Analysis.Complex.PlaneSeparation.JordanCurve
+import Mathlib.Topology.Algebra.UniformField
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Disk filling in a chart

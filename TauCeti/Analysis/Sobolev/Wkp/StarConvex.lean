@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.ShiftedMollification
+import TauCeti.Analysis.Sobolev.Wkp.ShiftedMollification
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 import TauCeti.Analysis.Normed.Module.Convex
 import TauCeti.Analysis.Sobolev.Wkp.CompactSupport
 import TauCeti.Analysis.Sobolev.Wkp.Leibniz
+import TauCeti.Analysis.Sobolev.Wkp.Local.Approximation
+public import TauCeti.Analysis.Sobolev.Wkp.Zero
 
 /-!
 # Density of functions smooth up to the boundary on star-shaped and convex domains

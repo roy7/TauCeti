@@ -5,7 +5,9 @@ Authors: Richard Eager, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
+import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
+public import Mathlib.AlgebraicGeometry.Scheme
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Recognizing pullbacks from lifts of an affine family

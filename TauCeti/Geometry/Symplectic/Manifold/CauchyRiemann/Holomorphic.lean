@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
 public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.CauchyRiemann
-public import TauCeti.Geometry.Manifold.VectorBundle.Pullback
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.RestrictScalars
 public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Operator
@@ -18,6 +18,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.GloballyGenerated
 import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroOne.Quotient
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.SmoothCokernel
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linearized operator of a holomorphic curve in a complex manifold

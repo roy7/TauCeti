@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.TensorProduct
+import TauCeti.LinearAlgebra.BilinearForm.TensorProduct
 public import TauCeti.QuantumGroups.HalfAlgebra.Rename
 import TauCeti.Algebra.Algebra.Subalgebra.Commute
 import TauCeti.Algebra.FreeAlgebra
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 
 /-!
 # The half algebra of an orthogonal sum

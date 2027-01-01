@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
-public import TauCeti.Analysis.CStarAlgebra.Ideal
+import TauCeti.Analysis.CStarAlgebra.Ideal
 public import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Self
 public import TauCeti.Analysis.CStarAlgebra.Multiplier.Strict.Topology
 import TauCeti.Analysis.CStarAlgebra.Module.Factorization
 import TauCeti.Analysis.Normed.Algebra.Multiplier.Ideal
 import TauCeti.Topology.ApproximateUnit
 import TauCeti.Topology.Constructions.Basic
+public import TauCeti.Analysis.Normed.Group.Star
 
 /-!
 # Adjointable operators as multipliers of the module-compact operators

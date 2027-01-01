@@ -17,6 +17,8 @@ import TauCeti.Analysis.Normed.Operator.Dense.Basic
 import TauCeti.NumericalAnalysis.Eigenvalue.RitzValueConvergence
 import TauCeti.NumericalAnalysis.Eigenvalue.SolutionOperatorConvergence
 import TauCeti.Topology.MetricSpace.Pseudo.Lemmas
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
+import TauCeti.Analysis.InnerProductSpace.Positive.Basic
 
 /-!
 # Convergence of a spectral approximation

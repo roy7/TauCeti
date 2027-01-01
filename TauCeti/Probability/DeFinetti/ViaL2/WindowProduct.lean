@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.DeFinetti.ViaL2.EmpiricalToDirecting
+import TauCeti.Probability.DeFinetti.ViaL2.EmpiricalToDirecting
 public import TauCeti.Probability.Process.DisjointWindow
-public import TauCeti.MeasureTheory.Function.ProductL1Convergence
+import TauCeti.MeasureTheory.Function.ProductL1Convergence
+import TauCeti.Probability.Process.BlockAverage.Measurable
+public import TauCeti.Probability.Process.BlockAverage.Basic
+public import TauCeti.Probability.Process.Tail.ConditionalLaw.Basic
+public import TauCeti.Probability.Exchangeability.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Simultaneous convergence of a product of indicator block averages

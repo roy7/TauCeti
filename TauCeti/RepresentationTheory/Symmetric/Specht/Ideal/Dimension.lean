@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.HookLength.Formula
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Idempotent
+import TauCeti.Combinatorics.Young.HookLength.Formula
+import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Idempotent
 -- Non-public: the comparison of the two Specht-module presentations and the standard basis of the
 -- Specht module are both used inside proofs, never in the type of an exported declaration.
 import TauCeti.RepresentationTheory.Symmetric.Specht.Comparison
 import TauCeti.RepresentationTheory.Symmetric.Specht.StandardBasis
+public import TauCeti.Combinatorics.Young.HookLength.Basic
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The dimension of a Young-symmetrizer ideal, and the scalar of essential idempotence

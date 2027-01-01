@@ -14,6 +14,7 @@ import Mathlib.RingTheory.Finiteness.Small
 import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Factorization
 import TauCeti.RingTheory.Flat.Balanced.Closure
 import TauCeti.RingTheory.Flat.Balanced.SingleObj
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Projective and flat modules over a ring

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
 public import Mathlib.AlgebraicGeometry.Morphisms.Affine
-public import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
+import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
 public import TauCeti.AlgebraicGeometry.Modules.Linear
 public import TauCeti.AlgebraicGeometry.VectorBundle.InternalHom.ShortExact
 public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
@@ -17,6 +17,11 @@ import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Colimits
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
 import TauCeti.AlgebraicGeometry.VectorBundle.ProjectionFormula
 import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.Affine
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.InternalHom.Quasicoherent
+import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Basic
+import TauCeti.AlgebraicGeometry.Modules.Biprod
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 
 /-!
 # Extension groups out of a vector bundle

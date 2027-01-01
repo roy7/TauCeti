@@ -16,6 +16,7 @@ import TauCeti.Analysis.SpecialFunctions.Bessel.Generating
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.RepresentationTheory.T3.Bessel
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The addition theorem in polar form and the multiplication formula for `Jₙ`

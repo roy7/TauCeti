@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.ExponentialIntegrators.EvolutionFamily
-public import TauCeti.Analysis.ODE.Propagator.OneSided
-public import TauCeti.Analysis.ODE.VariationOfConstants
+import TauCeti.Analysis.ODE.Propagator.OneSided
+import TauCeti.Analysis.ODE.VariationOfConstants
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Analysis.ODE.Propagator
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Evolution families of bounded linear parts

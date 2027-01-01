@@ -11,6 +11,10 @@ import TauCeti.Analysis.Sobolev.FiniteMeasure
 import TauCeti.Analysis.SpecificLimits.FastGeometric
 import TauCeti.MeasureTheory.Function.LocalBoundsOnBalls
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
+import TauCeti.Analysis.Sobolev.Embedding
+import TauCeti.Analysis.Sobolev.W1p.CompactSupport
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 
 /-!
 # De Giorgi's energy recursion and iteration

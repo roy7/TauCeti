@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gamma.Basic
-public import TauCeti.Probability.StochasticOrder.Basic
-public import TauCeti.Probability.StochasticOrder.LikelihoodRatio
+import TauCeti.Probability.Distributions.Gamma.Basic
+import TauCeti.Probability.StochasticOrder.Basic
+import TauCeti.Probability.StochasticOrder.LikelihoodRatio
 import TauCeti.Probability.Distributions.Gamma.PDF
+public import TauCeti.Probability.StochasticOrder.HazardRate
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Quantile.Basic
+public import Mathlib.Probability.Distributions.Gamma
 
 /-!
 # Stochastic comparison of Gamma laws

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.LaurentSeries.CoordinateAlgebra.Differential.Basic
 public import TauCeti.RingTheory.Poisson.Cotangent
+import TauCeti.RingTheory.Kaehler.Basic
 
 /-!
 # The Lie–Rinehart algebra of continuous differentials

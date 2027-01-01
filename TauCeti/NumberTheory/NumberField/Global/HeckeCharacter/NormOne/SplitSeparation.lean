@@ -6,16 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.AlgebraicTwist
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.BaseChange
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.InfinityType
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Weight
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Shift
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.BaseChange
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.InfinityType
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Weight
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Shift
 import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.AlgebraicValues
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Restriction
 import TauCeti.NumberTheory.NumberField.Global.Ideles.FiniteIdeal
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.One
 import TauCeti.NumberTheory.NumberField.Units.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Characters of `U(1)` whose base changes separate split places

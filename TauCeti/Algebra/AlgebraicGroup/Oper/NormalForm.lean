@@ -5,12 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Oper.Normalization
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.DrinfeldSokolov
+import TauCeti.Algebra.AlgebraicGroup.Oper.Normalization
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.DrinfeldSokolov
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.Smooth
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.GeometricPoints
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension.Submodule
+public import TauCeti.Algebra.AlgebraicGroup.Oper.Gauge
+public import TauCeti.Algebra.Lie.Sl2.DrinfeldSokolov
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.TwoWeylCocharacter
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Weights
+public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Tangent
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Drinfeld–Sokolov coordinates of opers on the trivial torsor

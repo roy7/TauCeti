@@ -18,6 +18,11 @@ import TauCeti.Geometry.Manifold.MFDeriv.Chart.Slice
 import TauCeti.Geometry.Manifold.VectorField.Chart.IntegralCurve
 import TauCeti.Geometry.Manifold.VectorField.Regularity
 import TauCeti.Topology.UniformSpace.UniformConvergence.Limit
+import Mathlib.Geometry.Manifold.IntegralCurve.Transform
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The global stable manifold of a hyperbolic zero of a vector field

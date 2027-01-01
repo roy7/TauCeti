@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Over.Opens
 public import TauCeti.AlgebraicGeometry.Sites.Fppf.Cohomology
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Relative.Sections
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Relative.Sections
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.ULift.Relative
 
 import TauCeti.AlgebraicGeometry.Sites.Fppf.Excision

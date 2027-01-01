@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
-public import TauCeti.Analysis.ODE.LyapunovPerron.Basic
+import TauCeti.Analysis.ODE.LyapunovPerron.Basic
 -- Private: the improper integrals, the exponential identities, the two-sided exponential kernel
 -- bound and the measurability of truncated integrals are used only inside the proofs below.
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
@@ -15,6 +15,9 @@ import TauCeti.Algebra.Group.Semiconj
 import TauCeti.Analysis.Normed.Operator.Exponential
 import TauCeti.MeasureTheory.Integral.Exp.Decay
 import TauCeti.MeasureTheory.Integral.Prod.Basic
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The whole-line Green integral of an exponential dichotomy

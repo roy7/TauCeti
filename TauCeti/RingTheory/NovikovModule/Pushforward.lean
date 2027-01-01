@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.NovikovModule.MapOfMatrix
+import TauCeti.RingTheory.NovikovModule.MapOfMatrix
 public import TauCeti.RingTheory.NovikovModule.MapRange
 
 /-!

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NewtonPolygon.Puiseux
+import TauCeti.NumberTheory.NewtonPolygon.Puiseux
+public import TauCeti.RingTheory.LaurentSeries.Puiseux.Valuation
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Counting Puiseux roots of nonnegative order

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Cone
-public import TauCeti.Geometry.Manifold.Riemannian.WarpedProd.Volume
+import TauCeti.Geometry.Manifold.Riemannian.WarpedProd.Volume
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.InnerProductSpace
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Restriction
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 
 /-!
 # Volume in cone coordinates

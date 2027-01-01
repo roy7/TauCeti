@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.MulActionSheaf.Lattice.Fiber
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.MulActionSheaf.Lattice.Fiber
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.MulActionSheaf.Lattice.Map
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Basic
 
 /-!
 # A sheaf with a free action as the limit of its quotients by subgroups

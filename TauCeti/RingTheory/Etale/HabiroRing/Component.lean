@@ -13,6 +13,8 @@ import Mathlib.RingTheory.PowerSeries.NoZeroDivisors
 import Mathlib.RingTheory.Smooth.Flat
 import TauCeti.NumberTheory.Cyclotomic.DistributionRelation
 import TauCeti.RingTheory.AdjoinRoot.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The component decomposition of the arithmetic Habiro ring

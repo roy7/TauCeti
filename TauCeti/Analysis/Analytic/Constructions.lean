@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Analytic.Constructions
 public import TauCeti.Analysis.Calculus.FormalMultilinearSeries
-import Mathlib.Analysis.Normed.Operator.Mul
+public import Mathlib.Analysis.Normed.Operator.Mul
 import Mathlib.Analysis.Normed.Ring.InfiniteSum
 import TauCeti.Analysis.Normed.Module.InfiniteSum
 import TauCeti.Analysis.Normed.Operator.Basic

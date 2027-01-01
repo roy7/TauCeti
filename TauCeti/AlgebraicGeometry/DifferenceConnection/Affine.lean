@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Subcategory
 public import TauCeti.AlgebraicGeometry.DifferenceConnection.PoleFree
 public import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Pullback
-public import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
+import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Affine equivalence for pole-free relative difference connections

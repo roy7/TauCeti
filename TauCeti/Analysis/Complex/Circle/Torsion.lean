@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Circle.Basic
+import TauCeti.Analysis.Complex.Circle.Basic
 public import Mathlib.Algebra.GCDMonoid.Finset
 public import Mathlib.Algebra.GCDMonoid.Nat
 public import Mathlib.LinearAlgebra.FreeModule.Basic
@@ -17,6 +17,7 @@ import Mathlib.Data.Fintype.Pi
 import Mathlib.Topology.Algebra.Order.Archimedean
 import TauCeti.GroupTheory.Exponent
 import TauCeti.LinearAlgebra.LinearIndependent.MonoidHom
+public import Mathlib.Analysis.Complex.Circle
 
 /-!
 # Torsion of the circle and of products of circles

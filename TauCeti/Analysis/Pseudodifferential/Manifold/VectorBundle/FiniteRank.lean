@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Projection
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.SmoothKernel
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.SmoothKernel
 public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
 public import TauCeti.MeasureTheory.Function.LpSection.Dense
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import TauCeti.Analysis.InnerProductSpace.Complex.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Finite-rank operators between vector bundles have smooth kernels

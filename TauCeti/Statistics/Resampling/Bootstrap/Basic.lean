@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Kernel.CondDistrib
-public import TauCeti.MeasureTheory.Measure.ProductKernel
+import TauCeti.Probability.Kernel.CondDistrib
+import TauCeti.MeasureTheory.Measure.ProductKernel
 public import TauCeti.Probability.Independence.IdenticallyDistributed
-public import TauCeti.Probability.PopulationSampling.Finite
+import TauCeti.Probability.PopulationSampling.Finite
+public import Mathlib.MeasureTheory.Measure.FiniteMeasurePi
+public import TauCeti.Probability.Process.EmpiricalMeasure
 
 /-!
 # The nonparametric bootstrap: the resampling kernel

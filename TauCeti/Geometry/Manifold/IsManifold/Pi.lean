@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.IsManifold.ExtChartAt
-public import TauCeti.Analysis.Calculus.ContDiff.Pi
-public import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import TauCeti.Analysis.Calculus.ContDiff.Pi
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
 
 /-!
 # Finite products of manifolds

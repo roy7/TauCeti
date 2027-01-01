@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Ray
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Segment
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Geodesic segments, rays and lines between points of `ℍ ∪ ∂ℍ`

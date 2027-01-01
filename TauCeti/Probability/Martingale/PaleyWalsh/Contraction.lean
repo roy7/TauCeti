@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Martingale.PaleyWalsh.Basic
-public import TauCeti.MeasureTheory.Function.LpSeminorm.PhaseContraction
+import TauCeti.MeasureTheory.Function.LpSeminorm.PhaseContraction
 
 /-!
 # Contraction of Paley–Walsh transforms

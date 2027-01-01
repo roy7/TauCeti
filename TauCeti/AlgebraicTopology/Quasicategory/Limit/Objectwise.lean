@@ -11,6 +11,7 @@ import TauCeti.AlgebraicTopology.Quasicategory.Limit.ConeExtension
 import TauCeti.AlgebraicTopology.Quasicategory.MappingSpace.TerminalVertex
 import TauCeti.AlgebraicTopology.SimplicialSet.InternalHom.Op
 import TauCeti.AlgebraicTopology.SimplicialSet.RelativeExtension
+import TauCeti.AlgebraicTopology.Quasicategory.Slice
 
 /-!
 # Objectwise limits and colimits in functor quasicategories

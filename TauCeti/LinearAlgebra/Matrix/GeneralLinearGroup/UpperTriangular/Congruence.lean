@@ -10,17 +10,19 @@ public import Mathlib.RingTheory.Jacobson.Ideal
 -- `Subgroup.index_comap_of_surjective` and `Subgroup.index_ker`.
 public import Mathlib.GroupTheory.Index
 -- `Matrix.GeneralLinearGroup.map_surjective` lifts invertible matrices modulo `I`.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Lift
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Lift
 -- `TauCeti.parahoricSubgroup` gives the general parahoric congruence subgroup.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Triangular
 -- `TauCeti.UpperTriangularGroup.map_surjective` lifts invertible upper-triangular matrices.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Lift
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Lift
 -- `Matrix.exists_blockUnitriangular_mul_blockTriangular` is block row reduction.
-public import TauCeti.LinearAlgebra.Matrix.LDU
+import TauCeti.LinearAlgebra.Matrix.LDU
 -- `TauCeti.isPGroup_upperUnitriangularGroup` in prime characteristic.
-public import TauCeti.LinearAlgebra.Matrix.UnitriangularP
+import TauCeti.LinearAlgebra.Matrix.UnitriangularP
 
 import Mathlib.LinearAlgebra.Matrix.Adjugate
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+public import Mathlib.GroupTheory.PGroup
 
 /-!
 # Upper-triangular congruence subgroups

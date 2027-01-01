@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Analysis.Calculus.Gradient.Basic
 public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
-public import TauCeti.Analysis.Calculus.DifferentialForm.HodgeLaplacian
+import TauCeti.Analysis.Calculus.DifferentialForm.HodgeLaplacian
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Sum
+public import TauCeti.Analysis.Calculus.DifferentialForm.Codifferential
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Witten differential, codifferential and Laplacian of forms in an orthonormal frame

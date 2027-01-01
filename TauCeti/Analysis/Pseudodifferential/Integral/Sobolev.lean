@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Integral.Basic
+import TauCeti.Analysis.Pseudodifferential.Integral.Basic
 public import TauCeti.Analysis.Pseudodifferential.Sobolev
-public import TauCeti.Analysis.Sobolev.BesselPotential.Distribution
+import TauCeti.Analysis.Sobolev.BesselPotential.Distribution
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.Basic
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Integral
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Parameter integrals of symbols as Bochner integrals of Sobolev operators

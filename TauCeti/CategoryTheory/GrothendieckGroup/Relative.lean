@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Homology.ShortComplex.Exact
 public import TauCeti.CategoryTheory.GrothendieckGroup.Split
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.EssentiallySmall
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Preadditive
-public import TauCeti.CategoryTheory.Preadditive.UnipotentCommutator
+import TauCeti.CategoryTheory.Preadditive.UnipotentCommutator
 
 import TauCeti.Algebra.Homology.ShortComplex.Splitting
 

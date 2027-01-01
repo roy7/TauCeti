@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.ModelExistence.OmittingTypes
+import TauCeti.ModelTheory.ModelExistence.OmittingTypes
+public import TauCeti.ModelTheory.ModelExistence.Isolation
 
 /-!
 # Regression examples: first-order isolation and the omitting types theorem

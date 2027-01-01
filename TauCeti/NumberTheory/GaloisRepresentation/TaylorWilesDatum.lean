@@ -17,6 +17,10 @@ import TauCeti.LinearAlgebra.Matrix.Charpoly.Separable
 import TauCeti.FieldTheory.Finite.Card
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Quotient.Basic
 import TauCeti.RingTheory.Ideal.FiniteQuotient
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Taylor–Wiles data for a rank-two residual Galois representation

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.InnerProductSpace.SingularValues.Second
+import TauCeti.Analysis.InnerProductSpace.SingularValues.Second
 import TauCeti.Analysis.Matrix.EntrywiseOpNorm
 import TauCeti.Analysis.Matrix.EuclideanLin.Transpose
 import TauCeti.Analysis.Matrix.SingularValues
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # Regular bipartite multigraphs with ports and their second singular value

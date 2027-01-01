@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.FGModuleCat.Stable.Basic
-public import TauCeti.Algebra.Homology.GorensteinProjective.Buchweitz
+import TauCeti.Algebra.Homology.GorensteinProjective.Buchweitz
 public import TauCeti.Algebra.Homology.TotallyAcyclic.Abelian.Frobenius.Abelian
 public import TauCeti.Algebra.Homology.TotallyAcyclic.Abelian.Triangulated
+public import TauCeti.Algebra.Category.FGModuleCat.Frobenius
+public import TauCeti.Algebra.Category.FGModuleCat.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The stable module category of a self-injective algebra is its singularity category

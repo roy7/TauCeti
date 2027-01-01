@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.TameModulus
 
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Ray
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Modulus
 
 /-!
 # Critical pairs for characters of the norm-one torus

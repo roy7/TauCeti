@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Determinantal.TracyWidom
-public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Eigenvalues
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Eigenvalues
 import TauCeti.Analysis.Calculus.LadderSum
 import TauCeti.Analysis.InnerProductSpace.Gram.Resolvent
 import TauCeti.Analysis.SpecialFunctions.Airy.Recessive
@@ -17,6 +17,11 @@ import TauCeti.MeasureTheory.Integral.Exp.Decay
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.Probability.RandomMatrices.BetaEnsemble.Hermite.HalfLine
 import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LargestEigenvalue.TracyWidom
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LocalScaling
+public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Basic
+public import TauCeti.Probability.RandomMatrices.BetaEnsemble.Hermite.Basic
+import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Tail
+public import Mathlib.Analysis.Matrix.Spectrum
 
 /-!
 # The Tracy–Widom limit of the largest GOE eigenvalue along even sizes

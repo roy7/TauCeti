@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.OperatorIdeal.Family.HilbertSchmidt
 public import TauCeti.Analysis.OperatorIdeal.Family.KyFan.Basic
 public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Ky Fan dominance of operator-ideal families

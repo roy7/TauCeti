@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Data.Fin.Sum
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Even.EquivEven
-public import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Eigenspace
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Eigenspace
 import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
 import TauCeti.LinearAlgebra.End.Restrict
+public import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Complex
 
 /-!
 # The odd volume element under the dimension-raising equivalence

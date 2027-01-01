@@ -12,6 +12,10 @@ import TauCeti.RingTheory.MvPolynomial.Localization.Rename
 import Mathlib.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
 import TauCeti.FieldTheory.Galois.FixedField
 import TauCeti.RingTheory.MvPolynomial.Symmetric.ArtinBasis
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Symmetric rational functions

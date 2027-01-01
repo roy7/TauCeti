@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.FiniteType.Basic
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Symmetrizable
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Restriction of a Cartan datum to a set of simple roots

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.ContDiffMapSupportedIn
+import TauCeti.Analysis.Distribution.ContDiffMapSupportedIn
 public import Mathlib.Topology.ContinuousMap.Compact
 public import Mathlib.Topology.ContinuousMap.SecondCountableSpace
 import TauCeti.Analysis.Normed.Module.Multilinear.SecondCountable
 import TauCeti.Topology.MetricSpace.Pseudo.Constructions
+public import Mathlib.Analysis.Distribution.ContDiffMapSupportedIn
 
 /-!
 # Second countability of the spaces of functions supported in a compact set

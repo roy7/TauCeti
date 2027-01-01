@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.HopfAlgebra.Integral.Universal.Norm
-public import TauCeti.Algebra.HopfAlgebra.UniversalCompletion
+import TauCeti.Algebra.HopfAlgebra.UniversalCompletion
+public import TauCeti.Analysis.CStarAlgebra.UniversalSeminorm.Completion
 
 /-!
 # Faithfulness of the universal completion for compact-type Hopf star algebras

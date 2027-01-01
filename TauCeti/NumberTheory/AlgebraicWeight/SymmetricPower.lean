@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.AlgebraicWeight.CoefficientModule
-public import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.InverseTranspose
+import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.InverseTranspose
 public import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Polynomial
 import TauCeti.RingTheory.MvPolynomial.BinaryMonomial
+public import TauCeti.RepresentationTheory.Character.Twist
 
 /-!
 # The one-variable coefficient module `L_{n,s}` as a symmetric power

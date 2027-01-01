@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Heisenberg.Fock.Basic
-public import TauCeti.Algebra.Vertex.Reconstruction
+import TauCeti.Algebra.Vertex.Reconstruction
 public import TauCeti.Algebra.Vertex.Subalgebra
+public import TauCeti.Algebra.Vertex.NthProduct
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Heisenberg vertex algebra

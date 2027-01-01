@@ -8,10 +8,14 @@ module
 public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 public import Mathlib.MeasureTheory.Measure.SeparableMeasure
 public import Mathlib.MeasureTheory.Measure.Typeclasses.NullSingletonClass
-public import TauCeti.Probability.Distributions.Gaussian.LpSpan
+import TauCeti.Probability.Distributions.Gaussian.LpSpan
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Dimension
 import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Moments
 import TauCeti.Probability.Independence.Atomless
+public import Mathlib.Analysis.Normed.Lp.lpSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.CStarAlgebra.Classes
+public import Mathlib.Analysis.InnerProductSpace.Defs
 
 /-!
 # Separable Hilbert spaces inside `Lᵖ`

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
+import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
 
 -- Access the body of `IsLocalDiffeomorphAt` to destructure and rebuild its witness.
 import all Mathlib.Geometry.Manifold.LocalDiffeomorph

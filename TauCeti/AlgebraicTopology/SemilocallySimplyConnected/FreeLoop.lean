@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Subspace
+import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Subspace
 public import TauCeti.Topology.MappingSpace.FreeLoop.Basic
+public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
 
 /-!
 # Semilocal simple connectivity of the contractible free loops

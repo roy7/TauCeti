@@ -9,6 +9,8 @@ public import TauCeti.RingTheory.WittVector.ModP.Basic
 public import TauCeti.RingTheory.WittVector.Truncated.Teichmuller
 
 import TauCeti.RingTheory.WittVector.Teichmuller.Congruence
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The residue coefficient map to Witt vectors modulo `p`

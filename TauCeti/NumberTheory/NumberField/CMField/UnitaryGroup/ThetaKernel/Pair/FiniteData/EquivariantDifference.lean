@@ -7,8 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.MatchedFunctions.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.EquivariantLift
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.FiniteData.LargeTranslate
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.FiniteData.SmallTranslate
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.FiniteData.LargeTranslate
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.FiniteData.SmallTranslate
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.SemilocalCharacter.Basic
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.SplitTame
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Cartan.Symmetric
@@ -23,6 +23,10 @@ import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.SemilocalC
 import TauCeti.RepresentationTheory.Smooth.CompactSupport.MatrixReading
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.PiIntegers
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.PiIntegers.MaximalSpectrum
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.FiniteData
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The equivariant difference of the large and small theta integrals

@@ -8,6 +8,7 @@ module
 public import TauCeti.Computability.Hierarchy.NormalForm.Basic
 import TauCeti.Data.List.TakeDrop
 import TauCeti.Data.PFun.Basic
+public import TauCeti.Computability.SingleOracle.Combinators
 
 /-!
 # Effective Boolean transformations of arithmetical normal-form codes

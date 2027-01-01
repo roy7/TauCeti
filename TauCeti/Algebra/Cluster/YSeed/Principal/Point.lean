@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.CoefficientSemifield.Universal
+import TauCeti.Algebra.Cluster.CoefficientSemifield.Universal
 public import TauCeti.Algebra.Cluster.Laurent.FrozenOrder
-public import TauCeti.Algebra.Cluster.YSeed.Points
+import TauCeti.Algebra.Cluster.YSeed.Points
 public import TauCeti.Algebra.Cluster.YSeed.Principal.Basic
 
 /-!

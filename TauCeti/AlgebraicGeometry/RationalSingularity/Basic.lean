@@ -14,6 +14,10 @@ import TauCeti.AlgebraicGeometry.Blowup.Tower.Cohomology
 import TauCeti.AlgebraicGeometry.Cohomology.Affine
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.Composition
 import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+import TauCeti.RingTheory.RegularLocalRing.Normal
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.RegularLocalRing.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Rational singularities

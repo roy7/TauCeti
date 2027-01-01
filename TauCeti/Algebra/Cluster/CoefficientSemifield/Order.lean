@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Cluster.CoefficientSemifield.Tropical
 public import TauCeti.Algebra.Cluster.CoefficientSemifield.Universal
 public import TauCeti.Algebra.MvPolynomial.Laurent.Order
 import Mathlib.Algebra.Tropical.BigOperators
+public import TauCeti.Algebra.Group.UniqueProds.TorsionFree
 
 /-!
 # Orders of subtraction-free rational functions

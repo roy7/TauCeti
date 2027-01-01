@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 public import TauCeti.Topology.VectorBundle.Determinant
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.FiberwiseEquiv
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FiberwiseEquiv
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.EulerClass
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern class of a complex vector bundle

@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
-public import TauCeti.Algebra.Group.Subgroup.Normalizer
-public import TauCeti.GroupTheory.Commutator.Basic
+import TauCeti.Algebra.Group.Subgroup.Normalizer
+import TauCeti.GroupTheory.Commutator.Basic
 public import TauCeti.GroupTheory.PLowerCentralSeries
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.Characteristic
-public import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Group.Subgroup
+public import TauCeti.GroupTheory.QuotientGroup.Map
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The lower `p`-series of a topological group

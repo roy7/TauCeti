@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Homology.ModuleCat.DerivedCategory.Generator
 public import TauCeti.Algebra.Homology.ModuleCat.DerivedCategory.RestrictScalars
 import TauCeti.Algebra.Homology.ModuleCat.DerivedCategory.Basic
 import TauCeti.CategoryTheory.Shift.Adjunction
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Boundary cases of derived scalar extension

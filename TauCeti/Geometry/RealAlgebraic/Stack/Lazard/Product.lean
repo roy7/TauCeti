@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.Basic
 import TauCeti.Topology.Algebra.MvPolynomial.Lazard
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Lazard delineations of products

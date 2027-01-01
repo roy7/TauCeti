@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Mixed.LeftRight.Partners
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Mixed.RightLeft.Partners
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Mixed.LeftRight.Partners
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Mixed.RightLeft.Partners
 public import TauCeti.KnotTheory.Grid.Commutation.Overlap.PentagonTerminal.Sum
+public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Mixed.LeftRight.Basic
+public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Mixed.RightLeft.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Same-side pentagon--rectangle contributions in grid commutation

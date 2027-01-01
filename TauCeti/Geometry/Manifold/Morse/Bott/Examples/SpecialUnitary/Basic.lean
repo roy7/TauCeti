@@ -7,10 +7,14 @@ module
 
 public import TauCeti.Geometry.Manifold.Instances.Unitary.Sphere.Bundle
 public import TauCeti.Geometry.Manifold.Morse.Bott.Count
-public import TauCeti.Geometry.Manifold.Morse.Bott.Submersion
+import TauCeti.Geometry.Manifold.Morse.Bott.Submersion
 public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
 import TauCeti.Analysis.Matrix.UnitaryGroup.Connected
 import TauCeti.AlgebraicTopology.Singular.SpecialUnitary
+import TauCeti.Geometry.Manifold.Morse.Submersion
+public import TauCeti.Geometry.Manifold.RegularValue.ManifoldLevel
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The height function of `S^(2n+1)` pulled back to `SU(1 + n)`

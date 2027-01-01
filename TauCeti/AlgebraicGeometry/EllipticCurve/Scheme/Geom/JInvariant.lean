@@ -7,9 +7,12 @@ module
 
 public import Mathlib.AlgebraicGeometry.AffineSpace
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Glue
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Glue
 import TauCeti.AlgebraicGeometry.AffineSpace.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.JInvariant
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The `j`-invariant of an elliptic curve over a scheme

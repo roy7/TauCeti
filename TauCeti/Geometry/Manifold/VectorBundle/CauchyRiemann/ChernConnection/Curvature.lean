@@ -7,13 +7,14 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ChernConnection.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Tensor
-public import TauCeti.Geometry.Symplectic.Manifold.Nijenhuis
+import TauCeti.Geometry.Symplectic.Manifold.Nijenhuis
 import TauCeti.Analysis.InnerProductSpace.Complex.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.ComplexLinear
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Metric
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The curvature of a Chern connection has type `(1,1)`

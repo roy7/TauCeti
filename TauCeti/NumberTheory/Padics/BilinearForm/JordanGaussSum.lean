@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.BilinearForm.JordanSplitting.Basic
-public import TauCeti.NumberTheory.Padics.BilinearForm.GaussSum
+import TauCeti.NumberTheory.Padics.BilinearForm.GaussSum
 import TauCeti.Algebra.Group.AddChar.Basic
 import TauCeti.LinearAlgebra.BilinearForm.JordanSplitting.GaussSum
 import TauCeti.LinearAlgebra.Matrix.BilinearForm
@@ -14,6 +14,11 @@ import TauCeti.LinearAlgebra.Submodule.Compl
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.LinearAlgebra.Matrix.GaussSum
 import TauCeti.LinearAlgebra.PerfectPairing.Basis
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
+public import Mathlib.NumberTheory.Padics.RingHoms
+public import TauCeti.LinearAlgebra.BilinearForm.Characteristic
+public import Mathlib.NumberTheory.LegendreSymbol.ZModChar
+import TauCeti.LinearAlgebra.BilinearForm.Basic
 
 /-!
 # Gauss sums of the lower constituents of a dyadic Jordan splitting

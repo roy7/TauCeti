@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
-public import TauCeti.Dynamics.HadamardPerron.ContDiff
+import TauCeti.Dynamics.HadamardPerron.ContDiff
 import Mathlib.Analysis.Calculus.ContDiff.Basic
 import Mathlib.Analysis.Calculus.ContDiff.Comp
 import Mathlib.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 import TauCeti.Analysis.InnerProductSpace.Projection.Chord
+public import TauCeti.Dynamics.HadamardPerron.GraphTransform
+public import TauCeti.Dynamics.HadamardPerron.Rates
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # The Hadamard–Perron theorem in an orthogonal sum

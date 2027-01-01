@@ -8,7 +8,8 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Closed
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Biproduct
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Closed
+import TauCeti.CategoryTheory.Monoidal.Rigid.Closed
+import TauCeti.CategoryTheory.Monoidal.Closed.Basic
 
 /-!
 # Finite free sheaves of modules are self-dual

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Homology.Commutation.FullyBlocked
-public import TauCeti.KnotTheory.Grid.Move.Unknot
-public import TauCeti.KnotTheory.Grid.SmallGrid.Homology
-public import TauCeti.KnotTheory.Grid.Stabilization.FullyBlocked.Homology
+import TauCeti.KnotTheory.Grid.Homology.Commutation.FullyBlocked
+import TauCeti.KnotTheory.Grid.Move.Unknot
+import TauCeti.KnotTheory.Grid.SmallGrid.Homology
+import TauCeti.KnotTheory.Grid.Stabilization.FullyBlocked.Homology
+public import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.Bigraded
+public import TauCeti.KnotTheory.Grid.Unknot.Basic
+public import TauCeti.Algebra.Bigraded.Stabilization
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The fully blocked homology of the standard unknot grids

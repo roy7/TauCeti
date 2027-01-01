@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Sites.Equivalence
 public import Mathlib.CategoryTheory.Sites.GlobalSections
 public import Mathlib.Topology.Sheaves.SheafCondition.Sites
-public import TauCeti.Topology.Category.TopCat.Opens
+import TauCeti.Topology.Category.TopCat.Opens
 
 /-!
 # Sheaves under a homeomorphism across universes

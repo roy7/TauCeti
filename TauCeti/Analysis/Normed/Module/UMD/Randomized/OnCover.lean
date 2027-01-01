@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Basic
-public import TauCeti.Probability.Martingale.Difference.OnCover
+import TauCeti.Probability.Martingale.Difference.OnCover
 import TauCeti.Probability.Martingale.Basic
 import TauCeti.Probability.Martingale.OnCover.SimpleApproximation
+public import TauCeti.Probability.Martingale.OnCover
+import Mathlib.Probability.Moments.Variance
+import TauCeti.MeasureTheory.Group.Arithmetic
 
 /-!
 # Randomized martingale bounds on general filtrations

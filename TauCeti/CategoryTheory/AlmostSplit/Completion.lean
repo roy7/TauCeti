@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.AlmostSplit.Minimal
+import TauCeti.CategoryTheory.AlmostSplit.Minimal
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import TauCeti.CategoryTheory.AlmostSplit.Sequence
+public import TauCeti.CategoryTheory.Minimal
 
 /-!
 # Completing minimal almost-split morphisms

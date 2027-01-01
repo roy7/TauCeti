@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Basic
 public import TauCeti.Geometry.Manifold.Morse.Stable.Pair
+import TauCeti.Geometry.Manifold.Morse.Stable.Breaking
+import TauCeti.Geometry.Manifold.Morse.Stable.Manifold
+import TauCeti.Geometry.Manifold.LinearSlice
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Transverse Y-flow lines: the Morse–Smale condition for three pseudo-gradients

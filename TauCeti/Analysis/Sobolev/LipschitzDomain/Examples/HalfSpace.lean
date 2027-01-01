@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Epigraph
-public import TauCeti.Analysis.Sobolev.W1p.DisjointBalls
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Epigraph
+import TauCeti.Analysis.Sobolev.W1p.DisjointBalls
 import TauCeti.Analysis.Sobolev.LipschitzDomain.RellichKondrachov
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+public import TauCeti.Analysis.Normed.Lp.GraphDomain
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The half-space is a Lipschitz domain without Rellich compactness

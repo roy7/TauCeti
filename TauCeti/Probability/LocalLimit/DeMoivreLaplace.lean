@@ -13,6 +13,7 @@ import TauCeti.Probability.Distributions.Bernoulli.Basic
 import TauCeti.Probability.Distributions.Binomial.Basic
 import TauCeti.Probability.Distributions.Gaussian.Smooth
 import TauCeti.Probability.LocalLimit.Lattice.Basic
+import TauCeti.Probability.Distributions.Gaussian.Basic
 
 /-!
 # The local de Moivre–Laplace theorem

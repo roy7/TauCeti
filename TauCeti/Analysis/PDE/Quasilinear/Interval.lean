@@ -25,6 +25,9 @@ import TauCeti.MeasureTheory.Function.StronglyMeasurable.Caratheodory
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
 import TauCeti.Topology.Order.ProjIcc
+import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Quasilinear divergence-form equations on an interval

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Group.List
-public import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Sampling
-public import TauCeti.Geometry.ScatteringDiagram.Path.Filling
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Sampling
+import TauCeti.Geometry.ScatteringDiagram.Path.Filling
 import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Regular
+import TauCeti.Geometry.ScatteringDiagram.Path.Realization
+public import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Word
 
 /-!
 # Local relations for crossing words of polygonal fillings

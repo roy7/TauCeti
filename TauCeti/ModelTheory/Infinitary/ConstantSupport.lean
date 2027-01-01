@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Infinitary.LanguageMap
+import TauCeti.ModelTheory.Infinitary.LanguageMap
 public import TauCeti.ModelTheory.Infinitary.Subst.Bounds
 import TauCeti.ModelTheory.Infinitary.Sublanguage
 import TauCeti.ModelTheory.LanguageMap

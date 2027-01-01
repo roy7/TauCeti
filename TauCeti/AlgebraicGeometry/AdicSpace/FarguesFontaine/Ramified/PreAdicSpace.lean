@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.Ramified.Y
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Comap
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Comap
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.CyclicQuotient
-public import TauCeti.Geometry.RingedSpace.PresheafedSpace.Restrict
+import TauCeti.Geometry.RingedSpace.PresheafedSpace.Restrict
 
 import TauCeti.Geometry.RingedSpace.PresheafedSpace.MapPresheaf
 import TauCeti.Topology.Category.TopCat.CyclicQuotient
+public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.PresentationLimit
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Transport
+import TauCeti.Geometry.RingedSpace.PresheafedSpace.CyclicQuotient
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Fargues–Fontaine curve for ramified Witt vectors, as a pre-adic space

@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing
 public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Adjunction
-public import TauCeti.AlgebraicTopology.SimplexCategory.OrdinalSum
+import TauCeti.AlgebraicTopology.SimplexCategory.OrdinalSum
+public import Mathlib.AlgebraicTopology.SimplexCategory.Augmented.Monoidal
 
 /-!
 # Endpoint gluing as left and right ordinal-sum actions

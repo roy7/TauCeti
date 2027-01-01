@@ -9,12 +9,14 @@ public import Mathlib.Logic.Equiv.Fin.Rotate
 public import TauCeti.LinearAlgebra.BilinearForm.OrderedForm
 public import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 public import TauCeti.LinearAlgebra.IntegralLattice.Even
-public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Basic
-public import TauCeti.LinearAlgebra.IntegralLattice.Rationalization
+import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Basic
+import TauCeti.LinearAlgebra.IntegralLattice.Rationalization
 import Mathlib.Data.ZMod.Basic
 import TauCeti.Algebra.BigOperators.Finset.Pairs
 import TauCeti.LinearAlgebra.Basis.Diagonal
 import TauCeti.LinearAlgebra.BilinearForm.Basic
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Kernel integral lattices for ordered bilinear forms

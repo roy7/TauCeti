@@ -14,6 +14,7 @@ import TauCeti.Analysis.Analytic.Inverse
 import TauCeti.Analysis.Analytic.Polynomial.Basic
 import TauCeti.FieldTheory.RatFunc.NumDenom
 import TauCeti.RingTheory.LaurentSeries.RatFunc
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Analytic uniformization of formal power series

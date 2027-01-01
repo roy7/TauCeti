@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Tree.Plane.DepthFirstWalk
-public import TauCeti.Combinatorics.TreeWalk.Leading
+import TauCeti.Combinatorics.TreeWalk.Leading
 import TauCeti.Combinatorics.Tree.Plane.Enumeration
 import TauCeti.Data.List.DropLastEdge
+public import TauCeti.Combinatorics.TreeWalk.Basic
 
 /-!
 # Plane trees and closed tree walks

@@ -7,11 +7,13 @@ module
 
 public import TauCeti.AlgebraicGeometry.Stack.PointSet
 public import TauCeti.AlgebraicGeometry.Stack.TwoFiberProduct
-public import TauCeti.AlgebraicGeometry.Stack.Yoneda
+import TauCeti.AlgebraicGeometry.Stack.Yoneda
 public import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct.Diagonal.Square
 public import TauCeti.CategoryTheory.Sites.Descent.LocallyEssSurj
-public import TauCeti.CategoryTheory.Sites.EpiMono
+import TauCeti.CategoryTheory.Sites.EpiMono
 import TauCeti.CategoryTheory.Sites.Descent.LocallyFullyFaithful.Descent
+public import TauCeti.AlgebraicGeometry.Stack.OfSheaf
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Equivalence
 
 /-!
 # Fiberwise fully faithful morphisms of stacks in groupoids

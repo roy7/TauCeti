@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Shift.CommShift
-public import TauCeti.CategoryTheory.Center.Linear
+import TauCeti.CategoryTheory.Center.Linear
+public import Mathlib.CategoryTheory.Center.Basic
+public import Mathlib.CategoryTheory.Linear.LinearFunctor
+public import Mathlib.CategoryTheory.Linear.FunctorCategory
 
 /-!
 # Central elements commuting with the shifts

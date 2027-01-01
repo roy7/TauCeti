@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Symplectic.Hamiltonian.Hyperbolic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.NondegenerateRankZero
 import TauCeti.Algebra.Order.Ring.Square
 import TauCeti.Algebra.Polynomial.RingDivision
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Elliptic–hyperbolic Williamson normal forms are nondegenerate

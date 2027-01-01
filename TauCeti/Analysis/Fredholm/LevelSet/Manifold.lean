@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Geometry.Manifold.ContMDiff.Defs
 public import Mathlib.Geometry.Manifold.MFDeriv.Defs
-public import TauCeti.Analysis.Fredholm.LevelSet.Smooth
+import TauCeti.Analysis.Fredholm.LevelSet.Smooth
+public import TauCeti.Analysis.Fredholm.LevelSet.Basic
 
 /-!
 # A regular level set of a Fredholm map is a manifold

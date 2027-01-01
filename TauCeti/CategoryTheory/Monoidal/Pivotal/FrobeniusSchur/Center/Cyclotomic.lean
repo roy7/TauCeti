@@ -8,11 +8,12 @@ module
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
 public import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.FrobeniusSchur.Center.ZPow
-public import TauCeti.LinearAlgebra.End.FiniteOrder.Cyclotomic
+import TauCeti.LinearAlgebra.End.FiniteOrder.Cyclotomic
 import Mathlib.NumberTheory.Cyclotomic.Basic
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Roots
 import TauCeti.LinearAlgebra.End.FiniteOrder
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 
 /-!
 # Generalized Frobenius–Schur indicators are cyclotomic integers

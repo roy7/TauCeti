@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Conormal
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Pullback
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Pullback
 public import TauCeti.AlgebraicGeometry.NormalCone.Sections
 import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
 

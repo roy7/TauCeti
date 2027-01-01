@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Complex.ClosedUpperHalfPlane
 import TauCeti.Geometry.Manifold.Boundary.Invariance
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Boundary points in charts of the closed upper half-plane

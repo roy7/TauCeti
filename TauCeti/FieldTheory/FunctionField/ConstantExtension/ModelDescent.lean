@@ -12,6 +12,7 @@ import TauCeti.FieldTheory.FunctionField.ConstantExtension.LinearDisjoint
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Regular
 import TauCeti.FieldTheory.IntermediateField.Adjoin.FiniteDescent
 import TauCeti.RingTheory.TensorProduct.Reduced
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
 
 /-!
 # Descent of a function field to a finitely generated field of constants

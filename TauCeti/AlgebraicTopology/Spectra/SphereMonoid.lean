@@ -7,6 +7,15 @@ module
 
 public import TauCeti.AlgebraicTopology.Spectra.SymmetricSpectrum
 public import TauCeti.CategoryTheory.Monoidal.Mod.Comap
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import TauCeti.CategoryTheory.FiniteBijection.Shuffle
+import TauCeti.GroupTheory.Perm.Shuffle
+import TauCeti.CategoryTheory.Monoidal.DayConvolution.Closed
+import TauCeti.CategoryTheory.Monoidal.DayConvolution.Colimits
+import TauCeti.CategoryTheory.Monoidal.ExternalProduct.Colimits
+import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.Data.Int.Cast.Basic
 
 /-!
 # The higher sphere monoids `S^(k)`

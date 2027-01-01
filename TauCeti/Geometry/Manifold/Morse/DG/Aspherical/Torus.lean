@@ -5,11 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.Aspherical.Prod
-public import TauCeti.Geometry.Manifold.Morse.DG.Circle.GroupAlgebra
+import TauCeti.Geometry.Manifold.Morse.DG.Aspherical.Prod
+import TauCeti.Geometry.Manifold.Morse.DG.Circle.GroupAlgebra
 public import TauCeti.Geometry.Manifold.Morse.Examples.Circle.Torus
 import TauCeti.AlgebraicTopology.UniversalCover.Circle.HigherHomotopy
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Levels
+import TauCeti.Geometry.Manifold.Morse.DG.Circle.Signed
+import TauCeti.Geometry.Manifold.Morse.DG.Circle.LoopChain
+public import TauCeti.Geometry.Manifold.Morse.DG.Fibration
+import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Representing
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Prod.Integral
+public import TauCeti.Geometry.Manifold.Morse.Boundary.OneDimensional
+public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Slice
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
+import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The fibration comparison of the DG Morse complex over a product with a circle and over the torus

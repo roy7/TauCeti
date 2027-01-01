@@ -15,6 +15,9 @@ import TauCeti.Analysis.Fourier.BochnerRiesz
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Minkowski.Boost
 import TauCeti.MeasureTheory.Measure.Haar.DistribChar.LinearEquiv
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The Laplace transform of the Riesz functions

@@ -12,6 +12,8 @@ public import Mathlib.Topology.LocallyConstant.Basic
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.Topology.Algebra.Group.LocallyConstant
 import TauCeti.Topology.Algebra.Module.ModuleTopology
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # `ℤ_p`-modules and the `p`-adic topology

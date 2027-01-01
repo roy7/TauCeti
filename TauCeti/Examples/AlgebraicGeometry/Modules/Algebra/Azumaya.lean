@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Algebra.SheafAlgebra.Azumaya
+import TauCeti.AlgebraicGeometry.Modules.Algebra.SheafAlgebra.Azumaya
 import TauCeti.Algebra.Azumaya.Fibre
 
 /-!

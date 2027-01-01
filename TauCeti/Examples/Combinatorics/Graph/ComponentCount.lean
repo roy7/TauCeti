@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.Combinatorics.Graph.Connectivity.Component
-public import TauCeti.Combinatorics.Graph.Union
+import TauCeti.Combinatorics.Graph.Union
 
 /-!
 # Component count with an isolated loop on infinite ambient types

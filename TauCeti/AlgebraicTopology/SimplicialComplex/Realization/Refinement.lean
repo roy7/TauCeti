@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Geometric
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.ImageComplex
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Coordinates

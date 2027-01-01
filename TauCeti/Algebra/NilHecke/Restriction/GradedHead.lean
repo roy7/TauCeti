@@ -7,8 +7,12 @@ module
 
 public import TauCeti.Algebra.NilHecke.Restriction.OuterTensor
 public import TauCeti.Algebra.NilHecke.Coinvariant.Dimension
-public import TauCeti.RingTheory.GradedAlgebra.TensorProduct
-public import TauCeti.Data.Nat.Choose.Basic
+import TauCeti.RingTheory.GradedAlgebra.TensorProduct
+import TauCeti.Data.Nat.Choose.Basic
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The graded head of a parabolic nilHecke restriction

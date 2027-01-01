@@ -5,15 +5,16 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.FieldTheory.Minpoly.Lifts
-public import TauCeti.FieldTheory.IntermediateField.Adjoin.Basic
-public import TauCeti.FieldTheory.IntermediateField.LinearDisjoint
+import TauCeti.FieldTheory.Minpoly.Lifts
+import TauCeti.FieldTheory.IntermediateField.Adjoin.Basic
+import TauCeti.FieldTheory.IntermediateField.LinearDisjoint
 public import Mathlib.FieldTheory.Galois.Basic
 
 import TauCeti.FieldTheory.Normal.Closure
 import Mathlib.FieldTheory.SplittingField.IsSplittingField
 import Mathlib.FieldTheory.PrimitiveElement
 import Mathlib.Data.Set.Finite.Lattice
+public import Mathlib.FieldTheory.LinearDisjoint
 
 /-!
 # Finite Galois descent along a directed union of fields

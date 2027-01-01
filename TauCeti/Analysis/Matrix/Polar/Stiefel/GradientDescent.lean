@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Polar.Stiefel.Pullback
+import TauCeti.Analysis.Matrix.Polar.Stiefel.Pullback
 public import TauCeti.Analysis.Matrix.Stiefel.Gradient
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.Matrix.Polar.Stiefel.Basic
+public import TauCeti.Analysis.Optimization.SmoothOnOpBall
+public import TauCeti.Analysis.Matrix.Polar.Rectangular
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Gradient descent with the Stiefel polar retraction

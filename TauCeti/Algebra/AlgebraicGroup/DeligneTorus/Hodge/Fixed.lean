@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge
-public import TauCeti.Algebra.AlgebraicGroup.Representation.VectorStabilizer
+import TauCeti.Algebra.AlgebraicGroup.Representation.VectorStabilizer
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The real vectors of type `(0, 0)` of a representation of the Deligne torus

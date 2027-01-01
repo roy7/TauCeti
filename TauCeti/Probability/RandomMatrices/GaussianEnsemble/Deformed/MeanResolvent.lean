@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Resolvent.NormalizedTrace
+import TauCeti.Analysis.Matrix.Resolvent.NormalizedTrace
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
 public import TauCeti.Probability.Distributions.Semicircle.Pastur
 public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Basic
@@ -18,6 +18,10 @@ import TauCeti.Probability.Concentration.Poincare.Gaussian.LogSobolev.Multivaria
 import TauCeti.Probability.Concentration.Poincare.Lipschitz
 import TauCeti.Probability.Distributions.Gaussian.IntegrationByParts.Multivariate
 import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Completeness
+import TauCeti.Analysis.Matrix.Resolvent.Stability
+import TauCeti.Analysis.Matrix.Resolvent.Basic
+import Mathlib.Probability.Distributions.Gaussian.Fernique
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The mean resolvent of a deformed Gaussian ensemble

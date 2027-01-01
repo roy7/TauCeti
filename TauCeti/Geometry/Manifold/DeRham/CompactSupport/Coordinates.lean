@@ -7,11 +7,14 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.AlternatingForm.Coordinates
 public import TauCeti.Geometry.Manifold.DeRham.CompactSupport
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
 import TauCeti.MeasureTheory.Integral.ComapSubtype
 import Mathlib.MeasureTheory.Integral.IntegrableOn
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Coordinate pairings of forms on open subsets of a Euclidean space

@@ -12,6 +12,8 @@ import TauCeti.Analysis.PDE.Incompressible.Planar.SobolevRegularity
 import TauCeti.Analysis.PDE.Incompressible.Planar.StrongSolution
 import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Instantaneous smoothing for the Navier–Stokes equations in the plane

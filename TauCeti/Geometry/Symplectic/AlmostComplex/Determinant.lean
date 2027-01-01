@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.AlmostComplex
 public import Mathlib.LinearAlgebra.Determinant
 import TauCeti.Geometry.Symplectic.Finrank
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The determinant of an almost complex structure

@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Differential.Cotrace
+import TauCeti.FieldTheory.FunctionField.Differential.Cotrace
 public import TauCeti.FieldTheory.FunctionField.Different.Tame
-public import TauCeti.FieldTheory.FunctionField.RiemannRoch.RatFunc
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.RatFunc
+import TauCeti.FieldTheory.FunctionField.Differential.Dimension
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+import TauCeti.FieldTheory.RatFunc.Transcendental
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Hurwitz genus formula

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszProjection.Splitting
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Intertwining
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszProjection.Splitting
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Intertwining
 import TauCeti.Algebra.Ring.Commute
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszProjection.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Functoriality of Riesz splittings

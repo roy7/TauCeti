@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.StoppingNorm
+import TauCeti.Probability.Martingale.StoppingNorm
 import TauCeti.Probability.Process.Filtration.BackwardLimit
+public import TauCeti.Probability.Process.TwoSidedStopping
+import TauCeti.Probability.Martingale.OnCover.Stopping
+public import TauCeti.Probability.Martingale.OnCover
 
 /-!
 # Two-sided stopping for martingales on a cover

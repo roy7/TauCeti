@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Geometry.Manifold.Instances.Sphere
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
-public import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
+import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
 public import TauCeti.Geometry.Manifold.PontryaginThom.Basic
-public import TauCeti.Geometry.Sphere.Connected
+import TauCeti.Geometry.Sphere.Connected
 
 /-!
 # Degree of a Pontryagin–Thom collapse along a map meeting the core once

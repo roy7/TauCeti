@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Analysis.Normed.Module.Alternating.Basic
 public import TauCeti.Analysis.Distribution.TestFunction.FiberIntegral
-public import TauCeti.Analysis.Distribution.TestFunction.Prod
-public import TauCeti.Analysis.Distribution.TestFunction.SmulLeft
+import TauCeti.Analysis.Distribution.TestFunction.Prod
+import TauCeti.Analysis.Distribution.TestFunction.SmulLeft
 import TauCeti.Analysis.Distribution.TestFunction.Integral
 import TauCeti.Analysis.Distribution.TestFunction.Prod.Integral
 import TauCeti.LinearAlgebra.Multilinear.Basis
 import TauCeti.Topology.Discrete
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Mollified discs of a submersive family

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Circle.CoordinateUnit
-public import TauCeti.Analysis.Convex.Contractible
+import TauCeti.Analysis.Convex.Contractible
 public import TauCeti.Topology.Compactification.OnePoint.ClosedDiscs
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Clutching.Product
-public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Clutching.Tensor
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Clutching.Tensor
+public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Clutching.Matrix
 
 /-!
 # Clutching bundles over the two-sphere and over products with it

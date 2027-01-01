@@ -9,6 +9,7 @@ public import Mathlib.NumberTheory.Padics.PadicVal.Basic
 public import TauCeti.RingTheory.DeltaRing.Basic
 public import TauCeti.RingTheory.RationalSubring
 import TauCeti.Data.Int.Fermat
+import TauCeti.Data.Nat.Cast.IsUnit
 
 /-!
 # Additive `p`-derivations

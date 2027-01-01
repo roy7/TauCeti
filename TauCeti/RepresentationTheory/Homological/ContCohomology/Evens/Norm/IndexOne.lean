@@ -7,8 +7,13 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Norm.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Norm.CharTwo
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.ChangeOfGroup
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeCast
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.ChangeOfGroup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeCast
+import TauCeti.LinearAlgebra.PiTensorProduct.Basic
+import TauCeti.RepresentationTheory.Continuous.TopRep.EqToHom
+import Mathlib.Topology.Algebra.Group.Torsor
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Evens norm at index one

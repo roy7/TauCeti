@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Bialgebra.PSH.Basic
-public import TauCeti.Algebra.Module.GradedModule.Basis
+import TauCeti.Algebra.Module.GradedModule.Basis
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
+public import Mathlib.RingTheory.GradedAlgebra.Basic
 
 /-!
 # The grading of a PSH-algebra by degree

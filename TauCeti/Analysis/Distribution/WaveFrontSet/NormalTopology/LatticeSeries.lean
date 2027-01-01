@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology
-public import TauCeti.Analysis.Distribution.TestFunction.FourierSeries
+import TauCeti.Analysis.Distribution.TestFunction.FourierSeries
 import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 import TauCeti.Algebra.Module.ZLattice.Summable
 import TauCeti.Analysis.Convex.Cone.InfDist
@@ -20,6 +20,11 @@ import TauCeti.Analysis.Fourier.Decay
 import TauCeti.Analysis.LocallyConvex.DominatedSeries
 import TauCeti.Analysis.Normed.Module.Seminorm.Basic
 import TauCeti.Topology.Algebra.Module.Conic
+import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
+public import TauCeti.Algebra.Module.ZLattice.Dual
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lattice series of localized Fourier transforms in the normal topology

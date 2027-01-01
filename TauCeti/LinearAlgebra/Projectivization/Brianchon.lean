@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Projectivization.Pascal
+import TauCeti.LinearAlgebra.Projectivization.Pascal
 import TauCeti.LinearAlgebra.Projectivization.Collinear
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.SingularPoints
 import TauCeti.LinearAlgebra.QuadraticForm.TangentHyperplane
+import TauCeti.LinearAlgebra.Projectivization.Constructions
+public import Mathlib.LinearAlgebra.Projectivization.Collinear
+public import Mathlib.LinearAlgebra.Projectivization.Constructions
+public import Mathlib.LinearAlgebra.QuadraticForm.Basic
 
 /-!
 # Brianchon's theorem

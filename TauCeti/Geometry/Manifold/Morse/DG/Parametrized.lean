@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.DG.DirectMap
 public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Parametrized
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The parametrized cocycle along a homotopy over the coefficient space, and its chain homotopy

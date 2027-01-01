@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Sobolev.W1p.Basic
 public import TauCeti.Analysis.SpecialFunctions.CantorFunction
 import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Cantor function is not an interval Sobolev function

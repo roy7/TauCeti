@@ -13,6 +13,7 @@ public import TauCeti.RingTheory.GrothendieckRing
 import Mathlib.RingTheory.Congruence.Hom
 import TauCeti.RingTheory.Congruence.Archimedean
 import TauCeti.RingTheory.Congruence.Nat
+import TauCeti.GroupTheory.MonoidLocalization.GrothendieckGroup
 
 /-!
 # Group completion as a tensor product with the integers

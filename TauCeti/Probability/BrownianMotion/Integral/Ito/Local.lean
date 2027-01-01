@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Process.LocalProperty
-public import TauCeti.Probability.BrownianMotion.Integral.Energy.Localization
-public import TauCeti.Probability.BrownianMotion.Integral.Ito.L2
-public import TauCeti.Probability.BrownianMotion.Integral.Ito.Stopping
+import TauCeti.Probability.BrownianMotion.Integral.Energy.Localization
+import TauCeti.Probability.BrownianMotion.Integral.Ito.L2
+import TauCeti.Probability.BrownianMotion.Integral.Ito.Stopping
 import TauCeti.MeasureTheory.Measure.Prod
 import TauCeti.Probability.BrownianMotion.Integral.Progressive
 import TauCeti.Probability.Martingale.Local.Congruence
@@ -16,6 +16,8 @@ import TauCeti.Probability.Martingale.Local.Plateau
 import TauCeti.Probability.Process.Patching
 import TauCeti.Probability.Process.StopIndicator
 import TauCeti.Probability.Process.Stopping
+public import TauCeti.Probability.BrownianMotion.Integral.Ito.Basic
+import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 
 /-!
 # Local-martingale property and localized existence

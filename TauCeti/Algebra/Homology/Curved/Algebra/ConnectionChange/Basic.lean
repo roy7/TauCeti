@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Tactic.NoncommRing
 public import TauCeti.Algebra.Homology.Curved.Algebra.Defs
-public import TauCeti.Algebra.Module.GradedModule.Internal
+import TauCeti.Algebra.Module.GradedModule.Internal
 
 /-!
 # Change of connection for curved differential graded algebras

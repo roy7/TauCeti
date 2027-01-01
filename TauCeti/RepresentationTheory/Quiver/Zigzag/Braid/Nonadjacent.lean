@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Corner
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Corner
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Basic
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Multiplication
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Decomposition
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Basic
 
 /-!
 # The middle tensor factor at nonadjacent zigzag vertices

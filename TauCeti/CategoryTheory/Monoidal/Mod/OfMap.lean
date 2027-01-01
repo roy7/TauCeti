@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Mod.Basic
+import TauCeti.CategoryTheory.Monoidal.Mod.Basic
+public import Mathlib.CategoryTheory.Monoidal.Mod
 
 /-!
 # Action axioms after a monoidal functor

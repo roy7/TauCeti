@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 public import TauCeti.NumberTheory.ModularForms.Norm.Cusps
-public import TauCeti.NumberTheory.Modular.ConjugateTranslation
+import TauCeti.NumberTheory.Modular.ConjugateTranslation
 import Mathlib.Algebra.GCDMonoid.Nat
 import TauCeti.Data.Nat.GCD
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Cusp widths of `Γ₀(N)`

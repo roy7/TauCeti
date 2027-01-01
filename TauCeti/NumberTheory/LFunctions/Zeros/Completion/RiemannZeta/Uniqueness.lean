@@ -9,6 +9,10 @@ public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Multi
 import TauCeti.Analysis.MellinTransform.Uniqueness
 import TauCeti.Analysis.Meromorphic.Counting.Jensen
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.OrdinateGaps
+import TauCeti.Analysis.MellinTransform.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniqueness for entire functions of exponential type at the zeta zeros

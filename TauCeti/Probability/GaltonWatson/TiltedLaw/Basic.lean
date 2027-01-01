@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.GaltonWatson.Kernel
-public import TauCeti.MeasureTheory.Measure.Tilted
+import TauCeti.MeasureTheory.Measure.Tilted
 public import Mathlib.Probability.Distributions.Geometric
 public import Mathlib.Probability.Distributions.Poisson.Basic
 import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.Probability.Distributions.Poisson.SizeBias
 
 import TauCeti.Analysis.Analytic.ENNRealSeries
+public import Mathlib.MeasureTheory.Measure.Tilted
 
 /-!
 # The tilted law of a weight sequence

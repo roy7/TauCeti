@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.IntegralCurve.Maximal
+import Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique
 
 /-!
 # Maximal integral curves of compactly supported vector fields

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Coordinates
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.HomogeneousCoordinates
+import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.HomogeneousCoordinates
 import Mathlib.Analysis.Calculus.FDeriv.Mul
+import TauCeti.Analysis.Complex.AppellHumbert.Proportional
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily
 
 /-!
 # Theta coordinates of isomorphic line bundles

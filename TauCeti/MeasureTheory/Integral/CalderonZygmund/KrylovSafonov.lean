@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.CalderonZygmund.Decomposition
+import TauCeti.MeasureTheory.Integral.CalderonZygmund.Decomposition
 import TauCeti.MeasureTheory.Measure.DisjointUnion
+public import TauCeti.MeasureTheory.Measure.Lebesgue.DyadicCube
 
 /-!
 # The Krylov–Safonov covering lemma

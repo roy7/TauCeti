@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Abelianization.Defs
-public import TauCeti.GroupTheory.Commutator.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+import TauCeti.GroupTheory.Commutator.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+public import TauCeti.GroupTheory.QuotientGroup.Map
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Topology.Algebra.OpenSubgroup
 
 /-!
 # A central copy of `ℤ_p` in a finite-by-`ℤ_p` profinite group

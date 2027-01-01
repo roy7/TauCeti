@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
 public import TauCeti.Topology.Algebra.GroupAction.TypeTags
 public import TauCeti.Topology.Algebra.GroupExtension.Profinite
+public import TauCeti.Topology.Algebra.Group.Compact
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Continuous `H²` classifies profinite extensions

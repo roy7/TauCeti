@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import TauCeti.Geometry.Symplectic.Complex.Module.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip.CornerFrame.Holomorphic
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip.MovingBoundary
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip.MovingBoundary
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Strips with an index-one frame are regular

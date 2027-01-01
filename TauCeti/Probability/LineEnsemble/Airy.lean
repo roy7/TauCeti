@@ -11,6 +11,7 @@ public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LargestEigenva
 import TauCeti.MeasureTheory.Measure.Measurability
 import TauCeti.Probability.Cdf
 import TauCeti.Probability.Determinantal.Map
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Airy line ensemble and its one-point law

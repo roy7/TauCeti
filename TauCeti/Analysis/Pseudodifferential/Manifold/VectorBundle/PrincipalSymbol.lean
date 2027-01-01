@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Composition
+import TauCeti.Analysis.Pseudodifferential.Manifold.Composition
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Basic
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Elliptic
 import TauCeti.Algebra.Module.LinearMap.UnitSMul
@@ -15,6 +15,8 @@ import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Dual
 import TauCeti.Topology.FiberBundle.Trivialization
 import TauCeti.Topology.VectorBundle.FiniteDimensional
 import TauCeti.Topology.VectorBundle.Trivialization
+public import TauCeti.Analysis.Pseudodifferential.Manifold.PrincipalSymbol
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The principal symbol of a pseudodifferential operator between vector bundles

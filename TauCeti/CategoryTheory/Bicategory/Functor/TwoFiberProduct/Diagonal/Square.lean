@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct.Diagonal.Basic
+import Mathlib.Tactic.SetLike
 
 /-!
 # The square of relative diagonals along a fully faithful transformation

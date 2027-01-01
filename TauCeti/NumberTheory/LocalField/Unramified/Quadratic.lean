@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Norm.Quadratic
+import TauCeti.NumberTheory.LocalField.Norm.Quadratic
 public import TauCeti.NumberTheory.LocalField.Unramified.Basic
 import TauCeti.NumberTheory.LocalField.Henselian
+import TauCeti.NumberTheory.LocalField.Norm.Basic
+import TauCeti.RingTheory.Norm.Quadratic
+public import TauCeti.LinearAlgebra.Dimension.IsQuadraticExtension
+import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Basic
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Integral bases of unramified quadratic extensions

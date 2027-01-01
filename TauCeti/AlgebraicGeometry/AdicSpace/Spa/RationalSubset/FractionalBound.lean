@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basic
 public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.Fractional.Bound
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
 
 /-!
 # Fractional valuation bounds on the adic spectrum

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.BaseChange.KernelQuotient
+import TauCeti.Algebra.Homology.ModuleCat.BaseChange.KernelQuotient
 public import TauCeti.LinearAlgebra.TensorProduct.Homology.Basic
+public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
+public import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # The canonical homology base change map

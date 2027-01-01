@@ -9,9 +9,13 @@ import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
 public import TauCeti.LowDimTopology.Plumbing.Covector.Square
-public import TauCeti.LowDimTopology.Plumbing.NegativeDefinite
-public import TauCeti.LowDimTopology.Plumbing.Tower
+import TauCeti.LowDimTopology.Plumbing.NegativeDefinite
+import TauCeti.LowDimTopology.Plumbing.Tower
 import TauCeti.LowDimTopology.Plumbing.Weight.MinusTwo
+public import TauCeti.LowDimTopology.Plumbing.Homology
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The negative-definite E₈ plumbing

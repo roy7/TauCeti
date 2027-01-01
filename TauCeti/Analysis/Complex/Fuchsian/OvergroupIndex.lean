@@ -11,6 +11,10 @@ import Mathlib.FieldTheory.IsRealClosed.Real
 import TauCeti.Analysis.Complex.Fuchsian.MinimalArea
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.SignDet
 import TauCeti.Topology.Algebra.ConstMulAction.TorsionFree
+import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Basic
+import TauCeti.MeasureTheory.Group.FundamentalDomain
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Topology.Algebra.Group.Subgroup
 
 /-!
 # Indices of discrete overgroups of a closed hyperbolic surface group

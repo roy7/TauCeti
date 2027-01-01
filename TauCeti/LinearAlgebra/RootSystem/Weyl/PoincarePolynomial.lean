@@ -7,9 +7,15 @@ module
 
 public import TauCeti.GroupTheory.Coxeter.Poincare
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Presentation
-public import TauCeti.LinearAlgebra.RootSystem.Height
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.Identity
+import TauCeti.LinearAlgebra.RootSystem.Height
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.Identity
 import TauCeti.LinearAlgebra.RootSystem.Weyl.HalfSystem
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Alternating
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Numerator
+public import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+import TauCeti.LinearAlgebra.RootSystem.Inversions.StrongExchange
+import TauCeti.LinearAlgebra.RootSystem.Reduced
 
 /-!
 # Macdonald's formula for the Poincaré polynomial of a Weyl group

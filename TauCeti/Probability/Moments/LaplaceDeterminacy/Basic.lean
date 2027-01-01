@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Moments.Determinacy
+import TauCeti.Probability.Moments.Determinacy
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 import TauCeti.Probability.Moments.ComplexMGF
 import TauCeti.Probability.Moments.IntegrableExpMul
+public import Mathlib.Probability.Moments.Basic
 
 /-!
 # A finite measure on `ℝ≥0` is determined by its Laplace transform

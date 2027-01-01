@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Additivity
+import TauCeti.AlgebraicTopology.Singular.Additivity
 public import TauCeti.AlgebraicTopology.Singular.Cech.DoubleComplex
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coproduct
 
 /-!
 # Unordered Čech columns

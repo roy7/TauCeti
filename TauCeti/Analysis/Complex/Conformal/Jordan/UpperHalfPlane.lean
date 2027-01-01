@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Jordan.Approach
-public import TauCeti.Analysis.Complex.Conformal.UpperHalfPlane
+import TauCeti.Analysis.Complex.Conformal.Jordan.Approach
+import TauCeti.Analysis.Complex.Conformal.UpperHalfPlane
 import TauCeti.Analysis.Complex.Conformal.Caratheodory
 import Mathlib.Topology.Separation.Connected
+public import TauCeti.Topology.JordanCurve.Basic
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Riemann map of a Jordan domain on the closed upper half-plane

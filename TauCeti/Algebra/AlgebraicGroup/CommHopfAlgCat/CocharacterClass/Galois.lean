@@ -6,15 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.AbsoluteGaloisGroup
-public import TauCeti.Algebra.AlgebraicGroup.BaseChange.ScalarConjugation
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.ScalarConjugation
 public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CocharacterClass.Basic
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.AlgEquiv
-public import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.FieldTheory.Galois.FixedField
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 import TauCeti.Algebra.Bialgebra.GroupLike.BaseChange
 import TauCeti.FieldTheory.Galois.OpenSubgroup
 import Mathlib.Topology.Algebra.OpenSubgroup
+public import TauCeti.Algebra.Bialgebra.SemilinearAut
+public import Mathlib.RingTheory.IsGaloisGroup.Defs
+import TauCeti.Algebra.Bialgebra.MonoidAlgebra.GroupLike
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Galois action and fields of definition of cocharacter conjugacy classes

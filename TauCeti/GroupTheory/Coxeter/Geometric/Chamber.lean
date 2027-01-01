@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.Coxeter.Geometric.Integral
 import Mathlib.LinearAlgebra.Dual.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Faithfulness of reflection representations with a nonempty chamber

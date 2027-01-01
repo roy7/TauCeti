@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Continuous
+import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Continuous
 public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Closed
 import Mathlib.Topology.Algebra.ProperAction.Basic
+public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Basic
+import TauCeti.Topology.Separation.TypeTags
+import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Generation of the graded pieces of the closed lower central series

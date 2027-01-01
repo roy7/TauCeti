@@ -5,9 +5,10 @@ Authors: Jon Crall, Claude Opus 5, GPT-6
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Gram.Perturbation
+import TauCeti.Analysis.InnerProductSpace.Gram.Perturbation
 public import TauCeti.Analysis.InnerProductSpace.SingularValues
-public import TauCeti.Analysis.InnerProductSpace.YuWangSamworth.Basic
+import TauCeti.Analysis.InnerProductSpace.YuWangSamworth.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Population-gap bounds for right and left singular vectors

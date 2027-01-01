@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Nash.Graph
+import TauCeti.Geometry.RealAlgebraic.Nash.Graph
 public import Mathlib.Analysis.Calculus.FDeriv.Analytic
 import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Derivative
+public import TauCeti.Geometry.RealAlgebraic.Nash.Basic
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Topology
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Differentiation of Nash germs

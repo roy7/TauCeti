@@ -5,10 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.TupleSpacings
-public import TauCeti.MeasureTheory.Measure.Lebesgue.PartialSums
-public import TauCeti.Probability.Distributions.Dirichlet.Density
-public import TauCeti.Probability.Distributions.OrderStatistic.Joint
+import TauCeti.MeasureTheory.Group.TupleSpacings
+import TauCeti.MeasureTheory.Measure.Lebesgue.PartialSums
+import TauCeti.Probability.Distributions.Dirichlet.Density
+import TauCeti.Probability.Distributions.OrderStatistic.Joint
+public import TauCeti.Data.Fin.Tuple.OrderStatistic
+import TauCeti.MeasureTheory.MeasurableSpace.StrictMono
+public import TauCeti.Probability.Distributions.Uniform.Basic
+public import TauCeti.Probability.Distributions.Dirichlet.Basic
+public import TauCeti.Data.Fin.Tuple.Spacing
+import TauCeti.Algebra.BigOperators.Fin
+import TauCeti.Logic.Equiv.Fin.Basic
 
 /-!
 # Uniform spacings have a Dirichlet law

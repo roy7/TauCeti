@@ -12,6 +12,7 @@ import Mathlib.Analysis.Complex.Basic
 import Mathlib.NumberTheory.NumberField.Norm
 import TauCeti.LinearAlgebra.Trace.RestrictScalars
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
+import TauCeti.RingTheory.Norm.Quadratic
 
 /-!
 # The trace of `x · conj x` in a CM field

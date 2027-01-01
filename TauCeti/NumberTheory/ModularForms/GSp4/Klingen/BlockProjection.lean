@@ -7,9 +7,11 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.GSp4.Klingen.TaylorWilesRoots
 public import TauCeti.RepresentationTheory.HeckeOperator.KlingenLevel.GSp4
-public import TauCeti.RingTheory.AdicCompletion.FactorialPower.TaylorWiles.RootSelector
+import TauCeti.RingTheory.AdicCompletion.FactorialPower.TaylorWiles.RootSelector
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 import Mathlib.Data.ZMod.Basic
+public import TauCeti.RingTheory.AdicCompletion.FactorialPower.TaylorWiles
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The Klingen Taylor–Wiles block projector at finite coefficient level

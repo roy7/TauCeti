@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Algebra.MonoidAlgebra.RelationModule.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Basic
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Topology
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Topology
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
-public import TauCeti.Topology.Algebra.GroupExtension.FactorSet
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+import TauCeti.Topology.Algebra.GroupExtension.FactorSet
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicPow
+public import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # Lyndon's theorem for the relation module of a profinite presentation

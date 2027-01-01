@@ -7,12 +7,14 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Prod.LocalCoefficient.Basic
 public import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient.Complex
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
-public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Basic
-public import TauCeti.Algebra.Homology.Semisimple
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
+import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Basic
+import TauCeti.Algebra.Homology.Semisimple
 public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Sequence.Cochain
 public import TauCeti.Algebra.Homology.PrincipalIdealRing
 import TauCeti.Algebra.Homology.ModuleCat.Tensor.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Künneth theorem for Morse homology with local coefficients

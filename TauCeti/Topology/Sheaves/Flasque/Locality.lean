@@ -7,8 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.ObjectProperty.ClosedUnderIsomorphisms
 public import Mathlib.Topology.Sheaves.Flasque
-public import TauCeti.Topology.Sheaves.Functors
-public import TauCeti.Topology.Sheaves.Presheaf
+import TauCeti.Topology.Sheaves.Functors
+import TauCeti.Topology.Sheaves.Presheaf
 import Mathlib.Order.Zorn
 
 /-!

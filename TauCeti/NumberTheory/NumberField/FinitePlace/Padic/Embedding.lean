@@ -8,7 +8,7 @@ module
 public import Mathlib.NumberTheory.Padics.HeightOneSpectrum
 public import TauCeti.NumberTheory.NumberField.LocalGlobal.FinitePadicExtension
 public import TauCeti.NumberTheory.NumberField.PlacesOver.Relative
-public import TauCeti.NumberTheory.Padics.AbsoluteValue
+import TauCeti.NumberTheory.Padics.AbsoluteValue
 
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.NumberTheory.NumberField.Embeddings
@@ -19,6 +19,7 @@ import TauCeti.NumberTheory.NumberField.PrimeIdeal
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Transport
 import TauCeti.NumberTheory.Padics.Basic
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Embeddings of a number field into a `p`-adic normed field

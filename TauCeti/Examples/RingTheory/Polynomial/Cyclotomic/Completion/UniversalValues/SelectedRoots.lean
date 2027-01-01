@@ -8,6 +8,7 @@ module
 import TauCeti.RingTheory.AdicCompletion.Noetherian
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.UniversalValues.SelectedRoots
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Roots
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Evaluation uniqueness at selected roots: examples

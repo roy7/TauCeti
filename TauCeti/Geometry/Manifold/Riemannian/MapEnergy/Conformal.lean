@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.MapEnergy.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Conformal
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Conformal
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Rescale
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The energy of a map under a conformal change of the source metric

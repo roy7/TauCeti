@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.SteinhausSum.Basic
-public import TauCeti.Analysis.Normed.Module.RademacherSum.PiLp
-public import TauCeti.Probability.Distributions.Rademacher.Moment
-public import TauCeti.Probability.Distributions.Steinhaus.Moment
-public import TauCeti.MeasureTheory.Function.Lp.PiLp
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Transport
-public import TauCeti.Probability.Distributions.Rademacher.Realization
+import TauCeti.Analysis.Normed.Module.RademacherSum.PiLp
+import TauCeti.Probability.Distributions.Rademacher.Moment
+import TauCeti.Probability.Distributions.Steinhaus.Moment
+import TauCeti.MeasureTheory.Function.Lp.PiLp
+import TauCeti.Analysis.Normed.Module.TypeCotype.Transport
+import TauCeti.Probability.Distributions.Rademacher.Realization
 import TauCeti.Analysis.Normed.Lp.PiLp.ExponentComparison
+import TauCeti.Analysis.Normed.Lp.PiLp.Matrix.Basic
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
+public import TauCeti.Analysis.Normed.Module.RademacherSum.Moment
+import TauCeti.MeasureTheory.Group.Arithmetic
 
 /-!
 # Sharp type constants of finite scalar ℓ¹ spaces

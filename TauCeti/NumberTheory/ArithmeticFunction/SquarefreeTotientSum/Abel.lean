@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ArithmeticFunction.SquarefreeTotientSum.Weighted
-public import TauCeti.NumberTheory.AbelSummation
+import TauCeti.NumberTheory.AbelSummation
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Lower bounds for the weighted sieve diagonal

@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Algebra.Homology.CochainComplex.Plus.Functor
 public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Plus.Acyclic
-public import TauCeti.CategoryTheory.Functor.Derived.RightDerived.Composition
+import TauCeti.CategoryTheory.Functor.Derived.RightDerived.Composition
 
 import Mathlib.CategoryTheory.Functor.Derived.RightDerivedCompositionCommShift
+public import Mathlib.CategoryTheory.Functor.Derived.RightDerivedComposition
+import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Plus.Basic
+public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Plus.Homology
 
 /-!
 # Composition of bounded below right derived functors

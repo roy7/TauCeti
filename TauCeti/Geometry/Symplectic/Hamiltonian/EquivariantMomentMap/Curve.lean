@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Subrepresentation
+import TauCeti.Geometry.Lie.Adjoint.Representation.Subrepresentation
 import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.LocalImage
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Curves realizing an affine line of moment values

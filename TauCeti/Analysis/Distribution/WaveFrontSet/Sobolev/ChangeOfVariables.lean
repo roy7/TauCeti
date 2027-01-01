@@ -7,10 +7,13 @@ module
 
 public import TauCeti.Analysis.Distribution.LocalRegularity
 public import TauCeti.Analysis.Distribution.MicrolocalRegularity
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Tempered
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Tempered
 import TauCeti.Analysis.Distribution.WaveFrontSet.ChangeOfVariables
 import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Decomposition
 import TauCeti.Analysis.Sobolev.BesselPotential.Local
+public import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.SingularSupport
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Localization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sobolev regularity under smooth changes of variables

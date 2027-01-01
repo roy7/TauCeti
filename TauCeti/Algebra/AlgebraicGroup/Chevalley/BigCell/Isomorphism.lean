@@ -13,6 +13,9 @@ import TauCeti.Algebra.AlgebraicGroup.Chevalley.Positive.Blocks
 import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Basic
 import TauCeti.LinearAlgebra.Matrix.LDU
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Field
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.OrderedProduct
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The integral big cell is U⁻ × T × U

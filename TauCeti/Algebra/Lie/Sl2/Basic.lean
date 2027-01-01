@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Sl2
-public import TauCeti.Algebra.Lie.GeneralLinear.Finrank
+import TauCeti.Algebra.Lie.GeneralLinear.Finrank
+public import Mathlib.Algebra.Lie.Classical
+import TauCeti.Algebra.Lie.Matrix.Single
 
 /-!
 # Basic theory of `sl₂` triples

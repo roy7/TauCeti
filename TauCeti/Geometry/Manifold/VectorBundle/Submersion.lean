@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 public import Mathlib.Geometry.Manifold.VectorBundle.Basic
-public import TauCeti.Geometry.Manifold.MFDeriv.Basic
-public import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Geometry.Manifold.Submersion
 
 /-!
 # The projection of a fibre bundle is a submersion

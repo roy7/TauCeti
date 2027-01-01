@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeZero
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Exterior
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.InfinitesimalAction
 import TauCeti.Geometry.Lie.FundamentalVectorField.Adjoint
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The covariant derivative of sections of the adjoint bundle

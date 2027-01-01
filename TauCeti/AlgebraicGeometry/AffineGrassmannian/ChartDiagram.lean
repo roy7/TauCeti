@@ -7,9 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.FunctorOfLattices
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.PointsFunctor.Basic
-public import TauCeti.CategoryTheory.Functor.OfSequence
+import TauCeti.CategoryTheory.Functor.OfSequence
 
 import TauCeti.CategoryTheory.Functor.InverseSystem
+public import Mathlib.CategoryTheory.Functor.OfSequence
 
 /-!
 # The diagram of lattice charts and its functors of points

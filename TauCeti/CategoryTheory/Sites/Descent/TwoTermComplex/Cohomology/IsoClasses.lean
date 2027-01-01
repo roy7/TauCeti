@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.Descent.Gerbe.LocalCovers
-public import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe.Base
+import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe.Base
 public import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Cohomology.Basic
-public import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Picard
+import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Picard
 public import TauCeti.CategoryTheory.Sites.SectionSheaf
-public import TauCeti.CategoryTheory.Sites.Whiskering
+import TauCeti.CategoryTheory.Sites.Whiskering
+public import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Monoidal.Basic
+public import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Stack
+public import TauCeti.CategoryTheory.Sites.Descent.Moduli
+public import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
+public import TauCeti.CategoryTheory.Sites.CofinalSmallCovers
 
 /-!
 # Isomorphism classes in the stack `h¹/h⁰` of a two-term complex

@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Algebra.CharZero.Defs
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Standard.TensorPower.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Basic
 import Mathlib.RingTheory.Flat.TorsionFree
 import Mathlib.RingTheory.Smooth.Flat
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
 import TauCeti.Algebra.Coalgebra.Comodule.Fixed.BaseChange
 import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Flat
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Intertwiner
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The number of invariants of `SLₙ` in a tensor power of the standard representation

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Decomposition
+import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Decomposition
 public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.GeneralLinearGroup.Basic
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Units
+public import TauCeti.Data.Nat.Prime.Basic
+import TauCeti.Data.ZMod.ChineseRemainder
+public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Component
 
 /-!
 # The product decomposition of `GL ι ℤ̂`

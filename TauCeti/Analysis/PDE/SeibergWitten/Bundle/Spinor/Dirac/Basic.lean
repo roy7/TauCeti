@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Clifford
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Smooth
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.DifferentialOperator
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Prod
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Translate
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Smooth
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.DifferentialOperator
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Translate
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SpinCConnection
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.LogDeriv
+public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The `Spinᶜ` Dirac operator of a Riemannian four-manifold

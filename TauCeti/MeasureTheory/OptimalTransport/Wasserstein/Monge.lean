@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Pratelli
+import TauCeti.MeasureTheory.OptimalTransport.Pratelli
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Monge
 
 /-!
 # The Wasserstein distance as a Monge infimum

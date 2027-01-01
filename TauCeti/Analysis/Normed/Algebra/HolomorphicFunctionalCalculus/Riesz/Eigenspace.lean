@@ -17,6 +17,7 @@ import TauCeti.LinearAlgebra.Dimension.DirectSum
 import TauCeti.LinearAlgebra.Eigenspace.ContinuousLinearMap
 import TauCeti.LinearAlgebra.Eigenspace.Decomposition
 import TauCeti.LinearAlgebra.Eigenspace.Trace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Riesz idempotents and generalized eigenspaces

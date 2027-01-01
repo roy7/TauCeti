@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.CurveQuotient.RiemannSurface
-public import TauCeti.Geometry.Symplectic.JHolomorphic.SomewhereInjective
+import TauCeti.Geometry.Symplectic.JHolomorphic.SomewhereInjective
 import TauCeti.Geometry.Manifold.ModelWithCorners.Perfect
 import TauCeti.Geometry.Symplectic.JHolomorphic.CurveQuotient.Pseudoholomorphic
 import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.Regularity
+import TauCeti.Analysis.Complex.RiemannSurface.SomewhereInjective
+public import TauCeti.Geometry.Manifold.MFDeriv.InjectivePoint
+import TauCeti.Analysis.Complex.RiemannSurface.Descent
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # A closed curve factors through a somewhere injective curve

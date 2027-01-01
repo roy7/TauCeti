@@ -6,6 +6,26 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.TensorProduct.Restricted.Pair
+public import Mathlib.Data.Nat.Notation
+import TauCeti.RingTheory.Huber.TensorProduct.UniversalProperty
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.Completion
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Monomial
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PowerBounded
+import TauCeti.RingTheory.Huber.WeightedEval.Completion
+import TauCeti.RingTheory.Huber.WeightedEval.Continuous
+import TauCeti.RingTheory.Huber.WeightedEval.Mul
+import TauCeti.Order.Filter.ZeroAndBoundedAtFilter
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+import TauCeti.RingTheory.IntegralClosure.PowRelation
+import TauCeti.Algebra.Ring.Submonoid
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.RingTheory.Localization.Away.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.Algebra.Module.Submodule.Pointwise
 
 /-!
 # Checks for completed base change of weighted restricted power series

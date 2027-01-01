@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Antipode
-public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Monomial
-public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Ribbon
+import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Antipode
+import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Monomial
+import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Ribbon
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.Combinatorics.Enumerative.Composition
+public import Mathlib.Order.SuccPred.Nat
+public import Mathlib.Algebra.Order.Ring.Nat
 
 /-!
 # The quasisymmetric functions in degrees at most three

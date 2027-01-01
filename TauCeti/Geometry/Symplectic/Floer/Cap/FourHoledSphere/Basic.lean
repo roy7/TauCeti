@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Associativity
+import TauCeti.Geometry.Symplectic.Floer.Cap.Associativity
+import TauCeti.Geometry.Symplectic.Floer.Cap.Sewing
+public import TauCeti.Geometry.Symplectic.Floer.Cap.PairOfPants
 
 /-!
 # Gluing caps along a four-holed sphere

@@ -7,10 +7,11 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.DegreeWeight
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Borel.Basic
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Grading
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Triangular.Decomposition
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Grading
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Triangular.Decomposition
 
 import Mathlib.RingTheory.Flat.Basic
+public import TauCeti.QuantumGroups.HalfAlgebra.Grading
 
 /-!
 # The triangular factorization of the Borel subalgebras

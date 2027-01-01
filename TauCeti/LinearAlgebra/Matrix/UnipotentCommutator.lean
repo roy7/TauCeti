@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Lie.OfAssociative
 public import Mathlib.Data.Matrix.Mul
-public import TauCeti.Algebra.Ring.Commutator
+import TauCeti.Algebra.Ring.Commutator
 import Mathlib.Tactic.NoncommRing
 
 /-!

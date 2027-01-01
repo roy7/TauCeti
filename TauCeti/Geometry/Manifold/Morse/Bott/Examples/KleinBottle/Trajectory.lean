@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Calculus.Morse.ShearedTorus
 public import TauCeti.Geometry.Manifold.Morse.Bott.Examples.KleinBottle.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The trajectories of `cos θ` on the Klein bottle

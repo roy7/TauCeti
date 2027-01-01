@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.Duality
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.Duality
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.Level
 public import TauCeti.Geometry.Symplectic.AtiyahBott.PrincipalBundle
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm.Pointwise
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm.Pointwise
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.AdPairing.Nondegenerate
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.Integration
 
 /-!
 # The central level of the Atiyah–Bott momentum map

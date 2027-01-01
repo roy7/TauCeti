@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.PopulationSampling.RepeatedValues
+import TauCeti.Probability.PopulationSampling.RepeatedValues
+import TauCeti.Probability.PopulationSampling.OnePair
+public import TauCeti.Probability.PopulationSampling.Finite
+import TauCeti.Probability.UniformSampling
+import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 
 /-!
 # Sampling discrepancy for random populations with ties

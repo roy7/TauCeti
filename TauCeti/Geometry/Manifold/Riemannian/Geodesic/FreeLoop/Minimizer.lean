@@ -14,8 +14,12 @@ import TauCeti.Topology.MetricSpace.Lipschitz.Limit
 import TauCeti.Topology.Homotopy.Homotopic.With
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.Geometry.Manifold.IsManifold.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Length
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Topology.EMetricSpace.BoundedVariation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Existence of a shortest loop in a free homotopy class

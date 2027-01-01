@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Concatenation.Basic
-public import TauCeti.RepresentationTheory.KLR.Spanning
-public import TauCeti.GroupTheory.Perm.Parabolic
+import TauCeti.RepresentationTheory.KLR.Spanning
+import TauCeti.GroupTheory.Perm.Parabolic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Shuffle crossings span the quiver Hecke algebra over a concatenation

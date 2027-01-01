@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Folding.Basic
 public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The folded Cartan matrix of a diagram automorphism is of finite type

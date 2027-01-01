@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.MorphismProperty.Composition
+import TauCeti.CategoryTheory.MorphismProperty.Composition
 public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 public import Mathlib.AlgebraicGeometry.FunctionField
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
-public import TauCeti.RingTheory.Flat.Localization
+import TauCeti.RingTheory.Flat.Localization
 import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 import TauCeti.RingTheory.Flat.Tower
 import TauCeti.RingTheory.RingHom.FaithfullyFlat

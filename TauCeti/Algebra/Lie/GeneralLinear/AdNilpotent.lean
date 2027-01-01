@@ -7,8 +7,9 @@ module
 
 public import Mathlib.FieldTheory.Perfect
 public import Mathlib.LinearAlgebra.Matrix.ToLin
-public import TauCeti.Algebra.Lie.GeneralLinear.Basic
+import TauCeti.Algebra.Lie.GeneralLinear.Basic
 import TauCeti.Algebra.Lie.AdjointAction.JordanChevalley
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # Ad-nilpotent matrices in `gl n` and `sl n`

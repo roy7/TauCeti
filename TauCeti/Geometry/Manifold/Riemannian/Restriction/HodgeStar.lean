@@ -8,9 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Basic
 public import TauCeti.Geometry.Manifold.Orientation.OpenSubset
 public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.HodgeStar
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Restriction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Hodge star on open submanifolds

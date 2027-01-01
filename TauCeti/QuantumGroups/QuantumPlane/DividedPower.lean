@@ -10,6 +10,9 @@ public import TauCeti.QuantumGroups.QuantumInteger.Laurent.Binomial
 public import TauCeti.QuantumGroups.QuantumPlane.MvPolynomial
 
 import Mathlib.Tactic.Ring
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Divided power operators on the integral quantum plane

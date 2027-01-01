@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LaurentSeries.Derivative
+import TauCeti.RingTheory.LaurentSeries.Derivative
 public import TauCeti.RingTheory.LaurentSeries.Rescale
 public import TauCeti.RingTheory.LaurentSeries.Substitution.OfIsUnit
 public import TauCeti.RingTheory.PowerSeries.Coordinate.Basic
+import TauCeti.RingTheory.PowerSeries.Derivative
 
 /-!
 # Substituting formal coordinates into Laurent series over a commutative ring

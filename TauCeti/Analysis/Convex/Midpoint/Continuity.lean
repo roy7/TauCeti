@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Midpoint.Basic
+import TauCeti.Analysis.Convex.Midpoint.Basic
 import Mathlib.Algebra.Order.Archimedean.Basic
 import Mathlib.Topology.Algebra.Group.ZPow
+public import Mathlib.Analysis.Convex.Function
+public import Mathlib.Algebra.CharP.Invertible
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.Topology.Algebra.MulAction
 
 /-!
 # Locally bounded midpoint-convex functions

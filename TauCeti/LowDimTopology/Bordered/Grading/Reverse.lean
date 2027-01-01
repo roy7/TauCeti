@@ -9,6 +9,7 @@ public import TauCeti.LowDimTopology.Bordered.Grading.EmbeddedIndex
 public import TauCeti.LowDimTopology.Bordered.Grading.Refined
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Opposite.RefinedGrading
 import TauCeti.Algebra.Group.Subgroup.Pointwise
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The type `D` gradings of domains and generators of a bordered Heegaard diagram

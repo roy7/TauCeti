@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Pullback
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.FreeLoop
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.FreeLoop
 public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.NonTorsionKernel
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
 public import TauCeti.Topology.MappingSpace.Sphere.Moore.Replacement
 
 import TauCeti.Algebra.Category.ModuleCat.Products
+public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ConstantLoopKernel
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ConnectedMap
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ReducedHomology
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.HomotopyInvariance
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.Homology.Homotopy
 
 /-!
 # The homology of a space with coefficients pulled back along the constant loops

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Symmetric
-public import TauCeti.RingTheory.Polynomial.Vieta
+import TauCeti.RingTheory.Polynomial.Vieta
+public import Mathlib.Algebra.Polynomial.Roots
 
 /-!
 # Specializing the universal resolvent at a polynomial

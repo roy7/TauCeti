@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Algebra.Arens.Basic
-public import TauCeti.Analysis.Normed.Module.Dual.ClusterPt
+import TauCeti.Analysis.Normed.Module.Dual.ClusterPt
 public import Mathlib.Topology.ApproximateUnit
 
 /-!

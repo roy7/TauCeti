@@ -18,6 +18,7 @@ import TauCeti.Analysis.Sobolev.BesselPotential.Operator
 import TauCeti.Analysis.Sobolev.BesselPotential.Postcomp
 import TauCeti.Analysis.Sobolev.WeakDeriv.TemperedDistribution
 import TauCeti.MeasureTheory.Function.Lp.FiniteDimensional
+public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
 
 /-!
 # The `Hˢ` energy estimate for transport by a solenoidal field

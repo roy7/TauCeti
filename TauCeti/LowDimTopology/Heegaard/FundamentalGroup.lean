@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.Category.Grp.Basic
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
 public import Mathlib.GroupTheory.Rank
-public import TauCeti.LowDimTopology.Handlebody.FundamentalGroup
-public import TauCeti.LowDimTopology.Heegaard.Frontier
+import TauCeti.LowDimTopology.Handlebody.FundamentalGroup
+import TauCeti.LowDimTopology.Heegaard.Frontier
 
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
 import TauCeti.Algebra.Category.Grp.Pushout
@@ -20,6 +20,10 @@ import TauCeti.AlgebraicTopology.FundamentalGroup.VanKampen.Basic
 import TauCeti.Topology.Homotopy.DeformationRetract
 import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
 import TauCeti.Topology.Maps.IsClosedEmbedding
+import TauCeti.LowDimTopology.Handlebody.HomotopyType
+public import TauCeti.LowDimTopology.Heegaard.Splitting
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
+public import Mathlib.Topology.Homotopy.Equiv
 
 /-!
 # The fundamental group of a manifold with a Heegaard splitting

@@ -7,7 +7,11 @@ module
 
 public import TauCeti.Analysis.Calculus.ContDiff.TendstoAt
 public import TauCeti.Analysis.Calculus.FDeriv.PullbackEnd
-public import TauCeti.Analysis.Calculus.VectorField
+import TauCeti.Analysis.Calculus.VectorField
+public import Mathlib.Analysis.Calculus.VectorField
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Pullback of fields in moving charts

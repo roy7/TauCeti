@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.FilteredAlgebra.TensorProduct.Basic
 public import TauCeti.RingTheory.FilteredAlgebra.Equiv
+public import Mathlib.RingTheory.TensorProduct.Maps
 
 /-!
 # Functoriality of completed tensor products

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Flux.CompactSupport.Chart
+import TauCeti.Geometry.Symplectic.Flux.CompactSupport.Chart
 public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
 import TauCeti.Geometry.Symplectic.Hamiltonian.TranslationPerturbation
 import TauCeti.Dynamics.PeriodicPts.LocalPerturbation
 import TauCeti.Data.Set.Function
 import TauCeti.Topology.OpenPartialHomeomorph.Support
+public import TauCeti.Geometry.Symplectic.Flux.CompactSupport.Hamiltonian
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Hamiltonian perturbations in a chart making periodic points nondegenerate

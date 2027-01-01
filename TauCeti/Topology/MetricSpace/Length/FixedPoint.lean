@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.Length.GeodesicallyConvex
+import TauCeti.Topology.MetricSpace.Length.GeodesicallyConvex
+public import TauCeti.Topology.MetricSpace.Length
 
 /-!
 # Midpoints fixed by isometries

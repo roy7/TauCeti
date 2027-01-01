@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.OpenImmersion
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.RationalOpen
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.RationalOpen
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.SheafyRing
+public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.LocallyAffinoid
+import TauCeti.Geometry.RingedSpace.OpenImmersion
+public import TauCeti.RingTheory.Huber.LocalizationTopology.Pair
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Adic spaces and open adic subspaces

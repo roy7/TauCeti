@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.MixedComplex.DerivedCategory.Totalization
+import TauCeti.Algebra.Homology.MixedComplex.DerivedCategory.Totalization
 public import TauCeti.Examples.Algebra.Homology.MixedComplex.Basic
 import TauCeti.Algebra.Homology.HomologicalComplex.Double
 import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
 import TauCeti.Algebra.Homology.MixedComplex.NegativeCyclic.HomologySequence
+public import TauCeti.Algebra.Homology.MixedComplex.DerivedCategory.Basic
+public import TauCeti.Algebra.Homology.MixedComplex.NegativeCyclic.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+import Mathlib.Algebra.CharP.Defs
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Examples in the derived category of mixed complexes

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.ExternalProduct.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.EuclideanProd
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The cut-off external product for the restricted real structures

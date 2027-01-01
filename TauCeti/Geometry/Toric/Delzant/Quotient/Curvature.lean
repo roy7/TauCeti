@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.Basic
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient.Connection
-public import TauCeti.Geometry.Symplectic.Liouville.Radial.Basic
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient.Connection
+import TauCeti.Geometry.Symplectic.Liouville.Radial.Basic
 public import TauCeti.Geometry.Toric.Delzant.Quotient.Symplectic
 
 import TauCeti.Geometry.Manifold.GroupAction.Quotient.Form
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Submersion
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The symplectic class of a Delzant quotient by facet curvature classes

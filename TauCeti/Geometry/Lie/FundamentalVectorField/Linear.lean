@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Lie.FundamentalVectorField
 import TauCeti.Analysis.InnerProductSpace.IsometricSMul
 import TauCeti.Geometry.Manifold.MFDeriv.ContinuousLinearMap
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Fundamental vector fields of linear actions

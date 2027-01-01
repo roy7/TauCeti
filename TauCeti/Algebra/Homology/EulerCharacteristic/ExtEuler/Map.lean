@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Descent
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Naturality of the Ext-Euler characteristic under exact functors

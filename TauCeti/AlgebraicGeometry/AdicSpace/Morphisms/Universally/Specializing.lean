@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.Universally.Closed
 public import TauCeti.Topology.Maps.SpecializingAt
+import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.WeaklyFiniteType
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Universally specializing morphisms of adic spaces

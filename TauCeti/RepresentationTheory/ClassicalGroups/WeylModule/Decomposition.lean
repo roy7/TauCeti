@@ -10,8 +10,11 @@ public import TauCeti.RepresentationTheory.Symmetric.Specht.Decomposition
 
 -- Non-public: `TauCeti.DirectSum.restrictSubtypeLinearEquiv` drops the zero summands inside the
 -- construction of `TauCeti.schurWeylDecomposition`; no statement here mentions it.
-import TauCeti.Algebra.DirectSum.FiniteSupport
+public import TauCeti.Algebra.DirectSum.FiniteSupport
 import TauCeti.Algebra.Group.Semiconj
+import TauCeti.RepresentationTheory.OfModule
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Schur-Weyl decomposition of a tensor power

@@ -6,8 +6,9 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Scheme
-public import TauCeti.AlgebraicGeometry.PicardFunctor.BaseChange.Composition
+import TauCeti.AlgebraicGeometry.PicardFunctor.BaseChange.Composition
 import TauCeti.CategoryTheory.Comma.Over.Pullback
+public import TauCeti.AlgebraicGeometry.PicardFunctor.Pullback
 
 /-!
 # Successive base changes of the Picard scheme

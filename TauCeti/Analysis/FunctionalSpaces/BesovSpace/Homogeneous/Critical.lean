@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Bernstein
+import TauCeti.Analysis.Fourier.Bernstein
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Homogeneous.Basic
 import TauCeti.Analysis.Fourier.LittlewoodPaley.Reconstruction
 

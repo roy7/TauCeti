@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.NumberField.InfinitePlace.ArchimedeanWeight
 public import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Basic
 public import TauCeti.RepresentationTheory.Tensor.Pi.Basic
 import TauCeti.LinearAlgebra.PiTensorProduct.Basis.Basic
+import TauCeti.LinearAlgebra.SymmetricPower.Basis
 
 /-!
 # Algebraic coefficient systems on subgroups of `SL₂(𝓞_F)`

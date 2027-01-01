@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.LeviCivita
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.LeviCivita
 import TauCeti.Algebra.CharP.Invertible
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
 
 /-!
 # Vector fields related by a local isometry

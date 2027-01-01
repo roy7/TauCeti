@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Henselization.Henselian
-public import TauCeti.RingTheory.Henselization.Lift
+import TauCeti.RingTheory.Henselization.Henselian
+import TauCeti.RingTheory.Henselization.Lift
+import TauCeti.RingTheory.Henselization.Jacobson
+public import TauCeti.RingTheory.Henselization.Algebra
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Functoriality of the henselization of a pair

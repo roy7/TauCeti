@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RingedSpace.LocallyRingedSpace.Basic
+import TauCeti.Geometry.RingedSpace.LocallyRingedSpace.Basic
 import TauCeti.Geometry.RingedSpace.PresheafedSpace.Basic
 import TauCeti.CategoryTheory.Thin
+public import Mathlib.Geometry.RingedSpace.LocallyRingedSpace
 
 /-!
 # Descent of morphisms of locally ringed spaces along contractions

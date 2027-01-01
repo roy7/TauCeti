@@ -11,10 +11,10 @@ public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Colim
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Kernels
 public import Mathlib.CategoryTheory.MorphismProperty.TransfiniteComposition
 public import Mathlib.CategoryTheory.Subobject.Lattice
-public import TauCeti.Algebra.Homology.HomologySequenceLemmas
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
-public import TauCeti.Algebra.Homology.ShortComplex.Colimit
-public import TauCeti.CategoryTheory.MorphismProperty.Colimits
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import TauCeti.CategoryTheory.MorphismProperty.Colimits
 
 import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.Subobject
 import TauCeti.Algebra.Homology.ShortComplex.LeftHomology

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Equivalence
+import TauCeti.AlgebraicTopology.Singular.Twisted.Equivalence
 public import TauCeti.AlgebraicTopology.Singular.Twisted.MayerVietoris.Pair
-public import TauCeti.AlgebraicTopology.Singular.Twisted.ProdThomPair
+import TauCeti.AlgebraicTopology.Singular.Twisted.ProdThomPair
 public import TauCeti.Topology.VectorBundle.MayerVietoris.Basic
+import TauCeti.Topology.VectorBundle.Thom.Class
+public import Mathlib.Algebra.Category.ModuleCat.Biproducts
 
 /-!
 # The Mayer–Vietoris sequence of Thom pairs with local coefficients

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ToricOrbifold.Convexity
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ToricOrbifold.Convexity
 import Mathlib.Topology.Maps.Strict.Basic
 import TauCeti.Geometry.Lie.Subgroup.Differential
 import TauCeti.Geometry.Lie.Subgroup.NormalQuotient
@@ -20,6 +20,14 @@ import TauCeti.GroupTheory.GroupAction.ConjAct
 import TauCeti.Topology.Algebra.GroupAction.Orbit.ConnectedFiber
 import TauCeti.Topology.Algebra.GroupAction.Quotient
 import TauCeti.Topology.Algebra.ProperAction.Orbit
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ToricOrbifold.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Orbit
+public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Analysis.Complex.Circle
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The fibres of the moment map of a toric orbifold are orbits

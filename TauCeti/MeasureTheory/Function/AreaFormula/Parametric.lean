@@ -14,6 +14,7 @@ public import Mathlib.Topology.Algebra.Module.Determinant
 import TauCeti.Analysis.Calculus.FDeriv.Measurable
 import TauCeti.MeasureTheory.Function.AreaFormula.Multiplicity
 import TauCeti.MeasureTheory.MeasurableSpace.Projection
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The area formula for a measurable family of maps

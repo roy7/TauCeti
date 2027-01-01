@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.Gauss
+import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.Gauss
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PointsFunctor
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Short-root Gauss factorization in the characteristic-three G₂ carrier

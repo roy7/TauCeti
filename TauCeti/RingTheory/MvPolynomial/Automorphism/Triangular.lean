@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.MvPolynomial.Triangular
 import TauCeti.Algebra.MvPolynomial.Units
 import TauCeti.Algebra.MvPolynomial.Variables
 import TauCeti.RingTheory.MvPolynomial.Automorphism.Basic
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The triangular subgroup of the automorphism group of a polynomial ring

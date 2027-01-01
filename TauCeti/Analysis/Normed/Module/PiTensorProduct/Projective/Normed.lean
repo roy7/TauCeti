@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.PiTensorProduct.UniversalProperty
-public import TauCeti.Topology.Algebra.LinearMapCompletion
+import TauCeti.Topology.Algebra.LinearMapCompletion
 
 /-!
 # Comparison with normed projective tensor products

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.YonedaExt.FullSubcategory
+import TauCeti.CategoryTheory.Exact.YonedaExt.FullSubcategory
 public import TauCeti.CategoryTheory.Exact.YonedaExt.Abelian.Derived
+public import TauCeti.CategoryTheory.Exact.YonedaExt.Map
+public import TauCeti.CategoryTheory.Exact.Injective
 
 /-!
 # Derived extensions in an extension-closed full subcategory

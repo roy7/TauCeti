@@ -8,9 +8,9 @@ module
 public import Mathlib.AlgebraicGeometry.Limits
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 public import TauCeti.AlgebraicGeometry.Compactification.BaseChange
-public import TauCeti.AlgebraicGeometry.Compactification.Refinement
-public import TauCeti.AlgebraicGeometry.Compactification.Uniqueness
-public import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import TauCeti.AlgebraicGeometry.Compactification.Refinement
+import TauCeti.AlgebraicGeometry.Compactification.Uniqueness
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
 
 /-!

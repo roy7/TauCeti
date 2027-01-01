@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Convergence.PurelyInfinite
+import TauCeti.Probability.Martingale.Convergence.PurelyInfinite
 public import TauCeti.Probability.Process.Filtration.HalfLineAtom
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.LebesgueBochner
+public import TauCeti.Probability.Martingale.OnCover
 
 /-!
 # Backward martingales on the half-line without an `L¹` limit

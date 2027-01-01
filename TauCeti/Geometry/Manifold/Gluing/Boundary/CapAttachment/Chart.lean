@@ -6,14 +6,16 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Gluing.Boundary.CapAttachment
-import Mathlib.Analysis.Normed.Module.Normalize
+public import Mathlib.Analysis.Normed.Module.Normalize
 import TauCeti.Analysis.Normed.MulAction
 import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
 import TauCeti.Geometry.Manifold.Instances.Cylinder
-import TauCeti.Geometry.Manifold.Instances.OpenBall.Diffeomorph
+public import TauCeti.Geometry.Manifold.Instances.OpenBall.Diffeomorph
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Sigma
+import TauCeti.Geometry.Manifold.Instances.ClosedBall.Boundary
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 
 /-!
 # Coordinate balls for attached caps

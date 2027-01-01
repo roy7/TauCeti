@@ -5,15 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.KrullDimension.Presentation
-public import TauCeti.RingTheory.MvPolynomial.Evaluation.Curve
-public import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
-public import TauCeti.RingTheory.Polynomial.ContentIdeal
+import TauCeti.RingTheory.KrullDimension.Presentation
+import TauCeti.RingTheory.MvPolynomial.Evaluation.Curve
+import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
+import TauCeti.RingTheory.Polynomial.ContentIdeal
 import Mathlib.Algebra.Polynomial.OfFn
 import TauCeti.Algebra.Polynomial.Bivariate.Basic
 import TauCeti.RingTheory.Ideal.Quotient.Operations
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 import TauCeti.RingTheory.MvPolynomial.Line.Restriction
+public import Mathlib.RingTheory.Polynomial.ContentIdeal
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.MvPolynomial.Monad
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.KrullDimension.Basic
+public import Mathlib.Tactic.Continuity
+public import Mathlib.RingTheory.TensorProduct.Basic
 
 /-!
 # Polynomial maps to a hypersurface with fixed leading vector

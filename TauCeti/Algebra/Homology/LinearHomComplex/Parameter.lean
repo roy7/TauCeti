@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.LinearHomComplex.Functional
+import TauCeti.Algebra.Homology.LinearHomComplex.Functional
+public import TauCeti.Algebra.Homology.LinearHomComplex.DualTensor
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Parameter-first readout of functionals of parametrized operations

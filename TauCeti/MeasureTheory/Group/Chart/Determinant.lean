@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Group.Chart.Comparison
-public import TauCeti.MeasureTheory.Measure.Haar.Iterate
+import TauCeti.MeasureTheory.Measure.Haar.Iterate
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.Data.ENNReal.Pow
 import TauCeti.MeasureTheory.Measure.QuasiMeasurePreserving
+public import Mathlib.MeasureTheory.Measure.Haar.MulEquivHaarChar
 
 /-!
 # Haar factors in a linear chart

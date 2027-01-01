@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
-public import TauCeti.LinearAlgebra.Determinant.Basic
-public import TauCeti.LinearAlgebra.Matrix.Trace.Basic
-public import TauCeti.RingTheory.Localization.Module.Basis
+import TauCeti.LinearAlgebra.Determinant.Basic
+import TauCeti.LinearAlgebra.Matrix.Trace.Basic
+import TauCeti.RingTheory.Localization.Module.Basis
 public import TauCeti.RingTheory.Trace.Regular
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The regular trace form along injective algebra maps

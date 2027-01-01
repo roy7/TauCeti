@@ -8,8 +8,8 @@ module
 -- Imported publicly: the reduced trace `TauCeti.Algebra.reducedTrace` of a central simple
 -- algebra, with its degree `TauCeti.Algebra.deg`, occurs in the comparison theorems.
 public import TauCeti.Algebra.CentralSimple.ReducedTrace
-public import TauCeti.LinearAlgebra.Trace.RestrictScalars
-public import TauCeti.RingTheory.Semisimple.CenterDimension
+import TauCeti.LinearAlgebra.Trace.RestrictScalars
+import TauCeti.RingTheory.Semisimple.CenterDimension
 
 import Mathlib.Algebra.DirectSum.LinearMap
 import Mathlib.RingTheory.SimpleModule.WedderburnArtin
@@ -17,6 +17,8 @@ import TauCeti.Algebra.Module.Submodule.RestrictScalars
 import TauCeti.Algebra.Subalgebra.Center.Basic
 import TauCeti.LinearAlgebra.Trace.Basic
 import TauCeti.RingTheory.SimpleModule.Isotypic
+public import Mathlib.RingTheory.SimpleModule.Isotypic
+public import Mathlib.RingTheory.Trace.Defs
 
 /-!
 # The reduced trace of a semisimple algebra

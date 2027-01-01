@@ -10,6 +10,7 @@ public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.BaseChang
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Kernel
 public import TauCeti.Algebra.HopfAlgebra.FiniteDual.CartierDuality.Basic
 import Mathlib.CategoryTheory.Monoidal.Cartesian.GrpLimits
+public import Mathlib.RingTheory.Flat.EquationalCriterion
 
 /-!
 # Kernels of isogenies

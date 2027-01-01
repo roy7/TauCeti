@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.FrechetMean.CATZero
-public import TauCeti.MeasureTheory.Measure.FrechetMean.Stability
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Empirical
+import TauCeti.MeasureTheory.Measure.FrechetMean.CATZero
+import TauCeti.MeasureTheory.Measure.FrechetMean.Stability
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Empirical
+public import TauCeti.MeasureTheory.Measure.FrechetMean.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+public import TauCeti.Topology.MetricSpace.CATZero
+public import TauCeti.Probability.Process.EmpiricalMeasure
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Strong consistency of empirical Fréchet barycenters

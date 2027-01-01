@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Infinitary.LanguageMap
+import TauCeti.ModelTheory.Infinitary.LanguageMap
 public import TauCeti.ModelTheory.Infinitary.Subst.Closed
+import TauCeti.ModelTheory.Basic
 
 /-!
 # One step of the Skolem tower

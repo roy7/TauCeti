@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfectoid.BDeRham.AlgebraicClosure
-public import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.Basic
+import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.Basic
 import TauCeti.FieldTheory.Galois.Restriction
-public import TauCeti.RingTheory.Perfectoid.BDeRham.PadicComplex
+import TauCeti.RingTheory.Perfectoid.BDeRham.PadicComplex
 public import TauCeti.NumberTheory.Padics.UnitsDecomposition.UnitLog
 import TauCeti.NumberTheory.Padics.Complex.DeRhamInvariants
 import TauCeti.NumberTheory.Padics.Complex.LogCyclotomic.Basic
+import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.Action
+public import TauCeti.RingTheory.Perfectoid.BDeRham.Logarithm
+public import TauCeti.RingTheory.Perfectoid.Integral.AbsolutelyIntegrallyClosed
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Galois invariants of `B_dR`

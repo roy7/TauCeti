@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AddCircle
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.Cyclic
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Cyclic
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.Quadratic.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The standard finite bilinear and quadratic modules on `ℤ/m`

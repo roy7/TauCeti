@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.Integral.Basic
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.AtCusp
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.AtCusp
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Hecke stability of the forms integral at every cusp

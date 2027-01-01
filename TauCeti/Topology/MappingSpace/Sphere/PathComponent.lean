@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
-public import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
 public import TauCeti.Topology.MappingSpace.Sphere.Basic
-public import TauCeti.Topology.PathComponent
+import TauCeti.Topology.PathComponent
+import TauCeti.Topology.Homotopy.GenLoop.Homotopic
 
 /-!
 # Path components of based mapping spaces out of spheres

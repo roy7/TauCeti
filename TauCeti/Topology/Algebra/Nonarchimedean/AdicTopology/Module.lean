@@ -8,13 +8,14 @@ module
 public import Mathlib.RingTheory.AdicCompletion.Basic
 public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
 public import Mathlib.Topology.Maps.Strict.Basic
-public import TauCeti.RingTheory.Ideal.ArtinRees
-public import TauCeti.Topology.Algebra.Nonarchimedean.SubmodulesBasis
+import TauCeti.RingTheory.Ideal.ArtinRees
+import TauCeti.Topology.Algebra.Nonarchimedean.SubmodulesBasis
 import Mathlib.Topology.Algebra.Group.ClosedSubgroup
 import TauCeti.Algebra.Module.Submodule.Finite
 import TauCeti.RingTheory.AdicCompletion.Exactness
 import TauCeti.Topology.Algebra.Module.Compact
 import TauCeti.Topology.Discrete
+public import Mathlib.RingTheory.Noetherian.Defs
 
 /-!
 # Adic topologies on modules

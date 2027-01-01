@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.SpecialIsogeny
 public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.CharacterMap
+public import TauCeti.LinearAlgebra.RootSystem.Isogeny.Special
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Character pullback of the short-root G₂ special isogeny

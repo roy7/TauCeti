@@ -7,6 +7,7 @@ module
 
 public import TauCeti.KnotTheory.SmoothCircle
 import TauCeti.GroupTheory.Perm.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Unoriented smooth circle presentations

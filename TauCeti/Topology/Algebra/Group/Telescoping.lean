@@ -9,10 +9,12 @@ public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 public import Mathlib.Data.Int.Interval
 public import Mathlib.Order.Filter.Prod
 public import Mathlib.Topology.Algebra.Group.ContinuousDiv
-public import TauCeti.Topology.Algebra.IsUniformGroup.SeparatedLimits
+import TauCeti.Topology.Algebra.IsUniformGroup.SeparatedLimits
 import Mathlib.Order.Filter.AtTopBot.Basic
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.Topology.Algebra.InfiniteSum.Basic
+public import Mathlib.Topology.Algebra.IsUniformGroup.Defs
+public import Mathlib.Topology.UniformSpace.Cauchy
 
 /-!
 # Two-ended limits of telescoping sums over integer intervals

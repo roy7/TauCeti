@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Meromorphic.RatFunc
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Laurent
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Laurent
+public import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.Basic
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
 
 /-!
 # Meromorphic germs of rational functions at infinity

@@ -8,9 +8,9 @@ module
 public import TauCeti.NumberTheory.Padics.Complex.WittCFlat
 public import TauCeti.RingTheory.Perfectoid.PreTilt.ValuationRing
 public import TauCeti.NumberTheory.Cyclotomic.CyclotomicCharacter
-public import TauCeti.RingTheory.WittVector.Ideal.Basic
+import TauCeti.RingTheory.WittVector.Ideal.Basic
 public import TauCeti.RingTheory.WittVector.Ideal.Tensor.ModPow
-public import TauCeti.RingTheory.WittVector.Frobenius.Basic
+import TauCeti.RingTheory.WittVector.Frobenius.Basic
 public import TauCeti.Data.ZMod.Quotient.Ring
 public import Mathlib.LinearAlgebra.TensorProduct.Basic
 
@@ -23,6 +23,7 @@ import TauCeti.RingTheory.WittVector.MapEquiv
 import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
 import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
 import TauCeti.RingTheory.Perfectoid.Padic
+public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
 
 /-!
 # The Witt Tate twist `W(C♭) ⊗ ℤ/p^m(1)` and its small part

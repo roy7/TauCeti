@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Probability.Independence.Basic
 public import Mathlib.Probability.Moments.Variance
-public import TauCeti.Probability.Distributions.Gaussian.Stein.Wasserstein
+import TauCeti.Probability.Distributions.Gaussian.Stein.Wasserstein
 import TauCeti.Algebra.BigOperators.Group.Finset.Subtype
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.Probability.Independence.Integration
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Normal approximation of sums with dependency neighbourhoods

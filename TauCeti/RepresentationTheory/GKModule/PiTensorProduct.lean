@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Algebra.Lie.Pi.TensorProduct
 public import TauCeti.RepresentationTheory.GKModule.Hom
-public import TauCeti.RepresentationTheory.Tensor.Pi.GFinite
+import TauCeti.RepresentationTheory.Tensor.Pi.GFinite
+public import TauCeti.RepresentationTheory.Tensor.Pi.External
+import TauCeti.RepresentationTheory.Intertwining
 
 /-!
 # Tensor products of modules for a product of Harish-Chandra pairs

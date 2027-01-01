@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.WittVector.Basic
-public import TauCeti.RingTheory.LocalRing.Pullback
+import TauCeti.RingTheory.LocalRing.Pullback
+public import Mathlib.RingTheory.LocalRing.Pullback
 
 /-!
 # Witt vectors of pullbacks

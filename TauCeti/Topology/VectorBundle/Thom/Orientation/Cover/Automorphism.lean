@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Determinant.Endomorphism
-public import TauCeti.Topology.VectorBundle.Orientation.LocalSystem
-public import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Naturality
+import TauCeti.Topology.VectorBundle.Determinant.Endomorphism
+import TauCeti.Topology.VectorBundle.Orientation.LocalSystem
+import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Naturality
 import TauCeti.Topology.VectorBundle.ModelFiber
+public import TauCeti.Topology.VectorBundle.Thom.FiberwiseEquiv
+import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
+import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # Automorphisms of a vector bundle on the homology of its Thom pair

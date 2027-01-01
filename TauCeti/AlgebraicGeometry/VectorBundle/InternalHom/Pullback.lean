@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.VectorBundle.InternalHom.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
+import TauCeti.AlgebraicGeometry.VectorBundle.InternalHom.Basic
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
 public import TauCeti.CategoryTheory.Monoidal.Closed.Functor
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.InternalHom.LocallyFree
+public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
 
 /-!
 # Pullback of internal Hom from a finite locally free sheaf

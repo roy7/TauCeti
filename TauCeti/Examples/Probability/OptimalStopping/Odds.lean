@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.OptimalStopping.Odds.LowerBound
-public import TauCeti.Probability.OptimalStopping.Odds.Optimality
-public import TauCeti.Probability.OptimalStopping.Secretary.Optimality
+import TauCeti.Probability.OptimalStopping.Odds.LowerBound
+import TauCeti.Probability.OptimalStopping.Odds.Optimality
+import TauCeti.Probability.OptimalStopping.Secretary.Optimality
 import TauCeti.Examples.Probability.OptimalStopping.Secretary
 import TauCeti.Probability.Process.Filtration.Natural
+public import TauCeti.Probability.OptimalStopping.Odds.Threshold
 
 /-!
 # Worked examples of the odds theorem

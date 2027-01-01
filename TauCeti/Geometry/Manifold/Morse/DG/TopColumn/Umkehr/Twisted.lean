@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.Classical
-public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.TopDegree
-public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.Umkehr.Representing
+import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.Classical
+import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.TopDegree
+import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.Umkehr.Representing
 public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Twisted
+import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.RankOneTwist
+public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Classes living over the fundamental class for twisted coefficients

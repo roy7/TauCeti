@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Module.Right.Category
 public import TauCeti.Algebra.Homology.DG.Module.Right.RTensor.Basic
-public import TauCeti.Algebra.Homology.GradedCochainComplex.Tensor
+import TauCeti.Algebra.Homology.GradedCochainComplex.Tensor
+import TauCeti.Algebra.Homology.ModuleCat.Tensor.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 
 /-!
 # The cochain complex of the tensor product of a DG right module with a module

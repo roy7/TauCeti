@@ -9,8 +9,12 @@ public import Mathlib.CategoryTheory.Monoidal.Skeleton
 public import TauCeti.AlgebraicGeometry.LineBundle.Class
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Basic
 public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
-public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
-public import TauCeti.CategoryTheory.Monoidal.Action.Basic
+import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
+import TauCeti.CategoryTheory.Monoidal.Action.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.TensorProduct.Closure
+public import Mathlib.CategoryTheory.Monoidal.Action.Basic
+import TauCeti.CategoryTheory.Skeletal
 
 /-!
 # Symmetric monoidal structure on invertible sheaves

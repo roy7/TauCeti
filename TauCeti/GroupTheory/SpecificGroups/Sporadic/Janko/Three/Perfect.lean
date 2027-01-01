@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.BasicProperties.Sporadic.Janko.Three.Perfect
+import TauCeti.GroupTheory.SpecificGroups.CFSG.BasicProperties.Sporadic.Janko.Three.Perfect
 public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Janko.Three.Basic
 import TauCeti.Algebra.Group.Subgroup.Closure
 import TauCeti.GroupTheory.Subgroup.NormalGeneration
+public import Mathlib.GroupTheory.IsPerfect
 
 /-!
 # Perfectness and normal generation of the permutation model of `J₃`

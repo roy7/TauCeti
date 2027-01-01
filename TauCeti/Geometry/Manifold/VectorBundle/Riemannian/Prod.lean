@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Section
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Section
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Prod
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The orthogonal sum of two smooth Riemannian metrics

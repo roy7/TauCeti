@@ -19,6 +19,10 @@ import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Lazard
 import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Restriction
 import TauCeti.CategoryTheory.Preadditive.ModCat.Presentable
 import TauCeti.CategoryTheory.Preadditive.SmallModel
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Crawley-Boevey's representation theorem for finitely accessible additive categories

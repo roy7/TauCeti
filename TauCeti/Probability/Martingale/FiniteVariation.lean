@@ -8,12 +8,13 @@ module
 public import Mathlib.Probability.Process.Indistinguishable
 public import Mathlib.Probability.Process.LocalProperty
 public import Mathlib.Topology.EMetricSpace.BoundedVariation
-public import TauCeti.Probability.Martingale.Basic
+import TauCeti.Probability.Martingale.Basic
 import TauCeti.Analysis.QuadraticSums.DenseGrid
 import TauCeti.Probability.Martingale.ZeroQuadraticVariation
 import TauCeti.Probability.Process.Indistinguishable
 import TauCeti.Probability.Process.LocalProperty
 import TauCeti.Topology.Order.DenseGrid
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Local martingales of finite variation without jumps are constant

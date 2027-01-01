@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Class
+import TauCeti.Algebra.Category.ModuleCat.Topology.Iso
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Nontriviality of an index-two Evens graph class

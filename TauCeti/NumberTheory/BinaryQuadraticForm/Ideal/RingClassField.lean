@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.ClassNumber
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Composition
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Reflection
+import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.ClassNumber
+import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Composition
+import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Reflection
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RingClass.Field
+import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.PicEquivalence
+public import TauCeti.NumberTheory.BinaryQuadraticForm.PrimitiveReduced
+public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Class
+public import TauCeti.NumberTheory.BinaryQuadraticForm.Reflection
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
 
 /-!
 # Positive definite proper classes and the ring class field

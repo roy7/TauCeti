@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Algebra.Quotient
-public import TauCeti.Geometry.Symplectic.Manifold.Quotient
+import TauCeti.Geometry.Manifold.Algebra.Quotient
+import TauCeti.Geometry.Symplectic.Manifold.Quotient
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+public import TauCeti.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+public import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # Constant symplectic forms on quotients by discrete subgroups

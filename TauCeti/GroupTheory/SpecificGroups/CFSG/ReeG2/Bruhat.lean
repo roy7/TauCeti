@@ -10,6 +10,8 @@ public import Mathlib.GroupTheory.DoubleCoset
 import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.TwistedFixedPoint
 import TauCeti.GroupTheory.GroupAction.TwoTransitive.DoubleCoset
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PreservesTensors
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The Bruhat decomposition of the Ree G₂ fixed-point group

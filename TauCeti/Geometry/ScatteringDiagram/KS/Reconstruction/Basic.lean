@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Geometry.ScatteringDiagram.KS.Arrangement
 public import TauCeti.Geometry.ScatteringDiagram.KS.Basic
-public import TauCeti.Algebra.Lie.Graded.Sign.Refinement
+import TauCeti.Algebra.Lie.Graded.Sign.Refinement
+public import TauCeti.Algebra.Lie.Graded.Sign.Factorization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Middle-factor labels on KS arrangements

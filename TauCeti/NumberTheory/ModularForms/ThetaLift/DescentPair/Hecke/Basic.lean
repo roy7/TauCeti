@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.SplitHecke.Level
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.SplitHecke.Level
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.DescentPair.Basic
 import TauCeti.NumberTheory.HeckeRing.GLn.HeckePolynomial.Reciprocal
 import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The Hecke polynomials on the forms of a descent pair commute

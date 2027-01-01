@@ -10,10 +10,11 @@ module
 public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.LaurentFunctions
 -- `Matrix.GeneralLinearGroup.diagonal`, the diagonal embedding of the torus points, and
 -- `TauCeti.det_diagGL`.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 -- `TauCeti.Matrix.GeneralLinearGroup.rationalFunctions`, restricted along
 -- `Matrix.GeneralLinearGroup.diagonal` below.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.PolynomialFunctions.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Restricting a rational function on `GL n R` to the diagonal torus

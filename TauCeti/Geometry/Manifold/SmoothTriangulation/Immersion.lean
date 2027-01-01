@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Chart.Basic
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Chart.Basic
 public import TauCeti.Geometry.Manifold.SmoothTriangulation.StarImmersion
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.CoordChange
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Edgewise
 
 /-!
 # Star immersions of complexes into manifolds

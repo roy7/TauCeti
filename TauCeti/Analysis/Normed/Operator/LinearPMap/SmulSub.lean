@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Module.Basic
 public import Mathlib.Analysis.Normed.Operator.ContinuousLinearMap
 public import Mathlib.Topology.Algebra.Module.LinearPMap
-public import TauCeti.LinearAlgebra.LinearPMap.SmulSub
+import TauCeti.LinearAlgebra.LinearPMap.SmulSub
 
 /-!
 # Shifts of a partial linear map on a normed space

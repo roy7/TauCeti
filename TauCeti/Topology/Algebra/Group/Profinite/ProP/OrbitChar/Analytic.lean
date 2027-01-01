@@ -9,6 +9,9 @@ public import TauCeti.NumberTheory.Padics.Distribution.Amice.Character
 public import TauCeti.NumberTheory.Padics.Distribution.MvAnalyticStage
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.OrbitChar
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Uniform.OrderedCoordinates
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Analyticity of the orbit characters of a pro-`p` group

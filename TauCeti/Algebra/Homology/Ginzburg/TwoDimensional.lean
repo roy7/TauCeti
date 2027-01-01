@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Derivation
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Basic
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Derivation
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Basic
+public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Grading
 
 /-!
 # The 2-dimensional Ginzburg generator data

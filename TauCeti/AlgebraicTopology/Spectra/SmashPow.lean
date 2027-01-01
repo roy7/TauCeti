@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicTopology.SimplicialSet.Pointed.Smash.Power
 public import TauCeti.AlgebraicTopology.Spectra.SymmetricSequence
 public import TauCeti.CategoryTheory.Monoidal.DayConvolution.Monoid
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The commutative monoid of smash powers

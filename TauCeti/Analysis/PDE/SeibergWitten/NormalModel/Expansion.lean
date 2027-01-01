@@ -9,6 +9,8 @@ public import TauCeti.Analysis.PDE.SeibergWitten.FlatWeitzenbock
 public import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.Basic
 import TauCeti.Analysis.Calculus.Deriv.Mul
 import TauCeti.Analysis.PDE.SeibergWitten.Rescaling
+import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The exact quadratic expansion of the flat limiting Seiberg–Witten equations

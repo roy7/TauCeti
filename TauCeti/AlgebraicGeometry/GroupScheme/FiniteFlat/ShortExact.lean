@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Etale
-public import TauCeti.AlgebraicGeometry.GroupScheme.FiniteFlat.Projection
+import TauCeti.AlgebraicGeometry.GroupScheme.FiniteFlat.Projection
 import TauCeti.AlgebraicGeometry.Descent.Immersion
 import TauCeti.AlgebraicGeometry.GroupScheme.Cokernel
 import TauCeti.AlgebraicGeometry.GroupScheme.Rank
@@ -20,6 +20,10 @@ import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.CategoryTheory.Comma.Over.LeftPullback
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.Pullback
 import TauCeti.CategoryTheory.Monoidal.Grp.KernelPair
+public import TauCeti.AlgebraicGeometry.GroupScheme.FiniteFlat
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # Short exact sequences of finite flat commutative group schemes

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Frobenius
-public import TauCeti.Analysis.Matrix.Exponential.Spectrum
+import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Analysis.Matrix.Exponential.Spectrum
+public import Mathlib.Analysis.Matrix.Spectrum
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Frobenius bounds for Hermitian matrix exponentials

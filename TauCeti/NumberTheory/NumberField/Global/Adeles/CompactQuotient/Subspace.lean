@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.CompactQuotient
+import TauCeti.NumberTheory.NumberField.Global.Adeles.CompactQuotient
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Pi
 import TauCeti.LinearAlgebra.Pi.Map
 import TauCeti.Topology.Algebra.GroupAction.Quotient
+public import Mathlib.NumberTheory.NumberField.AdeleRing
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Compactness of the adelic quotient of a rational subspace

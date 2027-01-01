@@ -8,9 +8,10 @@ module
 public import Mathlib.CategoryTheory.Limits.MorphismProperty
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Etale
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Points.Surjective
-public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Points.Topology
-public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Pullback
-public import TauCeti.CategoryTheory.Sites.JointlySurjective
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.Points.Topology
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.Pullback
+import TauCeti.CategoryTheory.Sites.JointlySurjective
+import Mathlib.CategoryTheory.Limits.FunctorCategory.Finite
 
 /-!
 # The small étale site of an algebraic space

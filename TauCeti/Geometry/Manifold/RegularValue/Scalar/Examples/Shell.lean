@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Instances.Sphere
-public import TauCeti.Geometry.Manifold.Boundary.Diffeomorph
+import TauCeti.Geometry.Manifold.Boundary.Diffeomorph
 public import TauCeti.Geometry.Manifold.Instances.Icc.Product
 public import TauCeti.Geometry.Manifold.RegularValue.NormSq
 import TauCeti.Analysis.Normed.Group.Basic
@@ -14,6 +14,7 @@ import TauCeti.Analysis.Normed.MulAction
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.Instances.Cylinder
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Polar coordinates on a closed spherical shell

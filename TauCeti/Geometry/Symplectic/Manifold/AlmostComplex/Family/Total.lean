@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Prod
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Prod
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 import Mathlib.Geometry.Manifold.Complex
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The total structure of a family of almost complex structures

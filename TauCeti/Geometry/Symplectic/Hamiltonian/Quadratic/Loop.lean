@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Quadratic
+import TauCeti.Geometry.Symplectic.Hamiltonian.Quadratic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
 import TauCeti.Analysis.Calculus.PeriodicDeriv
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hamiltonians whose vector field near the origin is a prescribed loop of linear maps

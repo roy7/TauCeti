@@ -5,8 +5,8 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Analysis.Matrix.MeasurableSpace
-public import TauCeti.Analysis.Matrix.PosDef
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import TauCeti.Analysis.Matrix.PosDef
 public import TauCeti.Analysis.SpecialFunctions.MultivariateGamma.Basic
 public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Lebesgue
 public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.PosDef
@@ -14,6 +14,8 @@ public import Mathlib.Probability.HasLaw
 import Mathlib.Algebra.Order.Star.Real
 import Mathlib.Analysis.Matrix.PosDef
 import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.Analysis.Matrix.PosDef.Measurable
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The nonsingular Wishart family

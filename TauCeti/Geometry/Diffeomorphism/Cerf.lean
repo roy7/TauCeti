@@ -8,8 +8,12 @@ module
 public import TauCeti.Geometry.Diffeomorphism.Smale
 import Mathlib.Topology.Homotopy.Path
 import TauCeti.Geometry.Diffeomorphism.Sphere.Isotopy
-public import TauCeti.Geometry.Diffeomorphism.Sphere.OrientationPreserving
-public import TauCeti.Geometry.Diffeomorphism.Sphere.RadialExtension
+import TauCeti.Geometry.Diffeomorphism.Sphere.OrientationPreserving
+import TauCeti.Geometry.Diffeomorphism.Sphere.RadialExtension
+public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Cerf's theorem: the path components of `Diff(S³)`

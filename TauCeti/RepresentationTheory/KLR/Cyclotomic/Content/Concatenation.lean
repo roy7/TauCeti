@@ -7,8 +7,10 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Basic
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Concatenation.Basic
-public import TauCeti.RepresentationTheory.KLR.Content.Concatenation
-public import TauCeti.RingTheory.Idempotents.Corner.Commuting
+import TauCeti.RepresentationTheory.KLR.Content.Concatenation
+import TauCeti.RingTheory.Idempotents.Corner.Commuting
+import TauCeti.RingTheory.Idempotents.TensorProduct
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Fixed-content cyclotomic concatenation

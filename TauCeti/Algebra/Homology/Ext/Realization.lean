@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
 import TauCeti.Algebra.Homology.Ext.BaerSum
 import TauCeti.Algebra.Homology.Ext.Efface
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.ExtClass
 
 /-!
 # Realizing Ext¹ by short exact sequences

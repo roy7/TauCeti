@@ -7,9 +7,9 @@ module
 
 public import Mathlib.NumberTheory.Padics.ProperSpace
 public import Mathlib.Topology.Algebra.Group.Matrix
-public import TauCeti.NumberTheory.Padics.RingHoms
-public import TauCeti.Topology.Algebra.Group.Subgroup
-public import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Card
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Lift
 

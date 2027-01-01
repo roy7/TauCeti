@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.DoubleCoset.Orbits
+import TauCeti.Data.Setoid.Basic
+public import Mathlib.Algebra.BigOperators.Finprod
 
 /-!
 # Fibres of maps between orbit spaces

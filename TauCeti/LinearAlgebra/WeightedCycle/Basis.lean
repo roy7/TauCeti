@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.WeightedCycle.Family.Basic
+import TauCeti.LinearAlgebra.WeightedCycle.Family.Basic
+public import TauCeti.LinearAlgebra.WeightedCycle.Basic
 
 /-!
 # Fixed vectors of a weighted cycle on a basis

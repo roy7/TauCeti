@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Function.LpSpace.Basic
 public import TauCeti.Analysis.Normed.Interpolation.CompatibleCouple
-public import TauCeti.MeasureTheory.Function.SimpleFunc.Compatible
+import TauCeti.MeasureTheory.Function.SimpleFunc.Compatible
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!

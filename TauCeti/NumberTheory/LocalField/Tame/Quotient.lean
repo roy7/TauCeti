@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Tame.Character
-public import TauCeti.NumberTheory.LocalField.Unramified.ZHat
+import TauCeti.NumberTheory.LocalField.Unramified.ZHat
 public import TauCeti.Topology.Algebra.Group.Profinite.Rank
 import TauCeti.NumberTheory.LocalField.TamelyRamified.Basic
 import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Finite
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Quotient
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
 
 /-!
 # The tame quotient of the absolute Galois group

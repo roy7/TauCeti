@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Billiard.ConvexTable.Smooth
+import TauCeti.Dynamics.Billiard.ConvexTable.Smooth
 import TauCeti.Examples.Dynamics.Billiard.ConvexTable.ChordLength
+public import TauCeti.Dynamics.Billiard.ConvexTable.BilliardMap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Regularity of the billiard lift of the circle: checks

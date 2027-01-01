@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.Restriction
+import TauCeti.FieldTheory.Galois.Restriction
 public import TauCeti.Algebra.Algebra.Equiv
 public import TauCeti.GroupTheory.TransversalWord
 import TauCeti.FieldTheory.Galois.Basic
 import TauCeti.GroupTheory.Index.Two
 import TauCeti.Topology.Algebra.Group.TransversalWord
+public import Mathlib.FieldTheory.KrullTopology
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Galois groups over a quadratic subextension

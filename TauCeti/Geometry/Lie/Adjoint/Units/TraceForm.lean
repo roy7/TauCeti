@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.GeneralLinear.TraceForm
+import TauCeti.Algebra.Lie.GeneralLinear.TraceForm
 public import TauCeti.Analysis.Matrix.L2OpNorm
 public import TauCeti.Geometry.Lie.Adjoint.Units.LieMap
 import TauCeti.LinearAlgebra.BilinearForm.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The trace form of a real matrix representation of a Lie group

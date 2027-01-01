@@ -11,6 +11,7 @@ import Mathlib.Analysis.Matrix.Hermitian
 import Mathlib.Analysis.Normed.Lp.Matrix
 import TauCeti.Analysis.InnerProductSpace.EigenvalueInequalities.HermitianPart
 import TauCeti.LinearAlgebra.Charpoly.Comp
+import TauCeti.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Kittaneh's lemma

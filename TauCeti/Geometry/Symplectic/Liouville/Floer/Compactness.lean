@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.CompactSet
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Exact
-public import TauCeti.Geometry.Symplectic.Liouville.Floer.NoEscape
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.CompactSet
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Exact
+import TauCeti.Geometry.Symplectic.Liouville.Floer.NoEscape
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Symplectic.Liouville.LinearAtInfinity
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Compactness of Floer cylinders on Liouville completions

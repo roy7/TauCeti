@@ -7,8 +7,8 @@ module
 
 public import Mathlib.RepresentationTheory.Maschke
 public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.Invariants
-public import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.GroupTheory.Index.Basic
 import TauCeti.LinearAlgebra.Submodule.Compl

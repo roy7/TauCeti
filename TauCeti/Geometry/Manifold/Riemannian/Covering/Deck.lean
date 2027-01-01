@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.IsometricSMul
-public import TauCeti.Geometry.Manifold.Quotient.Covering
+import TauCeti.Geometry.Manifold.Quotient.Covering
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Distance
+public import Mathlib.Topology.Covering.Quotient
 
 /-!
 # Deck transformations of Riemannian quotient coverings

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Lipschitz.Basic
+import TauCeti.Geometry.Manifold.Lipschitz.Basic
 public import TauCeti.Geometry.Manifold.Measure.AE
 public import Mathlib.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Analysis.Calculus.Rademacher
 import TauCeti.Geometry.Manifold.ExtChartAt
+public import TauCeti.Geometry.Manifold.ContMDiff.Holder
 
 /-!
 # Rademacher's theorem for maps between manifolds

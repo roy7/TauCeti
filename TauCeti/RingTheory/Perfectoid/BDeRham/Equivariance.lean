@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RingTheory.Perfectoid.BDeRham.CompletionEquiv
 public import TauCeti.RingTheory.Perfectoid.BDeRham.Map
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Equivariance of the de Rham completion presentation

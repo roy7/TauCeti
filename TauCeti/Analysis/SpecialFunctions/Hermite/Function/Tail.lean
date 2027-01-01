@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Dilation
 public import TauCeti.MeasureTheory.Function.L2Space.HalfLineTranslate
 import Mathlib.Analysis.SpecialFunctions.PolynomialExp
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Hermite functions on a half-line

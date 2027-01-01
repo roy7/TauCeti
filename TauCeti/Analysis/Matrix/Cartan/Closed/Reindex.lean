@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Cartan.Closed.Basic
+import TauCeti.Analysis.Matrix.Cartan.Closed.Basic
 public import TauCeti.Analysis.Matrix.Cartan.Closed.FiniteModel
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
 import TauCeti.Analysis.Normed.Algebra.MatrixExponential
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Equivalence
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Hermitian part of the Lie algebra of a reindexed matrix group

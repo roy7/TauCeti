@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Group.Int
-public import TauCeti.Analysis.Normed.Group.Pi
+import TauCeti.Analysis.Normed.Group.Int
+import TauCeti.Analysis.Normed.Group.Pi
 import TauCeti.Analysis.Normed.Operator.RingOpNorm
 import Mathlib.Algebra.Category.Grp.Injective
 import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 import Mathlib.LinearAlgebra.FreeModule.PID
 import Mathlib.RingTheory.Noetherian.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.Normed.Ring.Lemmas
 
 /-!
 # Additive maps on a subgroup of an integer lattice are bounded by the sup norm

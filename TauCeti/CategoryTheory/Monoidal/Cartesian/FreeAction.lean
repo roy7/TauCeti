@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Functor.KanExtension.Dense
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Mod
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Mod
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.Mod
+public import TauCeti.CategoryTheory.Monoidal.Mod.Basic
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 
 /-!
 # Free actions of group objects

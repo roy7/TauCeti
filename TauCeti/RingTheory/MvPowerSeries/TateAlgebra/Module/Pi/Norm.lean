@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Pi.Basic
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Pi.Basic
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Norm
+public import Mathlib.Topology.MetricSpace.Ultra.Pi
 
 /-!
 # Gauss isometries for finite-coordinate restricted modules

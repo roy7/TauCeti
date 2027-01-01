@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Representation.Nondegenerate
-public import TauCeti.Analysis.InnerProductSpace.HilbertSum
+import TauCeti.Analysis.InnerProductSpace.HilbertSum
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+public import Mathlib.Analysis.Normed.Lp.lpHolder
 
 /-!
 # Hilbert direct sums of representations

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.PullbackContinuous
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Submodule
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Submodule
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Submodule
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.Submodule
 
 /-!
 # Submodules of inverse images of sheaves of modules

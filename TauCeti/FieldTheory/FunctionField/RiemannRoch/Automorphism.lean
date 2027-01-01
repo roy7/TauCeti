@@ -7,7 +7,11 @@ module
 
 public import TauCeti.FieldTheory.FunctionField.Divisor.Automorphism
 public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Basic
-public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Principal
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Principal
+import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The automorphism group acting on Riemann–Roch spaces

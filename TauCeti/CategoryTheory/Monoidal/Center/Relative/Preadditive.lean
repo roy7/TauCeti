@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Biproduct
+import TauCeti.CategoryTheory.Monoidal.Biproduct
 public import TauCeti.CategoryTheory.Monoidal.Center.Relative.Basic
 public import TauCeti.CategoryTheory.Monoidal.Preadditive
 

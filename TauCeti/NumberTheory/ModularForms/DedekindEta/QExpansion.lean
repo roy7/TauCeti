@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Combinatorics.Enumerative.Pentagonal.PowerSeries
 public import Mathlib.NumberTheory.ModularForms.QExpansion
-public import TauCeti.Combinatorics.Enumerative.Pentagonal.EulerFunction
+import TauCeti.Combinatorics.Enumerative.Pentagonal.EulerFunction
 public import TauCeti.NumberTheory.ModularForms.DedekindEta.Quotient
 public import TauCeti.NumberTheory.ModularForms.QExpansion.Laurent
 import TauCeti.Analysis.Normed.Ring.Basic
 import TauCeti.NumberTheory.ModularForms.DedekindEta.Basic
 import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+public import Mathlib.Combinatorics.Enumerative.Pentagonal.EulerFunction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Eta products as Euler products, and their `q`-expansions

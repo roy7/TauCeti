@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DedekindDomain.Different.Basic
-public import TauCeti.RingTheory.Trace.QuotientPow
+import TauCeti.RingTheory.Trace.QuotientPow
 
 /-!
 # Dedekind's different theorem: tame and wild primes

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Stein.Characterization
-public import TauCeti.Probability.Distributions.Rademacher.Basic
-public import TauCeti.Probability.Distributions.Uniform.Basic
+import TauCeti.Probability.Distributions.Gaussian.Stein.Characterization
+import TauCeti.Probability.Distributions.Rademacher.Basic
+import TauCeti.Probability.Distributions.Uniform.Basic
 import TauCeti.Analysis.Calculus.Deriv.PositivePart
 import TauCeti.Probability.Distributions.Gaussian.IntegrationByParts.Basic
+import Mathlib.Algebra.Order.Star.Real
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Checks for Stein's characterization of the standard normal law

@@ -5,10 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Discriminant.RamifiedSupport.Basic
+import TauCeti.NumberTheory.NumberField.Discriminant.RamifiedSupport.Basic
 public import TauCeti.RingTheory.DedekindDomain.PrimesAbove
 import Mathlib.NumberTheory.NumberField.ClassNumber
-public import TauCeti.RingTheory.ClassGroup.HeightOneSpectrum
+import TauCeti.RingTheory.ClassGroup.HeightOneSpectrum
+public import TauCeti.RingTheory.ClassGroup.Basic
+public import Mathlib.NumberTheory.NumberField.Basic
+public import Mathlib.RingTheory.Unramified.Locus
 
 /-!
 # Finite sets of places for the `S`-idele sequence

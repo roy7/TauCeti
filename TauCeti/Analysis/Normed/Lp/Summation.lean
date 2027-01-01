@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Lp.lpHolder
-public import TauCeti.Analysis.Normed.Module.Quotient
+import TauCeti.Analysis.Normed.Module.Quotient
 import TauCeti.Analysis.LocallyConvex.NullSequence
+public import TauCeti.Analysis.Normed.Operator.NormedAddGroupHom
+import TauCeti.Analysis.Normed.Group.Quotient
+import TauCeti.Analysis.Normed.Lp.Basic
 
 /-!
 # Summation operators out of scalar `ℓ¹` and `ℓ^q` spaces

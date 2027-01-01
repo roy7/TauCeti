@@ -9,6 +9,12 @@ public import TauCeti.NumberTheory.ClassFieldTheory.Local.ExplicitCyclotomicSymb
 import Mathlib.Data.Nat.Factorization.Induction
 import TauCeti.Data.ZMod.ChineseRemainder
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The product formula for the explicit cyclotomic symbols

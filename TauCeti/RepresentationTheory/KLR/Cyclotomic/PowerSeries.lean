@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.DotNilpotence
 public import TauCeti.RepresentationTheory.KLR.ResolutionIntertwiner.Basic
 public import TauCeti.RingTheory.MvPowerSeries.Evaluation.Commute
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Power series in cyclotomic quiver Hecke dots

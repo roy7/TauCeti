@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Topology.CWComplex.Classical.Subcomplex
 public import Mathlib.Topology.Homotopy.Basic
-public import TauCeti.Topology.CWComplex.Classical.OpenCells.Basic
-public import TauCeti.Topology.CWComplex.Classical.Quotient
-public import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
+import TauCeti.Topology.CWComplex.Classical.OpenCells.Basic
+import TauCeti.Topology.CWComplex.Classical.Quotient
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
 
 /-!
 # Deforming the top cells of a skeleton through their characteristic maps

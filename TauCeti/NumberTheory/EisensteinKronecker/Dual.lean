@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.BilinFormDual
+import TauCeti.Algebra.Module.ZLattice.BilinFormDual
 public import TauCeti.NumberTheory.EisensteinKronecker.Series
 
 import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice
 import TauCeti.LinearAlgebra.Matrix.Block
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex.FundamentalDomain
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+public import Mathlib.LinearAlgebra.BilinearForm.DualLattice
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The alternating dual lattice and the metric covolume

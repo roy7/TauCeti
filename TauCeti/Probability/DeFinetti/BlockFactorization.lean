@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.DeFinetti.DirectingMeasure.Coord
+import TauCeti.Probability.DeFinetti.DirectingMeasure.Coord
 public import TauCeti.Probability.Process.Cylinder
-public import TauCeti.Probability.Exchangeability.Contractability
+import TauCeti.Probability.Exchangeability.Contractability
 public import TauCeti.Probability.Exchangeability.MixedIID.Basic
-public import TauCeti.Probability.Process.Tail.ConditionalLaw.Integral
+import TauCeti.Probability.Process.Tail.ConditionalLaw.Integral
 public import Mathlib.Probability.Independence.Conditional
 public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 -- Non-public: used only inside proofs — the tail factorization
@@ -18,6 +18,8 @@ public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 import TauCeti.Probability.DeFinetti.TailFactorization
 import TauCeti.Probability.Exchangeability.MixedIID.Map
 import TauCeti.Probability.Exchangeability.PathSpace.Law.Bridge
+public import TauCeti.Probability.Process.Tail.ConditionalLaw.Basic
+public import TauCeti.Probability.Exchangeability.Basic
 
 /-!
 # Block-product factorisation and the de Finetti summit

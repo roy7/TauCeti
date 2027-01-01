@@ -8,16 +8,21 @@ module
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ComplexTangentBundle
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Polar
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Polar
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pullback
-public import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
-public import TauCeti.Topology.VectorBundle.Complex.ChernCocycle
-public import TauCeti.Topology.VectorBundle.Complex.RealStructure
-public import TauCeti.Topology.VectorBundle.Complex.LinearPart
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+import TauCeti.Topology.VectorBundle.Complex.ChernCocycle
+import TauCeti.Topology.VectorBundle.Complex.RealStructure
+import TauCeti.Topology.VectorBundle.Complex.LinearPart
 public import TauCeti.Topology.VectorBundle.Complex.TorusClutching
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.RestrictScalars
 import TauCeti.Geometry.Symplectic.Cayley.Basic
 import TauCeti.Geometry.Symplectic.Finrank
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern number of a symplectic manifold on spheres and tori

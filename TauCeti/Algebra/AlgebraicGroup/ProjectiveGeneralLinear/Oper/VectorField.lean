@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.Regular.Locus
 public import TauCeti.RingTheory.LaurentSeries.CoordinateAlgebra.Differential.Value
 public import TauCeti.RingTheory.Poisson.CompletedCotangent
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.Hamiltonian
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Hamiltonian vector fields on the space of `PGL₂`-opers

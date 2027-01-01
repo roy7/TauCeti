@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.FirstPositiveEigenvalue
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Smul
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Smul
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.CompactResolvent
+import TauCeti.LinearAlgebra.LinearPMap.Basic
 
 /-!
 # The Green operator and the first positive eigenvalue of a scalar multiple

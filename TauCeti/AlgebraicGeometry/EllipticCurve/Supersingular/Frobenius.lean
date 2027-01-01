@@ -12,6 +12,9 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Supersi
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.VariableChange
 -- Proof-only: `deg [p ^ k] = p ^ (2k)`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Degree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Supersingular `j`-invariants are fixed by the `p²`-power map

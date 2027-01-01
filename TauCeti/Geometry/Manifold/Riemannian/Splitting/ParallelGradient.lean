@@ -5,18 +5,22 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Completeness
-public import TauCeti.Geometry.Manifold.Riemannian.Killing.Flow
-public import TauCeti.Geometry.Manifold.Flow.FlowOut
-public import TauCeti.Geometry.Manifold.Flow.LevelProduct
-public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Complete
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Completeness
+import TauCeti.Geometry.Manifold.Riemannian.Killing.Flow
+import TauCeti.Geometry.Manifold.Flow.FlowOut
+import TauCeti.Geometry.Manifold.Flow.LevelProduct
+import TauCeti.Geometry.Manifold.Riemannian.Pullback.Complete
 public import TauCeti.Geometry.Manifold.RegularValue.Level.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Complete
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.Complete
 public import TauCeti.Geometry.Manifold.Riemannian.Gradient.RegularValue
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Flow
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.Flow
+public import TauCeti.Geometry.Manifold.Riemannian.Killing.Basic
+public import TauCeti.Geometry.Manifold.Flow.Complete
+public import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Splitting by a parallel unit gradient

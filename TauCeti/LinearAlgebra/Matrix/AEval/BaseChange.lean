@@ -7,9 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.LinearAlgebra.Matrix.ToLin
-public import TauCeti.Algebra.Polynomial.Module.AEval
+import TauCeti.Algebra.Polynomial.Module.AEval
 import Mathlib.LinearAlgebra.Dimension.Finite
 import Mathlib.LinearAlgebra.Basis.VectorSpace
+public import Mathlib.Algebra.Polynomial.Module.AEval
 
 /-!
 # Base change of the polynomial evaluation module of a square matrix

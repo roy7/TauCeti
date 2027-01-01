@@ -7,14 +7,18 @@ module
 
 public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Proper
 public import Mathlib.AlgebraicGeometry.Noetherian
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ClosedImmersion
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.FiniteType
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Integral
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.KrullDimension
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ClosedImmersion
+import TauCeti.LinearAlgebra.SymmetricAlgebra.FiniteType
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Integral
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.KrullDimension
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.BaseChange
 import TauCeti.AlgebraicGeometry.Scheme.Opens
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 import TauCeti.LinearAlgebra.SymmetricAlgebra.KrullDimension
+public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Functor
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.GradedMap
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+public import Mathlib.LinearAlgebra.SymmetricAlgebra.Grading
 
 /-!
 # The projective spectrum of a symmetric algebra

@@ -12,6 +12,7 @@ public import Mathlib.Order.WellQuasiOrder
 import TauCeti.Data.Finsupp.LowerSet
 import Mathlib.Order.WellFoundedSet
 import TauCeti.Data.List.Forall2
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Inclusion of lower sets of exponent vectors

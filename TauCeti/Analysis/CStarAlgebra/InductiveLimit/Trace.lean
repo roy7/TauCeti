@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.CStarAlgebra.InductiveLimit.Basic
 public import TauCeti.Analysis.CStarAlgebra.State.TraceKernel
 import TauCeti.Analysis.CStarAlgebra.InductiveLimit.Ideal
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Positive functionals and traces on C⋆-inductive limits

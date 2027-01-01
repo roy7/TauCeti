@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Basic
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.GlobalCoordinates
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.GlobalCoordinates
 public import TauCeti.LinearAlgebra.Unimodular
 
 /-!

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.EMetricSpace.Lipschitz
-public import TauCeti.Analysis.Sobolev.Local.Basic
+import TauCeti.Analysis.Sobolev.Local.Basic
 import TauCeti.Analysis.Sobolev.WeakDeriv.Lipschitz
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+import Mathlib.Analysis.Calculus.FDeriv.Measurable
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lipschitz maps and maps with Lipschitz derivative in local Sobolev classes

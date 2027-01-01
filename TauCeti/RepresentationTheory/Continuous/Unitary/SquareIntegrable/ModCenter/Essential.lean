@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Continuous.Unitary.SquareIntegrable.ModCenter.Basic
 import Mathlib.Topology.Algebra.Group.Units
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Essentially square-integrable representations

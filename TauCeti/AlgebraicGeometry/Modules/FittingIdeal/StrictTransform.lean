@@ -5,13 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.EffectiveCartier
+import TauCeti.AlgebraicGeometry.Blowup.EffectiveCartier
 public import TauCeti.AlgebraicGeometry.Morphisms.Modification.StrictTransform.Module
-public import TauCeti.AlgebraicGeometry.VectorBundle.FittingIdeal
+import TauCeti.AlgebraicGeometry.VectorBundle.FittingIdeal
 import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
 import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
 import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
 import TauCeti.RingTheory.FittingIdeal.Principal
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Piecewise
+import TauCeti.AlgebraicGeometry.IdealSheaf.Restriction
+import TauCeti.AlgebraicGeometry.Modules.FittingIdeal.Pullback
+public import TauCeti.AlgebraicGeometry.Modules.FittingIdeal.Basic
+public import TauCeti.AlgebraicGeometry.VectorBundle.Rank
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FiniteType
+import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
+import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import TauCeti.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # The strict transform along the blowup of a Fitting ideal

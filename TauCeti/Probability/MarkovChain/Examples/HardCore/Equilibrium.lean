@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Probability.MarkovChain.Examples.HardCore.Basic
 public import TauCeti.Probability.Distributions.HardCore
-public import TauCeti.Probability.MarkovChain.Coupling.Convergence
-public import TauCeti.Probability.MarkovChain.Product.Basic
-public import TauCeti.Probability.Kernel.Matrix.Invariance
+import TauCeti.Probability.MarkovChain.Coupling.Convergence
+import TauCeti.Probability.MarkovChain.Product.Basic
+import TauCeti.Probability.Kernel.Matrix.Invariance
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Equilibrium of the hard-core sampling chain

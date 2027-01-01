@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.GaloisGerb.Grading
 public import TauCeti.RepresentationTheory.GaloisDescent.Hom
-public import TauCeti.Algebra.Algebra.SMulDistribClass
+import TauCeti.Algebra.Algebra.SMulDistribClass
 public import TauCeti.Algebra.Module.GradedModule.Dual.Basic
 
 /-!

@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Local.OrientedProduct
-public import TauCeti.Topology.VectorBundle.Orientation.ZeroMultiplicity
-public import TauCeti.Topology.VectorBundle.Thom.Tube.LocalSign
+import TauCeti.AlgebraicTopology.Cohomology.Local.OrientedProduct
+import TauCeti.Topology.VectorBundle.Orientation.ZeroMultiplicity
+import TauCeti.Topology.VectorBundle.Thom.Tube.LocalSign
 import TauCeti.Topology.VectorBundle.Orientation.Comap
+public import TauCeti.Topology.VectorBundle.Thom.Homology.Local
+public import TauCeti.AlgebraicTopology.Cohomology.Local.Cross
+public import TauCeti.AlgebraicTopology.Cohomology.Relative.ULift
+public import TauCeti.Topology.VectorBundle.Thom.Tube.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Prod
+public import Mathlib.LinearAlgebra.Complex.Orientation
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The sign of a tube around a plane bundle, read in a frame

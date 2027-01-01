@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Dirichlet.StickBreaking.Basic
-public import TauCeti.Probability.Distributions.Dirichlet.Aggregation
+import TauCeti.Probability.Distributions.Dirichlet.StickBreaking.Basic
+import TauCeti.Probability.Distributions.Dirichlet.Aggregation
+import TauCeti.Probability.Distributions.Beta.Basic
+public import TauCeti.Probability.Distributions.Dirichlet.Basic
+public import Mathlib.Probability.Distributions.Beta
+public import Mathlib.Probability.HasLaw
 
 /-!
 # Finite Dirichlet stick breaking

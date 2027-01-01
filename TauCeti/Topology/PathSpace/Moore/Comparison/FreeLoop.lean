@@ -9,7 +9,8 @@ public import TauCeti.Topology.Homotopy.FiberHomotopyEquiv.Basic
 public import TauCeti.Topology.MappingSpace.FreeLoop.Basic
 public import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
 public import TauCeti.Topology.PathSpace.Moore.FreeLoop
-public import TauCeti.Topology.Homotopy.HomotopyEquiv.PathComponent
+import TauCeti.Topology.Homotopy.HomotopyEquiv.PathComponent
+public import TauCeti.Topology.MappingSpace.Evaluation
 
 /-!
 # Comparing Moore and circle-mapping free loop spaces

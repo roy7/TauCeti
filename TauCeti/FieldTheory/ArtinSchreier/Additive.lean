@@ -7,6 +7,8 @@ module
 
 public import Mathlib.FieldTheory.Galois.Basic
 public import TauCeti.Algebra.Polynomial.AdditivePolynomial
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Artin–Schreier extensions of an additive polynomial

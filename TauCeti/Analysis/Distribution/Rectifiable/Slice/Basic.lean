@@ -16,6 +16,13 @@ import TauCeti.Geometry.MeasureTheory.Rectifiable.FibreTangent
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.Topology.Compactness.SigmaCompact
 import TauCeti.Topology.EMetricSpace.Lipschitz
+import TauCeti.Geometry.MeasureTheory.Rectifiable.TangentialCoarea
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Coarea.Basic
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Rademacher
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Uniqueness
+import TauCeti.MeasureTheory.Function.Coarea.Eilenberg
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Slices of integer-rectifiable and integral currents

@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Basic
-public import TauCeti.Analysis.InnerProductSpace.Trace.Inverse
+import TauCeti.Analysis.InnerProductSpace.Trace.Inverse
 import TauCeti.Topology.Algebra.Module.BilinearForm
+public import TauCeti.Topology.Algebra.Module.Trace
 
 /-!
 # Scalar curvature as the inverse-metric trace of Ricci curvature

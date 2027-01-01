@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Deriv.LipschitzReparametrization
+import TauCeti.Analysis.Calculus.Deriv.LipschitzReparametrization
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Tactic.Positivity
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Checks for changes of parameter

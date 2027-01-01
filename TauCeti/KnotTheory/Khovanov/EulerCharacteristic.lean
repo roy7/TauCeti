@@ -6,10 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Dimension.Localization
-public import TauCeti.Algebra.Homology.EulerCharacteristic.Shift
+import TauCeti.Algebra.Homology.EulerCharacteristic.Shift
 public import TauCeti.KnotTheory.Khovanov.Homology
-public import TauCeti.KnotTheory.Khovanov.Unlink
+import TauCeti.KnotTheory.Khovanov.Unlink
 import TauCeti.KnotTheory.Khovanov.EnhancedState.Evaluation
+import TauCeti.KnotTheory.Khovanov.Resolution.EulerCharacteristic
+import TauCeti.Algebra.Homology.EulerCharacteristic.Finite
+import TauCeti.Algebra.Homology.EulerCharacteristic.Basic
+public import Mathlib.Algebra.Homology.EulerCharacteristic
+import TauCeti.Algebra.Category.ModuleCat.Finrank
+import TauCeti.Algebra.Polynomial.Laurent.Coeff
+public import Mathlib.Data.Int.Interval
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Khovanov homology and its graded Euler characteristic

@@ -7,10 +7,13 @@ module
 
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 public import Mathlib.Algebra.Homology.HomologySequenceLemmas
-public import TauCeti.Algebra.Homology.HomologicalComplex.Biprod
-public import TauCeti.Algebra.Homology.HomologySequenceBiprod
+import TauCeti.Algebra.Homology.HomologicalComplex.Biprod
+import TauCeti.Algebra.Homology.HomologySequenceBiprod
 public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Reduced.Colimit
-public import TauCeti.CategoryTheory.Abelian.CommSq.ShortExact
+import TauCeti.CategoryTheory.Abelian.CommSq.ShortExact
+import TauCeti.CategoryTheory.Abelian.CommSq.Basic
+public import Mathlib.Algebra.Homology.HomologicalComplexBiprod
+public import Mathlib.Algebra.Homology.CommSq
 
 /-!
 # The Mayer–Vietoris sequence in reduced homology

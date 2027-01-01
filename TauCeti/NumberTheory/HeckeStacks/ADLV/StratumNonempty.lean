@@ -10,6 +10,7 @@ import Mathlib.LinearAlgebra.Dimension.OrzechProperty
 import Mathlib.RingTheory.Nakayama
 import TauCeti.Algebra.Module.LinearMap.DivisionRing
 import TauCeti.NumberTheory.HeckeStacks.ADLV.ExtendedSemiModule
+import TauCeti.RingTheory.Valuation.AddValuation
 
 /-!
 # Every extended semi-module is that of a lattice

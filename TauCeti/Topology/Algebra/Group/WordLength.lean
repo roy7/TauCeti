@@ -8,6 +8,10 @@ module
 public import Mathlib.Topology.Algebra.Group.Pointwise
 import TauCeti.Algebra.Group.Submonoid.Pointwise
 import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Products of a neighborhood in a connected group

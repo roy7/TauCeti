@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Flow.VectorFieldSpace
+import TauCeti.Geometry.Manifold.Flow.VectorFieldSpace
 import TauCeti.Geometry.Manifold.Flow.IteratePerturbation
 import TauCeti.Geometry.Manifold.Flow.KupkaSmale
 import TauCeti.Geometry.Manifold.Flow.LeastPeriod
@@ -14,6 +14,19 @@ import TauCeti.Geometry.Manifold.VectorBundle.Section.Smoothing
 import TauCeti.Geometry.Manifold.VectorBundle.Section.SequentialFamily
 import TauCeti.Topology.FiberBundle.Separation
 import Mathlib.Topology.Algebra.Module.Cardinality
+import TauCeti.Geometry.Manifold.Flow.NondegenerateOrbit
+import TauCeti.Geometry.Manifold.Flow.Persistence
+import TauCeti.Geometry.Manifold.Flow.Parametric
+public import TauCeti.Geometry.Manifold.Flow.Return.Derivative
+public import TauCeti.Topology.VectorBundle.ZeroSection
+import TauCeti.Geometry.Manifold.Flow.Locality
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
+import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import Mathlib.Geometry.Manifold.VectorField.Pullback
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Generic vector fields have nondegenerate closed orbits

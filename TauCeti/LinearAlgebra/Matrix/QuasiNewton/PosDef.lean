@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.PosDef
-public import TauCeti.LinearAlgebra.Matrix.QuasiNewton.Basic
+import TauCeti.LinearAlgebra.Matrix.QuasiNewton.Basic
 public import TauCeti.LinearAlgebra.Matrix.QuasiNewton.Broyden
 import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
 import TauCeti.LinearAlgebra.Matrix.Symmetric

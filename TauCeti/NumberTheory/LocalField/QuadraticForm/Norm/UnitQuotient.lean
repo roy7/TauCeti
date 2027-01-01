@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Valuation
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Valuation
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
 
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.OddDefect
 import TauCeti.NumberTheory.LocalField.Units.Decomposition
+public import TauCeti.NumberTheory.LocalField.QuadraticForm.Defect.Basic
+public import TauCeti.NumberTheory.HilbertSymbol.Norm.Subgroup
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The quadratic norm quotient is detected on units

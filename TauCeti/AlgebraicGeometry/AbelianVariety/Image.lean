@@ -5,13 +5,19 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianVariety.FaithfullyFlat
+import TauCeti.AlgebraicGeometry.AbelianVariety.FaithfullyFlat
 public import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Over
 import TauCeti.AlgebraicGeometry.AbelianVariety.Dimension.Zero
 import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Rigidity
 import TauCeti.AlgebraicGeometry.GroupScheme.Image
 import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.Rigidity.GroupScheme
+import TauCeti.AlgebraicGeometry.Morphisms.Contraction.Basic
+public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.BaseChange
+import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Iso
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
 
 /-!
 # Images of homomorphisms of abelian varieties

@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.CharacteristicCube
-public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Edge.Incidence
+import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Edge.Incidence
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.TwistedBaseChain
-public import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Relative.Representative
-public import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Zero.Comparison
+import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Relative.Representative
+import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Zero.Comparison
 import TauCeti.CategoryTheory.ConcreteCategory.Basic
 
 /-!

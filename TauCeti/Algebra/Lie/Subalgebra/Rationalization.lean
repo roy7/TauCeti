@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.BaseChange
-public import TauCeti.Algebra.Module.Lattice
+import TauCeti.Algebra.Module.Lattice
+public import Mathlib.Algebra.Module.Lattice.Full
 
 /-!
 # Rationalizing integral Lie lattices

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Grading.Collapsed
-public import TauCeti.KnotTheory.Grid.Grading.MarkingCount
-public import TauCeti.KnotTheory.Grid.Grading.Parity
-public import TauCeti.KnotTheory.Grid.Rectangle.Relabeling
+import TauCeti.KnotTheory.Grid.Grading.MarkingCount
+import TauCeti.KnotTheory.Grid.Grading.Parity
+import TauCeti.KnotTheory.Grid.Rectangle.Relabeling
+import TauCeti.KnotTheory.Grid.Grading.Change
 
 /-!
 # The gradings under cyclic permutation

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.AlternatingWord
-public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Bipartite.Basic
+import TauCeti.GroupTheory.Coxeter.AlternatingWord
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Bipartite.Basic
+public import TauCeti.Data.Bool.Alternating
+public import TauCeti.GroupTheory.Coxeter.Bipartite
+public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Presentation
 
 /-!
 # Bipartite walks in the Weyl group

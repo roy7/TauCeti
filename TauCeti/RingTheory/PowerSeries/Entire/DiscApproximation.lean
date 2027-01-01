@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.PowerSeries.Weierstrass.DiscPreparation
 public import TauCeti.RingTheory.PowerSeries.Entire.Topology
+import Mathlib.Algebra.EuclideanDomain.Field
 
 /-!
 # Approximation by normalised disc polynomials

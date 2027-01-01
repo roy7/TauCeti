@@ -11,12 +11,13 @@ public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Support
 public import Mathlib.Algebra.Category.ModuleCat.Basic
 public import Mathlib.Algebra.Homology.Embedding.Extend
-public import TauCeti.Algebra.Homology.Embedding.DownNatDownInt
+import TauCeti.Algebra.Homology.Embedding.DownNatDownInt
 import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
 import TauCeti.Geometry.Manifold.DifferentialForm.Squared
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
-import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalOperator
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalOperator
 import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The exterior derivative of test forms and the boundary of currents

@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Determinant
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.ParabolicAction
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.ParabolicAction
 import TauCeti.Algebra.Star.SelfAdjoint
 import TauCeti.NumberTheory.NumberField.Global.Ideles.CM
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.AdelicVectors
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicAction
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.CM
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Determinants of the parabolic elements of a rational isotropic splitting

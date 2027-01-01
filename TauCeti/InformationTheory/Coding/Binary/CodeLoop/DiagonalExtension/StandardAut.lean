@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.Coding.Binary.CodeLoop.DiagonalExtension.Representation
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The standard automorphisms of a code loop on the monomial module of its diagonal extension

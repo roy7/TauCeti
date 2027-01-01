@@ -5,16 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.QuadraticForm.Global.Existence
+import TauCeti.NumberTheory.QuadraticForm.Global.Existence
 public import TauCeti.NumberTheory.QuadraticForm.Global.FormInvariants
 public import TauCeti.NumberTheory.QuadraticForm.Global.LocalRealization
-public import TauCeti.NumberTheory.QuadraticForm.Global.SignPrescription
+import TauCeti.NumberTheory.QuadraticForm.Global.SignPrescription
 import TauCeti.NumberTheory.QuadraticForm.Global.Classification
 import TauCeti.NumberTheory.QuadraticForm.Global.DiagonalApproximation
 import TauCeti.NumberTheory.QuadraticForm.Global.Discrepancy
 import TauCeti.NumberTheory.QuadraticForm.Global.HasseSupport
 import TauCeti.NumberTheory.QuadraticForm.Global.Nonsquare
 import TauCeti.NumberTheory.QuadraticForm.Global.ProductFormula
+public import TauCeti.NumberTheory.QuadraticForm.Global.Predicates
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+public import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Global forms with prescribed local behavior, up to one representation

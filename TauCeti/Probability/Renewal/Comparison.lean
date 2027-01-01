@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Renewal.Bernoulli.Basic
+import TauCeti.Probability.Renewal.Bernoulli.Basic
 import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
+public import TauCeti.Probability.Renewal.Count
+public import Mathlib.Probability.Distributions.Binomial
 
 /-!
 # Comparing renewal counts with two-point increments

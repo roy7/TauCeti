@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Covolume
+import TauCeti.Algebra.Module.ZLattice.Covolume
 public import TauCeti.Analysis.InnerProductSpace.Projection.Interval
 public import TauCeti.LinearAlgebra.Matrix.Minor
 import TauCeti.Analysis.InnerProductSpace.Gram.Projection
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Covolumes of relative bases

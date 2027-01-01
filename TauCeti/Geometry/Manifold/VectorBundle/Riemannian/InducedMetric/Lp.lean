@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.InducedMetric.Basic
 public import TauCeti.MeasureTheory.Function.LpSection.Dense
 public import TauCeti.MeasureTheory.Function.LpSection.InducedMetric
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Classes of smooth sections for a Hermitian metric induced by a bundle isomorphism

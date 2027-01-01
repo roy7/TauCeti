@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Geometry.Symplectic.Liouville.LinearAtInfinity
 import TauCeti.Geometry.Manifold.Flow.HittingTime
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smoothness of the radial coordinate on the cylindrical end

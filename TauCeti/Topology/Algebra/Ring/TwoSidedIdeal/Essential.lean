@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Hom.Basic
-public import TauCeti.RingTheory.TwoSidedIdeal.Basic
-public import TauCeti.RingTheory.TwoSidedIdeal.Essential
-public import TauCeti.Topology.Algebra.Ring.TwoSidedIdeal.Annihilator
+import TauCeti.Order.Hom.Basic
+import TauCeti.RingTheory.TwoSidedIdeal.Basic
+import TauCeti.RingTheory.TwoSidedIdeal.Essential
+import TauCeti.Topology.Algebra.Ring.TwoSidedIdeal.Annihilator
+public import TauCeti.RingTheory.TwoSidedIdeal.Annihilator
+public import TauCeti.Topology.Algebra.Ring.TwoSidedIdeal.Basic
 
 /-!
 # Closed-essential two-sided ideals in topological rings

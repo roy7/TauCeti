@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Toric.Analytic.Fan.Manifold
 public import TauCeti.Geometry.Toric.Analytic.Fan.DenseTorus
+import TauCeti.Geometry.Toric.Analytic.Cone.TorusAction.Basic
 
 /-!
 # Analytic realizations of affine fans

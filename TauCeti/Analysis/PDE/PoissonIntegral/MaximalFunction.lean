@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.PoissonIntegral.Euclidean
 public import TauCeti.MeasureTheory.Integral.MaximalFunction.Smooth
 import TauCeti.MeasureTheory.Integral.MaximalFunction.Smooth.MeanZero
 import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Poisson maximal function

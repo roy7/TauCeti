@@ -6,13 +6,15 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Renewal.Measure
-public import TauCeti.Probability.Distributions.Binomial.ConvolutionPower
-public import TauCeti.Probability.Distributions.Binomial.Tail
-public import TauCeti.Probability.Distributions.NegativeBinomial.Cdf
-public import TauCeti.Probability.Distributions.NegativeBinomial.Transforms
+import TauCeti.Probability.Distributions.Binomial.ConvolutionPower
+import TauCeti.Probability.Distributions.Binomial.Tail
+import TauCeti.Probability.Distributions.NegativeBinomial.Cdf
+import TauCeti.Probability.Distributions.NegativeBinomial.Transforms
 import TauCeti.Probability.Distributions.Bernoulli.Basic
 import TauCeti.Probability.Distributions.Geometric.Basic
 import TauCeti.Probability.Independence.InfinitePi
+public import TauCeti.Probability.Distributions.NegativeBinomial.Basic
+public import Mathlib.Probability.Distributions.Binomial
 
 /-!
 # Renewal processes with two-point increments

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.STNumbering
 import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # `st`-numberings and bipolar orientations on the diamond graph

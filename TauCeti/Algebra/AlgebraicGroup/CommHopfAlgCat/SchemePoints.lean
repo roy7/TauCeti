@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AffineScheme.RelativeHom
 public import TauCeti.AlgebraicGeometry.GroupScheme.Points
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
 
 /-!

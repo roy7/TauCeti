@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
-public import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
+import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
 import Mathlib.FieldTheory.Finite.Basic
 public import Mathlib.Algebra.Field.ZMod
+public import Mathlib.LinearAlgebra.SymplecticGroup
+public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 
 /-!
 # Symplectic bases and Lagrangian complements in dimension two

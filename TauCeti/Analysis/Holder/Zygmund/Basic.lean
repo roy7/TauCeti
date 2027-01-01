@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Embedding
 public import TauCeti.Analysis.Holder.Iterated
-public import TauCeti.MeasureTheory.Function.Lp.BoundedContinuous
+import TauCeti.MeasureTheory.Function.Lp.BoundedContinuous
 import TauCeti.Analysis.Calculus.ContDiff.Convolution
 import TauCeti.Analysis.Calculus.IteratedFDeriv.FDerivApply
 import TauCeti.Analysis.Calculus.SmoothSeries
@@ -22,6 +22,10 @@ import TauCeti.Analysis.Holder.Jet.Bounds
 import TauCeti.Analysis.Sobolev.WeakDeriv.TemperedDistribution
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.Fourier.LittlewoodPaley.Kernel
+import TauCeti.Analysis.Convolution.Basic
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 
 /-!
 # The Hölder–Zygmund spaces of non-integer order are the bounded Hölder spaces

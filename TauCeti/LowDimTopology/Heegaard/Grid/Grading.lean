@@ -14,6 +14,7 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import TauCeti.GroupTheory.Perm.Basic
 import TauCeti.KnotTheory.Grid.Rectangle.Swap
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The grid gradings are the Heegaard Floer gradings of every domain

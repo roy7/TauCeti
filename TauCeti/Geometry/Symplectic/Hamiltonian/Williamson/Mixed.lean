@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.EllipticHyperbolic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.FocusFocus
+import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.EllipticHyperbolic
+import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.FocusFocus
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Algebra.Order.Ring.Square
 import TauCeti.Algebra.Polynomial.EvenComp
@@ -19,6 +19,9 @@ import TauCeti.LinearAlgebra.Eigenspace.Commute
 import TauCeti.LinearAlgebra.QuadraticForm.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Prod
 import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Nondegenerate
+public import TauCeti.Geometry.Symplectic.Hamiltonian.FocusFocus
+import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Toral
 
 /-!
 # Williamson's classification of nondegenerate families of mixed type

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Filling.Basic
 import TauCeti.Analysis.Normed.Module.Ball
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Radial contraction through fillings of bounded area

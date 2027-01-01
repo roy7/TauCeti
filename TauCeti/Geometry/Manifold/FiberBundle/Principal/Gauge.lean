@@ -5,18 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pullback
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.LocalPotential
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pullback
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.LocalPotential
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm.Pointwise
 public import TauCeti.Topology.FiberBundle.Principal.Equiv
-public import TauCeti.Geometry.Lie.Exponential.Basic
+import TauCeti.Geometry.Lie.Exponential.Basic
 public import TauCeti.Topology.Algebra.ConstMulAction.ComponentStabilizer
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
 import TauCeti.Geometry.Lie.Exponential.Smoothness
 import TauCeti.Geometry.Lie.Subgroup.Center
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+public import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Curvature
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection
+public import TauCeti.Geometry.Lie.MaurerCartan
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.FundamentalVectorField
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+import TauCeti.Algebra.Group.Action.Opposite
 
 /-!
 # The gauge group of a principal bundle

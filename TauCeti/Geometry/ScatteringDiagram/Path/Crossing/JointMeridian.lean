@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.ScatteringDiagram.Path.Consistency
 public import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Word
-public import TauCeti.Geometry.ScatteringDiagram.WallSubcomplex
+import TauCeti.Geometry.ScatteringDiagram.WallSubcomplex
 public import TauCeti.LinearAlgebra.Alternating.Conormal.Basic
 import TauCeti.Combinatorics.Quiver.Vertices
 import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Filling
@@ -15,6 +15,8 @@ import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Regular
 import TauCeti.Geometry.ScatteringDiagram.Path.JointTriangle
 import TauCeti.Geometry.ScatteringDiagram.Path.Meridian
 import TauCeti.Geometry.ScatteringDiagram.Path.TriangleFilling
+public import TauCeti.Geometry.Convex.PolyhedralComplex.Skeleton
+public import TauCeti.Geometry.Convex.PolyhedralComplex.Subcomplex
 
 /-!
 # Generation of crossing words by joint meridians

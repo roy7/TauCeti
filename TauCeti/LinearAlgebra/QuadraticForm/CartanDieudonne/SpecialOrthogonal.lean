@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.CartanDieudonne.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.CartanDieudonne.Basic
 import Mathlib.GroupTheory.OrderOfElement
+public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Reflection
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.LinearCombination
 
 /-!
 # Generation of the special orthogonal group by pairs of reflections

@@ -14,6 +14,13 @@ import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Integral
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Basic
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Reduced
 import TauCeti.Topology.Constructible.Jacobson
+import Mathlib.RingTheory.PicardGroup
+import TauCeti.LinearAlgebra.Unimodular
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.FiniteLength
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Projective orbits of transitive actions on lines

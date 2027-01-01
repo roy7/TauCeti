@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.SerreCondition.Localization
+import TauCeti.RingTheory.SerreCondition.Localization
 import TauCeti.RingTheory.Localization.LocalizationLocalization
 import TauCeti.RingTheory.Localization.Module
 import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
+public import TauCeti.RingTheory.SerreCondition.Basic
 
 /-!
 # Cohen–Macaulay rings

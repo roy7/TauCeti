@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
 public import TauCeti.MeasureTheory.Function.Lp.Linfty.Sigma
-public import TauCeti.MeasureTheory.Integral.Pettis.Basic
+import TauCeti.MeasureTheory.Integral.Pettis.Basic
 public import TauCeti.MeasureTheory.Integral.Pettis.Linfty
 import Mathlib.MeasureTheory.Function.AEEqOfIntegral
 import TauCeti.Analysis.Normed.Module.OrliczPettis

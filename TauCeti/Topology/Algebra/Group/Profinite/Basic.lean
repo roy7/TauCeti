@@ -7,9 +7,11 @@ module
 
 public import Mathlib.GroupTheory.ResiduallyFinite
 public import Mathlib.Topology.Algebra.ClopenNhdofOne
-public import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 import Mathlib.GroupTheory.OrderOfElement
 import Mathlib.Topology.Separation.Connected
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Topology.Metrizable.Basic
 
 /-!
 # Profinite groups: coset spaces of closed subgroups, and open subgroups

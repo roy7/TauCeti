@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Opens
-public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.GeneratedMap
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Opens
+import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.GeneratedMap
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
 import TauCeti.Geometry.Manifold.DifferentialForm.Opens
 import TauCeti.Geometry.Manifold.MFDeriv.Opens
+public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.MixedHessian
+public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Correspondence
+public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Opens
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Generating functions on open domains

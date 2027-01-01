@@ -5,11 +5,28 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Colimits
-public import TauCeti.AlgebraicTopology.Cellular.Dimension
-public import TauCeti.AlgebraicTopology.Singular.Triple.Free
-public import TauCeti.Geometry.Manifold.Morse.Cell.Band
+import TauCeti.Algebra.Category.ModuleCat.Colimits
+import TauCeti.AlgebraicTopology.Cellular.Dimension
+import TauCeti.AlgebraicTopology.Singular.Triple.Free
+import TauCeti.Geometry.Manifold.Morse.Cell.Band
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
+import TauCeti.AlgebraicTopology.Cellular.TopHomology
+import TauCeti.AlgebraicTopology.Singular.Sublevel
+import TauCeti.Geometry.Manifold.Morse.Cell.Homology
+import TauCeti.Geometry.Manifold.Morse.Deformation.Homology
+public import TauCeti.Topology.Order.Sublevel
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Singular
+import TauCeti.AlgebraicTopology.Cellular.Comparison
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+public import TauCeti.AlgebraicTopology.Cohomology.Relative
+import TauCeti.AlgebraicTopology.Singular.Empty
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import TauCeti.LinearAlgebra.FreeModule.PID
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+import TauCeti.Algebra.Category.ModuleCat.AB
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Homology in the degree of the largest Morse index, and cohomology above it

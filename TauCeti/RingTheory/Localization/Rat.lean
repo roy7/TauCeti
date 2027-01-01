@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.Jacobson.Radical
 import Mathlib.RingTheory.Localization.FractionRing
 import TauCeti.Data.Nat.Cast.Prime
 import TauCeti.RingTheory.Jacobson.Basic
+import TauCeti.Data.Nat.Cast.IsUnit
 
 /-!
 # Rational algebra structures from invertible integers

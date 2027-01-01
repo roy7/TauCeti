@@ -8,12 +8,18 @@ module
 public import Mathlib.Data.Matrix.Composition
 public import Mathlib.Algebra.MvPolynomial.Equiv
 public import Mathlib.LinearAlgebra.Matrix.Module
-public import TauCeti.RingTheory.DiscreteValuationRing.MatlisDual
+import TauCeti.RingTheory.DiscreteValuationRing.MatlisDual
 import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
 import TauCeti.RingTheory.DiscreteValuationRing.MvPolynomial
 import TauCeti.RingTheory.LocalRing.MvPolynomial
 import TauCeti.Algebra.MvPolynomial.Degrees
 import TauCeti.Algebra.MvPolynomial.Funext
+import TauCeti.RingTheory.DiscreteValuationRing.Length
+import TauCeti.RingTheory.Length
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.LinearAlgebra.SesquilinearForm.Orthogonal
+public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-!
 # Solution modules of block relations and determinants of arrays

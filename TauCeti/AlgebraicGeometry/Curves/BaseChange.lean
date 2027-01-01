@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.HomOfAlgHom
-public import TauCeti.AlgebraicGeometry.Pullback.FunctionField
+import TauCeti.AlgebraicGeometry.Curves.HomOfAlgHom
+import TauCeti.AlgebraicGeometry.Pullback.FunctionField
 public import Mathlib.AlgebraicGeometry.Geometrically.Integral
 import TauCeti.AlgebraicGeometry.Descent.Galois
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
+public import TauCeti.AlgebraicGeometry.Curves.Category
+import TauCeti.AlgebraicGeometry.Curves.Smooth.Basic
 
 /-!
 # Base change and Galois descent of smooth proper curves

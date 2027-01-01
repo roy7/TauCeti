@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.ClosedImmersion.Linear
-public import TauCeti.AlgebraicGeometry.Cohomology.DimensionShifting
-public import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.HigherCohomology
-public import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.Vanishing
+import TauCeti.AlgebraicGeometry.Cohomology.ClosedImmersion.Linear
+import TauCeti.AlgebraicGeometry.Cohomology.DimensionShifting
+import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.HigherCohomology
+import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.Vanishing
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.Finite
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.GlobalGeneration
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.FinitePresentation
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.LocalTriviality
+public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
 
 /-!
 # Finiteness of the cohomology of coherent sheaves on projective schemes

@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Symmetric
-public import TauCeti.Analysis.InnerProductSpace.Nondegenerate
+import TauCeti.Analysis.InnerProductSpace.Nondegenerate
 public import TauCeti.Analysis.InnerProductSpace.SecondFundamentalForm
-public import TauCeti.Analysis.InnerProductSpace.SquaredDistance
-public import TauCeti.LinearAlgebra.Eigenspace.Anticommute
+import TauCeti.Analysis.InnerProductSpace.SquaredDistance
+import TauCeti.LinearAlgebra.Eigenspace.Anticommute
 import TauCeti.LinearAlgebra.Eigenspace.Smul
+import TauCeti.Analysis.Calculus.FDeriv.RestrictScalars
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
+import TauCeti.Algebra.Module.Equiv.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The shape operator of a map into a real inner product space

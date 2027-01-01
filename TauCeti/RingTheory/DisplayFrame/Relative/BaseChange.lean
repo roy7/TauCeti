@@ -8,6 +8,9 @@ module
 public import TauCeti.RingTheory.DisplayFrame.BaseChange
 public import TauCeti.RingTheory.DisplayFrame.Relative.Window
 import TauCeti.RingTheory.Ideal.TensorProduct
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.RingTheory.Ideal.Span.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Base change of windows along strict homomorphisms of `O`-frames

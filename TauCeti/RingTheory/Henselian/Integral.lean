@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.AdjoinRoot
-public import TauCeti.RingTheory.Henselian.Idempotent
+import TauCeti.RingTheory.Henselian.Idempotent
 public import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 import Mathlib.RingTheory.IntegralClosure.Algebra.Ideal
@@ -20,6 +20,7 @@ import TauCeti.RingTheory.Ideal.Quotient.Defs
 import TauCeti.RingTheory.Idempotents.Polynomial
 import TauCeti.RingTheory.LocalRing.Module
 import TauCeti.RingTheory.LocalRing.Monogenic
+public import Mathlib.RingTheory.Henselian
 
 /-!
 # Idempotents of integral algebras over a Henselian pair

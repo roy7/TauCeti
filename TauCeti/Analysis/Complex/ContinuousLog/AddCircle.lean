@@ -11,6 +11,7 @@ import TauCeti.Analysis.Fourier.AddCircle
 import Mathlib.Analysis.Complex.BranchLogRoot
 import Mathlib.Topology.Algebra.Module.LocallyConvex
 import Mathlib.Topology.Homeomorph.Lemmas
+import Mathlib.Analysis.Convex.Contractible
 
 /-!
 # The winding number of a zero-free loop on the circle

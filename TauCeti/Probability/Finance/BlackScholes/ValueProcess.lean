@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Finance.BlackScholes.ConditionalPrice
+import TauCeti.Probability.Finance.BlackScholes.ConditionalPrice
+public import TauCeti.Probability.Finance.BlackScholes.Extension
+import TauCeti.Probability.BrownianMotion.Girsanov
+public import TauCeti.Probability.BrownianMotion.Geometric.Basic
 
 /-!
 # The discounted Black–Scholes value process is a martingale

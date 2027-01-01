@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.DoubleCoset.ClassSum.CosetSum
+import TauCeti.GroupTheory.DoubleCoset.ClassSum.CosetSum
 public import TauCeti.LinearAlgebra.Matrix.MatchedFunctions.DetTranslation
 public import TauCeti.NumberTheory.ThetaLift.Emb.ColumnDatum
 public import TauCeti.RepresentationTheory.RelativeNorm
 import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.Data.Matrix.Block
+public import TauCeti.GroupTheory.DoubleCoset.ClassSum
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # Class sums at the level of a row stabiliser

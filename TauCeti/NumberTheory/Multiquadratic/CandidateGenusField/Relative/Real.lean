@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Real.FixedField
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Real.FixedField
 public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.OrdinaryClassGroup
 import TauCeti.Algebra.Module.ZMod.Span.Singleton
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Real.Basic
 
 /-!
 # The real genus-field Galois group

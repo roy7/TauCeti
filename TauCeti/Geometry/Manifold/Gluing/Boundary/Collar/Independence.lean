@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Gluing.Boundary.Double.Basic
 import TauCeti.Geometry.Manifold.Boundary.Collar.Uniqueness
 import TauCeti.Geometry.Manifold.Diffeomorph.Regularity
+import TauCeti.Geometry.Manifold.Gluing.Boundary.Diffeomorph
+public import TauCeti.Geometry.Manifold.Boundary.Diffeomorph
 
 /-!
 # Gluing along the boundary does not depend on the collars

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Replete
-public import TauCeti.Algebra.Category.ModuleCat.Tower.MittagLeffler.Basic
+import TauCeti.Algebra.Category.ModuleCat.Replete
+import TauCeti.Algebra.Category.ModuleCat.Tower.MittagLeffler.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Reduction
-public import TauCeti.Algebra.Category.ModuleCat.Tower.TowerLim
-public import TauCeti.NumberTheory.Padics.PadicInt.AdicCompletion
+import TauCeti.Algebra.Category.ModuleCat.Tower.TowerLim
+import TauCeti.NumberTheory.Padics.PadicInt.AdicCompletion
+public import TauCeti.CategoryTheory.Preadditive.Tower.Lim
+public import Mathlib.NumberTheory.Padics.PadicIntegers
 
 /-!
 # Check: the tower `ℤ/ℓ ← ℤ/ℓ² ← ⋯` has `lim = ℤ_ℓ` and `lim¹ = 0`

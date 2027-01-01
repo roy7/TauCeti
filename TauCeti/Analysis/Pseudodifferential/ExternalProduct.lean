@@ -10,10 +10,14 @@ public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 public import Mathlib.LinearAlgebra.AffineSpace.Ordered
 public import Mathlib.Topology.Algebra.Affine
 public import TauCeti.Analysis.InnerProductSpace.ExternalProductBlock.Basic
-public import TauCeti.Analysis.Normed.Module.Basic
-public import TauCeti.Analysis.Pseudodifferential.HomogeneousSymbol
+import TauCeti.Analysis.Normed.Module.Basic
+import TauCeti.Analysis.Pseudodifferential.HomogeneousSymbol
 public import TauCeti.Analysis.Pseudodifferential.PolarDecomposition
 import Mathlib.Analysis.Calculus.AddTorsor.AffineMap
+import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The external product of two homogeneous symbols

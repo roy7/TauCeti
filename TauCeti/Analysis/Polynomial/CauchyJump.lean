@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Polynomial.Sturm.CauchyIndex.Basic
-public import TauCeti.Data.SignType.Basic
-public import TauCeti.Topology.Algebra.Order.Field
+import TauCeti.Data.SignType.Basic
+import TauCeti.Topology.Algebra.Order.Field
 public import Mathlib.Topology.Algebra.Polynomial
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.RingTheory.LocalRing.Basic
 
 /-! # The Cauchy jump as the jump of a rational function
 

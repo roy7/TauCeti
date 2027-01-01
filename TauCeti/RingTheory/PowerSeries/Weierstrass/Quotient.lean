@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Basis
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Basis
 public import Mathlib.RingTheory.AdjoinRoot
-public import TauCeti.Algebra.Module.Torsion.Finite
+import TauCeti.Algebra.Module.Torsion.Finite
 import Mathlib.RingTheory.Ideal.GoingUp
 import TauCeti.Algebra.GroupWithZero.Irreducible
 import TauCeti.Algebra.Polynomial.Degree.IsMonicOfDegree
 import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Division
+public import TauCeti.RingTheory.PowerSeries.GaussNorm
+public import TauCeti.RingTheory.PowerSeries.Restricted
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Quotients by distinguished restricted power series

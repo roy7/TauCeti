@@ -6,13 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Algebra.Subalgebra.Unitization
-public import TauCeti.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.InnerProductSpace.Schmidt
-public import TauCeti.Analysis.Normed.Lp.Diagonal.Positive
-public import TauCeti.Analysis.Normed.Operator.Compact.Finite.Rank
-public import TauCeti.Analysis.VonNeumannAlgebra.Kaplansky
-public import TauCeti.Analysis.VonNeumannAlgebra.Lattice
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Analysis.InnerProductSpace.Schmidt
+import TauCeti.Analysis.Normed.Lp.Diagonal.Positive
+import TauCeti.Analysis.Normed.Operator.Compact.Finite.Rank
+import TauCeti.Analysis.VonNeumannAlgebra.Kaplansky
+import TauCeti.Analysis.VonNeumannAlgebra.Lattice
 import Mathlib.Analysis.InnerProductSpace.LinearMap
+public import TauCeti.Analysis.Normed.Lp.Diagonal.Basic
+public import Mathlib.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+public import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
+public import Mathlib.Algebra.Module.LinearMap.FiniteRange
+public import Mathlib.Analysis.InnerProductSpace.Positive
 
 /-!
 # Examples and negative controls for Kaplansky's density theorem

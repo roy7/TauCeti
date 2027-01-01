@@ -11,6 +11,8 @@ import Mathlib.Analysis.PSeries
 import TauCeti.Analysis.Asymptotics.NatFloor
 import TauCeti.Analysis.Asymptotics.Sum.Telescoping
 import TauCeti.MeasureTheory.Measure.Interval
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Power-law tails of measures on the natural numbers

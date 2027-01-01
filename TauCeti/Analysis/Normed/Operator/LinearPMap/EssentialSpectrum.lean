@@ -7,8 +7,12 @@ module
 
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.Topology.Perfect
-public import TauCeti.Analysis.Normed.Operator.Resolvent.Spectrum.Basic
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Conj
+import TauCeti.Analysis.Normed.Operator.Resolvent.Spectrum.Basic
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Conj
+public import TauCeti.LinearAlgebra.LinearPMap.Conj
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SpectrumParts
+public import Mathlib.Analysis.Normed.Operator.NormedSpace
+public import Mathlib.Analysis.SpecificLimits.Normed
 
 /-!
 # Discrete and essential spectrum of a partial linear map

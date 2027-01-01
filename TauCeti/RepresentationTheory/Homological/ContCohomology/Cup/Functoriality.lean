@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Cohomology
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
+import TauCeti.RepresentationTheory.Continuous.TopRep.EqToHom
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Naturality of the cup product on continuous cohomology

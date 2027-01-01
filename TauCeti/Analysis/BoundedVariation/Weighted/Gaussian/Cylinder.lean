@@ -11,7 +11,7 @@ import TauCeti.Analysis.Calculus.BumpFunction.Exhaustion
 import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
 import TauCeti.Topology.Algebra.Module.Trace
 import Mathlib.MeasureTheory.Integral.Prod
-public import TauCeti.Analysis.BoundedVariation.Weighted.Gaussian.Basic
+import TauCeti.Analysis.BoundedVariation.Weighted.Gaussian.Basic
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.BoundedVariation.Weighted.Isometry
 import TauCeti.Analysis.InnerProductSpace.LinearIsometry
@@ -20,6 +20,10 @@ import TauCeti.Analysis.InnerProductSpace.Trace.Projection
 import Mathlib.Analysis.Calculus.FDeriv.Basic
 import Mathlib.Analysis.Calculus.FDeriv.Linear
 import Mathlib.Analysis.Calculus.FDeriv.Add
+public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
+import TauCeti.Probability.Distributions.Gaussian.Projection
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian perimeter of cylinders

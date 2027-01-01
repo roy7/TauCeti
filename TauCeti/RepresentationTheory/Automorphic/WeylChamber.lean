@@ -7,7 +7,10 @@ module
 
 public import TauCeti.LinearAlgebra.PerfectPairing.Finite
 public import TauCeti.LinearAlgebra.RootSystem.Base.CorootBasis
-public import TauCeti.RepresentationTheory.Automorphic.SplittingSection
+import TauCeti.RepresentationTheory.Automorphic.SplittingSection
+public import TauCeti.RepresentationTheory.Automorphic.PartialRegularization
+public import TauCeti.Analysis.Convex.Polyhedron.Splitting
+import TauCeti.Analysis.Convex.Polyhedron.VertexBasis
 
 /-!
 # Arthur families on Weyl chambers

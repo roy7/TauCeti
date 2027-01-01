@@ -11,6 +11,27 @@ import Mathlib.Tactic.NormNum.LegendreSymbol
 import TauCeti.NumberTheory.DirichletCharacter.Dyadic.Classification
 import TauCeti.NumberTheory.DirichletCharacter.Quadratic.FundamentalDiscriminant
 import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Values
+import TauCeti.NumberTheory.DirichletCharacter.Quadratic
+import TauCeti.NumberTheory.DirichletCharacter.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.NumberTheory.DirichletCharacter.LocalFactor
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Factorization
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.Discriminant
+import TauCeti.NumberTheory.NumberField.Quadratic.RingOfIntegers
+import TauCeti.NumberTheory.NumberField.Discriminant.OfIntegralBasis
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.QuadraticAlgebra
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+import TauCeti.FieldTheory.Trace
+import TauCeti.NumberTheory.NumberField.Internal.QuadraticIntegralBasis
+import TauCeti.NumberTheory.DirichletCharacter.Conductor
+import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Even
+import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Basic
+import TauCeti.NumberTheory.MulChar.Basic
+import TauCeti.Algebra.Group.Subgroup.TwoTorsionClosure
+import TauCeti.Algebra.BigOperators.Finset.SymmDiff
+import TauCeti.Data.ZMod.ChineseRemainder
+import TauCeti.Algebra.Ring.Idempotent.Units
+import TauCeti.Algebra.Squarefree
 
 /-!
 # The primitive discriminant of a quadratic Dirichlet character

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.IsLocalHomeomorph
-public import TauCeti.Topology.Maps.Proper.Basic
+import TauCeti.Topology.Maps.Proper.Basic
 import Mathlib.Topology.Connected.Clopen
 import Mathlib.Topology.Order.Compact
 import TauCeti.Topology.Maps.IsOpenMap
+public import Mathlib.Topology.Maps.Proper.Basic
+public import Mathlib.Order.Filter.Extr
 
 /-!
 # The top sheet of a proper local homeomorphism with a separating height

@@ -12,7 +12,7 @@ public import Mathlib.CategoryTheory.Limits.Types.Pullbacks
 public import Mathlib.CategoryTheory.MorphismProperty.Limits
 public import Mathlib.RingTheory.Etale.Basic
 public import TauCeti.Algebra.Category.CommAlgCat.Quotient
-public import TauCeti.Algebra.Category.CommAlgCat.Under
+import TauCeti.Algebra.Category.CommAlgCat.Under
 
 /-!
 # Formal lifting properties of presheaves on the affine site

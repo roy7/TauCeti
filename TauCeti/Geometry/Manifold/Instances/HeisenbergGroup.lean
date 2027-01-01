@@ -8,6 +8,7 @@ module
 public import TauCeti.Topology.Algebra.Group.Heisenberg.Basic
 public import Mathlib.Geometry.Manifold.Algebra.LieGroup
 public import TauCeti.Geometry.Manifold.PullbackGroupoid
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The canonical Heisenberg manifold and Lie group

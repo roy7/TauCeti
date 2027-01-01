@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
+import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
 public import TauCeti.Algebra.Homology.MixedComplex.NegativeCyclic.HomologySequence
 public import TauCeti.Algebra.Homology.MixedComplex.Periodic.Basic
 public import TauCeti.Algebra.Homology.MixedComplex.SBI

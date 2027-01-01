@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ProjectiveCover.Simple
-public import TauCeti.RingTheory.MatlisDuality.Nakayama.Basic
+import TauCeti.Algebra.Module.ProjectiveCover.Simple
+import TauCeti.RingTheory.MatlisDuality.Nakayama.Basic
 
 import TauCeti.Algebra.Module.Injective.Envelope.Indecomposable
+public import TauCeti.RingTheory.MatlisDuality.Basic
+import TauCeti.RingTheory.MatlisDuality.Semilocal
+import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
+public import TauCeti.Algebra.Module.Injective.Envelope.Basic
+public import TauCeti.Algebra.Module.ProjectiveCover.Basic
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
 
 /-!
 # Nakayama dualization of a simple module's projective cover

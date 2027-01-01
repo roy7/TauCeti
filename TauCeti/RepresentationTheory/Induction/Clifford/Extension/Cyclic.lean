@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Splitting
+import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Splitting
 import TauCeti.CategoryTheory.Preadditive.Schur
 import TauCeti.GroupTheory.GroupExtension.Cyclic
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
 import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Commutant
+public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Extending irreducible representations across cyclic quotients

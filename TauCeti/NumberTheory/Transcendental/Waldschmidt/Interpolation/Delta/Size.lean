@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Delta.Operator
+import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Delta.Operator
 public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.EntryPolynomial
+import TauCeti.NumberTheory.Transcendental.Baker.Delta
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The size of the delta-row entries of Waldschmidt's interpolation matrix

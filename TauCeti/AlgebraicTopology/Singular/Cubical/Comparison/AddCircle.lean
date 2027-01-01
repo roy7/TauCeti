@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Cubical
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Cubical
 public import TauCeti.AlgebraicTopology.Singular.AddCircle
 import TauCeti.Topology.Homotopy.GenLoop.Homeomorph
+import TauCeti.Topology.Instances.AddCircle.Loops
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Cubical.Basic
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The cubical class of the circuit of `ℝ / pℤ`

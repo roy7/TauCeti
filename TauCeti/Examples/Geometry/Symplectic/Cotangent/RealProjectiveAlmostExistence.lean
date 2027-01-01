@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.RealProjective.Orientation
-public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.HomotopyGroup
+import TauCeti.AlgebraicTopology.Cellular.RealProjective.Orientation
+import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.HomotopyGroup
 
 import TauCeti.Algebra.Category.ModuleCat.Annihilated
 import TauCeti.AlgebraicTopology.Singular.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
+import TauCeti.AlgebraicTopology.Cellular.RealProjective.Homology
+public import TauCeti.Geometry.Manifold.Instances.Projectivization
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The hypotheses of Theorem C on even-dimensional real projective spaces

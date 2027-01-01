@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Coefficient
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Coefficient
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Gluing.Constraint
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Kernel
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Gluing.Coefficient
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.LpSeminorm.AbsolutelyContinuous
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
 
 /-!
 # The linearized operator along the pre-glued pair of pants, with one constraint

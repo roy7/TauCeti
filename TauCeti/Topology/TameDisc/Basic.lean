@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Arc.Basic
-public import TauCeti.Topology.CWComplex.Regular.OfCells
+import TauCeti.Topology.CWComplex.Regular.OfCells
 public import TauCeti.Topology.FilledHull
 public import Mathlib.Analysis.Complex.Basic
 import Mathlib.Analysis.Normed.Module.RCLike.Real
@@ -14,6 +14,7 @@ import TauCeti.Analysis.Complex.Conformal.Jordan.Schoenflies
 import TauCeti.Analysis.Complex.Conformal.PrimeEnd.Crosscut.Decomposition
 import TauCeti.Analysis.Normed.Module.Ball.OpenEmbedding
 import TauCeti.Topology.Path.Basic
+import Mathlib.Analysis.Normed.Module.Connected
 
 /-!
 # Tame closed discs in a surface

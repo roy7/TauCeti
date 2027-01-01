@@ -6,11 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Isogeny.Multiplier
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Isogeny.Multiplier
 public import TauCeti.RingTheory.PowerSeries.CongruencePart
 public import TauCeti.NumberTheory.ComplexMultiplication.NumbersAtPrime
-import TauCeti.Analysis.Normed.Ring.Ultra
+public import TauCeti.Analysis.Normed.Ring.Ultra
 import TauCeti.NumberTheory.ComplexMultiplication.NormPairClosure
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.TranslatedTheta.Basic
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.WeierstrassModel
+public import TauCeti.RingTheory.PowerSeries.PowOf
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Ring.Basic
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The formal parameter of a CM lattice at a prime

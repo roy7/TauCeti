@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.Extension.Basic
-public import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Extension.Basic
+import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
 
 /-!
 # Compactly supported extensions from an embedded submanifold

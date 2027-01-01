@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.PositiveDefinite.AddGroup
 import Mathlib.Topology.Connected.Clopen
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Constant limits of positive-definite functions

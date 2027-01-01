@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cayley.Smooth
+import TauCeti.Geometry.Symplectic.Cayley.Smooth
 public import Mathlib.Analysis.Calculus.FDeriv.Mul
-public import TauCeti.Analysis.Calculus.Deriv.BoundedReparametrization
-public import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.Analysis.Calculus.Deriv.BoundedReparametrization
+import TauCeti.Topology.Algebra.Module.BilinearForm
 import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
 import TauCeti.Analysis.Calculus.FDeriv.MaurerCartan
 import TauCeti.Geometry.Symplectic.Transport
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Tangent conditions for variations of tame and compatible complex structures

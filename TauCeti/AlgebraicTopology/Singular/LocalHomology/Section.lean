@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Compact
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Compact
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
+import TauCeti.AlgebraicTopology.Singular.Empty
 
 /-!
 # Gluing parallel sections of local homology

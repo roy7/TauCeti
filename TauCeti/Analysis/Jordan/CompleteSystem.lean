@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Jordan.Spectral
 import TauCeti.Analysis.Normed.Module.Span
 import TauCeti.Topology.Algebra.Algebra.Idempotent.Basic
 import TauCeti.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Limits of expansions in complete systems

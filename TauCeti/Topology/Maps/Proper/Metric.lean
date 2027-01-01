@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Group.Basic
 public import Mathlib.Topology.Maps.Proper.CompactlyGenerated
 public import Mathlib.Topology.MetricSpace.Thickening
-public import TauCeti.Topology.Order.Sublevel
+import TauCeti.Topology.Order.Sublevel
 
 import Mathlib.Analysis.Normed.Group.Bounded
 import Mathlib.Analysis.Normed.Group.Uniform

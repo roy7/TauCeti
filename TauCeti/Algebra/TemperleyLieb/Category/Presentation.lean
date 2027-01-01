@@ -9,6 +9,8 @@ public import TauCeti.Algebra.TemperleyLieb.Category.Tower
 import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 import TauCeti.CategoryTheory.Linear.Endomorphism
 import TauCeti.Combinatorics.PlanarMatching.Tower
+import TauCeti.Algebra.TemperleyLieb.Dimension
+public import TauCeti.Algebra.TemperleyLieb.NormalForm
 
 /-!
 # The presentation of the Temperley–Lieb diagram algebras

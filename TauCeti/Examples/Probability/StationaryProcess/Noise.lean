@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.l2Space
-public import TauCeti.Probability.StationaryProcess.WienerKhinchin
+import TauCeti.Probability.StationaryProcess.WienerKhinchin
 import TauCeti.Examples.Probability.StationaryProcess.LorentzianSpectrum
 import TauCeti.MeasureTheory.Integral.Exp.Decay
 import TauCeti.Topology.Separation.Hausdorff
+public import TauCeti.Probability.StationaryProcess.Spectral.Measure
 
 /-!
 # Stationary families that are not continuous

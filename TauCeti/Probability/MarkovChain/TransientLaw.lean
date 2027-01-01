@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.Visits
-public import TauCeti.Probability.Distributions.Geometric.HasLaw
+import TauCeti.Probability.MarkovChain.Visits
+import TauCeti.Probability.Distributions.Geometric.HasLaw
 public import Mathlib.MeasureTheory.MeasurableSpace.NCard
 
 import TauCeti.Probability.MarkovChain.Recurrence
+import TauCeti.Probability.Distributions.Geometric.Basic
+public import TauCeti.Probability.Process.Markov.Chain
+public import Mathlib.Probability.Distributions.Geometric
 
 /-!
 # The geometric law of visits to a transient state

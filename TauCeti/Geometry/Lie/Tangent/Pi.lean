@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Pi.Basic
-public import TauCeti.Geometry.Lie.Tangent.Hom
+import TauCeti.Geometry.Lie.Tangent.Hom
 public import TauCeti.Geometry.Manifold.Algebra.Pi
 import TauCeti.Geometry.Manifold.MFDeriv.Pi
+public import TauCeti.Geometry.Lie.Tangent.Differential
 
 /-!
 # The Lie algebra of a finite product of Lie groups

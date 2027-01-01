@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.CrossingTime
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.CrossingTime
 import TauCeti.Data.Set.Card
 import TauCeti.Geometry.Manifold.Boundary.EndpointCoordinate
 import TauCeti.Topology.Closure
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Signed.Broken
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Transverse
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The integral Morse diagonal is a chain map

@@ -12,6 +12,9 @@ public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
 import TauCeti.Algebra.Module.CharacterModule
 import TauCeti.Algebra.Module.CharacterModule.Range
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Homomorphisms with open kernel and compact `ℚ/ℤ`-character evaluation

@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Smooth
 public import TauCeti.Geometry.Manifold.Boundary.Sigma
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Sigma
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Sigma
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Collars of disjoint unions

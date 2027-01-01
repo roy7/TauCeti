@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Counting.CongruenceLattice
-public import TauCeti.NumberTheory.NumberField.Global.Counting.RayFundamentalDomain.Volume
+import TauCeti.NumberTheory.NumberField.Global.Counting.RayFundamentalDomain.Volume
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.MainTerm
 import TauCeti.NumberTheory.NumberField.Global.RayClass.ClassNumber
 import TauCeti.RingTheory.DedekindDomain.Totient
+public import TauCeti.NumberTheory.NumberField.Global.Counting.RayFundamentalDomain.Basic
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
 
 /-!
 # The geometric coefficient of the ray ideal count

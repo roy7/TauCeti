@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.SchwartzSpace.Gaussian
-public import TauCeti.Analysis.Sobolev.BesselPotential.SecondOrder
+import TauCeti.Analysis.Sobolev.BesselPotential.SecondOrder
 import TauCeti.Analysis.Fourier.RieszDerivative.L2
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Comp
 import TauCeti.Analysis.Sobolev.BesselPotential.Indicator
 import TauCeti.Analysis.SpecialFunctions.Gaussian.Moments
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import Mathlib.Analysis.Fourier.LpSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussians and indicators in `H²`

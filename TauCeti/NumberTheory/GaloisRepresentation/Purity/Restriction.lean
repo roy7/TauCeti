@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.GaloisRepresentation.Unramified.Restriction
-public import TauCeti.NumberTheory.WeilNumber.Power
+import TauCeti.NumberTheory.GaloisRepresentation.Unramified.Restriction
+import TauCeti.NumberTheory.WeilNumber.Power
 public import TauCeti.NumberTheory.WeilPolynomial.Power
 
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.LinearAlgebra.Charpoly.Aeval.Resultant
+public import TauCeti.NumberTheory.GaloisRepresentation.Unramified.Basic
+public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Operations
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
 
 /-!
 # Geometric Frobenius weights under restriction

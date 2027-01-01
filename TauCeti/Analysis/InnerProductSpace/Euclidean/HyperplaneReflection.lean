@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.HyperplaneReflection
 public import TauCeti.Analysis.InnerProductSpace.PiL2
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Hyperplane reflections of `ℝ^{m+1} = ℝ × ℝ^m`

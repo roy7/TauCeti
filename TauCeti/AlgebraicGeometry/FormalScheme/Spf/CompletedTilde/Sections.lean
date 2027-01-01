@@ -15,6 +15,8 @@ import TauCeti.RingTheory.FormalGlueing.Torsion
 import TauCeti.RingTheory.IsTensorProduct.Basic
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
 import TauCeti.Topology.Sheaves.ClosedEmbedding
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Stalk
+import TauCeti.LinearAlgebra.TensorProduct.Torsion
 
 /-!
 # The sections of the module `M^Δ` on a formal spectrum

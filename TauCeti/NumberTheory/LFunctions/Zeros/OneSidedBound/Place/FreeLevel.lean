@@ -7,13 +7,15 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Auxiliary.Level
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.LastLevel.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FreeLevel.Residue
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Auxiliary.Nonempty
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FreeLevel.Residue
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Auxiliary.Nonempty
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.SplitPrimes
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.RamificationBudget
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
 import TauCeti.NumberTheory.NumberField.SplitsCompletely.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
+public import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
 
 /-!
 # Trivial stabilizers at the auxiliary levels of theta lifts

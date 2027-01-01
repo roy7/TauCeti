@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.DirectSum.Algebra
-public import TauCeti.LinearAlgebra.Finsupp.VectorSpace
-public import TauCeti.RingTheory.MvPolynomial.Homogeneous.DirectSum
+import TauCeti.LinearAlgebra.Finsupp.VectorSpace
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.DirectSum
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Basic
+import TauCeti.Algebra.MvPolynomial.Rename
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The graded algebra of symmetric functions

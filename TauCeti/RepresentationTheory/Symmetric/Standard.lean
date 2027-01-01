@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Augmentation.Basic
-public import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Irreducible
 import Mathlib.Algebra.CharP.Two
 import TauCeti.RepresentationTheory.Induction.Permutation
 import TauCeti.RepresentationTheory.OfMulAction
 import TauCeti.RepresentationTheory.Quotient
+import TauCeti.LinearAlgebra.Basis.SumCoords
+import TauCeti.Algebra.MonoidAlgebra.Basis
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The standard representation of the symmetric group

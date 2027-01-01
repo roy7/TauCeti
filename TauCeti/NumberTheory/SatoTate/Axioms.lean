@@ -11,6 +11,11 @@ public import TauCeti.NumberTheory.SatoTate.Rationality
 import Mathlib.Algebra.Star.UnitaryStarAlgAut
 import TauCeti.Algebra.Group.Center
 import TauCeti.NumberTheory.SatoTate.Hodge.WeightOne
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Algebra.Group.Submonoid.Units
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Sato–Tate axioms and the Lefschetz condition

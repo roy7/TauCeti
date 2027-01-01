@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyForm.Antisymmetric
+import TauCeti.Analysis.PDE.EnergyForm.Antisymmetric
 public import TauCeti.Analysis.PDE.Spectrum.Box
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Sobolev.W1p.ContDiff
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # A constant antisymmetric coefficient on the unit square

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.Mass.Measure
-public import TauCeti.Analysis.Distribution.Support
+import TauCeti.Analysis.Distribution.Support
 public import Mathlib.MeasureTheory.Measure.Support
 import TauCeti.Analysis.Distribution.TestFunction.SmulLeft
+public import Mathlib.Analysis.Distribution.Support
 
 /-!
 # Support and finiteness of mass

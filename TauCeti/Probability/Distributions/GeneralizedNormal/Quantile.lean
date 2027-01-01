@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.GeneralizedNormal.Cdf
+import TauCeti.Probability.Distributions.GeneralizedNormal.Cdf
 public import TauCeti.Probability.Distributions.Gamma.Quantile
+public import TauCeti.Probability.Distributions.GeneralizedNormal.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Basic.Real.Sign
 
 /-!
 # Generalized normal quantiles

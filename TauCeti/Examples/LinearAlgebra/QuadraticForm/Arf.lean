@@ -6,6 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.LinearAlgebra.QuadraticForm.Arf.Classification
+import Mathlib.Tactic.Positivity.Finset
+import TauCeti.LinearAlgebra.QuadraticForm.CharTwo
+import TauCeti.LinearAlgebra.QuadraticForm.Prod
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+import TauCeti.LinearAlgebra.Matrix.Alternating.Basic
+import TauCeti.LinearAlgebra.Matrix.IdealEntries
+import TauCeti.LinearAlgebra.ExtendByZero
+import TauCeti.Algebra.Ring.Invertible
 
 /-!
 # The Arf invariant over `𝔽₂`: checks

@@ -8,6 +8,7 @@ module
 public import TauCeti.MeasureTheory.Measure.PointMeasure.Basic
 public import TauCeti.Probability.RandomMeasure.Palm
 import TauCeti.MeasureTheory.Function.Floor
+import TauCeti.MeasureTheory.Measure.IntegerValued.Atomic
 
 /-!
 # Window form of reduced Palm kernels

@@ -6,6 +6,7 @@ Authors: Tau Ceti Contributors
 module
 
 public import TauCeti.CategoryTheory.Profunctor.Framed
+import TauCeti.CategoryTheory.Profunctor.Comp
 
 /-!
 # Companion and conjoint framed identities

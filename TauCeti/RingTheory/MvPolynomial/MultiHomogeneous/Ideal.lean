@@ -8,6 +8,7 @@ module
 public import Mathlib.RingTheory.Ideal.Maps
 public import TauCeti.RingTheory.MvPolynomial.Block.Homogenize
 import Mathlib.RingTheory.Ideal.Span
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Multihomogeneous evaluation and principal-open ideals on products of projective lines

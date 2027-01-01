@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.MappingTorus.TimeClass
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Homology
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Homology
 
 /-!
 # Torsion labels of the closed orbits of a mapping torus

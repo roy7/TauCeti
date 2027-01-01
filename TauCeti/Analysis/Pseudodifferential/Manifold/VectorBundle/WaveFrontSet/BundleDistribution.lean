@@ -5,9 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.MicrolocalEllipticRegularity
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.MicrolocalEllipticRegularity
 import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.BundleMap
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.CharacteristicSet
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Microlocality
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Distribution
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.DensityTranspose
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet.SingularSupport
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalSobolev
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Wave front sets of distributional sections under pseudodifferential operators

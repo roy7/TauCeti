@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.Cover
+import TauCeti.Topology.MetricSpace.Cover
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Nets with parents for the construction of a dyadic system

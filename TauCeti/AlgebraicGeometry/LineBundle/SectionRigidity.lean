@@ -5,13 +5,16 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.AlongSection
-public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
+import TauCeti.AlgebraicGeometry.LineBundle.AlongSection
+import TauCeti.AlgebraicGeometry.Modules.GlobalSections
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Hom
 import TauCeti.AlgebraicGeometry.LineBundle.Hom.Basic
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
 import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
 import TauCeti.Topology.Sets.OpenCover
+public import TauCeti.AlgebraicGeometry.BaseChangeSection
+public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Line-bundle rigidity along two sections

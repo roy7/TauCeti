@@ -14,6 +14,7 @@ import TauCeti.NumberTheory.NumberField.Cyclotomic.Ramification
 import TauCeti.NumberTheory.NumberField.Frobenius
 import TauCeti.NumberTheory.NumberField.TotallyPositive
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Roots of unity in ray class fields and their Artin symbols

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Current.Sugawara.Degree
 public import TauCeti.Algebra.Lie.Current.Vacuum.VectorField
+import TauCeti.Algebra.Lie.Current.Center
 
 /-!
 # The Segal--Sugawara operators and quadratic state on the vacuum module

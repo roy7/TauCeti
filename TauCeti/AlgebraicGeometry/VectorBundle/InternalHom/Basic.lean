@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.InternalHom.Quasicoherent
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.InternalHom.Quasicoherent
 public import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Basic
-public import TauCeti.CategoryTheory.Monoidal.Subcategory
+import TauCeti.CategoryTheory.Monoidal.Subcategory
 public import Mathlib.CategoryTheory.Adjunction.Restrict
+public import TauCeti.AlgebraicGeometry.VectorBundle.Quasicoherent
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Monoidal
 
 /-!
 # Internal Hom from a finite locally free sheaf in quasicoherent sheaves

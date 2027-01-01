@@ -12,11 +12,11 @@ public import Mathlib.AlgebraicGeometry.Sites.AffineEtale
 public import Mathlib.AlgebraicGeometry.Sites.ConstantSheaf
 public import Mathlib.CategoryTheory.Sites.LocallyBijective
 public import Mathlib.Topology.LocallyConstant.Algebra
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Subcanonical
-public import TauCeti.AlgebraicGeometry.Sites.Small
+import TauCeti.AlgebraicGeometry.Sites.Etale.Subcanonical
+import TauCeti.AlgebraicGeometry.Sites.Small
 public import TauCeti.CategoryTheory.Sites.AbelianSheafToGrpSheaf
-public import TauCeti.CategoryTheory.Sites.LocallyBijective
-public import TauCeti.Topology.LocallyConstant.Basic
+import TauCeti.CategoryTheory.Sites.LocallyBijective
+import TauCeti.Topology.LocallyConstant.Basic
 
 import TauCeti.CategoryTheory.Sites.Sieves.Basic
 

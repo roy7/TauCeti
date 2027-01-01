@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.Basic
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Map
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Map
 
 /-!
 # The canonical derived tensor comparison for an exact monoidal functor

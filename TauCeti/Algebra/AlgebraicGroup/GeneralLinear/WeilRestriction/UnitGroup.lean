@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.WeilRestriction.Basic
-public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Geometry
+import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Geometry
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.WeilRestriction.BaseChange
 import TauCeti.Algebra.Matrix.BaseChange
 import TauCeti.RingTheory.WeilRestriction.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Points
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected
+import Mathlib.RingTheory.Smooth.Flat
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Weil restriction of `GLₙ` as the unit group of a matrix algebra

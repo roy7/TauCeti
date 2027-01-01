@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.PointProcess.Poisson.Basic
-public import TauCeti.Probability.RandomMeasure.Law
+import TauCeti.Probability.RandomMeasure.Law
 
 /-!
 # Uniqueness of Poisson random-measure laws

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GaloisLattice.FiniteQuotient
+import TauCeti.RepresentationTheory.GaloisLattice.FiniteQuotient
 public import TauCeti.RepresentationTheory.IsPermutation
 import Mathlib.LinearAlgebra.DirectSum.Finite
 import Mathlib.LinearAlgebra.FreeModule.PID
@@ -14,6 +14,12 @@ import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.FinitelyGenerated
 import TauCeti.RepresentationTheory.Intertwining
 import TauCeti.RepresentationTheory.Rep.Subrepresentation
+public import TauCeti.RepresentationTheory.GaloisLattice.Basic
+import Mathlib.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Permutation resolutions of Galois lattices

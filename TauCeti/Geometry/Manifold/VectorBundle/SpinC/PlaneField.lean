@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Prod.Inclusion
 public import TauCeti.Topology.VectorBundle.SpinStructure.PlaneField.Stabilization
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The canonical `Spinᶜ` structure of a product with a line

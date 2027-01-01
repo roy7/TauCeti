@@ -11,6 +11,7 @@ public import Mathlib.Probability.Moments.Basic
 import Mathlib.Analysis.Complex.ExponentialBounds
 import TauCeti.Probability.Moments.Bernstein.Basic
 import TauCeti.Probability.Moments.Bounded
+import TauCeti.Probability.Moments.Basic
 
 /-!
 # Kolmogorov's lower exponential bound

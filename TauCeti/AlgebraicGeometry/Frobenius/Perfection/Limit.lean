@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Frobenius.Perfection.Basic
 import TauCeti.AlgebraicGeometry.Frobenius.UniversalHomeomorphism
 import TauCeti.AlgebraicGeometry.Limits.Affine.Existence
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # The perfection as the limit of the Frobenius tower

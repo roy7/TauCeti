@@ -9,7 +9,9 @@ public import TauCeti.LinearAlgebra.LinearMap.RestrictScalars
 public import TauCeti.LinearAlgebra.Determinant.Complex.Orientation
 public import TauCeti.LinearAlgebra.Determinant.Endomorphism
 import TauCeti.LinearAlgebra.Complex.Finrank
-import TauCeti.LinearAlgebra.Complex.Module
+public import TauCeti.LinearAlgebra.Complex.Module
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Complex orientations of determinant lines of complex-linear maps

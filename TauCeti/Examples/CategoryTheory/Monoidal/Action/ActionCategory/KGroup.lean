@@ -8,6 +8,64 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Basic
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Homotopy
 public import TauCeti.CategoryTheory.Monoidal.Action.ActionCategory.KGroup
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import TauCeti.CategoryTheory.Functor.Currying
+import TauCeti.AlgebraicTopology.SimplicialSet.ProdStdSimplex.One
+import TauCeti.Topology.Homotopy.TopCat.ToSSet
+import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Basic
+import TauCeti.AlgebraicTopology.SimplicialObject.TopCat
+import TauCeti.Topology.Category.TopCat.Compact
+import TauCeti.Topology.UnitInterval.PathConnected
+import TauCeti.Topology.Category.TopCat.Normal
+import TauCeti.Topology.Category.TopCat.DisjointOpens
+import TauCeti.Topology.Category.TopCat.OpenEmbedding
+import TauCeti.CategoryTheory.Limits.Types.Pushouts
+import TauCeti.Topology.Category.TopCat.ClosedEmbedding
+import TauCeti.Topology.Category.TopCat.Limits.Basic
+import TauCeti.Topology.Coherent
+import TauCeti.Topology.Homeomorph.Sigma
+import TauCeti.Topology.Compactness.Paracompact
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+import TauCeti.Topology.Homotopy.Cube.OpenBox
+import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.Homotopy
+import TauCeti.Topology.Homotopy.GenLoop.Homotopic
+import TauCeti.Topology.Homotopy.Homotopic.With
+import TauCeti.Geometry.Convex.ConvexSpace.PathConnectedSpaceStdSimplex
+import TauCeti.Geometry.Convex.ConvexSpace.ContractibleSpaceStdSimplex
+import TauCeti.Geometry.Convex.ConvexSpace.LocallyPathConnectedSpaceStdSimplex
+import TauCeti.Topology.Algebra.NormalizeWeights
+import TauCeti.Topology.Homotopy.Extension.Ball
+import TauCeti.AlgebraicTopology.SimplicialSet.Discrete
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Cylinder
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.PushoutProduct
+import TauCeti.AlgebraicTopology.SimplicialSet.PiZero
+import TauCeti.AlgebraicTopology.Quasicategory.Core
+import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Component
+import TauCeti.AlgebraicTopology.SimplicialSet.Horn
+import TauCeti.CategoryTheory.Monoidal.Closed.Cartesian
+import TauCeti.CategoryTheory.Monoidal.Closed.Curry
+import TauCeti.AlgebraicTopology.SimplicialSet.CompStruct
+import TauCeti.AlgebraicTopology.SimplicialSet.Vertex
+import TauCeti.CategoryTheory.Monoidal.Mono
+import TauCeti.CategoryTheory.FiberedCategory.HomLift
+import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import TauCeti.CategoryTheory.Core
+import TauCeti.CategoryTheory.Monoidal.Closed.InternalCurrying
+import TauCeti.CategoryTheory.Monoidal.Epi
+import TauCeti.CategoryTheory.Monoidal.Braided.Basic
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Checks for Quillen's category `S⁻¹S` and the K-theory space `K(S) = B(S⁻¹S)`

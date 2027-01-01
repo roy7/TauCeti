@@ -8,6 +8,7 @@ module
 public import TauCeti.FieldTheory.Galois.GaloisSet.Wreath
 import TauCeti.GroupTheory.GroupAction.FibreLift.Stabilizer
 import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.GroupAction.Discrete
 
 /-!
 # Counting wreath Galois sets with given base and fiber

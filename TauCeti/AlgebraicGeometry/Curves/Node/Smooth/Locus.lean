@@ -11,6 +11,8 @@ public import TauCeti.RingTheory.Node.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.SourceDescent
 import TauCeti.RingTheory.Node.SmoothLocus
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Node charts and the smooth locus

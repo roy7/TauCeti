@@ -11,9 +11,10 @@ public import Mathlib.CategoryTheory.MorphismProperty.LiftingProperty
 public import Mathlib.RingTheory.Etale.Basic
 public import Mathlib.RingTheory.RingHom.Smooth
 public import TauCeti.AlgebraicGeometry.Morphisms.Thickening
-public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
+import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 import TauCeti.AlgebraicGeometry.IdealSheaf.Reduced
 import TauCeti.RingTheory.Ideal.Radical
+import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
 
 /-!
 # Formally smooth and formally étale morphisms of schemes

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupExtension.Int
+import TauCeti.GroupTheory.GroupExtension.Int
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Topology
 import TauCeti.GroupTheory.GroupExtension.Of.Surjective
+public import Mathlib.GroupTheory.GroupExtension.Defs
 
 /-!
 # Continuous homomorphisms from the local Weil group

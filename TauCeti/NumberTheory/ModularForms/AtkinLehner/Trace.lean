@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.AtkinLehner.OldSpace
-public import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.Descent
+import TauCeti.NumberTheory.ModularForms.AtkinLehner.OldSpace
+import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.Descent
 
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.BadPrime.Eigenvector
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.Degeneracy
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.BadPrime.Basic
+public import TauCeti.NumberTheory.ModularForms.AtkinLehner.Gamma1
+import TauCeti.NumberTheory.ModularForms.Basic
+public import Mathlib.NumberTheory.ModularForms.NormTrace
 
 /-!
 # Ribet's trace formula at `Γ₁(N / p) ∩ Γ₀(p)`

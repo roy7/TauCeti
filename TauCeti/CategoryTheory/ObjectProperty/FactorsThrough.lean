@@ -7,7 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Category.Factorisation
 public import Mathlib.CategoryTheory.Preadditive.Biproducts
-public import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+public import Mathlib.CategoryTheory.ObjectProperty.FiniteProducts
 
 /-!
 # Morphisms factoring through a class of objects

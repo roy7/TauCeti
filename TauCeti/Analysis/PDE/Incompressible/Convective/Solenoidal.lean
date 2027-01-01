@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Incompressible.Convective.Form
-public import TauCeti.Analysis.PDE.Incompressible.LinearStokes
+import TauCeti.Analysis.PDE.Incompressible.LinearStokes
+public import TauCeti.Analysis.PDE.Incompressible.LerayProjection.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The convective term as the Leray projection of `(u · ∇) v`

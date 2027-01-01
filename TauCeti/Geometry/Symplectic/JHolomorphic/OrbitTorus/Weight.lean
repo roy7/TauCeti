@@ -8,12 +8,12 @@ module
 public import Mathlib.Basic.Sign.Defs
 public import Mathlib.RingTheory.PowerSeries.Derivative
 public import TauCeti.Geometry.Symplectic.JHolomorphic.SignCharacter.Cover
-public import TauCeti.Geometry.Symplectic.JHolomorphic.TorusWeight
+import TauCeti.Geometry.Symplectic.JHolomorphic.TorusWeight
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.LinearAlgebra.Complex.Module
 public import Mathlib.Topology.Algebra.Module.Determinant
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
+import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
 import Mathlib.Basic.Sign.Basic
 import Mathlib.RingTheory.Complex
 import Mathlib.Tactic.NoncommRing

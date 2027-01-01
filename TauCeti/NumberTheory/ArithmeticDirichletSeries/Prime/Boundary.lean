@@ -7,10 +7,14 @@ module
 
 public import Mathlib.NumberTheory.LSeries.Convergence
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.Psi
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Transfer
-public import TauCeti.NumberTheory.LSeries.WienerIkehara.SharpCutoff
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Transfer
+import TauCeti.NumberTheory.LSeries.WienerIkehara.SharpCutoff
 import Mathlib.NumberTheory.LSeries.Linearity
 import TauCeti.NumberTheory.LSeries.Continuity
+public import TauCeti.Analysis.SpecialFunctions.LogIntegral.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Boundary data for prime-counting Dirichlet series

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.RealRank
-public import TauCeti.Geometry.Lie.SpecialLinear.Basic
+import TauCeti.Geometry.Lie.SpecialLinear.Basic
 import TauCeti.Algebra.Lie.SpecialLinear.RestrictedRoot.RealRank
+public import TauCeti.Geometry.Manifold.Instances.SpecialLinearGroup
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The real rank of the real special linear group

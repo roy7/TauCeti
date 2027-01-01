@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.CompactSupport.Topology
-public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Duality
+import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Duality
 public import Mathlib.Analysis.LocallyConvex.SeparatingDual
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Family
+public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
 
 /-!
 # `H¹_c` is Hausdorff on an oriented manifold

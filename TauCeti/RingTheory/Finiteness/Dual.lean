@@ -9,7 +9,7 @@ public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
 public import Mathlib.RingTheory.Localization.FractionRing
 public import Mathlib.RingTheory.Noetherian.Defs
-public import TauCeti.LinearAlgebra.Dual.DoubleDual
+import TauCeti.LinearAlgebra.Dual.DoubleDual
 
 import TauCeti.LinearAlgebra.Dual.Submodule
 

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.BlockCurve
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Descent
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Block almost complex structures on a symplectic suspension come from vertical families

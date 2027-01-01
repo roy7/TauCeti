@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Quaternion.UnitaryMatrix
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.CornerBlock
 public import TauCeti.Topology.QuaternionicProjectiveSpace.Basic
 import TauCeti.Topology.Algebra.GroupAction.Transitive
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Quaternionic projective space as the homogeneous space `Sp(n + 1) / (Sp(1) × Sp(n))`

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.Invariant
-public import TauCeti.Geometry.Diffeomorphism.Action
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.Invariant
+import TauCeti.Geometry.Diffeomorphism.Action
 public import TauCeti.Geometry.Manifold.VectorBundle.IsometricAction
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Symbol.Quantization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Equivariant quantization for smooth isometric actions of compact Lie groups

@@ -11,6 +11,9 @@ public import TauCeti.Analysis.Normed.Module.RademacherSum.Kahane
 import TauCeti.Analysis.Normed.Module.RademacherSum.SimpleRandomWalk
 import TauCeti.Probability.Distributions.Rademacher.PartialSum
 import TauCeti.Algebra.BigOperators.Fin
+import TauCeti.Analysis.Normed.Module.RademacherSum.Signs
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.MeasureTheory.Group.Arithmetic
 
 /-!
 # Binary witnesses for growth of supremum-norm transform bounds

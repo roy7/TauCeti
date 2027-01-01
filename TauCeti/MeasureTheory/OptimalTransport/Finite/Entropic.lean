@@ -7,8 +7,12 @@ module
 
 public import TauCeti.Data.Matrix.EntropicTransport
 public import TauCeti.MeasureTheory.OptimalTransport.Entropic.Duality
-public import TauCeti.MeasureTheory.OptimalTransport.Finite.Duality
-public import TauCeti.MeasureTheory.OptimalTransport.Finite.Entropy
+import TauCeti.MeasureTheory.OptimalTransport.Finite.Duality
+import TauCeti.MeasureTheory.OptimalTransport.Finite.Entropy
+public import TauCeti.MeasureTheory.OptimalTransport.Finite.TransportMatrix
+import TauCeti.Probability.ProbabilityMassFunction.Finite
+import TauCeti.Probability.ProbabilityMassFunction.Marginal
+import TauCeti.InformationTheory.KullbackLeibler.Finite
 
 /-!
 # Finite entropic transport as measure-theoretic entropic transport

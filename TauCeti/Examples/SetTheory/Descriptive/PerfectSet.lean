@@ -7,6 +7,12 @@ module
 
 import Mathlib.Analysis.Real.Cardinality
 import TauCeti.SetTheory.Descriptive.PerfectSet
+import TauCeti.SetTheory.Cardinal.Continuum
+import TauCeti.SetTheory.Descriptive.CantorScheme
+import TauCeti.MeasureTheory.Constructions.Polish.Perfect
+import TauCeti.Topology.MetricSpace.Perfect
+import TauCeti.MeasureTheory.Constructions.Polish.Analytic
+import TauCeti.Topology.Bases
 
 /-!
 # Regression examples: the perfect set theorem for analytic sets

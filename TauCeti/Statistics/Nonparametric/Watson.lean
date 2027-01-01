@@ -9,6 +9,7 @@ public import Mathlib.Probability.Moments.Variance
 public import TauCeti.Statistics.Samples.EmpiricalCdf
 import TauCeti.Probability.Distributions.Uniform.Basic
 import TauCeti.Probability.Moments.Variance
+import TauCeti.Probability.Cdf
 
 /-!
 # Watson's goodness-of-fit statistic

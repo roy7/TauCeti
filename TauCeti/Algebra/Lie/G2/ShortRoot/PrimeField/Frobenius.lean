@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Algebra.Group.End
-public import TauCeti.Algebra.CharP.Frobenius.Bialgebra
+import TauCeti.Algebra.CharP.Frobenius.Bialgebra
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PointsFunctor
 public import TauCeti.FieldTheory.Finite.Frobenius
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Subalgebra
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Subalgebra
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # Frobenius on the short-root type-G2 prime-field carrier

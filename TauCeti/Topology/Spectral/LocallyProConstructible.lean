@@ -10,6 +10,7 @@ public import TauCeti.Topology.Spectral.ProConstructible
 import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.Homeomorph.SetCongr
 import TauCeti.Topology.Spectral.Limits.Basic
+import TauCeti.Topology.Spectral.SpectralMap
 
 /-!
 # Locally pro-constructible subsets

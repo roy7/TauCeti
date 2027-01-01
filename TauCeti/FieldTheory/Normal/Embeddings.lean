@@ -7,7 +7,7 @@ module
 
 public import Mathlib.FieldTheory.Galois.Basic
 public import TauCeti.Algebra.GroupAction.AlgHom
-public import TauCeti.GroupTheory.GroupAction.Transitive
+import TauCeti.GroupTheory.GroupAction.Transitive
 import TauCeti.GroupTheory.Coset.Basic
 
 /-!

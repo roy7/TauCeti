@@ -7,13 +7,16 @@ module
 
 public import TauCeti.NumberTheory.Height.Arakelov.Absolute
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Extension
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Extension
-import TauCeti.NumberTheory.NumberField.Global.Places.Basic
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Extension
+public import TauCeti.NumberTheory.NumberField.Global.Places.Basic
 import TauCeti.Analysis.Matrix.Ultra.Mul
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Basic
+import TauCeti.NumberTheory.Height.Arakelov.Extension
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
+import TauCeti.Algebra.BigOperators.Finprod
 
 /-!
 # Adelic heights of vectors

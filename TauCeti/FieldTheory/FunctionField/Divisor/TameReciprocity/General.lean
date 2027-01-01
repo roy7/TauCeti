@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Divisor.TameReciprocity.Basic
+import TauCeti.FieldTheory.FunctionField.Divisor.TameReciprocity.Basic
 import TauCeti.FieldTheory.FunctionField.Consequences.WeierstrassGaps
 import TauCeti.FieldTheory.FunctionField.Divisor.TameReciprocity.Disjoint
 import TauCeti.FieldTheory.FunctionField.Place.Approximation
+public import TauCeti.FieldTheory.FunctionField.Place.TameValue
+import TauCeti.FieldTheory.FunctionField.Place.Zeros
+public import TauCeti.FieldTheory.FunctionField.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weil reciprocity for the tame symbol

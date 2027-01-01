@@ -8,12 +8,13 @@ module
 public import TauCeti.Combinatorics.Tree.Cutset
 public import TauCeti.Data.List.CommonPrefix
 public import TauCeti.Combinatorics.Tree.KeptSubtree
-public import TauCeti.Probability.Distributions.SetBernoulli
-public import TauCeti.Probability.Percolation.CriticalParameter
+import TauCeti.Probability.Distributions.SetBernoulli
+import TauCeti.Probability.Percolation.CriticalParameter
 public import TauCeti.Probability.StochasticOrder.UpperSets
 
 import TauCeti.Combinatorics.Tree.Plane.LocalTopology
 import TauCeti.Data.List.Prefix.Finset
+public import Mathlib.Probability.Distributions.SetBernoulli
 
 /-!
 # Bernoulli bond percolation on a locally finite tree

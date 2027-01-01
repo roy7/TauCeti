@@ -5,8 +5,10 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
 import TauCeti.RingTheory.Flat.Reduced.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
+public import Mathlib.AlgebraicGeometry.Fiber
 
 /-!
 # Flatness of finite morphisms over reduced schemes

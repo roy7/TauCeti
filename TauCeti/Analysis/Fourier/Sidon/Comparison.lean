@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Sidon.Interpolation
+import TauCeti.Analysis.Fourier.Sidon.Interpolation
 public import TauCeti.Probability.Distributions.Steinhaus.Basic
 
 import Mathlib.Analysis.Normed.Module.HahnBanach
@@ -15,6 +15,10 @@ import TauCeti.MeasureTheory.Function.Lp.Iterated
 import TauCeti.MeasureTheory.Function.Lp.Translation
 import TauCeti.MeasureTheory.Integral.MinkowskiIntegral
 import TauCeti.Probability.Distributions.Steinhaus.Product
+public import TauCeti.Analysis.Fourier.Sidon.Basic
+import TauCeti.MeasureTheory.VectorMeasure.RegularSubmodule
+import TauCeti.Analysis.Normed.Operator.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Pisier's comparison of Sidon sums with independent phase sums

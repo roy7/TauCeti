@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capped.SemiFredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capped.SemiFredholm
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.ConstantData
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Sphere
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capped
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Capped
 
 /-!
 # The Fredholm property along the capped comparison family

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Selmer.Finite
 import TauCeti.AlgebraicGeometry.AbelianVariety.Dimension.Zero
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Examples: finiteness of Selmer groups of abelian varieties

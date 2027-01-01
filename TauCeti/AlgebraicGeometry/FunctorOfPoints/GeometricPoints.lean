@@ -5,8 +5,10 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ResidueField
+import TauCeti.AlgebraicGeometry.ResidueField
 import TauCeti.CategoryTheory.Yoneda
+public import Mathlib.AlgebraicGeometry.Morphisms.UnderlyingMap
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Surjectivity from geometric points

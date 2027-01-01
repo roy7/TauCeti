@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
 import TauCeti.Algebra.Star.SelfAdjoint.SelfAdjointPartAddHom
 import TauCeti.Topology.Algebra.Group.Units
 import TauCeti.Topology.Algebra.Star.SelfAdjoint
 import TauCeti.Topology.Instances.Matrix
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.Instances.Matrix
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Continuity of the Levi and unipotent elements of an isotropic splitting

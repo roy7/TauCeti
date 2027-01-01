@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Quotient.Monoidal
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Duals in quotients by monoidal relations

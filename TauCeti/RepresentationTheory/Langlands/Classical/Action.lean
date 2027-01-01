@@ -9,6 +9,8 @@ public import Mathlib.Topology.Instances.Matrix
 public import TauCeti.Topology.Algebra.Algebra.FixedInvertedUnits
 import Mathlib.Algebra.Ring.Action.ConjAct
 import TauCeti.LinearAlgebra.Matrix.SkewAdjoint
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Actions through endomorphisms and anti-endomorphisms

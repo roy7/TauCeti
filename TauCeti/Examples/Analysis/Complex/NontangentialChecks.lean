@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Function
+import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Function
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Limit
-public import TauCeti.MeasureTheory.Integral.MaximalFunction.Indicator
+import TauCeti.MeasureTheory.Integral.MaximalFunction.Indicator
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Function
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Checks for nontangential cones and maximal bounds on the half-plane

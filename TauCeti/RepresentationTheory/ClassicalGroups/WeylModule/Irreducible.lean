@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Algebra.CharZero.Infinite
 public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Basic
-public import TauCeti.RepresentationTheory.Irreducible
-public import TauCeti.RepresentationTheory.Simple.Basic
-public import TauCeti.RepresentationTheory.Symmetric.Factorization
-public import TauCeti.RepresentationTheory.Symmetric.TensorAction.GeneralLinear
-public import TauCeti.RingTheory.Semisimple.NilpotentIdeal
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.RepresentationTheory.Symmetric.Factorization
+import TauCeti.RepresentationTheory.Symmetric.TensorAction.GeneralLinear
+import TauCeti.RingTheory.Semisimple.NilpotentIdeal
+import TauCeti.RingTheory.Semisimple.DoubleCentralizer
+import Mathlib.RepresentationTheory.Maschke
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # The Weyl module is an irreducible representation of `GL n k`

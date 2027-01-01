@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.ChangeOfBump
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.FourierMultiplier
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.FourierMultiplier
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Multiplication
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.PartialSum
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Postcomp

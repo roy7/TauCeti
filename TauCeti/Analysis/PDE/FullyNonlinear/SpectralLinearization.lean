@@ -8,13 +8,18 @@ module
 public import Mathlib.Analysis.Normed.Group.Submodule
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.Analysis.Normed.Operator.Banach
-public import TauCeti.Analysis.PDE.FullyNonlinear.AdmissiblePair.Operator
-public import TauCeti.Analysis.Calculus.Hadamard.Convex
+import TauCeti.Analysis.PDE.FullyNonlinear.AdmissiblePair.Operator
+import TauCeti.Analysis.Calculus.Hadamard.Convex
 public import TauCeti.Analysis.InnerProductSpace.RelativeEigenvalues.Matrix
 import TauCeti.Analysis.Convex.SpectralFunction
 import TauCeti.Analysis.Matrix.Eigenvalues.Continuous
 import TauCeti.Analysis.Matrix.Eigenvalues.SpectralGradient
 import Mathlib.Topology.Algebra.Affine
+public import TauCeti.Analysis.PDE.FullyNonlinear.AdmissiblePair
+import TauCeti.Analysis.Matrix.Sqrt
+public import TauCeti.Analysis.Calculus.Hadamard.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Linearization of admissible spectral functions

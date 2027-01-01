@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.GraphStep.ScalarProjection
-public import TauCeti.Analysis.Sobolev.W1p.SobolevEmbedding
+import TauCeti.Analysis.Sobolev.GraphStep.ScalarProjection
+import TauCeti.Analysis.Sobolev.W1p.SobolevEmbedding
 public import TauCeti.Analysis.Sobolev.Wkp.Basic
 import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
+public import TauCeti.Analysis.Sobolev.Embedding
 
 /-!
 # Higher-order embeddings from a first-order embedding

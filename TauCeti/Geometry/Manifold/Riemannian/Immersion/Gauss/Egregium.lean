@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Gauss.Manifold
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Gauss.Manifold
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.MeanCurvature
 import TauCeti.Analysis.InnerProductSpace.Symmetric.TwoDimensional
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Theorema Egregium for hypersurfaces

@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.RamificationInertia.InfiniteGalois
+import TauCeti.NumberTheory.RamificationInertia.InfiniteGalois
 import TauCeti.FieldTheory.Galois.GaloisClosure
 import TauCeti.FieldTheory.Galois.OpenSubgroup
 import TauCeti.NumberTheory.NumberField.Frobenius.FixedField.Inertia
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Transport
 import TauCeti.RingTheory.RamificationInertia.Bijective
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.FieldTheory.Galois.Restriction
+public import Mathlib.RingTheory.RamificationInertia.Inertia
+public import Mathlib.FieldTheory.KrullTopology
+public import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.RingTheory.RamificationInertia.Ramification
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Local degrees below open subgroups of Galois groups

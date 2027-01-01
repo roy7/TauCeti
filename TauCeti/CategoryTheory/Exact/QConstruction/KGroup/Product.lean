@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Exact.QConstruction.KGroup.SmallModel
-public import TauCeti.CategoryTheory.Exact.QConstruction.Product
+import TauCeti.CategoryTheory.Exact.QConstruction.Product
+public import TauCeti.CategoryTheory.Exact.Product
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # K-groups of products of exact categories

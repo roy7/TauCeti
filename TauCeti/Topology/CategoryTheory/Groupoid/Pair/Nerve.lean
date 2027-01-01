@@ -9,6 +9,11 @@ public import TauCeti.Topology.CategoryTheory.Groupoid.Examples
 public import TauCeti.Topology.CategoryTheory.Nerve
 import Mathlib.AlgebraicTopology.SimplicialSet.NerveCodiscrete
 import TauCeti.Topology.CategoryTheory.ComposableArrows
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The topological nerve of a pair groupoid

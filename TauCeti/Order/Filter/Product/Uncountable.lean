@@ -8,10 +8,11 @@ module
 public import Mathlib.Data.PNat.Defs
 public import Mathlib.Data.ZMod.Defs
 public import Mathlib.Order.Filter.Ultrafilter.Basic
-public import TauCeti.Order.Filter.Germ
+import TauCeti.Order.Filter.Germ
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Nat.Log
 import TauCeti.Data.Pi.Countable
+public import Mathlib.Order.Filter.Germ.Basic
 
 /-!
 # Uncountable reduced products

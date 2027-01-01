@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.Model
-public import TauCeti.Geometry.Manifold.ModelTransport.Boundaryless
-public import TauCeti.Geometry.Manifold.Morse.Examples.QuadraticWell
-public import TauCeti.Geometry.Manifold.Morse.NormalizedChart
+import TauCeti.Geometry.Manifold.Boundary.Model
+import TauCeti.Geometry.Manifold.ModelTransport.Boundaryless
+import TauCeti.Geometry.Manifold.Morse.Examples.QuadraticWell
+import TauCeti.Geometry.Manifold.Morse.NormalizedChart
+public import TauCeti.Geometry.Manifold.Morse.Index
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Checks for model transport, critical Hessians and normalized Morse charts

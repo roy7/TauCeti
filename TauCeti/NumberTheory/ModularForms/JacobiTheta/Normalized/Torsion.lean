@@ -6,12 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.JacobiTheta.Normalized.Basic
-public import TauCeti.NumberTheory.ModularForms.LevelOne.Discriminant.Integral
+import TauCeti.NumberTheory.ModularForms.LevelOne.Discriminant.Integral
 public import TauCeti.NumberTheory.ModularForms.WeakForm.Basic
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.Data.ZMod.Ico
 import TauCeti.LinearAlgebra.Matrix.RationalVector
 import TauCeti.NumberTheory.ModularForms.WeakForm.Scale
+public import TauCeti.NumberTheory.ModularForms.LevelOne.Discriminant.Ratio
+import TauCeti.NumberTheory.ModularForms.SiegelFunction.Congruence
+import TauCeti.NumberTheory.ModularForms.SiegelFunction.Eta
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.ConjGL
+import TauCeti.NumberTheory.ModularForms.DedekindEta.Basic
+public import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
+import Mathlib.RingTheory.Radical.NatInt
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import TauCeti.Data.ZMod.MulCastHom
 
 /-!
 # Products of values of the Jacobi theta function at torsion points

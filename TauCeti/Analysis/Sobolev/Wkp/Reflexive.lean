@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Sobolev.Wkp.Basic
 import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Prod
 import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Submodule
 import TauCeti.MeasureTheory.Function.Lp.UniformConvex
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Reflexivity of `W^{k,p}(Ω)`

@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Field.Basic
 public import Mathlib.Analysis.Normed.Ring.Ultra
 public import TauCeti.NumberTheory.HeckeRing.GLn.HeckePolynomial.Basic
-public import TauCeti.Topology.Algebra.ApproximatingMonoid
+import TauCeti.Topology.Algebra.ApproximatingMonoid
 
 /-!
 # Coefficient pairs of Hecke polynomials in approximating monoids

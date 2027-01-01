@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.LeftModule
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Coefficients
+import TauCeti.Algebra.Homology.DG.Twisted.LeftModule
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Coefficients
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Pi
+public import TauCeti.Algebra.Homology.DG.Module.TensorProduct.Differential
+public import TauCeti.Algebra.Homology.DG.Twisted.Complex
 
 /-!
 # The twisted complex as a tensor product

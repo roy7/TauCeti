@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Pseudoreflection
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.FaithfulImage
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Flat
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.RegularLocalRing
+import TauCeti.RepresentationTheory.SymmetricAlgebra.FaithfulImage
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Flat
+import TauCeti.RepresentationTheory.SymmetricAlgebra.RegularLocalRing
 import TauCeti.Algebra.MvPolynomial.Eval
 import TauCeti.LinearAlgebra.SymmetricAlgebra.KrullDimension
 import TauCeti.Data.Multiset.Count.LE
@@ -19,6 +19,16 @@ import TauCeti.RepresentationTheory.SymmetricAlgebra.ProductOfDegrees
 import TauCeti.RingTheory.AlgebraicIndependent.FiniteType
 import TauCeti.RingTheory.RegularLocalRing.Descent
 import TauCeti.RingTheory.RegularLocalRing.MvPolynomial
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+import TauCeti.RepresentationTheory.Dual
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.HopkinsLevitzki
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Chevalley–Shephard–Todd theorem

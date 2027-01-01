@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Tangent.Prod
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.RankTwo
-public import TauCeti.GroupTheory.GroupAction.FixedPoints
-public import TauCeti.GroupTheory.GroupAction.Hom
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.RankTwo
+import TauCeti.GroupTheory.GroupAction.FixedPoints
+import TauCeti.GroupTheory.GroupAction.Hom
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.ConvexHull
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+import TauCeti.Geometry.Lie.Interior
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Moment polytopes under subtori, translations, equivariant maps and products

@@ -6,8 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Basic
-public import TauCeti.Algebra.AlgebraicGroup.ConstantMultiplication.Tangent
+import TauCeti.Algebra.AlgebraicGroup.ConstantMultiplication.Tangent
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Generated.Basic
+public import TauCeti.Algebra.AlgebraicGroup.ConstantMultiplication.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # A generated subgroup scheme of `GLₙ` inside a constant-multiplication or constant-form subgroup

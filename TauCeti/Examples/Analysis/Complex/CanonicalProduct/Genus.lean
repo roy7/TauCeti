@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CanonicalProduct.Genus
+import TauCeti.Analysis.Complex.CanonicalProduct.Genus
 import Mathlib.Analysis.PSeries
 import Mathlib.Analysis.SpecialFunctions.Log.Summable
 import TauCeti.Topology.Algebra.InfiniteSum.Real
+public import Mathlib.Analysis.Complex.Norm
 
 /-!
 # Examples: the genus of a family of zeros

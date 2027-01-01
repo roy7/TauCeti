@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.PPartition
+import TauCeti.Combinatorics.Young.PPartition
 public import TauCeti.Combinatorics.Young.StandardTableau.Skew.Descent
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Fundamental
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.PPartition
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Skew
 import TauCeti.Order.Monotone.FiberCard
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Gessel's expansion of skew Schur polynomials

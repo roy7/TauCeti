@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.ConullFlow.Basic
-public import TauCeti.MeasureTheory.Measure.Irrational
+import TauCeti.MeasureTheory.Measure.Irrational
 import TauCeti.Dynamics.Ergodic.ConullFlow.Density
+import TauCeti.MeasureTheory.Measure.Subtype
+public import Mathlib.NumberTheory.Real.Irrational
 
 /-!
 # Checks: translation of the line as a conull flow

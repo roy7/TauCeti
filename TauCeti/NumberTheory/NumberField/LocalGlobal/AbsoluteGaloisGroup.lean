@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
-public import TauCeti.FieldTheory.Galois.Restriction
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
+import TauCeti.FieldTheory.Galois.Restriction
+import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
 public import TauCeti.NumberTheory.LocalField.Unramified.Inertia.SeparableClosure
 public import TauCeti.NumberTheory.NumberField.Discriminant.RamifiedSupport.Basic
 import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Basic
-import TauCeti.RingTheory.DedekindDomain.AdicValuation.Semilocal
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Semilocal
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Ramification.Index
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeExtension
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Decomposition groups inside the image of a local absolute Galois group

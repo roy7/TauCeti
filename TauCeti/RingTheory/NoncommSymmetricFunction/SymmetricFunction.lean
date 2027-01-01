@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.HopfAlgebra
-public import TauCeti.RingTheory.NoncommSymmetricFunction.HopfAlgebra
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.HopfAlgebra
+import TauCeti.RingTheory.NoncommSymmetricFunction.HopfAlgebra
 import TauCeti.Algebra.HopfAlgebra.Basic
 import TauCeti.Algebra.Ring.Parity
+public import TauCeti.RingTheory.NoncommSymmetricFunction.Bialgebra
+public import TauCeti.RingTheory.NoncommSymmetricFunction.Elementary
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Bialgebra
+public import Mathlib.RingTheory.Bialgebra.Hom
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The projection of the noncommutative symmetric functions onto the symmetric functions

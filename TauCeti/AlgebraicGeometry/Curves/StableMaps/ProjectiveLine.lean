@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.ProjectiveLine.PointedPrestable
-public import TauCeti.AlgebraicGeometry.Curves.StableMaps.Smooth
+import TauCeti.AlgebraicGeometry.Curves.ProjectiveLine.PointedPrestable
+import TauCeti.AlgebraicGeometry.Curves.StableMaps.Smooth
+public import TauCeti.AlgebraicGeometry.Curves.StableMaps.Stable.Basic
+import TauCeti.RingTheory.Nagata
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Smooth
+import TauCeti.RingTheory.Coherent.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Stable maps from the projective line

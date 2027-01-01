@@ -8,6 +8,11 @@ module
 public import TauCeti.LinearAlgebra.TensorProduct.SemilinearTensor
 public import TauCeti.RingTheory.Isocrystal.PhiNGModule
 import TauCeti.Algebra.Group.Submonoid.MulAction
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Tensor products of `(φ, N, G)`-modules and the lax monoidal structure of coinduction

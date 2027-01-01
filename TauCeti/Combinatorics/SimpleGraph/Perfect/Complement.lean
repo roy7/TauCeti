@@ -12,6 +12,7 @@ import TauCeti.Combinatorics.SimpleGraph.Coloring.Constructions
 import TauCeti.Combinatorics.SimpleGraph.Coloring.IndepNum
 import TauCeti.Combinatorics.SimpleGraph.Perfect.Replicate
 import Mathlib.Combinatorics.SimpleGraph.Finsubgraph
+import TauCeti.Combinatorics.SimpleGraph.Maps
 
 /-!
 # The perfect graph theorem

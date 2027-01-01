@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.TangentSpace.FormalCurve.Affine
+import TauCeti.AlgebraicGeometry.TangentSpace.FormalCurve.Affine
 import TauCeti.Algebra.DualNumber.Basic
 import TauCeti.RingTheory.MvPolynomial.Ideal
+public import TauCeti.AlgebraicGeometry.TangentSpace.FormalCurve.Basic
+public import TauCeti.AlgebraicGeometry.TangentSpace.Differential
+import TauCeti.RingTheory.PowerSeries.Basic
 
 /-!
 # Checks: curve spans of a fat point, a node and a reducible surface

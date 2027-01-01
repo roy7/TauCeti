@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.PontryaginThom.Cap
-public import TauCeti.Geometry.Manifold.PontryaginThom.ClosedTube
+import TauCeti.Geometry.Manifold.PontryaginThom.ClosedTube
 public import TauCeti.Geometry.Symplectic.Manifold.KroneckerCharge
 import TauCeti.AlgebraicTopology.Cohomology.Excision
 import TauCeti.AlgebraicTopology.Cohomology.Local.Orientation
 import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Disjoint
 import TauCeti.AlgebraicTopology.Cohomology.ProdThomPair.Basic
 import TauCeti.Data.Set.Lattice
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Relative classes on the cores of framed tubes are determined by their charges

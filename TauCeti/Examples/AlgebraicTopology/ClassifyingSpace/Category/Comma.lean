@@ -8,7 +8,7 @@ module
 public import Mathlib.GroupTheory.Coset.Basic
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Comma
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.FundamentalGroupoid
-public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
+import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
 import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Localization
 import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.PiZero
 import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Properties
@@ -16,6 +16,7 @@ import TauCeti.CategoryTheory.Comma.Groupoid
 import TauCeti.CategoryTheory.Groupoid.ConnectedComponents
 import TauCeti.Topology.Homotopy.HomotopyEquiv.PathComponent
 import TauCeti.Topology.Homotopy.MappingPath.Lift
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Checks for the comparison of comma categories with homotopy fibres

@@ -12,6 +12,7 @@ public import TauCeti.CategoryTheory.Sites.SheafCohomology.Leray.Edge.Basic
 
 import TauCeti.AlgebraicGeometry.Sites.Etale.Affine.SourceTopology
 import TauCeti.CategoryTheory.Sites.SheafCohomology.HigherDirectImage.Vanishing
+public import TauCeti.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf
 
 /-!
 # Acyclicity of quasi-coherent modules for the fppf-to-étale comparison

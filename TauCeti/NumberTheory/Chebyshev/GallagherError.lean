@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebyshev.ExceptionalMainTerm
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
+import TauCeti.NumberTheory.Chebyshev.ExceptionalMainTerm
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
 import TauCeti.NumberTheory.LSeries.Quadratic.RealZero
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
+public import TauCeti.Analysis.SpecialFunctions.LogIntegral.Basic
+import TauCeti.NumberTheory.DirichletCharacter.Basic
 
 /-!
 # Absorbing the square-root error in relative prime counts

@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.Weyl.RootSubgroup
 import TauCeti.Algebra.Group.OneParameterGauss
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.Gauss
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Opposite-root Gauss factorization at every Weyl-word root of the Geck carrier

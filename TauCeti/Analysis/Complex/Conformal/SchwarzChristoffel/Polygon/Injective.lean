@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.LongTurn
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.ClosingSide
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Boundary
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.BoundedArcInjective
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.LongTurn
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.ClosingSide
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Boundary
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.BoundedArcInjective
 
 import Mathlib.Order.SuccPred.Fin
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.ShortTurn
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Basic
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.UnboundedEdge
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Compactification
 
 /-!
 # Simplicity of the convex Schwarz--Christoffel boundary

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MoebiusZMod
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MoebiusZMod
 public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.UpperTriFactorization
 public import TauCeti.NumberTheory.ModularForms.Newforms.Descent.Cosets
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+public import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.Data.ZMod.FinEquiv
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The level-descent matrices are permuted by `Γ₀(N / p)`

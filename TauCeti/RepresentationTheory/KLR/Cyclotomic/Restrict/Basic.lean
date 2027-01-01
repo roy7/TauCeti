@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Basic
 public import TauCeti.RepresentationTheory.KLR.Restrict.Basic
 import TauCeti.Data.Set.Pi
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Restricting the colours of a cyclotomic quiver Hecke algebra

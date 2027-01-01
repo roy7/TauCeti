@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Maschke
-public import TauCeti.RepresentationTheory.AsAlgebraHom
-public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Centralizer
-public import TauCeti.RingTheory.Semisimple.DoubleCentralizer
+import TauCeti.RepresentationTheory.AsAlgebraHom
+import TauCeti.RepresentationTheory.Symmetric.TensorAction.Centralizer
+import TauCeti.RingTheory.Semisimple.DoubleCentralizer
+public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Basic
+import Mathlib.LinearAlgebra.PiTensorProduct.Finite
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Schur-Weyl duality: the symmetric-group image and the diagonal span are mutual commutants

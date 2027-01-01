@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Meromorphic.TrailingCoefficient
+import TauCeti.Analysis.Meromorphic.TrailingCoefficient
 public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Completed
 public import TauCeti.NumberTheory.NumberField.TateEmbedding.Basic
 import TauCeti.Analysis.SpecialFunctions.Gamma.LeadingCoefficient
@@ -14,6 +14,11 @@ import TauCeti.NumberTheory.ArithmeticDirichletSeries.Trivial
 import TauCeti.NumberTheory.LFunctions.DedekindZeta.TrivialZeros
 import TauCeti.NumberTheory.NumberField.Discriminant.Basic
 import TauCeti.NumberTheory.NumberField.Units.Regulator.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Order
+import TauCeti.Analysis.SpecialFunctions.Gamma.Archimedean
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import Mathlib.NumberTheory.Height.NumberField
+import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 
 /-!
 # The Dedekind zeta leading term at nonpositive integers

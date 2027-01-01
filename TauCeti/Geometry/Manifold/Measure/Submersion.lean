@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import TauCeti.Geometry.Manifold.Measure.AE
-public import TauCeti.Geometry.Manifold.Submersion.Split
+import TauCeti.Geometry.Manifold.Submersion.Split
 import TauCeti.Geometry.Manifold.Measure.Atlas
 import TauCeti.MeasureTheory.Measure.Haar.Disintegration
+import TauCeti.Geometry.Manifold.Measure.Differentiable
+import TauCeti.Geometry.Manifold.Submersion.Basic
+public import Mathlib.Geometry.Manifold.Submersion
 
 /-!
 # Submersions pull null sets back to null sets

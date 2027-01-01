@@ -16,6 +16,7 @@ import TauCeti.NumberTheory.AbelSummation
 import TauCeti.NumberTheory.ArithmeticFunction.DilateSq
 import TauCeti.NumberTheory.ArithmeticFunction.Moebius
 import TauCeti.NumberTheory.EulerProduct.Zeta
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The squarefree count and its remainder

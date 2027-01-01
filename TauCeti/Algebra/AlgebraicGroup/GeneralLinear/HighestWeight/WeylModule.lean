@@ -7,12 +7,18 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.ContravariantDual
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight.Classification
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight.Dominant
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight.Dominant
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Induced
-public import TauCeti.Algebra.Coalgebra.Comodule.Transport
-public import TauCeti.Algebra.Coalgebra.Subcomodule.ContravariantDual
+import TauCeti.Algebra.Coalgebra.Comodule.Transport
+import TauCeti.Algebra.Coalgebra.Subcomodule.ContravariantDual
 import TauCeti.Algebra.Coalgebra.Subcomodule.Head
 import TauCeti.Algebra.Coalgebra.Subcomodule.Transport
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.LeadingMinor
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Normal.SubgroupWeights
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Morphism
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.Algebra.Coalgebra.Basic
 
 /-!
 # The Weyl modules of `GLₙ` and their simple heads

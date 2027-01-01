@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.InvariantForm
+import TauCeti.Geometry.Lie.Adjoint.InvariantForm
 public import TauCeti.Geometry.Manifold.Riemannian.LieGroup.LeftInvariant
-public import TauCeti.Geometry.Manifold.Riemannian.LieGroup.BiInvariant
-import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import TauCeti.Geometry.Manifold.Riemannian.LieGroup.BiInvariant
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Tensor
+public import TauCeti.Geometry.Lie.Basic
+public import Mathlib.Algebra.Lie.InvariantForm
 
 /-!
 # Connection and curvature of the metric from an Ad-invariant inner product

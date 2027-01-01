@@ -6,7 +6,7 @@ Authors: Fedor K. Popov, The Tau Ceti contributors, jcguu95
 module
 
 public import TauCeti.Algebra.Lie.Current.Vacuum.Grading
-public import TauCeti.Algebra.Lie.Current.Vacuum.VectorField
+import TauCeti.Algebra.Lie.Current.Vacuum.VectorField
 public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 public import Mathlib.RingTheory.Finiteness.Bilinear
 

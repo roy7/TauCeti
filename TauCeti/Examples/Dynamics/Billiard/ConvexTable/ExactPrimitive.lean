@@ -8,6 +8,8 @@ module
 public import TauCeti.Dynamics.Billiard.ConvexTable.ExactPrimitive
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 import TauCeti.Examples.Dynamics.Billiard.ConvexTable.ChordLength
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Exactness of the billiard lift of the circle: checks

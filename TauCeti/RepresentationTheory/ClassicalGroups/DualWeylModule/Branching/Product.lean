@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.Order
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Branching.Rule
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Branching.Rule
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Basic
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Product.Basic
 import TauCeti.Algebra.Order.BigOperators.Group.Finset
 import TauCeti.Analysis.Matrix.Order
@@ -18,6 +18,9 @@ import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Branching.Int
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Branching.Integrality
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Branching.NormBound
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.FullColumns.Basic
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Rep
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Succ
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 
 /-!
 # Multi-place integral branching matrices with norm bounds and uniqueness

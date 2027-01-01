@@ -5,11 +5,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Curve.GeodesicCurvature.Frame
+import TauCeti.Geometry.Manifold.Riemannian.Curve.GeodesicCurvature.Frame
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Pullback
 import TauCeti.Analysis.Calculus.ContDiff.Differentiable
-import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ConnectionForm
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ConnectionForm
+public import TauCeti.Geometry.Manifold.Riemannian.Curve.FrameCoordinates.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Curve.OrientedNormal
+public import TauCeti.Geometry.Manifold.Riemannian.Curve.GeodesicCurvature
 
 /-!
 # Geodesic curvature integral in a moving frame

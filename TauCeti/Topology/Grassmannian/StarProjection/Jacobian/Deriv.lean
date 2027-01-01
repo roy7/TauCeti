@@ -10,6 +10,7 @@ public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import TauCeti.Analysis.InnerProductSpace.NormDet.Derivative
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The derivative of the Jacobian along a plane

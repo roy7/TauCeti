@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.GroupWithZero.Units.Fintype
 public import Mathlib.Topology.Covering.Quotient
-public import TauCeti.Analysis.Normed.Module.Ball.Action
+import TauCeti.Analysis.Normed.Module.Ball.Action
+public import Mathlib.Analysis.Normed.Module.Ball.Action
 
 /-!
 # The integer-unit action on real spheres

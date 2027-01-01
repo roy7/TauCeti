@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Prescription
-public import TauCeti.NumberTheory.LocalField.ProP.Inflation
-public import TauCeti.NumberTheory.LocalField.ProP.Rank
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Prescription
+import TauCeti.NumberTheory.LocalField.ProP.Inflation
+import TauCeti.NumberTheory.LocalField.ProP.Rank
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.CupForm
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.CupForm
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Orientation
+public import Mathlib.NumberTheory.Padics.ValuativeRel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Local maximal pro-`p` Galois groups are Demushkin groups

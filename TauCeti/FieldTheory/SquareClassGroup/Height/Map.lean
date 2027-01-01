@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.SquareClassGroup.Height.Basic
-public import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+import TauCeti.RingTheory.DedekindDomain.PrimesAbove
 
 import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
 import Mathlib.RingTheory.DedekindDomain.AdicValuation.Ramification
 import TauCeti.RingTheory.RamificationInertia.AbsNorm
+public import Mathlib.RingTheory.RamificationInertia.Ramification
 
 /-!
 # The height of a square class under a finite extension

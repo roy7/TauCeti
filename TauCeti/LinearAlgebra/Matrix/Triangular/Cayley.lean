@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Matrix.Block
 public import TauCeti.Algebra.Ring.CayleyChart
 public import TauCeti.LinearAlgebra.Matrix.RaisesDegree
-public import TauCeti.LinearAlgebra.Matrix.Triangular
+import TauCeti.LinearAlgebra.Matrix.Triangular
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import TauCeti.Algebra.Algebra.NatCast
 

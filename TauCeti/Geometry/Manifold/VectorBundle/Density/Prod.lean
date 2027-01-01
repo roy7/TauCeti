@@ -14,6 +14,8 @@ import Mathlib.Geometry.Manifold.Algebra.Structures
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Prod.Basic
+import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Densities on product manifolds

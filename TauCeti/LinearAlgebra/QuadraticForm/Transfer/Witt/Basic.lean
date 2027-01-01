@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Class.Frobenius
+import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Class.Frobenius
 public import TauCeti.LinearAlgebra.QuadraticForm.Witt.BaseChange
+public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Class
+import TauCeti.GroupTheory.MonoidLocalization.GrothendieckGroup
 
 /-!
 # Scharlau transfer on Witt rings

@@ -7,10 +7,11 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Presentation
 public import TauCeti.RepresentationTheory.KLR.CentralScalars
-public import TauCeti.Algebra.Polynomial.Center
-public import TauCeti.Algebra.Polynomial.Eval.Pi
+import TauCeti.Algebra.Polynomial.Center
+import TauCeti.Algebra.Polynomial.Eval.Pi
 
 import Mathlib.Tactic.NoncommRing
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Invariant polynomial scalars in the quiver Hecke algebra

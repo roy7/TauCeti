@@ -13,6 +13,7 @@ public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Minuscule
 import TauCeti.GroupTheory.GroupAction.ConjAct
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
+import TauCeti.Algebra.Group.Subgroup.Map
 
 /-!
 # Parahoric representatives for a minuscule double coset

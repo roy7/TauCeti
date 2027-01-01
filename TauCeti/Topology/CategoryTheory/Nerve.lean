@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
-public import TauCeti.AlgebraicTopology.FatRealization.Skeleton
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
+import TauCeti.AlgebraicTopology.FatRealization.Skeleton
+public import TauCeti.AlgebraicTopology.FatRealization
+public import TauCeti.CategoryTheory.ComposableArrows.Basic
+public import Mathlib.Topology.Compactness.Paracompact
+public import Mathlib.AlgebraicTopology.SimplicialSet.Nerve
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The topological nerve of a category and its fat classifying space

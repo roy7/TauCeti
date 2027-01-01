@@ -8,7 +8,7 @@ module
 public import Mathlib.Geometry.Convex.ConvexSpace.Topology
 public import Mathlib.Topology.Algebra.Monoid.Defs
 public import Mathlib.Topology.Order.Compact
-public import TauCeti.Geometry.Convex.ConvexSpace.Defs
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
 import Mathlib.Topology.Algebra.Monoid
 
 /-!

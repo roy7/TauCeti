@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Topology.Algebra.Support
 public import Mathlib.Topology.UniformSpace.Equicontinuity
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 import Mathlib.Analysis.Normed.Group.Bounded
 import Mathlib.Topology.UniformSpace.HeineCantor
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Topology.UniformSpace.Equicontinuity.Prod
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Basic
 
 /-!
 # Hamiltonian vector fields of compactly supported families

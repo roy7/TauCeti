@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.IndependentSeries.ChaosMoments
-public import TauCeti.Probability.RandomSums.MomentBound.Complex
+import TauCeti.Probability.IndependentSeries.ChaosMoments
+import TauCeti.Probability.RandomSums.MomentBound.Complex
+public import TauCeti.Probability.IndependentSeries.PartialSum
+public import TauCeti.Probability.RandomSums.CoefficientLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Moment convergence of phase and circular Gaussian series

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.MeasureTheory.ApproximateTangentSpace
+import TauCeti.Geometry.MeasureTheory.ApproximateTangentSpace
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # Check: the blow-ups of a subspace

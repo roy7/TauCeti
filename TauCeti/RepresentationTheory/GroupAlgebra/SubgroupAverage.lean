@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.MonoidAlgebra.SubgroupCharSum.Projection
-public import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.RepresentationTheory.Stabilizer
 import TauCeti.GroupTheory.Index.Basic
+import TauCeti.Algebra.MonoidAlgebra.SubgroupCharSum.Mul
+public import Mathlib.RepresentationTheory.Invariants
 
 /-!
 # Splitting the invariants of nested finite subgroups

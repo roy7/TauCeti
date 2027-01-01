@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.ArrayLaw
-public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Infinite.Sampling
+import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Infinite.Sampling
 public import Mathlib.Probability.Kernel.Composition.MeasureComp
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Convex
 import TauCeti.Analysis.Convex.Extreme
+public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Infinite
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # Extreme exchangeable graph laws

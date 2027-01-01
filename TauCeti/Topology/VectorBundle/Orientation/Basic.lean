@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
-public import TauCeti.Topology.VectorBundle.Pullback
-public import TauCeti.LinearAlgebra.Orientation.Basic
+import TauCeti.Topology.VectorBundle.Pullback
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 import Mathlib.Topology.LocallyConstant.Basic
 import TauCeti.Analysis.Normed.Module.Orientation
 import TauCeti.Topology.VectorBundle.Trivialization
+public import Mathlib.Topology.VectorBundle.Constructions
+public import Mathlib.LinearAlgebra.Orientation
 
 /-!
 # Orientations of real vector bundles

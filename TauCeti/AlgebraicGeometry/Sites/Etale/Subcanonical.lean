@@ -8,7 +8,7 @@ module
 public import Mathlib.AlgebraicGeometry.Sites.Proetale
 public import Mathlib.CategoryTheory.Sites.Subcanonical
 public import Mathlib.CategoryTheory.Sites.SubcanonicalOver
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Basic
+import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Basic
 import TauCeti.AlgebraicGeometry.Sites.Etale.Localization
 import TauCeti.CategoryTheory.Sites.Subcanonical
 

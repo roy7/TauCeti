@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.GL2.Classification
+import TauCeti.RepresentationTheory.CharacterTable.GL2.Classification
 
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
 import Mathlib.FieldTheory.Finite.Extension
 -- Non-public: `AddChar.IsPrimitive.ne_one` shows that the canonical additive character is
 -- nontrivial, as the classification theorem needs.
 import TauCeti.NumberTheory.LegendreSymbol.AddCharacter
+import TauCeti.RepresentationTheory.CharacterTable.GL2.Boundary
+public import TauCeti.RepresentationTheory.CharacterTable.GL2.Linear
+public import TauCeti.RepresentationTheory.CharacterTable.GL2.Cuspidal.Basic
+import Mathlib.NumberTheory.LegendreSymbol.Complex
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugacy.Classes
+import Mathlib.RepresentationTheory.Maschke
 
 /-!
 # Degrees of the irreducible characters of `GL₂(𝔽_q)`

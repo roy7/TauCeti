@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.GaugeModuli.RelationModel.SO3.Basic
-public import TauCeti.Topology.Algebra.PointwiseTopology.Basic
+import TauCeti.Topology.Algebra.PointwiseTopology.Basic
 import TauCeti.Geometry.Symplectic.GaugeModuli.RelationModel.GenusOne
 import TauCeti.Geometry.Symplectic.GaugeModuli.RelationModel.Manifold
 import TauCeti.RepresentationTheory.SU2.Commutator
 import TauCeti.Topology.Algebra.Group.CommutatorProduct
 import TauCeti.Topology.Connected.Basic
 import TauCeti.Topology.Connected.Clopen
+import TauCeti.RepresentationTheory.SurfaceGroup.SpecialUnitary.GenusOne
+import TauCeti.Topology.Algebra.UnitaryGroup
 
 /-!
 # The twisted `SU(2)` relation set is connected

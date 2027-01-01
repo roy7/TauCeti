@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Section
+import TauCeti.Geometry.Manifold.Riemannian.Section
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.FiniteOrderTopology
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Topology
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Topology
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
 import TauCeti.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
 import TauCeti.Geometry.Manifold.ContMDiffMap.WeakWhitney.Open
+import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Chart and section topologies on smooth metrics

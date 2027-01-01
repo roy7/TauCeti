@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 public import Mathlib.LinearAlgebra.Projectivization.Collinear
-public import TauCeti.LinearAlgebra.Projectivization.Basic
+import TauCeti.LinearAlgebra.Projectivization.Basic
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import Mathlib.LinearAlgebra.Projectivization.Independence

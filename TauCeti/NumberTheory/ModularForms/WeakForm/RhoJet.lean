@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ModularForms.Derivative
-public import TauCeti.NumberTheory.ModularForms.WeakForm.EllipticPoints
+import TauCeti.NumberTheory.ModularForms.WeakForm.EllipticPoints
 public import TauCeti.NumberTheory.ModularForms.WeakForm.Basic
+import TauCeti.NumberTheory.ModularForms.EllipticPoints
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # First jets of weak modular forms at `ρ`

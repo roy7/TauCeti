@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.ProP
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.EmbeddingProblem
-public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Extension
+import TauCeti.Topology.Algebra.Group.Profinite.Free.EmbeddingProblem
+import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Extension
+import TauCeti.Topology.Algebra.GroupExtension.Splitting
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Extension
+public import Mathlib.GroupTheory.GroupExtension.Defs
 
 /-!
 # Extensions of a free pro-`p` group split

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.AdicRing.Basic
-public import TauCeti.RingTheory.Huber.Padic.Basic
+import TauCeti.RingTheory.Huber.Padic.Basic
+public import Mathlib.NumberTheory.Padics.PadicIntegers
 
 /-!
 # The `p`-adic integers as a complete adic ring

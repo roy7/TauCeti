@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.SplitWeyl
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Weyl element of one floor of the split unitary group

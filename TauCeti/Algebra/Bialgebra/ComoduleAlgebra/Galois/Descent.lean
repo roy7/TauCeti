@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.BaseChange
-public import TauCeti.RepresentationTheory.GaloisDescent.FixedSubalgebra
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.BaseChange
+import TauCeti.RepresentationTheory.GaloisDescent.FixedSubalgebra
+public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Galois.Basic
+public import Mathlib.FieldTheory.Galois.Basic
 
 /-!
 # Galois descent of the Galois property of a comodule algebra

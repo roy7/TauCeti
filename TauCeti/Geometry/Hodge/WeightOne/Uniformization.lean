@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Hodge.WeightOne.Cohomological
+import TauCeti.Geometry.Hodge.WeightOne.Cohomological
 public import TauCeti.Geometry.Hodge.WeightOne.ComplexTorus
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Uniformization
 

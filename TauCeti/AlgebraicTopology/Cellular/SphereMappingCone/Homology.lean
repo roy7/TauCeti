@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.HomologyOfDEqZero
-public import TauCeti.AlgebraicTopology.Cellular.EdgeIncidence
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Singular
-public import TauCeti.AlgebraicTopology.Cellular.Lacunary
-public import TauCeti.AlgebraicTopology.Cellular.Naturality
-public import TauCeti.AlgebraicTopology.Cellular.SphereMappingCone.Coordinates
-public import TauCeti.LinearAlgebra.LinearMap.Ker
-public import TauCeti.LinearAlgebra.LinearMap.Range
+import TauCeti.Algebra.Homology.ModuleCat.HomologyOfDEqZero
+import TauCeti.AlgebraicTopology.Cellular.EdgeIncidence
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Singular
+import TauCeti.AlgebraicTopology.Cellular.Lacunary
+import TauCeti.AlgebraicTopology.Cellular.Naturality
+import TauCeti.AlgebraicTopology.Cellular.SphereMappingCone.Coordinates
+import TauCeti.LinearAlgebra.LinearMap.Ker
+import TauCeti.LinearAlgebra.LinearMap.Range
 public import Mathlib.Data.ZMod.QuotientRing
+public import TauCeti.Topology.CWComplex.Classical.Sphere.MappingCone
+public import TauCeti.AlgebraicTopology.Cellular.Incidence
+public import TauCeti.AlgebraicTopology.Cellular.Map
+public import TauCeti.AlgebraicTopology.Cellular.Comparison
 
 /-!
 # The singular homology of `Sⁿ⁺¹ ∪_f Dᵏ⁺¹`, including Moore spaces

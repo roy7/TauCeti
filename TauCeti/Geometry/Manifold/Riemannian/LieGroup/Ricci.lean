@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.InvariantForm.Positive
-public import TauCeti.Geometry.Manifold.Riemannian.LieGroup.BiInvariant
+import TauCeti.Algebra.Lie.InvariantForm.Positive
+import TauCeti.Geometry.Manifold.Riemannian.LieGroup.BiInvariant
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
 import TauCeti.Analysis.InnerProductSpace.Nondegenerate
 import TauCeti.Geometry.Manifold.IsManifold.Basic
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+public import Mathlib.Geometry.Manifold.GroupLieAlgebra
+public import TauCeti.Geometry.Lie.Basic
+public import Mathlib.Algebra.Lie.TraceForm
 
 /-!
 # The Ricci curvature of a bi-invariant metric

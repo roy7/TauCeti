@@ -17,6 +17,7 @@ import Mathlib.MeasureTheory.MeasurableSpace.Prod
 import TauCeti.Analysis.Bochner.Fourier.Convention
 import TauCeti.Analysis.CompletelyMonotone.Laplace.Kernel
 import TauCeti.Probability.Moments.LaplaceDeterminacy.Basic
+import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # Spatial slices of a measure on `ℝ≥0 × V`

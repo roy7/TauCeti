@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Bessel.Group
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Cayley
 import TauCeti.LinearAlgebra.Matrix.Triangular.Cayley
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Reduction of the unipotent group of the grades

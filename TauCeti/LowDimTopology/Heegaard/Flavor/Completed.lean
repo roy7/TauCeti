@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Monomial.CompletedHomology
+import TauCeti.Algebra.Module.GradedModule.Monomial.CompletedHomology
 public import TauCeti.LowDimTopology.Heegaard.Flavor.Tower
 import TauCeti.RingTheory.PowerSeries.Basic
+public import TauCeti.Algebra.Module.GradedModule.Monomial.PowerSeries
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The completed minus complex of a Heegaard diagram over `𝔽₂⟦U⟧`

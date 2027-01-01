@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGNerve.LeftMappingSpace.Precomposition
-public import TauCeti.AlgebraicTopology.DoldKan.SimplexChainMap.Comparison
+import TauCeti.AlgebraicTopology.DoldKan.SimplexChainMap.Comparison
 public import TauCeti.CategoryTheory.DG.Composition
+import TauCeti.AlgebraicTopology.SimplicialSet.ULift
 
 /-!
 # Composition on the Hom-complex models of dg-nerve mapping spaces

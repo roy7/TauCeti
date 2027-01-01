@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Lipschitz.OpenMap
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Lipschitz.Norm
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Closed
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Projection
-public import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Compact.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Lipschitz.OpenMap
+import TauCeti.Topology.Algebra.CliffordAlgebra.Lipschitz.Norm
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Closed
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Projection
+import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Compact.Basic
 public import Mathlib.Topology.Maps.Proper.CompactlyGenerated
 import Mathlib.Analysis.Normed.Field.ProperSpace
 import TauCeti.FieldTheory.SquareClassGroup.Multiplicative
@@ -17,6 +17,14 @@ import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Real
 import TauCeti.LinearAlgebra.QuadraticForm.Representation
 import TauCeti.Topology.Compactness.LocallyCompact
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Kernel
+import TauCeti.LinearAlgebra.CliffordAlgebra.CartanDieudonne
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpecialOrthogonal
+import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Closed
+public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Spin projection is proper over a local field

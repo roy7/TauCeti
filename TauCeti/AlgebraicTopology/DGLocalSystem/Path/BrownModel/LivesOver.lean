@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.TopCell
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.TopCell
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.SpectralSequence.TopColumn
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
-public import TauCeti.AlgebraicTopology.Singular.Fibration.TopCell
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
+import TauCeti.AlgebraicTopology.Singular.Fibration.TopCell
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LivesOver
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Fibration
+import TauCeti.Topology.PathSpace.Moore.Replacement.Equiv
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
+public import Mathlib.Topology.CWComplex.Classical.Basic
 
 /-!
 # Classes living over the fundamental class, read on Brown's twisted complex

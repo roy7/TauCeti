@@ -8,11 +8,12 @@ module
 public import Mathlib.LinearAlgebra.Dual.Defs
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 public import TauCeti.RingTheory.Iwasawa.PseudoIsomorphism
-public import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.RegularLocalRing.Basic
 
 import TauCeti.RingTheory.IntegralClosure.Reflexive
 import TauCeti.RingTheory.RegularLocalRing.DimensionTwo
 import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
+public import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # The reflexive hull up to pseudo-isomorphism

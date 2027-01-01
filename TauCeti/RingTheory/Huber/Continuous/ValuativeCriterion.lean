@@ -15,6 +15,8 @@ import TauCeti.RingTheory.Huber.RingOfDefinition
 import TauCeti.RingTheory.IntegralClosure.Quotient
 import TauCeti.RingTheory.Valuation.LocalSubring
 import TauCeti.RingTheory.Valuation.RestrictToConvex
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The valuative criterion for integrality, by continuous valuations

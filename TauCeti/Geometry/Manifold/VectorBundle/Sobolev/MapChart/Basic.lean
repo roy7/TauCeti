@@ -12,6 +12,7 @@ import TauCeti.Data.Bundle.PartialEquiv
 import TauCeti.Geometry.Manifold.Sobolev.Map.ChainRule
 import TauCeti.Geometry.Manifold.Sobolev.Map.Prod
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SobolevMap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Charts of spaces of Sobolev maps from fibrewise charts

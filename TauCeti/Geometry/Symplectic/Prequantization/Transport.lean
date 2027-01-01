@@ -7,12 +7,15 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 public import TauCeti.Geometry.Manifold.DifferentialForm.AddCircle
-public import TauCeti.Geometry.Manifold.SmoothSingular.Stokes
+import TauCeti.Geometry.Manifold.SmoothSingular.Stokes
 public import TauCeti.Geometry.Symplectic.Prequantization.Exact
 import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import TauCeti.Analysis.ODE.ScalarLinear
+public import TauCeti.Geometry.Manifold.SmoothSingular.Chains
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Parallel transport on the exact prequantum line

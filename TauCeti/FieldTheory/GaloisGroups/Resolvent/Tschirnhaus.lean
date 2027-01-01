@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Label
-public import TauCeti.FieldTheory.GaloisGroups.Tschirnhaus
+import TauCeti.FieldTheory.GaloisGroups.Resolvent.Label
+import TauCeti.FieldTheory.GaloisGroups.Tschirnhaus
+import TauCeti.FieldTheory.GaloisGroups.Resolvent.Root
+public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Spec
+public import TauCeti.FieldTheory.GaloisGroups.Label
+import TauCeti.FieldTheory.GaloisGroups.Degree
+public import TauCeti.RingTheory.Polynomial.Tschirnhaus
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Resolvents of a Tschirnhaus transform

@@ -20,7 +20,7 @@ public import Mathlib.RingTheory.SimpleRing.Defs
 public import TauCeti.Algebra.CentralSimple.Bimodule
 public import TauCeti.Algebra.CentralSimple.Degree
 -- `AdjoinRoot` occurs in the statements on the centralizer of a root of a quadratic polynomial.
-public import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.RingTheory.AdjoinRoot.Basic
 -- Non-public: used only inside proofs. The endomorphism algebra of a module over a simple Artinian
 -- ring and finiteness of a tensor product supply two of the three inputs of the first two theorems
 -- (the third, simplicity of a tensor product, comes with the `Degree` import above), and no
@@ -46,6 +46,8 @@ import TauCeti.Algebra.Algebra.Subalgebra.Centralizer
 import TauCeti.Algebra.Algebra.Tower
 import TauCeti.LinearAlgebra.TensorProduct.Basic
 import TauCeti.RingTheory.Semisimple.EndAlgebra
+import TauCeti.Algebra.CentralSimple.TensorProduct
+import Mathlib.RingTheory.FiniteLength
 
 /-!
 # The centralizer of a central simple subalgebra

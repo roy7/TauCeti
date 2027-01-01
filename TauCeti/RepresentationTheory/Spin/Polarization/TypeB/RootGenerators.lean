@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.Root.Generators
 public import TauCeti.RepresentationTheory.Spin.IntegralLattice
 public import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Realization
 
 /-!
 # The type-`B` root vectors as quadratic Clifford elements

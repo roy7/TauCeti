@@ -17,6 +17,7 @@ import TauCeti.Data.Nat.Cast.Order.Field
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 import TauCeti.NumberTheory.TsumDivisorsAntidiagonal
 import Mathlib.Analysis.Normed.Group.Tannery
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
 
 /-!
 # Weight-one Eisenstein series weighted by a function of residues

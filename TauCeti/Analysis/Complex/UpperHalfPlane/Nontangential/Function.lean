@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Bounds
+import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Bounds
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Function
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Nontangential maximal bounds for the Poisson integral of a function

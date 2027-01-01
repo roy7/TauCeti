@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Henselization.Map
-public import TauCeti.RingTheory.Henselian.Idempotent
-public import TauCeti.RingTheory.Henselian.Quotient
+import TauCeti.RingTheory.Henselian.Idempotent
+import TauCeti.RingTheory.Henselian.Quotient
 import TauCeti.RingTheory.Idempotents.Jacobson
+import TauCeti.RingTheory.Henselization.Henselian
+import TauCeti.RingTheory.Henselization.Lift
+import TauCeti.RingTheory.Henselization.Jacobson
+import TauCeti.RingTheory.Henselization.Residue
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Henselization along disjoint closed subsets

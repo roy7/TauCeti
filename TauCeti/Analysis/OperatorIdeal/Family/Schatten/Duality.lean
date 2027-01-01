@@ -11,6 +11,7 @@ import TauCeti.Analysis.OperatorIdeal.Family.Schatten.HilbertSchmidt
 import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Norming
 import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Block
 import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.HilbertSchmidt
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Trace duality of maps on Schatten classes

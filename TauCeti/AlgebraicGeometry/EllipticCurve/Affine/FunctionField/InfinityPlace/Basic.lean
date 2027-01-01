@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.RatFunc.Valuation
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Norm
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Norm
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GenericPoint.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
 
 /-!
 # The valuation at infinity on the function field of a Weierstrass curve

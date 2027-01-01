@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Bialgebra.MonoidAlgebra.GroupLike
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Abelian
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Abelian
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.GroupLikeLine
 public import TauCeti.CategoryTheory.Monoidal.CartanFamily
 import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
@@ -15,6 +15,10 @@ import TauCeti.Algebra.Coalgebra.Comodule.Finite.FiniteSemisimple
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Iso
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Simple
 import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Simple
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+import Mathlib.Topology.Sheaves.Init
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The characters of a diagonalizable group are a Cartan family

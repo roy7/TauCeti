@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.HeisenbergDatum
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
 import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.ProjectPlaces
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Annihilator
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Nondegeneracy of the adelic Heisenberg datum

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.NormBall
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.NormBall
 public import Mathlib.MeasureTheory.Integral.Pi
 import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
+import TauCeti.MeasureTheory.Group.NormBall
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Integrating decaying coefficients on translated unitary subgroups

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ordinary
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ordinary
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Geometric
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Descent
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Supersingular
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Frobenius descent of ordinary elliptic endomorphisms

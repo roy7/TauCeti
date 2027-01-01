@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.BacktrackRelator
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.BacktrackRelator
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.Grading
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.PathsInto
 
 /-!
 # The Koszul complex of a vertex module of a preprojective algebra

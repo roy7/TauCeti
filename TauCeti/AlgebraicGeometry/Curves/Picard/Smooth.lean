@@ -5,15 +5,24 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Picard.Thickening
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.FormallySmooth
+import TauCeti.AlgebraicGeometry.Curves.Picard.Thickening
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.FormallySmooth
 public import TauCeti.AlgebraicGeometry.PicardFunctor.ComponentTorsor.Basic
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.AtPoint
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidified.Sheaf
+import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.AtPoint
+import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidified.Sheaf
 import Mathlib.AlgebraicGeometry.Morphisms.LocalFlatDescent
 import TauCeti.AlgebraicGeometry.Curves.SeparablePoint
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
 import TauCeti.AlgebraicGeometry.PicardFunctor.ComponentTorsor.BaseChange
+public import TauCeti.AlgebraicGeometry.Morphisms.FormallySmooth
+import TauCeti.AlgebraicGeometry.Curves.Smooth.Basic
+public import TauCeti.AlgebraicGeometry.Curves.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Infinitesimal lifting for the Picard scheme of a curve

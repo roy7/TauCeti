@@ -7,11 +7,13 @@ module
 
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import TauCeti.Analysis.Holder.Inclusion
-public import TauCeti.Analysis.Holder.OpenSet.Zero
+import TauCeti.Analysis.Holder.OpenSet.Zero
 import TauCeti.Analysis.Holder.OpenSet.Closure
 import TauCeti.Analysis.Normed.Operator.Compact.Domination
 import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Topology.UniformSpace.UniformEmbedding
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 /-!
 # Compactness of the Hölder inclusions on open sets

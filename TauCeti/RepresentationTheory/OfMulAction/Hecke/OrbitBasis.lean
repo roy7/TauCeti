@@ -6,6 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.RepresentationTheory.OfMulAction.Hecke.Map
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 
 /-!
 # Orbit coordinates for permutation Hecke algebras

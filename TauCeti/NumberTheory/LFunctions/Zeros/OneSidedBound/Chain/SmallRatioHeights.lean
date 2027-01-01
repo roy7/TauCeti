@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.QuotientTurnRatios
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.CriticalPair.SmallRatios
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Heights of the inverse quotient and turn ratio products

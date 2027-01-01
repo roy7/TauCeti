@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Tower
+import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Tower
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Simple
 
 /-!

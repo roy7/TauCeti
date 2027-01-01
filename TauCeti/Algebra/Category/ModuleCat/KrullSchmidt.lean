@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Biproducts
+import TauCeti.Algebra.Category.ModuleCat.Biproducts
 public import TauCeti.Algebra.Category.ModuleCat.FiniteLength.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Indecomposable
-public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.FullSubcategory
-public import TauCeti.RingTheory.KrullSchmidt.DirectSum
+import TauCeti.Algebra.Category.ModuleCat.Indecomposable
+import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.FullSubcategory
+import TauCeti.RingTheory.KrullSchmidt.DirectSum
+public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Basic
+public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import TauCeti.CategoryTheory.ObjectProperty.Retract
 
 /-!
 # The Krull-Schmidt theorem for biproducts in `ModuleCat`

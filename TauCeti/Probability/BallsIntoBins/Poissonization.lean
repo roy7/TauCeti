@@ -9,9 +9,10 @@ public import Mathlib.Probability.Distributions.Poisson.Basic
 public import TauCeti.Combinatorics.Optimization.ListSchedule
 public import TauCeti.Geometry.Convex.ConvexSpace.NNReal
 public import TauCeti.Probability.Distributions.Multinomial.Basic
-public import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.Probability.Distributions.Categorical.Uniform
 import TauCeti.Probability.Distributions.Multinomial.Sampling
+import TauCeti.Probability.Distributions.Multinomial.Poisson
 
 /-!
 # Poissonization of the loads of balls in bins

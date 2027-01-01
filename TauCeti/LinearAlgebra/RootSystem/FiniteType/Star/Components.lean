@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.BranchComponents
+import TauCeti.Combinatorics.SimpleGraph.BranchComponents
 public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
 
 /-!

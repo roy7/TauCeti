@@ -22,6 +22,7 @@ import TauCeti.Dynamics.Ergodic.MeasureEntropy.WeightedCoverCount
 import TauCeti.InformationTheory.PartitionEntropy.Finite
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.MeasureTheory.Measure.Regular
+import TauCeti.MeasureTheory.MeasurableSpace.Sum
 
 /-!
 # Entropy plus mean potential is bounded by topological pressure

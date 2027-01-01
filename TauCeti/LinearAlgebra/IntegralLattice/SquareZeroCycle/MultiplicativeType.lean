@@ -6,13 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Algebraic.Surface.RayCycle
-public import TauCeti.LinearAlgebra.BilinearForm.OrderedForm
+import TauCeti.LinearAlgebra.BilinearForm.OrderedForm
 public import TauCeti.LinearAlgebra.IntegralLattice.OrderedForm
-public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.NormShell
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.NormShell
 public import TauCeti.LinearAlgebra.IntegralLattice.RadicalQuotient
 public import TauCeti.LinearAlgebra.IntegralLattice.RankOne.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.Dynkin
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.Roots
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.Roots
 public import TauCeti.LinearAlgebra.Matrix.Determinant.FinTwo
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.Order.Star.Rat
@@ -22,8 +22,12 @@ import TauCeti.LinearAlgebra.BilinearForm.LinearIndependent
 import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
 import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Gram
 import TauCeti.LinearAlgebra.IntegralLattice.PosDef.RepresentationNumber
-import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
+public import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
 import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.SimplyLaced
+import TauCeti.LinearAlgebra.Matrix.Cartan.Classical
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Lattices of the ten multiplicative affine boundary types

@@ -6,9 +6,12 @@ Authors: Codex
 module
 
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
-public import TauCeti.Algebra.Bialgebra.GroupLike.Evaluation
-public import TauCeti.Algebra.Bialgebra.MonoidAlgebra.BaseChange
-public import TauCeti.Algebra.Bialgebra.MonoidAlgebra.GroupLike
+import TauCeti.Algebra.Bialgebra.GroupLike.Evaluation
+import TauCeti.Algebra.Bialgebra.MonoidAlgebra.BaseChange
+import TauCeti.Algebra.Bialgebra.MonoidAlgebra.GroupLike
+public import TauCeti.Algebra.Bialgebra.GroupLike.Map
+public import Mathlib.RingTheory.Bialgebra.TensorProduct
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Scalar extension of characters of a split bialgebra

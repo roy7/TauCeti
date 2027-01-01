@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UnitDisc.Basic
+import TauCeti.Analysis.Complex.UnitDisc.Basic
 public import TauCeti.Analysis.Normed.Module.Ball.Retraction
 public import Mathlib.Topology.ContinuousMap.Basic
+public import Mathlib.Analysis.Complex.UnitDisc.Basic
 
 /-!
 # The radial retraction of the plane into the open unit disc

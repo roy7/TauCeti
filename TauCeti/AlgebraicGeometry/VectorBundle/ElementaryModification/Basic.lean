@@ -9,8 +9,8 @@ public import Mathlib.AlgebraicGeometry.Morphisms.Preimmersion
 public import Mathlib.AlgebraicGeometry.Morphisms.Separated
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.BicartesianSq
 public import TauCeti.AlgebraicGeometry.BaseChangeSection
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Sequence
-public import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+import TauCeti.AlgebraicGeometry.IdealSheaf.Sequence
+import TauCeti.AlgebraicGeometry.LineBundle.Pullback
 public import TauCeti.AlgebraicGeometry.Modules.Stalk
 public import TauCeti.AlgebraicGeometry.VectorBundle.OpenHom
 import Mathlib.Algebra.Category.Grp.Zero
@@ -27,6 +27,10 @@ import TauCeti.AlgebraicGeometry.Modules.Stalk.Pushforward
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.VectorBundle.FreeLocus
 import TauCeti.AlgebraicGeometry.VectorBundle.ShortExact
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Module
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
+import Mathlib.AlgebraicGeometry.Morphisms.Finite
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 
 /-!
 # Elementary modifications along a morphism

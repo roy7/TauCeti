@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.MilnorK.Residue
 import TauCeti.Data.DFinsupp.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Finite support of the residues and the total residue of Milnor K-theory

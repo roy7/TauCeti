@@ -12,7 +12,7 @@ public import Mathlib.Basic.Real.Basic
 public import Mathlib.Order.WellQuasiOrder
 import Mathlib.Algebra.Order.Ring.Abs
 import Mathlib.Data.Int.GCD
-import Mathlib.LinearAlgebra.Matrix.ToLin
+public import Mathlib.LinearAlgebra.Matrix.ToLin
 import Mathlib.RingTheory.Coprime.Lemmas
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Linarith

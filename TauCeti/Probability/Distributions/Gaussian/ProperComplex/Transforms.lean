@@ -6,9 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
-public import TauCeti.Probability.Distributions.Gaussian.Transforms
-public import TauCeti.LinearAlgebra.Matrix.PosSemidef
+import TauCeti.Probability.Distributions.Gaussian.Transforms
+import TauCeti.LinearAlgebra.Matrix.PosSemidef
 import TauCeti.Probability.Distributions.Gaussian.Moments
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Real projections of proper complex Gaussian laws

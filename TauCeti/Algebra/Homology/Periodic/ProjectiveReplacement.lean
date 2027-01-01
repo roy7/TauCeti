@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologicalComplex.Projective.Replacement
-public import TauCeti.Algebra.Homology.Periodic.GlobalDimension
+import TauCeti.Algebra.Homology.HomologicalComplex.Projective.Replacement
+import TauCeti.Algebra.Homology.Periodic.GlobalDimension
+public import TauCeti.Algebra.Homology.Periodic.Derived
+public import Mathlib.CategoryTheory.ObjectProperty.Orthogonal
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
 /-!
 # Periodic complexes of projectives model the periodic derived category

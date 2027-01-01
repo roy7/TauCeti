@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Graded.RestrictScalars
-public import TauCeti.Algebra.PositiveDegrees.RestrictScalars
-public import TauCeti.Analysis.Convex.Polyhedron.Rational.Map
+import TauCeti.Algebra.Lie.Graded.RestrictScalars
+import TauCeti.Algebra.PositiveDegrees.RestrictScalars
+import TauCeti.Analysis.Convex.Polyhedron.Rational.Map
 public import TauCeti.Analysis.Convex.Recession.Basic
-public import TauCeti.Geometry.ScatteringDiagram.WallSpace.Group
+import TauCeti.Geometry.ScatteringDiagram.WallSpace.Group
 public import TauCeti.Geometry.ScatteringDiagram.WallSpace.RestrictScalars
 import Mathlib.Algebra.Module.LinearMap.DivisionRing
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.LinearAlgebra.AffineSpace.Span
+public import TauCeti.Analysis.Convex.Polyhedron.Rational.Basic
 
 /-!
 # Directed affine walls

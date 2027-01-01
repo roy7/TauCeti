@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Smooth.Basic
-public import TauCeti.Topology.LocallyConstant.Compact
-public import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.Topology.LocallyConstant.Compact
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 public import Mathlib.Topology.LocallyConstant.Algebra
 import TauCeti.GroupTheory.Coset.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The translation representation on locally constant functions

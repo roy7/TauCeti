@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Two
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 public import Mathlib.Analysis.Complex.Basic
 -- Non-public: the path-connectedness of `ℂˣ`, the non-simple-connectedness of `ℂˣ`, and the
@@ -15,6 +15,7 @@ import Mathlib.Analysis.Complex.Convex
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.AlgebraicTopology.FundamentalGroup.PuncturedStarConvex
 import TauCeti.LinearAlgebra.QuadraticForm.SepClosed
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
 
 /-!
 # The two-dimensional Spin group as a multiplicative group

@@ -11,6 +11,12 @@ import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Corner.Equations
 import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Face.Breaks
 import TauCeti.Topology.Compactness.Compact
+import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Face.Basic
+import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Boundary.Basic
+import TauCeti.Geometry.Manifold.Morse.Stable.LevelSlice
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The trajectory spaces are manifolds with corners

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Valuation.PeriodTruncation.Solutions
-public import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.FieldTheory.Galois.FixedField
 import TauCeti.FieldTheory.IntermediateField.NormalSubfield.Basic
+public import Mathlib.RingTheory.IsGaloisGroup.Defs
+public import Mathlib.FieldTheory.Galois.Basic
 
 /-!
 # Descent of exact period solutions

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Mackey.Endomorphism
+import TauCeti.RepresentationTheory.Induction.Mackey.Endomorphism
 import TauCeti.CategoryTheory.Simple.Endomorphism
+public import TauCeti.RepresentationTheory.Induction.Mackey.Irreducible
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Mackey sufficiency over arbitrary fields

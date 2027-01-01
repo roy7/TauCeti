@@ -5,9 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.NoncentralT.Moments
+import TauCeti.Probability.Distributions.NoncentralT.Moments
 public import Mathlib.Probability.Moments.IntegrableExpMul
 import TauCeti.Probability.Distributions.Gaussian.PolynomialMemLp
+public import TauCeti.Probability.Distributions.NoncentralT.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Exponential integrability of noncentral t laws

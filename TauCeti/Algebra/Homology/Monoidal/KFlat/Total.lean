@@ -9,6 +9,10 @@ public import TauCeti.Algebra.Homology.Monoidal.KFlat.Basic
 public import TauCeti.CategoryTheory.Limits.Constructions.Countable
 import TauCeti.Algebra.Homology.TotalComplex.ObjectProperty
 import TauCeti.Algebra.Homology.TotalComplex.SingleRow
+import TauCeti.Algebra.Homology.TotalComplex.Colimit
+public import TauCeti.Algebra.Homology.TotalComplex.AcyclicAssembly
+import TauCeti.Algebra.Homology.Embedding.StupidTrunc
+public import Mathlib.Algebra.Homology.Embedding.CochainComplex
 
 /-!
 # K-flatness of direct-sum total complexes

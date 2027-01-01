@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.NSmul
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.PrimaryReduction
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Cokernel
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.NSmul
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.PrimaryReduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Cokernel
 public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Depth
 
 import TauCeti.Algebra.Group.Primary.Card
@@ -21,6 +21,10 @@ import TauCeti.GroupTheory.Index.Map
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.LeadingTerm
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Separability
 import TauCeti.Algebra.Order.GroupWithZero.WithZeroInt
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.InvariantDifferential
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Differential
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The local cokernel of an isogeny at a finite place

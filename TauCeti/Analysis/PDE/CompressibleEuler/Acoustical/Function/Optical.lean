@@ -7,8 +7,13 @@ module
 
 public import TauCeti.Analysis.PDE.CompressibleEuler.Acoustical.Function.Frame
 public import TauCeti.Geometry.Manifold.Lorentzian.Acoustical.Minkowski
-public import TauCeti.Geometry.Manifold.Lorentzian.Null.Generator.Basic
+import TauCeti.Geometry.Manifold.Lorentzian.Null.Generator.Basic
 import TauCeti.Analysis.Calculus.MeanValue
+public import TauCeti.Geometry.Manifold.Lorentzian.Null.OpticalFunction
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Pregeodesic
+public import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Acoustical functions are optical functions, and their levels are sound-null hypersurfaces

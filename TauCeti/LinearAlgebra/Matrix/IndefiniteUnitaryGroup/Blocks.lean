@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
 import TauCeti.Algebra.Star.Pi
 import TauCeti.LinearAlgebra.Matrix.OneSubVecMulVec
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Block
+import TauCeti.Algebra.Lie.Orthogonal.Basic
 
 /-!
 # Block identities for the indefinite unitary group

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.Complex.IrregularSingularity.Parameters
+import TauCeti.Analysis.ODE.Complex.IrregularSingularity.Parameters
 public import TauCeti.Analysis.Analytic.TaylorSeries
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.RingTheory.LocalRing.Defs
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
 import TauCeti.Algebra.Algebra.Hom
 import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
+public import TauCeti.Analysis.ODE.Complex.IrregularSingularity.NormalForm
 
 /-!
 # Formal normal forms of holomorphic families of systems

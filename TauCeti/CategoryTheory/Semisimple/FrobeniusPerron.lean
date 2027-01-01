@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Semisimple.Rigid
-public import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Character
+import TauCeti.CategoryTheory.Semisimple.Rigid
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Character
+public import TauCeti.CategoryTheory.Semisimple.GrothendieckRing
+import TauCeti.CategoryTheory.Semisimple.Finrank
+import TauCeti.LinearAlgebra.Eigenspace.Matrix
+public import Mathlib.Analysis.Normed.Algebra.Spectrum
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
+public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
+import TauCeti.LinearAlgebra.Basis.Basic
 
 /-!
 # The Frobenius–Perron character and dimension of a fusion category

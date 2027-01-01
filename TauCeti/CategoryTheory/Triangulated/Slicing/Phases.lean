@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Triangulated.Slicing.Filtration
+import TauCeti.CategoryTheory.Triangulated.Slicing.Filtration
 public import Mathlib.Algebra.Order.Archimedean.Real.Basic
+public import TauCeti.CategoryTheory.Triangulated.Slicing.Basic
 
 /-!
 # The extreme phases of an object of a slicing

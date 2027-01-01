@@ -6,12 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
-public import TauCeti.Analysis.Bochner.Herglotz
-public import TauCeti.Analysis.InnerProductSpace.LinearIsometry.Pow
+import TauCeti.Analysis.Bochner.Herglotz
+import TauCeti.Analysis.InnerProductSpace.LinearIsometry.Pow
 public import TauCeti.Analysis.Normed.Operator.LinearIsometry.Eigenspace
-public import TauCeti.Analysis.Normed.Operator.LinearIsometry.Pow
+import TauCeti.Analysis.Normed.Operator.LinearIsometry.Pow
 import TauCeti.Analysis.InnerProductSpace.MeanErgodic.Atoms
 import TauCeti.MeasureTheory.Group.Circle
+public import TauCeti.Analysis.PositiveDefinite.AddGroup
+public import Mathlib.MeasureTheory.Group.Circle
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Spectral measures of a linear isometry

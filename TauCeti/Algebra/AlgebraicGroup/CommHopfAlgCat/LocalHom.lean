@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 import TauCeti.Algebra.AlgebraicGroup.FaithfullyFlatDescent
 import TauCeti.RingTheory.Flat.FaithfullyFlat.Algebra
+public import Mathlib.Algebra.Category.CommHopfAlgCat
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+import TauCeti.Algebra.Coalgebra.Convolution
 
 /-!
 # Homomorphisms of affine groups given locally for the faithfully flat topology

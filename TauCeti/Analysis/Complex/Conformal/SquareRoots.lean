@@ -10,6 +10,7 @@ public import Mathlib.Analysis.Calculus.FDeriv.Defs
 public import Mathlib.Analysis.Complex.Basic
 import TauCeti.Analysis.Complex.BranchLogRoot
 import TauCeti.Analysis.Complex.Conformal.Inverse.Function
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Domains with holomorphic square roots

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Cyclic.Two
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.PGroup
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.LatticeDefect.Basic
+import TauCeti.RepresentationTheory.Cyclic.Two
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.PGroup
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.LatticeDefect.Basic
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Reduction
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Ring
+public import TauCeti.Algebra.MonoidAlgebra.CyclicTwo
+public import TauCeti.RepresentationTheory.LinearCharacter.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Two rationally isomorphic lattices with nonisomorphic reductions

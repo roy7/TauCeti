@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Analysis.Normed.Algebra.MatrixExponential
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
-public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 public import TauCeti.RepresentationTheory.ClassicalGroups.GL2Coefficient
-public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Decomposition
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Decomposition
 public import TauCeti.RepresentationTheory.GL2.CompactCayley
 import TauCeti.Analysis.Fourier.AddCircle
 import TauCeti.Analysis.Matrix.Exponential.Rotation
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.MatrixFinTwo.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Tensor
+import TauCeti.Algebra.GroupWithZero.Units.Basic
 
 /-!
 # Compact weights of representations of `GL₂(ℂ)`

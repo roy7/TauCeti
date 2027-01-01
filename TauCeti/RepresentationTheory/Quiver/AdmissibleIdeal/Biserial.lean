@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Radical.Vertex
-public import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Vertex
-public import TauCeti.RingTheory.Biserial.Idempotents
+import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Radical.Vertex
+import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Vertex
+import TauCeti.RingTheory.Biserial.Idempotents
+public import TauCeti.RingTheory.Biserial.Basic
+public import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Basic
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Testing biseriality at the vertices of a bound quiver

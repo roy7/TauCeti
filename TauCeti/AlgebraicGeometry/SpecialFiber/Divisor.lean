@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
 public import TauCeti.AlgebraicGeometry.SpecialFiber.Components
-public import TauCeti.AlgebraicGeometry.WeilDivisor.FiniteSum
+import TauCeti.AlgebraicGeometry.WeilDivisor.FiniteSum
 import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Order
 import TauCeti.RingTheory.LocalRing.Associated

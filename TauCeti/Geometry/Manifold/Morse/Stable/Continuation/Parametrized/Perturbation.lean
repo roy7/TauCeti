@@ -13,6 +13,10 @@ import TauCeti.Geometry.Manifold.Morse.PseudoGradient.SublevelSaturated
 import TauCeti.Geometry.Manifold.Morse.Stable.ParametrizedPair.Generic
 import TauCeti.Geometry.Manifold.SmoothApprox.Basic
 import TauCeti.Topology.Algebra.MulAction.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Perturbing a homotopy between maps of sublevels to a Morse–Smale homotopy

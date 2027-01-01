@@ -16,6 +16,8 @@ import TauCeti.Analysis.Polynomial.L1Norm
 import TauCeti.Analysis.Polynomial.SupNorm.Basic
 import TauCeti.FieldTheory.Minpoly.Primitive
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Norm
+import TauCeti.Algebra.Polynomial.Homogenize.Basic
+import Mathlib.Algebra.Ring.IsFormallyReal
 
 /-!
 # Mahler's exponent: Liouville's bound and Möbius invariance

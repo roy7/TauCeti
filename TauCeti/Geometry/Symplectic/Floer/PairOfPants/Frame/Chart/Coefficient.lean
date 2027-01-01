@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.CylindricalEnds
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Frame.Chart
+import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.CylindricalEnds
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Frame.Chart
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Frame
+public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.Frame.Chart
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The coefficients of the Floer equation in exponential charts along a pair of pants

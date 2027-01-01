@@ -7,11 +7,14 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.Prod
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization
-public import TauCeti.Analysis.Pseudodifferential.Quantization.ProductChart
+import TauCeti.Analysis.Pseudodifferential.Quantization.ProductChart
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.ConicLift
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Tensor
 public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.CutoffFrame
 import TauCeti.Algebra.GroupWithZero.Indicator
+import TauCeti.Analysis.Pseudodifferential.Quantization.Prod
+import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Chart operators of one factor of a product, read in product charts

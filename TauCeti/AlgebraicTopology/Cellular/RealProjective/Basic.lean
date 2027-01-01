@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.Regular
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Involution
+import TauCeti.AlgebraicTopology.Cellular.Regular
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Involution
 public import TauCeti.Topology.CWComplex.Classical.RealProjective.Basic
+import TauCeti.AlgebraicTopology.Cellular.LocalDegree
+public import TauCeti.AlgebraicTopology.Cellular.Incidence
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Sphere
+import TauCeti.Algebra.Category.ModuleCat.End
 
 /-!
 # The cellular differential of real projective space

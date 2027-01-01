@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.PrimeFactors.PolynomialValues
-public import TauCeti.NumberTheory.NumberField.RingOfIntegers.Reduction
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.Reduction
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.FieldTheory.SplittingField.Construction
 import Mathlib.RingTheory.Localization.Integral
 import TauCeti.RingTheory.Polynomial.Specialization
+public import Mathlib.NumberTheory.NumberField.Basic
 
 /-!
 # Common prime divisors of integer-valued polynomials

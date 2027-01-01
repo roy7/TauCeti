@@ -9,6 +9,7 @@ public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree
 public import Mathlib.Topology.LocallyConstant.Basic
 public import TauCeti.FieldTheory.Galois.IsProfiniteGaloisGroup
 import TauCeti.FieldTheory.GaloisCohomology.Hilbert90
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Hilbert 90 for a profinite Galois group

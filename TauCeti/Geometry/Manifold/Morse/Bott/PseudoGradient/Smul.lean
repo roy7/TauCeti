@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.Chart.Smul
+import TauCeti.Geometry.Manifold.Morse.Bott.Chart.Smul
 public import TauCeti.Geometry.Manifold.Morse.Bott.PseudoGradient
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Morse–Bott pseudo-gradients of a positive multiple of a function

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.Branch.Basis
-public import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.ArrowIdeal
-public import TauCeti.RingTheory.Ideal.Quotient.Operations
+import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.ArrowIdeal
+import TauCeti.RingTheory.Ideal.Quotient.Operations
 public import TauCeti.RingTheory.SimpleModule.Socle
 
 /-!

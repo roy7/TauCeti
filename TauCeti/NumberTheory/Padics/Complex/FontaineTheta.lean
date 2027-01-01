@@ -7,13 +7,16 @@ module
 
 public import TauCeti.NumberTheory.Padics.AlgebraicClosure.CoeffRing
 public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
-public import TauCeti.RingTheory.Perfectoid.Padic
+import TauCeti.RingTheory.Perfectoid.Padic
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
 public import TauCeti.RingTheory.WittVector.Tensor.Map
 
 import TauCeti.NumberTheory.Padics.Complex.FixedPoints
 import TauCeti.NumberTheory.Padics.Complex.PadicIntAlgebra
 import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.FieldTheory.Galois.IsometricAction
+public import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Fontaine's specialization map on `W(PreTilt 𝓞_ℂ_[p] p) ⊗[ℤ_[p]] O`

@@ -13,6 +13,7 @@ import TauCeti.Algebra.Group.TwistedPeriodic
 import TauCeti.Analysis.Convex.Sequence.LogConvex
 import TauCeti.Analysis.Normed.Group.TwistedDifference
 import TauCeti.Topology.MetricSpace.Ultra.Completion
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Vanishing of the cohomology of cyclic Frobenius modules of nonzero slope

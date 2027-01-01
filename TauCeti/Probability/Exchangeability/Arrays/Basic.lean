@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.PathLaw.Array
+import TauCeti.Probability.Process.PathLaw.Array
 public import TauCeti.Probability.Exchangeability.Family
-public import TauCeti.Probability.Exchangeability.FullyExchangeable
-public import TauCeti.Probability.Exchangeability.IID
+import TauCeti.Probability.Exchangeability.FullyExchangeable
+import TauCeti.Probability.Exchangeability.IID
+public import TauCeti.Probability.Process.Array
+public import Mathlib.Probability.IdentDistrib
 
 /-!
 # Exchangeable arrays

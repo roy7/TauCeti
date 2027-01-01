@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Deformation.PredeformationFunctor
-public import TauCeti.RingTheory.Deformation.Stabilizer
+import TauCeti.RingTheory.Deformation.Stabilizer
+public import TauCeti.RepresentationTheory.Matrix.Schur
+public import TauCeti.RingTheory.Deformation.Lift
 
 /-!
 # Schlessinger's conditions for the lifting and deformation functors

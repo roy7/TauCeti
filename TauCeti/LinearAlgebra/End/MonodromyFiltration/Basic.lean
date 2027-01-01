@@ -7,11 +7,12 @@ module
 
 public import Mathlib.RingTheory.Nilpotent.Exp
 public import TauCeti.LinearAlgebra.End.JordanChain.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Kernel
+import TauCeti.LinearAlgebra.TensorProduct.Kernel
 import TauCeti.Algebra.Module.Equiv.Basic
 import TauCeti.LinearAlgebra.End.Basic
 import TauCeti.LinearAlgebra.End.Exp
 import TauCeti.LinearAlgebra.End.Prod
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # The monodromy filtration of a nilpotent endomorphism

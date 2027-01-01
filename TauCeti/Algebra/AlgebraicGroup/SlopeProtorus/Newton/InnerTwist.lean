@@ -11,6 +11,9 @@ public import TauCeti.NumberTheory.LocalField.Unramified.Points
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Semilinear.Translation
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.SlopeSpace.Basic
 import TauCeti.LinearAlgebra.Submodule.EqOn
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.ScalarConjugation
+import TauCeti.Algebra.AlgebraicGroup.Product
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
 
 /-!
 # The Newton morphism under an inner twist

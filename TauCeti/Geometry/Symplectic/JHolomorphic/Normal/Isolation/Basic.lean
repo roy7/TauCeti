@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Incidence
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Isolation.Graph
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Isolation.Graph
 import TauCeti.Geometry.Manifold.Diffeomorph.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.WeakWhitney
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle.TubularNeighborhood
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Isolation of pseudoholomorphic curves through points

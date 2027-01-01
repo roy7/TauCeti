@@ -9,6 +9,8 @@ public import TauCeti.InformationTheory.Coding.Hexacode.Basic
 public import TauCeti.InformationTheory.Coding.Weight.Enumerator
 
 import Mathlib.Tactic.FinCases
+import TauCeti.FieldTheory.Finite.Four
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Hexacode weights

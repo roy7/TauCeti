@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Laurent.Basic
 
 import Mathlib.RingTheory.Ideal.Prod
 import Mathlib.Tactic.LinearCombination
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Diagonal
 
 /-!
 # The two-piece Laurent cover

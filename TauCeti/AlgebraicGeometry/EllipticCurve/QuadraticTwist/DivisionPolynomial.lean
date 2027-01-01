@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Basic
 import TauCeti.NumberTheory.EllipticDivisibilitySequence.Scaling
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The division polynomials of a quadratic twist

@@ -8,13 +8,18 @@ module
 public import TauCeti.Algebra.Module.Torsion.Snake
 public import TauCeti.RepresentationTheory.Cyclic.Affine
 public import TauCeti.RepresentationTheory.Cyclic.Restriction
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestriction
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestriction
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
 import Mathlib.Tactic.Abel
 import TauCeti.Data.ZMod.Torsion
 import TauCeti.LinearAlgebra.Exact
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
+public import Mathlib.RepresentationTheory.Coinduced
+public import TauCeti.Data.ZMod.MonoidHomEquiv
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Group cohomology of the cyclic representation of an automorphism of finite order

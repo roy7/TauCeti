@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ShortComplex.Opposite
+import TauCeti.Algebra.Homology.ShortComplex.Opposite
 public import TauCeti.CategoryTheory.Exact.Abelian
-public import TauCeti.CategoryTheory.Exact.Opposite
+import TauCeti.CategoryTheory.Exact.Opposite
 public import TauCeti.CategoryTheory.Exact.Split
 public import TauCeti.CategoryTheory.Preadditive.AdditiveFunctor.Basic
 public import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor

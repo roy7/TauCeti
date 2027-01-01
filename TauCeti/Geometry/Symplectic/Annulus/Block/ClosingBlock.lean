@@ -7,10 +7,13 @@ module
 
 public import Mathlib.Topology.Homotopy.HomotopyGroup
 public import TauCeti.AlgebraicTopology.AlexanderSpanier.Circle
-public import TauCeti.AlgebraicTopology.AlexanderSpanier.Cube
+import TauCeti.AlgebraicTopology.AlexanderSpanier.Cube
 public import TauCeti.Geometry.Symplectic.Annulus.Block
-public import TauCeti.Geometry.Symplectic.Annulus.Block.Face
+import TauCeti.Geometry.Symplectic.Annulus.Block.Face
 public import TauCeti.Geometry.Symplectic.Annulus.PairDeformation
+public import TauCeti.AlgebraicTopology.AlexanderSpanier.Cup.Relative
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The block of configurations is the closing block of broken orbits

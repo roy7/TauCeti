@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Tower.Basic
+import TauCeti.Algebra.Category.ModuleCat.Tower.Basic
 public import TauCeti.RingTheory.Prismatic.Transversal
 
 /-!

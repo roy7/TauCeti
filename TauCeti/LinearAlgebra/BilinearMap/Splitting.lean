@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.LinearMap.Comp
+import TauCeti.LinearAlgebra.LinearMap.Comp
+public import Mathlib.LinearAlgebra.BilinearMap
 
 /-!
 # Maps compatible with a perfect pairing are split injections

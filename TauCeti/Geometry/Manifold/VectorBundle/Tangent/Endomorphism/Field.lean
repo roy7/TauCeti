@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.CayleyChart
+import TauCeti.Analysis.Normed.Algebra.CayleyChart
 public import TauCeti.Analysis.Normed.Algebra.OfNormable
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Endomorphism
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Endomorphism
 public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Endomorphism.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.FixedLocus
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Complete
 import TauCeti.Geometry.Manifold.VectorBundle.Section.FiniteAtlas
+import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
+public import TauCeti.Algebra.Ring.CayleyChart
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Banach algebra of `C^k` tangent endomorphism fields

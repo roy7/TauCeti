@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Basic
-public import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Basic
+import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 /-!
 # Weak convergence in measure to a deterministic law

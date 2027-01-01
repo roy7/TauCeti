@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.BaseChange.Form.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.GSpin.CliffordGroup
+import TauCeti.LinearAlgebra.CliffordAlgebra.GSpin.CliffordGroup
 public import TauCeti.LinearAlgebra.CliffordAlgebra.GSpin.IsometryEquiv
 
 /-!

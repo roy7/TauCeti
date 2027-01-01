@@ -7,8 +7,10 @@ module
 
 public import TauCeti.FieldTheory.GaloisCohomology.Character
 public import TauCeti.FieldTheory.GaloisCohomology.Corestriction.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Identities
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Naturality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Identities
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Naturality
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.IndexTwoNorm
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.ConjugateSubgroups
 
 /-!
 # The Evens norm of a quadratic field extension

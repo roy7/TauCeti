@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Gonality.ConstantField
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Degree
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.TensorProduct
-public import TauCeti.FieldTheory.AlgebraicClosure
+import TauCeti.FieldTheory.FunctionField.Gonality.ConstantField
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Degree
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.TensorProduct
+import TauCeti.FieldTheory.AlgebraicClosure
+public import TauCeti.FieldTheory.FunctionField.Gonality.Basic
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+import TauCeti.FieldTheory.IntermediateField.Adjoin.Transcendental
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Gonality under extension of constants

@@ -10,7 +10,7 @@ public import Mathlib.RingTheory.LocalRing.Basic
 public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Defs
 public import Mathlib.RingTheory.Nilpotent.Basic
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
-import TauCeti.Algebra.Algebra.Frobenius.AdjoinRoot.Basic
+public import TauCeti.Algebra.Algebra.Frobenius.AdjoinRoot.Basic
 import TauCeti.Algebra.Polynomial.Div
 import TauCeti.RingTheory.AdjoinRoot.Basic
 

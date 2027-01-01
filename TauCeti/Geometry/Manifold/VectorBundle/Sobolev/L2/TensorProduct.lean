@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.TensorProduct
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.L2
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.L2
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+public import TauCeti.MeasureTheory.Function.LpSection.Dense
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Tensoring with `H⁰(M; V)` or with `L²(V, μ)`

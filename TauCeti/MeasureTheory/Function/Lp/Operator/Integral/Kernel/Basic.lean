@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.HilbertSchmidt
+import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.HilbertSchmidt
 import TauCeti.MeasureTheory.Measure.Prod.Diagonal
+public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.L2
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Integral operators of functions

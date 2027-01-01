@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.SchottkyDouble.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.ClosedCover
+import TauCeti.Geometry.Manifold.VectorBundle.Section.ClosedCover
 import TauCeti.Topology.Constructions.DoubleAlong.Separation
 
 /-!

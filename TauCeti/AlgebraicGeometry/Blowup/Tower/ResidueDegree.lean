@@ -10,6 +10,9 @@ public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import TauCeti.AlgebraicGeometry.Blowup.Tower.RegularPoint
 import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 import TauCeti.AlgebraicGeometry.RationalPoint.AlgClosed
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Residue degrees of the centres in a regular point blow-up tower

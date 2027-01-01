@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Twist.Descent
+import TauCeti.AlgebraicGeometry.EllipticCurve.Twist.Descent
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Twist.Cocycle
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Pointed twists and nonabelian Galois cohomology

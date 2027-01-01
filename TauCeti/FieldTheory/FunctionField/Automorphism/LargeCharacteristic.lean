@@ -10,6 +10,12 @@ public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
 import TauCeti.FieldTheory.FunctionField.Automorphism.HigherGenus
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Automorphism
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Genus.Basic
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.FieldTheory.IntermediateField.ScalarTower
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finiteness of automorphism groups in characteristic zero and in large characteristic

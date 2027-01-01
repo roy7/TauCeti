@@ -8,6 +8,7 @@ module
 public import TauCeti.Computability.SingleOracle.Primrec
 import Mathlib.Order.Filter.AtTopBot.Basic
 import Mathlib.Order.Filter.Finite
+import TauCeti.Computability.Primrec.FiniteSet
 
 /-!
 # Stage-bounded oracle evaluation

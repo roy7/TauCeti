@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.PrimitiveUntilt.Basic
+import TauCeti.RingTheory.Perfectoid.PrimitiveUntilt.Basic
 public import TauCeti.RingTheory.Perfectoid.PrimitiveUntilt.Map
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.Pair.Theta.Basic
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Tate
+import TauCeti.RingTheory.Huber.Pair.Uniform
+import TauCeti.Topology.Algebra.Ring.Subring
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The untilt of the tilt along the kernel of `θ`

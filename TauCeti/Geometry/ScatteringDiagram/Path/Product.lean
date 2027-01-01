@@ -6,9 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Events
-public import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Germ
+import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Germ
 public import TauCeti.Geometry.ScatteringDiagram.Path.Subdivision
-public import TauCeti.Data.Finset.NoncommProd
+import TauCeti.Data.Finset.NoncommProd
 public import Mathlib.Combinatorics.Quiver.Path.Weight
 import Mathlib.Analysis.Normed.Module.Convex
 import TauCeti.Analysis.Convex.Topology

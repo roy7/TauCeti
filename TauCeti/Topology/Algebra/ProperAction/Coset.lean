@@ -8,6 +8,7 @@ module
 public import Mathlib.Topology.Algebra.ProperAction.Basic
 import TauCeti.Topology.Algebra.Group.Cocompact
 import TauCeti.Topology.Algebra.GroupAction.Transitive
+import TauCeti.Topology.Algebra.GroupAction.Quotient
 
 /-!
 # The action of a topological group on the cosets of a compact subgroup

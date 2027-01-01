@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.MorseSmale.Fredholm
+import TauCeti.Analysis.Calculus.Morse.MorseSmale.Fredholm
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv
 import TauCeti.Analysis.Calculus.Morse.SumAddProd
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import TauCeti.Analysis.Calculus.Morse.MorseSmale.Basic
+import TauCeti.Analysis.Calculus.Morse.Stable
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.Calculus.Deriv.MeanValue
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A saddle connection on the upright torus and its removal by tilting

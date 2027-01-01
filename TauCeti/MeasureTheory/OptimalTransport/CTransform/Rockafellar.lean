@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.CTransform.CyclicalMonotonicity
-public import TauCeti.MeasureTheory.OptimalTransport.CTransform.Pairing
+import TauCeti.MeasureTheory.OptimalTransport.CTransform.CyclicalMonotonicity
+import TauCeti.MeasureTheory.OptimalTransport.CTransform.Pairing
+public import TauCeti.MeasureTheory.OptimalTransport.Cost.Pairing
+public import TauCeti.Analysis.Convex.Subdifferential.Basic
 
 /-!
 # Cyclically monotone sets are subdifferentials of convex functions

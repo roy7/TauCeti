@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.AuslanderReiten.Translate
-public import TauCeti.Algebra.Module.AuslanderReiten.ProjectiveSummand
-public import TauCeti.Algebra.Module.AuslanderReiten.FinitePresentation
-public import TauCeti.RingTheory.MatlisDuality.ArtinAlgebra
+import TauCeti.Algebra.Module.AuslanderReiten.ProjectiveSummand
+import TauCeti.Algebra.Module.AuslanderReiten.FinitePresentation
+import TauCeti.RingTheory.MatlisDuality.ArtinAlgebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Injectivity of the Auslander–Reiten translate

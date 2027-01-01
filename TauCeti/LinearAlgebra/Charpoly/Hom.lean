@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Charpoly.TensorProduct
-import Mathlib.LinearAlgebra.Contraction
+import TauCeti.LinearAlgebra.Charpoly.TensorProduct
+public import Mathlib.LinearAlgebra.Contraction
 import TauCeti.Data.Multiset.Bind
 import TauCeti.LinearAlgebra.Charpoly.Dual
 import TauCeti.LinearAlgebra.Charpoly.Inverse
 import TauCeti.LinearAlgebra.Charpoly.Roots
+public import Mathlib.LinearAlgebra.Charpoly.Basic
+public import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 
 /-!
 # Characteristic roots on a Hom space

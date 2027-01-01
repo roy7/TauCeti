@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Rational.QuaternionEight
-public import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.Induced
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.Rational.QuaternionEight
+import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.Induced
 public import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.InvolutionCount
-public import TauCeti.RepresentationTheory.FDRep.FrobeniusSchur
-public import TauCeti.RepresentationTheory.Induction.Mackey.Quaternion.Basic
+import TauCeti.RepresentationTheory.FDRep.FrobeniusSchur
+import TauCeti.RepresentationTheory.Induction.Mackey.Quaternion.Basic
+public import TauCeti.GroupTheory.SpecificGroups.Quaternion.Character
+public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+public import TauCeti.Algebra.Category.FGModuleCat.Rigid
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.FrobeniusSchur.Basic
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.Symmetric
+public import TauCeti.RepresentationTheory.LinearCharacter.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
 
 /-!
 # The Frobenius-Schur indicators of `Q₈`

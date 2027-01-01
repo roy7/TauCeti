@@ -11,6 +11,7 @@ import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.MeasureTheory.Measure.Decomposition.Lebesgue
 import TauCeti.MeasureTheory.OptimalTransport.Coupling
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Rényi entropy functional

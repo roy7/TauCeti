@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Label
+import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Label
 public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Trivialization
 import TauCeti.Analysis.Complex.Inner
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.TwistSign
+public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Weight
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # The twisted signs of the model operator of a unitary frame of an orbit

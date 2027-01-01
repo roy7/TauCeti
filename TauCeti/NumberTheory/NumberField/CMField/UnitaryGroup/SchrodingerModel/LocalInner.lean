@@ -15,6 +15,8 @@ import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.ProjectPlaces
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Projection
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.SchwartzBruhat.GeneralLinearGroup
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Haar.PiIntegralAdeles
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Local inner products in the Schrödinger model

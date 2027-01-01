@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.Finite.Basi
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.Infinite.Basic
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Topology.Algebra.Support
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CosetExpansion
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.CosetDecomposition
 
 /-!
 # Adelic Schwartz–Bruhat functions and their Fourier transform

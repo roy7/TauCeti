@@ -17,6 +17,7 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
 import TauCeti.NumericalAnalysis.BoundaryElement.DoubleLayer.Integrable
 import TauCeti.NumericalAnalysis.BoundaryElement.DoubleLayer.Jump
 import TauCeti.Topology.MetricSpace.Bounded
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The jump relation of the normal derivative of the single-layer potential

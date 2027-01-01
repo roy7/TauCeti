@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Topology.Order.Cadlag
 public import Mathlib.Topology.Instances.ENNReal.Lemmas
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.Real
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Real
 public import TauCeti.MeasureTheory.Constructions.Setoid
-public import TauCeti.Topology.Instances.Setoid
+import TauCeti.Topology.Instances.Setoid
 
 /-!
 # Separation matrices of refining partition paths

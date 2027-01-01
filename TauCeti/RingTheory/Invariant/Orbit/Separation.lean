@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Algebra.Subalgebra.Operations
-public import TauCeti.Algebra.Algebra.Pi
+import TauCeti.Algebra.Algebra.Pi
 import TauCeti.RingTheory.Invariant.Basic
 
 /-!

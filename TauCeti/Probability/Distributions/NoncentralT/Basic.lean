@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.NoncentralChiSquared.Gaussian
+import TauCeti.Probability.Distributions.NoncentralChiSquared.Gaussian
 public import TauCeti.Probability.Distributions.NoncentralF.Basic
-public import TauCeti.Probability.Distributions.StudentT.ChiSquared
-public import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
+import TauCeti.Probability.Distributions.StudentT.ChiSquared
+import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
 import TauCeti.MeasureTheory.Measure.Measurability
+public import TauCeti.Probability.Distributions.StudentT.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Noncentral t laws

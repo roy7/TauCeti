@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.ResidueField.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.ResidueField.Basic
 import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.VerticalGeneralization
 import TauCeti.RingTheory.Valuation.Composite.Basic
 import TauCeti.RingTheory.Valuation.ValuationSubring
+public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.Basic
 
 /-!
 # Points of the valuation spectrum with prescribed support and centre

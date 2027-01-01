@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Convergence.UniformIntegrable
+import TauCeti.Probability.Martingale.Convergence.UniformIntegrable
 public import TauCeti.Probability.Process.StoppedValue.Limit
 import TauCeti.MeasureTheory.Function.ConditionalExpectation
 import TauCeti.Order.WithBot
@@ -14,6 +14,8 @@ import TauCeti.Probability.Martingale.ContinuousStopping
 import TauCeti.Probability.Process.StoppedValue.Basic
 import TauCeti.Probability.Process.Stopping
 import TauCeti.Topology.Order.Cadlag
+public import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Basic
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Optional sampling at infinite stopping times

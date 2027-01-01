@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CompletedGroupAlgebraModule
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.NormalClosure
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.NormalClosure
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+public import TauCeti.Topology.Algebra.Group.Generation.Basic
+public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Basic
+public import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The abelianized kernel of a character as a module over the completed group algebra

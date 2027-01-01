@@ -11,6 +11,10 @@ public import TauCeti.RepresentationTheory.Modular.Splitting.ResidueField
 public import TauCeti.RingTheory.Cyclotomic.ComplexField
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.NormalPSubgroup
+import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.NormalPSubgroup
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Lift
+public import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
 
 /-!
 # The height zero property and the Alperin-McKay property

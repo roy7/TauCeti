@@ -7,9 +7,9 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 public import Mathlib.AlgebraicGeometry.Sites.Fpqc
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Finiteness
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Finiteness
 public import TauCeti.AlgebraicGeometry.Quotient.HopfGalois.Basic
-public import TauCeti.CategoryTheory.Sites.KernelPair
+import TauCeti.CategoryTheory.Sites.KernelPair
 
 /-!
 # Hopf–Galois torsors represent fppf quotient sheaves

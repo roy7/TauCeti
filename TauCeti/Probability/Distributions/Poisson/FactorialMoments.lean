@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Poisson.Mixed.Basic
+import TauCeti.Probability.Distributions.Poisson.Mixed.Basic
 import Mathlib.MeasureTheory.Integral.Pi
+public import Mathlib.Probability.Distributions.Poisson.Basic
 
 /-!
 # Mixed factorial moments of independent Poisson counts

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Compact.FredholmAlternative
 public import TauCeti.Analysis.InnerProductSpace.LaxMilgram
-public import TauCeti.Analysis.Normed.Operator.Compact.RieszTheory
+import TauCeti.Analysis.Normed.Operator.Compact.RieszTheory
 
 /-!
 # The Fredholm alternative for compact perturbations of coercive forms

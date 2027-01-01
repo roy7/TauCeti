@@ -7,10 +7,16 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Parabolic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
-public import TauCeti.RepresentationTheory.BrauerNesbitt
+import TauCeti.RepresentationTheory.BrauerNesbitt
 public import TauCeti.RepresentationTheory.OfGL
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.PointMaps
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Basic
+public import TauCeti.RepresentationTheory.Semisimplification
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The semisimplification is the only semisimple limit

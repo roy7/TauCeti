@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Gram
 public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Group
-public import TauCeti.LinearAlgebra.Matrix.IsometryMatrices.Basic
+import TauCeti.LinearAlgebra.Matrix.IsometryMatrices.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Isometry
 
 /-!

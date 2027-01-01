@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Fintype.Option
-public import TauCeti.GroupTheory.Amenable.Finite
+import TauCeti.GroupTheory.Amenable.Finite
 public import TauCeti.Topology.Algebra.Group.UCB.Prod
 import TauCeti.Topology.Algebra.Group.Equiv.Pi
+public import TauCeti.GroupTheory.Amenable.Basic
+import TauCeti.Topology.Algebra.ContinuousMulEquiv
 
 /-!
 # Products of amenable groups

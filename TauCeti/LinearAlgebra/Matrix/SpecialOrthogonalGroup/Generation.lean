@@ -5,10 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.CartanDieudonne.SpecialOrthogonal
+import TauCeti.LinearAlgebra.QuadraticForm.CartanDieudonne.SpecialOrthogonal
 import TauCeti.LinearAlgebra.QuadraticForm.Radical
-public import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.QuadraticForm
+import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.QuadraticForm
 import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
+public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Reflection
+public import Mathlib.LinearAlgebra.UnitaryGroup
 
 /-!
 # Reflection-pair generation in matrix coordinates

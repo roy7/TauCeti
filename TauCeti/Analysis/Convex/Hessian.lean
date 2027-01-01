@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Gradient
+import TauCeti.Analysis.Calculus.Gradient
 public import TauCeti.Analysis.Calculus.Morse.Linearization
-public import TauCeti.Analysis.Convex.Differentiability
-public import TauCeti.Analysis.Convex.Strong
-public import TauCeti.Analysis.InnerProductSpace.Spectrum
+import TauCeti.Analysis.Convex.Differentiability
+import TauCeti.Analysis.Convex.Strong
+import TauCeti.Analysis.InnerProductSpace.Spectrum
 import TauCeti.Analysis.InnerProductSpace.Coercive
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Calculus.Deriv.Slope
+public import Mathlib.Analysis.Convex.Strong.Basic
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+public import Mathlib.Analysis.InnerProductSpace.Positive
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Hessians and convexity

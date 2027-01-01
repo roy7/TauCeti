@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Coprime.Basic
-public import TauCeti.NumberTheory.Markoff.Descent
+import TauCeti.NumberTheory.Markoff.Descent
 
 import Mathlib.RingTheory.Coprime.Lemmas
 import Mathlib.Tactic.FinCases
+public import TauCeti.NumberTheory.Markoff.Basic
 
 /-!
 # The coordinates of a positive Markoff triple are pairwise coprime

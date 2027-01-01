@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Torpedo
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Radius.Basic
+import TauCeti.Geometry.Manifold.Instances.Cylinder
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Surgery handles of positive scalar curvature

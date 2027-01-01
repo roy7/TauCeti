@@ -7,8 +7,10 @@ module
 
 public import Mathlib.CategoryTheory.SingleObj
 public import Mathlib.Geometry.RingedSpace.PresheafedSpace
-import TauCeti.CategoryTheory.Thin
-import TauCeti.Topology.Sheaves.Functors
+public import TauCeti.CategoryTheory.Thin
+public import TauCeti.Topology.Sheaves.Functors
+import Mathlib.Tactic.NormNum.Ineq
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Direct images of equivariant presheaves

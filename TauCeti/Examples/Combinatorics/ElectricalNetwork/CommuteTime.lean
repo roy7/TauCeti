@@ -9,7 +9,11 @@ import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
 public import TauCeti.Combinatorics.ElectricalNetwork.Lazy
-public import TauCeti.Combinatorics.ElectricalNetwork.Path
+import TauCeti.Combinatorics.ElectricalNetwork.Path
+import TauCeti.Combinatorics.ElectricalNetwork.CommuteTime
+public import Mathlib.Combinatorics.SimpleGraph.Hasse
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Commute times on three vertices

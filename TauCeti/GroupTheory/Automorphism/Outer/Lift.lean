@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Automorphism.Outer.Basic
-public import TauCeti.GroupTheory.GroupAction.FibreLift
+import TauCeti.GroupTheory.GroupAction.FibreLift
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Lifting the outer action on classes of homomorphisms, as an action on sets

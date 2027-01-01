@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Basic
-public import TauCeti.GroupTheory.FreeGroup.Centralizer
+import TauCeti.GroupTheory.FreeGroup.Centralizer
 public import Mathlib.GroupTheory.PresentedGroup
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Extending the centralizer of a basis element of a free group

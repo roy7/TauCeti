@@ -16,6 +16,7 @@ import TauCeti.Combinatorics.Young.OfRowLens
 import TauCeti.Combinatorics.Young.Partitions
 import TauCeti.Data.Finset.Card
 import TauCeti.Data.Finset.Image
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Rim hooks of a Young diagram

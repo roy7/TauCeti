@@ -5,20 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.DirectSum.Pow
-public import TauCeti.Algebra.Module.Equiv.SpanSingleton
+import TauCeti.Algebra.DirectSum.Pow
+import TauCeti.Algebra.Module.Equiv.SpanSingleton
 public import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Cohomology.Basic
-public import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Orientation
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Coefficients
+import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Orientation
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Coefficients
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Ring
-public import TauCeti.AlgebraicTopology.Cohomology.DegreeZero
-public import TauCeti.AlgebraicTopology.Cohomology.Sphere.Basic
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Divisible
-public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.LineSphereBundle
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.EulerClass
-public import TauCeti.Topology.VectorBundle.Orientation.ThomClass
-public import TauCeti.Topology.VectorBundle.Thom.Gysin
-public import TauCeti.Topology.VectorBundle.Thom.Isomorphism
+import TauCeti.AlgebraicTopology.Cohomology.DegreeZero
+import TauCeti.AlgebraicTopology.Cohomology.Sphere.Basic
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Divisible
+import TauCeti.Topology.ComplexProjectiveSpace.Hopf.LineSphereBundle
+import TauCeti.Topology.VectorBundle.Orientation.Complex.EulerClass
+import TauCeti.Topology.VectorBundle.Orientation.ThomClass
+import TauCeti.Topology.VectorBundle.Thom.Gysin
+import TauCeti.Topology.VectorBundle.Thom.Isomorphism
+public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Principal
+public import TauCeti.Topology.VectorBundle.Associated.Basic
+public import TauCeti.Topology.VectorBundle.EulerClass
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The cohomology ring of complex projective space

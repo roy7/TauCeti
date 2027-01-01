@@ -6,7 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.Geometry.Convex.PolyhedralComplex.Map
-public import TauCeti.Analysis.Convex.Polyhedron.Face.Intersection
+import TauCeti.Analysis.Convex.Polyhedron.Face.Intersection
+import TauCeti.Analysis.Convex.Exposed
 
 /-!
 # Common refinements of finite rational-normal polyhedral complexes

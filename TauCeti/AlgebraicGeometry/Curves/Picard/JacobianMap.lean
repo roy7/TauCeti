@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Picard.AbelJacobiBaseChange
+import TauCeti.AlgebraicGeometry.Curves.Picard.AbelJacobiBaseChange
 import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.BasepointChange
+public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Jacobian
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The homomorphism of Jacobians induced by a morphism of curves

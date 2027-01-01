@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Null
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Null
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Pure
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Basic
 import TauCeti.Geometry.Manifold.SmoothTriangulation.Dimension
 import TauCeti.Geometry.Manifold.SmoothTriangulation.LocallyFinite
+public import TauCeti.Geometry.Manifold.SmoothTriangulation.Basic
 
 /-!
 # Smooth triangulations are pure

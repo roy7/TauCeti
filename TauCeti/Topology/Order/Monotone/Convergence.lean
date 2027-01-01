@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 public import Mathlib.Topology.Order.MonotoneConvergence
-public import TauCeti.Topology.Order.OrderClosed
+import TauCeti.Topology.Order.OrderClosed
 
 /-!
 # Monotone convergence on a closed half-line, along finite exhaustions, and in compact sets

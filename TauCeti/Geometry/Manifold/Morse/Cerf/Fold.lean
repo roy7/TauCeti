@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Cerf.Basic
-public import TauCeti.Geometry.Manifold.Morse.Hessian
+import TauCeti.Geometry.Manifold.Morse.Hessian
 -- Private: used only inside proofs.
 import TauCeti.Analysis.Calculus.Morse.Cerf.Fold
 import TauCeti.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Analysis.Calculus.Morse.Cerf
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Birth–death points of a family on a manifold are folds

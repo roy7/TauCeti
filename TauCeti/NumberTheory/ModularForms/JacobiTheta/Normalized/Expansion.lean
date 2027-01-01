@@ -14,6 +14,7 @@ import TauCeti.Analysis.Complex.Taylor.FormalIdentity
 import TauCeti.Analysis.Complex.Taylor.InfiniteProd
 import TauCeti.Analysis.SpecialFunctions.QPochhammer.Taylor
 import TauCeti.NumberTheory.ModularForms.DedekindEta.QExpansion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The integral expansion of the twelfth power of Jacobi's theta function

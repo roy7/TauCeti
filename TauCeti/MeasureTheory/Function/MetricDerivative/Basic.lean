@@ -8,11 +8,12 @@ module
 public import Mathlib.Analysis.Calculus.FDeriv.Measurable
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.DerivIntegrable
-public import TauCeti.Analysis.Calculus.Deriv.Slope
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.ContinuousMap
-public import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Basic
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.LebesgueDifferentiationThm
-public import TauCeti.Topology.Order.Interval.Basic
+import TauCeti.Analysis.Calculus.Deriv.Slope
+import TauCeti.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Basic
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.LebesgueDifferentiationThm
+import TauCeti.Topology.Order.Interval.Basic
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
 
 /-!
 # The metric derivative of a curve

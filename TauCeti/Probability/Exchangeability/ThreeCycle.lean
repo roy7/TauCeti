@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Contractability
-public import TauCeti.Probability.Exchangeability.MixedMarkovChain
-public import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.Exchangeability.Contractability
+import TauCeti.Probability.Exchangeability.MixedMarkovChain
+import TauCeti.Probability.Process.PathLaw.Shift
 public import Mathlib.MeasureTheory.Group.Measure
 public import Mathlib.MeasureTheory.Measure.DiracProba
 public import Mathlib.Probability.UniformOn
 public import Mathlib.Data.ZMod.Basic
 -- Non-public: used only inside proofs — a mixed i.i.d. process is exchangeable.
 import TauCeti.Probability.Exchangeability.MixedIID.Implications
+public import TauCeti.Probability.Exchangeability.MarkovExchangeable
+public import TauCeti.Probability.Process.MixedMarkovChain
+public import TauCeti.Probability.Exchangeability.MixedIID.Basic
 
 /-!
 # A stationary process that is not exchangeable: the deterministic 3-cycle

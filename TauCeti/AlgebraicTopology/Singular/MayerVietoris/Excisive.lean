@@ -6,8 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.HomologySequenceLemmas
-public import TauCeti.Algebra.Homology.HomologicalComplex.Biprod
-public import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Biprod
+import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Basic
+import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Equiv
+public import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Chains
+import TauCeti.Topology.Sets.FinTwo
+import TauCeti.Data.Set.Lattice
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Excisive couples with homologically equivalent open neighbourhoods

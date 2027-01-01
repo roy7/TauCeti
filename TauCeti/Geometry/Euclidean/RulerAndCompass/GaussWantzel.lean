@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Nat.Totient.TwoPow
-public import TauCeti.FieldTheory.ConstructibleField.SquareRootTower
+import TauCeti.Data.Nat.Totient.TwoPow
+import TauCeti.FieldTheory.ConstructibleField.SquareRootTower
 public import TauCeti.Geometry.Euclidean.RulerAndCompass
+public import Mathlib.NumberTheory.Fermat
 
 /-!
 # The theorem of Gauss and Wantzel

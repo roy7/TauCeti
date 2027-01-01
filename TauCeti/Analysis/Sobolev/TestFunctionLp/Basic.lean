@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Gradient
+import TauCeti.Analysis.Calculus.Gradient
 public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 public import Mathlib.MeasureTheory.Function.L2Space
-public import TauCeti.Analysis.Distribution.TestFunction.Translation
-public import TauCeti.MeasureTheory.Function.Lp.Translation
+import TauCeti.Analysis.Distribution.TestFunction.Translation
+import TauCeti.MeasureTheory.Function.Lp.Translation
 public import TauCeti.Analysis.Distribution.TestFunction.Dilation
 public import TauCeti.MeasureTheory.Function.Lp.Dilation
 public import TauCeti.MeasureTheory.Measure.Haar.Restrict
@@ -19,6 +19,7 @@ import Mathlib.LinearAlgebra.Isomorphisms
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.L2Space
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Test functions as elements of `Lp`

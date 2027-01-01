@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.TwistedConj
+import TauCeti.Topology.Algebra.Group.TwistedConj
 import Mathlib.Tactic.Group
+import TauCeti.Topology.Algebra.IsUniformGroup.InfiniteProduct
+public import TauCeti.Algebra.Group.Action.TwistedConj
+public import Mathlib.Topology.Algebra.IsUniformGroup.Defs
+public import Mathlib.Topology.UniformSpace.Cauchy
 
 /-!
 # Iwahori filtrations and descent of twisted conjugation to a Levi subgroup

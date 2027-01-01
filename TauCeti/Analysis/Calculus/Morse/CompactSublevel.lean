@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Breaking
+import TauCeti.Analysis.Calculus.Morse.Breaking
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Calculus.Morse.LevelSlice
 import TauCeti.Analysis.Calculus.Morse.Stable
+import TauCeti.Analysis.Calculus.Morse.Convergence
+public import TauCeti.Analysis.Calculus.Morse.MorseSmale.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Broken Morse chains and finite index-one trajectory spaces from compact sublevels

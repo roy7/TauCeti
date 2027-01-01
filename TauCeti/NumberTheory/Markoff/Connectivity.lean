@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Markoff.Divisibility
+import TauCeti.NumberTheory.Markoff.Divisibility
 
 import Mathlib.GroupTheory.GroupAction.Transitive
 import TauCeti.GroupTheory.GroupAction.Orbit.Basic
+public import TauCeti.NumberTheory.Markoff.VietaGroup
+public import Mathlib.Data.Nat.Prime.Defs
 
 /-!
 # Connectivity of the Markoff graph from the symmetric root

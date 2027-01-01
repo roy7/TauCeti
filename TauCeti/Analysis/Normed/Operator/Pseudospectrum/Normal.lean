@@ -11,6 +11,7 @@ public import TauCeti.Analysis.Normed.Operator.Pseudospectrum.Basic
 import TauCeti.Analysis.CStarAlgebra.Spectrum.Perturbation
 import TauCeti.Analysis.InnerProductSpace.NormalOperator
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.FiniteDimensional
+import TauCeti.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Pseudospectra of normal operators

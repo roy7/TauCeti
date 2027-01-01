@@ -10,7 +10,7 @@ public import Mathlib.Topology.UniformSpace.Cauchy
 public import Mathlib.Topology.UniformSpace.Pi
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Basic
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Map
-public import TauCeti.RingTheory.AdicCompletion.InitialTopology
+import TauCeti.RingTheory.AdicCompletion.InitialTopology
 
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 import TauCeti.Topology.Algebra.Ring.Basic

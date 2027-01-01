@@ -6,7 +6,7 @@ Authors: Kim Morrison
 module
 
 public import Mathlib.AlgebraicGeometry.Geometrically.Reduced
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Section
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Section
 public import TauCeti.AlgebraicGeometry.LineBundle.Fiber.Nonspecial
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Basic
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Pullback
@@ -14,6 +14,10 @@ import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
 import TauCeti.AlgebraicGeometry.Fibers.BaseChange
 import TauCeti.AlgebraicGeometry.IdealSheaf.Functor
 import TauCeti.AlgebraicGeometry.LineBundle.Fiber.Nonvanishing
+public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Nonspecial line bundles and the Abel map over a Noetherian affine base

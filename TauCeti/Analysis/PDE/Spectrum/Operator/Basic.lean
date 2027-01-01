@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Inverse
-public import TauCeti.Analysis.PDE.Spectrum.Sequence
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Inverse
+import TauCeti.Analysis.PDE.Spectrum.Sequence
 public import Mathlib.Analysis.InnerProductSpace.Laplacian
 import TauCeti.Analysis.PDE.WeakLaplacian
 import TauCeti.MeasureTheory.Function.Lp.Integral.Basic
 import TauCeti.Analysis.PDE.DirichletProblem.Poincare
+public import TauCeti.Analysis.PDE.Spectrum.Basic
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Inverse
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Dirichlet realization of a divergence-form operator

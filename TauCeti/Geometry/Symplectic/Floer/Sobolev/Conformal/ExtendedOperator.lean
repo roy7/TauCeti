@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Analysis.Fredholm.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Parameter
 import TauCeti.Analysis.Fredholm.Parametric
 import TauCeti.Analysis.Fredholm.Stabilization
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
 
 /-!
 # The extended operator of a family of Floer data on `L²`

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.KloostermanSum.Basic
-public import TauCeti.NumberTheory.MulChar.Duality
+import TauCeti.NumberTheory.MulChar.Duality
 import TauCeti.NumberTheory.MulChar.Orthogonality
 import TauCeti.RingTheory.RootsOfUnity.Basic
+public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 
 /-!
 # The Gauss-sum expansion of Kloosterman sums

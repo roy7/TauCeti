@@ -11,6 +11,10 @@ public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.TNilpotent.Basic
 public import TauCeti.Order.Superfluous
 
 import TauCeti.CategoryTheory.Limits.Shapes.Products
+import TauCeti.CategoryTheory.Functor.OfSequence
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # T-nilpotence, Bass modules and Nakayama's lemma for all modules

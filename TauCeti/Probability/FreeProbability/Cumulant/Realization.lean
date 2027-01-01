@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Polynomial.Basis
 public import Mathlib.RingTheory.PowerSeries.Inverse
 public import TauCeti.Probability.FreeProbability.Cumulant.Series
-public import TauCeti.Probability.FreeProbability.FreeProduct.Basic
+import TauCeti.Probability.FreeProbability.FreeProduct.Basic
+public import Mathlib.LinearAlgebra.FreeProduct.Basic
 
 /-!
 # Algebraic realization of scalar free cumulants

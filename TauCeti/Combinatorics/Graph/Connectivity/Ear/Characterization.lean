@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Connectivity.Ear.EdgeConnected
-public import TauCeti.Combinatorics.Graph.Connectivity.Ear.Extension
-public import TauCeti.Combinatorics.Graph.Connectivity.Ear.VertexStart
+import TauCeti.Combinatorics.Graph.Connectivity.Ear.EdgeConnected
+import TauCeti.Combinatorics.Graph.Connectivity.Ear.Extension
+import TauCeti.Combinatorics.Graph.Connectivity.Ear.VertexStart
 
 import Mathlib.Data.Set.Card
+public import TauCeti.Combinatorics.Graph.Connectivity.Ear.Basic
+public import TauCeti.Combinatorics.Graph.Connectivity.EdgeConnectivity
 
 /-!
 # Ear characterization of two-edge-connected multigraphs

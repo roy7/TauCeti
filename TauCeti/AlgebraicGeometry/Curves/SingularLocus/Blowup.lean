@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.SingularLocus.Smooth
-public import TauCeti.AlgebraicGeometry.Blowup.Restriction
-public import TauCeti.AlgebraicGeometry.Blowup.Pullback
+import TauCeti.AlgebraicGeometry.Curves.SingularLocus.Smooth
+import TauCeti.AlgebraicGeometry.Blowup.Restriction
+import TauCeti.AlgebraicGeometry.Blowup.Pullback
 public import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
 import TauCeti.AlgebraicGeometry.Curves.SingularLocus.Etale
 import TauCeti.AlgebraicGeometry.Restrict
+public import TauCeti.AlgebraicGeometry.Curves.SingularLocus.Basic
+public import TauCeti.AlgebraicGeometry.Blowup.IdealSheaf
 
 /-!
 # Blowing up the singular subscheme of a relative curve

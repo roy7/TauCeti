@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.ProjModel.PointMap
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.CyclicSubgroup.Quotient.FieldPoints
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.ProjModel.PointMap
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.CyclicSubgroup.Quotient.FieldPoints
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.SubgroupQuotient.EllipticCurve
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FieldPoints.ProjModel
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.CyclicSubgroup.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.ProjModel
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Kernel
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The isogeny of a cyclic quotient on Weierstrass models

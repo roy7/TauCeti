@@ -6,11 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.HomotopyCategory.Bifunctor
-public import TauCeti.Algebra.Homology.Monoidal.KFlat.Tensor
-public import TauCeti.CategoryTheory.Localization.DerivabilityStructure.Derives
+import TauCeti.Algebra.Homology.Monoidal.KFlat.Tensor
+import TauCeti.CategoryTheory.Localization.DerivabilityStructure.Derives
 public import Mathlib.Algebra.Homology.DerivedCategory.Basic
 public import Mathlib.CategoryTheory.Localization.DerivabilityStructure.Product
 import TauCeti.Algebra.Homology.Monoidal.KFlat.Total
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.DerivabilityStructure
+public import Mathlib.CategoryTheory.Functor.Derived.LeftDerivedTwo
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.DerivedTensor
+public import TauCeti.Algebra.Homology.Monoidal.Braiding
+import TauCeti.Algebra.Homology.Monoidal.Basic
+public import Mathlib.CategoryTheory.Localization.DerivabilityStructure.Derives
+public import Mathlib.Algebra.Homology.Embedding.CochainComplex
+public import Mathlib.CategoryTheory.Monoidal.Limits.Preserves
 
 /-!
 # Left derived tensor bifunctors from K-flat derivability structures

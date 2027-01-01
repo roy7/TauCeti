@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Action
-public import TauCeti.Geometry.Manifold.FiberBundle.GroupCocycle
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Naturality
+import TauCeti.AlgebraicTopology.UniversalCover.Action
+import TauCeti.Geometry.Manifold.FiberBundle.GroupCocycle
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Naturality
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.UniversalCover
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.LocalPotential
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.LocalPotential
 public import TauCeti.Topology.Covering.DeckChange
 import TauCeti.Geometry.Lie.Tangent.Bracket
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Flat
+public import TauCeti.Topology.FiberBundle.GroupCocycle
+import TauCeti.Algebra.Group.Action.Opposite
+public import TauCeti.Topology.IsLocalHomeomorph.Basic
 
 /-!
 # The flat principal bundle of a representation of the deck group of a covering

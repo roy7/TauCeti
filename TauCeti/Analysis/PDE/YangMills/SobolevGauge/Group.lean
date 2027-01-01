@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.YangMills.SobolevGauge.Basic
-public import TauCeti.Analysis.Sobolev.Local.FirstOrder
+import TauCeti.Analysis.Sobolev.Local.FirstOrder
 public import Mathlib.Analysis.Normed.Operator.Mul
 import Mathlib.Topology.Algebra.Module.Star
 import TauCeti.Analysis.Matrix.Frobenius
 import TauCeti.Analysis.Sobolev.Local.FirstOrder.Bilinear
 import TauCeti.Analysis.Sobolev.Local.FirstOrder.SobolevEmbedding
 import TauCeti.Analysis.Sobolev.WeakDeriv.Bilinear.Holder
+public import TauCeti.Geometry.Lie.Subgroup.Unitary.Matrix
 
 /-!
 # Products and inverses of Sobolev maps into a closed subgroup of `U(n)`

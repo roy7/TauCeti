@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.TemperleyLieb.Category.DetGraded
 public import TauCeti.CategoryTheory.Functor.LiftFaithful
-public import TauCeti.CategoryTheory.Monoidal.Functor.LiftFaithful
+import TauCeti.CategoryTheory.Monoidal.Functor.LiftFaithful
 import TauCeti.Algebra.TemperleyLieb.Category.Generation
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Lifting functors to the determinant-graded Temperley–Lieb category

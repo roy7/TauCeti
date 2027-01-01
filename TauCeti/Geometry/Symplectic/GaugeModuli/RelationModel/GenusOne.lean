@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.GaugeModuli.RelationModel.Basic
-public import TauCeti.RepresentationTheory.SurfaceGroup.SpecialUnitary.GenusOne
+import TauCeti.RepresentationTheory.SurfaceGroup.SpecialUnitary.GenusOne
 import TauCeti.Analysis.Matrix.UnitaryGroup.Connected
 import TauCeti.LinearAlgebra.Matrix.SpecialUnitaryGroup.Center
 import TauCeti.Topology.Algebra.GroupAction.Transitive
+import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup.SpecialUnitary
 
 /-!
 # Genus-one coprime `SU(r)` moduli and orbit homeomorphism

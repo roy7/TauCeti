@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Fpqc.Sheaf
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Fpqc.Sheaf
 public import Mathlib.CategoryTheory.Sites.Canonical
 import Mathlib.Algebra.Category.Ring.EqualizerPushout
 import Mathlib.CategoryTheory.Limits.Shapes.KernelPair
 import TauCeti.Algebra.Category.CommAlgCat.ConnectedColimits
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Fpqc.Basic
 
 /-!
 # Subcanonicity of the algebraic affine fpqc site

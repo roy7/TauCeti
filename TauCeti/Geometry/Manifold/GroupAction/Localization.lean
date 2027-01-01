@@ -5,9 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints.DeformationRetract
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints.DeformationRetract
 public import TauCeti.GroupTheory.GroupAction.SubMulAction
-public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Torus.Localization.FixedLocus
+import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Torus.Localization.FixedLocus
+public import TauCeti.Topology.FiberBundle.Associated.FiberInclusion
+public import TauCeti.Topology.FiberBundle.Associated.TrivialAction
+public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Torus.Character
+public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
+public import TauCeti.AlgebraicTopology.Cohomology.Cup.Ring
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Geometry.Manifold.Algebra.SMul
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The localization theorem for smooth torus actions on compact manifolds

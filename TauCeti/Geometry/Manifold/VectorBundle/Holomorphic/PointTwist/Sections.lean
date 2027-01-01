@@ -13,6 +13,7 @@ import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Geometry.Manifold.Complex.Chart
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Support
+import Mathlib.Analysis.Calculus.DSlope
 
 /-!
 # Global sections of a point twist

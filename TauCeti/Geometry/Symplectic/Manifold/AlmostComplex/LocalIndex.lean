@@ -7,13 +7,17 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Homological
 public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
-public import TauCeti.Geometry.Manifold.Degree.Homological
+import TauCeti.Geometry.Manifold.Degree.Homological
 public import TauCeti.Geometry.Symplectic.Manifold.Orientation
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Smooth
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Geometry.Manifold.MFDeriv.ModelProd
 import TauCeti.Geometry.Manifold.MFDeriv.Opens
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.EulerClass
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Local indices of pseudoholomorphic maps between manifolds of equal dimension

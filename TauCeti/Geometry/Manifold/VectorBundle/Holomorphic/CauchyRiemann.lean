@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Trivial.LocalFrame
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Trivial.LocalFrame
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroOne.Sections
 public import TauCeti.Geometry.Manifold.VectorBundle.RestrictScalars
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Trivial.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.LocalFrame
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Connection
+import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Cauchy–Riemann operator of a holomorphic vector bundle

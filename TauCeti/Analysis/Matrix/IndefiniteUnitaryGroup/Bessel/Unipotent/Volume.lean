@@ -6,8 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Unipotent.FreeEntries
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Unipotent.Haar
-public import TauCeti.MeasureTheory.Measure.Haar.Unimodular
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Unipotent.Haar
+import TauCeti.MeasureTheory.Measure.Haar.Unimodular
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Bessel
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.Topology.Bases
+import TauCeti.MeasureTheory.Group.Measure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The measure `μ_U` on the unipotent Bessel group `U`

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Algebra.Homology.HomotopyCategory.DegreewiseSplit
 public import Mathlib.CategoryTheory.Triangulated.Subcategory
-public import TauCeti.CategoryTheory.Exact.Resolution.Complete.Horseshoe
+import TauCeti.CategoryTheory.Exact.Resolution.Complete.Horseshoe
 public import TauCeti.CategoryTheory.Exact.Resolution.Complete.Stable
 public import TauCeti.CategoryTheory.Exact.Stable.Pretriangulated
+public import TauCeti.CategoryTheory.Exact.Stable.Presentation
 
 /-!
 # The stable category and `K_ac(P)` as triangulated categories

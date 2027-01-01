@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.DG
-public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Components
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Components
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Ungraded
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Unit
 import TauCeti.Algebra.CharP.NegOnePow
 import TauCeti.LinearAlgebra.Multilinear.Flip
 import TauCeti.LinearAlgebra.Multilinear.Homogeneous
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Suspension
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Forgetting the grading of an `A∞` module in characteristic two

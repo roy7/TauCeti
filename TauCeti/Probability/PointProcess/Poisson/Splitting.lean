@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.PointProcess.Poisson.Acceptance
-public import TauCeti.Probability.PointProcess.Poisson.Count
-public import TauCeti.Probability.PointProcess.Poisson.Independence
-public import TauCeti.Probability.PointProcess.Poisson.IntegerValued
+import TauCeti.Probability.PointProcess.Poisson.Acceptance
+import TauCeti.Probability.PointProcess.Poisson.Count
+import TauCeti.Probability.PointProcess.Poisson.Independence
+import TauCeti.Probability.PointProcess.Poisson.IntegerValued
 import Mathlib.MeasureTheory.Function.Floor
 import TauCeti.MeasureTheory.Measure.IntegerValued.Stieltjes
+public import TauCeti.Probability.PointProcess.Poisson.Basic
+public import Mathlib.Probability.Independence.Process.HasIndepIncrements.Basic
+public import TauCeti.MeasureTheory.Measure.NNReal
+public import Mathlib.Probability.Distributions.Bernoulli
+import TauCeti.MeasureTheory.Measure.Prod
+import Mathlib.Algebra.Order.Floor.Extended
 
 /-!
 # Splitting marked temporal Poisson measures

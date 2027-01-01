@@ -7,6 +7,8 @@ module
 
 public import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.RtPolynomial
 import Mathlib.Data.Set.Finite.List
+import TauCeti.GroupTheory.Coxeter.Geometric.Basic
+import TauCeti.GroupTheory.Coxeter.StrongExchange
 
 /-!
 # Distinguished subexpressions and tilde-R polynomials

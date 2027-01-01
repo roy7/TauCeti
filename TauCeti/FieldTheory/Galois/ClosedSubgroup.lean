@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Normal.Closure
+import TauCeti.FieldTheory.Normal.Closure
+public import Mathlib.FieldTheory.Galois.Basic
 
 /-!
 # A criterion for a group of automorphisms to be closed

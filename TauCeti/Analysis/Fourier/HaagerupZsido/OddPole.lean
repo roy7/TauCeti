@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.Fourier.HaagerupZsido.Basic
 import TauCeti.Analysis.SpecialFunctions.Integrals.HalfLineRational
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.TanhSeries
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Haagerup–Zsidó weight against adjacent Cauchy resolvents

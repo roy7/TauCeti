@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Galerkin.Basic
-public import TauCeti.Analysis.PDE.Parabolic.DirichletProblem
-public import TauCeti.Analysis.PDE.Spectrum.Interval.Basic
+import TauCeti.Analysis.PDE.Parabolic.Galerkin.Basic
+import TauCeti.Analysis.PDE.Parabolic.DirichletProblem
+import TauCeti.Analysis.PDE.Spectrum.Interval.Basic
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Analysis.InnerProductSpace.GelfandTriple
+public import TauCeti.Analysis.PDE.IntervalDomain
+public import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Galerkin approximations on a space spanned by eigenfunctions

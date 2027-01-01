@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Analysis.Matrix.EuclideanLin
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.CornerBlock
+import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.CornerBlock
+public import TauCeti.LinearAlgebra.Matrix.CornerBlockSucc
+public import Mathlib.Analysis.CStarAlgebra.Matrix
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Stabilizing a unitary transformation by a first coordinate

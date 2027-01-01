@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Symmetric
 public import Mathlib.Algebra.DirectSum.Algebra
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Basic
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Basic
 public import TauCeti.Algebra.DirectSum.Ring
 
 /-!

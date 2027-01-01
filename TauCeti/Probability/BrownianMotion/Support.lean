@@ -11,6 +11,7 @@ import TauCeti.MeasureTheory.Measure.Support
 import TauCeti.Probability.BrownianMotion.Bridge.Support
 import TauCeti.Probability.BrownianMotion.Version
 import TauCeti.Topology.ContinuousMap.RestrictUnit
+import TauCeti.Probability.Distributions.Gaussian.Support
 
 /-!
 # Full support of Wiener measure

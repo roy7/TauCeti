@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.FixedSubmodule.FiniteOrder
+import TauCeti.LinearAlgebra.FixedSubmodule.FiniteOrder
 import TauCeti.LinearAlgebra.Dimension.Intersection
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.LinearAlgebra.FixedSubmodule
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # Codimension bounds for cyclic norm conditions

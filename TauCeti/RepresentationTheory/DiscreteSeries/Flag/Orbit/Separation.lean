@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.DiscreteSeries.Flag.Orbit
 import TauCeti.RepresentationTheory.DiscreteSeries.MaximalCompact
+import TauCeti.Topology.Algebra.UnitaryGroup
 
 /-!
 # Unitary matrices outside the open orbit

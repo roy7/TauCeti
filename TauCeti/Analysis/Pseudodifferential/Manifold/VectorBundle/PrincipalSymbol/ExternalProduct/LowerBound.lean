@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.ExternalProduct.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lower bounds for the cut-off external product of symbols

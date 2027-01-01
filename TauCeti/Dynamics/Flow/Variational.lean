@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.DysonSeries
-public import TauCeti.Dynamics.Flow.Basic
+import TauCeti.Dynamics.Flow.Basic
 public import TauCeti.Dynamics.Flow.OfLipschitz
 public import TauCeti.Dynamics.Flow.TimeDependent
 -- Private: the cutoff of a locally `C¹` field to a globally Lipschitz one, and uniqueness of

@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.UnitsDecomposition.Quotient
+import TauCeti.NumberTheory.Padics.UnitsDecomposition.Quotient
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Orientation
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.CharacterKernel
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Relation.Module
+import TauCeti.Topology.Algebra.Group.Profinite.Free.CharacterKernel
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Relation.Module
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CompletedGroupAlgebraModule
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
+import TauCeti.NumberTheory.Padics.GeneratedClosedSubgroups
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Analysis.Normed.Ring.Ultra
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Basic
+public import TauCeti.Topology.Algebra.Group.Quotient.Basic
+public import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Labute's module of the procyclic normal forms: the kernel of the orientation and its generators

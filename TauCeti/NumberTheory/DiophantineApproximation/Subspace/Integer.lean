@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.LinearIndependent.GeneralPosition
-public import TauCeti.NumberTheory.NumberField.Global.Places.Rat
+import TauCeti.NumberTheory.NumberField.Global.Places.Rat
 
 import Mathlib.LinearAlgebra.Matrix.Dual
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
@@ -14,6 +14,10 @@ import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Vojta
 import TauCeti.NumberTheory.Height.NumberField
 import TauCeti.NumberTheory.NumberField.AdjoinPair
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+public import Mathlib.Analysis.Normed.Ring.WithAbs
+public import Mathlib.NumberTheory.Padics.PadicNorm
+public import Mathlib.NumberTheory.NumberField.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The Subspace Theorem for integer points

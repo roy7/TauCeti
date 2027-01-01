@@ -7,6 +7,8 @@ module
 
 public import TauCeti.KnotTheory.PDCode.DisjointUnion.Basic
 public import TauCeti.KnotTheory.PDCode.Oriented.Component
+import TauCeti.GroupTheory.Perm.SumCongr
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Disjoint unions of oriented diagrams

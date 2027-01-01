@@ -11,6 +11,7 @@ public import TauCeti.Analysis.Calculus.FlatMultiplier.Basic
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import TauCeti.Analysis.Calculus.ContDiffZPow
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Multipliers of flat functions singular at one point

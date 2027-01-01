@@ -6,7 +6,13 @@ Authors: Richard Eager, The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Schubert.FlagRefinement.Bounds
-public import TauCeti.AlgebraicGeometry.Schubert.FlagRefinement.SectionLift
+import TauCeti.AlgebraicGeometry.Schubert.FlagRefinement.SectionLift
+public import TauCeti.AlgebraicGeometry.Schubert.FlagRefinement.GlobalProduct
+public import TauCeti.AlgebraicGeometry.Schubert.FlagRefinement.IntervalSheaf
+public import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.Section
+public import TauCeti.AlgebraicGeometry.Schubert.FlagRefinement.Intrinsic
+public import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
+import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
 
 /-!
 # The flag bundle of one successive quotient

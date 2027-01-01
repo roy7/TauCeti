@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Symplectic.JHolomorphic.Linearization
 import TauCeti.Analysis.Calculus.LeftInverseAlong
 import TauCeti.Analysis.Normed.Module.ContinuousInverse
 import TauCeti.Analysis.Normed.Operator.LeadingFactor
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Tangential Cauchy–Riemann linearization

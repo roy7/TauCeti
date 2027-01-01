@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Map
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.SpectralSequence.Coefficients
+import TauCeti.Algebra.Homology.ModuleCat.Subobject
 
 /-!
 # The row-finite index spectral sequence along a morphism of DG algebras

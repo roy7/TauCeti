@@ -10,6 +10,13 @@ public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.OrthogonalSum
 import Mathlib.Algebra.Module.LinearMap.DivisionRing
 import TauCeti.LinearAlgebra.LinearMap.PseudoInverse
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
+public import Mathlib.LinearAlgebra.Matrix.Bilinear
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Ring.Action.ConjAct
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The flag-lowering subgroup of a unitary position

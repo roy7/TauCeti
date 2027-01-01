@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Existence
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.QInvariant
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Existence
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.QInvariant
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.IsDemushkin
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Prescription
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.QInvariant
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Equiv
+public import TauCeti.NumberTheory.Padics.DyadicUnits
 
 /-!
 # The canonical character of a Demushkin group in normal form

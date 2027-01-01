@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.AlgebraicIndependent.Defs
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.Commute
+import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.Commute
 import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
 import TauCeti.LinearAlgebra.Matrix.Triangular
 import TauCeti.LinearAlgebra.Matrix.Triangular.Eigenvector
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.Eigenvalue
+public import TauCeti.Combinatorics.Enumerative.Partition.Dominance
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.RingTheory.LocalRing.Basic
 
 /-!
 # Macdonald polynomials in finitely many variables

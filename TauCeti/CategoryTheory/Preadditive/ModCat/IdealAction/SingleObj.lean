@@ -9,6 +9,9 @@ public import TauCeti.Algebra.Category.ModuleCat.Equivalence
 public import TauCeti.CategoryTheory.Preadditive.ModCat.IdealAction.Basic
 public import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Basic
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.SingleObj
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Ideal action over one-object categories

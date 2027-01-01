@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Braided.Centralizer
+import TauCeti.CategoryTheory.Monoidal.Mono
 
 /-!
 # The interchange `tensorμ` composed with morphisms out of tensor products

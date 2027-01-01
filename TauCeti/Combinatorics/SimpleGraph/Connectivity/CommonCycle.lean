@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Fan
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Fan
 import Mathlib.SetTheory.Cardinal.NatCard
+public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Vertex.Connectivity
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Common cycles in two-vertex-connected graphs

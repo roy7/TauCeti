@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.Laplacian
-public import TauCeti.Analysis.Sobolev.W1p.Basic
+import TauCeti.Analysis.Sobolev.Wkp.Laplacian
+import TauCeti.Analysis.Sobolev.W1p.Basic
 import TauCeti.Analysis.Distribution.SchwartzSpace.Deriv
 import TauCeti.Analysis.Distribution.Sobolev
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
@@ -16,8 +16,9 @@ import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.MeasureTheory.Function.Lp.ExtendByZero
 import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Trace
-import TauCeti.Analysis.Sobolev.Wkp.Restriction
+public import TauCeti.Analysis.Sobolev.Wkp.Restriction
 import TauCeti.Analysis.Sobolev.BesselPotential.Basic
+public import Mathlib.Analysis.Distribution.Sobolev
 
 /-!
 # `W^{2,p}` regularity for Poisson's equation

@@ -7,16 +7,19 @@ module
 
 public import TauCeti.Geometry.Manifold.Gluing.PartialDiffeomorph
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.AreaDisc
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.Gluing
-public import TauCeti.Geometry.Symplectic.Manifold.Opens
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
+import TauCeti.Geometry.Symplectic.Manifold.Gluing
+import TauCeti.Geometry.Symplectic.Manifold.Opens
 public import TauCeti.Geometry.Symplectic.Manifold.Prod
-public import TauCeti.Geometry.Symplectic.Manifold.Rescale
+import TauCeti.Geometry.Symplectic.Manifold.Rescale
 import Mathlib.Topology.Maps.Proper.CompactlyGenerated
 import Mathlib.Topology.MetricSpace.ProperSpace.Lemmas
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Topology.ContinuousOn.ClosedGraph
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Capping a standard end of a four-manifold by `S² × S²`

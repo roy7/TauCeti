@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Cluster.ExchangeMatrix.DynkinType.Connected
 public import Mathlib.Data.Multiset.Basic
 import TauCeti.Data.Fintype.Fiber.Basic
 import TauCeti.Data.Multiset.Fintype
+import TauCeti.Algebra.Cluster.ExchangeMatrix.Mutation.Blocks
+import TauCeti.Algebra.Cluster.ExchangeMatrix.Mutation.Class
 
 /-!
 # Classification of finite-type mutation classes by multisets of Dynkin types

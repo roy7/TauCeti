@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.InfinityOperad.Algebras
-public import TauCeti.AlgebraicTopology.Quasicategory.SymmetricMonoidal
+import TauCeti.AlgebraicTopology.Quasicategory.SymmetricMonoidal
 import TauCeti.AlgebraicTopology.Quasicategory.Cartesian.Equivalence
 import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.Comparison
 import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.HornFilling
@@ -15,6 +15,17 @@ import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.Uniqueness
 import TauCeti.AlgebraicTopology.Quasicategory.FullSubcategory.CategoricalEquivalence
 import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
 import TauCeti.CategoryTheory.Subfunctor.Pullback
+import TauCeti.AlgebraicTopology.SimplicialSet.CompStruct
+import TauCeti.AlgebraicTopology.SimplicialSet.Vertex
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Full symmetric monoidal subcategories

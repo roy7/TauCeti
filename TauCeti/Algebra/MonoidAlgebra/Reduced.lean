@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.MapDomain
-public import TauCeti.Algebra.Ring.IsFormallyReal
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import TauCeti.Algebra.Ring.IsFormallyReal
 public import Mathlib.Algebra.CharP.Defs
 public import Mathlib.RingTheory.Nilpotent.Basic
 import Mathlib.Algebra.Algebra.Rat
@@ -17,6 +17,9 @@ import Mathlib.RingTheory.TensorProduct.MonoidAlgebra
 import Mathlib.Tactic.Ring
 import TauCeti.Algebra.MonoidAlgebra.Frobenius
 import TauCeti.RingTheory.TensorProduct.Reduced
+public import Mathlib.Algebra.Ring.IsFormallyReal
+public import Mathlib.Algebra.MonoidAlgebra.Defs
+public import Mathlib.Algebra.Algebra.Defs
 
 /-!
 # Reduced group algebras and monoid algebras

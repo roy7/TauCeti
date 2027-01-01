@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.FlagVolume
+import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.FlagVolume
 
 import Mathlib.Analysis.Convex.Basic
 import TauCeti.Data.ZMod.Periodic
+public import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.Basic
+public import TauCeti.MeasureTheory.Measure.Lebesgue.PieriCone
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
 
 /-!
 # The cone of Pieri's inequalities in defect coordinates

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ContinuousMap.Ascoli
+import TauCeti.Topology.ContinuousMap.Ascoli
 import Mathlib.Topology.Compactness.SigmaCompact
 import TauCeti.Order.Filter.AtTopBot
 import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import Mathlib.Topology.UniformSpace.Equicontinuity
 
 /-!
 # Arzelà–Ascoli with eventual local hypotheses

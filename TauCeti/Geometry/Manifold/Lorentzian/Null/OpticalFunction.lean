@@ -9,6 +9,10 @@ public import Mathlib.Geometry.Manifold.Submersion
 public import TauCeti.Geometry.Manifold.Lorentzian.Null.Hypersurface
 public import TauCeti.Geometry.Manifold.RegularValue.Level.Open
 import TauCeti.Geometry.Manifold.Submersion.Split
+import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Optical functions

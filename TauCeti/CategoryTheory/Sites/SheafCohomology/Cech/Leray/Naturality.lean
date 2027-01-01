@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Pullback
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Pullback
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Leray.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Naturality of Leray's comparison

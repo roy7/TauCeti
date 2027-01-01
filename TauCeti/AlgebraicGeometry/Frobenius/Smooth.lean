@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Frobenius.AffineSpace
+import TauCeti.AlgebraicGeometry.Frobenius.AffineSpace
 public import TauCeti.AlgebraicGeometry.Frobenius.Twist
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.EtaleCoordinates
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.EtaleCoordinates
 public import Mathlib.AlgebraicGeometry.ResidueField
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
 import TauCeti.AlgebraicGeometry.Restrict
+import TauCeti.AlgebraicGeometry.Frobenius.Etale
+import TauCeti.AlgebraicGeometry.Frobenius.UniversalHomeomorphism
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # The relative Frobenius of a smooth morphism is finite locally free

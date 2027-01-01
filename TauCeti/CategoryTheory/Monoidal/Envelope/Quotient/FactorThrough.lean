@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Envelope.Quotient.Basic
+import TauCeti.CategoryTheory.Monoidal.Envelope.Quotient.Basic
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.FactorThrough
+public import TauCeti.CategoryTheory.Monoidal.Ideal.Basic
 
 /-!
 # Tensor ideals of maps factoring through a class of objects

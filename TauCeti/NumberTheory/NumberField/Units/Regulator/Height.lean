@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Units.Regulator.Basic
+import TauCeti.NumberTheory.NumberField.Units.Regulator.Basic
+import TauCeti.NumberTheory.NumberField.Units.Log.Embedding
+public import Mathlib.NumberTheory.NumberField.Units.Regulator
+import TauCeti.NumberTheory.Height.NumberField
+public import Mathlib.NumberTheory.Height.NumberField
 
 /-!
 # Bounding the regulator by heights

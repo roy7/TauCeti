@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.MinTensor.Product
-public import TauCeti.Analysis.CStarAlgebra.TensorProduct.Prod
+import TauCeti.Analysis.CStarAlgebra.TensorProduct.Prod
 import Mathlib.Algebra.Star.Orthogonal
 import Mathlib.Analysis.CStarAlgebra.GelfandDuality
 import TauCeti.Analysis.CStarAlgebra.SpatialNorm.Map
+import Mathlib.Analysis.CStarAlgebra.Hom
 
 /-!
 # The minimal C*-tensor product distributes over direct sums

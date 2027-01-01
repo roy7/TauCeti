@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Picard.Rank
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.Picard.Rank
 import Mathlib.GroupTheory.FiniteAbelian.Basic
 import Mathlib.LinearAlgebra.Dimension.Torsion.Finite
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Picard.Basic
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # The degree-zero numerical Picard group

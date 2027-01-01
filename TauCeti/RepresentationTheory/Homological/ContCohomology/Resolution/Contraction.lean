@@ -7,7 +7,12 @@ module
 
 public import Mathlib.Algebra.Homology.Homotopy
 public import Mathlib.Algebra.Homology.Single
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # A contraction of the coinduced resolution

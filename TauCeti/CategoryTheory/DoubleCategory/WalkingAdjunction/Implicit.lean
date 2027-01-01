@@ -9,6 +9,7 @@ public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Universal
 public import TauCeti.CategoryTheory.DoubleCategory.Globular.OfBicategory.Comparison
 public import TauCeti.CategoryTheory.DoubleCategory.Implicit.Adjunction
 import TauCeti.CategoryTheory.Bicategory.Adjunction.Pseudofunctor
+import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
 
 /-!
 # The walking adjunction in implicit 2-categories

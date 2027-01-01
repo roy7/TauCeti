@@ -7,9 +7,10 @@ module
 
 public import Mathlib.GroupTheory.Commutator.Basic
 public import Mathlib.GroupTheory.OrderOfElement
-public import TauCeti.GroupTheory.CSA
+import TauCeti.GroupTheory.CSA
 public import TauCeti.GroupTheory.GroupAlgGeom.Discrimination
-public import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Algebra.Group.Subgroup.Centralizer
 
 /-!
 # The big powers property

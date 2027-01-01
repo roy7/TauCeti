@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Slice
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.NormalForm.Basic
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Slice
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.NormalForm.Basic
 import TauCeti.Topology.Algebra.Module.ModuleTopology
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Model
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.RepresentationTheory.Stabilizer
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The preimage of a locally closed coadjoint orbit near an orbit

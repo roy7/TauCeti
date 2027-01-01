@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.RingTheory.Semisimple.PositiveInvolution.Blocks
-public import TauCeti.RingTheory.Semisimple.PositiveInvolution.StandardAdjoint
+import TauCeti.RingTheory.Semisimple.PositiveInvolution.Blocks
+import TauCeti.RingTheory.Semisimple.PositiveInvolution.StandardAdjoint
 import TauCeti.Algebra.Quaternion.ReducedTrace
 import TauCeti.Analysis.RCLike.Basic
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
 import TauCeti.LinearAlgebra.Matrix.Trace.Positive
+public import TauCeti.Algebra.Star.Rosati
+import TauCeti.Algebra.Quaternion.Basic
+public import Mathlib.Algebra.Quaternion
+public import Mathlib.LinearAlgebra.Matrix.PosDef
 
 /-!
 # The normal form of a positive involution on a finite-dimensional real algebra

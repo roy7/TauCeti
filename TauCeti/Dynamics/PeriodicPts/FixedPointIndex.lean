@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Perturbation
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Perturbation
 public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
 import Mathlib.Topology.MetricSpace.Thickening
 import Mathlib.Topology.UniformSpace.HeineCantor
 import TauCeti.Dynamics.PeriodicPts.LocalPerturbation
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Basic
 
 /-!
 # Counting periodic points of a perturbed map by the fixed-point index

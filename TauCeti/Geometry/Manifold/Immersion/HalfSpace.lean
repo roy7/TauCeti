@@ -12,6 +12,7 @@ import TauCeti.Geometry.Manifold.Boundary.TranslatedChart
 import TauCeti.Geometry.Manifold.Immersion.Interior
 import TauCeti.Geometry.Manifold.IsManifold.Interior.Chart
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Immersions of a manifold with boundary into the interior of another

@@ -9,6 +9,7 @@ public import TauCeti.CategoryTheory.DoubleCategory.Implicit.RepresentedFunctor.
 public import TauCeti.CategoryTheory.DoubleCategory.Implicit.GeneratorFunctor
 import TauCeti.CategoryTheory.EqToHom
 import TauCeti.CategoryTheory.InducedCategory
+public import TauCeti.CategoryTheory.DoubleCategory.Globular.Functor
 
 /-!
 # Naturality of recursive representation

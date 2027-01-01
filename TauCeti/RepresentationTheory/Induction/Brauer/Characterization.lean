@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Brauer.Induction
+import TauCeti.RepresentationTheory.Induction.Brauer.Induction
+public import TauCeti.GroupTheory.Elementary
+public import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
 
 /-!
 # Brauer's characterization of characters

@@ -20,6 +20,8 @@ import TauCeti.Computability.SingleOracle.Staged.Search
 import TauCeti.Data.List.Sections
 import TauCeti.Data.PFun.Basic
 import TauCeti.Order.KonigLemma
+import TauCeti.Computability.Hierarchy.Closure
+import TauCeti.Computability.RecursiveIn
 
 /-!
 # Trees, König's lemma, and Kleene's basis theorem for `ω`-models

@@ -15,6 +15,14 @@ import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Convolution
 import TauCeti.Algebra.Polynomial.Degree.Map
 import TauCeti.LinearAlgebra.Charpoly.Nilpotent
 import TauCeti.RingTheory.Derivation.LocallyNilpotent
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The exponential on the nilpotent cone

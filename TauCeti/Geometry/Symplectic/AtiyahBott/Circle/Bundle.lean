@@ -12,6 +12,9 @@ public import TauCeti.Geometry.Symplectic.AtiyahBott.Circle.Surface
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Circle
 import TauCeti.Geometry.Lie.MaurerCartan.Circle
 import TauCeti.Geometry.Lie.Subgroup.Commutative
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The moduli torus of flat connections on a principal circle bundle

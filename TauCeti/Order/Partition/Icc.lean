@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Order.Partition.Coarsen
+import TauCeti.Order.Partition.Finpartition
 
 /-!
 # Intervals of the partition lattice

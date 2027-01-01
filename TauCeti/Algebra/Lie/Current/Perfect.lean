@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.ResidueCocycle
-public import TauCeti.Algebra.Lie.Extension.Basic
+import TauCeti.Algebra.Lie.Extension.Basic
 public import Mathlib.Algebra.Lie.Solvable
+public import Mathlib.Algebra.Lie.Extension
 
 /-!
 # Perfectness of residue central extensions

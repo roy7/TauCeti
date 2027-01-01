@@ -8,6 +8,11 @@ module
 public import TauCeti.Algebra.NilHecke.Idempotent
 public import TauCeti.Algebra.NilHecke.Polynomial.Grading
 public import TauCeti.Algebra.Category.GradedModuleCat.Ideal
+import TauCeti.RingTheory.MvPolynomial.Demazure.Staircase
+import TauCeti.Algebra.Category.GradedModuleCat.Projective
+import TauCeti.GroupTheory.Perm.LongestElement
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The graded nilHecke divided-power projective

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Decomposition
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Decomposition
 public import Mathlib.Algebra.Lie.Engel
+public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Basic
+public import TauCeti.Algebra.Lie.CartanInvolution.Basic
+public import TauCeti.LinearAlgebra.Eigenspace.Nonneg
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # The positive restricted root space `𝔫`

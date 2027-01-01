@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomMeasure.Law
+import TauCeti.Probability.RandomMeasure.Law
 import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 import Mathlib.Topology.Compactness.SigmaCompact
+public import Mathlib.MeasureTheory.Measure.GiryMonad
 
 /-!
 # Relatively compact windows determine the law of a random measure

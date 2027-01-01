@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.Vertex.Comparison.Fields
 public import TauCeti.Algebra.Vertex.Module.Hom
-public import TauCeti.Algebra.BigOperators.Finprod
+import TauCeti.Algebra.BigOperators.Finprod
 public import Mathlib.Data.Nat.Cast.SetInterval
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Full exponent-indexed weak-module transport

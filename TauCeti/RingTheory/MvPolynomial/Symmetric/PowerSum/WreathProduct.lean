@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Perm.WreathProduct.CycleProduct
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic
+public import Mathlib.Algebra.MvPolynomial.Expand
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Power-sum polynomials of the cycle types of block permutations

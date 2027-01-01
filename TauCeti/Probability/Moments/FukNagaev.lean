@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Probability.IdentDistrib
 public import Mathlib.Probability.Moments.Basic
-public import TauCeti.Analysis.Asymptotics.RegularVariation.TailFunction
+import TauCeti.Analysis.Asymptotics.RegularVariation.TailFunction
 public import TauCeti.MeasureTheory.Group.Convolution.Power
 import TauCeti.Probability.Independence.ConvolutionPower
 import TauCeti.Probability.Independence.IdenticallyDistributed
 import TauCeti.Probability.Moments.Poisson.Chernoff
 import TauCeti.Probability.Moments.Poisson.MGF
+public import TauCeti.Analysis.CompletelyMonotone.Laplace.TailFunction
+public import TauCeti.Analysis.Asymptotics.RegularVariation.Basic
 
 /-!
 # The Fuk–Nagaev inequality for nonnegative summands

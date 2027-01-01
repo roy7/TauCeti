@@ -13,6 +13,8 @@ import TauCeti.MeasureTheory.Measure.CharacteristicFunction.ConvergenceOfTypes
 import TauCeti.Probability.Distributions.Stable.Classification
 import TauCeti.Probability.InfinitelyDivisible.DomainOfAttraction.Norming
 import TauCeti.Probability.InfinitelyDivisible.TruncatedMoments
+import TauCeti.Probability.InfinitelyDivisible.DomainOfAttraction.Basic
+import TauCeti.Probability.InfinitelyDivisible.Representation
 
 /-!
 # Truncated moments and centering in a stable domain of attraction

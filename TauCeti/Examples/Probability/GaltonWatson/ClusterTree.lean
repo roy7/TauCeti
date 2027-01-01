@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.GaltonWatson.ClusterTree
+import TauCeti.Probability.GaltonWatson.ClusterTree
 
 /-!
 # Examples: percolation clusters of Bienaymé–Galton–Watson trees

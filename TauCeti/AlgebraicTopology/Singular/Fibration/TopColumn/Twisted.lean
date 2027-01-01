@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Fibration.TopCell.Twisted
+import TauCeti.AlgebraicTopology.Singular.Fibration.TopCell.Twisted
 public import TauCeti.AlgebraicTopology.Singular.Twisted.FilteredSpace
+public import TauCeti.AlgebraicTopology.Singular.Twisted.LivesOver
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
 
 /-!
 # The top column of the Serre spectral sequence with local coefficients

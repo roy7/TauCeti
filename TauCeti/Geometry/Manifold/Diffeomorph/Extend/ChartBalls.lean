@@ -5,11 +5,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Diffeomorph.Extend.ClosedSets
+import TauCeti.Geometry.Manifold.Diffeomorph.Extend.ClosedSets
 
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Topology.MetricSpace.SeparatedBalls
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # Extending a complement diffeomorphism across chart balls

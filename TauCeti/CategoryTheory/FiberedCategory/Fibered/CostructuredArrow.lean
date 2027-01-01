@@ -9,6 +9,8 @@ public import Mathlib.CategoryTheory.MorphismProperty.Composition
 public import Mathlib.CategoryTheory.MorphismProperty.IsInvertedBy
 public import TauCeti.CategoryTheory.FiberedCategory.Cocleavage
 public import TauCeti.CategoryTheory.FiberedCategory.Fibered.Comma
+import TauCeti.CategoryTheory.FiberedCategory.Cartesian.Basic
+import Mathlib.Tactic.SetLike
 
 /-!
 # The reflection of costructured arrows onto a fibre

@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.FiniteCohomology.DegreeTwo
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Numerical forms of the local Euler characteristic formula

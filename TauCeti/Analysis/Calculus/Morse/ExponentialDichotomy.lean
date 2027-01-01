@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.HessianFlow
-public import TauCeti.Analysis.ODE.ExponentialDichotomy
+import TauCeti.Analysis.ODE.ExponentialDichotomy
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exponential bounds for a linearized Morse flow

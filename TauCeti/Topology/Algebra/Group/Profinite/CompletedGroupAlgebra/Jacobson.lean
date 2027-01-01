@@ -10,6 +10,10 @@ public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Bas
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
 import TauCeti.Algebra.MonoidAlgebra.Jacobson
 import TauCeti.RingTheory.Jacobson.Basic
+import TauCeti.Algebra.MonoidAlgebra.Basic
+import Mathlib.RingTheory.FiniteLength
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Jacobson radical of a completed group algebra

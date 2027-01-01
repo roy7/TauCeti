@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Harmonic.Signature
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.Signature
 import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Pairing
 import TauCeti.Geometry.Manifold.Riemannian.L2Form.Adjoint
 import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Hodge
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.SelfDual.Basic
+public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.IntersectionForm
+import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Energy
+public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
+public import TauCeti.Analysis.Calculus.CoordinateDeriv
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.LinearEquiv.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Closed forms with prescribed class and self-dual part

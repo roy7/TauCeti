@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Projectivization
+import TauCeti.Algebra.Category.FGModuleCat.Projectivization
 public import TauCeti.Algebra.Category.FGModuleCat.Tilting.Basic
-public import TauCeti.CategoryTheory.Preadditive.Projectivization.Resolution
+import TauCeti.CategoryTheory.Preadditive.Projectivization.Resolution
 import Mathlib.CategoryTheory.ObjectProperty.HasFiniteResolution.Projective
 import TauCeti.Algebra.Category.FGModuleCat.Zero
 import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+public import TauCeti.Algebra.Category.FGModuleCat.End
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
 
 /-!
 # A tilting module over its endomorphism ring

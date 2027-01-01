@@ -15,6 +15,9 @@ import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.BoundedAbove
 import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Cohomology
 import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Retract
 import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Single
+import TauCeti.CategoryTheory.Limits.Shapes.ZeroMorphisms
+import TauCeti.AlgebraicGeometry.Modules.FiniteType
+import Mathlib.Algebra.Category.ModuleCat.Biproducts
 
 /-!
 # Pseudo-coherence is `m`-pseudo-coherence for every `m`

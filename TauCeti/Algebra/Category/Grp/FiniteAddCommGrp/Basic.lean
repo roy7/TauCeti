@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.Category.Grp.IsFinite
 public import Mathlib.Algebra.Category.Grp.Ulift
 public import Mathlib.CategoryTheory.Abelian.Subcategory
-public import TauCeti.CategoryTheory.ObjectProperty.Extensions
-public import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.CategoryTheory.ObjectProperty.Extensions
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 public import TauCeti.Data.ZMod.MonoidHomEquiv
 
 /-!

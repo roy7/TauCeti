@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.SkewHermitian
-public import TauCeti.NumberTheory.NumberField.CMField.AddChar
+import TauCeti.Analysis.HeisenbergModel.SkewHermitian
+import TauCeti.NumberTheory.NumberField.CMField.AddChar
 public import TauCeti.Algebra.Star.SelfAdjoint
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.MulVec.Uncurry
 public import TauCeti.LinearAlgebra.Matrix.Kronecker.Basic
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+public import TauCeti.Analysis.HeisenbergModel.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The adelic Heisenberg datum of a CM field

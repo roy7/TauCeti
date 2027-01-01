@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.Final.Colimit
-public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Adjunction.Final
+import TauCeti.AlgebraicTopology.Quasicategory.Final.Colimit
+import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Adjunction.Final
+public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Adjunction
+public import TauCeti.AlgebraicTopology.Quasicategory.Limit.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
 
 /-!
 # Split augmented simplicial objects are colimit diagrams

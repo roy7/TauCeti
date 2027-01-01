@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.AlmostComplex
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Metric
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Metric
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.AlmostComplexType
 import TauCeti.Geometry.Manifold.Riemannian.Codifferential.AlmostKahler
+public import TauCeti.Geometry.Manifold.TwoForm.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The complex-linear Seiberg–Witten deformation operator and principal-symbol homotopy

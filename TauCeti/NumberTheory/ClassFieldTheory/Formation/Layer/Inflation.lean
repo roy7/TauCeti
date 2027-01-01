@@ -7,9 +7,9 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Character
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.CoefficientMap
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Conjugation
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Restriction
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Conjugation
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Restriction
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Basic
 import Mathlib.Topology.Algebra.IsUniformGroup.DiscreteSubgroup
 import TauCeti.GroupTheory.GroupAction.FixedPoints
 import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.Colimit
@@ -18,6 +18,7 @@ import TauCeti.RepresentationTheory.Homological.ContCohomology.GroupCohomologyIs
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Transgression
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+public import TauCeti.Topology.Algebra.Group.Basic
 
 /-!
 # Inflation from a finite normal layer to its ground subgroup

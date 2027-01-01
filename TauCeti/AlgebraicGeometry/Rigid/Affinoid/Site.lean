@@ -7,7 +7,11 @@ module
 
 public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Presheaf
 public import TauCeti.RingTheory.Affinoid.Subdomain.Preimage
-public import TauCeti.Topology.GTopology.Finite
+import TauCeti.Topology.GTopology.Finite
+public import TauCeti.Topology.GTopology.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The weak classical affinoid site

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Compactification.BaseChange
+import TauCeti.AlgebraicGeometry.Compactification.BaseChange
 public import TauCeti.AlgebraicGeometry.Compactification.Closure
 public import TauCeti.AlgebraicGeometry.Compactification.Uniqueness
-public import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Compactifications induced along quasi-compact immersions

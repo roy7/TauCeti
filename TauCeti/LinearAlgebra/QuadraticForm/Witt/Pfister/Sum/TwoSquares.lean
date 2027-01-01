@@ -11,6 +11,7 @@ import Mathlib.Algebra.CharP.Algebra
 import TauCeti.FieldTheory.IsCi.RationalFunctions
 import TauCeti.LinearAlgebra.QuadraticForm.Witt.Pfister.Round
 import TauCeti.LinearAlgebra.QuadraticForm.Witt.Round
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Pfister forms over real rational function fields represent sums of two squares

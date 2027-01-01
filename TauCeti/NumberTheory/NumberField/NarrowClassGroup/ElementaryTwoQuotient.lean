@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Finite
-public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.TotallyComplex
+import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Finite
+import TauCeti.NumberTheory.NumberField.NarrowClassGroup.TotallyComplex
 public import TauCeti.RingTheory.ClassGroup.ElementaryTwoQuotient
+public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Basic
+public import Mathlib.NumberTheory.NumberField.ClassNumber
 
 /-!
 # The elementary-2 quotient of the narrow class group

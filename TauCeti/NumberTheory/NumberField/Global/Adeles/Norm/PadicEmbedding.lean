@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Continuity
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Continuity
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.PadicEmbedding
-public import TauCeti.RingTheory.Norm.Embeddings
+import TauCeti.RingTheory.Norm.Embeddings
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The extension of a `p`-adic embedding to the finite adeles, at norms

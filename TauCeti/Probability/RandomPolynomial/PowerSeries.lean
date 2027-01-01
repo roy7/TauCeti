@@ -18,6 +18,8 @@ import TauCeti.Analysis.SpecificLimits.Normed
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.Probability.Distributions.Gaussian.Moments
 import TauCeti.Probability.Distributions.Gaussian.Series
+import TauCeti.Probability.Distributions.Gaussian.MeanVariance
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Value–derivative covariances of two Gaussian random power series

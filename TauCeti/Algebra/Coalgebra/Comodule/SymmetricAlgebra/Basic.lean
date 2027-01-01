@@ -5,14 +5,16 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Algebra.PointsAction
-public import TauCeti.Algebra.Coalgebra.Comodule.OfSubmodule
+import TauCeti.Algebra.Coalgebra.Comodule.Algebra.PointsAction
+import TauCeti.Algebra.Coalgebra.Comodule.OfSubmodule
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Semilinear
-public import TauCeti.RingTheory.GradedAlgebra.DecomposeTensor
+import TauCeti.RingTheory.GradedAlgebra.DecomposeTensor
 
 import TauCeti.Algebra.Coalgebra.Comodule.CodRestrictOfInjective
 import TauCeti.RingTheory.TensorProduct.Maps
+public import TauCeti.Algebra.Coalgebra.Comodule.Algebra.Basic
+public import Mathlib.LinearAlgebra.TensorProduct.Decomposition
 
 /-!
 # The graded symmetric algebra of a comodule

@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.Ring.Ordering.Space
-public import TauCeti.FieldTheory.RealClosure.Basic
+import TauCeti.Algebra.Order.Ring.Ordering.Space
+import TauCeti.FieldTheory.RealClosure.Basic
 public import Mathlib.RingTheory.Localization.FractionRing
 
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
+import TauCeti.Algebra.Order.Ring.Ordering.Map
+public import Mathlib.Algebra.Order.Ring.Ordering.Defs
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+public import Mathlib.RingTheory.Ideal.Quotient.Defs
 
 /-! # Prime cones are pullbacks of orderings of real closed fields
 

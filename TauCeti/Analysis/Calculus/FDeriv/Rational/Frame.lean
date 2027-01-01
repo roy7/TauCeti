@@ -7,7 +7,9 @@ module
 
 public import TauCeti.RingTheory.MatrixPolynomialAlgebra
 public import Mathlib.Analysis.Matrix.Normed
-public import TauCeti.Analysis.Calculus.FDeriv.Div
+import TauCeti.Analysis.Calculus.FDeriv.Div
+import TauCeti.Algebra.Polynomial.OfFn
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # Differentiating a rational frame

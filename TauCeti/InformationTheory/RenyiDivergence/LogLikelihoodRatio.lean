@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.KullbackLeibler.Basic
+import TauCeti.InformationTheory.KullbackLeibler.Basic
 public import TauCeti.InformationTheory.RenyiDivergence.Basic
-public import TauCeti.Probability.Moments.Basic
+import TauCeti.Probability.Moments.Basic
+public import Mathlib.InformationTheory.KullbackLeibler.Basic
+public import Mathlib.Probability.Moments.Basic
 
 /-!
 # Rényi divergence as a cumulant-generating function quotient

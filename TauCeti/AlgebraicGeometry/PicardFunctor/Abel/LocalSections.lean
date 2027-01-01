@@ -5,12 +5,18 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.HighDegree
+import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.HighDegree
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Represented
 import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.AtPoint
 import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.BaseChange
 import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidified.Sheaf
 import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidity
+public import TauCeti.AlgebraicGeometry.Curves.Cohomology.Disconnected.Basic
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Local sections of high-degree Abel--Jacobi morphisms

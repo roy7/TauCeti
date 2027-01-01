@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.Action.Koopman
+import TauCeti.Dynamics.Ergodic.Action.Koopman
 public import TauCeti.Dynamics.Ergodic.Action.WeakMixing.Basic
-public import TauCeti.MeasureTheory.Group.Action
+import TauCeti.MeasureTheory.Group.Action
 import TauCeti.Analysis.Semigroups.Group.MeanErgodic
 import TauCeti.Analysis.SpecificLimits.Cesaro.Integral
 import TauCeti.Dynamics.Ergodic.Action.MeanErgodic
 import TauCeti.Analysis.InnerProductSpace.L2.Product
 import TauCeti.MeasureTheory.Function.L2Space
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The multiplier property of weak mixing

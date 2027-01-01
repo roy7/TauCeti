@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Normed.Field.Basic
 public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
 public import Mathlib.RingTheory.PowerSeries.Basic
 public import Mathlib.Topology.Algebra.InfiniteSum.Defs
-public import TauCeti.Algebra.Ring.QPochhammer.Basic
+import TauCeti.Algebra.Ring.QPochhammer.Basic
 public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Multinomial
 import Mathlib.Analysis.Normed.Field.Instances
 import Mathlib.Analysis.Normed.Module.Completion
@@ -23,6 +23,7 @@ import TauCeti.RingTheory.Polynomial.GaussianBinomial.Vandermonde
 import TauCeti.RingTheory.PowerSeries.EvalAt
 import TauCeti.RingTheory.PowerSeries.ProdOneSubXPow
 import TauCeti.Topology.Algebra.UniformRing
+import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
 
 /-!
 # Hall's partition identity

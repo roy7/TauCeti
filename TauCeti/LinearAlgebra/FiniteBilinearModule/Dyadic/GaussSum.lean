@@ -7,10 +7,11 @@ module
 
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.Cyclic
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.RankTwo.Basic
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.Orthogonal.GaussSum
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Orthogonal.GaussSum
 import TauCeti.Data.ZMod.MulCastHom
 import TauCeti.Data.ZMod.Torsion
 import TauCeti.GroupTheory.Coset.Fiber
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.GaussSum
 
 /-!
 # Gauss sums of the dyadic generators

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.GroupAlgebra.TieIdeal
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Ribet
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Tied rows on the block

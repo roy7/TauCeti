@@ -8,11 +8,12 @@ module
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Representation.MixedPoint
-public import TauCeti.Algebra.AlgebraicGroup.Representation.NeatPoint.EigenvalueGroup
+import TauCeti.Algebra.AlgebraicGroup.Representation.NeatPoint.EigenvalueGroup
 import TauCeti.LinearAlgebra.Eigenspace.Aeval
 import TauCeti.LinearAlgebra.Eigenspace.Commute
 import TauCeti.LinearAlgebra.Eigenspace.Decomposition
 import TauCeti.LinearAlgebra.GeneralLinearGroup.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Eigenvalues of the semisimple part of a point

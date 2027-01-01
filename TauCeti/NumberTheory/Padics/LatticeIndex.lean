@@ -11,6 +11,9 @@ import TauCeti.Algebra.Group.Primary.Basic
 import TauCeti.Algebra.Group.Primary.Card
 import TauCeti.Algebra.Module.Submodule.Finite
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.Algebra.Module.Lattice
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Relative indices of localized lattices

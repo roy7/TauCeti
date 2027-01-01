@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Schmidt
+import TauCeti.Analysis.InnerProductSpace.Schmidt
 public import TauCeti.Analysis.PDE.Spectrum.Basic
-public import TauCeti.MeasureTheory.Function.L2Space
+import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.Analysis.PDE.DirichletProblem.Poincare
+import TauCeti.Analysis.Sobolev.RellichKondrachov
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Dirichlet eigenvalues as a sequence

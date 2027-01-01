@@ -7,7 +7,10 @@ module
 
 public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.CosetMap
 public import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Cosets
-public import TauCeti.NumberTheory.HeckeRing.Normalizer
+import TauCeti.NumberTheory.HeckeRing.Normalizer
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The `Γ₀(N)`-double coset of a diagonal matrix

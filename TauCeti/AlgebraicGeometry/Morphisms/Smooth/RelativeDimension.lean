@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
-public import TauCeti.AlgebraicGeometry.Scheme.FunctionField
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
+import TauCeti.AlgebraicGeometry.Scheme.FunctionField
 public import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
 public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
-public import TauCeti.RingTheory.Smooth.KrullDimension
+import TauCeti.RingTheory.Smooth.KrullDimension
 import Mathlib.AlgebraicGeometry.Morphisms.FlatMono
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 import Mathlib.CategoryTheory.Limits.EpiMono
@@ -23,6 +23,11 @@ import TauCeti.AlgebraicGeometry.Morphisms.Flat.Dimension
 import TauCeti.AlgebraicGeometry.ResidueField
 import TauCeti.AlgebraicGeometry.Restrict
 import TauCeti.AlgebraicGeometry.Scheme.PureDimensional
+public import TauCeti.FieldTheory.FunctionField.Basic
+import TauCeti.AlgebraicGeometry.Scheme.LocalDimension
+public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
+import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+import TauCeti.Topology.KrullDimension.Basic
 
 /-!
 # The relative dimension of smooth morphisms

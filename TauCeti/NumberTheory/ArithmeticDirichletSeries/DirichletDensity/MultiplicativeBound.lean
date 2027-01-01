@@ -9,6 +9,12 @@ public import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Pr
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Convergence
 import TauCeti.NumberTheory.EulerProduct.Summable
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Counting
+import TauCeti.NumberTheory.Padics.HeightOneSpectrum
+public import Mathlib.NumberTheory.Padics.HeightOneSpectrum
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Prime densities below a multiplicative function

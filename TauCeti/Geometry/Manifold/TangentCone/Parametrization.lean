@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
-public import TauCeti.Geometry.Manifold.LocallyFlat.Basic
+import TauCeti.Geometry.Manifold.LocallyFlat.Basic
 public import TauCeti.Geometry.Manifold.TangentCone.Basic
 import Mathlib.Analysis.LocallyConvex.HahnBanach
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The tangent space of a parametrized subset

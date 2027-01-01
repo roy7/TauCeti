@@ -14,6 +14,7 @@ import TauCeti.Algebra.Category.FGModuleCat.Exact
 import TauCeti.Algebra.Category.FGModuleCat.Generator.Basic
 import TauCeti.Algebra.Module.Torsion.Basic
 import TauCeti.LinearAlgebra.Dual.DoubleDual
+import TauCeti.Algebra.Category.FGModuleCat.Zero
 
 /-!
 # Checks: weak stability functions

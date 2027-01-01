@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.StrongSite.Basic
 public import TauCeti.Topology.GTopology.Restrict
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Restriction of the strong affinoid G-topology to an affinoid subdomain

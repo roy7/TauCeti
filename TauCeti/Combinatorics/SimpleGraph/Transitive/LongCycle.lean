@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Transitive.Connectivity
+import TauCeti.Combinatorics.SimpleGraph.Transitive.Connectivity
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.CommonCycle
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.LongestCycle
 import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.Cycle
 import TauCeti.Combinatorics.SimpleGraph.Paths
 import TauCeti.GroupTheory.GroupAction.Transitive
+public import TauCeti.Combinatorics.SimpleGraph.Transitive.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
 
 /-!
 # Long cycles in vertex-transitive graphs

@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.ChangeEnd
-public import TauCeti.Geometry.Symplectic.Complex.ImInner.Propagator
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.ChangeEnd
+import TauCeti.Geometry.Symplectic.Complex.ImInner.Propagator
 public import TauCeti.Geometry.Symplectic.ConleyZehnder
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.BandChart
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Stationary
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.PathOfLoops
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.Topology.UniformSpace.UniformConvergence.Rate
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Changing the asymptotic loop of a Cauchy–Riemann operator at an end

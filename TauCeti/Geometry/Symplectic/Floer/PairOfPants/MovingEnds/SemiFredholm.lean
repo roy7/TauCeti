@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.ThricePuncturedSphere.MovingEnds
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.End.Estimate
+import TauCeti.Analysis.Complex.ThricePuncturedSphere.MovingEnds
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.End.Estimate
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Patching
 import TauCeti.Geometry.Symplectic.Floer.SemiFredholm.Patching
 import TauCeti.Topology.Separation.Basic
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+public import TauCeti.Analysis.ODE.PeriodicOrbitLimit
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The semi-Fredholm estimate of the linearized Floer operator on spheres with moving input ends

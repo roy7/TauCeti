@@ -5,9 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Trace.Square
+import TauCeti.LinearAlgebra.Matrix.Trace.Square
 public import Mathlib.Algebra.Order.Field.Basic
 import Mathlib.Tactic.Linarith
+public import Mathlib.LinearAlgebra.Matrix.Symmetric
+public import Mathlib.LinearAlgebra.Matrix.Trace
 
 /-!
 # The trace bound for a symmetric Riccati equation

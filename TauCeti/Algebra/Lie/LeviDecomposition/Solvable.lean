@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.CartanCriterion
-public import TauCeti.Algebra.Lie.LeviDecomposition.Abelian
-public import TauCeti.Algebra.Lie.SemiDirect.Basic
+import TauCeti.Algebra.Lie.LeviDecomposition.Abelian
+import TauCeti.Algebra.Lie.SemiDirect.Basic
+import TauCeti.Algebra.Lie.Killing.Quotient
+public import Mathlib.Algebra.Lie.SemiDirect
+import TauCeti.Algebra.Lie.Solvable.Basic
+import TauCeti.Algebra.Lie.Quotient
+import TauCeti.Algebra.Lie.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Levi's theorem

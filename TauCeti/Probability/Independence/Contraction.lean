@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Independence.Sign
+import TauCeti.Probability.Independence.Sign
 import TauCeti.MeasureTheory.Function.LpSeminorm.ComplexSign
+public import Mathlib.Probability.Independence.Basic
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
 
 /-!
 # Contraction of independent symmetric vector summands

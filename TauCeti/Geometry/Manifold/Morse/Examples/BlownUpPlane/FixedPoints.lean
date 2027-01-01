@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Manifold.Morse.Examples.BlownUpPlane.Basic
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 import TauCeti.LinearAlgebra.Projectivization.AffineChart
 import TauCeti.Topology.Algebra.Projectivization
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The blown-up plane in `ℂP² × ℂP¹` and the fixed points of its circle action

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.State.Space
+import TauCeti.Analysis.CStarAlgebra.State.Space
 public import Mathlib.Algebra.Order.Star.Unitization
 public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range
 public import Mathlib.Analysis.CStarAlgebra.Unitization
@@ -13,6 +13,9 @@ public import TauCeti.Analysis.CStarAlgebra.State.Unitization
 import Mathlib.Analysis.CStarAlgebra.Hom
 import TauCeti.Analysis.LocallyConvex.WeakDual.Basic
 import TauCeti.Analysis.Normed.Module.HahnBanach.Basic
+import TauCeti.Analysis.CStarAlgebra.PositiveLinearFunctional.Basic
+import TauCeti.Topology.Algebra.Module.Spaces.WeakDual
+public import Mathlib.Analysis.CStarAlgebra.ApproximateUnit
 
 /-!
 # Restriction and extension of states

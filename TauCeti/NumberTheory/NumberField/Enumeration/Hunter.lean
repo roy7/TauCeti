@@ -22,6 +22,9 @@ import TauCeti.NumberTheory.NumberField.Discriminant.OfIntegralBasis
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Trace
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Basic
 import TauCeti.RingTheory.Trace.RingHom
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Hunter's theorem

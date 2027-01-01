@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Cap.PairOfPants
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Conjugation.BasepointChange
+import TauCeti.Topology.Homotopy.HomotopyGroup.Conjugation.BasepointChange
 public import TauCeti.Topology.Homotopy.HomotopyGroup.Conjugation.Homotopy
 public import TauCeti.Topology.Homotopy.HomotopyGroup.Conjugation.LoopTrans
-public import TauCeti.Topology.Homotopy.AsymptoticCylinder
+import TauCeti.Topology.Homotopy.AsymptoticCylinder
 public import TauCeti.Topology.Homotopy.TimeReparam
 import TauCeti.Topology.Path.Map
 import TauCeti.Topology.PathSpace.Loop
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
+import TauCeti.Topology.Homotopy.Path
 
 /-!
 # Transporting caps of loops along paths and along free homotopies of loops

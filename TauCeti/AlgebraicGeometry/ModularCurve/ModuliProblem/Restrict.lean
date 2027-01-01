@@ -7,8 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.Ell.ChangeOfBase
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem
-public import TauCeti.CategoryTheory.Adjunction.Representable
+import TauCeti.CategoryTheory.Adjunction.Representable
 import TauCeti.CategoryTheory.Yoneda
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Restriction of moduli problems along a morphism of base schemes

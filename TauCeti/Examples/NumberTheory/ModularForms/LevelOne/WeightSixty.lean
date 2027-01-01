@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.WeightSixty
-public import TauCeti.FieldTheory.GaloisGroups.Reduction
+import TauCeti.FieldTheory.GaloisGroups.Reduction
 
 import Mathlib.Algebra.Polynomial.Eval.Irreducible
 import Mathlib.Tactic.ReduceModChar
 import TauCeti.Algebra.Polynomial.SpecificDegree
 import TauCeti.FieldTheory.GaloisGroups.Quintic
+public import TauCeti.RingTheory.Polynomial.FactorDegrees
+import Mathlib.RingTheory.Radical.NatInt
+public import Mathlib.Analysis.Complex.Polynomial.Basic
+import Mathlib.GroupTheory.Nilpotent
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Galois group of the weight-sixty Hecke polynomial

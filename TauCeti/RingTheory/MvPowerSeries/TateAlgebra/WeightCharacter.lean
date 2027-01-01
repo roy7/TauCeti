@@ -9,6 +9,8 @@ public import TauCeti.LinearAlgebra.Matrix.Sigma0.Basic
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Moebius.Basic
 import TauCeti.Analysis.Normed.Ring.MulUnit
 import TauCeti.Analysis.Normed.Ring.UnitBall
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Analytic weights and their automorphy factors on Tate algebras

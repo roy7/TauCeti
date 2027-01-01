@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiff.Holder.AddCircle
-public import TauCeti.Geometry.Manifold.ContMDiff.Holder.Comp.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.Holder.AddCircle
+import TauCeti.Geometry.Manifold.ContMDiff.Holder.Comp.Basic
 public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 public import TauCeti.Analysis.Holder.Iterated
 import TauCeti.Analysis.Holder.AbsRpow
 import TauCeti.Analysis.SpecialFunctions.Pow.Regularity
 import TauCeti.Geometry.Manifold.ContMDiff.Holder.Comp.PositiveOrder
 import TauCeti.Topology.MetricSpace.Holder
+public import TauCeti.Geometry.Manifold.ContMDiff.Holder
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
 
 /-!
 # Hölder classes of local powers on the circle

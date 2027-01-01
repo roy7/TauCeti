@@ -10,6 +10,8 @@ public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpo
 public import Mathlib.Topology.Semicontinuity.Basic
 public import Mathlib.Topology.Order.MonotoneConvergence
 public import TauCeti.Analysis.CStarAlgebra.Trace.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Lower semicontinuity, semifiniteness and density of traces

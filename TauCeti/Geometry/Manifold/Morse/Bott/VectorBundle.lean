@@ -21,6 +21,7 @@ import TauCeti.Topology.FiberBundle.Countable
 import TauCeti.Topology.FiberBundle.LocallyCompact
 import TauCeti.Topology.FiberBundle.Separation
 import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Analysis.Normed.Operator.Bilinear
 
 /-!
 # The parametric Morse lemma in a vector bundle

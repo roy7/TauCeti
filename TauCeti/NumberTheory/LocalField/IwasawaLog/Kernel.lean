@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.IwasawaLog.Basic
-public import TauCeti.NumberTheory.LocalField.Logarithm
-public import TauCeti.NumberTheory.LocalField.RootsOfUnity.Basic
+import TauCeti.NumberTheory.LocalField.Logarithm
+import TauCeti.NumberTheory.LocalField.RootsOfUnity.Basic
 import TauCeti.NumberTheory.LocalField.RootsOfUnity.Torsion
+public import TauCeti.RingTheory.RootsOfUnity.PPower
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The kernel of the logarithm on the principal units of a finite extension of `ℚ_[p]`

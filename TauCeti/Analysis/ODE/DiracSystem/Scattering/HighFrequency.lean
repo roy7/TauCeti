@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Bound
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Bound
 public import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
-import TauCeti.MeasureTheory.Function.Lp.Convolution.Basic
+public import TauCeti.MeasureTheory.Function.Lp.Convolution.Basic
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.Lp.Restriction
+public import TauCeti.Analysis.ODE.DiracSystem.Scattering
 
 /-!
 # High-frequency asymptotics of the Dirac transmission coefficient

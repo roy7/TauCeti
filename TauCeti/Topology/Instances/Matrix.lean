@@ -16,13 +16,14 @@ public import TauCeti.Data.Matrix.ColumnRowPartitioned
 public import TauCeti.LinearAlgebra.Matrix.TensorProduct
 public import TauCeti.LinearAlgebra.Matrix.Trace.Partial
 public import TauCeti.LinearAlgebra.Pi
-public import TauCeti.Topology.Algebra.IsOpenUnits
+import TauCeti.Topology.Algebra.IsOpenUnits
 public import TauCeti.Topology.PiCurry
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 import TauCeti.Topology.Algebra.IsUniformGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.Charpoly.FinTwo
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
+public import Mathlib.Topology.Algebra.IsOpenUnits
 
 /-!
 # Topological properties of matrices

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Burkholder.Envelope
+import TauCeti.Analysis.Normed.Module.UMD.Burkholder.Envelope
 import TauCeti.Probability.Martingale.PaleyWalsh.Contraction
 import TauCeti.Probability.Martingale.Burkholder.PaleyWalsh
 import TauCeti.Probability.Martingale.PaleyWalsh.FiniteFiltration
 import TauCeti.Probability.Martingale.PaleyWalsh.InitialValue
 import TauCeti.Probability.Independence.FairBits
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+import TauCeti.Probability.Martingale.PaleyWalsh.Cube
 
 /-!
 # Predictable contractions on finite Paley–Walsh paths

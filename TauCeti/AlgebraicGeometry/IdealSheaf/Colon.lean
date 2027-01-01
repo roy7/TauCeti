@@ -13,6 +13,8 @@ import TauCeti.RingTheory.Ideal.Colon
 import TauCeti.AlgebraicGeometry.IdealSheaf.Reduced
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.FinitePresentation
 import TauCeti.AlgebraicGeometry.IdealSheaf.GenericPoint
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 
 /-!
 # Colon ideal sheaves

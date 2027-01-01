@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.MassFormula.Eisenstein.Basic
+import TauCeti.NumberTheory.LocalField.MassFormula.Eisenstein.Basic
 import TauCeti.NumberTheory.LocalField.MassFormula.Ore.Basic
+public import TauCeti.NumberTheory.LocalField.MassFormula.Basic
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Infinitely many totally ramified extensions in equal characteristic

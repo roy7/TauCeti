@@ -7,10 +7,12 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.DoubledDatum
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom.Lagrangian
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum.GraphLagrangian
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum.GraphLagrangian
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.MatrixCoeff
 import TauCeti.LinearAlgebra.Matrix.MapLeftInverse
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.SupportCondition
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum.Doubling
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Lagrangians with a nonzero zero term at a clean doubled datum

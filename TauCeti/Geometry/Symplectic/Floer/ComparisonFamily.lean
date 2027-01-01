@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cutoff
+import TauCeti.Geometry.Symplectic.Floer.Cutoff
 public import TauCeti.Geometry.Symplectic.Floer.Neck
 public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import Mathlib.Geometry.Manifold.Algebra.Structures
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.Calculus.Deriv.Inv
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The cutoff and neck-stretching family of Hamiltonian perturbations

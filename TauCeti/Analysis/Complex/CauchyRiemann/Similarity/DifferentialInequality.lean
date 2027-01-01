@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.Similarity
+import TauCeti.Analysis.Complex.CauchyRiemann.Similarity
 import TauCeti.MeasureTheory.Function.RankOne
+public import TauCeti.Analysis.Complex.CauchyRiemann.UniqueContinuation
+public import TauCeti.Analysis.Complex.Wirtinger.Weak
+public import TauCeti.MeasureTheory.Function.MemLpLoc
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The similarity principle for a weak Cauchy–Riemann inequality with an `Lᵖ` bound

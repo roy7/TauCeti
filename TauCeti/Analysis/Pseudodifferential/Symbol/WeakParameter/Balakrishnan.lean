@@ -14,10 +14,10 @@ public import Mathlib.MeasureTheory.Integral.Bochner.Set
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.HomogeneousAbove
 public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.AsymptoticSum
-public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Deriv
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Deriv
 public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Homogeneous
 public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Map
-public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Resolvent
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Resolvent
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
@@ -25,6 +25,7 @@ import TauCeti.Analysis.Calculus.IteratedFDeriv.Measurable
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.IntegralRepresentation
 import TauCeti.Analysis.SpecialFunctions.Integrals.SplitWeight
+import TauCeti.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Balakrishnan integrals of weakly parameter-dependent symbols

@@ -8,6 +8,9 @@ module
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Selmer.Basic
 import TauCeti.RingTheory.DiscreteValuationRing.Length
+import TauCeti.RingTheory.MatlisDuality.PrincipalIdealRing
+import TauCeti.LinearAlgebra.Matrix.Module
+import TauCeti.Algebra.Module.Torsion.Basic
 
 /-!
 # Divisible-coefficient lengths of cocycle Selmer modules

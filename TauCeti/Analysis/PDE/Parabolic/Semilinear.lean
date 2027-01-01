@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Existence
+import TauCeti.Analysis.PDE.Parabolic.Existence
 import TauCeti.Analysis.Calculus.ContinuousMap.FixedPoint
 import TauCeti.Analysis.Normed.Module.Ball.Retraction
 import TauCeti.Analysis.ODE.Gronwall.Integrable
 import TauCeti.Analysis.PDE.Parabolic.EnergyEstimate.Basic
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+public import TauCeti.Analysis.InnerProductSpace.GelfandTriple
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Semilinear parabolic equations

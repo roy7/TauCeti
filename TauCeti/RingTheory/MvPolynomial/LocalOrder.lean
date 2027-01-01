@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.Ideal.Order.Basic
 public import TauCeti.RingTheory.MvPolynomial.OrderAt
 public import Mathlib.RingTheory.MvPolynomial.Ideal
 import TauCeti.RingTheory.MvPolynomial.Ideal
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Taylor order and localized ideal order

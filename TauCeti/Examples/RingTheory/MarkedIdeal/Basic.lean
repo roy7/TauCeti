@@ -8,6 +8,20 @@ module
 public import TauCeti.Algebra.DualNumber.Order
 public import TauCeti.RingTheory.Ideal.Order.Topology
 public import TauCeti.RingTheory.MarkedIdeal.Basic
+import TauCeti.RingTheory.RegularLocalRing.AssociatedGraded
+import TauCeti.RingTheory.Depth.Basic
+import TauCeti.RingTheory.Ideal.AssociatedPrime.Localization
+import TauCeti.RingTheory.Regular.LinearMap
+import TauCeti.RingTheory.Ideal.AssociatedPrime.Basic
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.RingTheory.KrullDimension.Quotient
+import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.Algebra.TrivSqZeroExt.Finite
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+import TauCeti.RingTheory.Ideal.Colon
+import TauCeti.Algebra.Algebra.Operations
+import TauCeti.Algebra.Ring.Subgroup
+import TauCeti.RingTheory.GradedAlgebra.DirectSum
 
 /-!
 # Examples of affine ideal order and marked ideals

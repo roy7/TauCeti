@@ -7,7 +7,9 @@ module
 
 public import Mathlib.Data.Finset.Sort
 public import TauCeti.Combinatorics.SetFamily.VCDimSet
-public import TauCeti.Statistics.Learning.Online.StandardOptimalLearner
+import TauCeti.Statistics.Learning.Online.StandardOptimalLearner
+public import TauCeti.Statistics.Learning.Online.MistakeBound
+public import TauCeti.Statistics.Learning.Online.LittlestoneDim
 
 /-!
 # Threshold classifiers

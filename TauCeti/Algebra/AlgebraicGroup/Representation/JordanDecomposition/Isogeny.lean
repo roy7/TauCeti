@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.Isogeny.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Basic
 import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Naturality
 import TauCeti.Algebra.Group.Hom.Powers
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Semisimple parts of points and isogenies

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Cofree.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.EnoughInjectives
+import TauCeti.Algebra.Coalgebra.Comodule.EnoughInjectives
 public import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
-public import TauCeti.Algebra.Category.ModuleCat.Injective.Semisimple
+import TauCeti.Algebra.Category.ModuleCat.Injective.Semisimple
+public import Mathlib.RingTheory.SimpleModule.Basic
 
 /-!
 # Restriction of injective comodules

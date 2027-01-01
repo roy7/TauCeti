@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Module.LinearMap.Semilinear.Conj
 public import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
 public import TauCeti.LinearAlgebra.TensorProduct.SMulDistribClass
+public import TauCeti.Algebra.TensorProduct.BaseChange
 
 /-!
 # Scalar automorphisms acting on isometries

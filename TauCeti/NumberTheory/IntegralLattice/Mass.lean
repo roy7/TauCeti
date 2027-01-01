@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.IntegralLattice.ProperClassNumber
 public import Mathlib.Algebra.BigOperators.Finprod
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The mass and the proper mass of a genus

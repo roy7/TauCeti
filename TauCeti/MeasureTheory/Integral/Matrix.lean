@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Analysis.Complex.Norm
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
-public import TauCeti.Topology.Instances.Matrix.LocallyConstant
+import TauCeti.Topology.Instances.Matrix.LocallyConstant
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.LinearAlgebra.Matrix.Defs
+public import Mathlib.Topology.LocallyConstant.Basic
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Integrals over compact open matrix slices

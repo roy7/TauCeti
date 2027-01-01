@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Homology.PartiallyBlocked.Basic
-public import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.Invariance
-public import TauCeti.LowDimTopology.Heegaard.Grid.Hat.Homology
-public import TauCeti.LowDimTopology.Heegaard.Grid.Minus.Differential
+import TauCeti.KnotTheory.Grid.Homology.PartiallyBlocked.Basic
+import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.Invariance
+import TauCeti.LowDimTopology.Heegaard.Grid.Hat.Homology
+import TauCeti.LowDimTopology.Heegaard.Grid.Minus.Differential
 import TauCeti.Algebra.Module.Equiv.Basic
+public import TauCeti.LowDimTopology.Heegaard.Grid.Hat.Differential
+public import TauCeti.LowDimTopology.Heegaard.Knot.Full.Basic
+public import TauCeti.LowDimTopology.Heegaard.StableInvariant
+public import TauCeti.KnotTheory.Grid.Move.Basic
+public import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The simply blocked grid complex is a Heegaard Floer domain count

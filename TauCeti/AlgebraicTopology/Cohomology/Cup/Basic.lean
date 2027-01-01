@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.AlexanderWhitney.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.AlexanderWhitney.Cup
+import TauCeti.AlgebraicTopology.SimplicialSet.AlexanderWhitney.Cup
 public import TauCeti.AlgebraicTopology.SimplicialSet.Cochains.Basic
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+public import TauCeti.Algebra.Homology.Monoidal.Cup
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The cup product in singular cohomology

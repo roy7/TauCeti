@@ -18,6 +18,7 @@ import TauCeti.RingTheory.Flat.QuotSMulTop
 import TauCeti.RingTheory.KrullDimension.Fiber
 import TauCeti.RingTheory.LocalRing.ResidueField.Fiber.Basic
 import TauCeti.RingTheory.Regular.RegularSequence
+import TauCeti.RingTheory.KrullDimension.Quotient
 
 /-!
 # Flatness from the number of equations and the dimension of the fibres

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.TwistedCentralizer
-public import TauCeti.Algebra.Group.Hom.TwistedNorm.Cyclic.Shapiro
-public import TauCeti.RingTheory.Etale.Torsor.GaloisMap
+import TauCeti.Algebra.Group.Hom.TwistedNorm.Cyclic.Shapiro
+import TauCeti.RingTheory.Etale.Torsor.GaloisMap
 import TauCeti.Algebra.TensorProduct.BaseChange
+public import TauCeti.RingTheory.Etale.Torsor.Basic
+import TauCeti.GroupTheory.FixedSubgroup.InnerTwist
+import TauCeti.RingTheory.TensorProduct.Maps
 
 /-!
 # Twisted centralizers and centralizers of Frobenius norms

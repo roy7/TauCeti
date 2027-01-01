@@ -18,6 +18,7 @@ import TauCeti.Analysis.SpecialFunctions.Integrals.ExpPower
 import TauCeti.Analysis.SpecialFunctions.Gamma.FractionalMoment
 import Mathlib.MeasureTheory.Group.IntegralConvolution
 import Mathlib.MeasureTheory.Function.LpSeminorm.Prod
+import TauCeti.Probability.Distributions.Stable.Decomposition
 
 /-!
 # Absolute moments of scalar stable laws

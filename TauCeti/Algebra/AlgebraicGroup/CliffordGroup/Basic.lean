@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.CliffordGroup.Equations
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Scheme
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The group scheme `GPin(q)`

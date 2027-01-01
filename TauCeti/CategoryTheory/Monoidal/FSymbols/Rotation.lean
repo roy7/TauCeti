@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Duality
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Rotation
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Rotation of fusion spaces in terms of F-symbols

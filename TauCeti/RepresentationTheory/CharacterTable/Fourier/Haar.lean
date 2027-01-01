@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.CharacterTable.Fourier
 public import TauCeti.RepresentationTheory.Compact.MonoidAlgebra
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Algebra.Group.ConjFinite
 
 /-!
 # Finite Fourier transform with probability Haar measure

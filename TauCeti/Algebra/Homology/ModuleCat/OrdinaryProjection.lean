@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.IdempotentRetract
-public import TauCeti.CategoryTheory.Preadditive.IdempotentKernel
+import TauCeti.Algebra.Homology.ModuleCat.IdempotentRetract
+import TauCeti.CategoryTheory.Preadditive.IdempotentKernel
 public import TauCeti.LinearAlgebra.End.OrdinaryProjection.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
+public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Ordinary parts of complexes of finite modules and their homology

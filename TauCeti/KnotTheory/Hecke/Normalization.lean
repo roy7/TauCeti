@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.Units.Basic
-public import TauCeti.Algebra.TypeAHeckeAlgebra.OcneanuTrace.Polynomial
+import TauCeti.Algebra.TypeAHeckeAlgebra.OcneanuTrace.Polynomial
 public import TauCeti.KnotTheory.Hecke.Trace
 public import TauCeti.RingTheory.AdjoinRoot.Basic
+public import TauCeti.Algebra.TypeAHeckeAlgebra.OcneanuTrace.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Quadratic coefficient extension for normalized Hecke braid traces

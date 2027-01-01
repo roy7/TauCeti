@@ -5,16 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.ModuleTopology.Basic
-public import TauCeti.RingTheory.Huber.PowerBounded
+import TauCeti.RingTheory.Huber.ModuleTopology.Basic
+import TauCeti.RingTheory.Huber.PowerBounded
 public import TauCeti.RingTheory.Norm.Projective
-public import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.Topology.Algebra.Ring.Subring
 import Mathlib.RingTheory.Finiteness.Projective
 import Mathlib.Topology.Algebra.Algebra
 import TauCeti.Algebra.Module.Submodule.MultiplierRing
 import TauCeti.RingTheory.Huber.Matrix
 import TauCeti.RingTheory.Huber.RingOfDefinition
 import TauCeti.Topology.Algebra.Module.Finite
+public import TauCeti.RingTheory.Huber.Basic
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Finite algebras over a Huber ring

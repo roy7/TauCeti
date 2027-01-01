@@ -14,6 +14,7 @@ import TauCeti.Combinatorics.SimpleGraph.Acyclic
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
 import TauCeti.Combinatorics.SimpleGraph.ComponentRoot
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Positive
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.CollatzWielandt
 
 /-!
 # Adjacency eigenvalues of forests of bounded degree

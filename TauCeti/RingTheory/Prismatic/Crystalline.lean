@@ -12,6 +12,9 @@ public import TauCeti.RingTheory.Prismatic.Prism
 import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Endomorphism
 import TauCeti.RingTheory.Prismatic.Bounded
 import TauCeti.RingTheory.Prismatic.Orientation
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Crystalline prisms

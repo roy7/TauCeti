@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Tame.Quotient
+import TauCeti.NumberTheory.LocalField.Tame.Quotient
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Quotient
+public import TauCeti.NumberTheory.LocalField.WildInertia.Basic
+import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.FieldTheory.IsSepClosed
 
 /-!
 # The finite tame layer attached to a finite Galois quotient

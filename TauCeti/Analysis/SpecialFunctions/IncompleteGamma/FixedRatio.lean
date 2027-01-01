@@ -20,6 +20,8 @@ import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.RayIntegral
 import TauCeti.Analysis.SpecialFunctions.Pow.Sector
+import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Complementary
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The incomplete Gamma functions for a large parameter and a fixed ratio

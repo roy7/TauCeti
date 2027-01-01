@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.Pi
-public import TauCeti.LinearAlgebra.Matrix.Determinant.WeightedStar
+import TauCeti.LinearAlgebra.Matrix.Determinant.WeightedStar
 
 /-!
 # Andréief's integration identity

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.ADE.A2.Basic
+import TauCeti.RepresentationTheory.Quiver.Zigzag.ADE.A2.Basic
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.Resolution
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.ADE.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The periodic resolutions of the simple modules of the `A₂` zigzag algebra

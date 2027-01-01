@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Kepler.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Kepler.Basic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Kepler.Frequency
-public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Stability
+import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Stability
+public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Radial
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The circular Kepler orbits are stable and elliptic

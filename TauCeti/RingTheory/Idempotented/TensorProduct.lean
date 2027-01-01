@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Algebra.Tower
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Basic
 public import TauCeti.RingTheory.Idempotented.Basic
+public import TauCeti.Algebra.Algebra.Unitization
 
 /-!
 # The multiplication map `H ⊗_H M → M` of a nondegenerate module

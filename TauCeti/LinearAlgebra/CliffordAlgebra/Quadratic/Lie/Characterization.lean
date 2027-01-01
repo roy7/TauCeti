@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Realization
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Realization
+import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Basic
 import TauCeti.Algebra.Lie.Derivation.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Derivation
 import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Four
 import TauCeti.LinearAlgebra.CliffordAlgebra.Vectors.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.Subalgebra
+import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
+public import Mathlib.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Characterizing quadratic Clifford elements

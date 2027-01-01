@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.RelationalConfiguration.ClassIso
+import TauCeti.ModelTheory.RelationalConfiguration.ClassIso
 public import TauCeti.ModelTheory.RelationalConfiguration.LanguageMap
-public import TauCeti.ModelTheory.Infinitary.SmallPresentation
+import TauCeti.ModelTheory.Infinitary.SmallPresentation
+public import TauCeti.SetTheory.Descriptive.BorelReducibility
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Borel complete classes of configurations

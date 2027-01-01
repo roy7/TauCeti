@@ -11,6 +11,8 @@ public import TauCeti.RingTheory.Polynomial.Resultant.FreeMonic
 import Mathlib.Algebra.Polynomial.Degree.SmallDegree
 import Mathlib.Algebra.Polynomial.Div
 import TauCeti.Algebra.MvPolynomial.Coeff
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Discriminant
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The invariants of the alternating group

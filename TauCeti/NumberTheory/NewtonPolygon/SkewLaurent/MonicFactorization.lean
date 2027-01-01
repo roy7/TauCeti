@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NewtonPolygon.SkewLaurent.Factorization
+import TauCeti.NumberTheory.NewtonPolygon.SkewLaurent.Factorization
 public import TauCeti.NumberTheory.NewtonPolygon.SkewLaurent.Slopes
+public import TauCeti.RingTheory.Valuation.AddValuation
 
 /-!
 # Monic threshold factorizations of skew Laurent operators

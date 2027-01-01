@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Smooth.FinitelyPresented
 import TauCeti.RepresentationTheory.Smooth.CompactInduction.FiniteKernel
 import TauCeti.RingTheory.Artinian.FiniteLength
+import TauCeti.RepresentationTheory.FinitelyGenerated
 
 /-!
 # Exact sequences of finitely presented smooth representations

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.AlgebraicSet
-public import TauCeti.Topology.Algebra.MvPolynomial.ZeroLocus
+import TauCeti.Topology.Algebra.MvPolynomial.ZeroLocus
+public import Mathlib.Topology.Algebra.Ring.Basic
 
 /-!
 # Closedness of algebraic sets

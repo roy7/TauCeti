@@ -15,8 +15,10 @@ public import Mathlib.CategoryTheory.Sites.Continuous
 public import Mathlib.CategoryTheory.Sites.EpiMono
 public import Mathlib.CategoryTheory.Sites.Limits
 public import Mathlib.CategoryTheory.Sites.PreservesLocallyBijective
-public import TauCeti.CategoryTheory.Sites.Abelian.LocallySurjective
-public import TauCeti.CategoryTheory.Sites.Linear
+import TauCeti.CategoryTheory.Sites.Abelian.LocallySurjective
+import TauCeti.CategoryTheory.Sites.Linear
+public import Mathlib.CategoryTheory.Linear.LinearFunctor
+public import Mathlib.CategoryTheory.Linear.FunctorCategory
 
 /-!
 # Exactness properties of the pushforward along a continuous functor

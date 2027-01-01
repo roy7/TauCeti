@@ -11,6 +11,7 @@ public import TauCeti.Probability.Distributions.Laplace.Basic
 import TauCeti.Probability.Cdf.Density
 import TauCeti.Probability.Distributions.Exponential.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+import TauCeti.Probability.Cdf
 
 /-!
 # The asymmetric Laplace distribution

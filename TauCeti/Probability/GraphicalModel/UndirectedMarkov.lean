@@ -7,7 +7,9 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Finite
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.SetSeparator
-public import TauCeti.Probability.GraphicalModel.Intersection
+import TauCeti.Probability.GraphicalModel.Intersection
+import TauCeti.Probability.GraphicalModel.ChainRule
+public import TauCeti.Probability.GraphicalModel.CondIndep
 
 /-!
 # The Markov properties of an undirected graph

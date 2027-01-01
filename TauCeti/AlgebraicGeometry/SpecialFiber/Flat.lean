@@ -15,6 +15,7 @@ import TauCeti.Algebra.Module.DiscreteValuationRing.Basic
 import TauCeti.AlgebraicGeometry.SpecialFiber.Components
 import TauCeti.Topology.Sober
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 
 /-!
 # Flatness over a discrete valuation ring from the special fibre

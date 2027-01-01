@@ -10,10 +10,10 @@ public import Mathlib.Dynamics.FixedPoints.Defs
 public import Mathlib.Dynamics.PeriodicPts.Defs
 public import Mathlib.LinearAlgebra.Determinant
 public import Mathlib.Topology.Algebra.Module.Determinant
-public import TauCeti.Geometry.Manifold.MFDeriv.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Basic
 public import Mathlib.Geometry.Manifold.Diffeomorph
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.DetSign
+import TauCeti.LinearAlgebra.Matrix.Charpoly.DetSign
 import Mathlib.Analysis.Calculus.FDeriv.Equiv
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Dynamics.FixedPoints.Topology
@@ -22,10 +22,12 @@ import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.LinearAlgebra.Determinant.Basic
-import Mathlib.LinearAlgebra.Eigenspace.Basic
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 import Mathlib.Order.Interval.Finset.Nat
 import Mathlib.Topology.DiscreteSubset
 import TauCeti.Geometry.Manifold.ExtChartAt.PuncturedNhds
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.LinearAlgebra.Charpoly.Basic
 
 /-!
 # Nondegenerate fixed points of maps of manifolds

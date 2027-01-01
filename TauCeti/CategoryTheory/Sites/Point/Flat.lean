@@ -12,11 +12,12 @@ public import Mathlib.CategoryTheory.Sites.Abelian
 public import Mathlib.CategoryTheory.Sites.Point.Conservative
 public import Mathlib.CategoryTheory.Sites.Point.Monoidal
 public import Mathlib.RingTheory.Flat.CategoryTheory
-public import TauCeti.Algebra.Category.ModuleCat.AB
-public import TauCeti.Algebra.Category.ModuleCat.ForgetCorepresentable
-public import TauCeti.CategoryTheory.Abelian.Exact
-public import TauCeti.CategoryTheory.Sites.Monoidal.Exact
-public import TauCeti.CategoryTheory.Sites.Point.ConstantSheaf
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Category.ModuleCat.ForgetCorepresentable
+import TauCeti.CategoryTheory.Abelian.Exact
+import TauCeti.CategoryTheory.Sites.Monoidal.Exact
+import TauCeti.CategoryTheory.Sites.Point.ConstantSheaf
+import TauCeti.CategoryTheory.Sites.Limits
 
 /-!
 # Flatness of sheaves of modules is tested on stalks

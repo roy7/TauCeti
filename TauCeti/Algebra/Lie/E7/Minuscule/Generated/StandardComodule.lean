@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.E7.Minuscule.Generated.Basic
-public import TauCeti.Algebra.Lie.E7.Minuscule.StandardComodule
+import TauCeti.Algebra.Lie.E7.Minuscule.StandardComodule
+public import TauCeti.Algebra.Lie.E7.Minuscule.WeightAction
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The standard comodule of the generated type-E₇ minuscule subgroup

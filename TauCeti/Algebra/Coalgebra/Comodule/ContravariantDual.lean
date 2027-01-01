@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Corestrict
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Dual
-public import TauCeti.Algebra.HopfAlgebra.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Corestrict
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Dual
+import TauCeti.Algebra.HopfAlgebra.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.Dual
+public import TauCeti.LinearAlgebra.Dual.BaseChange
+import TauCeti.LinearAlgebra.Contraction
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
+import TauCeti.Algebra.HopfAlgebra.Antipode
 
 /-!
 # Contravariant duals of comodules

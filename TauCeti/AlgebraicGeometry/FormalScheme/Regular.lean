@@ -7,12 +7,13 @@ module
 
 public import TauCeti.AlgebraicGeometry.FormalScheme.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.CohenMacaulay
-public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
-public import TauCeti.RingTheory.CohenMacaulay.Ring
+import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
+import TauCeti.RingTheory.CohenMacaulay.Ring
 
 import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Stalk
 import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
 import TauCeti.RingTheory.RegularLocalRing.Maximal
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 
 /-!
 # Regular and Cohen–Macaulay formal schemes

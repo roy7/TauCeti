@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Asymptotics.Sum.EulerMaclaurin
+import TauCeti.Analysis.Asymptotics.Sum.EulerMaclaurin
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.NumberTheory.Bernoulli.Function
+public import Mathlib.NumberTheory.ZetaValues
 
 /-!
 # The shifted Euler–Maclaurin formula for monomials

@@ -8,6 +8,8 @@ module
 public import Mathlib.Algebra.Order.WithTop.Untop0
 public import Mathlib.NumberTheory.Padics.PadicNumbers
 public import TauCeti.Analysis.Normed.Ring.LogGauge.Rational
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The logarithmic gauge on `ℚ_[p]`

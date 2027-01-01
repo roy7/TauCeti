@@ -6,12 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Functor.OfSequence
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.WeakHomotopyEquivalence
-public import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
-public import TauCeti.AlgebraicTopology.Homotopy.CellAttachment
-public import TauCeti.Topology.CWComplex.Abstract.Trans
+import TauCeti.AlgebraicTopology.EilenbergMacLane.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.AlgebraicTopology.Homotopy.CellAttachment
+import TauCeti.Topology.CWComplex.Abstract.Trans
 public import TauCeti.Topology.CWComplex.Classical.CWType
 public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+public import TauCeti.AlgebraicTopology.EilenbergMacLane.Degree
+public import TauCeti.AlgebraicTopology.Sphere.CubeQuotient
+public import TauCeti.Topology.CWComplex.Abstract.CellAttachment
+import TauCeti.Topology.CWComplex.Abstract.Hausdorff
+import TauCeti.Topology.CWComplex.Abstract.ClosedEmbedding
+import TauCeti.Topology.Homotopy.HomotopyGroup.BasepointChange
+import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Killing the homotopy groups of a space from a given dimension on

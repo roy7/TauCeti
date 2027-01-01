@@ -13,6 +13,7 @@ import TauCeti.Analysis.Normed.Module.TypeCotype.Coefficients
 import TauCeti.Analysis.Normed.Module.TypeCotype.LargerCotype
 import TauCeti.Analysis.Normed.Module.TypeCotype.Symmetric
 import TauCeti.Probability.RandomSums.UnitRandomization
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Comparing a symmetric coefficient law with units at the same cotype exponent

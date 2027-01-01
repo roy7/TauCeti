@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.SpectralObject.Image
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.FirstPage
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.FirstPage
+public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.SpectralObject
+public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # The pages of the spectral sequence of a filtered complex through representatives

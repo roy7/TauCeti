@@ -10,6 +10,7 @@ public import Mathlib.Algebra.Category.ModuleCat.Colimits
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Colimit
 import Mathlib.Algebra.Homology.ShortComplex.PreservesHomology
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
+import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 /-!
 # Vanishing of Čech cohomology over a system of families by refinement

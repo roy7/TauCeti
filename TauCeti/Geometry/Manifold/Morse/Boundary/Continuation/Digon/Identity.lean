@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.ChainMap
+import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.ChainMap
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Digon.Basic
-public import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair
+import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Transverse
+import TauCeti.Geometry.Manifold.Flow.Parametric
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The digon identity for homotopic continuations

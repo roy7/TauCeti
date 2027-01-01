@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.BaseChange.Form.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.BaseChange.Form.Basic
 public import TauCeti.LinearAlgebra.QuadraticForm.HalfDiscriminant
 public import Mathlib.LinearAlgebra.CliffordAlgebra.Contraction
 public import Mathlib.LinearAlgebra.CliffordAlgebra.Even

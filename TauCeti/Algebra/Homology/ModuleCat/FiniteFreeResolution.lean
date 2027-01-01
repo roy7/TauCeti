@@ -13,7 +13,7 @@ public import Mathlib.Algebra.Homology.QuasiIso
 public import Mathlib.Algebra.Module.Projective
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 public import Mathlib.RingTheory.Noetherian.Basic
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 import Mathlib.Algebra.Category.ModuleCat.Biproducts
 import Mathlib.Algebra.Homology.HomologicalComplexBiprod
 import Mathlib.Algebra.Homology.HomotopyCategory.Pretriangulated
@@ -22,6 +22,7 @@ import TauCeti.Algebra.Homology.Contractible
 import TauCeti.Algebra.Homology.HomologicalComplex.Biprod
 import TauCeti.Algebra.Homology.ModuleCat.Extend
 import TauCeti.Algebra.Module.Projective.FreeComplement
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Finite free resolutions of complexes

@@ -10,6 +10,12 @@ public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Basic
 import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Normal
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Constant
 import TauCeti.Algebra.AlgebraicGroup.Parabolic.LinearlyReductive
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Normal subgroups containing a Borel subgroup

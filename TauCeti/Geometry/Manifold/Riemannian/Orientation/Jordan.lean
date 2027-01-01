@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Orientation.Preserving
-public import TauCeti.Analysis.Calculus.DifferentialForm.Stokes.Jordan
+import TauCeti.Geometry.Manifold.Riemannian.Orientation.Preserving
+import TauCeti.Analysis.Calculus.DifferentialForm.Stokes.Jordan
 import TauCeti.Geometry.Manifold.MFDeriv.Curve
 import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Side
 import TauCeti.Analysis.Complex.PlaneSeparation.Inside
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.JordanCurve
+public import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Jordan.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
+public import Mathlib.Topology.VectorBundle.Riemannian
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.InnerProductSpace.TwoDim
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Inward normals and the orientation of a Jordan boundary in surface coordinates

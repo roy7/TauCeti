@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Etale.Basic
-public import TauCeti.Geometry.Manifold.GroupAction.Linearization
-public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Map
+import TauCeti.Geometry.Manifold.Etale.Basic
+import TauCeti.Geometry.Manifold.GroupAction.Linearization
+import TauCeti.CategoryTheory.Groupoid.ActionCategory.Map
 
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Topology.CategoryTheory.Etale
+public import TauCeti.RepresentationTheory.InvariantForm.InnerProduct
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
+public import Mathlib.RepresentationTheory.Continuous.Basic
+public import Mathlib.Geometry.Manifold.Algebra.SMul
+public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Basic
 
 /-!
 # Linear-ball charts of proper étale groupoids

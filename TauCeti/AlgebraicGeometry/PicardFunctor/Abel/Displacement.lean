@@ -5,12 +5,24 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.RationalPoint.IdealSheaf
+import TauCeti.AlgebraicGeometry.RationalPoint.IdealSheaf
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Basic
 import TauCeti.AlgebraicGeometry.RationalPoint.Over
 import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Displacement
 import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.TensorProduct
 import TauCeti.AlgebraicGeometry.Curves.Smooth.Basic
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.LineBundle
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.AlgebraicGeometry.RationalPoint.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.Topology.KrullDimension.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Rational-point displacement detects the identity

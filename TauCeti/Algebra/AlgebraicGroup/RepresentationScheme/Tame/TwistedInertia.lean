@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic
-public import TauCeti.Algebra.AlgebraicGroup.RepresentationScheme.SchemePoints
+import TauCeti.Algebra.AlgebraicGroup.RepresentationScheme.SchemePoints
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.Conjugation
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.Stabilizer.TwistedInertia
 public import TauCeti.GroupTheory.SpecificGroups.TameGroup
+public import TauCeti.Algebra.AlgebraicGroup.RepresentationScheme.Basic
+public import Mathlib.AlgebraicGeometry.Group.Affine
 
 /-!
 # Representations of the tame group as a twisted inertia

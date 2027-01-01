@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Cutoff
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Cutoff
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.TotalRemainder
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.AtIntegerCutoffs
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Rate

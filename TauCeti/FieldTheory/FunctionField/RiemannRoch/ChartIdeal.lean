@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Divisor.ChartIdeal
-public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Basic
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Riemann–Roch spaces as intersections of chart ideals

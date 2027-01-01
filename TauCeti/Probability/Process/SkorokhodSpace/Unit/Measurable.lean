@@ -10,6 +10,7 @@ public import TauCeti.Probability.Process.SkorokhodSpace.Unit.Restriction
 import TauCeti.MeasureTheory.MeasurableSpace.Comap
 import TauCeti.Probability.Process.SkorokhodSpace.Separable
 import TauCeti.Topology.UnitInterval.NNReal
+import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 
 /-!
 # Measurable functionals of càdlàg paths on the unit interval

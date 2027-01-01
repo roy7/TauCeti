@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.DetLine
 import TauCeti.Analysis.Normed.Operator.Prod
 import TauCeti.Analysis.Sobolev.Strip.Glued.Basic
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Kernel
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
 
 /-!
 # The determinant line along the pair of pants pre-glued at a recentred output end

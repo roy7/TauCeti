@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.LocallyOfFiniteType.Basic
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Complete.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Complete.Basic
+public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Adic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Open immersions are locally of finite type

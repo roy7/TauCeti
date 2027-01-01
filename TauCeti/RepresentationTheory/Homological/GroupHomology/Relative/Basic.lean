@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.HomotopyCofiber.HomologySequence
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
+public import TauCeti.Algebra.Homology.ComplexShape.Basic
+public import Mathlib.RepresentationTheory.Homological.GroupHomology.Functoriality
 
 /-!
 # Relative group homology

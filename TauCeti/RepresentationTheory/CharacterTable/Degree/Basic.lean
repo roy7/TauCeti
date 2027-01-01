@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.CharacterTable.CentralCharacter
-public import TauCeti.RepresentationTheory.CharacterTable.Values
+import TauCeti.RepresentationTheory.CharacterTable.Values
 public import TauCeti.RepresentationTheory.Irreducible.Absolute
-public import TauCeti.RingTheory.IntegralClosure.Rat
+import TauCeti.RingTheory.IntegralClosure.Rat
 import TauCeti.RepresentationTheory.Irreducible.Absolute.BaseChange
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The degree of an irreducible character divides the group order

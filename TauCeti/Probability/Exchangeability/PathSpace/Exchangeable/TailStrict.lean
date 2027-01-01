@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Probability.Exchangeability.PathSpace.Exchangeable.Sigma
 import Mathlib.MeasureTheory.MeasurableSpace.NCard
+import TauCeti.Probability.Process.Tail.ShiftInvariant
+import TauCeti.Probability.Process.PathLaw.Shift
 
 /-!
 # The path tail is strictly smaller than the exchangeable sigma-algebra

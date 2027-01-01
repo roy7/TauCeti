@@ -13,6 +13,7 @@ import TauCeti.Analysis.Normed.Lp.ProdLp
 import TauCeti.Analysis.Sobolev.LipschitzDomain.SurfaceMeasure.Growth
 import TauCeti.MeasureTheory.Function.Lp.ClosureToLp
 import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Layer potentials on a `C²` boundary

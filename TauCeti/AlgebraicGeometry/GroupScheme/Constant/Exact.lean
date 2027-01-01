@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.Constant.Sections
+import TauCeti.AlgebraicGeometry.GroupScheme.Constant.Sections
 import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Kernel
 import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
 import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Kernel
+public import TauCeti.AlgebraicGeometry.GroupScheme.Constant.Basic
 
 /-!
 # Kernels and power maps of constant group schemes over a base

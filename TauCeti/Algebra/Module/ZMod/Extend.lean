@@ -9,8 +9,9 @@ public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.Algebra.Module.Injective
 public import Mathlib.Algebra.Module.ZMod
 public import Mathlib.LinearAlgebra.Basis.VectorSpace
-public import TauCeti.Algebra.Exact.Hom
+import TauCeti.Algebra.Exact.Hom
 import TauCeti.Algebra.Group.Subgroup.Ker
+public import Mathlib.Algebra.Exact.Basic
 
 /-!
 # Extending additive homomorphisms between groups killed by `n`

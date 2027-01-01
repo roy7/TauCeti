@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.MetricDerivative.Basic
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.DerivIntegrable
 import TauCeti.MeasureTheory.Integral.Lebesgue.Variation
 import TauCeti.Topology.EMetricSpace.VariationOnFromTo
 import TauCeti.Topology.MetricSpace.Arclength.Basic
+import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Basic
+import TauCeti.Topology.Order.Interval.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Total variation, metric speed, and Tonelli's characterization of absolute continuity

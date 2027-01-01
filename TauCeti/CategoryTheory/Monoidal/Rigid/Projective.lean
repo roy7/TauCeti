@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Preadditive.Injective.Basic
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
-public import TauCeti.CategoryTheory.Monoidal.Rigid.DualFunctor
-public import TauCeti.CategoryTheory.Monoidal.Rigid.LeftDualFunctor
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
+import TauCeti.CategoryTheory.Monoidal.Rigid.DualFunctor
+import TauCeti.CategoryTheory.Monoidal.Rigid.LeftDualFunctor
 import Mathlib.CategoryTheory.Adjunction.FullyFaithful
+public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Projective and injective objects in rigid monoidal categories

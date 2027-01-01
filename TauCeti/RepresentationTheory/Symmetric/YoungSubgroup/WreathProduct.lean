@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Perm.WreathProduct.Embedding
-public import TauCeti.GroupTheory.Perm.WreathProduct.Normalizer
+import TauCeti.GroupTheory.Perm.WreathProduct.Normalizer
 public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Basic
 import TauCeti.Logic.Equiv.Fin.Basic
 

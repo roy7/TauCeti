@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.Pullback
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.Stalk
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.Stalk
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Stalk
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Localization
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Stalk
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Localization
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.SymmetricPower.Stalk
+public import Mathlib.Topology.Sheaves.SheafCondition.Sites
 
 /-!
 # Pullback commutes with symmetric powers on ringed spaces

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.Rank
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.Rank
 public import TauCeti.RingTheory.FormalGroup.Hom.Kernel
+public import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.FiniteLocallyFree
 
 /-!
 # The kernel of an isogeny of formal group laws as a group scheme

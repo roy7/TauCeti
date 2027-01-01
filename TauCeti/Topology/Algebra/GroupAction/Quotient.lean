@@ -10,8 +10,8 @@ public import Mathlib.Topology.Algebra.Group.Quotient
 public import Mathlib.Topology.Homeomorph.Quotient
 public import Mathlib.Topology.OpenPartialHomeomorph.Basic
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Subgroup
-public import TauCeti.GroupTheory.GroupAction.SubMulAction
-public import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.GroupTheory.GroupAction.SubMulAction
+import TauCeti.GroupTheory.QuotientGroup.Basic
 import TauCeti.GroupTheory.GroupAction.ConjAct
 import TauCeti.GroupTheory.GroupAction.Orbit.Invariant
 import TauCeti.Topology.Compactness.LocallyCompact

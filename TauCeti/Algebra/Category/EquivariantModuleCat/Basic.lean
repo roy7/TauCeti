@@ -12,6 +12,11 @@ public import Mathlib.CategoryTheory.Adjunction.Basic
 public import TauCeti.Algebra.GroupAction.QuotientAddGroup
 public import TauCeti.Algebra.SkewMonoidAlgebra.Action
 import TauCeti.RepresentationTheory.Semilinear.Schur
+public import Mathlib.LinearAlgebra.Quotient.Basic
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Equivariant modules and modules over the skew monoid algebra

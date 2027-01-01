@@ -7,6 +7,9 @@ module
 
 public import TauCeti.FieldTheory.RatFunc.BivariateShift
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Bivariate hypergeometric terms

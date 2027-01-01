@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.GroupExtension.Cohomology
 public import TauCeti.RepresentationTheory.ProjectiveRepresentation.Extension
+import TauCeti.Algebra.Module.Equiv.Basic
 
 /-!
 # The Schur multiplier and the class of a projective representation

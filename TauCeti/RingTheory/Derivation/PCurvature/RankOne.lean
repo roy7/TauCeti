@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.LocalRing.Basic
 public import TauCeti.RingTheory.Derivation.PPow
 import TauCeti.LinearAlgebra.End.KatzProjector
-public import TauCeti.RingTheory.Kaehler.DualDerivation
+import TauCeti.RingTheory.Kaehler.DualDerivation
 import Mathlib.Data.Nat.Factorial.NatCast
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Lie.Restricted.Jacobson

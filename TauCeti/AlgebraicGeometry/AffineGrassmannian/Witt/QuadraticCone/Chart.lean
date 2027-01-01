@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Perfect
+import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Perfect
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.QuadraticCone.Basic
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.SchubertBound
 import TauCeti.Algebra.CharP.Lemmas

@@ -5,8 +5,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.DeTurck.Regularity
+import TauCeti.Geometry.RicciFlow.DeTurck.Regularity
 import TauCeti.Analysis.Holder.Jet.Bounds
+public import TauCeti.Geometry.RicciFlow.DeTurck.Principal
+import TauCeti.Analysis.Calculus.ContDiff.Matrix
 
 /-!
 # Quantitative bounds for the Ricci–DeTurck remainder

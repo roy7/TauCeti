@@ -11,6 +11,8 @@ public import TauCeti.GroupTheory.SpecificGroups.Affine.Basic
 public import Mathlib.GroupTheory.GroupAction.Period
 import Mathlib.Algebra.Field.ZMod
 import TauCeti.Algebra.GroupWithZero.Units.Finite
+import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.GroupTheory.Perm.Basic
 
 /-!
 # Cycle types of affine permutations

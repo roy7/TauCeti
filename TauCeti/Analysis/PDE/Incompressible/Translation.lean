@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.Incompressible.WeakSolution
 public import TauCeti.Analysis.Sobolev.GraphStep.Translation
 import TauCeti.Analysis.PDE.Incompressible.Convolution
 import TauCeti.Analysis.Sobolev.WeakDeriv.Translation.DifferenceQuotient
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Translation of solenoidal fields and of weak solutions

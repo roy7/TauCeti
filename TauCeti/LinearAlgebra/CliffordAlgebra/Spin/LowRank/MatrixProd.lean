@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.MatrixProd
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Four
+import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.MatrixProd
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Four
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.EvenUnitary
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Quaternary Spin groups in a chosen matrix-product model

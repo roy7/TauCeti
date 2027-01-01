@@ -10,7 +10,8 @@ public import Mathlib.Topology.Algebra.Group.Pointwise
 public import Mathlib.Topology.Covering.Deck
 public import Mathlib.Topology.Maps.Proper.Basic
 public import TauCeti.Geometry.Shimura.AnalyticPoints.RightTranslation
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Algebra.GroupAction.Quotient
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Change of level as a finite quotient

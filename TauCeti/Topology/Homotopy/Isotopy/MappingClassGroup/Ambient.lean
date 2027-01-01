@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.QuotientGroup.Defs
-public import TauCeti.Topology.Homotopy.Isotopy.Basic
+import TauCeti.Topology.Homotopy.Isotopy.Basic
 public import TauCeti.Topology.Homotopy.Isotopy.MappingClassGroup
 
 import TauCeti.Topology.Homotopy.AmbientIsotopyConj

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Linear.Free.Monoidal
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Functor.Monoidal
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Rigid.Functor.Monoidal
+import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
+import TauCeti.CategoryTheory.Linear.Free
+public import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
 
 /-!
 # Duals on the free linear category

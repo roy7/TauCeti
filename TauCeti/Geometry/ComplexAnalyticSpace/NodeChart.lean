@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.ComplexAnalyticSpace.Manifold
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Node.VanishingIdeal
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.StalkPullback
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Node.VanishingIdeal
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.StalkPullback
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.OffNodeChart
 
 /-!
 # The node chart `xy = s(b)` as a complex analytic space

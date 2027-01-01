@@ -6,6 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Basic
+import TauCeti.Geometry.Symplectic.Lagrangian.Opens
+import TauCeti.Geometry.Symplectic.Lagrangian.Prod
+import TauCeti.Geometry.Symplectic.Lagrangian.Rescale
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
+import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Isotropic and coisotropic embeddings

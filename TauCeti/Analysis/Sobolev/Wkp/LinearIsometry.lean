@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.TestFunction.LinearEquiv
-public import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
+import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
 public import TauCeti.Analysis.Sobolev.Wkp.Zero
 public import Mathlib.LinearAlgebra.Trace
 import TauCeti.Analysis.Calculus.IteratedGradient.Trace
+import TauCeti.Analysis.Sobolev.WeakDeriv.MeasurePreserving
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Transport of `W^{k,p}` along linear isometries

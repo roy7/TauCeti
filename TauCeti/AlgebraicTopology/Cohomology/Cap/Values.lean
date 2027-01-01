@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Cap.Basic
+import TauCeti.AlgebraicTopology.Cohomology.Cap.Basic
 public import TauCeti.AlgebraicTopology.SimplicialSet.Cochains.Basic
+public import TauCeti.AlgebraicTopology.Singular.AlexanderWhitney.Basic
+public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Pairing
+public import TauCeti.Algebra.Homology.Monoidal.Cap.Basic
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Cap products of simplices with ring-valued singular cochains

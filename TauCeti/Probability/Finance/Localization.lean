@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.RunningMaximum
-public import TauCeti.Probability.Martingale.Local.UniformIntegrable
-public import TauCeti.MeasureTheory.Function.UniformIntegrable
+import TauCeti.Probability.BrownianMotion.RunningMaximum
+import TauCeti.Probability.Martingale.Local.UniformIntegrable
+import TauCeti.MeasureTheory.Function.UniformIntegrable
+public import TauCeti.Probability.BrownianMotion.Geometric.Basic
+import TauCeti.MeasureTheory.Constructions.BorelSpace.RightContinuous
+public import Mathlib.Probability.Process.LocalProperty
 
 /-!
 # Removing localization for prices of polynomial growth

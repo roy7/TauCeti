@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Action.Convolution.Ideal
-public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Ideal
+import TauCeti.Analysis.CStarAlgebra.Action.Convolution.Ideal
+import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Ideal
 public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Functoriality
 public import TauCeti.Analysis.CStarAlgebra.Action.Ideal
 import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Surjective
 import Mathlib.Topology.Algebra.NonUnitalStarAlgebra
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Embedding full crossed products of closed invariant ideals

@@ -8,10 +8,11 @@ module
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 public import Mathlib.Dynamics.Flow
-public import TauCeti.AlgebraicTopology.AlexanderSpanier.Circle
+import TauCeti.AlgebraicTopology.AlexanderSpanier.Circle
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+public import TauCeti.AlgebraicTopology.AlexanderSpanier.Cup.Length
 
 /-!
 # Checks: the cup-length bound for flows is sharp on the circle

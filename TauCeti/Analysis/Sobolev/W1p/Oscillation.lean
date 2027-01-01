@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.Convex
+import TauCeti.Analysis.Sobolev.W1p.Convex
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Integral.Average.Oscillation
 import TauCeti.Topology.Connected.Oscillation
+import TauCeti.Analysis.Sobolev.W1p.PreciseRepresentative
+public import TauCeti.Analysis.Sobolev.W1p.Basic
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
 
 /-!
 # Oscillation of Sobolev functions with bounded gradient along segment chains

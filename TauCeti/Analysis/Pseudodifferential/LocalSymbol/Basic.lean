@@ -8,7 +8,7 @@ module
 public import Mathlib.Topology.Sets.Opens
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Smoothing
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
-import TauCeti.Analysis.Calculus.CoordinateDeriv.Locality
+public import TauCeti.Analysis.Calculus.CoordinateDeriv.Locality
 
 /-!
 # Symbols on an open set of positions

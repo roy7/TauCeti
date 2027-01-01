@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.SpecialOrthogonal
-public import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.Matrix.EuclideanLin
 public import TauCeti.RingTheory.MvPolynomial.LinearSubst
 public import TauCeti.Topology.Algebra.OrthogonalGroup
 import TauCeti.Analysis.InnerProductSpace.IsometricSMul
 import TauCeti.Analysis.InnerProductSpace.OrthogonalSpanSingleton
 import TauCeti.GroupTheory.DoubleCoset.Orbits
 import TauCeti.Topology.MetricSpace.IsometricSMul
+import TauCeti.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Real special orthogonal matrices as Euclidean operators

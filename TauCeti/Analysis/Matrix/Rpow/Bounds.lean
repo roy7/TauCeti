@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Exponential.Log
+import TauCeti.Analysis.Matrix.Exponential.Log
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Matrix.PosDef
 import TauCeti.Analysis.Matrix.Rpow
 import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import TauCeti.Analysis.Matrix.L2OpNorm
+public import Mathlib.Analysis.Matrix.Order
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Uniform derivative bounds for positive matrix powers

@@ -7,10 +7,14 @@ module
 
 public import Mathlib.RepresentationTheory.Invariants
 public import TauCeti.RepresentationTheory.Character.FullyRamified
-public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Imprimitivity
+import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Imprimitivity
 import TauCeti.LinearAlgebra.LinearIndependent.MonoidHom
 import TauCeti.RepresentationTheory.Character.Basic
 import TauCeti.RepresentationTheory.Irreducible
+public import Mathlib.RepresentationTheory.Induced
+import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # Isotropic invariants of fully ramified representations

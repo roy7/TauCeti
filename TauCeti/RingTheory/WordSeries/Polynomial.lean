@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.WordSeries.Basic
-public import TauCeti.LinearAlgebra.FreeAlgebra
+import TauCeti.LinearAlgebra.FreeAlgebra
+public import Mathlib.LinearAlgebra.FreeAlgebra
 
 /-!
 # Noncommutative polynomials as word series

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.Separation.Basic
+import TauCeti.AlgebraicGeometry.Blowup.Separation.Basic
 public import Mathlib.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.IdealSheaf.FiniteType
 import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.FlatBaseChange
 import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.FinitePresentation
 import TauCeti.Topology.Spectral.ProConstructible
+public import TauCeti.AlgebraicGeometry.Blowup.IdealSheaf
 
 /-!
 # Separating closed subsets by a blowup

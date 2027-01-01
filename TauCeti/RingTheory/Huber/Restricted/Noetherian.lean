@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
-public import TauCeti.RingTheory.Huber.Restricted.OneVariable
+import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
+import TauCeti.RingTheory.Huber.Restricted.OneVariable
 public import TauCeti.RingTheory.Huber.StronglyNoetherian
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Groebner
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Ideal
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Groebner
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Ideal
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
+import TauCeti.RingTheory.Huber.Normed
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Noetherianity of the completed Tate algebras

@@ -7,6 +7,9 @@ module
 
 public import Mathlib.Analysis.Convex.PathConnected
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.RootLevel
+import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Conjugation
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.RootSystem.Flip
 
 /-!
 # Shrunken Weyl chambers

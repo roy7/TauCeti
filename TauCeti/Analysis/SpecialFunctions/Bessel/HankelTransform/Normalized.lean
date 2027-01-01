@@ -9,6 +9,7 @@ public import TauCeti.Analysis.SpecialFunctions.Bessel.HankelTransform.Basic
 public import TauCeti.Analysis.SpecialFunctions.Bessel.J.Normalized
 public import Mathlib.MeasureTheory.Measure.WithDensity
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The normalized Hankel transform

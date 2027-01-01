@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Conj
-public import TauCeti.RepresentationTheory.CharacterTable.Cyclotomic
-public import TauCeti.RepresentationTheory.CharacterTable.Cyclotomic.PowerMap
+import TauCeti.Algebra.Group.Conj
+import TauCeti.RepresentationTheory.CharacterTable.Cyclotomic
+import TauCeti.RepresentationTheory.CharacterTable.Cyclotomic.PowerMap
 public import TauCeti.RingTheory.Cyclotomic.Lift
 public import TauCeti.RingTheory.Cyclotomic.Power
+import TauCeti.RingTheory.Cyclotomic.Integral
+public import TauCeti.RepresentationTheory.CharacterTable.Eigenrow
+import TauCeti.RepresentationTheory.CharacterTable.Values
 
 /-!
 # The class-power identity of a central character row

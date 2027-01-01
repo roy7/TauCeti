@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Isomorphisms
 public import Mathlib.Algebra.GradedMulAction
-public import TauCeti.Algebra.Module.GradedModule.Quotient
+import TauCeti.Algebra.Module.GradedModule.Quotient
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
 
 /-!

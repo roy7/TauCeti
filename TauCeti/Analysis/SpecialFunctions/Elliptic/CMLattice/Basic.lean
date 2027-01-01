@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Homothety
+import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Homothety
 public import TauCeti.NumberTheory.QuadraticOrder.ComplexEmbedding
 import TauCeti.Algebra.Squarefree
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion.Basic
+public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
+public import TauCeti.Algebra.Module.ZLattice.Complex
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import TauCeti.RingTheory.IntegralOrder.LeftOrder
 
 /-!
 # Normalised pointed lattices and CM lattices

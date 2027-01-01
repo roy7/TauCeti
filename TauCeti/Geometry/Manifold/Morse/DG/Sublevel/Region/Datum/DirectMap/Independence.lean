@@ -12,6 +12,9 @@ import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Parametrized.Perturba
 import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Parametrized.Representing
 import TauCeti.Topology.Homotopy.Family
 import TauCeti.Topology.Homotopy.Trans
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Representing
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Independence of the direct maps between DG Morse data

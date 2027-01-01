@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.NilpotentCone.Exponential
 public import TauCeti.Topology.Algebra.Module.FGContinuous.Basic
 public import Mathlib.NumberTheory.Padics.ProperSpace
@@ -13,6 +13,10 @@ import TauCeti.Algebra.AlgebraicGroup.CondensedFamily
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.NilpotentCone.UnipotentCone
 import TauCeti.NumberTheory.Padics.FGContinuous
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The exponential and `p`-adic families of points

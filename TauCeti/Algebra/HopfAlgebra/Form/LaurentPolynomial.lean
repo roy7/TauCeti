@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.Laurent
-public import TauCeti.Algebra.HopfAlgebra.Form.BaseChange
+import TauCeti.Algebra.HopfAlgebra.Form.BaseChange
 import TauCeti.Algebra.MonoidAlgebra.Localization
 import TauCeti.Algebra.Polynomial.Laurent.Basic
 import TauCeti.Algebra.Polynomial.Laurent.PrincipalIdealRing
+public import TauCeti.Algebra.TensorProduct.Subalgebra
 
 /-!
 # Base change of forms over the integral Laurent polynomials

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.IndefiniteUnitary
 public import TauCeti.Algebra.Lie.Matrix.NegConjTranspose
+public import TauCeti.Algebra.Lie.Orthogonal.Basic
 
 /-!
 # The embedding of `𝔰𝔬(p, q)` in `𝔰𝔲(p, q)`

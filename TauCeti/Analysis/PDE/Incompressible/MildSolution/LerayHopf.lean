@@ -12,6 +12,7 @@ import TauCeti.Analysis.PDE.Incompressible.MildSolution.FujitaKato
 import TauCeti.Analysis.PDE.Incompressible.MildSolution.LinearStokes
 import TauCeti.Analysis.PDE.Incompressible.MildSolution.ProdiSerrin
 import TauCeti.Analysis.PDE.Incompressible.WeakStrongUniqueness
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Fujita–Kato solutions are Leray–Hopf solutions

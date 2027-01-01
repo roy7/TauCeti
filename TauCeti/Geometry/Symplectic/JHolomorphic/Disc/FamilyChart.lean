@@ -9,6 +9,8 @@ public import Mathlib.Analysis.Complex.Basic
 public import TauCeti.Analysis.Calculus.FDeriv.PullbackEnd
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.LinearAlgebra.Complex.Module
+import TauCeti.Analysis.Calculus.FDeriv.Equiv
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Charts given by a family of pseudoholomorphic discs

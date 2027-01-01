@@ -15,6 +15,10 @@ import TauCeti.Topology.Algebra.ContinuousMulEquiv
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.InvariantDual
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.Surjective
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.Transgression
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.ContinuousDual
+import Mathlib.Topology.Algebra.Group.Torsor
+import Mathlib.Data.EReal.Inv
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The isomorphism criterion for pro-`p` groups

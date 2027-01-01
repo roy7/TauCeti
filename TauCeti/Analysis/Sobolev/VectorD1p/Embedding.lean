@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.D1p0.Range
+import TauCeti.Analysis.Sobolev.D1p0.Range
 public import TauCeti.Analysis.Sobolev.VectorD1p.Membership
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Measure.Restrict
+public import TauCeti.Analysis.Sobolev.D1p0.Basic
 
 /-!
 # The Sobolev embedding of the vector-valued homogeneous space `\dot W^{1,p}(E; V)`

@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.Jacobian
-public import TauCeti.MeasureTheory.Constructions.Pi
-public import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.MeasureTheory.Constructions.Pi
+import TauCeti.MeasureTheory.Measure.WithDensity
 public import TauCeti.Probability.Distributions.Dirichlet.Basic
-public import TauCeti.Probability.Distributions.Gamma.PDF
+import TauCeti.Probability.Distributions.Gamma.PDF
+import TauCeti.Probability.Distributions.Gamma.Pi
+import TauCeti.Probability.Distributions.Gamma.Basic
+public import TauCeti.MeasureTheory.MeasurableSpace.Pi.SplitAt
+public import Mathlib.Probability.HasLaw
 
 /-!
 # The density of the Dirichlet distribution in a simplex chart

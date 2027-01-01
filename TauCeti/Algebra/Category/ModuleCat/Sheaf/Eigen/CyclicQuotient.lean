@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Eigen.Basic
-public import TauCeti.Geometry.RingedSpace.PresheafedSpace.CyclicQuotient
+import TauCeti.Geometry.RingedSpace.PresheafedSpace.CyclicQuotient
 public import TauCeti.Geometry.RingedSpace.SheafedSpace.Pushforward
 
 import TauCeti.Topology.Category.TopCat.CyclicQuotient
+public import TauCeti.Dynamics.WanderingSet
 
 /-!
 # Eigensheaves on the quotient of a ringed space by an automorphism

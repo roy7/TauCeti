@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Quotient
-public import TauCeti.RingTheory.Perfectoid.Integral.Torsion.Basic
+import TauCeti.RingTheory.AdicCompletion.Quotient
+import TauCeti.RingTheory.Perfectoid.Integral.Torsion.Basic
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.RingTheory.AdicCompletion.Basic
+import TauCeti.RingTheory.Perfectoid.Integral.Tilt
+public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+import TauCeti.RingTheory.Perfectoid.Untilt
+import TauCeti.RingTheory.Perfect.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.Algebra.Module.Torsion.Basic
 
 /-!
 # Integral perfectoid rings are reduced, and their torsion-free quotients

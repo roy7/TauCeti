@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.ClosedRange
+import TauCeti.Analysis.Fredholm.ClosedRange
 public import TauCeti.Analysis.ODE.CenterEquation.LinearizedOperator
-public import TauCeti.Analysis.ODE.DysonSeries
+import TauCeti.Analysis.ODE.DysonSeries
 public import TauCeti.Analysis.ODE.TrajectoryOperator.HalfLine
 import TauCeti.Analysis.Asymptotics.Lemmas
 import TauCeti.Analysis.Calculus.Deriv.Basic
@@ -21,6 +21,9 @@ import TauCeti.Analysis.ODE.CenterEquation.Truncation
 import TauCeti.Analysis.ODE.CompactlySupportedSolution
 import TauCeti.Analysis.ODE.TrajectoryOperator.SolutionDecay
 import TauCeti.Topology.Algebra.Module.FiniteDimension.DenseRange
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of the linearized operator at a degenerate end

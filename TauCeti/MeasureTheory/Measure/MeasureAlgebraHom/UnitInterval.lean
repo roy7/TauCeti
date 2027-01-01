@@ -7,8 +7,9 @@ module
 
 public import TauCeti.MeasureTheory.Measure.FiniteMeasuredSets
 public import TauCeti.MeasureTheory.Measure.MeasureAlgebraHom
-public import TauCeti.MeasureTheory.Measure.UnitIntervalMap.Separable
+import TauCeti.MeasureTheory.Measure.UnitIntervalMap.Separable
 import TauCeti.MeasureTheory.Measure.Atom
+public import Mathlib.MeasureTheory.Constructions.UnitInterval
 
 /-!
 # Separable atomless probability measure algebras are the measure algebra of the unit interval

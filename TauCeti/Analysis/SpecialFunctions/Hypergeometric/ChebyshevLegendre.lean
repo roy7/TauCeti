@@ -12,6 +12,7 @@ public import Mathlib.RingTheory.Polynomial.ShiftedLegendre
 import TauCeti.Algebra.Polynomial.HasseDeriv
 import TauCeti.Analysis.SpecialFunctions.OrdinaryHypergeometric
 import TauCeti.RingTheory.Polynomial.Pochhammer
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Chebyshev and Legendre polynomials as terminating `₂F₁`

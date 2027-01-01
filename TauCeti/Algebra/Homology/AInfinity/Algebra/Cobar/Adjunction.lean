@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.DG.Category
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Cobar.TwistingCochain
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The `A∞` bar–cobar adjunction

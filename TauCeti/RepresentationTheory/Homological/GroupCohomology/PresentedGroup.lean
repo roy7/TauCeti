@@ -7,8 +7,10 @@ module
 
 public import Mathlib.GroupTheory.PresentedGroup
 public import Mathlib.LinearAlgebra.AffineSpace.AffineEquiv
-public import TauCeti.GroupTheory.PresentedGroup
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
+import TauCeti.GroupTheory.PresentedGroup
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree
+public import Mathlib.RepresentationTheory.Coinvariants
 
 /-!
 # One-cocycles on free groups and presented groups

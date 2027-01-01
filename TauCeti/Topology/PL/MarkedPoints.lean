@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.PL.Structure
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Vertex
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Vertex
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # PL structures with prescribed vertices

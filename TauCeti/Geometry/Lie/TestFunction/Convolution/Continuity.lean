@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.TestFunction.Convolution.Deriv
+import TauCeti.Geometry.Lie.TestFunction.Convolution.Deriv
 import TauCeti.Analysis.LocallyConvex.WithSeminorms
 import TauCeti.Geometry.Lie.TestFunction.Continuity
+public import TauCeti.Geometry.Lie.TestFunction.Topology
+public import TauCeti.Geometry.Lie.TestFunction.Convolution.Basic
 
 /-!
 # Continuity of convolution on fixed-support spaces

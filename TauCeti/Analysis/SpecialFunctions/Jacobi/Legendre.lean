@@ -8,7 +8,7 @@ module
 public import Mathlib.Basic.Complex.Basic
 public import Mathlib.RingTheory.Polynomial.ShiftedLegendre
 public import Mathlib.RingTheory.Polynomial.Wronskian
-public import TauCeti.RingTheory.Polynomial.Jacobi.Basic
+import TauCeti.RingTheory.Polynomial.Jacobi.Basic
 public import TauCeti.RingTheory.Polynomial.Jacobi.Gegenbauer
 import Mathlib.Algebra.Polynomial.Roots
 import TauCeti.Algebra.DualNumber.Polynomial

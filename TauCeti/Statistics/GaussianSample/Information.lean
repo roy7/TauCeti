@@ -6,8 +6,11 @@ Authors: Codex
 module
 
 public import TauCeti.Statistics.Estimation.Information
-public import TauCeti.Statistics.GaussianSample.Basic
-public import TauCeti.Probability.Distributions.Gaussian.PDF
+import TauCeti.Statistics.GaussianSample.Basic
+import TauCeti.Probability.Distributions.Gaussian.PDF
+public import TauCeti.Analysis.Convex.FiniteMean
+public import Mathlib.Probability.Distributions.Gaussian.Real
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Fisher information for Gaussian location

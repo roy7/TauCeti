@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Smooth
+import TauCeti.Geometry.Lie.Adjoint.Smooth
 public import Mathlib.Geometry.Manifold.Algebra.SMul
 public import Mathlib.Algebra.Lie.InvariantForm
 public import Mathlib.Analysis.InnerProductSpace.Defs
 import TauCeti.Geometry.Lie.Adjoint.InvariantForm
+public import TauCeti.Geometry.Lie.Adjoint.Basic
+public import TauCeti.Geometry.Lie.Basic
 
 /-!
 # The Lie algebra of a Lie group as a module for the adjoint action

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.Partition.Congruence
-public import TauCeti.RingTheory.QCalculus.Jacobi.Cube
+import TauCeti.Combinatorics.Enumerative.Partition.Congruence
+import TauCeti.RingTheory.QCalculus.Jacobi.Cube
+public import Mathlib.Combinatorics.Enumerative.Pentagonal.Basic
+public import Mathlib.Combinatorics.Enumerative.Partition.Basic
 
 /-!
 # Ramanujan's partition congruences modulo `5` and `7`

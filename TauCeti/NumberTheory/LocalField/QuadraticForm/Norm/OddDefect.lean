@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Valuation
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Valuation
+public import TauCeti.NumberTheory.LocalField.QuadraticForm.Defect.Basic
+public import TauCeti.NumberTheory.HilbertSymbol.Norm.Subgroup
 
 /-!
 # Norm valuations from a radicand of odd quadratic defect

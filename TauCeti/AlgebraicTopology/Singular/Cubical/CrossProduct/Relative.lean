@@ -8,7 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Chains
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Relative
 public import TauCeti.Topology.Homotopy.Cube.Basic
-import Mathlib.LinearAlgebra.Quotient.Bilinear
+public import Mathlib.LinearAlgebra.Quotient.Bilinear
 
 /-!
 # The relative cubical cross product

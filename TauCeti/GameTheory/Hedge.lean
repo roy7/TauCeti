@@ -14,6 +14,7 @@ import Mathlib.Tactic.Linarith
 import TauCeti.Analysis.SpecialFunctions.Exp.QuadraticBound
 import TauCeti.Analysis.SpecialFunctions.Log.SumExp.Basic
 import TauCeti.Probability.Moments.SubGaussian.FiniteHoeffding
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Hedge

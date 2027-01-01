@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.D.TripledWeight.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The spin indices in the tripled type-D4 weight table

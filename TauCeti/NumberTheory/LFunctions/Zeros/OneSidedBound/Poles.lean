@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Analysis.Meromorphic.NormalForm
 public import TauCeti.Analysis.Contour.Residue.Basic
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Laplace
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Laplace
 import Mathlib.Analysis.Calculus.DSlope
 import TauCeti.Analysis.Contour.Residue.Germ
 import TauCeti.Analysis.LaplaceTransform.Meromorphic
 import TauCeti.Analysis.Meromorphic.Basic
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.FiniteSum
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Remainder
+public import TauCeti.Analysis.LaplaceTransform.Basic
 
 /-!
 # Poles of the one-sided prime remainder transform

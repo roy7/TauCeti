@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.Slice.Prescribed
-public import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser.Equivariant
+import TauCeti.Geometry.Manifold.GroupAction.Slice.Prescribed
+import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser.Equivariant
 import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.GroupAction.HomogeneousOrbit
@@ -18,6 +18,12 @@ import TauCeti.Geometry.Symplectic.Manifold.NeighborhoodGerm
 import TauCeti.Geometry.Symplectic.Manifold.PrescribedDerivative.Equivariant
 import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.Topology.Algebra.ProperAction.Basic
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+import TauCeti.Geometry.Manifold.TwoForm.Pullback
+public import TauCeti.Geometry.Manifold.TwoForm.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 
 /-!
 # Equivariant symplectic neighbourhoods of orbits of compact group actions

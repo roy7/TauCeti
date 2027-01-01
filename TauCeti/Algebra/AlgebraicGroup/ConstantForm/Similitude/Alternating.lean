@@ -7,14 +7,21 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude.GeneralLinear
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Centralizer.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Centralizer.Basic
 import Mathlib.Algebra.CharP.Frobenius
 import TauCeti.LinearAlgebra.BilinearForm.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Isometry
 import TauCeti.LinearAlgebra.BilinearForm.Isometry.InvariantForm
-import TauCeti.LinearAlgebra.BilinearForm.Isometry.Transvection.Basic
+public import TauCeti.LinearAlgebra.BilinearForm.Isometry.Transvection.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Similitude
 import TauCeti.LinearAlgebra.Matrix.IsometryMatrices.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Centralizer.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # What the group of symplectic similitudes determines

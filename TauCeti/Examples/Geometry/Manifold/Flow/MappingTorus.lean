@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorField.MappingTorus.ReturnDerivative
+import TauCeti.Geometry.Manifold.VectorField.MappingTorus.ReturnDerivative
+public import TauCeti.Geometry.Manifold.Flow.Return.Derivative
+public import TauCeti.Geometry.Manifold.VectorField.MappingTorus
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Examples: return maps of closed orbits of suspensions of linear maps of the line

@@ -9,7 +9,7 @@ public import TauCeti.Algebra.Homology.ModuleCat.Basic
 public import TauCeti.Algebra.Homology.TotalComplex.RowAugmentation
 import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 import TauCeti.Algebra.Homology.TotalComplex.RowAugmentation.ModuleCat
-public import TauCeti.RepresentationTheory.Coinvariants
+import TauCeti.RepresentationTheory.Coinvariants
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.Hyperhomology.Functoriality
 import TauCeti.RepresentationTheory.Homological.GroupHomology.LowDegree
 

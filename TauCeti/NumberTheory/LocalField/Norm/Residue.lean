@@ -5,7 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Norm.Quadratic
+import TauCeti.NumberTheory.LocalField.Norm.Quadratic
+import TauCeti.NumberTheory.LocalField.Norm.Basic
+import TauCeti.RingTheory.Norm.Quadratic
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+public import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
+public import TauCeti.RingTheory.Norm.Units
+public import Mathlib.RingTheory.Trace.Defs
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finite residue tests for quadratic norms

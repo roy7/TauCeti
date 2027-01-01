@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.WeilDeligne.Induction.Determinant
+import TauCeti.RepresentationTheory.WeilDeligne.Induction.Determinant
 public import TauCeti.RepresentationTheory.WeilDeligne.Local.Extension
+import TauCeti.RepresentationTheory.Induction.Determinant.Range
+public import TauCeti.GroupTheory.Index.Indicator
+public import Mathlib.GroupTheory.Transfer
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The determinant of an induced local Weil–Deligne parameter

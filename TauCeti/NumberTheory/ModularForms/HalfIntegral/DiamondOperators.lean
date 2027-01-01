@@ -7,14 +7,15 @@ module
 
 public import Mathlib.Algebra.DirectSum.Module
 public import Mathlib.NumberTheory.DirichletCharacter.Basic
-public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 public import TauCeti.NumberTheory.ModularForms.HalfIntegral.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.Data.ZMod.Units
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 import TauCeti.NumberTheory.ModularForms.JacobiTheta.Product
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Diamond operators and nebentypus in half-integral weight

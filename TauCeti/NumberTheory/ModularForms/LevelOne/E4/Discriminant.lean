@@ -7,7 +7,8 @@ module
 
 public import Mathlib.NumberTheory.ModularForms.EisensteinSeries.QExpansion
 public import Mathlib.NumberTheory.ModularForms.LevelOne.DimensionFormula
-public import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
+import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Level-one modular forms of weight divisible by `4` are polynomials in `E₄` and `Δ`

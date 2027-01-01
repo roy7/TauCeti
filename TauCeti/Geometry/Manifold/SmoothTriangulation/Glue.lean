@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Geometric
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Geometric
 public import TauCeti.Geometry.Manifold.SmoothTriangulation.Immersion
 import TauCeti.AlgebraicTopology.SimplicialComplex.Union
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Geometric
 
 /-!
 # Gluing embedded complexes along common faces

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.CommAlgCat.Perfect.Colimits
+import TauCeti.Algebra.Category.CommAlgCat.Perfect.Colimits
 public import TauCeti.Algebra.Category.CommAlgCat.TensorModule
+public import TauCeti.Algebra.Category.CommAlgCat.Perfect
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Tensor coefficients on perfect algebras

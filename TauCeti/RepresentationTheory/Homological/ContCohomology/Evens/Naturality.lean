@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.IndexTwoNorm
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Naturality of the index-two graph class

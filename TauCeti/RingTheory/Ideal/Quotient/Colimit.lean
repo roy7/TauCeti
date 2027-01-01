@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.CommAlgCat.Basic
-public import TauCeti.RingTheory.Ideal.Quotient.Operations
+import TauCeti.RingTheory.Ideal.Quotient.Operations
+public import Mathlib.RingTheory.Ideal.Over
 
 /-!
 # Colimits of algebras with a fixed residue ring

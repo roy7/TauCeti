@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.PointTopology.Functoriality
-public import TauCeti.RingTheory.Localization.AlgHom
+import TauCeti.Topology.Algebra.PointTopology.Functoriality
+import TauCeti.RingTheory.Localization.AlgHom
 public import Mathlib.Topology.Algebra.Constructions
+public import TauCeti.Topology.Algebra.PointTopology.Basic
+public import Mathlib.RingTheory.Localization.Away.Basic
 
 /-!
 # Localizations give open embeddings of point spaces

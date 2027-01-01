@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.CentralCharacter
+import TauCeti.Algebra.Coalgebra.Comodule.CentralCharacter
 public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
 public import TauCeti.Algebra.Coalgebra.Subcoalgebra.GroupLike
 import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Module
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Corestrict
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Cocentral images of linearly reductive coalgebras

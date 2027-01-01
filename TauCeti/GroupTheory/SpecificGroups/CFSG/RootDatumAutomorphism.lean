@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.GraphTwisted
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.DiagramAutomorphism
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The root-datum graph automorphism of a graph-twisted index

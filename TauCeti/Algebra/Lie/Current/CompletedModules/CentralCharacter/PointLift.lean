@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Lift
-public import TauCeti.Algebra.Lie.Current.AdjointLift.Enveloping
+import TauCeti.Algebra.Lie.Current.AdjointLift.Enveloping
+public import TauCeti.Algebra.Lie.Current.AdjointLift.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Linear equivariant lifts of the affine character fibers

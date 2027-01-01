@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Divisor.Different
-public import TauCeti.FieldTheory.FunctionField.Different.Separating
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Divisor.Different
+import TauCeti.FieldTheory.FunctionField.Different.Separating
 public import TauCeti.FieldTheory.FunctionField.Elliptic.Weierstrass.Model
 -- Proof-only: transport of different exponents along algebra isomorphisms.
 import TauCeti.FieldTheory.FunctionField.Different.Tower
 -- Proof-only: the different exponents of a quadratic extension away from characteristic two are at
 -- most one.
 import TauCeti.FieldTheory.FunctionField.Hyperelliptic.BranchPlaces
+public import TauCeti.FieldTheory.FunctionField.Different.Divisor
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The different of a function field in Weierstrass coordinates

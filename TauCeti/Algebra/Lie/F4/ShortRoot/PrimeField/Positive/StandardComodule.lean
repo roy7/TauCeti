@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Positive.BorelCandidate
-public import TauCeti.Algebra.Coalgebra.Comodule.Flag.Basic
+import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Positive.BorelCandidate
+import TauCeti.Algebra.Coalgebra.Comodule.Flag.Basic
+public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Positive.Basic
+public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.PointsFunctor
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The highest line of the positive short-root F₄ subgroup

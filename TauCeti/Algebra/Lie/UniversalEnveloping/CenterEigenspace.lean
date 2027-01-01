@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Eigenspace.Pi
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Module
+import TauCeti.Algebra.Lie.UniversalEnveloping.Module
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
 
 /-!
 # Simultaneous eigenspaces of the centre of the enveloping algebra

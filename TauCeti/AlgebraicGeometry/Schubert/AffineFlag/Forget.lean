@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.BaseChange
-public import TauCeti.AlgebraicGeometry.Grassmannian.Proper
-public import TauCeti.AlgebraicGeometry.Grassmannian.Smooth
+import TauCeti.AlgebraicGeometry.Grassmannian.Proper
+import TauCeti.AlgebraicGeometry.Grassmannian.Smooth
 
 import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Basic
 import TauCeti.CategoryTheory.Limits.MorphismProperty
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-!
 # Forgetful morphisms and properness of affine-base flag schemes

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.Antidiag.Finsupp.Equiv
+import TauCeti.Algebra.Order.Antidiag.Finsupp.Equiv
 public import TauCeti.RingTheory.LocalRing.HilbertSamuel
-public import TauCeti.RingTheory.MvPowerSeries.FormalDivision
-public import TauCeti.Data.Finsupp.UpperSet
+import TauCeti.RingTheory.MvPowerSeries.FormalDivision
+import TauCeti.Data.Finsupp.UpperSet
+public import TauCeti.RingTheory.MvPowerSeries.InitialDiagram
+import TauCeti.RingTheory.MvPowerSeries.Ideal.LocalOrder
+import TauCeti.RingTheory.Length
+public import Mathlib.RingTheory.MvPowerSeries.Inverse
 
 /-!
 # Hilbert–Samuel functions of formal power series ideals

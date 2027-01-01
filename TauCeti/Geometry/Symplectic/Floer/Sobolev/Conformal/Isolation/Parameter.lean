@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.W1p
+import TauCeti.Analysis.Sobolev.Conformal.W1p
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Parameter
 import TauCeti.Analysis.Sobolev.Conformal.JetComparison
 import TauCeti.MeasureTheory.Function.Lp.Indicator.NormBound
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
 
 /-!
 # Isolation of regular rigid solutions in families of Floer data

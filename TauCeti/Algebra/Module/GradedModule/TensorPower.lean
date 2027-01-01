@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
-public import TauCeti.LinearAlgebra.PiTensorProduct.Decomposition
-public import TauCeti.LinearAlgebra.PiTensorProduct.SumSplit
+import TauCeti.LinearAlgebra.PiTensorProduct.Decomposition
+import TauCeti.LinearAlgebra.PiTensorProduct.SumSplit
 public import TauCeti.LinearAlgebra.TensorPower.Basic
+public import TauCeti.LinearAlgebra.PiTensorProduct.Slot.Sum
 
 /-!
 # Gradings of tensor powers of a graded module

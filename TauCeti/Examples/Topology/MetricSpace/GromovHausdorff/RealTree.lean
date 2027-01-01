@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Group.AddCircle
+import TauCeti.Analysis.Normed.Group.AddCircle
 public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovProkhorov.UnitIntervalGrid
-public import TauCeti.Topology.MetricSpace.GromovHausdorff.RealTree
+import TauCeti.Topology.MetricSpace.GromovHausdorff.RealTree
 import TauCeti.Topology.MetricSpace.GromovHausdorff.Diameter
 import TauCeti.Topology.MetricSpace.RealTree.AddCircle
 import TauCeti.Topology.MetricSpace.RealTree.FourPoint
+public import TauCeti.Topology.MetricSpace.RealTree.Basic
+import TauCeti.Topology.MetricSpace.GromovHausdorff.Basic
+public import Mathlib.Topology.MetricSpace.GromovHausdorff
 
 /-!
 # The compact real trees do not form an open set

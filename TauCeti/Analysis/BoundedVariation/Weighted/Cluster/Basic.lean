@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.Isometry
+import TauCeti.Analysis.BoundedVariation.Weighted.Isometry
+public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
 
 /-!
 # Clusters for a weighted measure

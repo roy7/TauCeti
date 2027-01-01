@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Harmonic.SemicontinuousSubharmonic
-public import TauCeti.Analysis.PDE.GreenFunction.Representation.Mollification
-public import TauCeti.Analysis.PDE.GreenFunction.Representation.PlanarL1
+import TauCeti.Analysis.PDE.GreenFunction.Representation.Mollification
+import TauCeti.Analysis.PDE.GreenFunction.Representation.PlanarL1
 public import TauCeti.Analysis.PDE.PoissonIntegral.Rescaled
 import TauCeti.Analysis.InnerProductSpace.Harmonic.SemicontinuousSubharmonic.Integrability
 import TauCeti.Analysis.InnerProductSpace.Harmonic.SemicontinuousSubharmonic.RadialMollification
@@ -15,6 +15,11 @@ import TauCeti.Analysis.Normed.Module.Ball.Rescale.Basic
 import TauCeti.Analysis.PDE.GreenFunction.Representation.Ball.Laplacian
 import TauCeti.Analysis.PDE.GreenFunction.Representation.Disk
 import TauCeti.Analysis.PDE.PoissonIntegral.Subharmonic
+public import TauCeti.Analysis.PDE.GreenFunction.Rescaled
+public import TauCeti.Analysis.PDE.GreenFunction.Planar
+public import Mathlib.Analysis.Distribution.TestFunction
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The Riesz representation of a subharmonic function on a ball

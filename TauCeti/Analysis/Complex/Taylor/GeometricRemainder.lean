@@ -13,6 +13,7 @@ import TauCeti.Analysis.Calculus.IteratedDeriv.Polynomial
 import TauCeti.Analysis.Complex.Taylor.JetRemainder
 import TauCeti.Analysis.Normed.Group.InfiniteSum
 import TauCeti.Analysis.SpecificLimits.DescFactorialGeometric
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Geometric Taylor remainders on a smaller disc

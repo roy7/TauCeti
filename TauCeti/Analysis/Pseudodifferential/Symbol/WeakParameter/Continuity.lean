@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Deriv
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Deriv
 import Mathlib.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.Calculus.MeanValue.Quadratic
+public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Basic
 
 /-!
 # Continuity and differentiability of weakly parameter-dependent symbols in the parameter

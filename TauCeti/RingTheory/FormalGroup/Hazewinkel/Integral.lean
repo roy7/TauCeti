@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGroup.BaseChange
-public import TauCeti.RingTheory.FormalGroup.Hazewinkel.FunctionalEquation
-public import TauCeti.RingTheory.MvPolynomial.Expand
+import TauCeti.RingTheory.FormalGroup.BaseChange
+import TauCeti.RingTheory.FormalGroup.Hazewinkel.FunctionalEquation
+import TauCeti.RingTheory.MvPolynomial.Expand
+public import TauCeti.RingTheory.FormalGroup.Hazewinkel.Basic
 
 /-!
 # Hazewinkel's integral polynomial law

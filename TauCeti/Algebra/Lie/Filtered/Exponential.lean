@@ -7,7 +7,11 @@ module
 
 public import TauCeti.Algebra.Lie.Filtered.Algebra
 public import TauCeti.Algebra.Lie.Filtered.Module
-public import TauCeti.LinearAlgebra.End.Exp
+import TauCeti.LinearAlgebra.End.Exp
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Exponentiating finite-order coefficient actions

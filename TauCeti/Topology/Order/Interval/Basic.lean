@@ -17,6 +17,7 @@ import Mathlib.Topology.Order.ProjIcc
 import Mathlib.Topology.Order.Rolle
 import TauCeti.Order.Interval.Set.OrdConnected
 import TauCeti.Topology.Algebra.Order.Group
+public import Mathlib.Order.Interval.Set.ProjIcc
 
 /-!
 # Intervals in order topologies

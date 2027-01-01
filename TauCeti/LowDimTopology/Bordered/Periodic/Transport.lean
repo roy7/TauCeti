@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Bordered.FingerMove.Left
-public import TauCeti.LowDimTopology.Bordered.Winding
+import TauCeti.LowDimTopology.Bordered.Winding
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Transporting periodic domains of bordered diagrams along finger moves

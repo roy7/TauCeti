@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.MongeAmpere.Engulfing
-public import TauCeti.Analysis.Convex.TangentGrowth
+import TauCeti.Analysis.Convex.MongeAmpere.Engulfing
+import TauCeti.Analysis.Convex.TangentGrowth
 import Mathlib.Topology.MetricSpace.Thickening
 import TauCeti.Analysis.Convex.MongeAmpere.StrictConvexity
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.Convex.MongeAmpere.Section
+public import TauCeti.Analysis.Convex.Section.Basic
+public import TauCeti.Analysis.Convex.MongeAmpere.Basic
+import TauCeti.Analysis.Convex.Subgradient.Image
+import TauCeti.Analysis.Convex.Strong
+public import Mathlib.Topology.MetricSpace.Holder
 
 /-!
 # Hölder gradients from contained sections and Monge–Ampère bounds

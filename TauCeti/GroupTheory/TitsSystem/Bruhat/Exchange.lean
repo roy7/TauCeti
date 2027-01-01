@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.TitsSystem.Bruhat.Length
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Length
 import Mathlib.Algebra.Group.Submonoid.Membership
+public import TauCeti.GroupTheory.TitsSystem.Length
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Subword
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Uniqueness
+public import TauCeti.GroupTheory.TitsSystem.Bruhat.Basic
 
 /-!
 # The exchange condition for the Weyl group of a Tits system

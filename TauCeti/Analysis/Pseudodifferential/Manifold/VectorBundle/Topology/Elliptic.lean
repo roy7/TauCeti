@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Index
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Index
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Topology
 import TauCeti.Analysis.Fredholm.ConstantNullity
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Family
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Rellich
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Topology.Compact
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Fredholm
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Algebra.Module.LinearMap.Index
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The open set of elliptic operators, and the index on it

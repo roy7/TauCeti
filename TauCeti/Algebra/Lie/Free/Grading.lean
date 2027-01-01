@@ -6,8 +6,13 @@ Authors: Codex
 module
 
 public import Mathlib.Algebra.Lie.Loop
-public import TauCeti.Algebra.Lie.Presentation.Basic
+import TauCeti.Algebra.Lie.Presentation.Basic
 public import TauCeti.Algebra.Lie.Tree
+public import Mathlib.Algebra.Lie.Free
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Word-length grading of a free Lie algebra

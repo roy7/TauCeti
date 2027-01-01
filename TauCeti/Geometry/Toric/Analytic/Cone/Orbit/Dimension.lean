@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Analytic.Cone.Orbit.Basic
+import TauCeti.Geometry.Toric.Analytic.Cone.Orbit.Basic
+public import TauCeti.Geometry.Toric.Algebraic.Ray.Face
 
 /-!
 # Dimension of an affine toric orbit

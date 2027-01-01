@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.ObjectProperty.Orthogonal
-public import TauCeti.CategoryTheory.Monoidal.Subcategory
+import TauCeti.CategoryTheory.Monoidal.Subcategory
 public import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
 public import TauCeti.CategoryTheory.ObjectProperty.FactorsThrough
+public import Mathlib.CategoryTheory.Monoidal.Subcategory
 
 /-!
 # Classes of objects that absorb tensor factors

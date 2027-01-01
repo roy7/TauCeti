@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Trace
-public import TauCeti.LinearAlgebra.Matrix.Diagonal.WeightSum
+import TauCeti.LinearAlgebra.Matrix.Diagonal.WeightSum
+public import Mathlib.Data.Int.Interval
 
 /-!
 # Sums of coordinate-cut threshold projections

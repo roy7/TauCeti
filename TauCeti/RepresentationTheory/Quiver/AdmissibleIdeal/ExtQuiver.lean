@@ -15,6 +15,8 @@ import Mathlib.Algebra.Category.ModuleCat.Simple
 import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Presentation
 import TauCeti.RingTheory.Idempotents.Jacobson
 import TauCeti.RingTheory.Idempotents.RadicalLayerExt
+import TauCeti.RingTheory.Idempotents.Simple.Top
+import Mathlib.Tactic.Continuity
 
 /-!
 # Admissible bound-quiver presentations and the Ext-quiver

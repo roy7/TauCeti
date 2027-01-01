@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.ElementaryGauge
-public import TauCeti.AlgebraicGeometry.DifferenceConnection.Matrix
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Scaling.FunctionField
+import TauCeti.AlgebraicGeometry.DifferenceConnection.Matrix
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Scaling.FunctionField
 import TauCeti.LinearAlgebra.Matrix.Diagonal
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+public import TauCeti.AlgebraicGeometry.DifferenceConnection.Modification
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Scaling
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Matrices of rational modifications on the projective line

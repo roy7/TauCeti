@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.KrullSchmidt.Cancellation
-public import TauCeti.RingTheory.KrullSchmidt.Existence
+import TauCeti.RingTheory.KrullSchmidt.Cancellation
+import TauCeti.RingTheory.KrullSchmidt.Existence
 import TauCeti.LinearAlgebra.Projection.ProdEquiv
+public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
 
 /-!
 # Cancellation of a Noetherian summand

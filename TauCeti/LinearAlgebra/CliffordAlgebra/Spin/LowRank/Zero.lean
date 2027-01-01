@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupExtension.Of.Surjective
+import TauCeti.GroupTheory.GroupExtension.Of.Surjective
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.EvenUnitary
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Zero
-public import TauCeti.LinearAlgebra.QuadraticForm.SpecialOrthogonal.LowRank
-public import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.SpecialOrthogonal.LowRank
+import TauCeti.RingTheory.RootsOfUnity.Basic
 import Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup
 import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Basic
+public import Mathlib.GroupTheory.GroupExtension.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.LinearCombination
 
 /-!
 # The even unitary group in dimension zero

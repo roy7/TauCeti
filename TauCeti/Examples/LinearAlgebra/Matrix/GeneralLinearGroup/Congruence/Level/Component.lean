@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level.Component
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level.Component
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Two components of `Γ₀` over `ℤ` are different subgroups of `GL₂(ℚ)`

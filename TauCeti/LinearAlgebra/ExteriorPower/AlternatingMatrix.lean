@@ -10,6 +10,7 @@ public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 public import TauCeti.LinearAlgebra.ExteriorPower.PairingDual
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.Square
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Alternating coordinate matrices of exterior two-forms

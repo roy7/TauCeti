@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.BalancedTor.Basic
-public import TauCeti.CategoryTheory.Abelian.LeftDerived.FlatResolution
+import TauCeti.CategoryTheory.Abelian.LeftDerived.FlatResolution
 public import TauCeti.RingTheory.Flat.Balanced.Basic
 import TauCeti.RingTheory.Flat.Balanced.Homology
 import TauCeti.RingTheory.Flat.Balanced.Projective
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Flat resolutions compute `Tor` over a ring

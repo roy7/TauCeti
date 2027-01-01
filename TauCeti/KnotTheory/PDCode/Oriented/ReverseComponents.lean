@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.PDCode.Oriented.Component
-public import TauCeti.KnotTheory.PDCode.ResolvedCircle.Planar
+import TauCeti.KnotTheory.PDCode.ResolvedCircle.Planar
+public import TauCeti.KnotTheory.PDCode.Planar
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Reversing chosen components of an oriented PD-code

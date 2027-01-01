@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.BialgebraCoherence
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Transported.Tensor
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Trivial
-public import TauCeti.Algebra.Coalgebra.GroupLike.CoalgHom
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Trivial
+import TauCeti.Algebra.Coalgebra.GroupLike.CoalgHom
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The bialgebra transported from a braided monoidal category

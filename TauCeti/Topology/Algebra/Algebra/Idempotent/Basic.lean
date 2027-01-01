@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
-public import TauCeti.Algebra.Ring.IsFormallyReal
+import TauCeti.Algebra.Ring.IsFormallyReal
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Topology.Algebra.Module.ModuleTopology
+public import Mathlib.Algebra.Ring.IsFormallyReal
 
 /-!
 # Compactness of nonzero idempotents

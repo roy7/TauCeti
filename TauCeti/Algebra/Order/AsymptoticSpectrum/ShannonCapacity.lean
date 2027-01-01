@@ -11,6 +11,7 @@ public import TauCeti.Algebra.Order.AsymptoticSpectrum.Rank
 public import TauCeti.Combinatorics.SimpleGraph.ShannonCapacity
 
 import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
+import TauCeti.Algebra.Order.AsymptoticSpectrum.Duality
 
 /-!
 # Rank, subrank and the Shannon capacity in the asymptotic spectrum of graphs

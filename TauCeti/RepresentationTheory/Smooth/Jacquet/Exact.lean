@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
-public import TauCeti.RepresentationTheory.Smooth.Coinvariants.Exact
+import TauCeti.RepresentationTheory.Smooth.Coinvariants.Exact
 public import TauCeti.RepresentationTheory.Smooth.Jacquet.Basic
 import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
+import TauCeti.RepresentationTheory.Smooth.Res.Exact
+public import TauCeti.RepresentationTheory.Smooth.Averaging
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Exactness of the Jacquet functor

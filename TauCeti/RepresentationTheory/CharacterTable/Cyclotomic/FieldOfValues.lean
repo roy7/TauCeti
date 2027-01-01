@@ -14,6 +14,7 @@ import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.Data.ZMod.Pow
 import TauCeti.NumberTheory.Cyclotomic.Adjoin
 import TauCeti.RepresentationTheory.BaseChange
+import TauCeti.FieldTheory.Galois.FixedField
 
 /-!
 # The field of values as a fixed field of power maps

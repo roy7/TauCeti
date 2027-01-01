@@ -8,8 +8,11 @@ module
 public import Mathlib.Algebra.Star.TransferInstance
 public import Mathlib.Analysis.LocallyConvex.WithSeminorms
 public import TauCeti.Analysis.InnerProductSpace.Amplification
-public import TauCeti.Analysis.LocallyConvex.StrongOperatorTopology.Basic
-public import TauCeti.Analysis.LocallyConvex.WeakOperatorTopology
+import TauCeti.Analysis.LocallyConvex.StrongOperatorTopology.Basic
+import TauCeti.Analysis.LocallyConvex.WeakOperatorTopology
+import TauCeti.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
+public import Mathlib.Analysis.LocallyConvex.WeakOperatorTopology
+public import Mathlib.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
 
 /-!
 # The strong-star operator topology

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.HardSphere.PositionSpace.Measure
+import TauCeti.Dynamics.HardSphere.PositionSpace.Measure
 public import TauCeti.Algebra.Module.ZLattice.Quotient.Haar
 import TauCeti.Algebra.Module.ZLattice.Quotient
 public import TauCeti.Algebra.Module.ZLattice.SuccessiveMinima
 public import TauCeti.Analysis.Normed.Group.Quotient
-public import TauCeti.Topology.Algebra.Group.Quotient.PathConnected
+import TauCeti.Topology.Algebra.Group.Quotient.PathConnected
 import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.Haar
+public import TauCeti.Dynamics.HardSphere.PositionSpace
 
 /-!
 # Lattice flat tori as hard-sphere position spaces

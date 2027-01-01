@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Ungraded.BarResolution.Normalized
 public import TauCeti.LowDimTopology.Bordered.TypeA.BalancedTensor
 public import TauCeti.LowDimTopology.Bordered.TypeA.Invariance
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The box tensor product and the bar tensor product

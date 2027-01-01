@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.Slice.FiniteIsotropy
+import TauCeti.Geometry.Manifold.GroupAction.Slice.FiniteIsotropy
 public import TauCeti.Geometry.Manifold.GroupAction.TransverseSlice
-public import TauCeti.Geometry.Symplectic.Manifold.Opens
+import TauCeti.Geometry.Symplectic.Manifold.Opens
 
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
 import TauCeti.Topology.Algebra.GroupAction.SliceChart
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 
 /-!
 # Symplectic slices of a form whose kernel is the orbit tangent space

@@ -11,6 +11,9 @@ import Mathlib.LinearAlgebra.TensorProduct.Finiteness
 import TauCeti.Algebra.MvPolynomial.Monomial
 import TauCeti.RingTheory.TensorProduct.Maps
 import TauCeti.RingTheory.TensorProduct.MvPolynomial
+import TauCeti.RingTheory.DividedPowerAlgebra.Representability
+import TauCeti.LinearAlgebra.BilinearMap.BaseChange
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 
 /-!
 # The Roby algebra of multiplicative polynomial laws

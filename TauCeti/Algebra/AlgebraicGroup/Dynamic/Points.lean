@@ -7,12 +7,15 @@ module
 
 public import Mathlib.GroupTheory.OrderOfElement
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
-public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
 public import TauCeti.Algebra.Polynomial.Laurent.Basic
 public import TauCeti.Algebra.Polynomial.Laurent.Polynomial
 import Mathlib.Algebra.Group.End
 import TauCeti.Algebra.Polynomial.Laurent.Detection
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
+public import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Polynomial and Laurent-valued points of a bialgebra

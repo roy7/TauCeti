@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Simplex.Top
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Horizontal.Gluing
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Horizontal.Gluing
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Faithful
+public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing
 
 /-!
 # Realization of endpoint gluing into positive walking-adjunction cells

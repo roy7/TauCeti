@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Groupoid.Fibers
 public import TauCeti.Geometry.Manifold.RegularValue.Rank
 import TauCeti.LinearAlgebra.Dimension.RankNullity
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The anchor rank of a Lie groupoid

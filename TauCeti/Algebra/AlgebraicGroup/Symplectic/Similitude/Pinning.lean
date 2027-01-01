@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Pinning.RootGroups
+import TauCeti.Algebra.AlgebraicGroup.Pinning.RootGroups
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Pinning.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.Root.Borel
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.Root.Borel
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.Reductive
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.Root.Groups
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.Borel
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The standard pinning of `GSp₂ₘ`

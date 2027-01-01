@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Semisimple.CharacterTwist
+import TauCeti.RepresentationTheory.Semisimple.CharacterTwist
 public import Mathlib.Algebra.Group.Hom.Instances
 public import Mathlib.GroupTheory.OrderOfElement
 import TauCeti.RepresentationTheory.Charpoly
@@ -13,6 +13,9 @@ import TauCeti.RepresentationTheory.Dual
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
 import Mathlib.Algebra.Ring.GeomSum
 import Mathlib.Tactic.FinCases
+public import TauCeti.RepresentationTheory.Character.Twist
+public import Mathlib.RepresentationTheory.Semisimple
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Generic inertial shapes in dimension two

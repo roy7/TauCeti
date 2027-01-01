@@ -15,6 +15,9 @@ import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Orientation
 import TauCeti.Geometry.Symplectic.Manifold.Prod.RelativeMoser
 import TauCeti.LinearAlgebra.Alternating.TopDegree
 import TauCeti.Topology.Order.IntermediateValue
+import TauCeti.Geometry.Symplectic.Manifold.Moser.Path
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Symplectic forms and the diffeomorphism built from two transverse rulings

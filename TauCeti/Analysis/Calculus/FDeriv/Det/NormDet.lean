@@ -5,17 +5,19 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
+import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
 public import Mathlib.Analysis.InnerProductSpace.NormDet
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import Mathlib.Analysis.Calculus.Deriv.Abs
-public import TauCeti.Analysis.Calculus.FDeriv.Det.Rpow
-public import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
+import TauCeti.Analysis.Calculus.FDeriv.Det.Rpow
+import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
 import TauCeti.Analysis.Normed.Operator.FiniteDimensional
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
 import TauCeti.Topology.Algebra.Module.FiniteDimension
 import Mathlib.Analysis.Calculus.Deriv.Slope
+import TauCeti.Analysis.Calculus.Deriv.Matrix
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Differentiability of norm determinant powers

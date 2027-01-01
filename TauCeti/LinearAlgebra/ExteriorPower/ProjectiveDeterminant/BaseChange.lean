@@ -7,6 +7,11 @@ module
 
 public import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
+import TauCeti.LinearAlgebra.ExteriorAlgebra.BaseChange
+public import Mathlib.LinearAlgebra.ExteriorPower.BaseChange
+public import TauCeti.LinearAlgebra.Determinant.Projective.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
 
 /-!
 # Scalar extension and endomorphisms of determinant lines

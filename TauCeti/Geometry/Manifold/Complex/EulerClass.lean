@@ -7,11 +7,19 @@ module
 
 public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
 public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
-public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.EulerClass
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.EulerClass
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.EulerClass
 import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.RestrictScalars
 import TauCeti.Topology.VectorBundle.Orientation.FiberwiseEquiv
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+import TauCeti.LinearAlgebra.Orientation.Basic
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Euler class of the tangent bundle of a complex manifold

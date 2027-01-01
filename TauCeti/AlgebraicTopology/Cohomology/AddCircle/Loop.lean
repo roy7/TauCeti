@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.AddCircle
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.AlgebraicTopology.Cohomology.AddCircle
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
 public import TauCeti.AlgebraicTopology.Singular.AddCircle
+public import TauCeti.AlgebraicTopology.Cohomology.Kronecker
 
 /-!
 # Classes of `(ℝ / pℤ) × Y` detected on the tori over loops of `Y`

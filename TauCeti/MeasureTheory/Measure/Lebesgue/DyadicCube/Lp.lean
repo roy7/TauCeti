@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.DenseSpan
+import TauCeti.MeasureTheory.Function.Lp.DenseSpan
 public import TauCeti.MeasureTheory.Measure.Lebesgue.DyadicCube
 import TauCeti.MeasureTheory.Measure.Lebesgue.DyadicCube.Shifted
 

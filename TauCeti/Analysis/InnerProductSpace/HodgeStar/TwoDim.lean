@@ -9,6 +9,7 @@ public import Mathlib.Analysis.InnerProductSpace.TwoDim
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.VectorValued
 import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Hodge star of one-forms on an oriented plane

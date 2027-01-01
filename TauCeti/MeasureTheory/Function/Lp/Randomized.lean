@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.Biorthogonal.Dual
-public import TauCeti.MeasureTheory.Function.Lp.Iterated
+import TauCeti.MeasureTheory.Function.Lp.Biorthogonal.Dual
+import TauCeti.MeasureTheory.Function.Lp.Iterated
 import TauCeti.MeasureTheory.Function.Lp.Basic
+import Mathlib.Probability.Moments.Variance
+public import Mathlib.MeasureTheory.Function.LpSpace.Basic
 
 /-!
 # Testing finite randomized operator estimates on a dense set

@@ -9,7 +9,7 @@ public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 public import Mathlib.Combinatorics.Enumerative.Partition.Basic
 public import Mathlib.Data.Multiset.Fintype
 public import Mathlib.Order.Hom.Set
-public import TauCeti.Order.Partition.Finpartition
+import TauCeti.Order.Partition.Finpartition
 import TauCeti.Algebra.BigOperators.Multiset.Filter
 import TauCeti.Data.Multiset.Fintype
 import TauCeti.Data.Fintype.Fiber.Basic
@@ -20,6 +20,7 @@ import TauCeti.Order.Partition.Atoms
 import TauCeti.Order.Partition.Equiv
 import TauCeti.Order.Partition.Fin
 import TauCeti.Order.Pi
+public import Mathlib.Order.Partition.Finpartition
 
 /-!
 # Products of partition lattices determine their factors

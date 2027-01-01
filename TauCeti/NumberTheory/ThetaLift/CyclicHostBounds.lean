@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Discriminant.Basic
-public import TauCeti.NumberTheory.FrobeniusRiesz.DyadicConductor
+import TauCeti.NumberTheory.FrobeniusRiesz.DyadicConductor
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.CyclotomicLevel
 import TauCeti.NumberTheory.NumberField.Discriminant.RootDiscr
 import TauCeti.NumberTheory.ThetaLift.AuxiliaryPrimeWindows
+public import TauCeti.NumberTheory.FrobeniusRiesz.Host.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.AdmissibleModulus.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Uniform conductor and root discriminant bounds for cyclic hosts

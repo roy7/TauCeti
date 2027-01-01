@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ACL.Fubini
+import TauCeti.Analysis.Calculus.ACL.Fubini
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Gluing
 import TauCeti.Data.Fin.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
+public import TauCeti.Analysis.Calculus.ACL.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Locality of `ACL` and `ACL^p` maps

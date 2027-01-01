@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.NilHecke.Coinvariant.Quotient
 public import TauCeti.Algebra.TensorProduct.Module
 import TauCeti.Algebra.Algebra.Tower
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The central reduction of two nilHecke blocks

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.FiniteType.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange.Equiv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Base change of Hopf ideals of finite-type Hopf algebras

@@ -11,6 +11,8 @@ import TauCeti.RepresentationTheory.Homological.GroupCohomology.Coinduced
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
 import TauCeti.RepresentationTheory.Induction.DimensionShift
 import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import TauCeti.Algebra.Group.Subgroup.Pointwise
 
 /-!
 # Inner automorphisms act trivially on group cohomology

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Holder.OpenSet.Closure
-public import TauCeti.Analysis.Holder.OpenSet.Cutoff
+import TauCeti.Analysis.Holder.OpenSet.Cutoff
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Extension of Hölder functions near a compact subset

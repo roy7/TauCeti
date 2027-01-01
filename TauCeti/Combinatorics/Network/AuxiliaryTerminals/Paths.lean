@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Network.AuxiliaryTerminals.Basic
 public import TauCeti.Combinatorics.Network.Walk
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # Paths through auxiliary terminals

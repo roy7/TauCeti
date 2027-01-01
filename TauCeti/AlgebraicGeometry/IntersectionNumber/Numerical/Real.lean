@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Basic
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.Numerical.Pullback
-public import TauCeti.AlgebraicGeometry.LineBundle.RealPicard
+import TauCeti.AlgebraicGeometry.IntersectionNumber.Numerical.Pullback
+import TauCeti.AlgebraicGeometry.LineBundle.RealPicard
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.RealDegree
 import Mathlib.Logic.Equiv.Fin.Basic
 import TauCeti.AlgebraicGeometry.IntersectionNumber.Numerical.BaseChange
@@ -17,6 +17,11 @@ import TauCeti.LinearAlgebra.BilinearForm.Basic
 import TauCeti.LinearAlgebra.BilinearMap.Multilinear
 import TauCeti.LinearAlgebra.Multilinear.BaseChange
 import TauCeti.LinearAlgebra.Multilinear.Finsupp
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.Numerical.Basic
+import Mathlib.AlgebraicGeometry.QuasiAffine
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Numerical intersection numbers of real classes

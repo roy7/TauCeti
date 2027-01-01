@@ -7,6 +7,8 @@ module
 
 import TauCeti.NumberTheory.ModularForms.LFunction.Conjugate
 import TauCeti.NumberTheory.ModularForms.LevelOne.Newform
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Values of conjugate newform L-functions

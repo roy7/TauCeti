@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Wirtinger
-public import TauCeti.Geometry.Manifold.Complex.FormPowIntegral
+import TauCeti.Geometry.Manifold.Complex.FormPowIntegral
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Checks: top powers of a Hermitian metric and the sign of their integral

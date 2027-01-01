@@ -9,13 +9,15 @@ public import TauCeti.NumberTheory.GaloisRepresentation.Genericity.Basic
 public import Mathlib.NumberTheory.NumberField.Ideal.Basic
 public import Mathlib.NumberTheory.RamificationInertia.Galois
 public import Mathlib.RingTheory.Frobenius
-public import TauCeti.NumberTheory.NumberField.AutomorphismAction
+import TauCeti.NumberTheory.NumberField.AutomorphismAction
 import TauCeti.NumberTheory.Chebotarev.Density.ResidueDegree
 import TauCeti.NumberTheory.Chebotarev.Primes.Congruent
 import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
 import TauCeti.NumberTheory.NumberField.Frobenius.Restriction
 import TauCeti.NumberTheory.NumberField.ResidueDegree
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Compositum
+import TauCeti.NumberTheory.NumberField.Frobenius
 
 /-!
 # Strongly generic primes of residue degree one

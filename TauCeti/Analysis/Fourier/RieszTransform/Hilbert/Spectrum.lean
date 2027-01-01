@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.Fourier.RieszTransform.RieszProjection
 import TauCeti.Algebra.Algebra.Spectrum.Idempotents
 import TauCeti.LinearAlgebra.Eigenspace.Idempotents
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Basic
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # The spectrum of the Hilbert transform on `L²`

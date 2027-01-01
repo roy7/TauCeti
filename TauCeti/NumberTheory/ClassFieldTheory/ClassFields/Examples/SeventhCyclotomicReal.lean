@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RingClass.Field
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.SeventhCyclotomic.MaximalRealSubfield
+import TauCeti.NumberTheory.NumberField.Cyclotomic.SeventhCyclotomic.MaximalRealSubfield
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The ring class field of the cubic field `ℚ(ζ₇)⁺`

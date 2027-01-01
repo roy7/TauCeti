@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.ContinuedFractions.HirzebruchJung.Lattice
+import TauCeti.Algebra.ContinuedFractions.HirzebruchJung.Lattice
 public import TauCeti.NumberTheory.NumberField.Global.Orders.NarrowPic
 import TauCeti.Dynamics.PeriodicPts.Finite
 import TauCeti.LinearAlgebra.Dimension.IsQuadraticExtension
 import TauCeti.LinearAlgebra.Span.Basic
 import TauCeti.NumberTheory.NumberField.Global.Orders.Lattice
 import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
+public import TauCeti.Algebra.ContinuedFractions.HirzebruchJung.Quadratic
+import TauCeti.RingTheory.FractionalIdeal.Operations
 
 /-!
 # Narrow ideal classes and minus continued fractions

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianScheme.TangentSpace
+import TauCeti.AlgebraicGeometry.AbelianScheme.TangentSpace
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.AbelianScheme.Lattice
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.TangentMap
+import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.TangentMap
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Topology.Algebra.PointTopology.Scheme.AbelianScheme
 import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
+import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.AbelianScheme
+public import TauCeti.AlgebraicGeometry.AbelianVariety.TangentSpace
 
 /-!
 # The uniformising space of a complex abelian scheme is its tangent space

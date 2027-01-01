@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Constructions.UnitInterval
-public import TauCeti.MeasureTheory.Function.Lp.Multiplication.Eigenspace
+import TauCeti.MeasureTheory.Function.Lp.Multiplication.Eigenspace
+public import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
 
 /-!
 # Coordinate multiplication on `Lᵖ([0, 1])`

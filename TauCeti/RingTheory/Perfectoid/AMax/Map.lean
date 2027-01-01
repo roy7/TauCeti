@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.AMax.Uniqueness
+import TauCeti.RingTheory.Perfectoid.AMax.Uniqueness
+public import TauCeti.RingTheory.Perfectoid.AMax
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Functoriality of `A_max` and `B⁺_max`

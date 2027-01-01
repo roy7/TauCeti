@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.MeasureTheory.Rectifiable.Bilipschitz
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Bilipschitz
 public import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Cone
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousLinearMap
 import TauCeti.MeasureTheory.Function.SpecialFunctions.Projection
 import TauCeti.Geometry.Euclidean.Volume.Measure
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
+public import TauCeti.Geometry.MeasureTheory.Rectifiable.Basic
 
 /-!
 # Measurable approximate tangent projections

@@ -8,6 +8,10 @@ module
 public import TauCeti.Analysis.Analytic.Submanifold.Basic
 import TauCeti.Topology.Algebra.Module.Equiv.Fin
 import Mathlib.Topology.OpenPartialHomeomorph.Constructions
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Products of analytic submanifolds

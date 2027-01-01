@@ -6,8 +6,8 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.RingTheory.Kaehler.Trace.Basic
-public import TauCeti.Algebra.Module.LinearMap.Precomp.TorsionFree
-public import TauCeti.LinearAlgebra.LinearMap.CyclicAtMaximal
+import TauCeti.Algebra.Module.LinearMap.Precomp.TorsionFree
+import TauCeti.LinearAlgebra.LinearMap.CyclicAtMaximal
 
 /-!
 # Injectivity of the differential trace pairing

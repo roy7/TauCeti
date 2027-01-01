@@ -7,9 +7,14 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SemidirectProduct.RestrictActing
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
-public import TauCeti.Algebra.Coalgebra.Comodule.Induced.FiniteIndex
+import TauCeti.Algebra.Coalgebra.Comodule.Induced.FiniteIndex
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Pi
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Subcomodule
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.RightTransversal
+import TauCeti.Algebra.Coalgebra.Comodule.Induced.Product
+public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.Product
+import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # Induction for semidirect products with finite constant groups

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.OpenPartialHomeomorph.Basic
-public import TauCeti.Topology.Category.TopCat.GlueData
+import TauCeti.Topology.Category.TopCat.GlueData
 public import TauCeti.Topology.Category.TopCat.GlueData.Star
-public import TauCeti.Topology.ContinuousOn.ClosedGraph
+import TauCeti.Topology.ContinuousOn.ClosedGraph
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Gluing two spaces along an open partial homeomorphism

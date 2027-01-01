@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Tame.DerivedDuality
 public import TauCeti.RepresentationTheory.Invariants.InvertibleOrder
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestriction
+import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+import TauCeti.RepresentationTheory.Invariants
 
 /-!
 # The cohomology of an extension of the tame group

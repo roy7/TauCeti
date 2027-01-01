@@ -14,6 +14,7 @@ import TauCeti.Algebra.Star.Pi
 import TauCeti.LinearAlgebra.Pi.Sum
 import TauCeti.LinearAlgebra.Matrix.SesquilinearForm
 import TauCeti.LinearAlgebra.SesquilinearForm.Separating
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The link of an isometry of a split form

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.Nat.Factorial.Basic
 public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Completion
-public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Tower
+import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Tower
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.HabiroComplete
 
 /-!

@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.DimensionVector
 public import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.SimpleBasis
 public import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Finite
+public import TauCeti.RepresentationTheory.Quiver.Acyclic.PathAlgebra
 
 /-!
 # Composition multiplicities and vertex dimensions for path algebras

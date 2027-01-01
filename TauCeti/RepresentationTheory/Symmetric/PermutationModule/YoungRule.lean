@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Combinatorics.Young.Kostka
 public import TauCeti.RepresentationTheory.Symmetric.PermutationModule.Multiplicity
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Orthogonality
+import TauCeti.RepresentationTheory.Symmetric.Specht.Orthogonality
 import Mathlib.Data.Nat.Factorial.NatCast
 import TauCeti.LinearAlgebra.Matrix.Cholesky.Unitriangular
 import TauCeti.RepresentationTheory.Symmetric.PermutationModule.PowerSum
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.HsymmPart
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Character
 
 /-!
 # Young's rule

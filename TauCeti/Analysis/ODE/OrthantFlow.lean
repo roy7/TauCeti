@@ -13,6 +13,8 @@ import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import TauCeti.Analysis.Calculus.ContDiff.OrthantExtension
 import TauCeti.Analysis.ODE.Gronwall.IntegralCurve
 import TauCeti.Analysis.ODE.InitialCondition
+public import TauCeti.Analysis.ODE.GlobalSolution
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Flows of vector fields tangent to the faces of an orthant

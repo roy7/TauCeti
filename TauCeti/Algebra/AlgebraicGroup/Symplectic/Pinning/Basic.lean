@@ -6,12 +6,16 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Pinning.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Reductive.Over
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.Reductive.Over
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.Over
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.Borel
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.PositiveRoots
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Adjoint
-public import TauCeti.LinearAlgebra.RootSystem.Positive
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.Borel
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.PositiveRoots
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Adjoint
+import TauCeti.LinearAlgebra.RootSystem.Positive
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Differential
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.Base
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The standard integral pinning of the symplectic group

@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution
+import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution
 public import TauCeti.RepresentationTheory.Character.Twist
-public import TauCeti.RepresentationTheory.LinearCharacter.Basic
+import TauCeti.RepresentationTheory.LinearCharacter.Basic
 public import TauCeti.RepresentationTheory.Smooth.CompactInduction
 public import TauCeti.Topology.Algebra.Group.SmoothCharacter
 import TauCeti.RepresentationTheory.Coinvariants.CharTwist
@@ -16,6 +16,12 @@ import TauCeti.RepresentationTheory.Smooth.Induction.Invariants
 import TauCeti.Topology.Algebra.Group.LocallyConstant.CompactSupport
 import TauCeti.Topology.ContinuousMap.CocompactMap
 import TauCeti.Topology.LocallyConstant.CompactSupport.Comap
+public import TauCeti.MeasureTheory.Measure.CompactOpensAddContent.Integral
+public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Basic
+public import TauCeti.RepresentationTheory.Smooth.CompactSupport
+import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.RepresentationTheory.Coinvariants
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Twisted coinvariants of test functions are compactly induced

@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Action.ActionCategory.GrothendieckGroup
+import TauCeti.CategoryTheory.Monoidal.Action.ActionCategory.GrothendieckGroup
 public import TauCeti.LinearAlgebra.SymplecticModule.Monoidal
+public import TauCeti.CategoryTheory.Monoidal.Action.ActionCategory.KGroup
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import TauCeti.GroupTheory.MonoidLocalization.GrothendieckGroup
+public import Mathlib.CategoryTheory.Monoidal.Skeleton
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Symplectic K-theory

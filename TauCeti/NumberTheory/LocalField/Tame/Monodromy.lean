@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Tame.Coordinate
-public import TauCeti.NumberTheory.LocalField.Tame.PadicCharacter
+import TauCeti.NumberTheory.LocalField.Tame.PadicCharacter
 public import TauCeti.RepresentationTheory.Continuous.FGContinuous
-public import TauCeti.RepresentationTheory.Transvection
+import TauCeti.RepresentationTheory.Transvection
 import TauCeti.NumberTheory.Padics.FGContinuous
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 
 /-!
 # Tame monodromy in dimension two

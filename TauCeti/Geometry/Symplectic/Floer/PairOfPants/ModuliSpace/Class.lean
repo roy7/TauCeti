@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Cap.ThricePuncturedSphere.Class
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The class of a Floer pair of pants relative to caps of its orbits

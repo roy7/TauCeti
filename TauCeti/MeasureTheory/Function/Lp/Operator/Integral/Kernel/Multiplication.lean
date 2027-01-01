@@ -7,6 +7,8 @@ module
 
 public import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
 public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Unitary
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Kernels of Hilbert–Schmidt operators multiplied by bounded functions

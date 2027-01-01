@@ -10,7 +10,7 @@ public import Mathlib.LinearAlgebra.Matrix.Kronecker
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 public import Mathlib.LinearAlgebra.Matrix.Trace
 public import Mathlib.LinearAlgebra.PiTensorProduct.Basis
-import Mathlib.LinearAlgebra.Matrix.Adjugate
+public import Mathlib.LinearAlgebra.Matrix.Adjugate
 import Mathlib.RingTheory.Ideal.Quotient.Basic
 import TauCeti.Data.Matrix.DotProduct.Pi
 import TauCeti.LinearAlgebra.Matrix.DotProduct

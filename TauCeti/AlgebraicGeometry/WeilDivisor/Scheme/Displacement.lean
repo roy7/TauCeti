@@ -6,14 +6,18 @@ Authors: Codex
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
-public import TauCeti.AlgebraicGeometry.Scheme.FunctionField
+import TauCeti.AlgebraicGeometry.Scheme.FunctionField
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.LineBundle
 public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.Scheme.Place.Hom
 import TauCeti.AlgebraicGeometry.ValuativeCriterion
-import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.FunctionField
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.FunctionField
 import TauCeti.FieldTheory.FunctionField.Automorphism.PointDifference
+import TauCeti.FieldTheory.FunctionField.Place.Existence
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Automorphisms with constant point displacement

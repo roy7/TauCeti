@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KGroup.Basic
 import TauCeti.Algebra.Category.ModuleCat.CartanMap.ProjectiveDimension
 import TauCeti.CategoryTheory.Exact.QConstruction.KGroup.Resolution
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The K-groups of a ring and finite projective resolutions

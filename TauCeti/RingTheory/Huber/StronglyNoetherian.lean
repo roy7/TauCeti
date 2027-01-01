@@ -6,9 +6,9 @@ Authors: Chris Birkbeck
 module
 
 public import TauCeti.RingTheory.Huber.Basic
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
 public import TauCeti.Topology.Algebra.Nonarchimedean.Quotient
-public import TauCeti.Topology.UniformSpace.DiscreteUniformity
+import TauCeti.Topology.UniformSpace.DiscreteUniformity
 public import Mathlib.RingTheory.Polynomial.Basic
 
 import TauCeti.RingTheory.Huber.ClosedSubmodule
@@ -16,6 +16,8 @@ import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Iterate.Basic
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Surjective
 import TauCeti.Topology.Algebra.Ring.Ideal
+public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Completion
+import TauCeti.Topology.Algebra.Group.FirstCountable
 
 /-!
 # Strong noetherianness of a nonarchimedean ring

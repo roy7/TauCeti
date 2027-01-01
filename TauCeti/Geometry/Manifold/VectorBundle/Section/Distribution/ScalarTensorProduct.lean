@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.Submersion
+import TauCeti.Analysis.Distribution.Submersion
 public import TauCeti.Geometry.Manifold.ModelWithCorners.ProdWithLp
 public import TauCeti.Geometry.Manifold.ModelWithCorners.RestrictScalars.LinearEquiv
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.ChartFamily
 import TauCeti.Analysis.Normed.Lp.ProdLp.Topology
 import TauCeti.MeasureTheory.Measure.Haar.Unique
+public import TauCeti.Analysis.Distribution.TensorProduct
+import TauCeti.Analysis.Distribution.Gluing
 
 /-!
 # Tensor products of scalar distributions on manifolds

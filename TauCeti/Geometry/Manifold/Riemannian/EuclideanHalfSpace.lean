@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Induced
-public import TauCeti.Geometry.Manifold.Riemannian.Hessian.Isometry
+import TauCeti.Geometry.Manifold.Riemannian.Induced
+import TauCeti.Geometry.Manifold.Riemannian.Hessian.Isometry
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Basic
+import TauCeti.Geometry.Manifold.Boundary.Derivative
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Euclidean metric on the closed half-space

@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.LSPath.Crystal.Basic
-public import TauCeti.RepresentationTheory.LSPath.Lower
+import TauCeti.RepresentationTheory.LSPath.Lower
 
 import TauCeti.Data.List.TakeDrop
 import TauCeti.LinearAlgebra.RootSystem.Reduced
 import TauCeti.RepresentationTheory.LSPath.Weight
+import TauCeti.RepresentationTheory.LSPath.Integrality
+import TauCeti.RepresentationTheory.LSPath.Linked
+import TauCeti.LinearAlgebra.RootSystem.Weyl.ReflectedChain
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
 
 /-!
 # Littelmann's raising operator preserves Lakshmibai–Seshadri paths

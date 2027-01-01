@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Positive
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Positive
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Rational
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Heights and positive roots in the rational F₄ system

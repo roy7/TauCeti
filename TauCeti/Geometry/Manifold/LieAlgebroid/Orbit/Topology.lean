@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.WithTopology
-public import TauCeti.Geometry.Manifold.LieAlgebroid.Orbit.Chart
+import TauCeti.Geometry.Manifold.LieAlgebroid.Orbit.Chart
 import TauCeti.Geometry.Manifold.ConstantRank.Image
 import TauCeti.Geometry.Manifold.Flow.SpanningFamily
 import TauCeti.Geometry.Manifold.MFDeriv.LocalInjectivity
 import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.Geometry.Manifold.Submersion.Split
+public import TauCeti.Geometry.Manifold.LieAlgebroid.Orbit
+public import TauCeti.Geometry.Manifold.LieAlgebroid.AnchorDistribution
+public import Mathlib.Geometry.Manifold.Immersion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The orbit topology of a Lie algebroid

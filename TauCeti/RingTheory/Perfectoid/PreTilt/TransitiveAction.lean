@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Topology.Compactness.Compact
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
+import TauCeti.RingTheory.Perfectoid.Untilt
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Transitivity of compact families of homomorphisms on the tilt

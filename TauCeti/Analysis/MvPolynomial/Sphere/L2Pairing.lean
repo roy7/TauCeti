@@ -9,6 +9,8 @@ public import TauCeti.Analysis.MvPolynomial.Sphere
 public import TauCeti.Probability.Distributions.Uniform.Sphere.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Basic
 import TauCeti.LinearAlgebra.BilinearForm.OrthonormalBasis
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The `L²` pairing of spherical harmonics

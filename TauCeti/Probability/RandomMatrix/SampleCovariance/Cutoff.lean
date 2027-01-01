@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SpectralMeasure.CovariancePerturbation
-public import TauCeti.MeasureTheory.Function.LpSeminorm.Truncation
+import TauCeti.Analysis.Matrix.SpectralMeasure.CovariancePerturbation
+import TauCeti.MeasureTheory.Function.LpSeminorm.Truncation
 public import Mathlib.Probability.IdentDistrib
 
 import TauCeti.Probability.RandomMatrix.Frobenius
+public import TauCeti.Analysis.Matrix.SampleSecondMoment
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Bounded approximation of sample covariance matrices

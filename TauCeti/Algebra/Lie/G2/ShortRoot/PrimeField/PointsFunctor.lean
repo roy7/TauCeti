@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Carrier
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Functor
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Points of the short-root type-G2 carrier over the prime field of characteristic three

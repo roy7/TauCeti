@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.Icc
+import TauCeti.Geometry.Manifold.Instances.Icc
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
+public import Mathlib.Geometry.Manifold.Instances.Icc
 
 /-!
 # Curves in a closed interval

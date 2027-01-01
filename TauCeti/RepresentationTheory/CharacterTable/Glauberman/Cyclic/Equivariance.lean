@@ -9,6 +9,8 @@ public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Cyclic.Corr
 import TauCeti.GroupTheory.GroupAction.ConjAct
 import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Cyclic.Transport
 public import TauCeti.GroupTheory.GroupAction.FixedPoints
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Equivariance of the cyclic Glauberman correspondence

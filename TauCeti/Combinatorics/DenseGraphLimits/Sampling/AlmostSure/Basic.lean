@@ -8,6 +8,10 @@ module
 public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Infinite
 public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.FiniteGraph.Basic
 import TauCeti.Combinatorics.DenseGraphLimits.Sampling.AlmostSure.Marginals
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Almost-sure convergence of sampled homomorphism densities

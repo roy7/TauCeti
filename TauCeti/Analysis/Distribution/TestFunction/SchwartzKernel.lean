@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Analysis.Distribution.ContDiffMapSupportedIn
 public import TauCeti.Analysis.Distribution.TestFunction.Prod
-public import TauCeti.Analysis.Fourier.Torus.Periodization
+import TauCeti.Analysis.Fourier.Torus.Periodization
 import TauCeti.Analysis.Calculus.IteratedFDeriv.CompLinear
 import TauCeti.Analysis.Distribution.ContDiffMapSupportedIn
 import TauCeti.Analysis.Distribution.TestFunction.SmulLeft
 import TauCeti.Analysis.Normed.Operator.ContinuousLinearEquiv
+import TauCeti.Topology.Algebra.Module.Equiv.Pi
 
 /-!
 # The Schwartz kernel theorem for test functions supported in small compact sets

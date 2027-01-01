@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Basic
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.ZeroDimensional
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.ZeroDimensional
 
 /-!
 # Combinatorial zero-balls, zero-spheres and zero-manifolds

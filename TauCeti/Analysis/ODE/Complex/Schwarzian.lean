@@ -7,10 +7,11 @@ module
 
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 public import TauCeti.Analysis.Complex.Conformal.Schwarzian
-public import TauCeti.Analysis.ODE.Complex.Wronskian
+import TauCeti.Analysis.ODE.Complex.Wronskian
 import Mathlib.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.Complex.BranchLogRoot
 import Mathlib.Analysis.Calculus.Deriv.Pow
+public import TauCeti.Analysis.ODE.Complex.LinearEquation
 
 /-!
 # The Schwarzian differential equation

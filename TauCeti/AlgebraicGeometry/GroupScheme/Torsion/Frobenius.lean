@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Frobenius.Relative
 public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Relative Frobenius on torsion subgroup schemes

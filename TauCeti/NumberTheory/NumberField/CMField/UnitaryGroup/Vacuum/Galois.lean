@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.GaloisScaling
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.WeilRep
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.WeilRep
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.GaloisRatio
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Scalar
 import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Units
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicAction.WeilRep
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Galois law of the finite Weil representation

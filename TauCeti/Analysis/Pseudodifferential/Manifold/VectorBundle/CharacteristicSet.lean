@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.CharacteristicSet
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Basic
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Transpose
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Transpose
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
 import TauCeti.Algebra.Module.LinearMap.UnitSMul
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 import TauCeti.Topology.VectorBundle.FiniteDimensional
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The characteristic set of a pseudodifferential operator between vector bundles

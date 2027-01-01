@@ -9,6 +9,9 @@ public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Equiva
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Restriction
 -- Non-public: `Action.resMonoidal`, restriction commutes with the tensor product.
 import TauCeti.CategoryTheory.Action.Monoidal
+public import TauCeti.RepresentationTheory.GrothendieckGroup.FDRep
+public import TauCeti.CategoryTheory.Action.EssentiallySmall
+public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Exact
 
 /-!
 # The ring structure on the Grothendieck group of a group algebra

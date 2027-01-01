@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Gluing
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Gluing symplectic forms along a partial diffeomorphism

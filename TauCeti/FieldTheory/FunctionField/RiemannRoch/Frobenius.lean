@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Frobenius.Range
-public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Equiv
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Equiv
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The genus of Frobenius power subfields

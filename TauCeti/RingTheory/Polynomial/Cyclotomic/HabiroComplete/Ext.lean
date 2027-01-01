@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Ext.BassModule
+import TauCeti.Algebra.Category.ModuleCat.Ext.BassModule
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.HabiroComplete
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Localization.Laurent
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Localization.Laurent
 import TauCeti.RingTheory.Localization.BassModule
+import Mathlib.Algebra.Order.Floor.Semifield
+public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
 
 /-!
 # Habiro-complete modules as an `Ext`-orthogonal

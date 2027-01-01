@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Groebner.ZeroDimensional
+import TauCeti.RingTheory.MvPolynomial.Groebner.ZeroDimensional
 import Mathlib.Data.Finset.Finsupp
+public import TauCeti.RingTheory.MvPolynomial.Groebner.NormalForm
 
 /-!
 # Standard monomials in a finite exponent box

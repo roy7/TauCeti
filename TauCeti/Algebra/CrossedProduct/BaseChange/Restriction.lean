@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.CrossedProduct.BaseChange.Inflation
+import TauCeti.Algebra.CrossedProduct.BaseChange.Inflation
 public import TauCeti.Algebra.CrossedProduct.Comparison
 public import TauCeti.Algebra.CrossedProduct.Restriction
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteSubextension
+public import TauCeti.FieldTheory.GaloisCohomology.Units.Restriction
 
 /-!
 # The cohomology class of a restricted crossed product

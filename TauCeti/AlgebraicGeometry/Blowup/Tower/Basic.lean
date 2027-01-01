@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.Composition
+import TauCeti.AlgebraicGeometry.Blowup.Composition
 public import TauCeti.AlgebraicGeometry.Blowup.Pullback
 import TauCeti.AlgebraicGeometry.Blowup.ExceptionalDivisor
-public import TauCeti.CategoryTheory.Comma.Over.OverClass
+import TauCeti.CategoryTheory.Comma.Over.OverClass
 
 /-!
 # Towers of blowups

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Topology
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Topology
 public import TauCeti.RepresentationTheory.Langlands.LGroup.Basic
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # The L-group of `GL_n`

@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.AdicHom.Basic
-public import TauCeti.RingTheory.Huber.Normed
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
+import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.UnitWeight
-public import TauCeti.RingTheory.MvPowerSeries.Rescale
+import TauCeti.RingTheory.MvPowerSeries.Rescale
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
 
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UnitBall
+public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Completion
+public import TauCeti.Analysis.Normed.Monoid.MulUnit
+public import TauCeti.Analysis.Normed.Ring.Ultra
 
 /-!
 # The Gauss norm topology on restricted multivariate series

@@ -13,6 +13,8 @@ import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ZeroDim
 import TauCeti.Geometry.Manifold.Morse.Boundary.Augmentation
 import TauCeti.Geometry.Manifold.Morse.Stable.Disc
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Witten integration map in degrees zero, one and `dim M`

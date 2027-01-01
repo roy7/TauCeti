@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Finset.Erase
+import TauCeti.Algebra.BigOperators.Finset.Erase
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Completion
+import TauCeti.RingTheory.Huber.LocalizationTopology.UniversalProperty
 
 /-!
 # The localisation `A(T/s)` for a family of denominators

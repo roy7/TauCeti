@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Dagger.DaggerAlgebra
-public import TauCeti.RingTheory.Dagger.MaximalSpectrum
+import TauCeti.RingTheory.Dagger.MaximalSpectrum
+public import TauCeti.RingTheory.Affinoid.MaximalSpectrum
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The completion of a dagger algebra

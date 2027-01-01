@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Calculus.Deriv.Mul
 public import Mathlib.Analysis.Matrix.Normed
 public import Mathlib.LinearAlgebra.SymplecticGroup
-public import TauCeti.Analysis.Calculus.Deriv.Matrix
+import TauCeti.Analysis.Calculus.Deriv.Matrix
 import Mathlib.Tactic.NoncommRing
 
 /-!

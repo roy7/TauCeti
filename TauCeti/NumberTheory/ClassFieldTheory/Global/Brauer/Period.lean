@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.Basic
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.SumFormula
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.SumFormula
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.InvariantSum
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The period of a global Brauer class and its local invariants

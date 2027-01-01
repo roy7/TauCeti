@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Conjugation
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Conjugation
 
 /-!
 # The Mumford–Tate group under automorphisms and change of basis

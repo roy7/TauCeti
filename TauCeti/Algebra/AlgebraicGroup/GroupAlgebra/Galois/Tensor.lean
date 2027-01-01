@@ -5,10 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.BaseChange
 import TauCeti.Algebra.TensorProduct.BaseChange
 import TauCeti.RepresentationTheory.GaloisDescent.Range
 import Mathlib.RingTheory.Flat.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Invariants
 
 /-!
 # Tensor products of invariant group algebras

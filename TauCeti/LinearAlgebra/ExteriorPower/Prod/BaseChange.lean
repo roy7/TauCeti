@@ -7,8 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.DirectSum.TensorProduct
 public import Mathlib.LinearAlgebra.TensorProduct.Prod
-public import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
+import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
 public import TauCeti.LinearAlgebra.ExteriorPower.Prod.Basic
+import TauCeti.LinearAlgebra.ExteriorAlgebra.BaseChange
+public import Mathlib.LinearAlgebra.ExteriorPower.BaseChange
 
 /-!
 # Scalar extension of the exterior sum comparison

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Prod.Orientation
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Prod.Orientation
 public import TauCeti.LinearAlgebra.Eigenspace.TensorProduct.Comm
-public import TauCeti.LinearAlgebra.Orientation.WithLp
+import TauCeti.LinearAlgebra.Orientation.WithLp
 import TauCeti.LinearAlgebra.CliffordAlgebra.Prod.Comm
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Prod.Basic
+public import TauCeti.LinearAlgebra.Orientation.Prod
+import TauCeti.LinearAlgebra.Orientation.Basic
+public import Mathlib.Analysis.InnerProductSpace.ProdL2
 
 /-!
 # Graded Koszul symmetry of `CliffordAlgebra.complexProdTensor`

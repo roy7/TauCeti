@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Examples
-public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Splitting
+import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Examples
+import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Splitting
+public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Examples.Lists
+public import Mathlib.NumberTheory.LegendreSymbol.Basic
+public import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Complete splitting criteria for the first genus-field examples

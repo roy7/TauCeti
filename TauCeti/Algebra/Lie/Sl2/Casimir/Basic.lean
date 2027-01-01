@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.Classification
+import TauCeti.Algebra.Lie.Sl2.Classification
 import TauCeti.Algebra.Lie.Basic
 import TauCeti.Algebra.Lie.Submodule.Atom
+public import Mathlib.Algebra.Lie.Sl2
+public import Mathlib.Algebra.Lie.Semisimple.Defs
 
 /-!
 # The Casimir operator of an `sl₂` triple

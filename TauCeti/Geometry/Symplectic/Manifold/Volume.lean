@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Pow
+import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Pow
 public import TauCeti.Geometry.Manifold.Orientation.TopForm
-public import TauCeti.Geometry.Manifold.Orientation.TopForm.Pullback
+import TauCeti.Geometry.Manifold.Orientation.TopForm.Pullback
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 public import TauCeti.Geometry.Symplectic.Orientation
 import TauCeti.Geometry.Manifold.DeRham.Wedge
 import TauCeti.Geometry.Symplectic.Volume
 import TauCeti.LinearAlgebra.Basis.Fin
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The symplectic volume form and orientation of a symplectic manifold

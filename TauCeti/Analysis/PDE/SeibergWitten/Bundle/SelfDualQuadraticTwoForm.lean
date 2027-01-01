@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.HodgeStar
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SmoothQuadraticTwoForm
+import TauCeti.Geometry.Manifold.FiberBundle.Associated.Map
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Bilinear
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The quadratic map into the self-dual two-form bundle

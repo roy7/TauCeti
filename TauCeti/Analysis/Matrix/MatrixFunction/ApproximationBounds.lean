@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.CStarAlgebra.Matrix
-public import TauCeti.Analysis.Matrix.MatrixFunction.CircleIntegral
-public import TauCeti.Analysis.Matrix.ConditionNumber
+import TauCeti.Analysis.Matrix.MatrixFunction.CircleIntegral
+import TauCeti.Analysis.Matrix.ConditionNumber
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
+public import TauCeti.Analysis.Matrix.MatrixFunction
+public import TauCeti.Analysis.Normed.Ring.StableSequence
+public import Mathlib.Analysis.Calculus.DiffContOnCl
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Approximation bounds for matrix functions

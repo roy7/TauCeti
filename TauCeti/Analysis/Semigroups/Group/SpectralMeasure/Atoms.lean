@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
-public import TauCeti.Analysis.Semigroups.Group.MeanErgodic
+import TauCeti.Analysis.Semigroups.Group.MeanErgodic
 import TauCeti.Analysis.Semigroups.Group.SpectralMeasure.Basic
 import TauCeti.MeasureTheory.Measure.CharacteristicFunction.Wiener
 import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
+public import TauCeti.Analysis.Semigroups.Group.Eigenspace
+public import TauCeti.Analysis.Semigroups.Group.Unitary
 
 /-!
 # Spectral atomic-mass identity for unitary C₀-groups

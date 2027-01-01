@@ -8,6 +8,8 @@ module
 public import Mathlib.CategoryTheory.Triangulated.Pretriangulated
 import TauCeti.CategoryTheory.ObjectProperty.Orthogonal
 import TauCeti.CategoryTheory.Triangulated.HomExact
+import Mathlib.Tactic.NormNum.Inv
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Morphisms of distinguished triangles determined by their middle component

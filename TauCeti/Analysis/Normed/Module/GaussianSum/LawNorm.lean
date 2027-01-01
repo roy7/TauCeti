@@ -10,6 +10,9 @@ public import TauCeti.Probability.RandomSums.CoefficientLaw
 import TauCeti.Analysis.Normed.Module.GaussianSum.ComplexCovariance
 import TauCeti.Analysis.Normed.Module.RingEquiv
 import TauCeti.Analysis.RCLike.Basic
+import TauCeti.Analysis.Normed.Module.GaussianSum.Covariance
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Covariance comparison for standard Gaussian laws

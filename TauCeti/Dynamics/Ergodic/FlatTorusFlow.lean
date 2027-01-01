@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Module.ZLattice.Dual
 public import TauCeti.Dynamics.Ergodic.Action.WeakMixing.Basic
 import TauCeti.Dynamics.Ergodic.Action.Eigenfunction
 import TauCeti.Dynamics.Ergodic.Action.WeakMixing.Diagonal
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Linear flows on flat tori are not weakly mixing

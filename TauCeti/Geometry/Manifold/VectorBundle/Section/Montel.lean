@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Montel
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Montel
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
 public import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import TauCeti.Analysis.LocallyConvex.Montel
+public import Mathlib.Analysis.LocallyConvex.Montel
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Smooth sections of a vector bundle form a Montel space

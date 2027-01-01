@@ -5,11 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.InformationTheory.LabelEntropy.Conditional
+import TauCeti.InformationTheory.LabelEntropy.Conditional
 public import Mathlib.Analysis.SpecialFunctions.BinaryEntropy
 import TauCeti.Analysis.MeanInequalities.LogSum
 import TauCeti.Analysis.SpecialFunctions.Log.MulLog
 import TauCeti.MeasureTheory.Measure.Real
+public import TauCeti.InformationTheory.LabelEntropy
+import TauCeti.Probability.ConditionalProbability
 
 /-!
 # Fano's inequality for finite labels

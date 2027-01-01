@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Conjugation
 public import TauCeti.Geometry.Symplectic.Coadjoint.ComplexProjectiveSpace.Hyperplane
 public import TauCeti.Topology.ComplexProjectiveSpace.Plucker
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The KKS form of the hyperplane orbit and the Plücker comparison for planes of `ℂ³`

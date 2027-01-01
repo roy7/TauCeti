@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Alexander
-public import TauCeti.RingTheory.FittingIdeal.Determinant
+import TauCeti.RingTheory.FittingIdeal.Determinant
+public import TauCeti.RingTheory.FittingIdeal.Basic
+public import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-!
 # The Fitting ideal of the Seifert Alexander presentation

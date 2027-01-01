@@ -7,10 +7,17 @@ module
 
 public import Mathlib.Algebra.Polynomial.AlgebraMap
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
-public import TauCeti.RingTheory.LocalRing.Pullback
-public import TauCeti.Algebra.DualNumber.Polynomial
+import TauCeti.RingTheory.LocalRing.Pullback
+import TauCeti.Algebra.DualNumber.Polynomial
 import TauCeti.NumberTheory.NumericalSemigroup.TwoGenerator
 import TauCeti.RingTheory.MonomialCurve.TwoGenerator
+public import Mathlib.RingTheory.LocalRing.Pullback
+public import Mathlib.Algebra.DualNumber
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The conductor square of the cusp

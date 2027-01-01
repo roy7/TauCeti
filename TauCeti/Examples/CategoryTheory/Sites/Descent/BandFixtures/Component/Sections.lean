@@ -9,7 +9,8 @@ public import Mathlib.Algebra.Group.TypeTags.Finite
 public import Mathlib.Data.Fintype.Pi
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.CategoryTheory.Sites.Descent.BandFixtures.Component.Sections
+import TauCeti.CategoryTheory.Sites.Descent.BandFixtures.Component.Sections
+public import Mathlib.CategoryTheory.Discrete.Basic
 
 /-!
 # Checks for the central sections of constant diagrams of copies of `B(C₃)`

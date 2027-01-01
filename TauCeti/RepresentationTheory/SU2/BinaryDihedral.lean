@@ -7,8 +7,9 @@ module
 
 public import Mathlib.GroupTheory.SpecificGroups.Quaternion
 public import TauCeti.Algebra.Quaternion.ComplexMatrix
-public import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
+import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
 public import TauCeti.RepresentationTheory.SU2.Weyl.Basic
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 
 /-!
 # Concrete binary dihedral subgroups of SU(2)

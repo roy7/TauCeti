@@ -7,11 +7,14 @@ module
 
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.Finsupp.VectorSpace
-public import TauCeti.KnotTheory.Grid.Differential.Square.Zero
+import TauCeti.KnotTheory.Grid.Differential.Square.Zero
 public import TauCeti.KnotTheory.Grid.Homology.Basic
-public import TauCeti.KnotTheory.Grid.Rectangle.Count
-public import TauCeti.KnotTheory.Grid.Rectangle.Swap
-public import TauCeti.KnotTheory.Grid.Unknot.Rectangle
+import TauCeti.KnotTheory.Grid.Rectangle.Count
+import TauCeti.KnotTheory.Grid.Rectangle.Swap
+import TauCeti.KnotTheory.Grid.Unknot.Rectangle
+public import TauCeti.KnotTheory.Grid.Unknot.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The fully blocked homology of the three-by-three unknot grid

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.MeanZeroPrimitive
-public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
 import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.ConnectedComponent
 import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Deriv
 import TauCeti.Geometry.Manifold.DifferentialForm.ParametricPrimitive

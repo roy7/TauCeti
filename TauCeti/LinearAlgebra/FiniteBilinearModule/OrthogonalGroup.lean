@@ -9,6 +9,9 @@ public import Mathlib.Algebra.GroupWithZero.Subgroup
 public import Mathlib.Data.FunLike.Fintype
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.Quadratic.Basic
 public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Orthogonal groups of finite quadratic modules

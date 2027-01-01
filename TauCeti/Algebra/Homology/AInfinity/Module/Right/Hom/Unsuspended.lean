@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Components
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Suspension
 
 /-!
 # Unsuspended components of right A-infinity module morphisms

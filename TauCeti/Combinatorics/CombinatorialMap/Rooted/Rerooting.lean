@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.CombinatorialMap.Rooted.Basic
 import TauCeti.SetTheory.Cardinal.Finite
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Rerooting combinatorial maps

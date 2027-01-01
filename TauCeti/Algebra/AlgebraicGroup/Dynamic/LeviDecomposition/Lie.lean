@@ -6,7 +6,14 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.LeviDecomposition.Differential
-public import TauCeti.Algebra.Lie.SemiDirect.Basic
+import TauCeti.Algebra.Lie.SemiDirect.Basic
+public import Mathlib.Algebra.Lie.SemiDirect
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The Lie algebra of a dynamic parabolic as a semidirect sum

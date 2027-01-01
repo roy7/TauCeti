@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Meromorphic.ZeroFree
+import TauCeti.Analysis.Meromorphic.ZeroFree
 public import TauCeti.Analysis.SpecialFunctions.Pow.Windows
 public import TauCeti.NumberTheory.DirichletCharacter.LFunction.GRH
 public import TauCeti.NumberTheory.DirichletCharacter.Primitive.CyclicFamily.Basic
@@ -17,6 +17,7 @@ import TauCeti.NumberTheory.DirichletCharacter.LFunction.FiniteFamily.WindowedLa
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.ZeroFree
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.ZeroReflection
 import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz.ExplicitFormula
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The generalized Riemann hypothesis and cyclic Riesz windows

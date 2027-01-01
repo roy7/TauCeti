@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.CochainComplex.Separating
-public import TauCeti.Algebra.Homology.InternalHomComplex.Unit
-public import TauCeti.Algebra.Homology.LinearHomComplex.KInjective
+import TauCeti.Algebra.Homology.CochainComplex.Separating
+import TauCeti.Algebra.Homology.InternalHomComplex.Unit
+import TauCeti.Algebra.Homology.LinearHomComplex.KInjective
+public import TauCeti.Algebra.Homology.InternalHomComplex.Basic
+import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
+public import Mathlib.Algebra.Homology.HomotopyCategory.KInjective
+public import Mathlib.CategoryTheory.Generator.Basic
 
 /-!
 # The internal Hom complex into a K-injective complex

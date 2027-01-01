@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Group.TypeTags
-public import TauCeti.MeasureTheory.Measure.Count.MeasurePreserving
+import TauCeti.MeasureTheory.Measure.Count.MeasurePreserving
 public import TauCeti.RepresentationTheory.Continuous.LpKoopman
 public import Mathlib.MeasureTheory.Function.LpSpace.Indicator
 public import Mathlib.MeasureTheory.Group.Measure

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.SmoothSingular.Area
 import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.PrescribedPeriods
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Integrals of degree-two de Rham classes

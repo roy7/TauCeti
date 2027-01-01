@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Category.TopCat.Opens
-public import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+public import Mathlib.AlgebraicTopology.SingularSet
 
 /-!
 # Singular simplices of subspaces

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
-public import TauCeti.RingTheory.FiniteType.FaithfullyFlatPoints
+import TauCeti.RingTheory.FiniteType.FaithfullyFlatPoints
 import TauCeti.RingTheory.Flat.FaithfullyFlat.Algebra
+public import Mathlib.RingTheory.RingHom.FaithfullyFlat
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Points of faithfully flat affine group morphisms

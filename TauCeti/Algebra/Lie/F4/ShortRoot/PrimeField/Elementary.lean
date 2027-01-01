@@ -8,8 +8,10 @@ module
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Elementary
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.PointsFunctor
-public import TauCeti.Algebra.Lie.F4.ShortRoot.Realization
+import TauCeti.Algebra.Lie.F4.ShortRoot.Realization
 import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Generation
+public import TauCeti.Algebra.Lie.F4.ShortRoot.Datum
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The short-root type-F4 carrier over `𝔽₂` and the elementary Chevalley group

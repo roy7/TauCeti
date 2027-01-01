@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.HilbertProjection
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Hilbert vacuum projection of named data

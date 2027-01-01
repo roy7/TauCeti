@@ -13,6 +13,10 @@ import TauCeti.Analysis.Sobolev.Wkp.Convex.Embedding
 import TauCeti.Analysis.Sobolev.Wkp.ContDiffRepresentative
 import TauCeti.Analysis.Sobolev.Wkp.LipschitzRepresentative
 import TauCeti.Analysis.Sobolev.Wkp.Restriction
+import TauCeti.Analysis.Sobolev.Wkp.Embedding
+import TauCeti.Analysis.Sobolev.W1p.Convex
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Smooth Sobolev representatives on convex domain closures

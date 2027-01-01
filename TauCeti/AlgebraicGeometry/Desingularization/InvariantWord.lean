@@ -13,6 +13,7 @@ public import Mathlib.Order.WellFoundedSet
 import TauCeti.Data.NNRat.BoundedDen
 import TauCeti.Data.List.Lex
 import TauCeti.Order.WellFounded.ListLex
+public import Mathlib.Algebra.Order.Group.Nat
 
 /-!
 # Invariant words of Bierstone and Milman

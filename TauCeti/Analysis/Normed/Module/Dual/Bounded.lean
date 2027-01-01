@@ -10,6 +10,8 @@ public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 import TauCeti.Analysis.Normed.Operator.RingOpNorm
 import TauCeti.RingTheory.Artinian.Module
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bounded linear functionals and coordinate norms

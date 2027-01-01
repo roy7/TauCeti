@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.KTheory.Ring
+import TauCeti.Topology.KTheory.Ring
 
 import TauCeti.RingTheory.Ideal.IsAugmentation
+public import TauCeti.Topology.KTheory.Pullback
+public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Monoidal
+public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Basic
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Reduced topological `K⁰` at a basepoint

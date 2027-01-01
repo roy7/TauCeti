@@ -7,13 +7,17 @@ module
 
 public import Mathlib.Combinatorics.Quiver.ConnectedComponent
 public import Mathlib.RingTheory.Length
-public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.ValuedQuiver
+import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.ValuedQuiver
 public import TauCeti.Algebra.Category.ModuleCat.RepresentationFinite
 public import TauCeti.RingTheory.CentralIdempotent
 import TauCeti.Algebra.Category.FGModuleCat.AlmostSplit.Irreducible
 import TauCeti.Algebra.Category.FGModuleCat.RepresentationFinite
 import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Component
 import TauCeti.Combinatorics.Quiver.Reachable
+public import TauCeti.CategoryTheory.Preadditive.Radical.IrreducibleMorphismQuiver.Valued
+public import Mathlib.Algebra.Category.ModuleCat.Biproducts
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Weak components of the valued Auslander–Reiten quiver

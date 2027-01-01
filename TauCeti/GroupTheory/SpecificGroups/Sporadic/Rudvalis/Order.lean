@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Rudvalis.Transversal
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Rudvalis.Transversal
 import TauCeti.GroupTheory.Perm.InvariantRelation.BitMask
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Rudvalis.Basic
 
 /-!
 # The order of the Rudvalis permutation model

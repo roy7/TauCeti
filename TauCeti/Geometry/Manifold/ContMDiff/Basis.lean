@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
-public import TauCeti.Geometry.Manifold.ContMDiff.ContinuousLinearEquiv
-public import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Geometry.Manifold.ContMDiff.ContinuousLinearEquiv
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # Smooth families of bases and finite-basis coordinates

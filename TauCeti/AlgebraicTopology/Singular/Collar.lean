@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 public import TauCeti.AlgebraicTopology.Singular.Relative
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Retraction
+import TauCeti.Geometry.Manifold.Boundary.Collar.Retraction
+public import TauCeti.Geometry.Manifold.Boundary.Collar.Global
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Singular homology and collars

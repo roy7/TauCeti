@@ -13,6 +13,7 @@ import all TauCeti.Combinatorics.PlanarMatching.TLDiagram
 import all TauCeti.Combinatorics.PlanarMatching.Compose
 import all TauCeti.Combinatorics.PlanarMatching.Tensor
 import all TauCeti.Combinatorics.PlanarMatching.Category
+import TauCeti.Combinatorics.PlanarMatching.Cut
 
 /-!
 # The Temperley–Lieb generators in the diagram category

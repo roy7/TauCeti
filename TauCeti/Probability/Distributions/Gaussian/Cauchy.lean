@@ -5,10 +5,15 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.StudentT.ChiSquared
+import TauCeti.Probability.Distributions.StudentT.ChiSquared
 import TauCeti.MeasureTheory.Measure.Prod
 import TauCeti.Probability.Distributions.Cauchy.Basic
 import TauCeti.Probability.Distributions.Gaussian.Affine
+public import Mathlib.Probability.Distributions.Cauchy
+import TauCeti.Probability.Distributions.Gaussian.ChiSquared
+public import Mathlib.Probability.Distributions.Gaussian.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Ratios of standard Gaussian variables

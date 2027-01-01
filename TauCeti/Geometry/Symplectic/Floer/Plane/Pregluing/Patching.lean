@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Adjoint
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Adjoint
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Geometry.Symplectic.Floer.SemiFredholm.Patching
 import TauCeti.Geometry.Symplectic.JHolomorphic.RealChart
 import TauCeti.MeasureTheory.Integral.Bochner.Set
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing
+import TauCeti.Geometry.Symplectic.Floer.Plane.Linearization
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # The uniform estimate of the formal adjoint along a PSS plane pre-glued to a Floer cylinder

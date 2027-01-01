@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.DedekindEta.Nebentypus
-public import TauCeti.NumberTheory.ModularForms.LFunction.Sign
+import TauCeti.NumberTheory.ModularForms.LFunction.Sign
 public import TauCeti.NumberTheory.ModularForms.Newforms.Newform
 import TauCeti.Combinatorics.Enumerative.Pentagonal.PowerSeries
 import TauCeti.Examples.NumberTheory.ModularForms.Newforms.Nebentypus
@@ -17,6 +17,8 @@ import TauCeti.NumberTheory.ModularForms.DedekindEta.QExpansion
 import TauCeti.NumberTheory.ModularForms.Fricke.Operator
 import TauCeti.NumberTheory.ModularForms.LevelOne.Newform
 import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.AtkinLehner
+public import TauCeti.NumberTheory.ModularForms.Fricke.Normalized
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Checks for the sign of the functional equation

@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Field.ZMod
-public import TauCeti.RingTheory.NoetherNormalization
+import TauCeti.RingTheory.NoetherNormalization
 import Mathlib.Algebra.DualNumber
 import Mathlib.Algebra.MvPolynomial.Expand
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
 import TauCeti.RingTheory.MvPolynomial.Ideal
+import TauCeti.RingTheory.KrullDimension.FiniteType
+public import Mathlib.RingTheory.AlgebraicIndependent.Defs
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.Ideal.Quotient.Operations
+public import Mathlib.RingTheory.Finiteness.Defs
 
 /-!
 # Examples and counterexamples for linear Noether normalization

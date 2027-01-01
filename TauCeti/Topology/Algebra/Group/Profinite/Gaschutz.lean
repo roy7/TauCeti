@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Compactness.Compact
-public import TauCeti.GroupTheory.Gaschutz
+import TauCeti.GroupTheory.Gaschutz
 public import TauCeti.Topology.Algebra.Group.Profinite.Rank
+public import TauCeti.Topology.Algebra.Group.GeneratingTuples
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Gaschütz's lifting lemma for profinite groups

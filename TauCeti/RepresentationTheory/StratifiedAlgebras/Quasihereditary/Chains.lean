@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Chains
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Chains
-public import TauCeti.Algebra.Module.ProjectiveCover.Ext
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Chains
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Chains
+import TauCeti.Algebra.Module.ProjectiveCover.Ext
 import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperStandard.Comparison
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Basic
 
 /-!
 # Chains detected by extensions of simples

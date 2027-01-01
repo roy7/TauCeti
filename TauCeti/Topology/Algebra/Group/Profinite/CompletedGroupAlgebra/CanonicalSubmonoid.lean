@@ -7,9 +7,9 @@ module
 
 public import TauCeti.RingTheory.CanonicalSubmonoid.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Antipode
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.BaseChange
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.CosetBasis
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Regular
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.BaseChange
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.CosetBasis
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Regular
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
 import Mathlib.RingTheory.AdicCompletion.Noetherian
 import TauCeti.Algebra.MonoidAlgebra.Exactness
@@ -18,6 +18,22 @@ import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Jacobson
 import TauCeti.Topology.Algebra.Module.Compact
 import TauCeti.Topology.Algebra.Ring.Compact
 import TauCeti.Topology.Algebra.Module.Nakayama
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.Quotient
+import Mathlib.Topology.Separation.Connected
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Topology.Algebra.Group.Torsor
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The canonical submonoid of a completed group algebra

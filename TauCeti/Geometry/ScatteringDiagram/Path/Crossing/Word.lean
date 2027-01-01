@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Geometry.Convex.PolyhedralComplex.Basic
 public import TauCeti.Geometry.ScatteringDiagram.Path.Product
-public import TauCeti.Geometry.ScatteringDiagram.Path.Subdivision
+import TauCeti.Geometry.ScatteringDiagram.Path.Subdivision
 public import Mathlib.GroupTheory.FreeGroup.Basic
 import TauCeti.Algebra.Order.Ring.Basic
+import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Germ
 
 /-!
 # Signed crossing words through the walls of a polyhedral complex

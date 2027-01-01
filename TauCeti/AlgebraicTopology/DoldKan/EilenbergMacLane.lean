@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.SingleHomology
-public import TauCeti.AlgebraicTopology.DoldKan.HomotopyGroups
+import TauCeti.AlgebraicTopology.DoldKan.HomotopyGroups
 import TauCeti.Algebra.Homology.ModuleCat.Single
 import TauCeti.AlgebraicTopology.DoldKan.FunctorGamma
+public import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex.MooreComplex
+public import Mathlib.AlgebraicTopology.DoldKan.Equivalence
 
 /-!
 # Simplicial Eilenberg–MacLane modules

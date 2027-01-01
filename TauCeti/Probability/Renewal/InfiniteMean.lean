@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Renewal.Blackwell
+import TauCeti.Probability.Renewal.Blackwell
 import TauCeti.MeasureTheory.Integral.Lebesgue.Support
 import TauCeti.Probability.Renewal.Lattice.Blackwell
 import TauCeti.Analysis.SpecificLimits.LatticeIncrements
-public import TauCeti.Probability.Renewal.IntervalLimit
+import TauCeti.Probability.Renewal.IntervalLimit
+public import TauCeti.Probability.Renewal.Equation
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Vanishing renewal increments for infinite-mean interarrival laws

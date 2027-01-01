@@ -8,7 +8,7 @@ module
 public import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
 public import Mathlib.RingTheory.DedekindDomain.Different
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Host.Field
-public import TauCeti.NumberTheory.NumberField.Discriminant.Archimedean
+import TauCeti.NumberTheory.NumberField.Discriminant.Archimedean
 
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.DifferentSize
 import TauCeti.NumberTheory.NumberField.CMField.Basic

@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.IntegralOrder.Ideles.PicardGroup
+import TauCeti.RingTheory.PicardGroup.BaseChange
+import TauCeti.RingTheory.TensorProduct.Maps
 
 /-!
 # Finite ideles modulo scalars

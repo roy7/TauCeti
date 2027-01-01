@@ -11,6 +11,8 @@ public import TauCeti.MeasureTheory.Integral.Kernel.ContinuousMap
 import TauCeti.Analysis.Sobolev.LipschitzDomain.SurfaceMeasure.Growth
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.MeasureTheory.Integral.Kernel.WeaklySingular
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Weakly singular kernels on a boundary

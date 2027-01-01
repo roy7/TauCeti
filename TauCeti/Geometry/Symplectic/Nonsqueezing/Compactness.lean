@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.MinimalArea.Moduli
+import TauCeti.Geometry.Symplectic.Floer.Compactness.MinimalArea.Moduli
 public import TauCeti.Geometry.Symplectic.Nonsqueezing.MarkedModuli
-public import TauCeti.Geometry.Symplectic.Nonsqueezing.MinimalArea
+import TauCeti.Geometry.Symplectic.Nonsqueezing.MinimalArea
+import TauCeti.Geometry.Symplectic.Nonsqueezing.Embedding
+import TauCeti.Geometry.Symplectic.Nonsqueezing.ProductCurve
+public import TauCeti.Geometry.Symplectic.Manifold.Sphere.Moduli
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere.RiemannSphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.FubiniStudy
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Compactness of the moduli space of class-`A` spheres in `S²(a) × T`

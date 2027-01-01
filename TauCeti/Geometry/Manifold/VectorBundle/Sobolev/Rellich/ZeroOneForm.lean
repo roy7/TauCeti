@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Rellich
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Rellich
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Basic
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Rellich compactness for native Sobolev `(0,1)`-forms

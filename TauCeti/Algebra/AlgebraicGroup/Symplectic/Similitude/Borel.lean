@@ -17,6 +17,11 @@ import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Connected
 import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.Borel
 import TauCeti.Algebra.Polynomial.Laurent.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.Connected
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.Smooth
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Solvable
+import Mathlib.GroupTheory.Nilpotent
 
 /-!
 # The Borel subgroup of `GSp₂ₘ`

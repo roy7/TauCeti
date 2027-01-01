@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Frame.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Bilinear
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Bilinear
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.BilinearTensor.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Geodesic frames for covariant two-tensors

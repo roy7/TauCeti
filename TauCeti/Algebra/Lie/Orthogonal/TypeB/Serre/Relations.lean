@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.TypeB.GeneratorRelations
+import TauCeti.Algebra.Lie.Orthogonal.TypeB.GeneratorRelations
 import TauCeti.Algebra.Lie.Matrix.Single
 public import TauCeti.Algebra.Lie.Presentation.Serre
+public import TauCeti.Algebra.Lie.Orthogonal.TypeB.Root.Generators
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # Serre relations in the standard split Lie algebra of type B

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Simple
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Simple
 public import TauCeti.CategoryTheory.Simple.Classes
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical.Basic
 
 /-!
 # The global dimension of a pivotal category

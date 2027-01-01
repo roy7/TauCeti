@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.OfScalars
-public import TauCeti.Analysis.Complex.PowerSeries.Moments
+import TauCeti.Analysis.Analytic.OfScalars
+import TauCeti.Analysis.Complex.PowerSeries.Moments
 import TauCeti.Analysis.Complex.Basic
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Hayman's saddle-point quantities

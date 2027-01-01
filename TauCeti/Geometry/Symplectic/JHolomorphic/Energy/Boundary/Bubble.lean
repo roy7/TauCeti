@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Boundary.SmoothConvergence
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Boundary.SmoothConvergence
 import Mathlib.Analysis.Complex.Convex
 import TauCeti.Analysis.Calculus.Equicontinuity
 import TauCeti.Analysis.Calculus.FDeriv.Comp
@@ -15,6 +15,10 @@ import TauCeti.Analysis.Hofer
 import TauCeti.Geometry.Manifold.Complex.ClosedUpperHalfPlane
 import TauCeti.Topology.Sequences.Basic
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.CStarAlgebra.Classes
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Bubbles at the boundary: rescaling gives a plane or a half-plane

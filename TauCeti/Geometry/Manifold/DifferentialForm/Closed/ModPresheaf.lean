@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.DeRham.Basic
 public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne.ModPresheaf
-public import TauCeti.Geometry.Manifold.DifferentialForm.Poincare
+import TauCeti.Geometry.Manifold.DifferentialForm.Poincare
 import TauCeti.Topology.Sets.OpenCover
 
 /-!

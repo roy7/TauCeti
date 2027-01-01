@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Strichartz.TTStar
-public import TauCeti.Analysis.PDE.Wave.Dispersive
+import TauCeti.Analysis.PDE.Strichartz.TTStar
+import TauCeti.Analysis.PDE.Wave.Dispersive
 import TauCeti.Analysis.Fourier.LittlewoodPaley
 import TauCeti.Data.ENNReal.Inv
 import TauCeti.MeasureTheory.Function.Lp.Linfty.Algebra
 import TauCeti.MeasureTheory.Integral.RieszThorin
+public import TauCeti.Analysis.PDE.Wave.HalfWave
+public import TauCeti.Analysis.Calculus.BumpFunction.LittlewoodPaley
 
 /-!
 # Frequency-localized Strichartz estimates for the wave equation

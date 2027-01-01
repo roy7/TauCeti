@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.CommAlgCat.Quotient
+import TauCeti.Algebra.Category.CommAlgCat.Quotient
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Separated
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.WitnessCocycle
+public import Mathlib.Algebra.Category.CommAlgCat.Basic
 
 /-!
 # Affine covers and equality loci of witnesses

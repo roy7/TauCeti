@@ -8,19 +8,23 @@ module
 public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range
 public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Isometric
-public import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Kaplansky
-public import TauCeti.Analysis.InnerProductSpace.Amplification
+import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Kaplansky
+import TauCeti.Analysis.InnerProductSpace.Amplification
 public import TauCeti.Analysis.InnerProductSpace.UltraweakTopology
-public import TauCeti.Analysis.InnerProductSpace.WeakOperatorTopology
-public import TauCeti.Analysis.LocallyConvex.StrongOperatorTopology.Basic
-public import TauCeti.Analysis.LocallyConvex.UltrastrongTopology
-public import TauCeti.Analysis.Normed.Module.Ball.SelfAdjoint
-public import TauCeti.Analysis.VonNeumannAlgebra.Basic
-public import TauCeti.Analysis.VonNeumannAlgebra.Bicommutant
+import TauCeti.Analysis.InnerProductSpace.WeakOperatorTopology
+import TauCeti.Analysis.LocallyConvex.StrongOperatorTopology.Basic
+import TauCeti.Analysis.LocallyConvex.UltrastrongTopology
+import TauCeti.Analysis.Normed.Module.Ball.SelfAdjoint
+import TauCeti.Analysis.VonNeumannAlgebra.Basic
+import TauCeti.Analysis.VonNeumannAlgebra.Bicommutant
 public import TauCeti.Analysis.VonNeumannAlgebra.MatrixAmplification
 import TauCeti.Algebra.Star.Basic
 import TauCeti.Analysis.LocallyConvex.WeakOperatorTopology
 import TauCeti.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
+import TauCeti.Analysis.InnerProductSpace.WeakOperatorTopology.Compact
+public import TauCeti.Analysis.InnerProductSpace.StrongStarTopology
+public import TauCeti.Analysis.VonNeumannAlgebra.Adjoin
+import TauCeti.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # The Kaplansky density theorem

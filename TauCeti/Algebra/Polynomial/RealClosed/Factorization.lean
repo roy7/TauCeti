@@ -13,6 +13,11 @@ import TauCeti.Algebra.Order.Ring.Ordering.Semireal
 import TauCeti.Algebra.Polynomial.BudanFourier
 import TauCeti.Algebra.Polynomial.RealClosed.SumTwoSquares
 import TauCeti.Algebra.Polynomial.Roots
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.Algebra.Ring.Semireal
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Factorizations with prescribed degree bounds over a real closed field

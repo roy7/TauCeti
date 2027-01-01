@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Covering.Monodromy.Full
-public import TauCeti.Topology.Homotopy.Monodromy.Basic
-public import TauCeti.Topology.IsLocalHomeomorph.Basic
+import TauCeti.Topology.Covering.Monodromy.Full
+import TauCeti.Topology.Homotopy.Monodromy.Basic
+import TauCeti.Topology.IsLocalHomeomorph.Basic
+public import TauCeti.Topology.Covering.Monodromy.Basic
 
 /-!
 # Monodromy of connected covering spaces

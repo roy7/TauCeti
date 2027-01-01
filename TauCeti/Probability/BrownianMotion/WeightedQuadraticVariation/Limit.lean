@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.WeightedQuadraticVariation.Basic
+import TauCeti.Probability.BrownianMotion.WeightedQuadraticVariation.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.RiemannSums
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.Algebra.Order.BigOperators.Ring.Finset
 import TauCeti.Probability.Process.ContinuousAE
+public import TauCeti.Probability.BrownianMotion.Filtered
 
 /-!
 # Adapted weighted quadratic sums converge to time integrals

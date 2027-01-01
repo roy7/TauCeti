@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.DirectLimit.Basic
-public import TauCeti.Algebra.Homology.DG.Twisted.TrivialAction
+import TauCeti.Algebra.Homology.DG.Twisted.TrivialAction
 import TauCeti.Algebra.BigOperators.Ring.Finset
 import TauCeti.Algebra.Homology.ModuleCat.Basic
 import TauCeti.CategoryTheory.Functor.ProZero
+public import TauCeti.Algebra.Homology.DG.Algebra.Augmentation
 
 /-!
 # Direct limits of continuation systems with coefficients acted on trivially

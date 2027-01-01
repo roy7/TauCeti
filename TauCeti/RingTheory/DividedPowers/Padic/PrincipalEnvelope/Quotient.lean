@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RingTheory.DividedPowers.Padic.PrincipalEnvelope.Map
+import TauCeti.RingTheory.DividedPowers.Padic.PrincipalEnvelope.Map
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
+public import TauCeti.RingTheory.DividedPowers.Padic.PrincipalEnvelope
 
 /-!
 # The augmentation quotient of the principal Fontaine envelope

@@ -7,10 +7,13 @@ module
 
 public import Mathlib.Analysis.Normed.Lp.ProdLp
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
-public import TauCeti.Analysis.Calculus.FDeriv.Pi.Lp
-public import TauCeti.MeasureTheory.Constructions.PiLp
+import TauCeti.Analysis.Calculus.FDeriv.Pi.Lp
+import TauCeti.MeasureTheory.Constructions.PiLp
 import TauCeti.Analysis.Calculus.FDeriv.WithLp
 import TauCeti.MeasureTheory.Function.Lp.Pi
+import TauCeti.Analysis.Calculus.Gradient
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 
 /-!
 # Derivative energy on `L^p` products

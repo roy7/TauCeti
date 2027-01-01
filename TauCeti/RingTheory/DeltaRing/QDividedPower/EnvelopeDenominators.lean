@@ -12,6 +12,7 @@ import TauCeti.Algebra.Module.Rat
 import TauCeti.RingTheory.DeltaRing.QDividedPower.PowerSeries
 import TauCeti.RingTheory.DeltaRing.Subring
 import TauCeti.RingTheory.PowerSeries.QInteger
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Denominators of the map from a `q`-divided power envelope to a rationalised one

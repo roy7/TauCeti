@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Isotropy
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Isotropy
+public import TauCeti.NumberTheory.LocalField.QuadraticForm.Hasse
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Bimultiplicativity
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Units represented by a quadratic form over a local field

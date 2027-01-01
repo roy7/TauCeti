@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.RandomMatrices.BetaEnsemble.Hermite.Pfaffian
-public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Eigenvalues
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Eigenvalues
 import TauCeti.MeasureTheory.Integral.Dilation
 import TauCeti.MeasureTheory.Integral.Pi
+public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Measure
+import TauCeti.Analysis.Matrix.Eigenvalues.Continuous
+public import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 
 /-!
 # The eigenvalues of the Gaussian orthogonal ensemble of even size

@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Preadditive.Projective.Resolution
 public import Mathlib.CategoryTheory.Subobject.NoetherianObject
 public import TauCeti.CategoryTheory.Preadditive.ModCat.FiniteFree
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Proj
+import TauCeti.CategoryTheory.Preadditive.ModCat.Proj
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Submodule
 
 import TauCeti.CategoryTheory.Abelian.Projective.Resolution

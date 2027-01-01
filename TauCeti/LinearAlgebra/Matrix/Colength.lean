@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Valuation.ColengthDvd
+import TauCeti.RingTheory.Valuation.ColengthDvd
+public import TauCeti.Algebra.Module.Submodule.ColengthDvd
+public import Mathlib.RingTheory.Valuation.ValuationRing
+public import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-!
 # Colength of a matrix image after pre- and postcomposition

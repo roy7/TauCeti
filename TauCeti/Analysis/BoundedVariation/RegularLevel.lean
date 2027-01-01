@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Coarea
-public import TauCeti.Analysis.Calculus.FDeriv.LevelSet
+import TauCeti.Analysis.BoundedVariation.Coarea
+import TauCeti.Analysis.Calculus.FDeriv.LevelSet
 import Mathlib.MeasureTheory.Integral.Average
 import TauCeti.Geometry.Manifold.Sard.RegularLevelSelection
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+public import TauCeti.Analysis.BoundedVariation.Perimeter
 
 /-!
 # Quantitative selection of regular superlevel sets

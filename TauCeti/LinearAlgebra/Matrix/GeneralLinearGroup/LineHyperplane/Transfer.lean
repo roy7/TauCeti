@@ -7,7 +7,7 @@ module
 
 public import Mathlib.GroupTheory.Transfer
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.LineHyperplane
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Commutator
 
 /-!

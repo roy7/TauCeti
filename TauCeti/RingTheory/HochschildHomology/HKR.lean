@@ -11,6 +11,8 @@ import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 import TauCeti.Algebra.Homology.ModuleCat.Basic
 import TauCeti.RingTheory.CyclicCohomology.Normalized.HKR.Basic
 import TauCeti.RingTheory.Kaehler.AlternatingLift
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The Hochschild–Kostant–Rosenberg maps on Hochschild homology

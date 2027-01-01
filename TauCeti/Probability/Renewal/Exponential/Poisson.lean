@@ -8,10 +8,15 @@ module
 public import TauCeti.Probability.Renewal.ArrivalMeasure
 public import TauCeti.Probability.PointProcess.Poisson.Construction
 public import TauCeti.MeasureTheory.Measure.NNReal
-import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+public import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
 import TauCeti.Probability.IdentDistrib.Basic
 import TauCeti.Probability.Renewal.Exponential.Process
 import TauCeti.Probability.PointProcess.Poisson.Temporal
+import TauCeti.Probability.Renewal.Restart.Exponential
+import TauCeti.Probability.Renewal.Exponential.Basic
+import TauCeti.Probability.PointProcess.Poisson.Count
+import TauCeti.Probability.Distributions.Exponential.Basic
+import Mathlib.Algebra.Order.Floor.Extended
 
 /-!
 # Exponential renewal arrivals as a homogeneous Poisson random measure

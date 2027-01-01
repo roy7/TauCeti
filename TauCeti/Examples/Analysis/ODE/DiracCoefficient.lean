@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Analysis.Matrix.Normed
 public import TauCeti.Analysis.ODE.DiracCoefficient
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Checks for Carathéodory systems: the Dirac coefficient in the maximum-row-sum norm

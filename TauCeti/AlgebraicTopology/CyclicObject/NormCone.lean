@@ -8,8 +8,10 @@ module
 import Mathlib.Algebra.Homology.Refinements
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 public import Mathlib.Algebra.Homology.Augment
-public import TauCeti.Algebra.Homology.HomotopyCofiber
+import TauCeti.Algebra.Homology.HomotopyCofiber
 public import TauCeti.AlgebraicTopology.CyclicObject.Precyclic
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
+public import Mathlib.Algebra.Homology.QuasiIso
 
 /-!
 # The norm cone of a precyclic object

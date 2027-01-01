@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Matroid.Flat.Map
-public import TauCeti.Combinatorics.Matroid.Flat.Simplification
+import TauCeti.Combinatorics.Matroid.Flat.Map
+import TauCeti.Combinatorics.Matroid.Flat.Simplification
 public import TauCeti.Combinatorics.Matroid.KazhdanLusztig.Uniqueness
 import TauCeti.Algebra.Polynomial.Reverse
 import TauCeti.Algebra.Polynomial.Reverse.Truncation
 import TauCeti.Combinatorics.Matroid.CharacteristicPolynomial.Interval
 import TauCeti.Combinatorics.Matroid.Minor.Rank
+import TauCeti.Combinatorics.Matroid.Flat.Interval
 
 /-!
 # The Kazhdan–Lusztig polynomial of a matroid

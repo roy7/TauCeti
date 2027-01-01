@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.DirichletCharacter.Basic
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Fuchsian
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Fuchsian
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.NumberTheory.DirichletCharacter.Bounds
 import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Cusp.Width
+public import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Basic
+import TauCeti.NumberTheory.Modular.ConjugateTranslation
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Cusp multipliers of `Γ₀(N)` with a Dirichlet character

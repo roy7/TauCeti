@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Billiard.GeneratingFunction
+import TauCeti.Dynamics.Billiard.GeneratingFunction
 public import TauCeti.Dynamics.Billiard.Inverse
-public import TauCeti.Dynamics.Circle.RotationNumber.Comparison
+import TauCeti.Dynamics.Circle.RotationNumber.Comparison
 import TauCeti.Dynamics.Billiard.Continuous
 import TauCeti.Topology.Order.IntermediateValue
+import TauCeti.Dynamics.Circle.RotationNumber.Displacement
+public import Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber
+public import Mathlib.NumberTheory.Real.Irrational
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Rotation numbers of invariant graphs of the billiard map

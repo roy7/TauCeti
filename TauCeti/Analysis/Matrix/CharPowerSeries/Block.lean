@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.FiniteCompression
+import TauCeti.Analysis.Matrix.FiniteCompression
 import TauCeti.Data.Set.PowersetCard
+public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
+import TauCeti.Analysis.Normed.Ring.Ultra
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Block-triangular principal-minor series

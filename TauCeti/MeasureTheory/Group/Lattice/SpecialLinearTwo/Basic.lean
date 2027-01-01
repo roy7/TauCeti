@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ModularForms.ArithmeticSubgroups
-public import TauCeti.MeasureTheory.Group.FundamentalDomain.Discrete
+import TauCeti.MeasureTheory.Group.FundamentalDomain.Discrete
 public import TauCeti.MeasureTheory.Group.Lattice
-public import TauCeti.MeasureTheory.Group.ModularCharacter.FiniteCovolume
+import TauCeti.MeasureTheory.Group.ModularCharacter.FiniteCovolume
 public import TauCeti.MeasureTheory.Measure.Haar.Matrix.SpecialLinearTwo
-public import TauCeti.MeasureTheory.Measure.Haar.Unimodular
-public import TauCeti.NumberTheory.Modular
-public import TauCeti.NumberTheory.Modular.Orbits
+import TauCeti.MeasureTheory.Measure.Haar.Unimodular
+import TauCeti.NumberTheory.Modular
+import TauCeti.NumberTheory.Modular.Orbits
+import TauCeti.MeasureTheory.Group.FundamentalDomain
+import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 
 /-!
 # `SL(2, ℤ)` is a nonuniform lattice in `SL(2, ℝ)`

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.IdealSheaf.WeilRestriction.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Affine.BaseChange
+import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Closed Weil restrictions on an open cover of the source

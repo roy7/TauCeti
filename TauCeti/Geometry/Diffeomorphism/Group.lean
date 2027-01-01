@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Diffeomorph
-public import TauCeti.Topology.Homeomorph.Semiconj
+import TauCeti.Topology.Homeomorph.Semiconj
 
 /-!
 # The group of self-diffeomorphisms

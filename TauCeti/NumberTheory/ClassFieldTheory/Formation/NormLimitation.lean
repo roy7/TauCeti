@@ -7,11 +7,14 @@ module
 
 public import Mathlib.GroupTheory.Abelianization.Finite
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.AbelianLayer
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.ArtinMap
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.ArtinMap
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.GroundNorm
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Refinement
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.TrivialLayer
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Refinement
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.TrivialLayer
 public import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.ClassFormation
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Norms along a refinement and the norm limitation theorem

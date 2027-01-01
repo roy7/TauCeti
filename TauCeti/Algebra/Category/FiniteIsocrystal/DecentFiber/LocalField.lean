@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.FiniteIsocrystal.DecentFiber
-public import TauCeti.RingTheory.Isocrystal.DecentBasis.LocalField
+import TauCeti.RingTheory.Isocrystal.DecentBasis.LocalField
 import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.RingTheory.Isocrystal.DecentBasis.Period
+import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
+public import TauCeti.NumberTheory.LocalField.Unramified.Completion
 
 /-!
 # The decent fibre functor over a local field

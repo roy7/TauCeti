@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivat
 public import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame.Connection
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
 import TauCeti.Geometry.Lie.FundamentalVectorField.Orthogonal
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The connection form of a metric connection induces the connection

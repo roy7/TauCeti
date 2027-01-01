@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Topology.VectorBundle.Hom
 import Mathlib.Topology.VectorBundle.FiniteDimensional
-public import TauCeti.Topology.VectorBundle.Orientation.PositiveSection
+import TauCeti.Topology.VectorBundle.Orientation.PositiveSection
 import TauCeti.LinearAlgebra.Orientation.Basis
 import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Topology.VectorBundle.Section.Basic
 import TauCeti.Topology.VectorBundle.Trivialization
 import TauCeti.LinearAlgebra.Dimension.FinrankOne
+public import TauCeti.Topology.VectorBundle.Orientation.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Orientations of a line bundle and of its dual

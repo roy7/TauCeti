@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.OfRowLens
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.JetInverse
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Multiplication.Gram
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.WeightVector
+import TauCeti.Combinatorics.Young.OfRowLens
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.JetInverse
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Multiplication.Gram
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.WeightVector
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.JetPairing.Basic
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Poly
+public import Mathlib.LinearAlgebra.Matrix.Permutation
 
 /-!
 # Integrality of the branching product with a small denominator

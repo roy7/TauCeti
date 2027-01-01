@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Approximation.ApproximationScheme.ApproxError
-public import TauCeti.Analysis.MeanInequalities.DyadicCondensation
+import TauCeti.Analysis.MeanInequalities.DyadicCondensation
 import Mathlib.MeasureTheory.Function.LpSeminorm.SMul
 import Mathlib.MeasureTheory.Function.LpSeminorm.TriangleInequality
 import TauCeti.MeasureTheory.Function.LpSeminorm.Count
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
 
 /-!
 # Approximation quasi-norms

@@ -10,6 +10,8 @@ public import TauCeti.Probability.Process.Alternation
 import TauCeti.Probability.Martingale.Quasimartingale
 import TauCeti.Probability.Process.SimpleProcess.IndicatorGrid
 import TauCeti.Probability.Process.SimpleProcess.Map
+import TauCeti.Probability.Process.SimpleProcess.Martingale
+public import TauCeti.Probability.Process.SimpleProcess.ElementaryPredictableSet
 
 /-!
 # Real quasimartingales and elementary predictable sets

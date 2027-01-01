@@ -9,7 +9,8 @@ public import Mathlib.Algebra.RingQuot
 public import Mathlib.RingTheory.Ideal.Maps
 public import Mathlib.RingTheory.TwoSidedIdeal.Kernel
 public import Mathlib.RingTheory.TwoSidedIdeal.Operations
-public import TauCeti.RingTheory.TwoSidedIdeal.Homogeneous
+import TauCeti.RingTheory.TwoSidedIdeal.Homogeneous
+public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 
 /-!
 # The relation ideal of a ring quotient

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.HomologyCross
-public import TauCeti.AlgebraicTopology.Singular.ProdThomPair
+import TauCeti.AlgebraicTopology.Singular.ProdThomPair
 public import TauCeti.AlgebraicTopology.Singular.Sphere
 import TauCeti.AlgebraicTopology.Disk
 import TauCeti.AlgebraicTopology.Singular.Kunneth.Sequence
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
 
 /-!
 # The homology of a product with a sphere

@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.BasepointChange.Naturality
-public import TauCeti.Geometry.Manifold.Morse.DG.DirectMap
+import TauCeti.Geometry.Manifold.Morse.DG.BasepointChange.Naturality
+import TauCeti.Geometry.Manifold.Morse.DG.DirectMap
 import TauCeti.Algebra.Homology.DG.Twisted.BimoduleContinuation.MixedComp
 import TauCeti.Algebra.Homology.HomologicalComplex.HomologyMapComp
 import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.BasepointChange.Augmentation
 import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Pairing.Augmentation
 import TauCeti.Geometry.Manifold.Morse.DG.Continuation.Augmentation
+public import TauCeti.Geometry.Manifold.Morse.DG.BasepointChange
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Family.Pullback
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The direct maps of DG Morse homology are natural in the basepoint

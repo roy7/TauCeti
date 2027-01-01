@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Class
+import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Class
 public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Group
 public import TauCeti.LinearAlgebra.IntegralLattice.Scaling
 import TauCeti.Algebra.Module.Lattice
 import TauCeti.LinearAlgebra.Reflection
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Proper isometries and proper classes of integral lattices

@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Calculus.ContDiff.Operations
 public import TauCeti.Analysis.FunctionalSpaces.C1Jet.Comp
 public import TauCeti.Analysis.Normed.Operator.BoundedLinearMaps
 
-import Mathlib.Analysis.Calculus.FDeriv.Mul
+public import Mathlib.Analysis.Calculus.FDeriv.Mul
 
 /-!
 # Products of C¹ jets

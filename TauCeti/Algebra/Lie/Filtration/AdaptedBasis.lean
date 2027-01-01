@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.Lie.Basis.Nesting
 public import TauCeti.Algebra.Lie.Filtration.Basic
-public import TauCeti.LinearAlgebra.Basis.Filtration
+import TauCeti.LinearAlgebra.Basis.Filtration
+import TauCeti.LinearAlgebra.Basis.Basic
 
 /-!
 # Bases adapted to a filtration of a Lie algebra

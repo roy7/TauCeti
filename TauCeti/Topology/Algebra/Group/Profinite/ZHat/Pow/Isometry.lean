@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.ZMod
+import TauCeti.Topology.Algebra.Group.Profinite.ZHat.ZMod
 public import TauCeti.Topology.MetricSpace.Isometry.Group
 import Mathlib.Topology.Algebra.IsUniformGroup.Defs
 public import Mathlib.Data.Nat.Factorial.Basic
 import TauCeti.Topology.Separation.Hausdorff
-public import TauCeti.Topology.MetricSpace.Ultra.Isometry
+import TauCeti.Topology.MetricSpace.Ultra.Isometry
+public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Basic
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Profinite powers of isometries

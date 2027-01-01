@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.RingHom.FaithfullyFlat
 public import Mathlib.RingTheory.FinitePresentation
 public import Mathlib.RingTheory.Localization.Away.Basic
-public import TauCeti.RingTheory.Spectrum.Prime.TensorProduct
+import TauCeti.RingTheory.Spectrum.Prime.TensorProduct
 public import TauCeti.RingTheory.Spectrum.Prime.Topology
 
 import Mathlib.RingTheory.Finiteness.FinitePresentationLocal

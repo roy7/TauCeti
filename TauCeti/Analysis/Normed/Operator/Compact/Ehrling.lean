@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Compact.Basic
-public import TauCeti.MeasureTheory.Function.LpSeminorm.TriangleInequality
+import TauCeti.Analysis.Normed.Operator.Compact.Basic
+import TauCeti.MeasureTheory.Function.LpSeminorm.TriangleInequality
 import Mathlib.Analysis.Normed.Module.Seminorm.Norm
 import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
+public import Mathlib.Analysis.Normed.Operator.Basic
 
 /-!
 # Ehrling's inequality

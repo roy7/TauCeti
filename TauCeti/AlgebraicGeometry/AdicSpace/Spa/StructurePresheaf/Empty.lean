@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Rational.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Rational.Basic
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Basic
 
 /-!
 # Sections on the empty open of an adic spectrum

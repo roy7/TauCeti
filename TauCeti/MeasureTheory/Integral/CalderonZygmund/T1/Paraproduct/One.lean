@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.CalderonZygmund.T1.Pairing.Limit
+import TauCeti.MeasureTheory.Integral.CalderonZygmund.T1.Pairing.Limit
 import Mathlib.Order.Filter.AtTopBot.Interval
 import TauCeti.Analysis.Distribution.SchwartzSpace.Convolution.ApproximateIdentity
 import TauCeti.Analysis.Distribution.SchwartzSpace.Convolution.Dilate
@@ -17,6 +17,10 @@ import TauCeti.MeasureTheory.Integral.CalderonZygmund.T1.Pairing.Continuity
 import TauCeti.MeasureTheory.Integral.CalderonZygmund.T1.Pairing.OneBMO
 import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.Topology.Algebra.Support
+public import TauCeti.MeasureTheory.Integral.CalderonZygmund.T1.Basic
+import TauCeti.Analysis.Distribution.SchwartzSpace.NormalizedDilation
+public import Mathlib.Analysis.Fourier.Convolution
+public import TauCeti.Analysis.Distribution.SchwartzSpace.Dilation
 
 /-!
 # The paraproduct with `Π1 = T1` and `Π*1 = 0`
